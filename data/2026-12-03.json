@@ -2976,6 +2976,83 @@
     ],
     "url": "https://sci-bot.ru/is-the-centralizer-of-a-cd965449"
   },
+  "/latest-research-on-magnetic-field-a93bd1bf": {
+    "answered_at_utc": "2026-12-03T18:33:22.392Z",
+    "first_seen_utc": "2026-12-03T18:43:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s00249-023-01630-7",
+        "title": "Effects of inter-radical interactions and scavenging radicals on magnetosensitivity: spin dynamics simulations of proposed radical pairs",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11172-025-4759-3",
+        "title": "Spin-dependent magnetosensitivity of enzymatic synthesis of adenosine triphosphate in strong magnetic fields",
+        "year": 2025
+      },
+      {
+        "doi": "10.1002/cptc.202000091",
+        "title": "The Effect of Magnetic Fields on Singlet Fission in Organic Semiconductors: its Understanding and Applications",
+        "year": 2020
+      },
+      {
+        "doi": "10.1021/acs.jctc.3c00927",
+        "title": "Magnetic Field Effects in Triplet–Triplet Annihilation Upconversion: Revisiting Atkins and Evans’ Theory",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41560-025-01744-6",
+        "title": "Spin-related and non-spin-related effects of magnetic fields on water oxidation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/brv.70108",
+        "title": "Biological effects of weak magnetic fields: can the radical‐pair mechanism provide a universal explanation?",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.chemphys.2022.111452",
+        "title": "The effects and mechanism of the magnetic field on the hydrogen abstraction reaction of benzophenone and isopropanol",
+        "year": 2022
+      },
+      {
+        "doi": "10.1021/acs.jpcb.2c05335",
+        "title": "Isotope Substitution Effects on the Magnetic Compass Properties of Cryptochrome-Based Radical Pairs: A Computational Study",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11426-025-3171-5",
+        "title": "Magnetic field as a tuning knob to steer catalytic selectivity",
+        "year": 2026
+      },
+      {
+        "doi": "10.1080/00018732.2019.1590295",
+        "title": "Magnetic field effects on excited states, charge transport, and electrical polarization in organic semiconductors in spin and orbital regimes",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "How do magnetic fields influence molecular reactions through the radical pair mechanism and spin chemistry?",
+      "Weak magnetic field effects on flavoprotein enzyme reactions and reactive oxygen species via radical pair mechanism",
+      "Magnetic field effects on singlet fission and triplet-pair dynamics in organic molecular semiconductors",
+      "Experimental evidence for radical-pair magnetoreception in migratory birds and cryptochrome proteins",
+      "Magnetic field effects on photogenerated flavin-tryptophan radical pair reactions studied by transient absorption spectroscopy",
+      "Chiral-induced spin selectivity and spin-polarized electron transport through molecules",
+      "Magnetic field effects on triplet-triplet annihilation upconversion efficiency in molecular systems",
+      "Magnetic field effects on protein aggregation and amyloid fibril formation",
+      "Does a magnetic field enhance photocatalytic water splitting and spin-selective charge recombination?",
+      "Weak magnetic fields alter reactive oxygen species and cellular redox via cryptochrome radical pairs in living cells",
+      "How do radical pair motion and spin relaxation determine magnetic sensitivity of flavin radical pairs in cryptochrome?",
+      "Can magnetic fields control enantioselectivity and product selectivity in radical reactions?"
+    ],
+    "question": "latest research on magnetic field effects on molecules",
+    "topics": [
+      "Chemistry",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/latest-research-on-magnetic-field-a93bd1bf"
+  },
   "/le-xylitol-est-il-toxique-bc07083c": {
     "answered_at_utc": "2026-12-03T17:56:48.749Z",
     "first_seen_utc": "2026-12-03T18:03:21Z",
@@ -3651,6 +3728,103 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/mathematical-models-for-halls-proxemics-3b731ca6"
+  },
+  "/on-what-are-the-background-9e558814": {
+    "answered_at_utc": "2026-12-03T18:40:41.239Z",
+    "first_seen_utc": "2026-12-03T18:43:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.5589/m05-021",
+        "title": "Spatiotemporal variations in land surface albedo across Canada from MODIS observations",
+        "year": 2005
+      },
+      {
+        "doi": "10.5194/bg-15-6885-2018",
+        "title": "An improved parameterization of leaf area index (LAI) seasonality in the Canadian Land Surface Scheme (CLASS) and Canadian Terrestrial Ecosystem Model (CTEM) modelling framework",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/07055900.2024.2396426",
+        "title": "A Global Sensitivity Analysis of Parameter Uncertainty in the CLASSIC Model",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/07055900.1999.9649624",
+        "title": "Aggregation of parameters for the land surface model CLASS",
+        "year": 1999
+      },
+      {
+        "doi": "10.1002/hyp.10431",
+        "title": "Modified treatment of intercepted snow improves the simulated forest albedo in the Canadian Land Surface Scheme",
+        "year": 2015
+      },
+      {
+        "doi": "10.5194/gmd-13-2825-2020",
+        "title": "CLASSIC v1.0: the open-source community successor to the Canadian Land Surface Scheme (CLASS) and the Canadian Terrestrial Ecosystem Model (CTEM) – Part 1: Model framework and site-level performance",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/igarss.2018.8518046",
+        "title": "Mapping of Plant Functional Type from Satellite-Derived Land Cover Datasets for Climate Models",
+        "year": 2018
+      },
+      {
+        "doi": "10.1175/jhm-d-16-0153.1",
+        "title": "Evaluation of CLASS Snow Simulation over Eastern Canada",
+        "year": 2017
+      },
+      {
+        "doi": "10.1002/2015jd023824",
+        "title": "Investigating the spread in surface albedo for snow‐covered forests in CMIP5 models",
+        "year": 2016
+      },
+      {
+        "doi": "10.3137/ao.440301",
+        "title": "Modified snow algorithms in the Canadian land surface scheme: Model runs and sensitivity analysis at three boreal forest stands",
+        "year": 2006
+      },
+      {
+        "doi": "10.1029/2000gl011580",
+        "title": "A global albedo data set derived from AVHRR data for use in climate simulations",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/j.jhydrol.2019.124157",
+        "title": "Introducing water-stressed shrubland into the Canadian Land Surface Scheme",
+        "year": 2019
+      },
+      {
+        "doi": "10.5194/gmd-13-2825-2020",
+        "title": "CLASSIC v1.0: the open-source community successor to the Canadian Land Surface Scheme (CLASS) and the Canadian Terrestrial Ecosystem Model (CTEM) – Part 1: Model framework and site-level performance",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "background visible and near-infrared albedo values in the Canadian Land Surface Scheme CLASS",
+      "CLASSIC Canadian Land Surface Scheme including Biogeochemical Cycles model description plant functional type albedo parameters",
+      "CLASSIC v1.0 the Canadian Land Surface Scheme including Biogeochemical Cycles technical description and evaluation",
+      "satellite-derived background snow-free albedo prescribed for plant functional types in Canadian terrestrial ecosystem model CLASS-CTEM",
+      "CLASSIC v1.0 open-source community successor to the Canadian Land Surface Scheme and the Canadian Terrestrial Ecosystem Model Part 1 model framework and site-level performance",
+      "how the visible and near-infrared background albedo of vegetation and ground is specified in the CLASS land surface model parameter tables",
+      "evaluation of simulated surface albedo by the Canadian Land Surface Scheme compared with MODIS observations forest snow-free albedo bias",
+      "Melton Arora Wisernig-Cojoc Seiler Fortier Teckentrup Pearson open source community successor Canadian Land Surface Scheme Geoscientific Model Development 2020",
+      "prescribed snow-free albedo of each plant functional type in the Canadian model is based on MODIS retrievals over Canada",
+      "background albedo parameters of vegetation types used in CLASS derived from field measurements of Canadian ecosystems",
+      "CLASSIC model parameter table sources of prescribed vegetation albedo for nine plant functional types Canadian Earth System Model CanESM",
+      "what observational data were used to set the snow-free background albedo of needleleaf evergreen and other vegetation types in the Canadian Land Surface Scheme CLASS 3.6",
+      "Evaluation of surface albedo in the Canadian Earth System Model CanESM5 CLASSIC land surface scheme against satellite observations",
+      "CLASSIC land surface model evaluated at 31 FLUXNET sites carbon water and energy fluxes model framework description",
+      "CANOPY snow-free visible and near-infrared albedo parameters for CLASS vegetation types taken from MODIS-derived albedo values of Davidson and Wang closed and open canopy forests",
+      "biophysical effects of land use change on surface albedo simulated with the Canadian CLASSIC land surface model radiative forcing",
+      "new snow albedo parameterization with light absorbing particles and aging implemented in the CLASSIC land surface model"
+    ],
+    "question": "On what are the background visible and near-ir albedo values based in the canadian land surface model CLASSIC",
+    "topics": [
+      "Earth science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/on-what-are-the-background-9e558814"
   },
   "/papers-on-the-cybersecurity-risks-3c6319e1": {
     "answered_at_utc": "2026-12-03T14:23:14.081Z",
