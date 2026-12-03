@@ -23,7 +23,7 @@ One file per UTC day, named by the day the question was first captured: `data/YY
 | `question` | string | The question text as shown in the feed. |
 | `answered_at_utc` | string or null | ISO-8601 UTC timestamp of the answer, from the feed's `data-when` attribute. |
 | `topics` | array of strings | Topic labels shown next to the question, such as `"Biomedicine"`. French-interface labels are translated to English. |
-| `lang` | string, optional | The question's own language (`fr`, `en`, ...), from its page. Absent on entries archived before 2026-12-03. |
+| `lang` | string, optional | Locale the site stored with the question (`og:locale` on its page), independent of the interface used to scrape. Usually the asker's language, but not always the language of the text (an English question can carry `vi`). Absent on entries the backfill could not fetch. |
 | `queries` | array of strings, optional | Search queries the bot generated for the question. |
 | `papers` | array of objects, optional | Papers cited in the answer: `title`, `year`, `doi`. |
 | `first_seen_utc` | string | ISO-8601 UTC time when this archive first captured the question. Its date matches the file name. |

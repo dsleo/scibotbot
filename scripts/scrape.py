@@ -1,7 +1,7 @@
 """Scrape the sci-bot.ru "réponses récentes" feed in English and French, then fetch the
 page of each question not yet archived. Writes latest.json for scripts/merge.py.
 
-Kept per question (only what trend detection needs): full question text, its language,
+Kept per question (only what trend detection needs): full question text, the site's locale for it,
 feed topic labels (always in English), answer time, the search queries the bot generated, and the papers it
 cited (title, year, DOI). Answer text, abstracts and authors are deliberately not kept.
 """
@@ -46,7 +46,7 @@ DETAIL_JS = """() => {
   const q = document.querySelector('.question-box');
   const loc = document.querySelector('meta[name="og:locale"]');
   return {
-    lang: loc ? loc.content : null,  // the question's language, whatever the interface language
+    lang: loc ? loc.content : null,  // locale the site stored with the question, not the UI's
     question: q ? q.innerText.trim() : null,
     queries: [...new Set(Array.from(document.querySelectorAll('[data-query]')).map((e) => e.getAttribute('data-query')))],
     papers: Array.from(document.querySelectorAll('.paper-card')).map((c) => {
