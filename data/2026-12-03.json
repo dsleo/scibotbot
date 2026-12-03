@@ -4292,6 +4292,137 @@
     ],
     "url": "https://sci-bot.ru/please-explain-what-it-is-342e1ed2"
   },
+  "/please-investigate-and-find-all-02dd3f6f": {
+    "answered_at_utc": "2026-12-03T19:06:03.013Z",
+    "first_seen_utc": "2026-12-03T19:13:45Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/tim.1967.4313585",
+        "title": "Application of Precision Connectors to High-Frequency Measurements",
+        "year": 1967
+      },
+      {
+        "doi": "10.1109/temc.2018.2794992",
+        "title": "An Equivalent Circuit Model to Analyze Passive Intermodulation of Loose Contact Coaxial Connectors",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/iscit.2007.4391996",
+        "title": "FEM analysis of the impact of coaxial connector on high speed signal transmission",
+        "year": 2007
+      },
+      {
+        "doi": "10.1049/pi-b-2.1961.0037",
+        "title": "A coaxial connector system for precision r.f. measuring instruments and standards",
+        "year": 1961
+      },
+      {
+        "doi": "10.1109/tim.1966.4313564",
+        "title": "Precision Coaxial Connectors in Lumped Parameter Immittance Measurement",
+        "year": 1966
+      },
+      {
+        "doi": "10.1088/0957-0233/20/2/022002",
+        "title": "The metrology of electrical impedance at high frequency: a review",
+        "year": 2008
+      },
+      {
+        "doi": "10.1109/mipro.2014.6859542",
+        "title": "Broadband characterization of SMA connectors by measurements",
+        "year": 2014
+      },
+      {
+        "doi": "10.1109/icatt.2003.1238869",
+        "title": "Broadband tight coaxial connectors",
+        "year": null
+      },
+      {
+        "doi": "10.1049/piee.1965.0337",
+        "title": "Mode of use and assessment of precision coaxial connectors",
+        "year": 1965
+      },
+      {
+        "doi": "10.1088/0026-1394/30/1/006",
+        "title": "International Comparison of Impedance in Coaxial Line at 100, 200 and 300 MHz",
+        "year": 1993
+      },
+      {
+        "doi": "10.1109/apemc.2012.6237952",
+        "title": "Investigation on the effect of parasitic inductance at connector contact boundary on electromagnetic radiation",
+        "year": 2012
+      },
+      {
+        "doi": "10.1109/tim.1976.6312234",
+        "title": "Repeatability of SMA coaxial connectors",
+        "year": 1976
+      },
+      {
+        "doi": "10.1109/tmtt.1987.1133672",
+        "title": "A Study of Measurements of Connector Repeatability Using Highly Reflecting Loads (Short Paper)",
+        "year": 1987
+      },
+      {
+        "doi": "10.1109/cpem.2018.8500786",
+        "title": "Metrological Traceability of Scattering Parameter Up to 18 GHz for BNC 75–Ω Connector",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/proc.1967.5707",
+        "title": "Standardization of precision coaxial connectors",
+        "year": 1967
+      },
+      {
+        "doi": "10.1002/mop.28609",
+        "title": "Characterization and time domain analysis of coaxial connector junctions",
+        "year": 2014
+      },
+      {
+        "doi": "10.1109/tim.2017.2681258",
+        "title": "Coaxial Connector Conversion Method for Traceable Scattering Parameter Measurement",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/arftg.2017.8000837",
+        "title": "Performance comparisons between impedance analyzers and vector network analyzers for impedance measurement below 100 MHz frequency",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/imtc.2001.928904",
+        "title": "A remotely-controlled coaxial switch for impedance standard calibration",
+        "year": null
+      },
+      {
+        "doi": "10.1109/crmico.2006.256117",
+        "title": "Classification of Foreign Radio Frequency Connectors for Microwave Electronics",
+        "year": 2006
+      }
+    ],
+    "queries": [
+      "How are BNC connectors characterized and modeled for impedance measurements from DC to 100 MHz?",
+      "BNC coaxial connector equivalent circuit model parasitic inductance capacitance contact resistance",
+      "characterization of BNC connectors impedance and transmission line effects",
+      "BPO coaxial connector precision impedance measurements",
+      "BPO-MUSA connector high frequency impedance metrology repeatability",
+      "BNC connector electrical characteristics impedance mismatch reflection coefficient measurement",
+      "bayonet Neill Concelman BNC connector radio frequency measurement",
+      "lumped element model of coaxial connector discontinuity capacitance and series inductance",
+      "General Radio 874 hermaphroditic precision coaxial connector impedance",
+      "comparison of BNC and type N connectors for RF impedance measurement accuracy",
+      "parasitic elements and equivalent circuit of a BNC connector at high frequency",
+      "GR874 air dielectric coaxial connector precision standards",
+      "Type 874 coaxial connector General Radio sexless air dielectric",
+      "metrological traceability scattering parameter BNC 75 ohm connector up to 18 GHz",
+      "British Post Office BPO connector coaxial impedance standards",
+      "General Radio Type 874 connector hermaphroditic impedance VSWR",
+      "BNC connector maximum VSWR and frequency range specification"
+    ],
+    "question": "please investigate and find all papers related to the characterisation and modeling of bnc connectors  particularly of interst is effects of impedance, transmission line effects, capacitance effects, inductive effects, resistance effects at frequencies from dc to 100MHz. special interst would be comparison of this type of connectors performance against other connectors like bpo and genrad hemafridite connectors for impedance measurement. question which is the best connector for metrologu grade impedance measurements",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/please-investigate-and-find-all-02dd3f6f"
+  },
   "/profil-bacteriologique-des-germes-responsables-860e8468": {
     "answered_at_utc": "2026-12-03T12:25:22.832Z",
     "first_seen_utc": "2026-12-03T15:55:54Z",
