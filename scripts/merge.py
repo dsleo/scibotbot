@@ -53,6 +53,10 @@ for item in latest:
         "topics": item.get("topics") or [],
         "first_seen_utc": stamp,
     }
+    # Fields added by scripts/scrape.py; older entries predate them (lang is then absent).
+    for field in ("lang", "queries", "papers"):
+        if field in item:
+            today[key][field] = item[field]
     added += 1
 
 if added == 0:

@@ -2,7 +2,13 @@ name: Scrape sci-bot.ru questions
 
 on:
   push:
+    branches: [main]
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Scrape and merge but do not commit or push (for testing a branch)'
+        type: boolean
+        default: false
   schedule:
     # GitHub's scheduler is best-effort and drops most runs on low-traffic repos, and the
     # site's feed only holds the latest 32 answers. Schedule often; dedup makes extra runs
@@ -29,45 +35,29 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Install shot-scraper and Chromium
+      - name: Install Playwright and Chromium
         run: |
-          pip install shot-scraper
-          shot-scraper install
+          pip install playwright
+          playwright install --with-deps chromium
 
-      - name: Scrape rendered "réponses récentes" feed
+      - name: Scrape the English and French feeds plus each new question's page
         run: |
-          # The feed hydrates over WebSocket, so extract.js polls until items appear
-          # (up to 45s). On maintenance or timeout it returns [] and the merge is a no-op.
-          cat > extract.js <<'JS'
-          new Promise((resolve) => {
-            const deadline = Date.now() + 45000;
-            const grab = () => Array.from(document.querySelectorAll('a.recent-answered-q[href]')).map((a) => {
-              const text = a.querySelector('.recent-answered-q-text');
-              const when = a.querySelector('.recent-answered-when');
-              const topics = a.querySelector('.recent-answered-topics');
-              return {
-                href: a.getAttribute('href'),
-                question: (text ? text.innerText : a.innerText).trim(),
-                answered_at_utc: when ? when.dataset.when : null,
-                topics: topics ? topics.innerText.replace(/^\s*·\s*/, '').split(',').map((s) => s.trim()).filter(Boolean) : [],
-              };
-            });
-            const tick = () => {
-              const items = grab();
-              if (items.length || Date.now() > deadline) resolve(items);
-              else setTimeout(tick, 1000);
-            };
-            tick();
-          })
-          JS
-          shot-scraper javascript https://sci-bot.ru -i extract.js > latest.json || {
+          # scrape.py writes latest.json. On maintenance or timeout it writes [] and the
+          # merge is a no-op; a question whose page failed is left for the next run.
+          python3 scripts/scrape.py || {
             echo "::warning::Scrape failed (site down or in maintenance); archive left unchanged."
             echo '[]' > latest.json
           }
-          rm extract.js
 
       - name: Merge into daily data files, commit and push only if data/ changed
         run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            # Test mode: keep this branch's code (no reset), show what would change, never push.
+            python3 scripts/merge.py
+            git status --short data
+            python3 -c "import json; d=json.load(open('latest.json')); print(len(d), 'scraped'); print(json.dumps(d[:1], ensure_ascii=False, indent=1)[:1500])"
+            exit 0
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # Merge on top of the freshest origin/main. If another run pushed first,

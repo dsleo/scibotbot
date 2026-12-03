@@ -1,13 +1,13 @@
 # scibotbot
 
-An append-only archive of the questions answered on [sci-bot.ru](https://sci-bot.ru), the "réponses récentes" feed. A GitHub Actions job runs hourly, records newly answered questions in day-partitioned files under [`data/`](data/), and commits only when something new appears. Git history then doubles as a timeline of the archive.
+An append-only archive of the questions answered on [sci-bot.ru](https://sci-bot.ru), the "réponses récentes" feed. A GitHub Actions job runs every 10 minutes, records newly answered questions in day-partitioned files under [`data/`](data/), and commits only when something new appears. Git history then doubles as a timeline of the archive.
 
 ![Scrape status](https://github.com/dsleo/scibotbot/actions/workflows/scrape.yml/badge.svg)
 
 ## How it works
 
 - [`.github/workflows/scrape.yml`](.github/workflows/scrape.yml) is scheduled every 10 minutes, and also runs on push and on manual dispatch. GitHub's scheduler is best-effort, so actual runs are less frequent than scheduled, and the site's feed shows only the latest 32 answers, so a long enough gap between runs permanently loses questions.
-- `shot-scraper` loads `https://sci-bot.ru` in headless Chromium, waits for the WebSocket-driven feed to render, and extracts the items.
+- [`scripts/scrape.py`](scripts/scrape.py) (Playwright, headless Chromium) loads `https://sci-bot.ru` once with the French and once with the English interface, waits for the WebSocket-driven feed to render, and extracts the items. For each question not yet archived it also opens the question's page to get the full text, the search queries the bot generated, and the papers it cited. Answer text, abstracts and authors are not kept. If a page fails to load, that question is skipped and retried on the next run.
 - [`scripts/merge.py`](scripts/merge.py) checks every existing key across `data/`, adds new questions to today's file (UTC), and writes it back deterministically (`indent=2`, `sort_keys=True`, `ensure_ascii=False`).
 - Entries are never removed or rewritten. A question that scrolls off the live feed stays in the archive.
 - If the site is down, in maintenance, or returns nothing, the job leaves the archive unchanged and does not commit.
@@ -22,7 +22,10 @@ One file per UTC day, named by the day the question was first captured: `data/YY
 | `url` | string | Absolute URL of the question's page on sci-bot.ru. |
 | `question` | string | The question text as shown in the feed. |
 | `answered_at_utc` | string or null | ISO-8601 UTC timestamp of the answer, from the feed's `data-when` attribute. |
-| `topics` | array of strings | Topic labels shown next to the question, such as `"Biomedicine"`. |
+| `topics` | array of strings | Topic labels shown next to the question, such as `"Biomedicine"`. French-interface labels are translated to English. |
+| `lang` | string, optional | The question's own language (`fr`, `en`, ...), from its page. Absent on entries archived before 2026-12-03. |
+| `queries` | array of strings, optional | Search queries the bot generated for the question. |
+| `papers` | array of objects, optional | Papers cited in the answer: `title`, `year`, `doi`. |
 | `first_seen_utc` | string | ISO-8601 UTC time when this archive first captured the question. Its date matches the file name. |
 
 Example (`data/2026-11-16.json`):
@@ -39,7 +42,7 @@ Example (`data/2026-11-16.json`):
 }
 ```
 
-`first_seen_utc` records when this archive saw the question, not when it was asked or answered. The index page does not expose answer text or citation counts.
+`first_seen_utc` records when this archive saw the question, not when it was asked or answered. `question` is the full text from the question's page when available; older entries hold the feed text, which the site cuts at 280 characters.
 
 ## Querying the data
 
