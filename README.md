@@ -82,3 +82,17 @@ git log --format='%h %ad' --date=iso -- data/
 ## Development
 
 The extraction script lives inline in [`.github/workflows/scrape.yml`](.github/workflows/scrape.yml); when sci-bot.ru changes its markup, update the `a.recent-answered-q` selectors there. To re-run the merge locally, save a scrape as `latest.json` in the repo root and run `python3 scripts/merge.py`.
+
+## Hot topics report
+
+`.github/workflows/hot.yml` runs daily and writes `reports/hot.md` and `reports/hot.json`:
+
+1. `scripts/openalex.py` maps every cited DOI to its OpenAlex field > subfield > topic and keywords (`cache/openalex.jsonl`).
+2. `scripts/hot.py` counts distinct askers per concept in the recent window and the baseline window before it. Near-duplicates, template campaigns and same-locale follow-ups that cite the same paper count as one asker. It tests each concept against all askers and against its parent, using a negative binomial whose overdispersion is fitted on earlier windows of the archive, and applies Benjamini–Hochberg. A fixed word list marks keywords that are methods, which get their own "methods rising within their field" table.
+   - **Growing:** fields and subfields.
+   - **Emerging:** topics and keywords, which also need ≥4 askers on ≥3 days, and the askers' own question or search queries must name the concept.
+   - **Asked over and over:** the same test on asks (every question, repeats included), so heavy re-asking by a few people shows up separately from broad interest.
+
+   Every hit is shown with its path (field › subfield › topic › keyword) at its deepest level. A broader concept is listed on its own only if it stays significant after removing the askers of its flagged sub-concepts.
+
+The windows grow automatically from 3 days vs 7 up to 7 days vs 28 as the archive gets longer.

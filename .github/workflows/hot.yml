@@ -1,0 +1,45 @@
+name: Hot topics report
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 5 * * *'  # daily; GitHub may start it late
+
+permissions:
+  contents: write
+
+# Share the scrape group so this never runs while a scrape is pushing.
+concurrency:
+  group: scrape
+  cancel-in-progress: false
+
+jobs:
+  hot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Look up newly cited DOIs in OpenAlex, then score topics
+        run: |
+          mkdir -p reports
+          python3 scripts/openalex.py
+          python3 scripts/hot.py > reports/hot.md
+          cat reports/hot.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit cache and report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cache reports
+          git diff --staged --quiet && exit 0
+          git commit -q -m "chore: hot topics report $(date -u +%F)"
+          # Only cache/ and reports/ change here, so a rebase onto newer scrape commits never conflicts.
+          for attempt in 1 2 3; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
