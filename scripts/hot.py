@@ -245,8 +245,9 @@ def score(units, now, recent, baseline):
         row = dict(level=c[0], name=c[1], path=" › ".join(n for _, n in anc_of[c] + (c,)),
                    recent=x, baseline=xb, expected=round(lam_s, 2), lift=round(x / lam_s, 2), new=xb == 0,
                    asks=a, asks_before=ab, asks_expected=round(lam_a, 2),
-                   days=len({u["t"].date() for u in members[c]}), support=round(support(c, members[c]), 2),
-                   p_asks=nb_sf(a, lam_a, alpha.get((c[0], "asks"), 0.0)))
+                   days=len({u["t"].date() for u in members[c]}), support=round(support(c, members[c]), 2))
+        if n_null >= MIN_NULL:  # repeats are far clumpier than askers: no Poisson fallback, skip until fitted
+            row["p_asks"] = nb_sf(a, lam_a, alpha.get((c[0], "asks"), 0.0))
         if x >= MIN_ASKERS:
             row["p_surge"] = nb_sf(x, lam_s, alpha.get((c[0], "surge"), 0.0))
             if lam_w is not None:
@@ -263,7 +264,9 @@ def score(units, now, recent, baseline):
         sig = min(r.get("q_surge", 1.0), r.get("q_within", 1.0)) < FDR
         r["flag"] = sig and (r["level"] in GROWING or (
             r["recent"] >= EMERGING_ASKERS and r["days"] >= min(EMERGING_DAYS, recent) and r["support"] >= SUPPORT))
-        r["repeated"] = r.get("q_asks", 1.0) < FDR
+        # a rise in asks only counts as repetition if repeats make up a real part of it, else it is
+        # just the askers rise again (ponytail: fixed 1.5 asks per asker cut)
+        r["repeated"] = r.get("q_asks", 1.0) < FDR and r["asks"] >= 1.5 * r["recent"]
     # deepest level first: a flagged concept keeps its own signal only if it is still above expectation
     # once the askers of its flagged descendants are removed, else it is "explained by" them.
     # ponytail: residual tested at p < FDR without a second BH; it only ever demotes already-flagged rows.
@@ -329,7 +332,32 @@ def report(rows, meta, recent, baseline):
     print("## Methods rising within their field\n")
     table([r for r in rows if r["level"] == "keyword" and kind(r["name"]) == "method" and r.get("q_within", 1) < FDR])
     print("## Asked over and over (repeats counted; may be one or a few people)\n")
-    table([r for r in rows if r["repeated"]], order="q_asks")
+    if meta["null_windows"] < MIN_NULL:
+        print(f"_skipped: needs {MIN_NULL} earlier windows to fit how clumpy repeats are_\n")
+    else:
+        table([r for r in rows if r["repeated"]], order="q_asks")
+
+
+def replay(units):
+    """reports/replay.md: what the report would have said at the end of each past day, using only
+    the data captured by then (same window rule as the daily run)."""
+    start, last = min(u["t"] for u in units), max(u["t"] for u in units)
+    day = start.replace(hour=23, minute=59, second=59) + dt.timedelta(days=WINDOWS[-1][0] + WINDOWS[-1][1])
+    out = ["# Hot topics replay\n", "Each day scored with only the data archived by its end. Days with fewer than "
+           f"{MIN_NULL} earlier windows have no fitted overdispersion and over-flag.\n"]
+    while day < last + dt.timedelta(days=1):
+        now = min(day, last)
+        seen = [u for u in units if u["t"] <= now]
+        recent, baseline = pick_windows(seen, now)
+        rows, meta = score(seen, now, recent, baseline)
+        warn = " ⚠️ unfitted" if meta["null_windows"] < MIN_NULL else ""
+        out.append(f"## {now.date()} ({recent}d vs {baseline}d, {meta['askers_recent']} askers){warn}\n")
+        lines = [f"- **{r['path']}**: {r['baseline']} → {r['recent']} askers" for r in rows if r.get("own")]
+        lines += [f"- repeated: {r['path']}: {r['asks_before']} → {r['asks']} asks" for r in rows if r["repeated"]]
+        out.append("\n".join(lines or ["_nothing_"]) + "\n")
+        day += dt.timedelta(days=1)
+    with open("reports/replay.md", "w", encoding="utf-8") as f:
+        f.write("\n".join(out))
 
 
 def test():
@@ -398,11 +426,16 @@ if __name__ == "__main__":
     ap.add_argument("--recent", type=int)
     ap.add_argument("--baseline", type=int)
     ap.add_argument("--test", action="store_true")
+    ap.add_argument("--replay", action="store_true", help="write reports/replay.md, one entry per past day")
     args = ap.parse_args()
     if args.test:
         test()
         raise SystemExit
     units = load()
+    os.makedirs("reports", exist_ok=True)
+    if args.replay:
+        replay(units)
+        raise SystemExit
     now = max(u["t"] for u in units)
     recent, baseline = (args.recent, args.baseline) if args.recent and args.baseline else pick_windows(units, now)
     rows, meta = score(units, now, recent, baseline)

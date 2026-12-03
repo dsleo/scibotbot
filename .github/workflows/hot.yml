@@ -28,6 +28,7 @@ jobs:
           mkdir -p reports
           python3 scripts/openalex.py
           python3 scripts/hot.py > reports/hot.md
+          python3 scripts/hot.py --replay
           cat reports/hot.md >> "$GITHUB_STEP_SUMMARY"
 
       - name: Commit cache and report

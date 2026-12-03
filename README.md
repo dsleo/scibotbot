@@ -95,4 +95,6 @@ The extraction script lives inline in [`.github/workflows/scrape.yml`](.github/w
 
    Every hit is shown with its path (field › subfield › topic › keyword) at its deepest level. A broader concept is listed on its own only if it stays significant after removing the askers of its flagged sub-concepts.
 
-The windows grow automatically from 3 days vs 7 up to 7 days vs 28 as the archive gets longer.
+The windows grow automatically from 3 days vs 7 up to 7 days vs 28 as the archive gets longer. The repeats test only runs once there are enough earlier windows to fit how clumpy repeats are.
+
+`reports/replay.md` (`python3 scripts/hot.py --replay`) shows what the report would have said at the end of each past day, using only the data archived by then.

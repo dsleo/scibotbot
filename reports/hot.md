@@ -18,7 +18,5 @@ _nothing significant_
 
 ## Asked over and over (repeats counted; may be one or a few people)
 
-| concept | askers now | before | expected | lift | asks now | before | days | text support | q surge | q within | q asks |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| Neuroscience › Cognitive Neuroscience › Sleep and Wakefulness Research | 5 | 1 | 0.4 | 12.65 | 5 | 1 | 2 | 100% | 0.000 | 0.004 | 0.001 |
+_nothing significant_
 
