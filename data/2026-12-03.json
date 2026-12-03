@@ -6795,6 +6795,134 @@
     ],
     "url": "https://sci-bot.ru/write-a-clear-accessible-introduction-1c5129ce"
   },
+  "/write-a-concise-quantitative-technical-9746c9c8": {
+    "answered_at_utc": "2026-12-03T20:23:57.996Z",
+    "first_seen_utc": "2026-12-03T20:25:16Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/nmeth.4067",
+        "title": "CHARMM36m: an improved force field for folded and intrinsically disordered proteins",
+        "year": 2016
+      },
+      {
+        "doi": "10.1021/jp508971m",
+        "title": "Water Dispersion Interactions Strongly Influence Simulated Structural Properties of Disordered Protein States",
+        "year": 2015
+      },
+      {
+        "doi": "10.1021/ct1002384",
+        "title": "Automated Sampling Assessment for Molecular Simulations Using the Effective Sample Size",
+        "year": 2010
+      },
+      {
+        "doi": "10.1002/jcc.21989",
+        "title": "Convergence and error estimation in free energy calculations using the weighted histogram analysis method",
+        "year": 2011
+      },
+      {
+        "doi": "10.1103/physrevlett.100.020603",
+        "title": "Well-Tempered Metadynamics: A Smoothly Converging and Tunable Free-Energy Method",
+        "year": 2008
+      },
+      {
+        "doi": "10.1103/physrevlett.102.238102",
+        "title": "How Adequate are One- and Two-Dimensional Free Energy Landscapes for Protein Folding Dynamics?",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.str.2010.04.016",
+        "title": "Using NMR Chemical Shifts as Structural Restraints in Molecular Dynamics Simulations of Proteins",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/0022-2836(91)90024-z",
+        "title": "Are time-averaged restraints necessary for nuclear magnetic resonance refinement?",
+        "year": 1991
+      },
+      {
+        "doi": "10.1021/ja026939x",
+        "title": "HADDOCK:  A Protein−Protein Docking Approach Based on Biochemical or Biophysical Information",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/j.jmb.2024.168540",
+        "title": "CAPRI-Q: The CAPRI resource evaluating the quality of predicted structures of protein complexes",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41589-024-01638-w",
+        "title": "The power and pitfalls of AlphaFold2 for structure prediction beyond rigid globular proteins",
+        "year": 2024
+      },
+      {
+        "doi": "10.1101/2021.10.04.463034",
+        "title": "Protein complex prediction with AlphaFold-Multimer",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41586-024-07487-w",
+        "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+        "year": 2024
+      },
+      {
+        "doi": "10.1021/acs.jctc.9b00591",
+        "title": "ff19SB: Amino-Acid-Specific Protein Backbone Parameters Trained against Quantum Mechanics Energy Surfaces in Solution",
+        "year": 2019
+      },
+      {
+        "doi": "10.1021/acs.jctc.6b00801",
+        "title": "Training and Validation of a Liquid-Crystalline Phospholipid Bilayer Force Field",
+        "year": 2016
+      },
+      {
+        "doi": "10.1002/prot.25039",
+        "title": "Molprobity's ultimate rotamer-library distributions for model validation",
+        "year": 2016
+      },
+      {
+        "doi": "10.1021/jp3106666",
+        "title": "Assessment of the Use of NMR Chemical Shifts as Replica-Averaged Structural Restraints in Molecular Dynamics Simulations to Characterize the Dynamics of Proteins",
+        "year": 2013
+      },
+      {
+        "doi": "10.1063/1.4793625",
+        "title": "Molecular dynamics simulations with replica-averaged structural restraints generate structural ensembles according to the maximum entropy principle",
+        "year": 2013
+      },
+      {
+        "doi": "10.1021/acs.jpcb.4c04777",
+        "title": "Likely Overstabilization of Charge–Charge Interactions in CHARMM36m(w): A Case for a99SB-disp Water",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "CHARMM36m force field improves disordered protein compaction and balances secondary structure biases",
+      "Optimized water models TIP4P-D and OPC improve disordered protein and folded protein simulations",
+      "Statistical uncertainty and effective sample size estimation for correlated molecular dynamics trajectories",
+      "WHAM and MBAR histogram overlap requirement hysteresis in free energy estimates from umbrella sampling",
+      "Well-tempered metadynamics bias factor controls the deposition rate and convergence of free energy",
+      "Projection of high-dimensional free energy landscapes onto two principal components or tICA coordinates creates artifacts and barriers",
+      "How many principal components are needed to describe protein dynamics and hidden slow modes affecting projected free energy surfaces",
+      "Maximum entropy ensemble refinement with replica-averaged NMR restraints chemical shifts and residual dipolar couplings",
+      "HADDOCK ambiguous interaction restraints data-driven protein-protein docking scoring and performance",
+      "DockQ continuous quality score for protein-protein docking models and CAPRI assessment",
+      "AlphaFold highly accurate protein structure prediction pLDDT and PAE confidence metrics interpretation",
+      "AlphaFold-Multimer interface predicted TM-score ipTM threshold for confident protein complex prediction",
+      "Accurate structure prediction of biomolecular interactions with AlphaFold 3 confidence measures pTM and ipTM",
+      "ff19SB amino-acid-specific protein backbone parameters trained against quantum mechanics energy surfaces in solution",
+      "Lipid force field validation area per lipid and deuterium order parameter SCD of phospholipid bilayers compared with experiment",
+      "MolProbity all-atom structure validation clashscore Ramachandran outliers rotamer outliers reference data",
+      "Bayesian inference with maximum entropy priors for constructing conformational ensembles from experimental data",
+      "Bayesian maximum entropy reweighting of molecular dynamics ensembles against experimental data improves agreement"
+    ],
+    "question": "Write a concise, quantitative technical reference report on experimental and computational pitfalls in biomolecular molecular dynamics (MD), enhanced sampling, NMR-restrained/HADDOCK docking, and AlphaFold validation, grounded in primary methodology papers (e.g., Best, MacKerell, Shaw, Grossfield, Zuckerman, Parrinello, Vendruscolo, Bonvin, Jumper, Richardson).\n\nFor each of the 6 topics below, give exact equations, quantitative validity bounds or failure thresholds, concrete red flags in published tables/figures/SI, and exact citations (author, year, journal, DOI):\n\n1. Force fields & water models: IDP compaction and helix/sheet biases (CHARMM36 vs. CHARMM36m, AMBER ff99SB/ff14SB/ff19SB, TIP3P vs. TIP4P-D/OPC), lipid bilayer area-per-lipid/SCD drift, and protonation/salt artifacts.\n2. MD convergence & error bars: autocorrelation time vs. trajectory length, effective sample size (Neff), why RMSD plateaus do not prove convergence, and correlated-frame pseudoreplication vs. independent replicas.\n3. Enhanced sampling & free-energy surfaces: WHAM/MBAR overlap and hysteresis bounds, metadynamics bias-factor/deposition pitfalls, and projection artifacts in 2D PCA/tICA free-energy landscapes (F = -RT ln P).\n4. NMR-restrained MD & replica averaging: MaxEnt/replica-averaged restraint equations (chemical shifts, RDCs, NOEs, PREs), force-constant over-restraining bounds, r^-6 averaging bias, and cross-validation Q-factors.\n5. Protein-protein docking & HADDOCK: AIR restraint weighting, HADDOCK score vs. desolvation/electrostatic artifacts, why top cluster scores miss native interfaces, and CAPRI DockQ/i-RMSD accuracy benchmarks.\n6. AlphaFold & structure validation: quantitative thresholds for pLDDT, PAE, and ipTM/pTM, point-mutation/IDP/multi-state blind spots, and MolProbity clashscore/Ramachandran/rotamer bounds.\n\nGuardrail: cite only verified primary sources; flag any unreadable equations, tables, or figures rather than reconstructing them.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/write-a-concise-quantitative-technical-9746c9c8"
+  },
   "/write-a-concise-quantitative-technical-abfca6fc": {
     "answered_at_utc": "2026-12-03T08:16:35.458Z",
     "first_seen_utc": "2026-12-03T08:18:30Z",
