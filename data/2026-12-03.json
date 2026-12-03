@@ -3677,6 +3677,64 @@
     ],
     "url": "https://sci-bot.ru/i-am-researching-organizational-socialization-4e672056"
   },
+  "/i-need-to-retrieve-these-8028101c": {
+    "answered_at_utc": "2026-12-03T22:58:35.829Z",
+    "first_seen_utc": "2026-12-03T23:06:22Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/ecog.03049",
+        "title": "Opening the black box: an open‐source release of Maxent",
+        "year": 2017
+      },
+      {
+        "doi": "10.1111/ecog.02881",
+        "title": "Cross‐validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure",
+        "year": 2017
+      },
+      {
+        "doi": "10.1002/ecm.1486",
+        "title": "Predictive performance of presence‐only species distribution models: a benchmark study with reproducible code",
+        "year": 2022
+      },
+      {
+        "doi": "10.1111/ddi.12609",
+        "title": "Temporal resolutions in species distribution models of highly mobile marine animals: Recommendations for ecologists and managers",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s10980-024-01813-3",
+        "title": "Assessing the applicability of binary land-cover variables to species distribution models across multiple grains",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/geb.12233",
+        "title": "Are ecologists conducting research at the optimal scale?",
+        "year": 2015
+      },
+      {
+        "doi": "10.1111/j.1600-0587.2013.07872.x",
+        "title": "A practical guide to MaxEnt for modeling species' distributions: what it does, and why inputs and settings matter",
+        "year": 2013
+      },
+      {
+        "doi": "10.1111/j.1751-5823.2009.00088.x",
+        "title": "Penalized Regression with Ordinal Predictors",
+        "year": 2009
+      },
+      {
+        "doi": "10.1111/j.2517-6161.1982.tb01195.x",
+        "title": "The Statistical Analysis of Compositional Data",
+        "year": 1982
+      }
+    ],
+    "queries": [],
+    "question": "I need to retrieve these papers: \"#\tReferencia\tDOI\n1\tPhillips, S. J., Anderson, R. P., Dudík, M., Schapire, R. E. y Blair, M. E. (2017). Opening the black box: an open-source release of Maxent. Ecography, 40.\t10.1111/ecog.03049\n2\tRoberts, D. R., Bahn, V., Ciuti, S., Boyce, M. S., Elith, J., Guillera-Arroita, G. et al. (2017). Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure. Ecography, 40.\t10.1111/ecog.02881\n3\tValavi, R., Guillera-Arroita, G., Lahoz-Monfort, J. J. y Elith, J. (2022). Predictive performance of presence-only species distribution models: a benchmark study with reproducible code. Ecological Monographs, 92.\t10.1002/ecm.1486\n4\tMannocci, L., Boustany, A. M., Roberts, J. J., Palacios, D. M., Dunn, D. C. y Halpin, P. (2017). Temporal resolutions in species distribution models of highly mobile marine animals: Recommendations for ecologists and managers. Diversity and Distributions, 23.\t10.1111/ddi.12609\n5\tGábor, L., Cohen, J., Moudrý, V. y Jetz, W. (2024). Assessing the applicability of binary land-cover variables to species distribution models across multiple grains. Landscape Ecology, 39.\t10.1007/s10980-024-01813-3\n6\tJackson, H. B. y Fahrig, L. (2015). Are ecologists conducting research at the optimal scale? Global Ecology and Biogeography, 24.\t10.1111/geb.12233\n7\tMerow, C., Smith, M. J. y Silander, J. A. (2013). A practical guide to MaxEnt for modeling species' distributions: what it does, and why inputs and settings matter. Ecography, 36.\t10.1111/j.1600-0587.2013.07872.x\n8\tGertheiss, J. y Tutz, G. (2009). Penalized regression with ordinal predictors. International Statistical Review, 77.\t10.1111/j.1751-5823.2009.00088.x\n9\tAitchison, J. (1982). The statistical analysis of compositional data. Journal of the Royal Statistical Society, Series B, 44.\t10.1111/j.2517-6161.1982.tb01195.x\"",
+    "topics": [
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/i-need-to-retrieve-these-8028101c"
+  },
   "/i-want-to-access-articles-4d6def9c": {
     "answered_at_utc": "2026-12-03T09:51:31.593Z",
     "first_seen_utc": "2026-12-03T09:59:10Z",
