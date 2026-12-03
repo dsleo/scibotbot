@@ -1,4 +1,153 @@
 {
+  "/act-as-a-researcher-specializing-a872b586": {
+    "answered_at_utc": "2026-12-03T21:00:15.570Z",
+    "first_seen_utc": "2026-12-03T21:02:36Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1109/esmarta66764.2025.11132186",
+        "title": "Pushing the Limits of Real-Time Face Detection: A Comparative Analysis of YOLOv11 Models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/iceei68459.2025.11330266",
+        "title": "Enhancing Real-Time Facial Emotion Detection with YOLOv12 Architecture",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/isaeece66033.2025.11159641",
+        "title": "Emotion Recognition on FER-2013: A Deep Learning-Based Comparative Analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11042-023-16174-3",
+        "title": "Identifying emotions from facial expressions using a deep convolutional neural network-based approach",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/iccubea61740.2024.10775188",
+        "title": "A Comprehensive Survey and Evaluation of MediaPipe Face Mesh for Human Emotion Recognition",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.imavis.2023.104677",
+        "title": "A novel facial expression recognition algorithm using geometry β –skeleton in fusion based on deep CNN",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11042-023-16433-3",
+        "title": "CC-CNN: A cross connected convolutional neural network using feature level fusion for facial expression recognition",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00500-023-09199-1",
+        "title": "Facial expression recognition based on multi-channel fusion and lightweight neural network",
+        "year": 2023
+      },
+      {
+        "doi": "10.3390/foods9060774",
+        "title": "A Multisensor Data Fusion Approach for Predicting Consumer Acceptance of Food Products",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.meatsci.2023.109124",
+        "title": "Understanding consumer liking of beef patties with different firmness among younger and older adults using FaceReader™ and biometrics",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10489-023-05052-y",
+        "title": "From methods to datasets: a detailed study on facial emotion recognition",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s42979-023-02423-7",
+        "title": "Facial Emotion Recognition in-the-Wild Using Deep Neural Networks: A Comprehensive Review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11540-026-10116-w",
+        "title": "NanoTeacher-YOLO26: Foundation-to-Edge Self-Supervised Distillation for Lightweight Potato Disease Detection",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s11760-023-02832-4",
+        "title": "EC-RFERNet: an edge computing-oriented real-time facial expression recognition network",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11760-024-03020-8",
+        "title": "A lightweight facial expression recognition model for automated engagement detection",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s42979-025-03688-w",
+        "title": "Machine Learning-Driven Emotion Recognition Through Facial Landmark Analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s42979-023-01727-y",
+        "title": "Facial Landmark-Based Human Emotion Recognition Technique for Oriented Viewpoints in the Presence of Facial Attributes",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.foodqual.2022.104580",
+        "title": "Can facial expressions predict beer choices after tasting? A proof of concept study on implicit measurements for a better understanding of choice behavior among beer consumers",
+        "year": 2022
+      },
+      {
+        "doi": "10.3390/foods9060821",
+        "title": "Beer and Consumer Response Using Biometrics: Associations Assessment of Beer Compounds and Elicited Emotions",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/iscon65210.2025.11340981",
+        "title": "Multi-Version Analysis of YOLO: A Deep Dive into YOLOv5, YOLOv7, and YOLOv9 for Face & Person Detection",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00500-023-08531-z",
+        "title": "Facial expression recognition through multi-level features extraction and fusion",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.patcog.2023.109368",
+        "title": "Expression snippet transformer for robust video-based facial expression recognition",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/kst57286.2023.10086796",
+        "title": "Real-time Evaluation of Food Acceptance From Facial Expressions Based on Exponential Decay",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.foodres.2020.109411",
+        "title": "Development of a direct mapping model between hedonic rating and facial responses by dynamic facial expression representation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s11760-025-04676-6",
+        "title": "Enhancing DeepFace algorithm performance for emotion detection: an adaptive vision preprocessing approach using FER-2013 dataset",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Comparison of YOLOv8, YOLO11 and YOLOv12 for real-time face detection accuracy and inference speed",
+      "Comparison of deep CNN architectures for facial expression recognition on FER2013 and RAF-DB benchmarks",
+      "MediaPipe Face Mesh facial landmarks for geometric feature based facial expression recognition",
+      "hybrid CNN and MLP fusion of appearance and landmark geometric features for facial emotion classification",
+      "Automatic facial expression analysis of consumers tasting food to measure liking and acceptability",
+      "Survey and comparison of facial expression recognition datasets AffectNet RAF-DB FER2013 CK+ characteristics and limitations",
+      "YOLO26 end-to-end NMS-free detector architecture performance benchmark",
+      "real-time video facial expression recognition system with face detection and lightweight network deployment",
+      "facial landmark distances geometric features classified by multilayer perceptron for emotion recognition",
+      "facial expressions predict food choice and hedonic liking implicit measurement beer tasting consumers"
+    ],
+    "question": "Act as a researcher specializing in computer vision, image processing, and deep learning. Search for 25–30 scientific articles, preferably published between 2020 and 2026, prioritizing journals indexed in Scopus and Web of Science, particularly Q1 and Q2 journals.\nProject:Development of a facial detection and automatic facial expression recognition system using static images and real-time video.\nInvestigate the following components:\n1.Facial Detection Using YOLO:Compare YOLOv8, YOLO11, YOLO12, and YOLO26.Determine which version and model variant is most suitable considering accuracy, inference speed, computational resources, and custom training.\n2.Classification Using CNN:Identify convolutional neural network architectures used for facial expression recognition and compare their performance.\n3.Geometric Feature Extraction Using MediaPipe Face Mesh:Investigate the use of facial landmarks, coordinates, and movements of the eyes, eyebrows, nose, and mouth for facial expression recognition.\n4.Classification Using MLP and Hybrid CNN + MLP Architectures:Analyze studies combining visual and geometric features through neural network fusion techniques.\n5.Applications in Product Testing:Find articles analyzing people's facial gestures and reactions when tasting food, testing products, or evaluating consumer experiences, identifying expressions associated with acceptance, enjoyment, rejection, and surprise.\n6.Datasets:Investigate FER2013, FER+, RAF-DB, AffectNet, and CK+, considering their characteristics and suitability for the seven target classes:happiness, anger, sadness, fear, surprise, disgust, and neutral.\nPresent a bibliographic matrix including authors, publication year, title, journal, quartile, research objective, methodology, models, datasets, results, limitations, and DOI.\nFinally, compare the technologies, recommend an integrated architecture for the project, and identify potential research and innovation opportunities. Use verifiable references, functional links.Do not fabricate publications or results.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/act-as-a-researcher-specializing-a872b586"
+  },
   "/act-as-an-expert-clinical-1c17ac7c": {
     "answered_at_utc": "2026-12-03T02:12:16.556Z",
     "first_seen_utc": "2026-12-03T02:16:02Z",
