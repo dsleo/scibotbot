@@ -2667,5 +2667,125 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/write-a-concise-quantitative-technical-8e59c5aa"
+  },
+  "/write-a-concise-quantitative-technical-9650bcbf": {
+    "answered_at_utc": "2026-12-04T07:49:19.813Z",
+    "first_seen_utc": "2026-12-04T07:49:30Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.pnmrs.2013.02.001",
+        "title": "Using chemical shift perturbation to characterise ligand binding",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/s10858-007-9215-1",
+        "title": "A unifying probabilistic framework for analyzing residual dipolar couplings",
+        "year": 2007
+      },
+      {
+        "doi": "10.1007/s10858-007-9182-6",
+        "title": "Evidence of molecular alignment fluctuations in aqueous dilute liquid crystalline media",
+        "year": 2007
+      },
+      {
+        "doi": "10.1073/pnas.0506412103",
+        "title": "Weighting of experimental evidence in macromolecular structure determination",
+        "year": 2006
+      },
+      {
+        "doi": "10.1007/s12551-021-00916-4",
+        "title": "Characterizing conformational ensembles of multi-domain proteins using anisotropic paramagnetic NMR restraints",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.pnmrs.2013.03.001",
+        "title": "Conformational dynamics and distribution of nitroxide spin labels",
+        "year": 2013
+      },
+      {
+        "doi": "10.1006/jmre.1998.1602",
+        "title": "Measurement of Cross Correlation between Dipolar Coupling and Chemical Shift Anisotropy in the Spin Relaxation of13C,15N-Labeled Proteins",
+        "year": 1998
+      },
+      {
+        "doi": "10.1007/s10858-007-9213-3",
+        "title": "Optimisation of NMR dynamic models II. A new methodology for the dual optimisation of the model-free parameters and the Brownian rotational diffusion tensor",
+        "year": 2007
+      },
+      {
+        "doi": "10.1021/ja047109h",
+        "title": "Protein NMR Recall, Precision, and\n                    F\n                    -measure Scores (RPF Scores):  Structure Quality Assessment Measures Based on Information Retrieval Statistics",
+        "year": 2005
+      },
+      {
+        "doi": "10.1039/b810232e",
+        "title": "Visualizing lowly-populated regions of the free energy landscape of macromolecular complexes by paramagnetic relaxation enhancement",
+        "year": 2008
+      },
+      {
+        "doi": "10.1073/pnas.1017311108",
+        "title": "Mapping allostery through the covariance analysis of NMR chemical shifts",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.ymeth.2022.12.002",
+        "title": "Analysis of coordinated NMR chemical shifts to map allosteric regulatory networks in proteins",
+        "year": 2023
+      },
+      {
+        "doi": "10.1021/ja9812610",
+        "title": "Validation of Protein Structure from Anisotropic Carbonyl Chemical Shifts in a Dilute Liquid Crystalline Phase",
+        "year": 1998
+      },
+      {
+        "doi": "10.1007/bf00227471",
+        "title": "1H, 13C and 15N random coil NMR chemical shifts of the common amino acids. I. Investigations of nearest-neighbor effects",
+        "year": 1995
+      },
+      {
+        "doi": "10.1021/ja029480f",
+        "title": "Beyond the Decoupling Approximation in the Model Free Approach for the Interpretation of NMR Relaxation of Macromolecules in Solution",
+        "year": 2003
+      },
+      {
+        "doi": "10.1002/pro.576",
+        "title": "Exploring sparsely populated states of macromolecules by diamagnetic and paramagnetic NMR relaxation",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.str.2024.02.011",
+        "title": "Restraint validation of biomolecular structures determined by NMR in the Protein Data Bank",
+        "year": 2024
+      },
+      {
+        "doi": "10.1063/1.4795006",
+        "title": "1H relaxation dispersion in solutions of nitroxide radicals: Influence of electron spin relaxation",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "How should amide 1H and 15N chemical shifts be combined into a single weighted chemical shift perturbation for mapping binding sites?",
+      "How is the quality of backbone residual dipolar coupling fits assessed using the Q factor and singular value decomposition of the alignment tensor?",
+      "Comparison of alignment tensor parameters and Q factor for protein structures refined against residual dipolar couplings in liquid crystalline media",
+      "Cross-validation of NMR structures against residual dipolar couplings using a free alignment tensor to detect overfitting",
+      "Paramagnetic relaxation enhancement reveals lowly populated protein conformations because the measured relaxation rate depends on the inverse sixth power of the distance",
+      "How flexible is the MTSL nitroxide spin label and how should its rotamer ensemble be modeled when using paramagnetic relaxation enhancements as distance restraints?",
+      "Lipari-Szabo model-free analysis of 15N spin relaxation data with axially symmetric rotational diffusion and exchange contributions to transverse relaxation",
+      "Optimisation of NMR dynamic models and model selection criteria for model-free analysis of protein relaxation data",
+      "Evaluating protein NMR structures with the RPF recall precision score and discriminative power score using the Protein Structure Validation Software suite",
+      "Theory and applications of paramagnetic relaxation enhancement for characterizing transient low-population states of biological macromolecules and their complexes",
+      "CHESCA chemical shift covariance analysis of NMR spectra to identify allosteric networks and cluster ligand-bound states",
+      "Referencing of 1H and 15N chemical shifts in biomolecular NMR data deposition using DSS versus TSP internal standards",
+      "A model-free approach to the interpretation of nuclear magnetic resonance relaxation in macromolecules definition of order parameters and effective correlation times",
+      "Recommendations of the wwPDB NMR Validation Task Force for reporting restraint violations and structure quality metrics",
+      "Solomon-Bloembergen equations for dipolar relaxation enhancement by a nitroxide spin label with electron spin relaxation and the spectral density at zero frequency"
+    ],
+    "question": "Write a concise, quantitative technical reference report on experimental and data-fitting pitfalls in solution NMR structure determination, chemical shift perturbation (CSP), RDCs, PREs, Lipari-Szabo Model-Free relaxation, and CHESCA/PCA, grounded in primary methodology papers (e.g., Williamson, Bax, Cornilescu, Clore, Iwahara, Lipari, Szabo, Mandel, Palmer, Tjandra, Melacini, Montelione).\n\nFor each of the 6 topics below, give exact equations, quantitative validity bounds or failure thresholds, concrete red flags in published tables/figures/SI, and exact citations (author, year, journal, DOI):\n\n1. CSP titrations & weighting: 1H/15N combined shift scaling (alpha = 0.14-0.20) and unsquared-alpha distortion, slow/intermediate/fast exchange bias in fitted Kd, ligand depletion, and significance cutoffs (mean + 1-2 SD).\n2. RDC alignment & Q-factors: Saupe tensor SVD, Cornilescu Q-factor equations and bounds (free vs. working Q), steric vs. electrostatic alignment media, and structural noise/overfitting.\n3. Paramagnetic relaxation enhancement (PRE): Solomon-Bloembergen r^-6 averaging, how 1-5% minor states dominate Gamma2, MTSL spin-label flexibility/ensemble modeling, and diamagnetic control/Q-factor bounds.\n4. Lipari-Szabo Model-Free (R1, R2, NOE): diffusion anisotropy (Dpar/Dperp) creating spurious Rex in isotropic fits, multi-field J(0) consistency, and AIC/F-test model-selection overfitting.\n5. Solution NMR structure validation: NOE/dihedral violation bounds, PSVS/RPF/DP-score accuracy metrics, why low ensemble RMSD does not prove accuracy, and BMRB shift referencing (DSS vs. TSP).\n6. CHESCA & shift covariance/PCA: degrees-of-freedom limits (df = N - 2) for small state sets (N <= 4), linear pre-filtering inflation of correlations, and PCA projection vs. thermodynamic free energy.\n\nGuardrail: cite only verified primary sources; flag any unreadable equations, tables, or figures rather than reconstructing them.",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/write-a-concise-quantitative-technical-9650bcbf"
   }
 }
