@@ -1,4 +1,86 @@
 {
+  "/find-the-paper-about-dna-97f99b9c": {
+    "answered_at_utc": "2026-12-04T03:16:18.723Z",
+    "first_seen_utc": "2026-12-04T03:17:58Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/15459624.2025.2555303",
+        "title": "Evidence for the lack of an increase in DNA damage in occupational healthcare workers exposed to ionizing radiation: An indication of radiation safety",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.etap.2005.01.005",
+        "title": "Oxidative stress in radiology staff",
+        "year": 2005
+      },
+      {
+        "doi": "10.1080/13510002.2015.1101891",
+        "title": "Redox status in workers occupationally exposed to long-term low levels of ionizing radiation: A pilot study",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/09553002.2025.2470225",
+        "title": "Potential biomarkers of chronic low-dose radiation exposure for nuclear medicine technologists",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jrras.2015.12.004",
+        "title": "Chromosomal aberrations and oxidative DNA adduct 8-hydroxy-2-deoxyguanosine as biomarkers of radiotoxicity in radiation workers",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/09553002.2019.1571255",
+        "title": "Chronic low dose exposure of hospital workers to ionizing radiation leads to increased micronuclei frequency and reduced antioxidants in their peripheral blood lymphocytes",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s12668-025-02111-1",
+        "title": "The Assessment of Biological and Physical Dosimetry for Monitoring Radiography Staff Exposed to Low Doses of Ionizing Radiation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1504/ijlr.2016.081452",
+        "title": "Assessment of early and late DNA damages in interventional radiologists exposed to protracted low dose and dose rate of X-radiation",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/09553002.2023.2258194",
+        "title": "Redox dysregulation in imaging professionals occupationally exposed to ionizing and non-ionizing radiation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1093/eurheartj/ehr263",
+        "title": "Cellular adaptive response to chronic radiation exposure in interventional cardiologists",
+        "year": 2011
+      },
+      {
+        "doi": "10.1136/oemed-2018-105094",
+        "title": "DNA damage response in workers exposed to low-dose ionising radiation",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.mrgentox.2020.503152",
+        "title": "Antioxidant status and cytogenetic damage in hospital workers occupationally exposed to low dose ionizing radiation",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "DNA damage assessed by gamma-H2AX, oxidative stress and free radicals in radiation workers occupationally exposed to ionizing radiation",
+      "oxidative stress, lipid peroxidation and antioxidant status in hospital radiation workers occupationally exposed to low-dose ionizing radiation",
+      "gamma-H2AX foci and oxidative stress biomarkers measured together in peripheral blood of nuclear medicine technologists and radiotherapy workers",
+      "increased DNA double-strand breaks measured by gamma-H2AX and oxidative stress in interventional cardiologists occupationally exposed to low dose radiation",
+      "assessment of DNA double strand breaks with gamma-H2AX assay and oxidative stress markers such as malondialdehyde and superoxide dismutase in radiation workers exposed to X-rays",
+      "study measuring phosphorylated H2AX foci together with total antioxidant capacity and malondialdehyde in occupationally radiation exposed hospital staff",
+      "occupational low-dose radiation exposure induces DNA double-strand breaks and oxidative stress with depleted enzymatic antioxidants among medical radiation workers",
+      "reactive oxygen species and free radicals measured by electron paramagnetic resonance together with DNA damage biomarkers in radiation-exposed medical workers"
+    ],
+    "question": "Find the paper about “DNA damage (assessed via gamma-H2AX), oxidative stress and free radicals for radiation workers",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/find-the-paper-about-dna-97f99b9c"
+  },
   "/je-suis-un-enseignant-chercheur-3528f833": {
     "answered_at_utc": "2026-12-04T01:21:21.609Z",
     "first_seen_utc": "2026-12-04T01:27:43Z",
@@ -548,6 +630,124 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/rosuvastatin-ce8ab28e"
+  },
+  "/score-dallocation-du-rein-en-7bd80507": {
+    "answered_at_utc": "2026-12-04T03:13:55.145Z",
+    "first_seen_utc": "2026-12-04T03:17:58Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1016/j.nephro.2017.08.087",
+        "title": "Le nouveau système d’attribution en greffe rénale améliore significativement l’accès à la greffe et l’appariement donneur-receveur en âge et en HLA pour les adultes jeunes",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.nephro.2005.01.002",
+        "title": "Les nouvelles règles de répartition des greffons rénaux en France",
+        "year": 2005
+      },
+      {
+        "doi": "10.1111/ajt.15816",
+        "title": "New French heart allocation system: Comparison with Eurotransplant and US allocation systems",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/00330124.2011.583586",
+        "title": "A Nationwide Comparison of Driving Distance Versus Straight-Line Distance to Hospitals",
+        "year": 2012
+      },
+      {
+        "doi": "10.1111/tri.13376",
+        "title": "Outcome‐dependent geographic and individual variations in the access to renal transplantation in incident dialysed patients: a French nationwide cohort study",
+        "year": 2018
+      },
+      {
+        "doi": "10.1371/journal.pone.0236698",
+        "title": "Fine-scale geographic variations of rates of renal replacement therapy in northeastern France: Association with the socioeconomic context and accessibility to care",
+        "year": 2020
+      },
+      {
+        "doi": "10.1097/txd.0000000000001048",
+        "title": "Longer Distance From Dialysis Facility to Transplant Center Is Associated With Lower Access to Kidney Transplantation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1111/ajt.16441",
+        "title": "Greater complexity and monitoring of the new Kidney Allocation System: Implications and unintended consequences of concentric circle kidney allocation on network complexity",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.kint.2016.09.054",
+        "title": "Global trends and challenges in deceased donor kidney allocation",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/s0041-1345(98)01660-1",
+        "title": "A new allocation plan for renal transplantation",
+        "year": 1999
+      },
+      {
+        "doi": "10.1016/j.transproceed.2017.02.033",
+        "title": "Transport of Human Organs in Italy: Location, Time, and Performances",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/s41598-023-41162-w",
+        "title": "simKAP: simulation framework for the kidney allocation process with decision making model",
+        "year": 2023
+      },
+      {
+        "doi": "10.1371/journal.pone.0089287",
+        "title": "Method Paper – Distance and Travel Time to Casualty Clinics in Norway Based on Crowdsourced Postcode Coordinates: A Comparison with Other Methods",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.lpm.2008.01.023",
+        "title": "Règles d’attribution des greffons hépatiques",
+        "year": 2008
+      },
+      {
+        "doi": "10.1097/mot.0000000000000733",
+        "title": "Continuous distribution as an organ allocation framework",
+        "year": 2020
+      },
+      {
+        "doi": "10.1002/lt.25425",
+        "title": "State‐Based Liver Distribution: Broad Sharing With Less Harm to Vulnerable and Underserved Communities Compared With Concentric Circles",
+        "year": 2019
+      },
+      {
+        "doi": "10.1111/petr.13120",
+        "title": "Pediatric kidney transplantation and mortality: Distance to transplant center matters",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/s1769-7255(13)70043-9",
+        "title": "Accès à la liste d’attente et à la greffe rénale",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "Comment est construit le score d'allocation du rein en France par l'Agence de la biomédecine et quelle est la place des critères géographiques ?",
+      "Réforme 2015-2016 du score d'attribution du rein en France : prise en compte de la distance entre le centre de prélèvement et le centre de transplantation",
+      "Comment le temps de transport entre centres de prélèvement et de greffe est-il calculé pour l'attribution des greffons en France, avec un système d'information géographique ?",
+      "Quel est l'impact du temps de transport et de la durée d'ischémie froide sur les résultats de la greffe rénale en France ?",
+      "Effet de la réforme du score d'attribution sur les inégalités géographiques d'accès à la greffe rénale en France",
+      "Description détaillée du nouveau système national d'attribution des greffons rénaux en France et de son score unifié depuis 2015",
+      "Modélisation et simulation informatique de l'attribution des greffons rénaux en France pour évaluer un nouveau score national",
+      "Impact du temps de transport sur l'attribution des greffons rénaux et la durée d'ischémie froide : simulations de scénarios d'allocation",
+      "Estimation du temps de trajet routier à partir de la distance à vol d'oiseau et du facteur de détour pour l'accès géographique aux soins",
+      "Règles de répartition des greffons rénaux en France : zones de proximité et temps de transport entre site préleveur et site greffeur dans le logiciel Cristal",
+      "Le score d'attribution du rein utilise le temps de transport entre le site du donneur et le site du receveur comme critère de proximité pour équilibrer équité et ischémie froide",
+      "Transport aérien des greffons et logistique de l'acheminement des organes en France : impact sur l'ischémie froide",
+      "Proposition d'une distribution des organes sans frontières géographiques avec une fonction continue de décroissance selon la distance entre donneur et receveur",
+      "Distance entre le domicile du patient et le centre de transplantation rénale en France : impact sur l'accès à la liste d'attente et à la greffe"
+    ],
+    "question": "Score d'allocation du rein en France (Agence de la biomédecine), spécifiquement pour savoir répliquer le modèle géographique, les trajets, les transports, pour l'étude du score du rein. Explique tout ça pour un débutant (vraiment dummy) sur ce sujet de la partie géographique (utilise la question géométrique ou trigonométrique pour expliquer plus clairement si besoin). Rends un script en sachant qu'il y aurait une matrice de distances déjà réalisée.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/score-dallocation-du-rein-en-7bd80507"
   },
   "/to-what-extent-can-a-0efa9480": {
     "answered_at_utc": "2026-12-04T01:45:18.182Z",
