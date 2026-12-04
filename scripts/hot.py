@@ -214,8 +214,9 @@ def support(c, members):
     return hit / len(members) if members else 0.0
 
 
-def score(units, now, recent, baseline):
-    """Rows for every concept with >= MIN_ASKERS recent askers or >= MIN_ASKS recent asks, plus run metadata."""
+def score(units, now, recent, baseline, alpha=None):
+    """Rows for every concept with >= MIN_ASKERS recent askers or >= MIN_ASKS recent asks, plus run metadata.
+    alpha: overdispersion per (level, test) to use as is (replay); by default fitted on earlier windows."""
     who = askers(units)
     # each concept's place in the tree: the ancestor chain most units give it
     homes = collections.defaultdict(collections.Counter)
@@ -228,7 +229,7 @@ def score(units, now, recent, baseline):
     # empirical null: earlier windows whose recent part does not overlap the one being tested
     pairs = collections.defaultdict(list)
     k, n_null = recent, 0
-    while now - dt.timedelta(days=k + recent + baseline) >= start:
+    while alpha is None and now - dt.timedelta(days=k + recent + baseline) >= start:
         e = expected(*window(units, who, now - dt.timedelta(days=k), recent, baseline)[:8], parent_of)
         for c, (x, _, lam_s, lam_w, a, _, lam_a) in e.items():
             pairs[(c[0], "surge")].append((x, lam_s))
@@ -236,7 +237,9 @@ def score(units, now, recent, baseline):
             if lam_w is not None:
                 pairs[(c[0], "within")].append((x, lam_w))
         k, n_null = k + 1, n_null + 1
-    alpha = {key: dispersion(v) for key, v in pairs.items()}
+    fitted = alpha is not None or n_null >= MIN_NULL
+    if alpha is None:
+        alpha = {key: dispersion(v) for key, v in pairs.items()}
     R, B, nR, nB, RA, BA, aR, aB, members = window(units, who, now, recent, baseline)
     rows = []
     for c, (x, xb, lam_s, lam_w, a, ab, lam_a) in expected(R, B, nR, nB, RA, BA, aR, aB, parent_of).items():
@@ -246,7 +249,7 @@ def score(units, now, recent, baseline):
                    recent=x, baseline=xb, expected=round(lam_s, 2), lift=round(x / lam_s, 2), new=xb == 0,
                    asks=a, asks_before=ab, asks_expected=round(lam_a, 2),
                    days=len({u["t"].date() for u in members[c]}), support=round(support(c, members[c]), 2))
-        if n_null >= MIN_NULL:  # repeats are far clumpier than askers: no Poisson fallback, skip until fitted
+        if fitted:  # repeats are far clumpier than askers: no Poisson fallback, skip until fitted
             row["p_asks"] = nb_sf(a, lam_a, alpha.get((c[0], "asks"), 0.0))
         if x >= MIN_ASKERS:
             row["p_surge"] = nb_sf(x, lam_s, alpha.get((c[0], "surge"), 0.0))
@@ -283,7 +286,7 @@ def score(units, now, recent, baseline):
                 x = len(R[c] - set().union(*(R[d] for d in kids)))
                 xb = len(B[c] - set().union(*(B[d] for d in kids)))
                 r["own"] = nb_sf(x, nR * (xb + 0.5) / (nB + 1), alpha_s(level)) < FDR
-    meta = dict(askers_recent=nR, askers_baseline=nB, asks_recent=aR, asks_baseline=aB, null_windows=n_null,
+    meta = dict(askers_recent=nR, askers_baseline=nB, asks_recent=aR, asks_baseline=aB, null_windows=n_null, fitted=fitted,
                 dispersion={f"{a}/{b}": round(v, 3) for (a, b), v in sorted(alpha.items())})
     return rows, meta
 
@@ -339,25 +342,72 @@ def report(rows, meta, recent, baseline):
 
 
 def replay(units):
-    """reports/replay.md: what the report would have said at the end of each past day, using only
-    the data captured by then (same window rule as the daily run)."""
+    """reports/replay.md and reports/replay.json: what the report would have said at the end of each
+    past day, using only the questions captured by then (same window rule as the daily run). The noise
+    level (overdispersion) is the one fitted on the whole archive, so every day is judged by the same
+    standard: it describes how counts wobble, not what is hot, and early days have too little history
+    to fit it themselves. The JSON also holds daily askers/asks per concept ever flagged, for index.html."""
     start, last = min(u["t"] for u in units), max(u["t"] for u in units)
     day = start.replace(hour=23, minute=59, second=59) + dt.timedelta(days=WINDOWS[-1][0] + WINDOWS[-1][1])
-    out = ["# Hot topics replay\n", "Each day scored with only the data archived by its end. Days with fewer than "
-           f"{MIN_NULL} earlier windows have no fitted overdispersion and over-flag.\n"]
+    out = ["# Hot topics replay\n", "Each day scored with only the questions archived by its end, and the "
+           "noise level fitted on the whole archive.\n"]
+    noise = {}  # (recent, baseline) -> alpha fitted on the full archive
+
+    def alpha_for(recent, baseline):
+        if (recent, baseline) not in noise:
+            meta = score(units, last, recent, baseline)[1]
+            noise[(recent, baseline)] = {tuple(k.split("/")): v for k, v in meta["dispersion"].items()}
+        return noise[(recent, baseline)]
+
+    flags, runs = collections.defaultdict(list), []
     while day < last + dt.timedelta(days=1):
         now = min(day, last)
         seen = [u for u in units if u["t"] <= now]
         recent, baseline = pick_windows(seen, now)
-        rows, meta = score(seen, now, recent, baseline)
-        warn = " ⚠️ unfitted" if meta["null_windows"] < MIN_NULL else ""
-        out.append(f"## {now.date()} ({recent}d vs {baseline}d, {meta['askers_recent']} askers){warn}\n")
-        lines = [f"- **{r['path']}**: {r['baseline']} → {r['recent']} askers" for r in rows if r.get("own")]
-        lines += [f"- repeated: {r['path']}: {r['asks_before']} → {r['asks']} asks" for r in rows if r["repeated"]]
+        rows, meta = score(seen, now, recent, baseline, alpha_for(recent, baseline))
+        fitted = meta["fitted"]
+        runs.append(dict(day=str(now.date()), recent_days=recent, baseline_days=baseline, fitted=fitted,
+                         askers=meta["askers_recent"]))
+        out.append(f"## {now.date()} ({recent}d vs {baseline}d, {meta['askers_recent']} askers)"
+                   f"{'' if fitted else ' ⚠️ unfitted'}\n")
+        lines = [f"- **{r['path']}**: {r['baseline']} askers in {baseline}d → {r['recent']} in {recent}d"
+                 for r in rows if r.get("own")]
+        lines += [f"- repeated: {r['path']}: {r['asks_before']} asks in {baseline}d → {r['asks']} in {recent}d"
+                  for r in rows if r["repeated"]]
         out.append("\n".join(lines or ["_nothing_"]) + "\n")
+        for r in rows:
+            tiers = (["growing" if r["level"] in GROWING else "emerging"] if r.get("own") else []) \
+                + (["repeated"] if r["repeated"] else [])
+            for tier in tiers:
+                flags[(r["level"], r["name"])].append(dict(
+                    day=str(now.date()), tier=tier, fitted=fitted, recent=r["recent"], baseline=r["baseline"],
+                    expected=r["expected"], asks=r["asks"], asks_before=r["asks_before"],
+                    q=round(min(r.get("q_surge", 1), r.get("q_within", 1)) if tier != "repeated" else r["q_asks"], 4),
+                    path=r["path"]))
         day += dt.timedelta(days=1)
     with open("reports/replay.md", "w", encoding="utf-8") as f:
         f.write("\n".join(out))
+    # daily series: distinct askers and asks per calendar day, for every concept flagged at least once
+    who = askers(units)
+    days = [str(start.date() + dt.timedelta(days=i)) for i in range((last.date() - start.date()).days + 1)]
+    pos = {d: i for i, d in enumerate(days)}
+    total = [set() for _ in days]
+    ask_sets = {c: [set() for _ in days] for c in flags}
+    asks = {c: [0] * len(days) for c in flags}
+    for u, a in zip(units, who):
+        i = pos[str(u["t"].date())]
+        total[i].add(a)
+        for c in u["cs"]:
+            if c in flags:
+                ask_sets[c][i].add(a)
+                asks[c][i] += u.get("n", 1)
+    concepts = [dict(level=c[0], name=c[1], path=f[-1]["path"], kind=kind(c[1]) if c[0] == "keyword" else None,
+                     askers=[len(s) for s in ask_sets[c]], asks=asks[c],
+                     flags=[{k: v for k, v in x.items() if k != "path"} for x in f])
+                for c, f in flags.items()]
+    with open("reports/replay.json", "w", encoding="utf-8") as f:
+        json.dump(dict(generated_for=last.isoformat(), days=days, askers=[len(s) for s in total],
+                       runs=runs, concepts=concepts), f, ensure_ascii=False)
 
 
 def test():

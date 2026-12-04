@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sci-bot hot topics</title>
+<style>
+.viz-root {
+  color-scheme: light;
+  --surface-0: #f7f7f5; --surface-1: #ffffff; --border: #e6e6e3; --warmup: #f3f3f0;
+  --text-primary: #191919; --text-secondary: #6b6b6b; --grid: #efefec; --axis: #c2c2bf; --context: #cfcfcb; --track: #efefec;
+  --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600; --s5: #ee7fac; --s6: #008a17; --s7: #6a4ce2; --s8: #ec4647;
+}
+@media (prefers-color-scheme: dark) {
+  .viz-root {
+    color-scheme: dark;
+    --surface-0: #111111; --surface-1: #191919; --border: #2b2b2b; --warmup: #1d1d1d;
+    --text-primary: #efefef; --text-secondary: #9c9c9c; --grid: #242424; --axis: #474747; --context: #3c3c3c; --track: #262626;
+    --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05; --s5: #e24d8b; --s6: #0aac23; --s7: #9887ef; --s8: #eb6263;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--surface-0); color: var(--text-primary);
+  font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 1040px; margin: 0 auto; padding: 32px 20px 60px; }
+h1 { font-size: 22px; margin: 0; letter-spacing: -0.01em; }
+.sub { color: var(--text-secondary); margin: 4px 0 20px; }
+.toolbar { display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+.controls { display: flex; gap: 8px; align-items: center; }
+select, button { font: inherit; font-size: 13px; color: var(--text-primary); background: var(--surface-1);
+  border: 1px solid var(--border); border-radius: 8px; padding: 6px 10px; cursor: pointer; }
+.legend .add { position: relative; padding: 3px 12px; gap: 5px; color: var(--text-secondary); border-style: dashed; cursor: pointer; }
+.legend .add:hover { color: var(--text-primary); border-color: var(--axis); }
+.legend .add > span:first-child { font-size: 16px; line-height: 1; }
+.legend .add select { position: absolute; inset: 0; opacity: 0; cursor: pointer; width: 100%; }
+.legend .add.off { opacity: .45; pointer-events: none; }
+button.link { border: 0; background: none; color: var(--text-secondary); padding: 6px 4px; text-decoration: underline; text-underline-offset: 3px; }
+.key { display: flex; gap: 16px; font-size: 12px; color: var(--text-secondary); }
+.key span { display: inline-flex; gap: 6px; align-items: center; }
+.key svg { width: 26px; height: 12px; flex: none; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 8px; margin-bottom: 12px; }
+.legend .s { display: inline-flex; align-items: center; gap: 7px; font-size: 13px; padding: 3px 4px 3px 10px;
+  background: var(--surface-1); border: 1px solid var(--border); border-radius: 99px; }
+.legend .sw { width: 14px; height: 4px; border-radius: 2px; }
+.legend .s small { color: var(--text-secondary); font-size: 11px; }
+.legend button { border: 0; background: none; padding: 0 6px; font-size: 15px; line-height: 1; color: var(--text-secondary); }
+.legend button:hover { color: var(--text-primary); }
+.card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 12px; padding: 16px 16px 8px; }
+.label { font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-secondary); margin: 0 0 4px 0; }
+.label span { font-weight: 400; text-transform: none; letter-spacing: 0; }
+.block + .block { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border); }
+svg { display: block; width: 100%; height: auto; overflow: visible; }
+svg text { fill: var(--text-secondary); font-size: 11px; }
+.foot { color: var(--text-secondary); font-size: 12px; margin-top: 12px; }
+.tip { position: absolute; pointer-events: none; background: var(--surface-1); border: 1px solid var(--border);
+  border-radius: 8px; padding: 9px 11px; font-size: 12px; box-shadow: 0 6px 20px rgba(0,0,0,.18);
+  min-width: 230px; max-width: 360px; z-index: 5; display: none; }
+.tip .row { display: grid; grid-template-columns: 14px 1fr auto; gap: 7px; align-items: center; margin-top: 4px; }
+.tip .sw { width: 14px; height: 4px; border-radius: 2px; }
+.tip .flag { color: var(--text-secondary); padding-left: 21px; }
+.tip .tag { color: var(--text-primary); font-weight: 600; }
+.tip .muted { color: var(--text-secondary); }
+code { font-size: 12px; }
+</style>
+</head>
+<body class="viz-root">
+<main>
+  <h1>sci-bot.ru hot topics</h1>
+  <p class="sub" id="sub"></p>
+
+  <div class="toolbar">
+    <div class="controls">
+      <button class="link" id="reset" hidden>Back to top 5</button>
+    </div>
+    <div class="key" aria-label="Marker key">
+      <span><svg viewBox="0 0 26 12"><circle cx="13" cy="6" r="5" fill="var(--text-secondary)"/></svg>growing</span>
+      <span><svg viewBox="0 0 26 12"><path d="M13,0L19,6L13,12L7,6Z" fill="var(--text-secondary)"/></svg>emerging</span>
+      <span><svg viewBox="0 0 26 12"><path d="M13,0L19,11L7,11Z" fill="var(--text-secondary)"/></svg>asked over and over</span>
+    </div>
+  </div>
+  <div class="legend" aria-label="Subjects shown">
+    <span id="legend" style="display:contents"></span>
+    <label class="s add" id="add-pill" title="Add a subject"><span aria-hidden="true">+</span><span class="add-text">Add</span>
+      <select id="add" aria-label="Add a subject"></select></label>
+  </div>
+
+  <div class="card">
+    <div class="block">
+      <p class="label">People asking <span>· distinct askers over the previous 3 days</span></p>
+      <div id="lines"></div>
+    </div>
+    <div class="block">
+      <p class="label">Flagged <span>· solid = growing, hatched = emerging, dotted = asked over and over</span></p>
+      <div id="timeline"></div>
+    </div>
+    <div class="block">
+      <p class="label">All askers per day <span>· total traffic, all subjects</span></p>
+      <div id="context"></div>
+    </div>
+  </div>
+  <p class="foot">Shaded days: warm-up, not enough history to test yet. Hover for counts.</p>
+</main>
+<div class="tip" id="tip"></div>
+
+<script>
+const LABEL = { growing: "Growing", emerging: "Emerging", repeated: "Asked over and over" };
+const W = 960, M = { l: 44, r: 12 }, ROLL = 3, MAXS = 8, TOP = 5;
+const NS = "http://www.w3.org/2000/svg";
+const el = (tag, attrs = {}, parent) => {
+  const n = document.createElementNS(NS, tag);
+  for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
+  if (parent) parent.appendChild(n);
+  return n;
+};
+const fmtDay = d => new Date(d + "T00:00:00Z").toLocaleDateString(undefined, { month: "short", day: "numeric", timeZone: "UTC" });
+const tip = document.getElementById("tip");
+const slot = new Map();  // subject -> palette slot, kept while shown
+let DATA, picked = null; // subjects chosen by hand; null = top 5
+
+fetch("replay.json", { cache: "no-store" }).then(r => r.json()).then(d => { DATA = d; prepare(); render(); }).catch(() => {
+  document.getElementById("lines").innerHTML = `<p>Could not load <code>replay.json</code>. Browsers block it when the page is
+    opened as a file: run <code>python3 -m http.server -d reports</code> and open <code>http://localhost:8000</code>.</p>`;
+});
+document.getElementById("reset").addEventListener("click", () => { picked = null; render(); });
+
+function prepare() {
+  for (const c of DATA.concepts) {
+    c.key = c.level + ":" + c.name;
+    const main = c.flags.filter(f => f.tier !== "repeated");
+    // strength = the biggest rise above expectation on any flagged day; q breaks near-ties
+    c.best = main.length ? main.reduce((a, b) => (b.recent / b.expected > a.recent / a.expected ? b : a)) : null;
+    c.score = c.best ? Math.log(c.best.recent / c.best.expected) - Math.log10(Math.max(c.best.q, 1e-6)) / 10 : -1e9;
+    // askers over the previous ROLL days: the span the test's recent window looks at
+    c.roll = c.askers.map((_, i) => c.askers.slice(Math.max(0, i - ROLL + 1), i + 1).reduce((a, b) => a + b, 0));
+    c.tiers = [...new Set(c.flags.map(f => f.tier))];
+  }
+  DATA.ranked = DATA.concepts.filter(c => c.flags.length).sort((a, b) => b.score - a.score || b.flags.length - a.flags.length);
+}
+
+const visible = () => picked ? DATA.ranked.filter(c => picked.has(c.key)) : DATA.ranked.filter(c => c.best).slice(0, TOP);
+
+function stretches(c, tier, idx) {  // consecutive flagged days of one tier -> [[from, to], ...]
+  const ds = c.flags.filter(f => f.tier === tier).map(f => idx[f.day]).sort((a, b) => a - b), out = [];
+  for (const d of ds) (out.length && d === out.at(-1)[1] + 1) ? out.at(-1)[1] = d : out.push([d, d]);
+  return out;
+}
+
+function marker(tier, color, x, y, parent) {
+  const a = { fill: color, stroke: "var(--surface-1)", "stroke-width": 2 };
+  if (tier === "growing") return el("circle", { cx: x, cy: y, r: 5.5, ...a }, parent);
+  if (tier === "emerging") return el("path", { d: `M${x},${y - 7}L${x + 7},${y}L${x},${y + 7}L${x - 7},${y}Z`, ...a }, parent);
+  return el("path", { d: `M${x},${y - 7}L${x + 6.5},${y + 5}L${x - 6.5},${y + 5}Z`, ...a }, parent);
+}
+
+// shared pieces: warm-up shading, y ticks, date axis
+function base(svg, h, top, bottom, ctx, { yTicks, y, dates }) {
+  if (ctx.warm > 0)
+    el("rect", { x: ctx.x(0) - ctx.half, y: top, width: ctx.x(ctx.warm) - ctx.x(0), height: bottom - top, fill: "var(--warmup)" }, svg);
+  for (const t of yTicks || []) {
+    el("line", { x1: ctx.x(0) - ctx.half, x2: ctx.x(ctx.n - 1) + ctx.half, y1: y(t), y2: y(t), stroke: t ? "var(--grid)" : "var(--axis)" }, svg);
+    el("text", { x: ctx.x(0) - ctx.half - 8, y: y(t) + 4, "text-anchor": "end" }, svg).textContent = t;
+  }
+  if (dates) ctx.days.forEach((d, i) => {
+    const last = i === ctx.n - 1;
+    if (!last && (i % 2 || ctx.n - 1 - i < 2)) return;
+    el("text", { x: ctx.x(i), y: h - 4, "text-anchor": "middle" }, svg).textContent = fmtDay(d);
+  });
+}
+
+// one crosshair across all three charts
+const crosses = [];
+function hover(svg, h, ctx, describe) {
+  const cross = el("line", { y1: 0, y2: h, stroke: "var(--axis)", "stroke-dasharray": "3 3", visibility: "hidden" }, svg);
+  crosses.push(cross);
+  const hit = el("rect", { x: ctx.x(0) - ctx.half, y: 0, width: ctx.x(ctx.n - 1) - ctx.x(0) + 2 * ctx.half, height: h, fill: "transparent" }, svg);
+  hit.addEventListener("mousemove", e => {
+    const r = svg.getBoundingClientRect(), sx = (e.clientX - r.left) * W / r.width;
+    const i = Math.max(0, Math.min(ctx.n - 1, Math.round((sx - ctx.x(0)) / (2 * ctx.half))));
+    for (const c of crosses) { c.setAttribute("x1", ctx.x(i)); c.setAttribute("x2", ctx.x(i)); c.setAttribute("visibility", "visible"); }
+    tip.innerHTML = describe(i);
+    tip.style.display = "block";
+    const tx = e.pageX + 16 + tip.offsetWidth > window.scrollX + innerWidth ? e.pageX - tip.offsetWidth - 16 : e.pageX + 16;
+    tip.style.left = tx + "px"; tip.style.top = (e.pageY + 14) + "px";
+  });
+  hit.addEventListener("mouseleave", () => { tip.style.display = "none"; for (const c of crosses) c.setAttribute("visibility", "hidden"); });
+}
+
+function render() {
+  if (!DATA) return;
+  crosses.length = 0;
+  const days = DATA.days, n = days.length, idx = Object.fromEntries(days.map((d, i) => [d, i]));
+  const runs = Object.fromEntries(DATA.runs.map(r => [r.day, r]));
+  const shown = visible();
+  for (const k of [...slot.keys()]) if (!shown.some(c => c.key === k)) slot.delete(k);
+  for (const c of shown) if (!slot.has(c.key)) slot.set(c.key, [1, 2, 3, 4, 5, 6, 7, 8].find(s => ![...slot.values()].includes(s)));
+  shown.forEach(c => c.color = `var(--s${slot.get(c.key)})`);
+  const half = (W - M.l - M.r) / n / 2;
+  const ctx = { days, n, idx, half, warm: idx[DATA.runs[0].day], x: i => M.l + half + i * 2 * half };
+
+  const describe = i => {
+    let h = `<b>${fmtDay(days[i])}</b> <span class="muted">· ${DATA.askers[i]} askers that day</span>`;
+    if (i < ctx.warm) h += `<div class="muted" style="margin-top:3px">Warm-up: not enough history to test yet.</div>`;
+    return h + [...shown].sort((a, b) => b.roll[i] - a.roll[i]).map(c =>
+      `<div class="row"><span class="sw" style="background:${c.color}"></span><span>${c.name}</span><b>${c.roll[i]}</b></div>` +
+      c.flags.filter(f => f.day === days[i]).map(f => `<div class="flag"><span class="tag">${LABEL[f.tier]}</span> · ${f.tier === "repeated"
+        ? `${f.asks_before} asks in ${runs[f.day].baseline_days} days → ${f.asks} in ${runs[f.day].recent_days}`
+        : `${f.baseline} askers in ${runs[f.day].baseline_days} days → ${f.recent} in ${runs[f.day].recent_days}`}</div>`).join("")
+    ).join("");
+  };
+
+  // legend: the one place subjects are named (× removes)
+  document.getElementById("legend").innerHTML = shown.map(c =>
+    `<span class="s" title="${c.path}"><span class="sw" style="background:${c.color}"></span>${c.name}` +
+    ` <small>${c.tiers.filter(t => t !== "repeated").join(", ") || "asked over and over"}</small>` +
+    (shown.length > 1 ? `<button data-key="${c.key}" aria-label="Remove ${c.name}">×</button>` : `<span style="width:6px"></span>`) + `</span>`).join("");
+  document.querySelectorAll("#legend button").forEach(b =>
+    b.addEventListener("click", () => { picked = new Set(shown.map(c => c.key).filter(k => k !== b.dataset.key)); render(); }));
+
+  // 1. people asking
+  {
+    const H = 260, top = 8, bottom = H - 20, box = document.getElementById("lines"); box.innerHTML = "";
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Askers over the previous 3 days per subject, flagged days marked" }, box);
+    const vmax = Math.max(4, ...shown.flatMap(c => c.roll));
+    const step = vmax <= 6 ? 1 : vmax <= 12 ? 2 : vmax <= 30 ? 5 : 10, ymax = Math.ceil(vmax / step) * step;
+    const y = v => bottom - v / ymax * (bottom - top);
+    base(svg, H, top, bottom, ctx, { yTicks: Array.from({ length: ymax / step + 1 }, (_, k) => k * step), y, dates: true });
+    for (const c of shown)
+      el("path", { d: c.roll.map((v, i) => `${i ? "L" : "M"}${ctx.x(i).toFixed(1)},${y(v).toFixed(1)}`).join(""),
+        fill: "none", stroke: c.color, "stroke-width": 2, "stroke-linejoin": "round" }, svg);
+    for (const c of shown) for (const i of new Set(c.flags.map(f => idx[f.day]))) {
+      const tiers = c.flags.filter(f => idx[f.day] === i).map(f => f.tier);
+      marker(tiers.find(t => t !== "repeated") || "repeated", c.color, ctx.x(i), y(c.roll[i]), svg);
+    }
+    hover(svg, H, ctx, describe);
+  }
+
+  // 2. flagged stretches: one row per subject, in legend order, colored swatch at the row start
+  {
+    const ROW = 20, H = 6 + Math.max(1, shown.length) * ROW, box = document.getElementById("timeline"); box.innerHTML = "";
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Days each subject was flagged" }, box);
+    const defs = el("defs", {}, svg);
+    base(svg, H, 0, H, ctx, {});
+    shown.forEach((c, r) => {
+      const pid = "hatch-" + slot.get(c.key), cy = 3 + r * ROW + ROW / 2;
+      const p = el("pattern", { id: pid, width: 6, height: 6, patternUnits: "userSpaceOnUse", patternTransform: "rotate(45)" }, defs);
+      el("rect", { width: 6, height: 6, fill: "var(--surface-1)" }, p);
+      el("line", { x1: 0, y1: 0, x2: 0, y2: 6, stroke: c.color, "stroke-width": 3.5 }, p);
+      el("line", { x1: ctx.x(0) - half, x2: ctx.x(n - 1) + half, y1: cy, y2: cy, stroke: "var(--track)" }, svg);
+      el("rect", { x: 14, y: cy - 2, width: 16, height: 4, rx: 2, fill: c.color }, svg);
+      for (const [a, b] of stretches(c, "repeated", idx))
+        el("line", { x1: ctx.x(a) - half + 4, x2: ctx.x(b) + half - 4, y1: cy + 7, y2: cy + 7, stroke: c.color,
+          "stroke-width": 2.5, "stroke-dasharray": "1 4", "stroke-linecap": "round" }, svg);
+      for (const t of ["growing", "emerging"]) for (const [a, b] of stretches(c, t, idx))
+        el("rect", { x: ctx.x(a) - half + 2, y: cy - 5, width: ctx.x(b) - ctx.x(a) + 2 * half - 4, height: 10, rx: 4,
+          fill: t === "growing" ? c.color : `url(#${pid})`, stroke: c.color, "stroke-width": t === "growing" ? 0 : 1.5 }, svg);
+    });
+    hover(svg, H, ctx, describe);
+  }
+
+  // 3. all askers per day
+  {
+    const H = 110, top = 6, bottom = H - 20, box = document.getElementById("context"); box.innerHTML = "";
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "All askers per day" }, box);
+    const ceil = Math.ceil(Math.max(...DATA.askers) / 50) * 50, y = v => bottom - v / ceil * (bottom - top);
+    base(svg, H, top, bottom, ctx, { yTicks: [0, ceil / 2, ceil], y, dates: true });
+    const bw = Math.min(28, 2 * half - 8);
+    DATA.askers.forEach((v, i) => el("rect", { x: ctx.x(i) - bw / 2, y: y(v), width: bw, height: Math.max(0, y(0) - y(v)), rx: 3, fill: "var(--context)" }, svg));
+    hover(svg, H, ctx, describe);
+  }
+
+  // add-a-subject dropdown, grouped by level
+  const keys = shown.map(c => c.key), add = document.getElementById("add");
+  const rest = DATA.ranked.filter(c => !keys.includes(c.key));
+  const groups = { field: "Fields", subfield: "Subfields", topic: "Topics", keyword: "Keywords" };
+  add.disabled = shown.length >= MAXS || !rest.length;
+  document.getElementById("add-pill").classList.toggle("off", add.disabled);
+  document.getElementById("add-pill").title = shown.length >= MAXS ? "8 subjects at most" : "Add a subject";
+  add.innerHTML = `<option value="">Add a subject…</option>` +
+    Object.entries(groups).map(([lv, name]) => {
+      const opts = rest.filter(c => c.level === lv);
+      return opts.length ? `<optgroup label="${name}">` + opts.map(c =>
+        `<option value="${c.key}">${c.name} — ${c.tiers.map(t => LABEL[t].toLowerCase()).join(", ")}</option>`).join("") + `</optgroup>` : "";
+    }).join("");
+  add.onchange = () => { if (add.value) { picked = new Set([...keys, add.value]); render(); } };
+  document.getElementById("reset").hidden = !picked;
+  document.getElementById("sub").textContent = (picked ? `Your selection` : `The ${shown.length} subjects that rose most above expectation`) +
+    ` · data through ${fmtDay(days.at(-1))}, updated daily`;
+}
+</script>
+</body>
+</html>
