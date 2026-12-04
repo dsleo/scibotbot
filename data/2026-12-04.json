@@ -2539,5 +2539,133 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/write-a-concise-quantitative-technical-4579cf1d"
+  },
+  "/write-a-concise-quantitative-technical-8e59c5aa": {
+    "answered_at_utc": "2026-12-04T07:42:23.986Z",
+    "first_seen_utc": "2026-12-04T07:45:01Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.ab.2020.113608",
+        "title": "A systematic approach to quantitative Western blot analysis",
+        "year": 2020
+      },
+      {
+        "doi": "10.1155/2019/5214821",
+        "title": "Misleading Westerns: Common Quantification Mistakes in Western Blot Densitometry and Proposed Corrective Measures",
+        "year": 2019
+      },
+      {
+        "doi": "10.1126/scisignal.2005966",
+        "title": "An analysis of critical factors for quantitative immunoblotting",
+        "year": 2015
+      },
+      {
+        "doi": "10.1373/clinchem.2008.112797",
+        "title": "The MIQE Guidelines: Minimum Information for Publication of Quantitative Real-Time PCR Experiments",
+        "year": 2009
+      },
+      {
+        "doi": "10.1093/nar/29.9.e45",
+        "title": "A new mathematical model for relative quantification in real-time RT-PCR",
+        "year": 2001
+      },
+      {
+        "doi": "10.1002/eji.201970107",
+        "title": "Guidelines for the use of flow cytometry and cell sorting in immunological studies (second edition)",
+        "year": 2019
+      },
+      {
+        "doi": "10.1002/cyto.a.22251",
+        "title": "Quantifying spillover spreading for comparing instrument performance and aiding in multicolor panel design",
+        "year": 2013
+      },
+      {
+        "doi": "10.1186/gb-2010-11-10-r106",
+        "title": "Differential expression analysis for sequence count data",
+        "year": 2010
+      },
+      {
+        "doi": "10.1038/nprot.2013.099",
+        "title": "Count-based differential expression analysis of RNA sequencing data using R and Bioconductor",
+        "year": 2013
+      },
+      {
+        "doi": "10.2202/1544-6115.1302",
+        "title": "On the Operational Characteristics of the Benjamini and Hochberg False Discovery Rate Procedure",
+        "year": 2007
+      },
+      {
+        "doi": "10.1038/nn.3648",
+        "title": "A solution to dependency: using multilevel analysis to accommodate nested data",
+        "year": 2014
+      },
+      {
+        "doi": "10.1017/s143192761009389x",
+        "title": "Colocalization Analysis in Fluorescence Micrographs: Verification of a More Accurate Calculation of Pearson's Correlation Coefficient",
+        "year": 2010
+      },
+      {
+        "doi": "10.1017/s1551929500055516",
+        "title": "Resolution and Sampling in Digital Imaging",
+        "year": 2007
+      },
+      {
+        "doi": "10.1007/s11948-010-9201-y",
+        "title": "Avoiding Twisted Pixels: Ethical Guidelines for the Appropriate Use and Manipulation of Scientific Digital Images",
+        "year": 2010
+      },
+      {
+        "doi": "10.1371/journal.pbio.1002273",
+        "title": "Risk of Bias in Reports of In Vivo Research: A Focus for Improvement",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/s00210-025-04440-0",
+        "title": "From “No Difference” to “Trending”: misinterpretation of statistical analysis in animal studies",
+        "year": 2025
+      },
+      {
+        "doi": "10.1186/gb-2002-3-7-research0034",
+        "title": "Accurate normalization of real-time quantitative RT-PCR data by geometric averaging of multiple internal control genes",
+        "year": 2002
+      },
+      {
+        "doi": "10.1261/rna.074922.120",
+        "title": "Misuse of RPKM or TPM normalization when comparing across samples and sequencing protocols",
+        "year": 2020
+      },
+      {
+        "doi": "10.2353/jmoldx.2010.090035",
+        "title": "The Effect of Primer-Template Mismatches on the Detection and Quantification of Nucleic Acids Using the 5′ Nuclease Assay",
+        "year": 2010
+      }
+    ],
+    "queries": [
+      "Western blot quantification linear dynamic range saturation and total protein normalization pitfalls",
+      "MIQE guidelines minimum information for publication of quantitative real-time PCR experiments",
+      "A new mathematical model for relative quantification in real-time RT-PCR PCR efficiency correction Pfaffl",
+      "Guidelines for the use of flow cytometry and cell sorting in immunological studies compensation spillover spreading error fluorescence minus one controls",
+      "spreading error limits resolution in multicolor flow cytometry compensation and fluorescence minus one controls",
+      "Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2",
+      "Love Huber Anders moderated estimation of fold change and dispersion for RNA-seq data with DESeq2 shrinkage",
+      "Controlling the false discovery rate a practical and powerful approach to multiple testing Benjamini Hochberg",
+      "pseudoreplication and experimental unit in neuroscience animal studies Lazic analysis of variance nesting",
+      "replicates and repeats what is the difference and is it significant statistics experimental design Vaux",
+      "quantitative colocalization analysis Manders overlap coefficient Pearson correlation pitfalls image thresholding",
+      "Nyquist sampling criterion image acquisition microscopy pixel size and digital image integrity guidelines",
+      "avoiding image manipulation gamma adjustment quantification in scientific digital images guidelines for authors",
+      "Improving bioscience research reporting the ARRIVE guidelines for reporting animal research randomization blinding sample size",
+      "factorial design analysis interaction effect misinterpretation of two-way ANOVA and post hoc tests in preclinical experiments",
+      "accurate normalization of real-time quantitative RT-PCR data by geometric averaging of multiple internal control genes geNorm",
+      "misuse of RPKM or TPM normalization when comparing across samples and sequencing protocols",
+      "Primer-BLAST tool to design target-specific primers accounting for 3' end mismatch and off-target amplification",
+      "effect of primer and probe template mismatches on detection and quantification in real-time PCR 5 nuclease assay"
+    ],
+    "question": "Write a concise, quantitative technical reference report on experimental and data-analysis pitfalls in Western blotting, RT-qPCR, flow cytometry, RNA-seq, immunofluorescence, and preclinical animal statistics, grounded in primary methodology papers (e.g., Bustin, Pfaffl, Taylor, Cossarizza, Love, Anders, Benjamini, Lazic, Festing, Vaux).\n\nFor each of the 6 topics below, give exact equations, quantitative validity bounds or failure thresholds, concrete red flags in published tables/figures/SI, and exact citations (author, year, journal, DOI):\n\n1. Western blotting: linear dynamic range and saturation limits (ECL vs. fluorescence), housekeeping vs. total-protein normalization bias, stripping/reprobing artifacts, and densitometry background errors.\n2. RT-qPCR (MIQE): PCR efficiency (E = 10^(-1/slope) - 1) bounds (90-110%), Livak 2^(-ddCt) vs. Pfaffl efficiency-corrected equations, 3'-end primer mismatch/ortholog cross-reactivity, and reference-gene instability.\n3. Flow cytometry: spillover/compensation matrix errors, spreading error, FMO vs. isotype gating bounds, doublet/viability exclusion, and fluorophore-channel collision red flags.\n4. RNA-seq differential expression: normalization (TPM/FPKM vs. DESeq2/edgeR), dispersion shrinkage at low n (n < 3), nominal p vs. Benjamini-Hochberg FDR (padj), and volcano-plot/fold-change artifacts.\n5. Preclinical animal & cell statistics: experimental unit vs. pseudoreplication (litter/cage/dish nesting), baseline weight/age imbalance, 2-way ANOVA interaction vs. post-hoc fallacies, and undisclosed one-sided tests.\n6. Immunofluorescence & microscopy: Nyquist sampling, bleed-through/crosstalk, Manders vs. Pearson colocalization bounds, and nonlinear gamma/contrast adjustments biasing intensity quantitation.\n\nGuardrail: cite only verified primary sources; flag any unreadable equations, tables, or figures rather than reconstructing them.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/write-a-concise-quantitative-technical-8e59c5aa"
   }
 }
