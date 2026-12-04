@@ -1,4 +1,85 @@
 {
+  "/adaptive-control-of-a-free-82b9a29e": {
+    "answered_at_utc": "2026-12-04T20:39:32.535Z",
+    "first_seen_utc": "2026-12-04T20:42:43Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/iros.2009.5354601",
+        "title": "Adaptive control for a torque controlled free-floating space robot with kinematic and dynamic model uncertainty",
+        "year": 2009
+      },
+      {
+        "doi": "10.1177/10775463211010525",
+        "title": "Adaptive control of free-floating manipulator in presence of stochastic input disturbances and unknown dynamical parameters",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.conengprac.2010.12.011",
+        "title": "Experimental investigation on adaptive robust controller designs applied to a free-floating space manipulator",
+        "year": 2011
+      },
+      {
+        "doi": "10.1007/s00521-023-09281-7",
+        "title": "Post-capture tracking control with fixed-time convergence for a free-flying flexible-joint space robot based on adaptive neural network",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/taes.2012.6324694",
+        "title": "Prediction Error Based Adaptive Jacobian Tracking for Free-Floating Space Manipulators",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.jfranklin.2025.107980",
+        "title": "Adaptive nonlinear disturbance observer based integral terminal sliding mode tracking control of free-flying space robot in 3D space",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s12555-021-0288-5",
+        "title": "Nonlinear Tracking Differentiator Based Prescribed Performance Control for Space Manipulator",
+        "year": 2023
+      },
+      {
+        "doi": "10.3182/20130902-3-cn-3020.00145",
+        "title": "Adaptive Reactionless Motion Control for Free-Floating Space Manipulators with Uncertain Kinematics and Dynamics",
+        "year": 2013
+      },
+      {
+        "doi": "10.1109/cac48633.2019.8996722",
+        "title": "Adaptive Fault-Tolerant Control for Free-Floating Space Manipulator with Parameter Uncertainties",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.actaastro.2022.12.019",
+        "title": "Fixed-time neural adaptive fault-tolerant control for space manipulator under output constraints",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11071-025-11055-w",
+        "title": "Finite-time adaptive robust trajectory tracking control for dual-arm space robot",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.cja.2025.103754",
+        "title": "Adaptive-length data-driven predictive control for post-operation of space robot non-cooperative target capture with disturbances",
+        "year": 2026
+      }
+    ],
+    "queries": [
+      "adaptive control of a free-floating space robot manipulator with uncertain parameters",
+      "neural network adaptive control of free-floating space manipulator with unknown dynamics and external disturbances in task space",
+      "adaptive Jacobian task space tracking control of free-floating space robot with uncertain kinematic parameters",
+      "adaptive control for space robot capturing an unknown tumbling target with uncertain inertia parameters and detumbling",
+      "prescribed performance robust adaptive control of space manipulator with input saturation and unknown disturbances",
+      "model-free adaptive control for space robot manipulator trajectory tracking without dynamic model information"
+    ],
+    "question": "adaptive control of a free-floating robot manipulator",
+    "topics": [
+      "robotics",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/adaptive-control-of-a-free-82b9a29e"
+  },
   "/adult-seabirds-can-have-a-22e1efa2": {
     "answered_at_utc": "2026-12-04T06:57:24.477Z",
     "first_seen_utc": "2026-12-04T07:00:46Z",
