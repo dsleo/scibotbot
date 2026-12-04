@@ -2119,6 +2119,92 @@
     ],
     "url": "https://sci-bot.ru/find-recent-comparative-studies-published-1348258c"
   },
+  "/find-recent-comparative-studies-published-2c21c042": {
+    "answered_at_utc": "2026-12-04T20:51:13.435Z",
+    "first_seen_utc": "2026-12-04T20:57:38Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/j.cemconcomp.2024.105838",
+        "title": "Aqueous carbonation of steel slags: A comparative study on mechanisms",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11837-023-05757-y",
+        "title": "Evaluation of Influence of Air Quenching Granulation Process on Physicochemical Properties of Steelmaking Slags",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jcou.2024.102985",
+        "title": "Simultaneously comparing various CO2-mineralized steelmaking slags as supplementary cementitious materials via high gravity carbonation",
+        "year": 2024
+      },
+      {
+        "doi": "10.3390/ma12091371",
+        "title": "Comparing Properties of Concrete Containing Electric Arc Furnace Slag and Granulated Blast Furnace Slag",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.matpr.2023.01.015",
+        "title": "Utilization of steel slag waste as construction material: A review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10098-022-02458-z",
+        "title": "Recycling of steel slag as an alkali activator for blast furnace slag: geopolymer preparation and its application in composite cement",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/21622515.2025.2605448",
+        "title": "Assessment and recycling options of induction furnace steel slag: a review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s42243-023-01108-y",
+        "title": "A review of use of metallurgical slag for its carbonation products: processes, crystallization behavior, and application status",
+        "year": 2023
+      },
+      {
+        "doi": "10.3390/app11157029",
+        "title": "Physical-Mechanical Properties of Cupola Slag Cement Paste",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.conbuildmat.2025.143697",
+        "title": "Comparative reactivity and microstructural characterization of mineral wastes in alkali activated binders",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s42243-023-01003-6",
+        "title": "Mechanical properties and durability of alkali-activated steel slag–blastfurnace slag cement",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.cemconcomp.2023.105038",
+        "title": "The impact of granulation on the mineralogy of a modified-BOF slag and the effect on kinetics and compressive strength after alkali activation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s40996-022-00837-6",
+        "title": "Properties of Slightly Alkali-Activated Electric Arc Furnace Slag Concretes and Statistical Evaluation",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "comparative study of chemical composition and mineralogy of steelmaking slag and blast furnace slag",
+      "electric arc furnace slag aggregate concrete properties compared with blast furnace slag",
+      "cupola foundry slag characterization and reuse as construction material",
+      "review comparing ironmaking and steelmaking slags properties utilization routes",
+      "foundry slag from iron casting cupola furnace used as cement replacement material",
+      "comparison of alkali-activated binders based on steel slag and ground granulated blast furnace slag reactivity",
+      "volume instability free lime content and hydraulicity differences between basic oxygen furnace slag and electric arc furnace slag"
+    ],
+    "question": "Find recent comparative studies published between 2020 and 2026 investigating the differences between iron foundry slag, steelmaking slag, electric arc furnace slag, and blast furnace slag, focusing on chemical composition, mineralogy, reactivity, and potential applications. Prioritize publications from 2022–2026.And include 100 references without repeating them; all 100 must be different.",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/find-recent-comparative-studies-published-2c21c042"
+  },
   "/find-the-paper-about-biodosimetry-81f6ec2f": {
     "answered_at_utc": "2026-12-04T07:58:18.420Z",
     "first_seen_utc": "2026-12-04T07:59:41Z",
@@ -3544,6 +3630,78 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/is-the-evolution-theory-is-4305aafc"
+  },
+  "/is-there-any-paper-on-187a4d0b": {
+    "answered_at_utc": "2026-12-04T20:57:14.834Z",
+    "first_seen_utc": "2026-12-04T20:57:38Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.biotechadv.2025.108517",
+        "title": "Mycelium-based composites: An updated comprehensive overview",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.matpr.2017.09.211",
+        "title": "Sustainable packaging applications from mycelium to substitute polystyrene: a review",
+        "year": 2018
+      },
+      {
+        "doi": "10.1021/acssuschemeng.3c00831",
+        "title": "Sustainable Mycelium-Bound Biocomposites: Design Strategies, Materials Properties, and Emerging Applications",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.compositesb.2023.111003",
+        "title": "Lightweight, thermal insulation, hydrophobic mycelium composites with hierarchical porous structure: Design, manufacture and applications",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.matpr.2021.04.622",
+        "title": "Development of a novel mycelium bio-composite material to substitute for polystyrene in packaging applications",
+        "year": 2021
+      },
+      {
+        "doi": "10.1061/(asce)mt.1943-5533.0001866",
+        "title": "Physical and Mechanical Properties of Fungal Mycelium-Based Biofoam",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.jclepro.2019.06.150",
+        "title": "High performance of macrofungi in the production of mycelium-based biofoams using sawdust — Sustainable technology for waste reduction",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/15583724.2024.2423949",
+        "title": "Recent Advances on Mycelium Based BioComposites: Synthesis, Strains, Lignocellulosic Substrates, Production Parameters",
+        "year": 2024
+      },
+      {
+        "doi": "10.1039/d4ta07869a",
+        "title": "Mycelium–coir-based composites for sustainable building insulation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jclepro.2025.145206",
+        "title": "Investigation of fungal mycelium-bound bio-foams from agricultural wastes as sustainable and eco-conscious packaging innovations",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.compositesa.2025.109474",
+        "title": "Harnessing scaffold architecture to improve mycelium growth and performance in biodegradable composites",
+        "year": 2026
+      }
+    ],
+    "queries": [
+      "How are mycelium-based composites developed as sustainable alternatives to polystyrene foam?",
+      "What are the step-by-step manufacturing parameters for mycelium packaging foam that matches expanded polystyrene properties?"
+    ],
+    "question": "is there any paper on how to develop micelium based composites similar to polystyrene",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/is-there-any-paper-on-187a4d0b"
   },
   "/je-cherche-des-articles-regroupant-c6a28190": {
     "answered_at_utc": "2026-12-04T19:10:43.699Z",
