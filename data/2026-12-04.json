@@ -1,4 +1,95 @@
 {
+  "/je-suis-un-enseignant-chercheur-3528f833": {
+    "answered_at_utc": "2026-12-04T01:21:21.609Z",
+    "first_seen_utc": "2026-12-04T01:27:43Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1038/s41562-024-02056-7",
+        "title": "Child literacy in low- and middle-income countries",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/09645292.2022.2052807",
+        "title": "Academic achievements in Sub-Saharan Africa: contexts, peers and inequalities",
+        "year": 2022
+      },
+      {
+        "doi": "10.1093/applin/amac025",
+        "title": "Evaluating Bilingual Children’s Native Language Abilities in Côte d’Ivoire: Introducing the Ivorian Children’s Language Assessment Toolkit for Attié, Abidji, and Baoulé",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/13803611.2010.484977",
+        "title": "A cross-national analysis of the relations of school choice and effectiveness differences between private-dependent and public schools",
+        "year": 2010
+      },
+      {
+        "doi": "10.1080/18146627.2022.2151924",
+        "title": "When Boys Read better than Girls: The Correlation between Gender Disparities in Schooling Participation and Reading Performance in Sub-Saharan Africa",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/19345747.2024.2417288",
+        "title": "Persistence and Emergence of Literacy Skills: Long-Term Impacts of an Effective Early Grade Reading Intervention in South Africa",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.learninstruc.2025.102150",
+        "title": "Reading literacy decline in Europe: Disentangling school closures and out-of-school learning conditions during the COVID-19 pandemic",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11159-024-10102-9",
+        "title": "Les déterminants de la qualité de l’éducation de base : évidence sur dix pays de l’Afrique subsaharienne",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/13670050.2025.2528140",
+        "title": "Medium of instruction and learning achievements in Burkina Faso primary education: analyzing disparities by student socioeconomic status and school location",
+        "year": 2025
+      },
+      {
+        "doi": "10.1371/journal.pone.0057988",
+        "title": "Sex Differences in Mathematics and Reading Achievement Are Inversely Related: Within- and Across-Nation Assessment of 10 Years of PISA Data",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.ijedudev.2008.09.004",
+        "title": "The equity impact of public finance of private education provision in Côte d’Ivoire",
+        "year": 2009
+      },
+      {
+        "doi": "10.5539/jel.v6n2p283",
+        "title": "Basic Education in Ivory Coast: From Education for All to Compulsory Education, Challenges and Perspectives",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/03057925.2018.1458597",
+        "title": "The impact of marketisation and spatial proximity on reading performance: international results from PISA 2012",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "Performances en lecture des élèves de l'école primaire dans le monde : résultats des enquêtes internationales et évolution",
+      "Performances en lecture des élèves du primaire en Afrique subsaharienne selon les évaluations PASEC",
+      "Faibles performances en lecture des élèves du primaire en Côte d'Ivoire et à Abidjan",
+      "Efficacité comparée des écoles privées et publiques sur les acquis scolaires en lecture",
+      "Différences de sexe dans les performances en lecture chez les élèves du primaire : les filles réussissent-elles mieux que les garçons",
+      "Interventions efficaces pour améliorer l'apprentissage de la lecture dans les écoles primaires en Afrique et dans les pays à faible revenu",
+      "Résultats de l'enquête PIRLS 2021 sur la compréhension de l'écrit des élèves de quatrième année et baisse des performances après la pandémie",
+      "Rendement scolaire et difficultés de lecture des élèves des écoles primaires d'Abidjan en Côte d'Ivoire",
+      "Écoles privées à bas coût et apprentissages des élèves défavorisés en Afrique de l'Ouest",
+      "Avantage des filles en compréhension de l'écrit dans les enquêtes PISA et évolution de l'écart entre les sexes au niveau international",
+      "Qualité des apprentissages dans les établissements scolaires privés et publics en Côte d'Ivoire : enquête sur les écoles et les enseignants"
+    ],
+    "question": "Je suis un enseignant-chercheur en psychologie. Je mène actuellement une étude dont le sujet est : « Type d’établissement (privé vs public) et performances en lecture chez des élèves en Cours élémentaire deuxième année de sexes différents à Abidjan (Côte d’Ivoire) ».\nJe souhaite que tu me proposes une rédaction de problématique en rapport avec mon sujet de recherche qui précède. \nLa problématique doit tenir compte des points suivants :\n-\tPartir de la lecture en général et des performances en lecture en particulier\n-\tÉtablir le constat général de la thématique « performances en lecture chez les élèves de l’école primaire » dans le monde avec des statistiques et des références assez récentes\n-\tSituer l’ampleur du phénomène\n-\tÉtablir le constat général de la thématique « performances en lecture chez les élèves de l’école primaire » en Afrique avec des statistiques et des références assez récentes\n-\tSituer également l’ampleur du phénomène\n-\tÉtablir le constat général de la thématique « performances en lecture chez les élèves de l’école primaire » en Côte d’Ivoire et particulièrement à Abidjan avec des statistiques et des références assez récentes\n-\tSituer également l’ampleur du phénomène\n-\tIndiquer les facteurs qui seraient à la base des faibles performances en lecture chez les élèves du primaire\n-\tIndiquer les tentatives de solutions trouvées jusqu’à présent pour améliorer les performances des élèves\n-\tIndiquer la nécessité scientifique à tenir compte du type d’établissement privé et public pour expliquer le phénomène\n-\tIndiquer la nécessité scientifique à tenir compte du sexe ou genre des élèves pour expliquer le phénomène\n-\tFace à la persistance de la situation, identifier un problème de recherche pertinent et d’actualité.\n-\tIndiquer l’intérêt scientifique, social, pédagogique du problème identifié\n-\tIdentifier l’objectif général et les objectifs spécifiques de l’étude.\n-\tAdoptez un style narratif soutenu et cohérent ;\n-\tN’oublie pas d’indiquer les références bibliographiques selon les normes APA 7e édition etDOI",
+    "topics": [
+      "Education",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/je-suis-un-enseignant-chercheur-3528f833"
+  },
   "/rosuvastatin-ce8ab28e": {
     "answered_at_utc": "2026-12-04T01:02:03.591Z",
     "first_seen_utc": "2026-12-04T01:02:17Z",
@@ -165,6 +256,93 @@
       "Philosophy"
     ],
     "url": "https://sci-bot.ru/utopia-and-dystopia-in-iceman-9c4636ae"
+  },
+  "/what-evaluation-frameworks-outcome-measures-831e4c9c": {
+    "answered_at_utc": "2026-12-04T01:26:28.451Z",
+    "first_seen_utc": "2026-12-04T01:27:43Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.nepr.2024.104233",
+        "title": "Integrating trauma-informed care in nursing practice and education: A hybrid systematic narrative review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.pedn.2021.04.029",
+        "title": "Educational Practices for Providers of Trauma-Informed Care: A Scoping Review",
+        "year": 2021
+      },
+      {
+        "doi": "10.1002/ajcp.12388",
+        "title": "Systems Measures of a Trauma‐Informed Approach: A Systematic Review",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s12310-024-09739-6",
+        "title": "Efforts to Improve and Expand Implementation of Trauma-Responsive Schools: Findings from a Randomized Pilot of the Trauma Education to Advance Community Healing (TEACH) Program",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41372-024-01897-4",
+        "title": "Improving attitudes toward trauma-informed care in the neonatal intensive care unit through comprehensive multi-disciplinary education",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10488-010-0319-7",
+        "title": "Outcomes for Implementation Research: Conceptual Distinctions, Measurement Challenges, and Research Agenda",
+        "year": 2010
+      },
+      {
+        "doi": "10.1007/s43477-023-00108-0",
+        "title": "Scaling-Up Trauma-Informed Care in an HIV Clinical Network: Factors that Facilitate Implementation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/0145935x.2024.2429656",
+        "title": "The Impact of Reflective Practice on the Wellbeing and Competency of Supervisors and Frontline Staff in a nonprofit Community Youth Mental Health Provider",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/07325223.2017.1413607",
+        "title": "Trauma-informed supervision: Historical antecedents, current practice, and future directions",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s10903-022-01440-7",
+        "title": "Evaluating an Interprofessional Trauma-Based Education Course to Advance the Care and Health of Refugees",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s43477-021-00017-0",
+        "title": "Evaluating an Implementation Science Training Program: Impact on Professional Research and Practice",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/13668250903093125",
+        "title": "The Kirkpatrick model: A useful tool for evaluating training outcomes",
+        "year": 2009
+      },
+      {
+        "doi": "10.3389/fpubh.2019.00064",
+        "title": "RE-AIM Planning and Evaluation Framework: Adapting to New Science and Practice With a 20-Year Review",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "What evaluation frameworks and outcome measures are used to evaluate trauma-informed care training and workforce development programs for nurses and health professionals?",
+      "Implementation outcomes and evaluation frameworks for trauma-informed care training programs in healthcare organizations",
+      "Kirkpatrick evaluation of trauma-informed care training for nurses knowledge attitudes confidence practice",
+      "Proctor implementation outcomes acceptability adoption appropriateness feasibility fidelity cost penetration sustainability framework",
+      "Using RE-AIM or Consolidated Framework for Implementation Research to evaluate trauma-informed care implementation in health services",
+      "Trauma-informed reflective supervision and consultation for health and social service workforce outcomes and evaluation",
+      "Evaluation of trauma-informed care training using the Kirkpatrick four-level model reactions learning behavior results"
+    ],
+    "question": "What evaluation frameworks, outcome measures, and implementation outcomes have been used to evaluate trauma-informed care training, consultation, supervision, and workforce development programs for nurses and other health professionals?",
+    "topics": [
+      "Biomedicine",
+      "Education"
+    ],
+    "url": "https://sci-bot.ru/what-evaluation-frameworks-outcome-measures-831e4c9c"
   },
   "/what-is-the-lattest-research-571cc1e8": {
     "answered_at_utc": "2026-12-04T00:20:30.340Z",
