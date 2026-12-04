@@ -2246,6 +2246,107 @@
     ],
     "url": "https://sci-bot.ru/score-dallocation-du-rein-en-7bd80507"
   },
+  "/think-about-these-barriers-to-e9304965": {
+    "answered_at_utc": "2026-12-04T08:54:56.898Z",
+    "first_seen_utc": "2026-12-04T08:59:56Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/jstsp.2025.3626264",
+        "title": "An Information Theory of Compute-Optimal Size Scaling, Emergence, and Plateaus in Language Models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10489-025-06875-7",
+        "title": "Towards understanding the optimization mechanisms in deep learning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11432-022-3539-8",
+        "title": "State space representation and phase analysis of gradient descent optimizers",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s42979-025-04182-z",
+        "title": "Grokking in Neural Networks: A Review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10489-024-05805-3",
+        "title": "RI-PCGrad: Optimizing multi-task learning with rescaling and impartial projecting conflict gradients",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s43588-025-00860-3",
+        "title": "Overcoming computational bottlenecks in large language models through analog in-memory computing",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41467-020-14663-9",
+        "title": "Complexity control by gradient descent in deep networks",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s10489-022-04230-8",
+        "title": "A new perspective for understanding generalization gap of deep neural networks trained with large batch sizes",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.patter.2025.101370",
+        "title": "Toward large reasoning models: A survey of reinforced reasoning with large language models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/cvpr42600.2020.01271",
+        "title": "What Makes Training Multi-Modal Classification Networks Hard?",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/ijcnn55064.2022.9891914",
+        "title": "Compute Trends Across Three Eras of Machine Learning",
+        "year": 2022
+      },
+      {
+        "doi": "10.1038/d41586-024-00200-x",
+        "title": "Reaching carbon neutrality requires energy-efficient training of AI",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41467-025-58532-9",
+        "title": "Optimization on multifractal loss landscapes explains a diverse range of geometrical and dynamical properties of deep learning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s42256-025-01092-w",
+        "title": "Quantifying artificial intelligence through algorithmic generalization",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Scaling laws for neural language models power-law dependence of loss on compute, data and parameters",
+      "Ill-conditioning of the Hessian and rank collapse of gradients in deep network optimization",
+      "Gradient descent at the edge of stability sharpness oscillations and progressive sharpening",
+      "Maximal update parametrization muP enables hyperparameter transfer across model width and depth",
+      "Grokking delayed generalization and the role of weight decay and training time in neural networks",
+      "Gradient conflict and interference between tasks in multi-task and multimodal learning",
+      "Will we run out of data? Limits to language model scaling from finite human-generated text and compute-optimal training",
+      "Overparameterization makes sublevel sets of the loss connected so gradient descent finds global minima",
+      "Noise scale, batch size and learning rate trade-off determining sharpness of minima and generalization",
+      "Scaling inference-time compute and test-time search improves reasoning performance of large language models",
+      "Modality dominance and competition in multimodal joint training causing under-optimization of weaker modalities",
+      "Are emergent abilities of large language models a mirage caused by discontinuous or nonlinear evaluation metrics",
+      "Growth of training compute for frontier AI models and algorithmic progress doubling efficiency",
+      "Training on repeated data for multiple epochs versus unique data in the data-constrained scaling regime",
+      "Energy consumption and carbon emissions of training large AI models and the need for energy-efficient training",
+      "Loss landscape ruggedness across length scales and the learning rate acting as a low-pass filter selecting which minima are reachable",
+      "Bitter lesson: general methods that leverage computation outperform human-knowledge-based approaches as compute increases"
+    ],
+    "question": "think about these barriers to agi Bottom line. The naive worries (non‑convexity, \"bad local minima\") are not what actually limits large‑scale training. The binding constraints in high‑dimensional, multimodal, real‑world AI workloads are: (i) ill‑conditioning and near‑rank collapse of the Jacobian/activation matrices [5,6], (ii) the noise–stability trade‑off encoded in batch size and learning rate, which decides sharpness and therefore generalisation [2,4,6], (iii) roughness at all scales with a moving stability threshold that no single step size fits [3], (iv) gradient competition between heterogeneous objectives/modalities [9,10], and (v) operational fragility — hyperparameters, cost, reproducibility and opacity of the optimiser [11]. Gradient descent works not because these problems disappear, but because over‑parameterization makes the good set large and connected [1], because its own noise performs landscape‑dependent annealing toward flat regions [2,3], and because architecture and preconditioning reshape the geometry it descends on [5,8,12].\n\nthink about whether they are bitter lesson-able, or can be scaled out of given our current scaling trajectory. from there, generalize a bound separating feasible and unfeasible ai performance over time",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/think-about-these-barriers-to-e9304965"
+  },
   "/to-what-extent-can-a-0efa9480": {
     "answered_at_utc": "2026-12-04T01:45:18.182Z",
     "first_seen_utc": "2026-12-04T01:47:18Z",
