@@ -1,0 +1,39 @@
+name: Publish hot topics page
+
+on:
+  # Commits pushed by the daily report use GITHUB_TOKEN, which never triggers a push event,
+  # so follow the report workflow itself.
+  workflow_run:
+    workflows: ["Hot topics report"]
+    types: [completed]
+  push:
+    branches: [main]
+    paths: ["reports/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main  # the report's own commit, not the commit that started the report run
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: reports
+      - id: deployment
+        uses: actions/deploy-pages@v4
