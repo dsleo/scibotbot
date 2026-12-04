@@ -1919,6 +1919,91 @@
     ],
     "url": "https://sci-bot.ru/derive-out-the-math-for-1184d7ef"
   },
+  "/describe-the-apparent-oscillation-reality-f2bde40e": {
+    "answered_at_utc": "2026-12-04T21:15:55.288Z",
+    "first_seen_utc": "2026-12-04T21:17:54Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1037/drm0000347",
+        "title": "Resolving continuity and discontinuity in dreams: The embodied cognition theory of dreaming.",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.concog.2010.09.002",
+        "title": "Dreaming and waking: Similarities and differences revisited",
+        "year": 2011
+      },
+      {
+        "doi": "10.1007/978-3-030-42986-7_5",
+        "title": "Perception as Controlled Hallucination",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.concog.2016.09.018",
+        "title": "Crossing the invisible line: De-differentiation of wake, sleep and dreaming may engender both creative insight and psychopathology",
+        "year": 2016
+      },
+      {
+        "doi": "10.1088/0953-8984/20/28/283103",
+        "title": "Discontinuous jamming transitions in soft materials: coexistence of flowing and jammed states",
+        "year": 2008
+      },
+      {
+        "doi": "10.1177/0038038511406582",
+        "title": "Modernity, Solidity and Agency: Liquidity Reconsidered",
+        "year": 2011
+      },
+      {
+        "doi": "10.1177/1754073911430135",
+        "title": "Emotion and the Unreal Self: Depersonalization Disorder and De-Affectualization",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.neuron.2024.03.008",
+        "title": "The neuroscience of lucid dreaming: Past, present, future",
+        "year": 2024
+      },
+      {
+        "doi": "10.1177/0959354317752270",
+        "title": "To daydream is to imagine events: Conceptual, empirical, and theoretical considerations",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/09552360802673781",
+        "title": "Interpreting the Butterfly Dream",
+        "year": 2009
+      },
+      {
+        "doi": "10.1103/revmodphys.83.587",
+        "title": "Theoretical perspective on the glass transition and amorphous materials",
+        "year": 2011
+      },
+      {
+        "doi": "10.1177/10892680261468208",
+        "title": "Feelings of Reality: Toward a Phenomenology of Experiential Realness",
+        "year": 2026
+      }
+    ],
+    "queries": [
+      "The apparent oscillation of reality between solidity and fluidity, from nocturnal dreams to diurnal dream",
+      "Solidity of everyday matter is an illusion; objects are mostly empty space and solidity emerges from electromagnetic interactions",
+      "Waking perception is a controlled hallucination and dreaming is the same predictive brain process decoupled from sensory input",
+      "Hypnagogia: the transitional state between wakefulness and sleep and its fleeting imagery and creative insights",
+      "Soft matter poised between solid-like and fluid-like behaviour: glass transition and jamming of disordered materials",
+      "Liquid modernity: solids melt and social forms become fluid and indeterminate in contemporary life",
+      "Derealization and depersonalization: the world and self lose their sense of reality and solidity",
+      "Why do dreams feel real while we are dreaming? The immersive spatiotemporal hallucination model of dreaming",
+      "Daydreaming and mind wandering: spontaneous thought that drifts away from the immediate environment",
+      "Life is a dream philosophy: Zhuangzi's butterfly and Indian maya on the unreality of the waking world",
+      "Existential feelings: the felt sense of reality of the world and its changes in depression and schizophrenia"
+    ],
+    "question": "describe the apparent oscillation reality exhibits between solidity and fluidity , for example noctural dreams to diurnal dream",
+    "topics": [
+      "Philosophy"
+    ],
+    "url": "https://sci-bot.ru/describe-the-apparent-oscillation-reality-f2bde40e"
+  },
   "/does-ais-exacerbate-the-reproducibility-57ee43ed": {
     "answered_at_utc": "2026-12-04T17:57:13.465Z",
     "first_seen_utc": "2026-12-04T20:17:40Z",
@@ -3226,6 +3311,101 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/hypertrophie-modalite-de-volume-methide-a4381a6a"
+  },
+  "/im-searching-for-papers-describing-729036c3": {
+    "answered_at_utc": "2026-12-04T21:09:47.486Z",
+    "first_seen_utc": "2026-12-04T21:17:54Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41467-024-50835-7",
+        "title": "Curriculum learning for ab initio deep learned refractive optics",
+        "year": 2024
+      },
+      {
+        "doi": "10.1364/oe.27.017228",
+        "title": "Direct generation of starting points for freeform off-axis three-mirror imaging system design using neural network based deep-learning",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s41598-023-43698-3",
+        "title": "Inverse design of optical lenses enabled by generative flow-based invertible neural networks",
+        "year": 2023
+      },
+      {
+        "doi": "10.1364/ol.442870",
+        "title": "End-to-end learned single lens design using fast differentiable ray tracing",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s12596-023-01549-4",
+        "title": "Optical lens modeling and optimization with machine learning algorithm for underwater imaging",
+        "year": 2023
+      },
+      {
+        "doi": "10.3788/pi.2025.r03",
+        "title": "Revolutionizing optical imaging: computational imaging via deep learning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1145/3450626.3459674",
+        "title": "End-to-end complex lens design with differentiate ray tracing",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.optcom.2023.129304",
+        "title": "Automatic compact-volume design strategy for unobscured reflective optical systems based on conicoid surfaces",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41377-021-00510-z",
+        "title": "Towards automatic freeform optics design: coarse and fine search of the three-mirror solution space",
+        "year": 2021
+      },
+      {
+        "doi": "10.1515/aot-2012-0002",
+        "title": "Optical design of camera optics for mobile phones",
+        "year": 2012
+      },
+      {
+        "doi": "10.1504/ijcat.2000.000243",
+        "title": "A hybrid artificial intelligence system for optical lens design",
+        "year": 2000
+      },
+      {
+        "doi": "10.1007/s11081-023-09841-9",
+        "title": "Gradient descent-based freeform optics design for illumination using algorithmic differentiable non-sequential ray tracing",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/978-3-031-60415-7_10",
+        "title": "Reinforcement Learning for Design",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Deep learning and reinforcement learning for automatic initial lens optical design configuration",
+      "Automated lens design from scratch using deep neural network to predict lens parameters and starting configurations",
+      "Reinforcement learning agent for automatic optical system and lens design optimization",
+      "Generative model and neural network inverse design of imaging camera lens systems from performance specifications",
+      "Automated design of automotive camera lens using artificial intelligence and machine learning optimization",
+      "Deep learning method to generate initial lens layout of a photographic objective from first-order design specifications",
+      "Zoom lens automatic design using neural network to predict initial configuration and element powers",
+      "Machine learning and deep learning applications in optical lens and imaging system design: a review",
+      "Extrapolating from lens design databases using deep learning to predict starting points for optical systems",
+      "Differentiable freeform ray tracing module for deep learning design of off-axis aspherical optical systems",
+      "Deep learning approach to identify high quality starting points for lens design from large optical design database",
+      "End-to-end co-design of compact camera module optics and neural network image reconstruction for mobile phone imaging",
+      "Reinforcement learning and Monte Carlo tree search for sequential decision making in engineering design of optical lens elements",
+      "Automatic generation of starting points for freeform three-mirror imaging systems with different folding configurations using neural networks",
+      "Neural network surrogate model predicting modulation transfer function for rapid optical system optimization"
+    ],
+    "question": "i'm searching for papers describing algorithms, deep learning or reinforcement learning models that perform \"automatic  initial configuration of a Camera Optical Design\". Application areas can be in automotive, aerospace, and other areas.",
+    "topics": [
+      "Computer science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/im-searching-for-papers-describing-729036c3"
   },
   "/in-adults-with-idiopathic-normal-2fc3acd7": {
     "answered_at_utc": "2026-12-04T12:22:52.620Z",
