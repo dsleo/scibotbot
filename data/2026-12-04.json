@@ -1,4 +1,131 @@
 {
+  "/build-a-practical-matrix-linking-999533f7": {
+    "answered_at_utc": "2026-12-04T05:39:58.775Z",
+    "first_seen_utc": "2026-12-04T05:48:54Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.applanim.2024.106305",
+        "title": "Counterconditioning-based interventions for companion dog behavioural modification: A systematic review.",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.cvsm.2017.12.009",
+        "title": "Desensitization and Counterconditioning",
+        "year": 2018
+      },
+      {
+        "doi": "10.3390/ani9100767",
+        "title": "Effect of a Standardized Four-Week Desensitization and Counter-Conditioning Training Program on Pre-Existing Veterinary Fear in Companion Dogs",
+        "year": 2019
+      },
+      {
+        "doi": "10.2460/javma.2003.222.744",
+        "title": "Use of clomipramine, alprazolam, and behavior modification for treatment of storm phobia in dogs",
+        "year": 2003
+      },
+      {
+        "doi": "10.2460/javma.2001.219.467",
+        "title": "Frequency of nonspecific clinical signs in dogs with separation anxiety, thunderstorm phobia, and noise phobia, alone or in combination",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/j.applanim.2010.11.001",
+        "title": "The efficacy of systematic desensitization for treating the separation-related problem behaviour of domestic dogs",
+        "year": 2011
+      },
+      {
+        "doi": "10.1136/vr.158.16.551",
+        "title": "Controlled trial of behavioural therapy for separation‐related disorders in dogs",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.jveb.2017.08.002",
+        "title": "It is mine! Using clicker training as a treatment of object guarding in 4 companion dogs (Canis lupus familiaris)",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.applanim.2007.11.001",
+        "title": "Efficacy of a remote-controlled, positive-reinforcement, dog-training system for modifying problem behaviors exhibited when people arrive at the door",
+        "year": 2008
+      },
+      {
+        "doi": "10.7717/peerj.18131",
+        "title": "Comparing efficacy in reducing pulling and welfare impacts of four types of leash walking equipment",
+        "year": 2024
+      },
+      {
+        "doi": "10.3390/ani10081382",
+        "title": "Behavioural Evaluation of a Leash Tension Meter Which Measures Pull Direction and Force during Human–Dog On-Leash Walks",
+        "year": 2020
+      },
+      {
+        "doi": "10.2460/javma.244.6.687",
+        "title": "Effects of environmental enrichment on the behavior of shelter dogs",
+        "year": 2014
+      },
+      {
+        "doi": "10.1002/jaba.334",
+        "title": "Evaluating a humane alternative to the bark collar: Automated differential reinforcement of not barking in a home-alone setting",
+        "year": 2016
+      },
+      {
+        "doi": "10.1136/vr.162.20.657",
+        "title": "Long‐term follow‐up of the efficacy of a behavioural treatment programme for dogs with firework fears",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.applanim.2006.11.005",
+        "title": "Comparison of 42 cases of canine fear-related aggression with structured clinician initiated follow-up and 25 cases with unstructured client initiated follow-up",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.applanim.2007.10.001",
+        "title": "A note on the effectiveness of behavioural rehabilitation for reducing inter-dog aggression in shelter dogs",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.jveb.2013.11.004",
+        "title": "Effects of 2 training methods on stress-related behaviors of the dog (Canis familiaris) and on the dog–owner relationship",
+        "year": 2014
+      },
+      {
+        "doi": "10.1002/inpr.359",
+        "title": "Veterinary assessment of behaviour cases in cats and dogs",
+        "year": 2023
+      },
+      {
+        "doi": "10.3389/fvets.2019.00499",
+        "title": "Developing Diagnostic Frameworks in Veterinary Behavioral Medicine: Disambiguating Separation Related Problems in Dogs",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.applanim.2019.05.001",
+        "title": "Enrichment centered on human interaction moderates fear-induced aggression and increases positive expectancy in fearful shelter dogs",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "desensitization and counterconditioning for fear and anxiety in dogs evidence review",
+      "noise sensitivity and thunderstorm phobia treatment in dogs behaviour modification and medication",
+      "separation anxiety treatment dogs behaviour modification evidence systematic review",
+      "Behavior Adjustment Training BAT for reactive and aggressive dogs empirical evaluation",
+      "teaching dogs to look at the trigger on cue reduces reactivity lunging barking evidence",
+      "loose leash walking training reduces pulling in dogs positive reinforcement study",
+      "relaxation training protocol mat training promotes calm behaviour in dogs evaluation",
+      "environmental enrichment reduces problem behaviour in pet dogs evidence",
+      "excessive barking in dogs treatment intervention study reduce vocalization",
+      "treating fear of unfamiliar people in dogs behaviour modification programme outcome study",
+      "reward-based intervention for dog reactivity towards other dogs on walks study outcomes",
+      "medical differential diagnosis and referral for behaviour problems in dogs guidelines for veterinarians",
+      "human contact and toys reduce fear responses to humans in shelter dogs"
+    ],
+    "question": "Build a practical matrix linking common dog behavior problems to the behavior modification techniques supported by published studies, so a trainer can combine exercises into clear session plans.\n\nProblems to cover:\nfear of people, fear of other dogs, noise sensitivity, separation-related problems, leash reactivity, fear of handling and vet care, resource guarding, excessive barking, jumping on people, pulling on leash.\n\nTechniques to map (positive reinforcement only):\ndesensitization, counterconditioning, operant counterconditioning (incompatible behavior), Look At That / pattern games, Behavior Adjustment Training, mat/relaxation training, management and environmental changes, enrichment.\n\nFor each problem, give:\n1. Recommended technique combination, in the order they should be applied\n2. 2 to 4 concrete exercises, each with: objective, setup, progression criteria, signs to stop or go back a step\n3. Evidence level for each technique on that problem (systematic review, RCT, observational study, expert consensus, no evidence)\n4. Main sources (authors, year, journal, DOI)\n5. Red flags requiring veterinary or veterinary behaviorist referral\n\nConstraints:\n- Exclude any aversive method, flooding or confrontation.\n- Do not extrapolate: if no study supports a technique for a given problem, write \"no evidence found\".\n- Keep exercises short and directly usable in a 45 to 60 minute session.\n\nOutput format:\n- A summary table: problem | technique combination | evidence level\n- Then one exercise card per problem.",
+    "topics": [
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/build-a-practical-matrix-linking-999533f7"
+  },
   "/can-you-search-for-the-2e5511ab": {
     "answered_at_utc": "2026-12-04T04:36:37.151Z",
     "first_seen_utc": "2026-12-04T05:03:17Z",
