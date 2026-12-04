@@ -408,6 +408,19 @@ def replay(units):
     with open("reports/replay.json", "w", encoding="utf-8") as f:
         json.dump(dict(generated_for=last.isoformat(), days=days, askers=[len(s) for s in total],
                        runs=runs, concepts=concepts), f, ensure_ascii=False)
+    # the questions behind those concepts, for the page's explorer (c = indices into concepts)
+    ci = {c: i for i, c in enumerate(flags)}
+    asker_no = {}
+    qs = []
+    for u, a in sorted(zip(units, who), key=lambda p: p[0]["t"], reverse=True):
+        cs = sorted(ci[c] for c in u["cs"] if c in ci)
+        if not cs or "q" not in u:
+            continue
+        qs.append(dict(t=u["t"].isoformat(timespec="minutes"), url=u["url"], q=u["q"][:600], lang=u.get("lang"),
+                       n=u.get("n", 1), a=asker_no.setdefault(a, len(asker_no) + 1), c=cs, queries=u["queries"][:4],
+                       papers=[dict(title=t[:200], doi=d) for t, d in u["papers"][:5]]))
+    with open("reports/questions.json", "w", encoding="utf-8") as f:
+        json.dump(qs, f, ensure_ascii=False, separators=(",", ":"))
 
 
 def test():
@@ -466,6 +479,8 @@ def load():
     for u in units:
         q = entry[u["keys"][0]]
         u["lang"] = q.get("lang")
+        u["q"], u["url"], u["queries"] = q["question"], q["url"], q.get("queries") or []
+        u["papers"] = [(p.get("title") or "", p.get("doi")) for p in q.get("papers") or []]
         u["words"] = {w[:5] for w in wrangle.clean(q["question"] + " " + " ".join(q.get("queries") or [])).split()}
         u["cs"] = concepts(u["dois"], oa)
     return units

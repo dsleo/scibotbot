@@ -56,6 +56,32 @@ svg text { fill: var(--text-secondary); font-size: 11px; }
 .tip .tag { color: var(--text-primary); font-weight: 600; }
 .tip .muted { color: var(--text-secondary); }
 code { font-size: 12px; }
+.qx { margin-top: 22px; }
+.qx h2 { font-size: 16px; margin: 0 0 10px; }
+.tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.tabs button { display: inline-flex; align-items: center; gap: 7px; border-radius: 99px; padding: 4px 12px; font-size: 13px; }
+.tabs button[aria-pressed="true"] { border-color: var(--text-primary); font-weight: 600; }
+.tabs .sw, .qmeta .sw { width: 14px; height: 4px; border-radius: 2px; display: inline-block; }
+.qbar { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin-bottom: 8px; font-size: 13px; color: var(--text-secondary); }
+.qbar input { font: inherit; font-size: 13px; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--border);
+  background: var(--surface-1); color: var(--text-primary); min-width: 220px; }
+.qbar .win { display: inline-flex; align-items: center; gap: 4px; padding: 3px 4px 3px 10px; border-radius: 99px;
+  border: 1px solid var(--border); background: var(--surface-1); color: var(--text-primary); }
+.qbar .win button { border: 0; background: none; padding: 0 6px; font-size: 15px; line-height: 1; color: var(--text-secondary); }
+.qlist { background: var(--surface-1); border: 1px solid var(--border); border-radius: 12px; }
+.q { padding: 12px 16px; border-top: 1px solid var(--border); }
+.q:first-child { border-top: 0; }
+.qmeta { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 12px; color: var(--text-secondary); margin-bottom: 4px; align-items: center; }
+.qmeta .badge { border: 1px solid var(--border); border-radius: 6px; padding: 0 6px; }
+.qtext { cursor: pointer; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.q.open .qtext { -webkit-line-clamp: unset; }
+.qmore { display: none; margin-top: 8px; font-size: 12px; color: var(--text-secondary); }
+.q.open .qmore { display: block; }
+.qmore b { color: var(--text-primary); font-weight: 600; }
+.qmore ul { margin: 3px 0 8px; padding-left: 18px; }
+.q a { color: inherit; }
+.qempty { padding: 16px; color: var(--text-secondary); }
+.more { display: block; margin: 10px auto 0; }
 </style>
 </head>
 <body class="viz-root">
@@ -84,7 +110,19 @@ code { font-size: 12px; }
       <div id="context"></div>
     </div>
   </div>
-  <p class="foot">Shaded days: warm-up, not enough history to test yet. Hover for counts.</p>
+  <p class="foot">Shaded days: warm-up, not enough history to test yet. Hover for counts; click a day to see its questions below.</p>
+
+  <section class="qx" aria-label="Questions behind the chart">
+    <h2>Questions behind the chart</h2>
+    <div class="tabs" id="qtabs" role="group" aria-label="Subject"></div>
+    <div class="qbar">
+      <input id="qsearch" type="search" placeholder="Search questions, queries, papers…" aria-label="Search questions">
+      <span id="qwin"></span>
+      <span id="qsum"></span>
+    </div>
+    <div class="qlist" id="qlist"></div>
+    <button class="more" id="qmore" hidden>Show more</button>
+  </section>
 </main>
 <div class="tip" id="tip"></div>
 
@@ -102,12 +140,16 @@ const fmtDay = d => new Date(d + "T00:00:00Z").toLocaleDateString(undefined, { m
 const tip = document.getElementById("tip");
 const slot = new Map();  // subject -> palette slot, kept while shown
 let DATA, picked = null; // subjects chosen by hand; null = top 5
+let QS = [], focus = null, win = null, limit = 30, SHOWN = [];  // question explorer state
 
+fetch("questions.json", { cache: "no-store" }).then(r => r.json()).then(q => { QS = q; questions(); }).catch(() => {});
 fetch("replay.json", { cache: "no-store" }).then(r => r.json()).then(d => { DATA = d; prepare(); render(); }).catch(() => {
   document.getElementById("lines").innerHTML = `<p>Could not load <code>replay.json</code>. Browsers block it when the page is
     opened as a file: run <code>python3 -m http.server -d reports</code> and open <code>http://localhost:8000</code>.</p>`;
 });
 document.getElementById("reset").addEventListener("click", () => { picked = null; render(); });
+document.getElementById("qsearch").addEventListener("input", () => { limit = 30; questions(); });
+document.getElementById("qmore").addEventListener("click", () => { limit += 30; questions(); });
 
 function prepare() {
   for (const c of DATA.concepts) {
@@ -152,9 +194,14 @@ function hover(svg, h, ctx, describe) {
   const cross = el("line", { y1: 0, y2: h, stroke: "var(--axis)", "stroke-dasharray": "3 3", visibility: "hidden" }, svg);
   crosses.push(cross);
   const hit = el("rect", { x: ctx.x(0) - ctx.half, y: 0, width: ctx.x(ctx.n - 1) - ctx.x(0) + 2 * ctx.half, height: h, fill: "transparent" }, svg);
-  hit.addEventListener("mousemove", e => {
+  const dayAt = e => {
     const r = svg.getBoundingClientRect(), sx = (e.clientX - r.left) * W / r.width;
-    const i = Math.max(0, Math.min(ctx.n - 1, Math.round((sx - ctx.x(0)) / (2 * ctx.half))));
+    return Math.max(0, Math.min(ctx.n - 1, Math.round((sx - ctx.x(0)) / (2 * ctx.half))));
+  };
+  hit.style.cursor = "pointer";
+  hit.addEventListener("click", e => { win = dayAt(e); limit = 30; questions(); });
+  hit.addEventListener("mousemove", e => {
+    const i = dayAt(e);
     for (const c of crosses) { c.setAttribute("x1", ctx.x(i)); c.setAttribute("x2", ctx.x(i)); c.setAttribute("visibility", "visible"); }
     tip.innerHTML = describe(i);
     tip.style.display = "block";
@@ -261,8 +308,55 @@ function render() {
     }).join("");
   add.onchange = () => { if (add.value) { picked = new Set([...keys, add.value]); render(); } };
   document.getElementById("reset").hidden = !picked;
+  SHOWN = shown;
+  if (!shown.some(c => c.key === focus)) focus = shown[0]?.key;
+  questions();
   document.getElementById("sub").textContent = (picked ? `Your selection` : `The ${shown.length} subjects that rose most above expectation`) +
     ` · data through ${fmtDay(days.at(-1))}, updated daily`;
+}
+
+// ---- question explorer: the archived questions counted for one subject
+const esc = s => String(s ?? "").replace(/[&<>"]/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[ch]));
+function questions() {
+  if (!DATA || !QS.length) return;
+  const ci = Object.fromEntries(DATA.concepts.map((c, i) => [c.key, i]));
+  const tabs = document.getElementById("qtabs");
+  tabs.innerHTML = SHOWN.map(c => `<button data-key="${esc(c.key)}" aria-pressed="${c.key === focus}">` +
+    `<span class="sw" style="background:${c.color}"></span>${esc(c.name)}</button>`).join("");
+  tabs.querySelectorAll("button").forEach(b => b.onclick = () => { focus = b.dataset.key; limit = 30; questions(); });
+  const c = SHOWN.find(c => c.key === focus);
+  if (!c) return;
+  const days = DATA.days, from = win === null ? null : days[Math.max(0, win - ROLL + 1)], to = win === null ? null : days[win];
+  const term = document.getElementById("qsearch").value.trim().toLowerCase();
+  const rows = QS.filter(q => q.c.includes(ci[c.key]))
+    .filter(q => from === null || (q.t.slice(0, 10) >= from && q.t.slice(0, 10) <= to))
+    .filter(q => !term || [q.q, ...q.queries, ...q.papers.map(p => p.title)].join(" ").toLowerCase().includes(term));
+  const per = {};
+  for (const q of rows) per[q.a] = (per[q.a] || 0) + 1;
+  document.getElementById("qwin").innerHTML = win === null ? "" :
+    `<span class="win">${fmtDay(from)} – ${fmtDay(to)}<button aria-label="Show all days">×</button></span>`;
+  document.querySelector("#qwin button")?.addEventListener("click", () => { win = null; questions(); });
+  const asks = rows.reduce((s, q) => s + q.n, 0);
+  document.getElementById("qsum").textContent = `${rows.length} question${rows.length === 1 ? "" : "s"} · ` +
+    `${Object.keys(per).length} ${Object.keys(per).length === 1 ? "person" : "people"}` + (asks > rows.length ? ` · ${asks} asks incl. repeats` : "");
+  document.getElementById("qlist").innerHTML = rows.length ? rows.slice(0, limit).map(q => `
+    <div class="q">
+      <div class="qmeta">
+        <span>${new Date(q.t).toLocaleString(undefined, { month: "short", day: "numeric", hour: "2-digit", minute: "2-digit", timeZone: "UTC" })} UTC</span>
+        ${q.lang ? `<span class="badge">${esc(q.lang)}</span>` : ""}
+        <span title="Pseudo-user: questions linked by template or a same-language follow-up citing the same paper">asker #${q.a}${per[q.a] > 1 ? ` · ${per[q.a]} questions here` : ""}</span>
+        ${q.n > 1 ? `<span>asked ${q.n}×</span>` : ""}
+        <a href="${esc(q.url)}" target="_blank" rel="noopener">open on sci-bot.ru ↗</a>
+      </div>
+      <div class="qtext" title="Click to expand">${esc(q.q)}</div>
+      <div class="qmore">
+        ${q.queries.length ? `<b>Searches the bot ran</b><ul>${q.queries.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
+        ${q.papers.length ? `<b>Papers it cited</b><ul>${q.papers.map(p => `<li>${p.doi
+          ? `<a href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">${esc(p.title || p.doi)}</a>` : esc(p.title)}</li>`).join("")}</ul>` : ""}
+      </div>
+    </div>`).join("") : `<div class="qempty">No questions match.</div>`;
+  document.querySelectorAll("#qlist .qtext").forEach(t => t.onclick = () => t.parentElement.classList.toggle("open"));
+  document.getElementById("qmore").hidden = rows.length <= limit;
 }
 </script>
 </body>
