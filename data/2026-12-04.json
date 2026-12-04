@@ -2112,6 +2112,195 @@
     ],
     "url": "https://sci-bot.ru/does-ais-exacerbate-the-reproducibility-57ee43ed"
   },
+  "/does-high-level-of-mental-6fa11b08": {
+    "answered_at_utc": "2026-12-04T22:02:23.109Z",
+    "first_seen_utc": "2026-12-04T22:08:08Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/15332985.2020.1832643",
+        "title": "Mental health literacy, self-efficacy, and stigma among college students",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.ajp.2024.104074",
+        "title": "Effectiveness of a mental health literacy module on stigma related mental health knowledge and behaviour among youth in two educational settings in Chennai, South India: A quasi-experimental study",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.pedn.2023.09.017",
+        "title": "The association of mental health literacy with mental well-being and help-seeking in young people: A systematic review and meta-analysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/07448481.2024.2404948",
+        "title": "College students’ utilization of the Internet to search for mental health information: Effects on mental health literacy, stigma, and help-seeking",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/19325037.2024.2422075",
+        "title": "The Longitudinal Implementation of a Mental Health Literacy Resource Among Grade 8 and 9 Students in a Catholic School Setting",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10567-024-00487-2",
+        "title": "Brief School-Based Interventions Targeting Student Mental Health or Well-Being: A Systematic Review and Meta-Analysis",
+        "year": 2024
+      },
+      {
+        "doi": "10.2174/2210676609666181204145835",
+        "title": "Is Knowledge Enough? The Relationship Between Mental Health Knowledge and Stigmatising Attitudes Among Australian Adolescents",
+        "year": 2020
+      },
+      {
+        "doi": "10.1111/eip.13109",
+        "title": "A systematic mapping review of interventions to improve adolescent mental health literacy, attitudes and behaviours",
+        "year": 2021
+      },
+      {
+        "doi": "10.1002/jcad.12178",
+        "title": "Self‐Stigma, Mental Health Literacy, and Attitudes Toward Seeking Psychological Help",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s00787-025-02648-2",
+        "title": "Mental health literacy interventions for female adolescents: a systematic review and meta-analysis",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Does higher mental health literacy reduce mental illness stigma among adolescents?",
+      "School-based mental health literacy interventions reduce stigma and improve help-seeking in adolescents: systematic review",
+      "Mental health literacy and stigmatizing attitudes among adolescents: cross-sectional associations and intervention evidence",
+      "Meta-analysis of mental health literacy interventions for adolescents and their effects on stigma reduction"
+    ],
+    "question": "Does high level of  mental health literacy decrease stigma among adolescents",
+    "topics": [
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/does-high-level-of-mental-6fa11b08"
+  },
+  "/find-peer-reviewed-papers-engineering-4f846c9c": {
+    "answered_at_utc": "2026-12-04T21:58:35.096Z",
+    "first_seen_utc": "2026-12-04T22:08:08Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1088/1742-6596/2010/1/012185",
+        "title": "Design of Ultrasonic Levitation Control System Based on FPGA",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.ultras.2025.107606",
+        "title": "Electro-acoustic study of airborne standing-wave acoustic levitators based on arrays of ultrasonic transducers",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.apacoust.2024.110040",
+        "title": "Enhancing acoustic levitation capacity through array geometry optimization",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ultras.2024.107454",
+        "title": "The resonant behavior of airborne standing-wave acoustic levitators based on arrays of ultrasonic transducers",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.apacoust.2025.110857",
+        "title": "The influence of actuator dynamics on the position of acoustically levitated particles",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/elconrus51938.2021.9396498",
+        "title": "Hardware and Software Design of the Ultrasonic Levitation System",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.ultras.2025.107743",
+        "title": "Characterizing ultrasonic standing wave fields by Schlieren imaging",
+        "year": 2025
+      },
+      {
+        "doi": "10.3390/app11072981",
+        "title": "Generating Airborne Ultrasonic Amplitude Patterns Using an Open Hardware Phased Array",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/uffc-js60046.2024.10793807",
+        "title": "Design and Implementation of a FPGA-Based Airborne Ultrasound Sensing and Radiation Phased Array Device",
+        "year": 2024
+      },
+      {
+        "doi": "10.1126/sciadv.abn7614",
+        "title": "High-speed acoustic holography with arbitrary scattering objects",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/toh.2021.3069976",
+        "title": "AUTD3: Scalable Airborne Ultrasound Tactile Display",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/ius62464.2025.11201503",
+        "title": "A modular and scalable system for the control of large multiple ultrasound arrays",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s44384-025-00040-7",
+        "title": "Experimental and numerical study of acoustic streaming in mid-air phased arrays",
+        "year": 2026
+      },
+      {
+        "doi": "10.1103/physrevapplied.18.034026",
+        "title": "Particle-Size Effect in Airborne Standing-Wave Acoustic Levitation: Trapping Particles at Pressure Antinodes",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/icra48891.2023.10160962",
+        "title": "Real-time Acoustic Holography with Iterative Unsupervised Learning for Acoustic Robotic Manipulation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jsamd.2024.100720",
+        "title": "Customized and high-performing acoustic levitators for contact-free experiments",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.apacoust.2021.108004",
+        "title": "Particle levitation and control in midair using wideband ultrasonic waves",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "FPGA implementation of 40 kHz airborne ultrasonic phased array acoustic levitator with multi-channel phase control",
+      "ultrasonic phased array levitation hardware driver board MOSFET half-bridge impedance matching transducer array",
+      "real-time algorithm for computing acoustic radiation force of phased array acoustic levitation with hundreds of transducers",
+      "calibration of transducer phase and amplitude variations in ultrasonic phased array acoustic levitator",
+      "low-cost microcontroller STM32 based 40 kHz phased array acoustic levitation board design",
+      "fast phase-only hologram computation for acoustic levitation real-time trajectory control embedded",
+      "open source design of a large ultrasonic phased array levitator with 256 transducers and custom PCB driver electronics",
+      "suppression of particle oscillation and acoustic streaming in ultrasonic acoustic levitation trap stability",
+      "acoustic levitation volumetric display with hundreds of transducers phase computation for moving particles along trajectories",
+      "experimental measurement of acoustic radiation force and trap stiffness in ultrasonic levitation using high-speed camera",
+      "mid-air ultrasonic haptics phased array of 256 transducers 40 kHz driving electronics phase control implementation",
+      "iterative angular spectrum method accelerated GPU computation of acoustic holograms for real-time particle manipulation levitation",
+      "individual transducer output variation measurement and phase amplitude compensation in airborne ultrasonic phased array",
+      "half-bridge resonant inverter with series inductor impedance matching for driving 40 kHz piezoelectric ultrasonic transducers in air",
+      "EtherCAT high-speed control system for a large ultrasonic phased array with many transducers mid-air haptics levitation",
+      "acoustic streaming effects on levitated particles in strong ultrasonic standing wave fields and strategies to reduce streaming",
+      "compact and inexpensive acoustic levitator implementation using a microcontroller to generate phase-shifted 40 kHz square waves for multiple channels",
+      "closed-loop feedback control of levitated particle position in ultrasonic phased array using camera tracking",
+      "OpenMPD open-source phased array platform for dynamic mid-air acoustic fields hardware and software architecture",
+      "comparison of microcontroller and FPGA platforms for generating multi-channel PWM signals with fine phase resolution in real-time control",
+      "Raspberry Pi Pico or ESP32 driving an array of ultrasonic transducers for acoustic levitation with software-defined phase control"
+    ],
+    "question": "Find peer-reviewed papers, engineering articles, and arXiv preprints (2020–2026) on 40 kHz airborne ultrasonic phased-array acoustic levitators. Exclude basic single-axis standing-wave levitators and foundational papers by Marzo (2015, 2017, 2018), Melde (2016), Hirayama (2019), and Fushimi (2020). Focus on three areas:\n1. Hardware & PCB architecture: comparisons between microcontroller (STM32, ESP32, RP2040) and FPGA implementations for multi-channel PWM phase generation, MOSFET gate driver circuits (half-bridge vs. full-bridge), impedance matching, and documented 64-to-256 transducer prototypes.\n2. Calibration & stability: measuring and compensating transducer-to-transducer phase/amplitude variations, mitigating acoustic streaming or particle oscillations, and experimental methods for measuring trap stiffness and acoustic radiation force.\n3. Real-time solvers: fast phase-shift calculation algorithms suitable for embedded systems or real-time 3D particle trajectory control.\n\nFor each source, provide the exact title, authors, publication year, DOI, a 2-sentence summary of its hardware parameters or experimental method, and direct open-access PDF or arXiv links.",
+    "topics": [
+      "Physics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/find-peer-reviewed-papers-engineering-4f846c9c"
+  },
   "/find-recent-comparative-studies-published-1348258c": {
     "answered_at_utc": "2026-12-04T04:56:00.868Z",
     "first_seen_utc": "2026-12-04T05:03:17Z",
