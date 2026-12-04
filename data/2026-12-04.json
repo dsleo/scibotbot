@@ -1347,6 +1347,83 @@
     ],
     "url": "https://sci-bot.ru/is-fpga-technology-good-choice-10fe1053"
   },
+  "/je-souhaite-dmontrer-que-la-e0c5b413": {
+    "answered_at_utc": "2026-12-04T10:05:08.538Z",
+    "first_seen_utc": "2026-12-04T10:10:33Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1111/j.1365-2958.2009.06669.x",
+        "title": "Roles of relSpn in stringent response, global regulation and virulence of serotype 2 Streptococcus pneumoniae D39",
+        "year": 2009
+      },
+      {
+        "doi": "10.1128/jb.00151-10",
+        "title": "Carbonic Anhydrase Is Essential forStreptococcus pneumoniaeGrowth in Environmental Ambient Air",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/s0923-2508(00)00174-1",
+        "title": "Phosphocholine of pneumococcal teichoic acids: role in bacterial physiology and pneumococcal infection",
+        "year": 2000
+      },
+      {
+        "doi": "10.1016/j.ijmm.2018.01.001",
+        "title": "Metabolic inventory of Streptococcus pneumoniae growing in a chemical defined environment",
+        "year": 2018
+      },
+      {
+        "doi": "10.1128/mbio.01858-14",
+        "title": "Regulation of the Arginine Deiminase System by ArgR2 Interferes with Arginine Metabolism and Fitness of Streptococcus pneumoniae",
+        "year": 2014
+      },
+      {
+        "doi": "10.3389/fmicb.2020.01842",
+        "title": "Regulation of (p)ppGpp and Its Homologs on Environmental Adaptation, Survival, and Pathogenicity of Streptococci",
+        "year": 2020
+      },
+      {
+        "doi": "10.1371/journal.pone.0188833",
+        "title": "Human pleural fluid is a potent growth medium for Streptococcus pneumoniae",
+        "year": 2017
+      },
+      {
+        "doi": "10.3389/fcimb.2016.00063",
+        "title": "Physiological Roles of the Dual Phosphate Transporter Systems in Low and High Phosphate Conditions and in Capsule Maintenance of Streptococcus pneumoniae D39",
+        "year": 2016
+      },
+      {
+        "doi": "10.1371/journal.pone.0058492",
+        "title": "Environmental and Nutritional Factors That Affect Growth and Metabolism of the Pneumococcal Serotype 2 Strain D39 and Its Nonencapsulated Derivative Strain R6",
+        "year": 2013
+      },
+      {
+        "doi": "10.1111/apm.13405",
+        "title": "The microenvironment in antibiotic susceptibility testing",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Milieu chimiquement défini à base de RPMI 1640 mimant l'environnement de l'hôte pour la croissance des bactéries pathogènes",
+      "rôle de relSpn dans la réponse stringente et la régulation globale chez Streptococcus pneumoniae",
+      "Milieu chimiquement défini à base de RPMI 1640 supplémenté en glucose, bicarbonate et choline pour mimer le milieu physiologique de l'hôte lors de la culture de streptocoques",
+      "Schultz 2014 chemically defined medium mimicking host environment based on RPMI 1640 for Streptococcus pneumoniae growth",
+      "Le bicarbonate et le CO2 sont nécessaires à la croissance de Streptococcus pneumoniae pour la fixation du carbone et la biosynthèse",
+      "La choline est un nutriment essentiel incorporé dans les acides teïchoïques du pneumocoque et nécessaire à sa croissance",
+      "Effet de la concentration de glucose sur la croissance du pneumocoque et la répression catabolique via CcpA",
+      "ArgR2 régule le système arginine désiminase chez Streptococcus pneumoniae et le métabolisme de l'arginine",
+      "réponse stringente et (p)ppGpp chez Streptococcus pneumoniae croissance en milieu défini et virulence",
+      "la calprotectine et la séquestration du zinc et du manganèse par l'hôte limitent la croissance du pneumocoque",
+      "régulation par la limitation en phosphate et régulon Pho chez Streptococcus pneumoniae transporteur Pst",
+      "auxotrophie de Streptococcus pneumoniae pour la glutamine, l'arginine et les acides aminés ramifiés lors de la croissance en milieu chimiquement défini"
+    ],
+    "question": "Je souhaite démontrer que la délétion de relSpn est délétère en chemically defined medium (CDM). Pour cela je compte reprendre la composiiton du CDM \"mimant l'hôte\" de Schultz et al. (2014) qui utilise le RPMI 1640 comme base. Est-ce que cela peut marcher?Pourquoi supplémenter le RPMI 1640 avec 30.5mM de glucose sachant qu'il en contient déjà 11mM, même question pour les 27mM de NaHCO3 (alors que déjà 24mM), 1.1mM glyicine (0.13mM), 0.24mM de choline chloride (0.021mM), 3.8mM de Na2HPO4 (23.8mM). Quel est le rationnel derrière ces ajouts?",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/je-souhaite-dmontrer-que-la-e0c5b413"
+  },
   "/je-suis-un-enseignant-chercheur-3528f833": {
     "answered_at_utc": "2026-12-04T01:21:21.609Z",
     "first_seen_utc": "2026-12-04T01:27:43Z",
