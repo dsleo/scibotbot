@@ -373,6 +373,165 @@
     ],
     "url": "https://sci-bot.ru/combustion-analysis-of-alternative-fuels-070a23c3"
   },
+  "/conduct-a-scientific-literature-search-781da969": {
+    "answered_at_utc": "2026-12-04T08:43:06.573Z",
+    "first_seen_utc": "2026-12-04T08:49:59Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1306/eg.07071717001",
+        "title": "High-resolution satellite imagery applied to monitoring revegetation of oil-sands-exploration well pads",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.envres.2026.123868",
+        "title": "Detecting disturbance and recovery in mining landscapes: A novel time-series framework based on improved LandTrendr and machine learning",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.rse.2015.08.020",
+        "title": "Tracking disturbance-regrowth dynamics in tropical forests using structural change detection and Landsat time series",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.rse.2024.114144",
+        "title": "Multi-sensor satellite imagery reveals spatiotemporal changes in peatland water table after restoration",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.scitotenv.2016.05.102",
+        "title": "Selection of forest species for the rehabilitation of disturbed soils in oil fields in the Ecuadorian Amazon",
+        "year": 2016
+      },
+      {
+        "doi": "10.1111/j.1469-1795.2012.00592.x",
+        "title": "Controlling access to oil roads protects forest cover, but not wildlife communities: a case study from the rainforest of<scp>Y</scp>asuní<scp>B</scp>iosphere<scp>R</scp>eserve (<scp>E</scp>cuador)",
+        "year": 2012
+      },
+      {
+        "doi": "10.3390/rs12071225",
+        "title": "Spatio-Temporal Analysis of Oil Spill Impact and Recovery Pattern of Coastal Vegetation and Wetland Using Multispectral Satellite Landsat 8-OLI Imagery and Machine Learning Models",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.ecoenv.2019.109654",
+        "title": "Estimating persistent oil contamination in tropical region using vegetation indices and random forest regression",
+        "year": 2019
+      },
+      {
+        "doi": "10.1002/rse2.130",
+        "title": "Ongoing forest disturbance in Guatemala's protected areas",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.rsase.2021.100622",
+        "title": "Analysis of trends and changes in the successional trajectories of tropical forest using the Landsat NDVI time series",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s40710-025-00781-3",
+        "title": "Spatiotemporal Analysis of Vegetation Health and Moisture Dynamics in Rehabilitated Mining Quarries Using Satellite Imagery",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.gloenvcha.2022.102621",
+        "title": "Assessing protected area’s carbon stocks and ecological structure at regional-scale using GEDI lidar",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/22797254.2018.1533793",
+        "title": "Monitoring long-term forest dynamics with scarce data: a multi-date classification implementation in the Ecuadorian Amazon",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "ecological recovery of vegetation following abandonment of oil and gas extraction infrastructure monitored with satellite remote sensing",
+      "satellite monitoring of vegetation recovery trajectories after mining disturbance using Landsat time series spectral indices",
+      "monitoring tropical forest recovery after disturbance using Landsat time series and reference forest sites",
+      "Sentinel-1 and Sentinel-2 SAR backscatter for monitoring wetland and peatland vegetation restoration",
+      "forest regeneration along abandoned oil access roads and well pads in Amazonian Ecuador and Peru",
+      "GEDI spaceborne lidar monitoring forest structure and canopy height recovery after disturbance",
+      "remote sensing assessment of vegetation recovery after oil spill contamination in tropical forest using vegetation indices",
+      "landscape metrics of forest fragmentation caused by oil and gas concessions in the Amazon and deforestation monitoring",
+      "land cover change and deforestation in the Maya Biosphere Reserve Petén Guatemala monitored with satellite imagery",
+      "chronosequence of secondary tropical dry forest succession mapped with Landsat time series and vegetation indices recovery rate",
+      "assessing recovery of regenerating tropical forest structure with GEDI lidar and Sentinel-2 in shifting cultivation landscapes",
+      "evaluating mine site rehabilitation success using Sentinel-2 time series compared with undisturbed reference vegetation",
+      "seasonally inundated tropical forest and wetland vegetation dynamics monitored with multi-temporal radar and optical satellite data in the Neotropics"
+    ],
+    "question": "Conduct a scientific literature search to identify peer-reviewed research articles that could serve as methodological references for a proposed study on ecological recovery following petroleum extraction at Campo Xan, located within Laguna del Tigre National Park, Guatemala. The proposed research seeks to develop a longitudinal geospatial monitoring framework for assessing vegetation regeneration, ecological recovery and landscape transformations following the cessation of hydrocarbon extraction. Prioritize empirical studies addressing:\n\n1. Ecological recovery following the abandonment, closure or decommissioning of oil and gas extraction infrastructure.\n2. Satellite-based monitoring of ecological succession in former extractive territories.\n3. Vegetation recovery in tropical forests, wetlands and seasonally inundated ecosystems.\n4. Restoration monitoring using Landsat, Sentinel-2, Sentinel-1, GEDI or comparable remote sensing datasets.\n5. Comparative assessments between disturbed areas and ecological reference sites.\n6. Longitudinal analysis of vegetation recovery trajectories using spectral indices, landscape metrics and statistical time series methods.\n7. Remote sensing approaches for monitoring restoration following mining or other industrial disturbances, where the methodology could be transferred to petroleum extraction sites.\n\nIdentify between 8 and 12 highly relevant peer-reviewed articles, prioritizing original empirical research over general review articles. For each publication, provide:\n\n- Geographic and ecological context.\n- Research objectives.\n- Satellite datasets and spatial resolution.\n- Temporal extent of the study.\n- Spectral indices and ecological indicators.\n- Statistical and geospatial methodologies.\n- Reference ecosystem selection criteria.\n- Validation procedures.\n- Principal methodological limitations.\n- Applicability to Campo Xan.\n\nIdentify the three most suitable articles for methodological replication and explain why their research designs could be adapted to this study. Additionally,",
+    "topics": [
+      "Earth science",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/conduct-a-scientific-literature-search-781da969"
+  },
+  "/decapitation-of-enemy-2b2a0d58": {
+    "answered_at_utc": "2026-12-04T08:47:45.810Z",
+    "first_seen_utc": "2026-12-04T08:49:59Z",
+    "lang": "tr",
+    "papers": [
+      {
+        "doi": "10.1162/isec_a_00075",
+        "title": "Targeting Top Terrorists: How Leadership Decapitation Contributes to Counterterrorism",
+        "year": 2012
+      },
+      {
+        "doi": "10.1162/isec_a_00076",
+        "title": "Does Decapitation Work? Assessing the Effectiveness of Leadership Targeting in Counterinsurgency Campaigns",
+        "year": 2012
+      },
+      {
+        "doi": "10.1080/09636410903369068",
+        "title": "When Heads Roll: Assessing the Effectiveness of Leadership Decapitation",
+        "year": 2009
+      },
+      {
+        "doi": "10.1162/isec_a_00157",
+        "title": "Attacking the Leader, Missing the Mark: Why Terrorist Groups Survive Decapitation Strikes",
+        "year": 2014
+      },
+      {
+        "doi": "10.1177/00223433231164442",
+        "title": "A theory of jihadist beheadings",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.ijlcj.2018.02.002",
+        "title": "A social semiotics analysis of Islamic State's use of beheadings: Images of power, masculinity, spectacle and propaganda",
+        "year": 2018
+      },
+      {
+        "doi": "10.1111/1468-2346.12341",
+        "title": "‘Beyond anything we have ever seen’: beheading videos and the visibility of violence in the war against ISIS",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/03050629.2020.1719406",
+        "title": "Too central to fail? Terror networks and leadership decapitation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1177/00220027221126080",
+        "title": "Targeting Quality or Quantity? The Divergent Effects of Targeting Upper Verses Lower-Tier Leaders of Militant Organizations",
+        "year": 2022
+      },
+      {
+        "doi": "10.1086/680209",
+        "title": "How Does Leadership Decapitation Affect Violence? The Case of Drug Trafficking Organizations in Mexico",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "Does decapitation of terrorist group leaders reduce or increase group violence and organizational resilience?",
+      "Beheading of enemies in jihadist propaganda and its strategic communication function"
+    ],
+    "question": "decapitation of enemy",
+    "topics": [
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/decapitation-of-enemy-2b2a0d58"
+  },
   "/define-key-concepts-and-summarize-20fd17f6": {
     "answered_at_utc": "2026-12-04T08:36:16.966Z",
     "first_seen_utc": "2026-12-04T08:40:23Z",
