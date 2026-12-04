@@ -594,6 +594,85 @@
     ],
     "url": "https://sci-bot.ru/decapitation-of-enemy-2b2a0d58"
   },
+  "/deep-learning-models-for-robust-32f54c48": {
+    "answered_at_utc": "2026-12-04T11:58:41.532Z",
+    "first_seen_utc": "2026-12-04T12:01:15Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1007/s11263-023-01778-x",
+        "title": "Adversarial Learning Domain-Invariant Conditional Features for Robust Face Anti-spoofing",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.engappai.2023.107600",
+        "title": "Multimodal contrastive learning for face anti-spoofing",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11760-024-03169-2",
+        "title": "A deep face spoof detection framework using multi-level ELBPs and stacked LSTMs",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11760-023-02818-2",
+        "title": "An effective facial spoofing detection approach based on weighted deep ensemble learning",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/tifs.2025.3586506",
+        "title": "G2V2former: Graph Guided Video Vision Transformer for Face Anti-Spoofing",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/wacv56688.2023.00604",
+        "title": "Domain Invariant Vision Transformer Learning for Face Anti-spoofing",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11390-024-4164-7",
+        "title": "Face Anti-Spoofing with Unknown Attacks: A Comprehensive Feature Extraction and Representation Perspective",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11042-024-18880-y",
+        "title": "CNN-LPQ: convolutional neural network combined to local phase quantization based approach for face anti-spoofing",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/icip49359.2023.10222356",
+        "title": "Robust Face Anti-Spoofing Framework with Convolutional Vision Transformer",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/rait65068.2025.11089345",
+        "title": "Advanced Face and Liveness Detection in real-time using multi-model learning to combat Spoofing Attack",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/scecs65243.2025.11065237",
+        "title": "Lightweight Face Anti-spoofing Network Based on Multi-modal Feature Fusion",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/978-3-031-31407-0_28",
+        "title": "Two Stream RGB-LBP Based Transfer Learning Model for Face Anti-spoofing",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Deep learning models for robust facial liveness detection and face anti-spoofing",
+      "vision transformer based face anti-spoofing with temporal modelling and generalization to unseen attacks",
+      "adversarial attacks and robustness of face anti-spoofing liveness detectors against physical and digital attacks",
+      "few-shot and self-supervised learning with vision-language models for face anti-spoofing under limited data",
+      "lightweight real-time face liveness detection deployment on mobile and edge devices with efficient neural networks"
+    ],
+    "question": "Deep learning models for robust facial liveness detection",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/deep-learning-models-for-robust-32f54c48"
+  },
   "/define-key-concepts-and-summarize-20fd17f6": {
     "answered_at_utc": "2026-12-04T08:36:16.966Z",
     "first_seen_utc": "2026-12-04T08:40:23Z",
@@ -2869,6 +2948,144 @@
       "Psychology"
     ],
     "url": "https://sci-bot.ru/soundscapes-humans-and-their-acoustic-416932f0"
+  },
+  "/thermodynamic-assessment-of-cooling-towers-d2d77e44": {
+    "answered_at_utc": "2026-12-04T11:54:44.234Z",
+    "first_seen_utc": "2026-12-04T12:01:15Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1002/er.1158",
+        "title": "Thermodynamic study of wet cooling tower performance",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.applthermaleng.2010.11.019",
+        "title": "Exergy transfer and parametric study of counter flow wet cooling towers",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.jclepro.2023.136623",
+        "title": "Evaluating the use of rice residue ash in cement-based industries in the Philippines – Greenhouse gas reduction, transportation, and cost assessment",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.enconman.2022.115980",
+        "title": "Influences of climatic environment on the geothermal power generation potential",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/0375-6505(85)90074-4",
+        "title": "Tongonan I geothermal power development, Philippines",
+        "year": 1985
+      },
+      {
+        "doi": "10.1016/j.ijheh.2013.08.002",
+        "title": "Assessing the environmental health relevance of cooling towers – A systematic review of legionellosis outbreaks",
+        "year": 2014
+      },
+      {
+        "doi": "10.1115/power2015-49201",
+        "title": "Water Consumption of Cooling Towers in Different Climatic Zones of the U. S.",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/icast1.2018.8751530",
+        "title": "Effects of Cooling Tower Performance to Water Cooled Chiller Energy Use: a Case Study toward Energy Conservation of Office Building",
+        "year": 2018
+      },
+      {
+        "doi": "10.4028/www.scientific.net/amr.765-767.793",
+        "title": "Numerical Modelling of the Coastal Thermal Water Transport for CALACA Power Plant, the Philippines",
+        "year": 2013
+      },
+      {
+        "doi": "10.1039/c9ee02058f",
+        "title": "Vulnerability of existing and planned coal-fired power plants in Developing Asia to changes in climate and water resources",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/ieom.2015.7093852",
+        "title": "Energy management options in a fertilizer manufacturing plant",
+        "year": 2015
+      },
+      {
+        "doi": "10.1039/c5ew00026b",
+        "title": "The consumptive water footprint of electricity and heat: a global assessment",
+        "year": 2015
+      },
+      {
+        "doi": "10.1051/matecconf/201711102011",
+        "title": "Towards Cooling Tower Efficiency-An Energy Audit Approach",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/gecost55694.2022.10010618",
+        "title": "Numerical Modeling of a Novel Ejector Combined Flash-Binary Geothermal Power Cycle for Maibarara Geothermal Power Plant in Santo Tomas, Batangas, Philippines",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/icue63019.2024.10795622",
+        "title": "Building Energy Performance Benchmarking: Current Methods, Applications, and Implications for the Philippines",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.heliyon.2023.e16048",
+        "title": "Energy characterization of residential and office buildings in a tropical location",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.enconman.2009.09.027",
+        "title": "Reducing water consumption of an industrial plant cooling unit using hybrid cooling tower",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.applthermaleng.2017.07.069",
+        "title": "Retrofit of a wet cooling tower in order to reduce water and fan power consumption using a wet/dry approach",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/gpecom61896.2024.10582729",
+        "title": "Path to Net Zero: 2030 Greenhouse Gas (GHG) Emission Projections for the Philippine Power Generation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.geothermics.2019.101774",
+        "title": "Exploring public engagement and social acceptability of geothermal energy in the Philippines: A case study on the Makiling-Banahaw Geothermal Complex",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41586-023-05911-1",
+        "title": "Increased heat risk in wet climate induced by urban humid heat",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/hnicem.2017.8269505",
+        "title": "Energy audit and analysis of the electricity consumption of an educational building in the Philippines for smart consumption",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "Thermodynamic analysis of cooling tower heat and mass transfer, cooling efficiency and approach to wet bulb temperature",
+      "Energy efficiency potential and waste heat recovery in the industrial sector of the Philippines",
+      "Geothermal power plants in the Philippines and cooling tower performance in geothermal binary and flash plants",
+      "Legionella risk and drift emission from cooling towers and environmental health impact",
+      "Cooling tower performance under hot and humid tropical climate with high wet bulb temperature water savings",
+      "Thermal discharge and cooling water use of coal-fired power plants in the Philippines and effects on Laguna de Bay",
+      "Energy audit of manufacturing plants in the Philippines and energy efficiency opportunities in industry",
+      "Water footprint and cooling water demand of electricity generation in the Philippines energy water nexus",
+      "Performance evaluation of an existing cooling tower in a Philippine industrial plant case study",
+      "Energy use intensity and chiller plant efficiency of office buildings in Metro Manila Philippines tropical climate",
+      "Cooling tower water saving and plume abatement by hybrid dry-wet cooling and optimized cycles of concentration blowdown reduction",
+      "Increasing wet bulb temperature and humid heat extremes in Southeast Asia under climate change",
+      "Energy Efficiency and Conservation Act of the Philippines implementation of energy audits in designated establishments"
+    ],
+    "question": "Thermodynamic Assessment of Cooling Towers in Philippine Industries. A report on energy/mass transfer, efficiency, and environmental impact of cooling towers in the Philippine setting. Use specific Philippine industry data.",
+    "topics": [
+      "Earth science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/thermodynamic-assessment-of-cooling-towers-d2d77e44"
   },
   "/think-about-these-barriers-to-e9304965": {
     "answered_at_utc": "2026-12-04T08:54:56.898Z",
