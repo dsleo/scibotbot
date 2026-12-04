@@ -765,6 +765,97 @@
     ],
     "url": "https://sci-bot.ru/can-you-search-for-the-2e5511ab"
   },
+  "/clinical-observation-of-auricular-seed-0146d616": {
+    "answered_at_utc": "2026-12-04T15:32:47.775Z",
+    "first_seen_utc": "2026-12-04T15:42:31Z",
+    "lang": "vi",
+    "papers": [
+      {
+        "doi": "10.1007/s00520-024-08768-w",
+        "title": "Auriculotherapy and acupuncture treatments for chemotherapy-induced nausea and vomiting: a multicenter clinical trial",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ctcp.2016.06.006",
+        "title": "The effect of auricular acupressure on nausea and vomiting caused by chemotherapy among breast cancer patients",
+        "year": 2016
+      },
+      {
+        "doi": "10.1155/2014/430796",
+        "title": "Current Evidence on Auricular Therapy for Chemotherapy‐Induced Nausea and Vomiting in Cancer Patients: A Systematic Review of Randomized Controlled Trials",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.esmoop.2023.102195",
+        "title": "2023 MASCC and ESMO guideline update for the prevention of chemotherapy- and radiotherapy-induced nausea and vomiting",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.cnre.2016.06.004",
+        "title": "Application of auricular acupoints therapy in relieving the gastrointestinal side effects induced by chemotherapy: an integrative review",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.ctim.2024.103124",
+        "title": "Effect of non-pharmacological interventions on chemotherapy induced delayed nausea and vomiting for tumors: A systematic review and Bayesian network meta-analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ijnurstu.2017.02.014",
+        "title": "Effects of acupressure on chemotherapy-induced nausea and vomiting-a systematic review with meta-analyses and trial sequential analysis of randomized controlled trials",
+        "year": 2017
+      },
+      {
+        "doi": "10.7475/kjan.2014.26.3.330",
+        "title": "Effects of Auricular Acupressure on Chemotherapy-induced Nausea, Vomiting, and Serum Serotonin Level",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.eujim.2025.102484",
+        "title": "Auricular acupressure for nausea and vomiting in breast cancer: Feasibility outcomes from a Phase II trial with embedded qualitative insights",
+        "year": 2025
+      },
+      {
+        "doi": "10.1002/cam4.5962",
+        "title": "Acupuncture for the prevention of chemotherapy‐induced nausea and vomiting in cancer patients: A systematic review and meta‐analysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.ctrv.2023.102512",
+        "title": "Efficacy and safety of antiemetic regimens for highly emetogenic chemotherapy-induced nausea and vomiting: A systematic review and network meta-analysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.ejca.2025.115451",
+        "title": "Going beyond the 2023 MASCC and ESMO guideline update for the prevention of chemotherapy- and radiotherapy-induced nausea and vomiting",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ctim.2020.102502",
+        "title": "Development and validation of an evidence-based auricular acupressure intervention for managing chemotherapy-induced nausea and vomiting in breast cancer patients",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s00520-019-04682-8",
+        "title": "Auricular acupressure: reducing side effects of chemotherapy in women with ovarian cancer",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "Auricular seed embedding combined with antiemetic drugs for chemotherapy-induced nausea and vomiting clinical observation",
+      "Auricular acupressure with vaccaria seeds reduces chemotherapy-induced nausea and vomiting in cancer patients randomized controlled trial",
+      "MASCC ESMO antiemetic guideline update prevention of chemotherapy-induced nausea and vomiting in adults",
+      "auricular point seed pressing therapy combined with ondansetron and dexamethasone for nausea and vomiting in cisplatin chemotherapy patients",
+      "auricular acupressure therapy as adjunct to standard antiemetics improves quality of life in patients receiving chemotherapy meta-analysis",
+      "systematic review and meta-analysis of auricular acupressure combined with antiemetic drugs improving total effective rate in chemotherapy-induced nausea and vomiting",
+      "auricular acupressure with Vaccaria seeds versus sham auricular acupressure for acute and delayed CINV in breast cancer receiving anthracycline cyclophosphamide"
+    ],
+    "question": "Clinical observation of auricular seed embedding combined with antiemetic drugs in treating chemotherapy-induced nausea and vomiting",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/clinical-observation-of-auricular-seed-0146d616"
+  },
   "/combustion-analysis-of-alternative-fuels-070a23c3": {
     "answered_at_utc": "2026-12-04T04:20:40.789Z",
     "first_seen_utc": "2026-12-04T04:28:16Z",
@@ -3430,6 +3521,74 @@
       "Humanities"
     ],
     "url": "https://sci-bot.ru/mithraism-and-its-connection-with-ea7e976a"
+  },
+  "/papers-on-the-basic-modelling-532c365e": {
+    "answered_at_utc": "2026-12-04T15:38:23.930Z",
+    "first_seen_utc": "2026-12-04T15:42:31Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/cspa52141.2021.9377274",
+        "title": "Mathematical Modelling and PID Controller Design for Two DOF Gimbal System",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/icsc57768.2022.9993898",
+        "title": "Modelling and Simulation of 2 DOF Gimbal System with Experimental System Identification",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/aero.2008.4526568",
+        "title": "Robust Control Design for a Two-axis Gimbaled Stabilization System",
+        "year": 2008
+      },
+      {
+        "doi": "10.5772/56963",
+        "title": "Research on the Cross-Coupling of a Two Axes Gimbal System with Dynamic Unbalance",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.rcim.2009.11.012",
+        "title": "Application of position and inertial-rate control to a 2-DOF gyroscopic platform",
+        "year": 2010
+      },
+      {
+        "doi": "10.1109/icar46387.2019.8981662",
+        "title": "Adaptive Control of an Unbalanced Two-Axis Gimbal for Application to Inertially Stabilized Platforms",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/red-uas.2015.7441037",
+        "title": "Sliding mode line-of-sight stabilization of a two-axes gimbal system",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/03772063.2016.1229581",
+        "title": "Stabilization of the Two-Axis Gimbal System Based on an Adaptive Fractional-Order Sliding-Mode Controller",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/iccas.2007.4406614",
+        "title": "The digital anti-windup LQG/LTR controller design for a two axis gimbal system",
+        "year": 2007
+      },
+      {
+        "doi": "10.1007/s11044-025-10110-z",
+        "title": "Stabilization of two-axis line-of-sight system using active disturbance rejection control",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "basic modelling and control of a two-degree-of-freedom gimbal system",
+      "dynamic modeling and control of a two-axis inertially stabilized gimbal platform with cross-coupling and friction",
+      "sliding mode control design for a two-axis gimbal stabilization system",
+      "linear quadratic regulator and LQG control of a two-axis gimbal system"
+    ],
+    "question": "papers on the basic modelling and control of 2-dof gimbal",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/papers-on-the-basic-modelling-532c365e"
   },
   "/preparation-of-calcium-sulfate-hemihydrate-62dc0586": {
     "answered_at_utc": "2026-12-04T05:08:35.341Z",
