@@ -691,6 +691,88 @@
     ],
     "url": "https://sci-bot.ru/define-key-concepts-and-summarize-20fd17f6"
   },
+  "/derive-out-the-math-for-1184d7ef": {
+    "answered_at_utc": "2026-12-04T09:57:27.505Z",
+    "first_seen_utc": "2026-12-04T10:00:31Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.najef.2022.101837",
+        "title": "Building optimal regime-switching portfolios",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/14697688.2021.1889650",
+        "title": "Mean–variance portfolio selection under partial information with drift uncertainty",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s00291-024-00786-8",
+        "title": "Bayesian learning in dynamic portfolio selection under a minimax rule",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.econmod.2024.106981",
+        "title": "Improving minimum-variance portfolio through shrinkage of large covariance matrices",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/rfs/hhy060",
+        "title": "Option Pricing of Earnings Announcement Risks",
+        "year": 2018
+      },
+      {
+        "doi": "10.1111/jofi.12028",
+        "title": "How Wise Are Crowds? Insights from Retail Orders and Stock Returns",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.pacfin.2014.06.002",
+        "title": "Investor attention, information diffusion and industry returns",
+        "year": 2014
+      },
+      {
+        "doi": "10.1137/18m1209611",
+        "title": "Time-Consistent Mean-Variance Pairs-Trading Under Regime-Switching Cointegration",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.inffus.2022.10.025",
+        "title": "Multi-source aggregated classification for stock price movement prediction",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/1350486x.2026.2620089",
+        "title": "Optimal Trading under Instantaneous and Persistent Price Impact, Predictable Returns and Multiscale Stochastic Volatility",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s10479-024-06349-y",
+        "title": "Dynamic Tail Risk Connectedness between Artificial Intelligence and Fintech Stocks",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "optimal dynamic portfolio choice under regime switching, parameter uncertainty, and nonstationary asset returns",
+      "Bayesian robust optimal portfolio choice with unknown drift and covariance estimation error under partial information",
+      "Bayesian learning and optimal Kelly portfolio with parameter uncertainty and shrinkage covariance estimation",
+      "shrinkage estimation of large covariance matrices with short sample histories and high dimensionality in portfolio optimization",
+      "option-implied jump risk and earnings announcement return predictability in equity options",
+      "retail investor order flow and attention predict stock returns and slow information diffusion",
+      "limited investor attention and gradual information diffusion across correlated stocks and industries",
+      "artificial intelligence stocks high beta sector and macroeconomic comovement with the business cycle",
+      "high beta stocks and the beta anomaly in cross-sectional stock returns",
+      "cointegration breakdown and pairs trading strategy with structural breaks and regime changes",
+      "multimodal machine learning fusion of alternative data for portfolio optimization and trading signals",
+      "optimal trading with transaction costs and drawdown constraints under regime switching and jumps",
+      "artificial intelligence stock market concentration and valuation bubble risk high beta technology sector"
+    ],
+    "question": "derive out the math for an optimal trading strategy around the ai trade, which is nonstationary, retail dominated, poor information diffusion, a high beta leading sector, has lots of correlations with a lot of the economy, requires multimodal optimization across a bunch of different info types, has inverse drifts and drawdowns, Options price a large, predictable earnings jump, Covariance and mean estimates are extremely noisy with short histories, Cointegration and pairs relationships break",
+    "topics": [
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/derive-out-the-math-for-1184d7ef"
+  },
   "/find-recent-comparative-studies-published-1348258c": {
     "answered_at_utc": "2026-12-04T04:56:00.868Z",
     "first_seen_utc": "2026-12-04T05:03:17Z",
