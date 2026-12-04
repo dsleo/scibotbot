@@ -55,6 +55,68 @@
     ],
     "url": "https://sci-bot.ru/adult-seabirds-can-have-a-22e1efa2"
   },
+  "/basics-of-spatio-temporal-best-0313cd3a": {
+    "answered_at_utc": "2026-12-04T09:00:02.405Z",
+    "first_seen_utc": "2026-12-04T09:10:04Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.3390/ijgi7080313",
+        "title": "Multidimensional Arrays for Analysing Geoscientific Data",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41467-020-19160-7",
+        "title": "The misuse of colour in science communication",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/mcse.2021.3059437",
+        "title": "Cloud-Native Repositories for Big Scientific Data",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41556-025-01684-z",
+        "title": "A checklist for designing and improving the visualization of scientific data",
+        "year": 2025
+      },
+      {
+        "doi": "10.1559/152304003100010956",
+        "title": "Projecting Global Datasets to Achieve Equal Areas",
+        "year": 2003
+      },
+      {
+        "doi": "10.1080/15230406.2018.1512421",
+        "title": "In-depth examination of spatiotemporal figures in open reproducible research",
+        "year": 2018
+      },
+      {
+        "doi": "10.3390/jmse7040110",
+        "title": "Analysis and Visualization of Coastal Ocean Model Data in the Cloud",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/b978-0-443-31574-9.00026-7",
+        "title": "Spatiotemporal multidimensional data cubes for EO big data: Analysis and visualization",
+        "year": 2026
+      }
+    ],
+    "queries": [
+      "best practices for reproducible scientific data analysis and visualization in Python using xarray for multidimensional geospatial data",
+      "perceptually uniform colour maps and best practices for scientific data visualization",
+      "Pangeo open-source Python ecosystem with xarray and Dask for analyzing large climate datasets in the cloud",
+      "checklist of guidelines for designing clear and honest scientific figures and graphs",
+      "how map projection choices distort area and distance when displaying global gridded geospatial data",
+      "examining spatiotemporal figures in open reproducible research how maps in time series panels are generated",
+      "how to analyze and visualize time-varying gridded ocean model output using Python in a cloud environment"
+    ],
+    "question": "Basics of Spatio temporal best practices with python, xarray, matplotlib . For scientific analysis and figure plotting",
+    "topics": [
+      "Computer science",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/basics-of-spatio-temporal-best-0313cd3a"
+  },
   "/build-a-practical-matrix-linking-999533f7": {
     "answered_at_utc": "2026-12-04T05:39:58.775Z",
     "first_seen_utc": "2026-12-04T05:48:54Z",
@@ -806,6 +868,78 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/find-the-paper-about-biodosimetry-81f6ec2f"
+  },
+  "/find-the-paper-about-chromosomal-2c52d919": {
+    "answered_at_utc": "2026-12-04T09:05:39.669Z",
+    "first_seen_utc": "2026-12-04T09:10:04Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1667/rr14125.1",
+        "title": "Chromosome Aberrations Determined by FISH in Radiation Workers from the Sellafield Nuclear Facility",
+        "year": 2015
+      },
+      {
+        "doi": "10.1177/1559325819840852",
+        "title": "Rapid and High-Throughput Detection of Peripheral Blood Chromosome Aberrations in Radiation Workers",
+        "year": 2019
+      },
+      {
+        "doi": "10.1093/rpd/ncad053",
+        "title": "A preliminary report on retrospective dose assessment by FISH translocation assay in FDNPP Nuclear Emergency Worker Study (NEWS)",
+        "year": 2023
+      },
+      {
+        "doi": "10.1667/rr13413.1",
+        "title": "Association of Chromosome Translocation Rate with Low Dose Occupational Radiation Exposures in U.S. Radiologic Technologists",
+        "year": 2014
+      },
+      {
+        "doi": "10.1088/1361-6498/ab4686",
+        "title": "Assessment of working environment and personal dosimeter-wearing\n                    compliance of industrial radiographers based on chromosome aberration\n                    frequencies",
+        "year": 2019
+      },
+      {
+        "doi": "10.1667/rr3214",
+        "title": "FISH Chromosome Aberration Analysis on Retired Radiation Workers from the Sellafield Nuclear Facility",
+        "year": 2004
+      },
+      {
+        "doi": "10.1080/09553002.2018.1427903",
+        "title": "Twenty years of FISH-based translocation analysis for retrospective ionizing radiation biodosimetry",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.mrrev.2019.108287",
+        "title": "Retrospective biodosimetry techniques: Focus on cytogenetics assays for individuals exposed to ionizing radiation",
+        "year": 2020
+      },
+      {
+        "doi": "10.3892/mmr.2016.5265",
+        "title": "A semi-automated FISH-based micronucleus-centromere assay for biomonitoring of hospital workers exposed to low doses of ionizing radiation",
+        "year": 2016
+      },
+      {
+        "doi": "10.1093/rpd/ncu351",
+        "title": "A follow-up cytogenetic study of workers highly exposed inside the Chernobyl sarcophagus",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "Chromosomal translocations detected by FISH in radiation workers",
+      "chromosome translocations measured by fluorescence in situ hybridization in occupationally radiation-exposed workers recent study",
+      "stable chromosome translocations FISH frequency in nuclear power plant workers retrospective biodosimetry 2018",
+      "FISH chromosome painting translocation analysis in hospital radiation workers occupational exposure low dose",
+      "chromosome translocation FISH biodosimetry radiation workers Chernobyl cleanup workers follow-up study 2020",
+      "translocation frequency measured by FISH in peripheral blood lymphocytes of radiation workers dose response age effect",
+      "mFISH and FISH translocation assay for retrospective biodosimetry in occupationally exposed individuals recent developments",
+      "retrospective biodosimetry by chromosome translocation FISH in workers exposed to ionizing radiation after 2016"
+    ],
+    "question": "Find the paper about “Chromosomal translocations using FISH in radiation workers” over the last 12 years (2016-2027)",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/find-the-paper-about-chromosomal-2c52d919"
   },
   "/find-the-paper-about-dna-97f99b9c": {
     "answered_at_utc": "2026-12-04T03:16:18.723Z",
