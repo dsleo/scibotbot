@@ -4330,5 +4330,89 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/write-a-concise-quantitative-technical-9650bcbf"
+  },
+  "/you-are-a-kol-in-ef68175e": {
+    "answered_at_utc": "2026-12-04T11:46:52.372Z",
+    "first_seen_utc": "2026-12-04T11:50:52Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s11274-024-03993-1",
+        "title": "Unveiling the potential of specific growth rate control in fed-batch fermentation: bridging the gap between product quantity and quality",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41564-024-01671-4",
+        "title": "From sustainable feedstocks to microbial foods",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s44222-025-00370-x",
+        "title": "Bioengineering a live biotherapeutic product from bench to business",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41587-025-02767-w",
+        "title": "Addendum: Carbon-negative production of acetone and isopropanol by gas fermentation at industrial pilot scale",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.copbio.2022.102868",
+        "title": "Cell-free enzyme cascades — application and transition from development to industrial implementation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.biortech.2025.133286",
+        "title": "Leveraging artificial intelligence for efficient microbial production",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/s44222-023-00076-y",
+        "title": "Systems metabolic engineering of microorganisms for food and cosmetics production",
+        "year": 2023
+      },
+      {
+        "doi": "10.1002/bit.26259",
+        "title": "Cell‐controlled hybrid perfusion fed‐batch CHO cell process provides significant productivity improvement over conventional fed‐batch cultures",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/s41564-024-01896-3",
+        "title": "A decade of advances in human gut microbiome-derived biotherapeutics",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.tibtech.2025.08.003",
+        "title": "Food production from air: gas precision fermentation with hydrogen-oxidising bacteria",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.eist.2025.101027",
+        "title": "Business model innovation in food system transitions: An exploratory case study of fermentation firms",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41551-025-01452-2",
+        "title": "A live, programmable microbiota therapeutic disables virulence in gut pathogens",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Process intensification strategies in industrial fermentation that increase product titer, rate and yield",
+      "Precision fermentation for producing animal-free proteins and food ingredients at industrial scale",
+      "Engineered live biotherapeutic products and microbiome-based biomanufacturing of therapeutics inside the gut",
+      "Gas fermentation using acetogenic bacteria to convert industrial waste gases into ethanol and chemicals at commercial scale",
+      "Cell-free biosynthesis and enzymatic cascade platforms for high-yield production of chemicals outperforming whole cells",
+      "Machine learning and automated high-throughput strain engineering accelerate microbial cell factory design and improve production titers",
+      "Metabolic engineering of microbial cell factories for high-titer production of human milk oligosaccharides",
+      "Continuous and perfusion bioprocessing with cell retention increases volumetric productivity of biologics compared with fed-batch",
+      "Industry landscape of companies using fermentation to produce food ingredients and their product pipelines"
+    ],
+    "question": "You are a KOL in biomanufacturing / bioprocessing, and an entrepreneur with extensive experience in business / finance. Summarize the most innovative modalities that maximize current yields of products derived from fermentation or other processes (microbiome-related biomanufacturing technologies), and mention the companies that have published the most in the field over the past 3 years.",
+    "topics": [
+      "Biomedicine",
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/you-are-a-kol-in-ef68175e"
   }
 }
