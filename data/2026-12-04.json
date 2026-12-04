@@ -2978,6 +2978,100 @@
     ],
     "url": "https://sci-bot.ru/to-what-extent-can-a-0efa9480"
   },
+  "/tokenizer-free-language-models-on-1abbd3f6": {
+    "answered_at_utc": "2026-12-04T11:29:36.857Z",
+    "first_seen_utc": "2026-12-04T11:31:04Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.neunet.2024.106550",
+        "title": "Arithmetic with language models: From memorization to computation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/sds60720.2024.00049",
+        "title": "Towards Analysis and Interpretation of Large Language Models for Arithmetic Reasoning",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10115-024-02216-1",
+        "title": "Targeted training for numerical reasoning with large language models",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10994-024-06681-1",
+        "title": "ArithmeticGPT: empowering small-size large language models with advanced arithmetic skills",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10590-019-09243-8",
+        "title": "Optimizing segmentation granularity for neural machine translation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/fllm67465.2025.11390956",
+        "title": "Tokenization Disparities as Infrastructure Bias: How Subword Systems Create Inequities in LLM Access and Efficiency",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s41870-025-02454-8",
+        "title": "Performance evaluation of tokenizers in large language models for the Assamese language",
+        "year": 2025
+      },
+      {
+        "doi": "10.1145/3443279.3443310",
+        "title": "Character-Level Transformer-Based Neural Machine Translation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/mapr67746.2025.11133907",
+        "title": "In Defense of Character-Level Answer Generation Methods for Text-based Visual Question Answering",
+        "year": 2025
+      },
+      {
+        "doi": "10.1186/s41235-022-00409-2",
+        "title": "Syntactic chunking reveals a core syntactic representation of multi-digit numbers, which is generative and automatic",
+        "year": 2022
+      },
+      {
+        "doi": "10.1037/a0027635",
+        "title": "The place-value of a digit in multi-digit numbers is processed automatically.",
+        "year": 2012
+      },
+      {
+        "doi": "10.1007/s10032-020-00360-2",
+        "title": "Translating math formula images to LaTeX sequences using deep neural networks with sequence-level training",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "Do tokenizer-free byte-level and character-level language models outperform subword tokenization on arithmetic tasks?",
+      "How does number tokenization affect the arithmetic and mathematical reasoning abilities of large language models?",
+      "Training language models directly on raw bytes without a tokenizer",
+      "A survey of tokenization methods and their impact on large language model performance",
+      "Length generalization of transformers on multi-digit addition and digit-wise number encoding",
+      "Byte pair encoding subword vocabulary design and its effect on downstream task performance",
+      "Numerical reasoning and number understanding abilities of large language models survey benchmark",
+      "Pixel-based language model that processes text rendered as images instead of tokens",
+      "Positional number representation such as abacus or scientific notation improves neural network arithmetic learning",
+      "Transformers learn modular addition algorithms mechanisms grokking interpretability",
+      "Numerals are split into inconsistent subword tokens which harms language model handling of numbers",
+      "How people group digits and process place value in multi-digit numbers",
+      "Character-level and byte-level models avoid out-of-vocabulary problems of word and subword tokenization",
+      "Does splitting numbers into single digits instead of whole-number tokens change how well language models add and multiply?",
+      "Comparing tokenization granularity word subword character and byte-level units for neural machine translation and language modeling",
+      "Large language models memorize multiplication tables and fail on arithmetic with unseen numbers",
+      "Representing numbers digit by digit helps neural networks generalize arithmetic to longer operands",
+      "Tokenization is a bottleneck for multi-digit arithmetic in large language models and digit-level tokens improve accuracy",
+      "Recognizing mathematical expressions from images and converting them into LaTeX markup sequences",
+      "Why transformers fail at long addition and how carry propagation and digit position affect learned arithmetic algorithms"
+    ],
+    "question": "Tokenizer-free language models on arithmetic, digits and mathematical notation\nAlready have: Xue et al. 2021, ByT5; Tay et al. 2021, Charformer; Pagnoni et al. 2024, Byte Latent Transformer; Kallini et al. 2026, Fast Byte Latent Transformer; Slagle 2024, SpaceByte; Kallini et al. 2024, MrT5; Wang et al. 2019, byte-level subwords.\n(1) Comparisons of tokenizer-free models (byte-level, character-level, patch-based, pixel-based, hashed word codes, sentence-embedding models) with subword models on arithmetic, digit manipulation and mathematical notation: which representation does best, on which tasks?\n(2) Studies of how digits are grouped into units (single digits, left- or right-aligned chunks, fixed patches) and the effect on arithmetic.\nCounts as an answer: the theorem or section with a short quote, per sub-question, or NOT FOUND.\nOutput rules: (A) answer each sub-question FOUND (exact citation + theorem/page + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 25 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/tokenizer-free-language-models-on-1abbd3f6"
+  },
   "/tokenizer-free-language-models-on-ba53e628": {
     "answered_at_utc": "2026-12-04T10:28:14.932Z",
     "first_seen_utc": "2026-12-04T10:30:41Z",
