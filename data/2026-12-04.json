@@ -491,6 +491,171 @@
     ],
     "url": "https://sci-bot.ru/find-the-paper-about-dna-97f99b9c"
   },
+  "/how-absorbable-are-supplements-what-1589fce4": {
+    "answered_at_utc": "2026-12-04T06:21:29.275Z",
+    "first_seen_utc": "2026-12-04T06:28:58Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.nut.2021.111294",
+        "title": "Bioavailability of magnesium food supplements: A systematic review",
+        "year": 2021
+      },
+      {
+        "doi": "10.1093/ajcn/85.1.269s",
+        "title": "Multivitamin and multimineral dietary supplements: definitions, characterization, bioavailability, and drug interactions",
+        "year": 2007
+      },
+      {
+        "doi": "10.1021/acsomega.2c07326",
+        "title": "Curcumin Formulations for Better Bioavailability: What We Learned from Clinical Trials Thus Far?",
+        "year": 2023
+      },
+      {
+        "doi": "10.3390/antiox9050386",
+        "title": "Bioavailability of Coenzyme Q10: An Overview of the Absorption Process and Subsequent Metabolism",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.plipres.2014.09.001",
+        "title": "Omega-3 long chain fatty acid “bioavailability”: A review of evidence and methodological considerations",
+        "year": 2014
+      },
+      {
+        "doi": "10.1002/mnfr.200900578",
+        "title": "Evaluation of vehicle substances on vitamin D bioavailability: A systematic review",
+        "year": 2010
+      },
+      {
+        "doi": "10.1021/acsomega.2c01833",
+        "title": "Iron Absorption: Factors, Limitations, and Improvement Methods",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.amjmed.2009.10.017",
+        "title": "How Physicians Should Evaluate Dietary Supplements",
+        "year": 2010
+      },
+      {
+        "doi": "10.1007/s40279-023-01941-x",
+        "title": "Certainty of Evidence Assessment in Systematic Reviews Published by High-Impact Sports Science Journals: A Meta-epidemiological Study",
+        "year": 2023
+      },
+      {
+        "doi": "10.1021/jf5047464",
+        "title": "Using in Vitro and in Vivo Models To Evaluate the Oral Bioavailability of Nutraceuticals",
+        "year": 2015
+      },
+      {
+        "doi": "10.1146/annurev-food-032814-014043",
+        "title": "The Nutraceutical Bioavailability Classification Scheme: Classifying Nutraceuticals According to Factors Limiting their Oral Bioavailability",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.jfca.2018.07.001",
+        "title": "Do the labels of vitamin A, C, and E supplements reflect actual vitamin content in commercial supplements?",
+        "year": 2018
+      },
+      {
+        "doi": "10.1136/bmj.m2511",
+        "title": "Health effects of vitamin and mineral supplements",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "How bioavailable are dietary supplements and what is the quality of evidence on their absorption?",
+      "How do formulation strategies improve the oral bioavailability of curcumin supplements?",
+      "What is the bioavailability of coenzyme Q10 supplements and how do formulations affect absorption?",
+      "How bioavailable are omega-3 fatty acid supplements in different chemical forms?",
+      "How does the formulation affect the bioavailability of oral vitamin D supplements?",
+      "How well are iron supplements absorbed and what factors affect iron bioavailability?",
+      "How accurate are the labels and quality of marketed dietary supplement products?",
+      "What is the quality of evidence from systematic reviews and meta-analyses of dietary supplements?",
+      "How reliable are claims about enhanced bioavailability of nutraceutical supplements?"
+    ],
+    "question": "How absorbable are supplements? What is the quality of the evidence?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/how-absorbable-are-supplements-what-1589fce4"
+  },
+  "/is-fpga-technology-good-choice-10fe1053": {
+    "answered_at_utc": "2026-12-04T06:27:15.871Z",
+    "first_seen_utc": "2026-12-04T06:28:58Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/wf-iot62078.2024.10811385",
+        "title": "LlamaF: An Efficient Llama2 Architecture Accelerator on Embedded FPGAs",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/isocc66390.2025.11329964",
+        "title": "LLM on FPGA: Squeezing Language Models by Quantization and Multi-Query Attention and its Efficient Hardware Architecture",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/fllm63129.2024.10852499",
+        "title": "Methodologies for Selecting Optimal Hardware for Locally Deployed LLMs Using a Performance, Accuracy and Cost (PAC) Approach",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/tcasai.2025.3552735",
+        "title": "Robustness Against Faults in Configuration Memories of FPGA-Based LLMs",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icfpt67023.2025.00048",
+        "title": "FlightOPU: An FPGA Overlay Processor for LLM with HBM-Aware Multi-Die Architecture",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/iccad66269.2025.11241002",
+        "title": "Hummingbird: A Smaller and Faster Large Language Model Accelerator on Embedded FPGA",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/concapan63470.2024.10933896",
+        "title": "LLM Acceleration on FPGAs: A Comparative Study of Layer and Spatial Accelerators",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/asicon66040.2025.11326063",
+        "title": "Optimizing LLM inference for FPGAs",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icdcsw63273.2025.00058",
+        "title": "Edge-First Language Model Inference: Models, Metrics, and Tradeoffs",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/socc62300.2024.10737844",
+        "title": "Energy Cost Modelling for Optimizing Large Language Model Inference on Hardware Accelerators",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/ipccc59868.2024.10850044",
+        "title": "Characterizing and Understanding the Performance of Small Language Models on Edge Devices",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/iscas56072.2025.11043353",
+        "title": "Algorithm-Hardware Co-Design for Ultra-Low-Power Large Language Models",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Is FPGA technology a good choice for hosting and inferencing small large language models compared with GPUs?",
+      "FlightLLM efficient large language model inference on a single FPGA with high energy and cost efficiency compared to GPUs",
+      "What are the trade-offs in energy efficiency, cost, programmability, and scalability between FPGA and GPU platforms for edge deployment of small language models?"
+    ],
+    "question": "Is FPGA technology good choice for small LLM hosting hardware?",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/is-fpga-technology-good-choice-10fe1053"
+  },
   "/je-suis-un-enseignant-chercheur-3528f833": {
     "answered_at_utc": "2026-12-04T01:21:21.609Z",
     "first_seen_utc": "2026-12-04T01:27:43Z",
