@@ -1530,6 +1530,81 @@
     ],
     "url": "https://sci-bot.ru/create-a-report-containing-50-68d350b4"
   },
+  "/data-commodification-0bf2aa71": {
+    "answered_at_utc": "2026-12-05T13:34:56.516Z",
+    "first_seen_utc": "2026-12-05T13:42:18Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1177/02673231241267128",
+        "title": "Personal data as pseudo-property: Between commodification and assetisation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1177/0007650317718185",
+        "title": "Data Capitalism: Redefining the Logics of Surveillance and Privacy",
+        "year": 2017
+      },
+      {
+        "doi": "10.1086/693400",
+        "title": "The History and Political Economy of Personal Data over the Last Two Centuries in Three Acts",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s12525-015-0191-0",
+        "title": "The challenges of personal data markets and privacy",
+        "year": 2015
+      },
+      {
+        "doi": "10.1145/3139457",
+        "title": "A theory of pricing private data",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/mic.2019.2953764",
+        "title": "Why Online Services Should Pay You for Your Data? The Arguments for a Human-Centric Data Economy",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s40812-022-00221-5",
+        "title": "A market for digital privacy: consumers’ willingness to trade personal data and money",
+        "year": 2022
+      },
+      {
+        "doi": "10.1145/3433140",
+        "title": "From individual consent to collective refusal",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/19488289.2018.1510448",
+        "title": "Transforming the worldwide market in personal information",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/15295036.2025.2562544",
+        "title": "Data grab: the new colonialism of Big Tech and how to fight back",
+        "year": 2025
+      },
+      {
+        "doi": "10.1145/3171580",
+        "title": "The war over the value of personal data",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/00036846.2025.2585213",
+        "title": "Winner takes all? Data assets and industry concentration",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "What is data commodification and how are personal data turned into commodities?"
+    ],
+    "question": "data commodification",
+    "topics": [
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/data-commodification-0bf2aa71"
+  },
   "/discussions-around-the-purpose-of-cca87a84": {
     "answered_at_utc": "2026-12-05T06:01:20.977Z",
     "first_seen_utc": "2026-12-05T06:40:14Z",
@@ -3183,6 +3258,64 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/how-could-i-make-slow-ff8f7a2e"
+  },
+  "/i-am-writing-a-master-748a2cd9": {
+    "answered_at_utc": "2026-12-05T13:40:44.085Z",
+    "first_seen_utc": "2026-12-05T13:42:18Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/icort56052.2023.10249115",
+        "title": "A Roadmap to ISMS ISO 27001 Implementation Process",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/confluence60223.2024.10463392",
+        "title": "Implementation of an ISMS Based on ISO/IEC 27001:2022 to Improve Information Security in the Internet Services Sector",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/eurosp63326.2025.00021",
+        "title": "Enhancing Cybersecurity Awareness in Small and Medium Enterprises Through a User-Friendly Risk Assessment Tool",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/eurospw67616.2025.00068",
+        "title": "Are You Sure That is Secure? Assessing Organizations Security Readiness Via a Devsecops Maturity Model",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/cymaen57228.2023.10051114",
+        "title": "Management of enterprise cyber security: A review of ISO/IEC 27001:2022",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/icocics68032.2025.11383852",
+        "title": "Analyzing the Implementation Gaps in ISO/IEC 27001:2022 Controls: Insights from PDPC Singapore's Cybersecurity Breaches",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/15228053.2022.2148979",
+        "title": "Information security management: compliance challenges and new directions",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s42979-023-01691-7",
+        "title": "Enhancement of a Company-Wide Information Security Management System Through Incident Learning",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "security maturity model roadmap for implementing ISO/IEC 27001:2022 in startups and small organizations",
+      "information security maturity model assessment levels for small and medium enterprises and start-ups",
+      "transition to ISO/IEC 27001:2022 new Annex A controls and implementation challenges for certified organizations",
+      "phased and prioritized implementation of information security management system in resource-constrained companies as they grow"
+    ],
+    "question": "I am writing a master thesis on security that grows with the startup: a maturity-based roadmap for ISO/IEC 27001:2022. Please show me all the relevant articles about the subject form year 2022.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/i-am-writing-a-master-748a2cd9"
   },
   "/identify-the-scholarly-disciplines-established-b8943446": {
     "answered_at_utc": "2026-12-05T13:14:43.883Z",
