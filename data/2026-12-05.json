@@ -231,6 +231,80 @@
     ],
     "url": "https://sci-bot.ru/act-as-a-scientific-researcher-ac98eb5f"
   },
+  "/conduct-extensive-research-on-advanced-6f1bbd2b": {
+    "answered_at_utc": "2026-12-05T08:58:00.556Z",
+    "first_seen_utc": "2026-12-05T08:58:25Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.cose.2022.102875",
+        "title": "APT beaconing detection: A systematic review",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.diin.2019.02.005",
+        "title": "A survey on forensic investigation of operating system logs",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/secdev66745.2025.00025",
+        "title": "On the Readiness of Enterprise-Scale Log Analysis Solutions Against Advanced Persistent Threats",
+        "year": 2025
+      },
+      {
+        "doi": "10.1186/s42400-019-0043-x",
+        "title": "An emerging threat Fileless malware: a survey and research challenges",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s12083-023-01597-4",
+        "title": "Unveiling DoH tunnel: Toward generating a balanced DoH encrypted traffic dataset and profiling malicious behavior using inherently interpretable machine learning",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41598-025-12948-x",
+        "title": "A data-driven approach to prioritize MITRE ATT&CK techniques for active directory adversary emulation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/iri.2016.94",
+        "title": "Understanding Anti-forensic Techniques with Timestamp Manipulation (Invited Paper)",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/comm70054.2026.11591287",
+        "title": "Endpoint Security Evasion: A Survey of Detection Mechanisms and Injection Techniques",
+        "year": 2026
+      },
+      {
+        "doi": "10.1109/icrera66237.2025.11283915",
+        "title": "Design and Deployment of Deception-Based Honeypot Systems for Early Detection of Advanced Persistent Threats",
+        "year": 2025
+      },
+      {
+        "doi": "10.3390/electronics11162629",
+        "title": "Active Directory Attacks—Steps, Types, and Signatures",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "Advanced persistent threat persistence mechanisms and detection: a systematic review of APT attack techniques",
+      "event log tampering and anti-forensics detection techniques for Windows audit logs",
+      "living off the land binaries and PowerShell abuse detection in enterprise networks",
+      "fileless malware and process injection in-memory evasion detection research",
+      "DNS tunneling covert channel detection using machine learning in enterprise traffic",
+      "adversary emulation using MITRE ATT&CK for purple teaming and detection engineering",
+      "anti-forensics techniques timestomping and data hiding detection in file systems",
+      "attack-defense capture the flag competition strategies and automated defense agents",
+      "deception technology and honeypots for early detection of advanced persistent threat lateral movement",
+      "detecting credential dumping and Kerberos ticket attacks in Active Directory environments"
+    ],
+    "question": "Conduct extensive research on advanced techniques used by APT's, nation states, best researchers and top security firms on maintaining access, manipulating logs, evasion, stealth C2 and other techniques, that could be used to outmatch advanced and experienced Attack & Defence CTF competitors",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/conduct-extensive-research-on-advanced-6f1bbd2b"
+  },
   "/contexte-lithologique-du-bassint-versant-a34747d2": {
     "answered_at_utc": "2026-12-05T01:15:47.285Z",
     "first_seen_utc": "2026-12-05T03:55:43Z",
