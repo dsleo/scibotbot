@@ -1710,6 +1710,105 @@
     ],
     "url": "https://sci-bot.ru/data-commodification-0bf2aa71"
   },
+  "/decision-directed-kalman-particle-filter-1d20dd86": {
+    "answered_at_utc": "2026-12-05T15:40:10.897Z",
+    "first_seen_utc": "2026-12-05T15:42:29Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1364/ol.35.002203",
+        "title": "Kalman filter carrier and polarization-state tracking",
+        "year": 2010
+      },
+      {
+        "doi": "10.1109/icassp.2009.4960137",
+        "title": "Oscillator Phase Noise compensation using Kalman tracking",
+        "year": 2009
+      },
+      {
+        "doi": "10.1109/icc.2003.1204296",
+        "title": "Application of particle filters to MIMO wireless communications",
+        "year": null
+      },
+      {
+        "doi": "10.1109/wicom.2009.5302829",
+        "title": "A Particle Filter for Frequency Synchronization in MIMO-OFDM Systems",
+        "year": 2009
+      },
+      {
+        "doi": "10.1109/tsp.2011.6043694",
+        "title": "High-order QAM fast carrier synchronization by an adaptive decision-directed EKF algorithm",
+        "year": 2011
+      },
+      {
+        "doi": "10.1109/lcomm.2016.2542127",
+        "title": "Iterative Decision-Aided Compensation of Phase Noise in Millimeter-Wave SC-FDE Systems",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/ecoc.2014.6964165",
+        "title": "Joint compensation of phase and amplitude noise using extended Kalman filter in coherent QAM systems",
+        "year": 2014
+      },
+      {
+        "doi": "10.1109/oecc48412.2020.9273540",
+        "title": "A Kalman Filter Based Carrier Phase Recovery Scheme for Probabilistic Shaping M-QAM System",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/icccn.2012.6289191",
+        "title": "Joint Equalization and Phase Noise Tracking for Doubly Selective Channels",
+        "year": 2012
+      },
+      {
+        "doi": "10.1109/icc.2007.476",
+        "title": "A Factor Graph Approach to the Iterative Detection of OFDM Signals in the Presence of Carrier Frequency Offset and Phase Noise",
+        "year": 2007
+      },
+      {
+        "doi": "10.1109/lcomm.2018.2791590",
+        "title": "Extended Kalman Filter for MIMO Phase Noise Channels With Independent Oscillators",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/vtc2024-spring62846.2024.10683212",
+        "title": "A Decoding-aided Joint Estimation of Channel and Phase Noise in MIMO Systems",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/icassp.2005.1416010",
+        "title": "Rao-Blackwellised Particle Filtering for Blind System Identification",
+        "year": null
+      },
+      {
+        "doi": "10.1109/vtcspring.2017.8108382",
+        "title": "Pilot Design for Phase Noise Mitigation in Millimeter Wave MIMO-OFDM Systems",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/apwcs61586.2024.10679276",
+        "title": "Phase Noise Compensation Techniques for Cellular Systems in Millimeter-Wave Bands",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Decision-directed Kalman particle filter for carrier phase tracking in MIMO phase noise channels",
+      "particle filtering for joint phase noise tracking and data detection in MIMO systems",
+      "decision-directed phase noise compensation using Kalman filter and particle filter for high-order QAM millimeter wave",
+      "Kalman particle filter combining Kalman proposal distribution with particle filter for nonlinear non-Gaussian state estimation",
+      "factor graph message passing joint phase noise and channel estimation for MIMO-OFDM millimeter wave systems",
+      "sequential Monte Carlo joint phase noise tracking and symbol detection for multiple antenna wireless receivers",
+      "decision-directed Kalman particle filter MIMO phase noise channel",
+      "Rao-Blackwellized particle filter with Kalman filter marginalization of linear states for blind detection",
+      "impact of independent oscillator phase noise on uplink massive MIMO performance"
+    ],
+    "question": "Decision-directed Kalman particle filter with application to the MIMO phase noise channel",
+    "topics": [
+      "Computer science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/decision-directed-kalman-particle-filter-1d20dd86"
+  },
   "/discussions-around-the-purpose-of-cca87a84": {
     "answered_at_utc": "2026-12-05T06:01:20.977Z",
     "first_seen_utc": "2026-12-05T06:40:14Z",
