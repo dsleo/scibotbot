@@ -1301,6 +1301,97 @@
     ],
     "url": "https://sci-bot.ru/artins-primitive-root-conjecture-which-7c951a8f"
   },
+  "/can-you-explain-how-a-3e996a3b": {
+    "answered_at_utc": "2026-12-05T20:27:41.064Z",
+    "first_seen_utc": "2026-12-05T20:34:10Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1145/1282480.1282496",
+        "title": "A multi-level architecture for relational data base systems",
+        "year": 1975
+      },
+      {
+        "doi": "10.1016/0306-4379(90)90008-d",
+        "title": "Physical database design aspects of relational dbms implementations",
+        "year": 1990
+      },
+      {
+        "doi": "10.1145/319566.319567",
+        "title": "On optimistic methods for concurrency control",
+        "year": 1981
+      },
+      {
+        "doi": "10.1145/348.318588",
+        "title": "On Concurrency Control by Multiple Versions",
+        "year": 1984
+      },
+      {
+        "doi": "10.14778/1687553.1687625",
+        "title": "Column-oriented database systems",
+        "year": 2009
+      },
+      {
+        "doi": "10.1145/1376616.1376712",
+        "title": "Column-stores vs. row-stores",
+        "year": 2008
+      },
+      {
+        "doi": "10.1007/s41019-020-00149-7",
+        "title": "A Survey on Advancing the DBMS Query Optimizer: Cardinality Estimation, Cost Model, and Plan Enumeration",
+        "year": 2021
+      },
+      {
+        "doi": "10.14778/2850583.2850594",
+        "title": "How good are query optimizers, really?",
+        "year": 2015
+      },
+      {
+        "doi": "10.1145/3183713.3196909",
+        "title": "The Case for Learned Index Structures",
+        "year": 2018
+      },
+      {
+        "doi": "10.1561/1900000028",
+        "title": "Modern B-Tree Techniques",
+        "year": 2011
+      },
+      {
+        "doi": "10.1145/130283.130338",
+        "title": "ARIES/IM: an efficient and high concurrency index management method using write-ahead logging",
+        "year": 1992
+      },
+      {
+        "doi": "10.1145/130283.130313",
+        "title": "Analysis of recovery in a database system using a write-ahead log protocol",
+        "year": 1992
+      },
+      {
+        "doi": "10.1109/tkde.2024.3389693",
+        "title": "HTAP Databases: A Survey",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s00778-024-00858-9",
+        "title": "A survey on hybrid transactional and analytical processing",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "How does a relational database management system work internally, including query processing and storage architecture?",
+      "Transaction management and concurrency control in relational database systems: ACID properties and multi-version concurrency control",
+      "Column-oriented versus row-oriented storage and query processing in analytical database systems",
+      "Cost-based query optimization and join order enumeration in relational database systems",
+      "B-tree indexes and learned index structures for database systems",
+      "Write-ahead logging and crash recovery algorithms such as ARIES in database systems",
+      "Main-memory database systems and hybrid transaction/analytical processing HTAP architectures"
+    ],
+    "question": "Can you explain how a relational database management system works?",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/can-you-explain-how-a-3e996a3b"
+  },
   "/can-you-find-the-definiiotn-e7f65a63": {
     "answered_at_utc": "2026-12-05T20:16:20.658Z",
     "first_seen_utc": "2026-12-05T20:24:23Z",
@@ -5878,6 +5969,88 @@
       "Literature"
     ],
     "url": "https://sci-bot.ru/look-up-the-etymological-and-650e066b"
+  },
+  "/naive-bayes-algorithm-57ae218f": {
+    "answered_at_utc": "2026-12-05T20:32:57.948Z",
+    "first_seen_utc": "2026-12-05T20:34:10Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.3115/1067807.1067848",
+        "title": "A comparison of event models for Naive Bayes anti-spam e-mail filtering",
+        "year": 2003
+      },
+      {
+        "doi": "10.1109/tkde.2006.180",
+        "title": "Some Effective Techniques for Naive Bayes Text Classification",
+        "year": 2006
+      },
+      {
+        "doi": "10.1007/s11432-022-3728-2",
+        "title": "Attribute grouping-based naive Bayesian classifier",
+        "year": 2025
+      },
+      {
+        "doi": "10.1134/s1054661814010088",
+        "title": "The mysterious optimality of Naive Bayes: Estimation of the probability in the system of “classifiers”",
+        "year": 2014
+      },
+      {
+        "doi": "10.1177/0165551516677946",
+        "title": "Bayesian Naïve Bayes classifiers to text classification",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.nlp.2025.100154",
+        "title": "Bag-of-Word approach is not dead: A performance analysis on a myriad of text classification challenges",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s41870-023-01555-6",
+        "title": "A correlation-based feature weighting filter for multi-label Naive Bayes",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s42979-022-01614-y",
+        "title": "An Efficient Hybrid Classifier for MRI Brain Images Classification Using Machine Learning Based Naive Bayes Algorithm",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/anthology.2013.6784818",
+        "title": "Performance analysis and improvement of na&#x00EF;ve Bayes in text classification application",
+        "year": 2013
+      },
+      {
+        "doi": "10.1145/3457682.3457697",
+        "title": "Using the Naive Bayes as a discriminative model",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.ijar.2019.09.007",
+        "title": "A bias-variance based heuristic for constructing a hybrid logistic regression-naïve Bayes model for classification",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/ihcsp63227.2024.10959957",
+        "title": "A Comparative Study of Random Forest, SVM, and Naive Bayes for Sentiment Analysis Optimization",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10489-023-05242-8",
+        "title": "Efficient heuristics for learning scalable Bayesian network classifier from labeled and unlabeled data",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Naive Bayes classifier: theory, assumptions and applications in machine learning",
+      "A comparison of event models for naive Bayes text classification",
+      "On discriminative versus generative classifiers: a comparison of logistic regression and naive Bayes"
+    ],
+    "question": "naive bayes algorithm",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/naive-bayes-algorithm-57ae218f"
   },
   "/narcissism-in-women-esp-mothers-ef12b4c2": {
     "answered_at_utc": "2026-12-04T23:37:34.379Z",
