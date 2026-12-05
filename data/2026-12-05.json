@@ -1,4 +1,109 @@
 {
+  "/1-im-writing-a-review-efb1d6a8": {
+    "answered_at_utc": "2026-12-05T14:38:45.294Z",
+    "first_seen_utc": "2026-12-05T14:42:45Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1097/00005053-200205000-00002",
+        "title": "Increased Susceptibility to Auditory Conditioning in Hallucinating Schizophrenic Patients: A Preliminary Investigation",
+        "year": 2002
+      },
+      {
+        "doi": "10.1068/p110663",
+        "title": "An Effective Paradigm for Conditioning Visual Perception in Human Subjects",
+        "year": 1982
+      },
+      {
+        "doi": "10.1126/science.aan3458",
+        "title": "Pavlovian conditioning–induced hallucinations result from overweighting of perceptual priors",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.tins.2011.06.001",
+        "title": "Neurobiology of the incubation of drug craving",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.biopsych.2008.12.010",
+        "title": "Long-Lasting Incubation of Conditioned Fear in Rats",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.tins.2016.10.004",
+        "title": "An Integrative Tinnitus Model Based on Sensory Precision",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.schres.2011.01.015",
+        "title": "Persistence and outcome of auditory hallucinations in adolescence: A longitudinal general population study of 1800 individuals",
+        "year": 2011
+      },
+      {
+        "doi": "10.1093/schbul/sbad136",
+        "title": "Evidence for Reduced Sensory Precision and Increased Reliance on Priors in Hallucination-Prone Individuals in a General Population Sample",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.biopsych.2010.07.014",
+        "title": "Incubation of Cue-Induced Cigarette Craving During Abstinence in Human Smokers",
+        "year": 2011
+      },
+      {
+        "doi": "10.1038/nrn2949",
+        "title": "How does PKMζ maintain long-term memory?",
+        "year": 2010
+      },
+      {
+        "doi": "10.1503/jpn.120111",
+        "title": "Propranolol’s effects on the consolidation and reconsolidation of long-term emotional memory in healthy participants: a meta-analysis",
+        "year": 2013
+      },
+      {
+        "doi": "10.1001/archpsyc.63.12.1386",
+        "title": "Modeling Sensitization to Stimulants in Humans",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.visres.2010.06.016",
+        "title": "Specificity of perceptual learning increases with increased training",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.biopsycho.2012.01.006",
+        "title": "Extinction, generalization, and return of fear: A critical review of renewal research in humans",
+        "year": 2013
+      },
+      {
+        "doi": "10.1002/jaba.1083",
+        "title": "Resurgence of destructive behavior following decreases in alternative reinforcement: A prospective analysis",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Conditioned hallucinations can be induced in healthy humans by pairing ambiguous auditory stimuli with aversive shock conditioning",
+      "Pavlovian conditioning-induced hallucinations result from overweighting of perceptual priors in healthy volunteers",
+      "Incubation of craving grows over prolonged abstinence in rats and humans cue-induced drug seeking",
+      "Incubation of fear: time-dependent increase in conditioned fear expression after training without extinction",
+      "Tinnitus persistence mechanisms central gain and prediction error deafferentation hyperacusis",
+      "Partial reinforcement extinction effect and resistance to extinction after intermittent reinforcement schedules",
+      "Conditioned auditory hallucinations persist over days and are resistant to extinction in healthy voice hearers",
+      "Reduced sensory precision and increased reliance on priors in hallucination-prone individuals general population sample",
+      "Incubation of cigarette craving during abstinence in human smokers time-dependent increase",
+      "Persistent molecular maintenance of long-term memory by PKMzeta and protein synthesis independent storage",
+      "Reconsolidation blockade with propranolol to weaken emotional memories in humans",
+      "Behavioral sensitization to psychostimulants as an animal model of psychosis and schizophrenia progressive escalation",
+      "Perceptual learning is highly specific to the trained stimulus and is retained for years",
+      "Renewal and return of conditioned fear after extinction when the context changes in human subjects",
+      "Resurgence of previously extinguished behavior when alternative reinforcement is discontinued"
+    ],
+    "question": "1 \n\n> I'm writing a review chapter on the persistence of conditioned perceptual responses. Human laboratory studies show conditioned hallucinations are demonstrably real but typically fade within 24 hours; yet some clinical phenomena (tinnitus, intrusive thoughts, voice-hearing in psychosis) persist for years. From the attached extracts: what learning-theory and neurobiological mechanisms could allow a conditioned perceptual response to persist or spontaneously recur long after training ends?\n>\n> Generate ranked hypotheses. For EACH hypothesis, provide: (a) an operationalizable prediction, (b) the observation that would falsify it, (c) a transfer-plausibility rank (universal-learning-biology > severe-cohort evidence > engineered variant), and (d) grounding — the specific attached extracts (first author + year) and any NEW studies beyond the pack that support or challenge it, with exact denominators (n/N) where available.\n\n\n2\n\n> Review-chapter question on cross-domain analogy. Craving research shows cue-reactivity sometimes *grows* during abstinence (\"incubation of craving\"). Could analogous dynamics apply to conditioned perceptual responses — i.e., could a conditioned percept grow stronger during a period without exposure? Argue both sides from the attached extracts (craving/incubation + conditioning/perceptual learning), then specify the experiments that would distinguish \"incubation applies to percepts\" from \"extinction applies.\"\n>\n> For EACH hypothesis generated: (a) an operationalizable prediction, (b) a falsifier, (c) transfer-plausibility rank (universal-learning-biology > severe-cohort evidence > engineered variant), and (d) grounding — specific attached extracts (first author + year) and any NEW studies beyond the pack, with exact denominators (n/N) where available.",
+    "topics": [
+      "Neuroscience",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/1-im-writing-a-review-efb1d6a8"
+  },
   "/act-as-a-petroleum-reservoir-111f2899": {
     "answered_at_utc": "2026-12-05T06:48:51.632Z",
     "first_seen_utc": "2026-12-05T07:58:25Z",
@@ -4130,6 +4235,96 @@
       "Psychology"
     ],
     "url": "https://sci-bot.ru/narcissism-in-women-esp-mothers-ef12b4c2"
+  },
+  "/please-find-a-scientific-source-95ae7c65": {
+    "answered_at_utc": "2026-12-05T14:33:02.338Z",
+    "first_seen_utc": "2026-12-05T14:42:45Z",
+    "lang": "de",
+    "papers": [
+      {
+        "doi": "10.1038/s41592-024-02362-y",
+        "title": "Guiding questions to avoid data leakage in biological machine learning applications",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.patter.2023.100804",
+        "title": "Leakage and the reproducibility crisis in machine-learning-based science",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/978-1-4614-6849-3",
+        "title": "Applied Predictive Modeling",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/978-981-99-7657-7",
+        "title": "Dirty Data Processing for Machine Learning",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/978-1-4614-6849-3_4",
+        "title": "Over-Fitting and Model Tuning",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/c2015-0-02071-8",
+        "title": "Data Mining",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/978-0-387-84858-7",
+        "title": "The Elements of Statistical Learning",
+        "year": 2009
+      },
+      {
+        "doi": "10.1007/978-0-387-84858-7_7",
+        "title": "Model Assessment and Selection",
+        "year": 2009
+      },
+      {
+        "doi": "10.1007/978-981-19-6814-3",
+        "title": "Machine Learning Safety",
+        "year": 2023
+      },
+      {
+        "doi": "10.7551/mitpress/9412.001.0001",
+        "title": "Signals and Boundaries",
+        "year": 2012
+      },
+      {
+        "doi": "10.1007/978-1-4614-6849-3_3",
+        "title": "Data Pre-processing",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/978-1-4614-6849-3_19",
+        "title": "An Introduction to Feature Selection",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.eswa.2023.120715",
+        "title": "An empirical study of pattern leakage impact during data preprocessing on machine learning-based intrusion detection models reliability",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.aca.2025.344838",
+        "title": "The importance of choosing a proper validation strategy in predictive models. Part 2: Recipes for (avoiding) overfitting-A tutorial",
+        "year": 2026
+      }
+    ],
+    "queries": [
+      "data leakage caused by applying standardization before splitting data into training and test sets in machine learning",
+      "textbook on predictive modeling explains that centering and scaling predictors must be done inside resampling to avoid information leakage",
+      "Applied Predictive Modeling by Kuhn and Johnson book chapter on data preprocessing and information leakage during resampling",
+      "book on feature engineering and data preparation that warns scaling the full dataset before splitting creates data leakage",
+      "book explains that fitting a scaler on the whole dataset before the train-test split leaks information and pipelines should be used",
+      "textbook chapter on common pitfalls in supervised learning where computing the mean and standard deviation on all data for z-score normalization constitutes data leakage"
+    ],
+    "question": "Please find a scientific source (from a scientific book, not a journal paper), that explains that data leakage occurs when applying standardization in data science and machine learning.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/please-find-a-scientific-source-95ae7c65"
   },
   "/proofs-up-to-reordering-of-9ef4169b": {
     "answered_at_utc": "2026-12-05T13:04:05.768Z",
