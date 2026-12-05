@@ -440,6 +440,100 @@
     ],
     "url": "https://sci-bot.ru/act-as-a-scientific-researcher-ac98eb5f"
   },
+  "/act-as-a-specialized-academic-99606657": {
+    "answered_at_utc": "2026-12-05T20:01:04.139Z",
+    "first_seen_utc": "2026-12-05T20:14:05Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/j.jasrep.2016.08.026",
+        "title": "Border surveillance: Testing the territorial control of the Andalusian defense network in center-south Iberia through GIS",
+        "year": 2016
+      },
+      {
+        "doi": "10.1515/opar-2019-0019",
+        "title": "The Shrines of Gadir (Cadiz, Spain) as References for Navigation. GIS Visibility Analysis",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.jas.2012.12.012",
+        "title": "Assessment of the Lines of Torres Vedras defensive system with visibility analysis",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/s10816-017-9348-9",
+        "title": "Surfaces from the Visual Past: Recovering High-Resolution Terrain Data from Historic Aerial Imagery for Multitemporal Landscape Analysis",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.jasrep.2019.101965",
+        "title": "Statistical metric and shape analysis of the alquería towers in the Nasrid period (Granada, Andalusia)",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/17445647.2023.2206585",
+        "title": "Reconstructing the historical shoreline evolution of the Northern Bay of Cádiz (SW Spain) from geomorphological and geoarchaeological data",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/713811741",
+        "title": "Extending GIS-based visual analysis: the concept of visualscapes",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/j.jas.2017.05.004",
+        "title": "Mapping liminality: Critical frameworks for the GIS-based modelling of visibility",
+        "year": 2017
+      },
+      {
+        "doi": "10.1111/ojoa.12166",
+        "title": "From Pre‐Roman Bailo To Roman Baelo: Long‐Term Landscape Dynamics In The Straits Of Gibraltar",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/13658816.2018.1511795",
+        "title": "Historic reconstruction of reservoir topography using contour line interpolation and structure from motion photogrammetry",
+        "year": 2018
+      },
+      {
+        "doi": "10.1179/174581311x13135030529313",
+        "title": "Coastal defence systems in Arrábida, Portugal, during the early modern era: power and landscape",
+        "year": 2011
+      },
+      {
+        "doi": "10.5944/etfiii.16.2003.3696",
+        "title": "A propósito de los \"sistemas defensivos\" de fortificaciones en la Edad Media peninsular",
+        "year": 2003
+      },
+      {
+        "doi": "10.15184/aqy.2016.144",
+        "title": "A GIS-based viewshed analysis of Chacoan tower kivas in the US Southwest: were they for seeing or to be seen?",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "Viewshed analysis and GIS visibility applied to medieval territorial control and early warning networks",
+      "GIS viewshed analysis of Nasrid watchtowers and coastal towers in the Kingdom of Granada, Andalusia",
+      "Coastal watchtowers system visibility GIS analysis Spanish Mediterranean defence network",
+      "Reconstruction of historical landscapes and paleo-DEM to overcome anachronism of modern topography in landscape archaeology",
+      "Medieval frontier castles and towers of the Kingdom of Granada territory visibility intervisibility GIS",
+      "Towers alquerías Nasrid period Granada shape analysis territorial organisation",
+      "Early modern coastal fortifications and watchtowers of the Bay of Cadiz and Strait of Gibraltar spatial analysis",
+      "Extending GIS-based visual analysis: the concept of visualscapes and cumulative viewsheds in archaeology",
+      "Coastal watchtowers of Malaga and Granada visibility system of defence against corsairs sixteenth century",
+      "GIS visibility analysis of Islamic fortresses and husun in al-Andalus territorial control landscape",
+      "Bias of modern digital elevation models in archaeological visibility studies and the need to reconstruct pre-industrial topography",
+      "Reconstructing historical landscape flooded by a reservoir using old topographic maps and aerial photographs before dam construction",
+      "Alcazaba and hilltop fortresses in south-eastern Spain: spatial analysis of defence and visual control of territory",
+      "Anachronism of current cartography and relief for the study of historical landscapes: methodological reflections in landscape archaeology"
+    ],
+    "question": "Act as a specialized academic literature search assistant in the fields of Landscape Archaeology and Geographic Information Systems (GIS). I need you to conduct a rigorous search for peer-reviewed scientific literature (journal articles, books, and book chapters) published over the last few decades (preferably between 2000 and 2026), in both English and Spanish.\n\nPlease organize the results into the three thematic blocks below. For each reference found, provide the full bibliographic citation (including the DOI if available) and a brief 2-to-3-line justification explaining how it specifically addresses the request:\n\nBlock 1: Viewshed analysis and territorial control (Middle Ages and Early Modern Period)\nLocate methodological studies and case studies on the use of visibility analysis (viewshed analysis, cumulative viewshed, intervisibility) as a tool to analyze territorial control strategies, early warning networks, and landscape perception, focusing specifically on historical contexts from the Middle Ages and the Early Modern Period.\n\nBlock 2: Visibility and defensive architecture in the southern Iberian Peninsula (Spain)\nLocate research applying GIS-based spatial and visibility analyses to the study of medieval and early modern defensive architecture (watchtowers, coastal towers, castles, frontier and coastal defense systems) specifically in southern Spain (Andalusia, the Nasrid Kingdom of Granada, the Andalusian coast, and the Strait of Gibraltar).\n\nBlock 3: Paleolandscape reconstruction and critique of anachronism in modern DEMs\nLocate recent literature (especially from the last 10–15 years) that supports and substantiates the following methodological premise: \"recent historiography has placed increasing emphasis on the need to overcome the anachronism of projecting spatial calculations onto contemporary topography, which has been profoundly altered by industrialization and major civil engineering works.\" Search for studies on paleolandscape reconstruction (paleolandscape reconstruction, historical DEMs, coast",
+    "topics": [
+      "Humanities",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/act-as-a-specialized-academic-99606657"
+  },
   "/act-as-an-academic-research-7f0f2d88": {
     "answered_at_utc": "2026-12-05T09:36:12.601Z",
     "first_seen_utc": "2026-12-05T09:38:39Z",
