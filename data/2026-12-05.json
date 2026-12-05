@@ -4822,6 +4822,109 @@
     ],
     "url": "https://sci-bot.ru/relationship-between-adhd-and-parental-3e99745f"
   },
+  "/research-question-in-high-trust-687506cb": {
+    "answered_at_utc": "2026-12-05T14:22:32.622Z",
+    "first_seen_utc": "2026-12-05T14:32:12Z",
+    "lang": "pt",
+    "papers": [
+      {
+        "doi": "10.1108/qmr-04-2016-0039",
+        "title": "Referrals for new client acquisition in professional services",
+        "year": 2017
+      },
+      {
+        "doi": "10.1287/isre.2019.0873",
+        "title": "Words Matter! Toward a Prosocial Call-to-Action for Online Referral: Evidence from Two Field Experiments",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s11747-019-00635-z",
+        "title": "Unintended reward costs: the effectiveness of customer referral reward programs for innovative products and services",
+        "year": 2019
+      },
+      {
+        "doi": "10.1509/jmr.14.0653",
+        "title": "How Customer Referral Programs Turn Social Capital into Economic Capital",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.jretconser.2015.07.009",
+        "title": "Merely asking the customer to recommend has an impact on word-of-mouth activity",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/20479700.2018.1489460",
+        "title": "The impact of service quality on customer referrals: The mediating role of customer gratitude",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/07421222.2021.1962597",
+        "title": "The Relationship Between Online Referral Marketing and Price Promotion: Evidence from a Large E-Commerce Platform",
+        "year": 2021
+      },
+      {
+        "doi": "10.1111/jels.12395",
+        "title": "Network analysis of lawyer referral markets: Evidence from Indiana",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ijresmar.2015.09.004",
+        "title": "Referral programs, customer value, and the relevance of dyadic characteristics",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.socscimed.2025.118711",
+        "title": "Navigating patients’ word-of-mouth: Attribution theory and the dynamics of self-empowerment in elective medicine",
+        "year": 2025
+      },
+      {
+        "doi": "10.1177/0092070302303002",
+        "title": "The Effect of Relational Constructs on Customer Referrals and Number of Services Purchased from a Multiservice Provider: Does Age of Relationship Matter?",
+        "year": 2002
+      },
+      {
+        "doi": "10.1108/josm-04-2018-0111",
+        "title": "Successful referral behavior in referral reward programs",
+        "year": 2019
+      },
+      {
+        "doi": "10.1504/ijima.2017.082994",
+        "title": "Effects of suspicion on the perception of online referrals: the role of congruity and message sidedness",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.jhtm.2023.06.024",
+        "title": "The evolution of E-WOM intentions: A two time-lag interval approach after service failures",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "When to ask satisfied clients for referrals: timing of referral requests in professional services",
+      "Field experiment soliciting referrals from existing customers timing of the request increases referral behavior",
+      "Does asking customers for referrals damage the relationship or reduce satisfaction with the service provider",
+      "Empirical study of client referrals in law firms and lawyers' client acquisition",
+      "Persuasion knowledge and suspicion of ulterior motives when firms ask customers for referrals",
+      "Customer referral programs in financial services brokerage: how referrals create value for the firm",
+      "Timing of firm solicitation messages for word of mouth: requesting recommendations soon after service delivery versus later",
+      "Field experiment on when to send a review solicitation after the service experience and its effect on response",
+      "Customer gratitude, reciprocity and referral behavior after receiving a benefit from the service provider",
+      "Combining a referral request with other marketing messages reduces compliance or raises doubts about the provider's motives",
+      "Relationship duration and tenure moderating clients' willingness to refer their service provider",
+      "Meta-analysis of word-of-mouth and referral reward program effectiveness",
+      "Review of customer referral behaviour: research agenda for firm-managed referral programs",
+      "How professional service firms such as accountants and lawyers generate client referrals: empirical study",
+      "Effect of elapsed time since a service experience on customers' willingness to recommend and share word of mouth",
+      "Asking for referrals after successful service recovery or a positive outcome: evidence on customer response",
+      "The optimal moment to request a referral from a satisfied customer: immediate versus delayed requests",
+      "Patients' word-of-mouth recommendation of their physician: antecedents in health care services",
+      "Individual clients recommending their lawyer: satisfaction, trust and referral intention survey study"
+    ],
+    "question": "Research question: In high-trust professional services where clients cannot easily judge technical quality (legal, financial, health), what does peer-reviewed research show about asking satisfied clients for referrals?\n\nPlease cover, in this order of priority:\n1. Timing: does the moment of the request matter (right after a positive outcome or milestone, versus later in the relationship, or by client tenure)?\n2. Requests without rewards: what works when monetary incentives are not allowed or not appropriate (for example, because of professional ethics rules)?\n3. Message design: is a referral request more or less effective when it is sent alone or combined with a service update or another offer? Does combining them reduce trust or create suspicion about the provider's motives?\n4. Any studies with individual clients of lawyers or law firms.\n\nI already have: Kumar, Petersen and Leone (2010); Garnefeld et al. (2013); Verlegh et al. (2013); Ryu and Feick (2007); Barrot, Becker and Spann (2020). Prioritize other studies, especially 2015 to 2026 studies that cite these.\n\nFor each study, give: authors, year, journal, DOI, country, sample (who and how many), method (field experiment, lab experiment, field data, survey or qualitative) and the main finding in one sentence. List meta-analyses and reviews separately. Exclude business-to-business and industrial studies. If no study answers a point directly, say so clearly for that point and list the closest evidence.",
+    "topics": [
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/research-question-in-high-trust-687506cb"
+  },
   "/role-you-are-a-research-a6c00d9c": {
     "answered_at_utc": "2026-12-05T06:19:01.035Z",
     "first_seen_utc": "2026-12-05T06:40:14Z",
