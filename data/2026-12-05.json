@@ -1,4 +1,103 @@
 {
+  "/act-as-a-petroleum-reservoir-111f2899": {
+    "answered_at_utc": "2026-12-05T06:48:51.632Z",
+    "first_seen_utc": "2026-12-05T07:58:25Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.2118/143481-ms",
+        "title": "A New Model for Predicting Water Cut in Oil Reservoirs",
+        "year": 2011
+      },
+      {
+        "doi": "10.2118/189205-ms",
+        "title": "Decline Curve Analysis for Production Forecasting Based on Machine Learning",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/s1876-3804(20)60119-7",
+        "title": "Production prediction at ultra-high water cut stage via Recurrent Neural Network",
+        "year": 2020
+      },
+      {
+        "doi": "10.1177/01445987211011784",
+        "title": "Machine learning based decline curve analysis for short-term oil production forecast",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.gete.2025.100729",
+        "title": "Production performance analysis of low permeability reservoirs using a new water flooding characteristic curve and Weibull model",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.rineng.2025.107856",
+        "title": "A hybrid physics-informed machine learning framework for water cut prediction in waterflooding reservoirs",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/10916466.2026.2629554",
+        "title": "Hybrid forecasting of oil and water production using long short‑term memory networks guided by reservoir simulation outputs",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s44288-026-00400-0",
+        "title": "Comparative evaluation of gas well production forecasting using decline curve analysis and data-driven predictive models",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.jgsce.2023.204944",
+        "title": "Preemptive detection of high water-cut wells in Delaware basin using a joint unsupervised and supervised learning approach",
+        "year": 2023
+      },
+      {
+        "doi": "10.2118/138092-ms",
+        "title": "Multiphase Flow Measurements: Vankor Experience",
+        "year": 2010
+      },
+      {
+        "doi": "10.1080/12269328.2023.2182370",
+        "title": "A novel method to calculate the increasing rate of water cut in water flooding oil reservoirs",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Ershaghi-Omoregie water cut model for waterflood performance prediction mathematical formulation limitations",
+      "Predicting water cut in waterflooded oil reservoirs using empirical models and fractional flow theory",
+      "Machine learning versus decline curve analysis for oil production and water cut forecasting comparison",
+      "Random forest and XGBoost models for predicting water cut in waterflooding oil fields",
+      "How can artificial neural networks predict water-oil ratio and water breakthrough in shaly sand reservoirs under waterflood better than empirical models?",
+      "Water cut prediction using machine learning in oil reservoirs",
+      "Deep learning LSTM forecasting of water production in high water cut oil reservoirs",
+      "Comparison of water drive characteristic curves and machine learning for water cut prediction in heterogeneous sandstone reservoirs",
+      "Prediction of water cut in oil wells using artificial intelligence and empirical correlations",
+      "Arps decline curve versus neural network production forecast accuracy comparison oil wells",
+      "Water cut forecasting of oil wells using ARIMA and LSTM models comparison",
+      "Evaluation of empirical water cut prediction models against field production data in waterflood reservoirs",
+      "Data-driven models to predict water production in oil fields under waterflooding",
+      "Extreme gradient boosting and random forest for water cut prediction in oil production wells",
+      "Water cut prediction in shaly sand reservoirs with high clay content and heterogeneity",
+      "A machine learning model was developed to predict water cut and compared with the Ershaghi-Omoregie and Arps models",
+      "water cut prediction model for oilfield development",
+      "Prediction of water cut using a surrogate model trained on reservoir simulation cases",
+      "BP neural network water cut prediction of oil well production",
+      "Machine learning water cut prediction sandstone oil field case study",
+      "water-oil ratio prediction using machine learning in waterflooded fields",
+      "Vankor field development waterflooding production performance",
+      "machine learning prediction of water cut in Western Siberia oil fields",
+      "Prediction of water cut with machine learning algorithms compared to conventional methods in an oil field",
+      "water cut forecasting in fractured carbonate reservoir using machine learning",
+      "water cut prediction of production wells based on gated recurrent unit neural network",
+      "machine learning models for predicting water cut and recovery factor in mature waterflood oilfields",
+      "Prediction of water cut in oil wells using support vector regression and neural networks",
+      "Buckley-Leverett fractional flow theory for water cut prediction in heterogeneous reservoirs"
+    ],
+    "question": "Act as a petroleum reservoir engineering research assistant. I am writing Chapter 2 of my master's thesis. The thesis focuses on predicting water cut in highly heterogeneous shaly sand reservoirs (Vankor field, Russia) with active waterflooding, using Machine Learning (ML) and comparing it to classical methods.\n\nPlease find 8-10 peer-reviewed journal articles or SPE papers covering these two topics:\n1. Classical methods for water cut (WC) or WOR prediction (e.g., Ershaghi-Omoregie, Purvis, Warren, Water Cut Models (WCM), Buckley-Leverett fractional flow, material balance, Arps decline curves). I need papers that clearly describe the mathematical formulation, input data, and limitations of these classical models.\n2. Direct comparative studies (ML vs classical methods). I need papers where ML algorithms (Random Forest, XGBoost, LSTM, ANN) are compared DIRECTLY with classical decline curves or empirical models on the SAME field or dataset.\n\nFor each paper, provide:\n1. Full citation and DOI (Do not invent DOIs. If unsure, write \"not confirmed\").\n2. Year and Publisher (SPE, Elsevier, etc.).\n3. Study focus (field name, reservoir type).\n4. Methods compared (e.g., LSTM vs Arps).\n5. Key quantitative results (RMSE, MAE, MAPE, R²) and which method won.\n6. **Crucial:** A specific statement or argument from this paper that I can use in my thesis. (e.g., \"Use this to justify that classical models fail at ultra-high water cut because they assume homogeneous reservoirs\").\n\nReturn the result as a table. Prioritize papers from 2018-2026 for the ML comparisons, but allow older foundational papers for the classical methods. Do not invent references. Limit to 10 most relevant papers.",
+    "topics": [
+      "Earth science",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/act-as-a-petroleum-reservoir-111f2899"
+  },
   "/act-as-a-scientific-researcher-ac98eb5f": {
     "answered_at_utc": "2026-12-05T02:15:43.627Z",
     "first_seen_utc": "2026-12-05T03:55:43Z",
@@ -585,6 +684,87 @@
     ],
     "url": "https://sci-bot.ru/en-tappuyant-uniquement-sur-la-615e3730"
   },
+  "/find-recent-scientific-research-using-196fb08a": {
+    "answered_at_utc": "2026-12-05T06:41:44.812Z",
+    "first_seen_utc": "2026-12-05T07:58:25Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1007/s10064-023-03138-y",
+        "title": "A novel ensemble machine learning model to predict mine blasting–induced rock fragmentation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s12145-024-01313-7",
+        "title": "Prediction of the mean fragment size in mine blasting operations by deep learning and grey wolf optimization algorithm",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s40033-024-00781-x",
+        "title": "Optimization of an Artificial Neural Network Using Four Novel Metaheuristic Algorithms for the Prediction of Rock Fragmentation in Mine Blasting",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s12145-024-01488-z",
+        "title": "A comprehensive study on the application of soft computing methods in predicting and evaluating rock fragmentation in an opencast mining",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10462-023-10636-8",
+        "title": "State-of-the-art review of machine learning and optimization algorithms applications in environmental effects of blasting",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s12517-023-11785-4",
+        "title": "Improvement of small-scale dolomite mine blast fragmentation efficiency using hybrid artificial intelligence and soft computing approaches—a case study",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s12665-022-10436-3",
+        "title": "Prediction and optimization of flyrock and oversize boulder induced by mine blasting using artificial intelligence techniques",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s11771-024-5699-z",
+        "title": "Enhancing rock fragmentation prediction in mining operations: A Hybrid GWO-RF model with SHAP interpretability",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s42452-024-05888-0",
+        "title": "Enhancing rock fragmentation assessment in mine blasting through machine learning algorithms: a practical approach",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11053-025-10583-x",
+        "title": "Comprehensive Evaluation and Prediction Model for Blasting Fragmentation in Mining Based on Fuzzy Theory and Multiple Weighting Methods",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00603-024-04118-8",
+        "title": "Integrating Underground Blast Fragmentation Modeling for Sustainable Mine-to-Mill Optimization: A Focus on Blast Fragmentation and Energy Efficiency in Comminution Circuits",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Machine learning algorithms to predict rock fragmentation after blasting in mines",
+      "Prediction of rock fragmentation in underground mine blasting using artificial intelligence and support vector machines",
+      "Deep learning image segmentation of muckpile photographs to measure rock fragmentation after blasting",
+      "Predicting fragmentation in sublevel stoping underground mining using machine learning models",
+      "Review of artificial intelligence applications for predicting blasting fragmentation and blast-induced risks in mining",
+      "Machine learning prediction of blast fragmentation in underground tunnels and caverns excavation",
+      "Comparison of XGBoost, random forest and support vector regression for predicting fragment size distribution in bench blasting",
+      "Prediction of oversize boulders and fragmentation in underground coal mine blasting using artificial neural networks",
+      "Fragmentation prediction model for underground mine production blasting using random forest and multivariate regression",
+      "Prediction of overbreak and overprofile in tunnel blasting using machine learning and artificial intelligence",
+      "Prediction of ore fragmentation in underground metal mine stopes using intelligent models and blasting parameters"
+    ],
+    "question": "Find recent scientific research using machine learning algorithms to predict rock \nfragmentation after mining blasts. Focus on input variables, model performance, validation \ntechniques, comparisons between algorithms and applications in underground mines. \nPrioritize peer-reviewed publications from 2020 to 2026.",
+    "topics": [
+      "Earth science",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/find-recent-scientific-research-using-196fb08a"
+  },
   "/find-the-paper-about-dna-d09684e7": {
     "answered_at_utc": "2026-12-05T01:43:58.487Z",
     "first_seen_utc": "2026-12-05T03:55:43Z",
@@ -836,6 +1016,100 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/green-synthesis-of-copper-nanoparticles-382be4fb"
+  },
+  "/green-synthesis-of-copper-nanoparticles-b63adfac": {
+    "answered_at_utc": "2026-12-05T07:21:38.670Z",
+    "first_seen_utc": "2026-12-05T07:58:25Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/21622515.2025.2453950",
+        "title": "A review on green synthesis and characterisation of copper nanoparticles using plant extracts for biological applications",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s43538-025-00390-6",
+        "title": "Fabrication of oxides of copper-nickel bimetallic nano particle using Zingiber officnale extract: an eco-friendly approach for electrochemical application of glucose detection",
+        "year": 2025
+      },
+      {
+        "doi": "10.1590/s1517-70762014000300002",
+        "title": "A green method for the synthesis of Copper Nanoparticles using L-ascorbic acid",
+        "year": 2014
+      },
+      {
+        "doi": "10.1039/c0gc00772b",
+        "title": "Synthesis of highly stable dispersions of nanosized copper particles using l-ascorbic acid",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.jpcs.2018.11.020",
+        "title": "Morphological, plasmonic and enhanced antibacterial properties of Ag nanoparticles prepared using Zingiber officinale extract",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.jclepro.2019.118398",
+        "title": "Clean production of powdery silver nanoparticles using Zingiber officinale: The structural and catalytic properties",
+        "year": 2019
+      },
+      {
+        "doi": "10.1039/d5ra04557f",
+        "title": "Facile and green synthesis of monodisperse sub-10 nm copper and tin nanoparticles using\n                    <scp>l</scp>\n                    -ascorbic acid as the reducing agent",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.sjbs.2023.103820",
+        "title": "Moringa oleifera seed based green synthesis of copper nanoparticles: Characterization, environmental remediation and antimicrobial activity",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jorganchem.2024.123477",
+        "title": "A novel and green approach for the synthesis of copper nanoparticles and their applications in reduction of nitroarenes and degradation of organic dyes",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s42247-023-00537-5",
+        "title": "Rapid synthesis and antioxidant activity of copper nanoparticles using rambutan peel extract with ultrasound assistance",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/s1003-6326(11)61449-0",
+        "title": "Preparation of Cu nanoparticles with ascorbic acid by aqueous solution reduction method",
+        "year": 2012
+      },
+      {
+        "doi": "10.1007/s40089-015-0163-6",
+        "title": "A chemical reduction approach to the synthesis of copper nanoparticles",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.matpr.2020.01.476",
+        "title": "Biochemical synthesis of copper nanoparticles using Zingiber officinalis and Curcuma longa: Characterization and antibacterial activity study",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.nxmate.2024.100337",
+        "title": "Green synthesis of copper oxide nanoparticles using Rosmarinus officinalis leaf extract and evaluation of its antimicrobial activity",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Green synthesis of copper nanoparticles using Zingiber officinale ginger extract",
+      "Ascorbic acid assisted green synthesis of copper nanoparticles as reducing and capping agent",
+      "Zingiber officinale rhizome extract mediated copper oxide nanoparticles antimicrobial characterization",
+      "Green synthesis of copper nanoparticles mediated by ginger root extract and evaluation of antibacterial activity",
+      "ginger extract reduces metal ions formation of silver nanoparticles gingerol as reducing and capping agent",
+      "pH and temperature optimization of green synthesis of copper nanoparticles using plant extract effect on particle size",
+      "Preventing oxidation and improving colloidal stability of copper nanoparticles stored in water by ascorbic acid antioxidant",
+      "Zingiber officinale extract mediated zinc oxide or copper oxide nanoparticles green synthesis characterization antibacterial activity",
+      "Biosynthesis of copper nanoparticles using Zingiber officinale rhizome and ascorbic acid with characterization by UV-Vis XRD FTIR TEM"
+    ],
+    "question": "Green synthesis of copper nanoparticles using Zingiber officinale extract and acid ascorbic (Detailed steps and optimal conditions for producing copper Green synthesis of copper nanoparticles using Zingiber officinale extract and acid ascorbic (Detailed steps and optimal conditions for producing copper nanoparticles))",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/green-synthesis-of-copper-nanoparticles-b63adfac"
   },
   "/how-could-i-make-slow-0615543d": {
     "answered_at_utc": "2026-12-05T04:29:09.407Z",
@@ -2726,6 +3000,98 @@
     ],
     "url": "https://sci-bot.ru/what-kind-of-institutional-mechanisms-9c0825da"
   },
+  "/what-strains-of-gut-microbiome-0c0a2b5d": {
+    "answered_at_utc": "2026-12-05T07:04:48.738Z",
+    "first_seen_utc": "2026-12-05T07:58:25Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jpsychires.2025.05.053",
+        "title": "The impact of probiotics, prebiotics, and synbiotics on depression and anxiety symptoms of patients with depression: A systematic review and meta-analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41598-024-73874-y",
+        "title": "Exploring the impact of probiotics on adult ADHD management through a double-blind RCT",
+        "year": 2024
+      },
+      {
+        "doi": "10.3389/fpsyt.2020.00181",
+        "title": "A Pilot Randomized Control Trial With the Probiotic Strain Lactobacillus rhamnosus GG (LGG) in ADHD: Children and Adolescents Report Better Health-Related Quality of Life",
+        "year": 2020
+      },
+      {
+        "doi": "10.1186/s12888-023-05324-4",
+        "title": "Assessment of probiotic strain Lactobacillus acidophilus LB supplementation as adjunctive management of attention-deficit hyperactivity disorder in children and adolescents: a randomized controlled clinical trial",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jad.2024.09.058",
+        "title": "Probiotic Lactobacillus plantarum 299v supplementation in patients with major depression in a double-blind, randomized, placebo-controlled trial: A metabolomics study",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jad.2023.09.018",
+        "title": "Effectiveness of probiotic/prebiotic/synbiotic treatments on anxiety: A systematic review and meta-analysis of randomized controlled trials",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s12602-025-10899-3",
+        "title": "Optimization of Fermentation Condition to Enhance Postbiotic Yield and Bio-Functional Efficacy from Lactobacillus-Bifidobacterium Strains Co-Fermentation",
+        "year": 2026
+      },
+      {
+        "doi": "10.1080/10408398.2025.2589965",
+        "title": "A comprehensive review of lactic acid bacteria-fermented plant-based beverages: substrate types, nutritional quality, probiotic characteristics, metabolic pathways and future development trends",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jff.2025.106864",
+        "title": "Lactiplantibacillus plantarum in fermented beverages: Properties, mechanisms, and future prospects",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s12602-023-10189-w",
+        "title": "Bifidobacteria in Fermented Dairy Foods: A Health Beneficial Outlook",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.foodres.2025.118041",
+        "title": "The effect of Lactococcus lactis subsp. lactis on the survival rate and metabolic dynamics of Bifidobacterium animalis subsp. lactis in co-fermented milk",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.ridd.2025.105003",
+        "title": "Gut microbiome differences in children with Attention Deficit Hyperactivity Disorder and Autism Spectrum Disorder and effects of probiotic supplementation: A randomized controlled trial",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/tp.2016.191",
+        "title": "Bifidobacterium longum 1714 as a translational psychobiotic: modulation of stress, electrophysiology and neurocognition in healthy volunteers",
+        "year": 2016
+      },
+      {
+        "doi": "10.1002/npr2.12437",
+        "title": "A systematic review of the beneficial effects of prebiotics, probiotics, and synbiotics on <scp>ADHD</scp>",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Which probiotic and gut microbiome strains improve ADHD, depression and anxiety symptoms in humans?",
+      "Specific probiotic strains Lactobacillus plantarum PS128 Bifidobacterium bifidum ADHD randomized controlled trial",
+      "Strain-specific effects of probiotics on depression and anxiety Lactobacillus plantarum 299v Bifidobacterium longum 1714 clinical trial",
+      "Optimal fermentation conditions for cultivating probiotic Lactobacillus plantarum and Bifidobacterium in fermented foods",
+      "Survival of Lactobacillus plantarum and Bifidobacterium strains in fermented milk and plant-based beverages: pH, temperature and storage effects",
+      "Bifidobacterium bifidum Bf-688 supplementation ADHD children randomized trial",
+      "Bifidobacterium longum 1714 reduces stress and anxiety in healthy volunteers randomized controlled trial"
+    ],
+    "question": "What strains of gut microbiome have best influence on adhd, depression and anxiety symptoms and what are optimal conditions to cultivate them through food fermentation?",
+    "topics": [
+      "Biomedicine",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/what-strains-of-gut-microbiome-0c0a2b5d"
+  },
   "/write-a-concise-quantitative-technical-0c7d8552": {
     "answered_at_utc": "2026-12-05T06:09:45.318Z",
     "first_seen_utc": "2026-12-05T06:40:14Z",
@@ -3249,6 +3615,183 @@
     ],
     "url": "https://sci-bot.ru/write-a-concise-quantitative-technical-6ab9c5be"
   },
+  "/write-a-concise-quantitative-technical-9996057d": {
+    "answered_at_utc": "2026-12-05T07:19:00.532Z",
+    "first_seen_utc": "2026-12-05T07:58:25Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1073/pnas.1602413113",
+        "title": "Cluster failure: Why fMRI inferences for spatial extent have inflated false-positive rates",
+        "year": 2016
+      },
+      {
+        "doi": "10.1038/s41562-023-01642-5",
+        "title": "Replicable brain–phenotype associations require large-scale neuroimaging data",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.neuroimage.2011.10.018",
+        "title": "Spurious but systematic correlations in functional connectivity MRI networks arise from subject motion",
+        "year": 2012
+      },
+      {
+        "doi": "10.1038/nn.2303",
+        "title": "Circular analysis in systems neuroscience: the dangers of double dipping",
+        "year": 2009
+      },
+      {
+        "doi": "10.1177/0956797620916786",
+        "title": "What Is the Test-Retest Reliability of Common Task-Functional MRI Measures? New Empirical Evidence and a Meta-Analysis",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41593-020-00744-x",
+        "title": "Parameterizing neural power spectra into periodic and aperiodic components",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.clinph.2004.04.029",
+        "title": "Identifying true brain interaction from EEG data using the imaginary part of coherency",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/j.conb.2014.08.002",
+        "title": "Untangling cross-frequency coupling in neuroscience",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.jneumeth.2014.08.002",
+        "title": "Digital filter design for electrophysiological data – a practical approach",
+        "year": 2015
+      },
+      {
+        "doi": "10.1523/jneurosci.0971-11.2011",
+        "title": "Quality Metrics to Accompany Spike Sorting of Extracellular Signals",
+        "year": 2011
+      },
+      {
+        "doi": "10.1038/nature12354",
+        "title": "Ultrasensitive fluorescent proteins for imaging neuronal activity",
+        "year": 2013
+      },
+      {
+        "doi": "10.1038/s43586-022-00160-4",
+        "title": "Two-photon calcium imaging of neuronal activity",
+        "year": 2022
+      },
+      {
+        "doi": "10.1523/eneuro.0207-17.2017",
+        "title": "Aberrant Cortical Activity in Multiple GCaMP6-Expressing Transgenic Mouse Lines",
+        "year": 2017
+      },
+      {
+        "doi": "10.1371/journal.pbio.2005282",
+        "title": "What exactly is ‘N’ in cell culture and animal experiments?",
+        "year": 2018
+      },
+      {
+        "doi": "10.1111/j.1601-183x.2006.00249.x",
+        "title": "Estrous cycle effects on behavior of C57BL/6J and BALB/cByJ female mice: implications for phenotyping strategies",
+        "year": 2006
+      },
+      {
+        "doi": "10.1038/s41598-020-74279-3",
+        "title": "The impact of handling technique and handling frequency on laboratory mouse welfare is sex-specific",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jneumeth.2017.05.014",
+        "title": "The 9 to 5 Rodent − Time for Change? Scientific and animal welfare implications of circadian and light effects on laboratory mice and rats",
+        "year": 2018
+      },
+      {
+        "doi": "10.1126/science.aan2475",
+        "title": "Chemogenetics revealed: DREADD occupancy and activation via converted clozapine",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/s41593-019-0422-3",
+        "title": "Thermal constraints on in vivo optogenetic manipulations",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/srep21172",
+        "title": "Blue Light Modulates Murine Microglial Gene Expression in the Absence of Optogenetic Protein Expression",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.neuron.2017.06.050",
+        "title": "Silencing Neurons: Tools, Applications, and Experimental Constraints",
+        "year": 2017
+      },
+      {
+        "doi": "10.1096/fj.13-235440",
+        "title": "Unexpected low‐dose toxicity of the universal solvent DMSO",
+        "year": 2013
+      },
+      {
+        "doi": "10.1124/dmd.106.012294",
+        "title": "Use of Plasma and Brain Unbound Fractions to Assess the Extent of Brain Distribution of 34 Drugs: Comparison of Unbound Concentration Ratios to in Vivo P-Glycoprotein Efflux Ratios",
+        "year": 2007
+      },
+      {
+        "doi": "10.4103/0976-0105.177703",
+        "title": "A simple practice guide for dose conversion between animals and human",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.neuroimage.2013.08.048",
+        "title": "Methods to detect, characterize, and remove motion artifact in resting state fMRI",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.neuron.2016.04.014",
+        "title": "Benchmarking Spike Rate Inference in Population Calcium Imaging",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "Cluster failure: why fMRI inferences for spatial extent have inflated false-positive rates",
+      "Reproducible brain-wide association studies require thousands of individuals",
+      "Small sample sizes in neuroimaging lead to inflated effect sizes and poor out-of-sample reproducibility of brain-behavior associations",
+      "Spurious but systematic correlations in functional connectivity MRI networks arise from subject motion framewise displacement scrubbing",
+      "Circular analysis in systems neuroscience: the dangers of double dipping",
+      "Test-retest reliability of task-based fMRI activation is low compared with resting-state connectivity",
+      "Parameterizing neural power spectra into periodic and aperiodic components 1/f slope",
+      "Volume conduction causes spurious EEG coherence and phase locking value; imaginary coherence as a remedy",
+      "Spurious phase-amplitude coupling arises from non-sinusoidal waveform shape of oscillations",
+      "Untangling cross-frequency coupling in neuroscience: phase-amplitude coupling can be spuriously detected from sharp waveforms",
+      "Digital filter design for electrophysiological data a practical approach filter ringing and distortion",
+      "Quality metrics to accompany spike sorting of extracellular signals refractory period violation",
+      "Neuropil contamination correction and nonlinearity of GCaMP calcium signals relative to spiking",
+      "Ultrasensitive fluorescent proteins for imaging neuronal activity GCaMP6 neuropil correction",
+      "Nonlinear relationship between spike rate and calcium fluorescence saturation compresses high firing rates in GCaMP imaging",
+      "Relationship between simultaneously recorded spiking activity and fluorescence signal in GCaMP6 transgenic mice",
+      "Olfactory exposure to males, including men, causes stress and related analgesia in rodents",
+      "Pseudoreplication and litter effects inflate false positive rates in rodent preclinical experiments",
+      "Estrous cycle stage modulates behaviour and neural measures in female rodents: need to control and report cycle phase",
+      "Experimenter sex and handling stress alter rodent behaviour and stress physiology",
+      "Time of day and circadian phase affect rodent behavioural test outcomes and should be reported",
+      "Chemogenetics revealed: DREADD occupancy and activation via converted clozapine",
+      "Thermal constraints on in vivo optogenetic manipulations light-induced heating",
+      "Light delivery during optogenetics raises brain temperature and changes neuronal firing rates",
+      "Chronic optogenetic stimulation causes axonal damage, gliosis and opsin overexpression toxicity",
+      "Rebound firing and paradoxical excitation after optogenetic inhibition",
+      "Long-term channelrhodopsin-2 expression induces abnormal axonal morphology in cerebral cortex",
+      "Optogenetic stimulation induces microglial activation and inflammation in brain tissue after chronic light delivery",
+      "Silencing neurons: tools, applications, and experimental constraints for optogenetic inhibition",
+      "Unexpected low-dose toxicity of the universal solvent DMSO in vivo",
+      "Unbound brain-to-plasma concentration ratio Kpuu predicts central nervous system drug exposure better than total brain-to-plasma Kp",
+      "Dose translation from animal to human studies revisited body surface area normalization"
+    ],
+    "question": "Write a concise, quantitative technical reference report on experimental and data-analysis pitfalls in fMRI, EEG/MEG/LFP, spike sorting and calcium imaging, preclinical rodent behavior, in vivo PK/PD, and optogenetics/DREADDs, grounded in primary methodology papers (e.g., Eklund, Marek, Kriegeskorte, Power, Donoghue, Cole, Gomez, Owen, Nair, Hill).\n\nFor each of the 6 topics below, give exact equations, quantitative validity bounds or failure thresholds, concrete red flags in published tables/figures/SI, and exact citations (author, year, journal, DOI):\n\n1. Task and resting-state fMRI: cluster-extent FWE inflation rates, head-motion framewise displacement (FD) scrubbing bounds, circular ROI (\"voodoo\") bias, low task test-retest ICC, and brain-wide association sample-size bounds.\n2. EEG/MEG and LFP spectral analysis: 1/f aperiodic slope confounding band-power ratios, volume-conduction spurious coherence/PLV, filter ringing, and non-sinusoidal waveform false-positive phase-amplitude coupling.\n3. Extracellular spike sorting and two-photon calcium imaging: refractory-period violation bounds, electrode drift/unit splitting, neuropil subtraction factors, and nonlinear GCaMP spike-deconvolution saturation.\n4. Preclinical rodent behavioral assays: litter/trial pseudoreplication, sex and estrous-cycle bias, experimenter-sex/handling stress, light-dark phase timing, and test-order habituation effects.\n5. In vivo pharmacology and PK/PD: allometric scaling vs. body-surface-area (Km) dose conversion, vehicle (DMSO/Cremophor) toxicity limits, unbound brain-to-plasma ratio (Kpuu) vs. total Kp, and MTD confounding.\n6. Optogenetics and chemogenetics (DREADDs): CNO reverse-metabolism to clozapine off-target binding, light-induced tissue heating thresholds altering firing rates, and opsin toxicity/rebound artifacts.\n\nGuardrail: cite only verified primary sources; flag any unreadable equations, tables, or figures rather than reconstructing them.",
+    "topics": [
+      "Neuroscience",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/write-a-concise-quantitative-technical-9996057d"
+  },
   "/write-a-concise-quantitative-technical-dd80841f": {
     "answered_at_utc": "2026-12-05T04:06:15.640Z",
     "first_seen_utc": "2026-12-05T06:40:14Z",
@@ -3537,5 +4080,72 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/write-a-concise-quantitative-technical-e70d24bd"
+  },
+  "/write-a-consice-simple-offer-d61316e4": {
+    "answered_at_utc": "2026-12-05T07:38:04.796Z",
+    "first_seen_utc": "2026-12-05T07:58:25Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/1467-6486.00042",
+        "title": "Soft and Hard Models of Human Resource Management: A Reappraisal",
+        "year": 1997
+      },
+      {
+        "doi": "10.1016/j.hrmr.2012.06.005",
+        "title": "Human resource metrics and decision support: A classification framework",
+        "year": 2013
+      },
+      {
+        "doi": "10.1080/09585192.2016.1245672",
+        "title": "Electronic HRM: four decades of research on adoption and consequences",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.hrmr.2022.100899",
+        "title": "Unlocking the value of artificial intelligence in human resource management through AI capability framework",
+        "year": 2023
+      },
+      {
+        "doi": "10.1002/hrm.20105",
+        "title": "Modeling an HR shared services center: Experience of an MNC in the United Kingdom",
+        "year": 2006
+      },
+      {
+        "doi": "10.1080/09585192.2016.1244699",
+        "title": "An evidence-based review of HR Analytics",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/978-981-16-2126-0_17",
+        "title": "Data Privacy and Security Issues in HR Analytics: Challenges and the Road Ahead",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jbusres.2021.03.054",
+        "title": "Examining the determinants of successful adoption of data analytics in human resource management – A framework for implications",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/09585192.2024.2420212",
+        "title": "On the road to HR legitimacy in SMEs: the signalling power of HR metrics",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "hard HRM versus soft HRM models and the role of HR information systems and metrics",
+      "people analytics and HR dashboards for evidence-based HR decision making and workforce metrics",
+      "implementation of human resource information systems and e-HRM adoption challenges in organizations",
+      "artificial intelligence and machine learning applications in human resource management processes",
+      "HR shared service centers and outsourcing of HR transactions enabled by technology",
+      "data privacy and ethical risks of employee monitoring and people analytics in the workplace",
+      "challenges in adopting HR analytics and how stakeholder engagement helps overcome them",
+      "the signalling power of HR metrics and HR legitimacy in small and medium enterprises"
+    ],
+    "question": "write a consice simple offer of it related services in relation to HR tools focusing on hard-hr",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/write-a-consice-simple-offer-d61316e4"
   }
 }
