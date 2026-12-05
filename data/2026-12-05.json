@@ -2837,6 +2837,89 @@
     ],
     "url": "https://sci-bot.ru/est-ce-quon-peut-traiter-ba508065"
   },
+  "/explaoin-f1-score-in-radiolgoy-abb1f02e": {
+    "answered_at_utc": "2026-12-05T17:14:58.025Z",
+    "first_seen_utc": "2026-12-05T17:23:05Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.patter.2023.100802",
+        "title": "Evaluating progress in automatic chest X-ray radiology report generation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/978-3-030-87589-3_67",
+        "title": "Clinically Correct Report Generation from Chest X-Rays Using Templates",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s11604-023-01487-y",
+        "title": "Preliminary assessment of automated radiology report generation with generative pre-trained transformers: comparing results to radiologist-generated reports",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10462-025-11337-0",
+        "title": "Automatic radiology report generation with deep learning: a comprehensive review of methods and advances",
+        "year": 2025
+      },
+      {
+        "doi": "10.2214/ajr.25.34267",
+        "title": "Generative Artificial Intelligence Models for Chest Radiograph Interpretation: Comparison of a General-Purpose Model, Domain-Specific Model, and Two Agentic Models",
+        "year": 2026
+      },
+      {
+        "doi": "10.2214/ajr.25.33695",
+        "title": "Generative Artificial Intelligence Increases Radiograph Reporting Efficiency",
+        "year": 2025
+      },
+      {
+        "doi": "10.1145/3442188.3445909",
+        "title": "A Pilot Study in Surveying Clinical Judgments to Evaluate Radiology Report Generation",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41586-025-08675-y",
+        "title": "Multimodal generative AI for medical image interpretation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s13534-025-00535-y",
+        "title": "Multimodal vision-language models in chest x-ray analysis: a study of generalization, supervision, and robustness",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/bjrai/ubag003",
+        "title": "Recent advances in artificial intelligence for radiology report generation: a brief review",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s00330-025-12252-2",
+        "title": "Identification of high-priority radiology reports with unexpected findings using fine-tuned large language models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.rcro.2024.100172",
+        "title": "Evaluating the Clinical Impact of AI-Driven Autonomous Chest Radiograph Reporting",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "F1 score evaluation of vision-language model generated radiology reports",
+      "clinical efficacy metrics micro-F1 CheXpert labels evaluation of generated chest X-ray reports",
+      "large language model generated draft radiology reports reviewed by radiologists clinical evaluation errors",
+      "review of evaluation metrics for medical image report generation including BLEU ROUGE METEOR and clinical efficacy F1",
+      "GREEN score generative radiology report evaluation and error metric for large language models",
+      "entity-aware metric for radiology report generation measuring factual correctness and clinical significance",
+      "MAIRA-2 grounded radiology report generation with multimodal large language model chest radiographs",
+      "per-finding precision and recall of AI-generated chest radiograph report drafts compared with radiologist reports"
+    ],
+    "question": "explaoin f1 score in radiolgoy vlm draft report generation",
+    "topics": [
+      "Biomedicine",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/explaoin-f1-score-in-radiolgoy-abb1f02e"
+  },
   "/fais-le-point-sur-les-bbda7591": {
     "answered_at_utc": "2026-12-05T11:39:29.791Z",
     "first_seen_utc": "2026-12-05T11:47:30Z",
@@ -9739,6 +9822,125 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/write-a-consice-simple-offer-d61316e4"
+  },
+  "/you-are-a-research-assistant-0ddb5802": {
+    "answered_at_utc": "2026-12-05T17:06:12.216Z",
+    "first_seen_utc": "2026-12-05T17:23:05Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s00371-023-03150-z",
+        "title": "Wall segmentation in house plans: fusion of deep learning and traditional methods",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/iccv.2019.00919",
+        "title": "Deep Floor Plan Recognition Using a Multi-Task Network With Room-Boundary-Guided Attention",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.autcon.2023.105156",
+        "title": "Deep learning-based text detection and recognition on architectural floor plans",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10032-025-00557-3",
+        "title": "ArchiteCAD: a large-scale architectural CAD dataset for symbol spotting towards CAD-to-BIM conversion",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/iccv.2017.241",
+        "title": "Raster-to-Vector: Revisiting Floorplan Transformation",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.autcon.2024.105649",
+        "title": "Semantic floorplan segmentation using self-constructing graph networks",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.autcon.2021.104039",
+        "title": "Exploring graph neural networks for semantic enrichment: Room type classification",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.autcon.2024.105376",
+        "title": "Automated BIM generation for large-scale indoor complex environments based on deep learning",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ins.2021.03.032",
+        "title": "Data-driven floor plan understanding in rural residential buildings via deep recognition",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.iintel.2024.100137",
+        "title": "Few-shot learning with large foundation models for automated segmentation and accessibility analysis in architectural floor plans",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/23744731.2025.2538381",
+        "title": "Machine-learning algorithm for room labeling in architectural plans",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/slaai-icai63667.2024.10844956",
+        "title": "A Promptable Segmentation Approach to Automatic Floor Plan Analysis using Vision Transformers",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/iros58592.2024.10801649",
+        "title": "A Context-Enhanced Full-Resolution Floor Plan Segmentation Network for Topological Semantic Mapping",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/cvprw50498.2020.00292",
+        "title": "Symbol Spotting on Digital Architectural Floor Plans Using a Deep Learning-based Framework",
+        "year": 2020
+      },
+      {
+        "doi": "10.3390/ijgi9020065",
+        "title": "Indoor Reconstruction from Floorplan Images with a Deep Learning Approach",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/cvpr52729.2023.00137",
+        "title": "VectorFloorSeg: Two-Stream Graph Attention Network for Vectorized Roughcast Floorplan Segmentation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/13467581.2020.1806071",
+        "title": "Automated BIM generation using drawing recognition and line-text extraction",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "What deep learning methods segment walls, rooms, doors and windows in raster floor plans?",
+      "What are the leading benchmark methods for room and wall recognition on the CubiCasa5K floor plan dataset?",
+      "CubiCasa5K benchmark for floor plan recognition and indoor scene understanding",
+      "Panoptic symbol spotting of CAD architectural drawings on FloorPlanCAD benchmark",
+      "CADTransformer and GAT-CADNet for panoptic symbol spotting in vector floor plan drawings",
+      "How can graph neural networks recognize and segment symbols in vector floor plan CAD drawings?",
+      "GAT-CADNet: Graph attention network for panoptic symbol spotting in CAD drawings",
+      "Vectorizing floor plans into walls, doors and rooms with deep learning",
+      "A multi-task deep network that recognizes walls, rooms, doors and windows on CubiCasa5K floor plans",
+      "Recent methods for panoptic symbol spotting on the FloorPlanCAD dataset",
+      "State-of-the-art room boundary segmentation results on CubiCasa5K and R2V floor plan benchmarks",
+      "CubiCasa5K dataset and improved multi-task model for floorplan image analysis",
+      "Detecting door swing direction and window symbols in floor plan images",
+      "Detecting scale bars, north arrows, dimension lines and title blocks in architectural drawings",
+      "FloorPlanCAD large-scale CAD drawing dataset for panoptic symbol spotting",
+      "Graph neural network semantic and instance segmentation of symbols in vector CAD floor plans",
+      "Improved room segmentation accuracy on CubiCasa5K using transformer or graph networks",
+      "A review of deep learning techniques for floor plan analysis and recognition",
+      "Architectural drawing understanding and CAD-to-BIM information extraction benchmark",
+      "CADTransformer is a transformer architecture for panoptic symbol spotting in CAD drawings"
+    ],
+    "question": "You are a research assistant specialized in computer vision, document AI and\narchitectural/AEC informatics. Perform a systematic literature review.\n\nGOAL\nFind peer-reviewed papers, preprints (arXiv) and benchmark leaderboards on\ninformation extraction / retrieval / understanding from 2D floor plans and\narchitectural drawings (raster images, scanned plans, vector CAD/PDF/SVG).\nIdentify (a) the current state of the art with their end-to-end pipelines,\nspecifying what takes in input and what type of output outputs(you must be sure about last point).\n\nINFORMATION TO BE EXTRACTED (the target schema)\n1. Geometric: walls (including thickness), openings, room contours/polygons,\n   coordinates and elevations/levels.\n2. Semantic:\n   - Room types (bedroom, bathroom, kitchen, living room, hallway, storage,\n     stairwell), from text labels OR inferred from drawn furniture/fixtures\n     (toilet/shower -> bathroom, hob -> kitchen).\n   - Elements: doors (with swing direction), windows, stairs (up/down arrow, number\n     of risers), elevators, shafts, columns, sanitary fixtures, furniture.\n   - Building element classes: load-bearing wall vs partition (thickness/hatching),\n     exterior vs interior wall.\n3. Annotations: scale, north arrow/orientation, dimensions/dimension lines,\n   title block, legend, room numbering, floor level (e.g. \"+3.20\"), OCR of text.\n\nWHAT I NEED IN THE OUTPUT\nA. A ranked table of the most relevant papers (2018-2026, prioritize 2022-2026) with:\n   title, authors, year, venue, link/DOI, task addressed (which of the 3 knowledge\n   levels above), model/architecture class, input type (raster / vector / CAD / PDF),\n   dataset(s) used, metrics and reported results, code/weights availability.\nB. SOTA per sub-task, with the numbers reported on shared benchmarks:\n   - wall / opening / room segmentation (e.g. CubiCasa5K, R2V, R3D, Structured3D,\n     ResPlan, FloorPlanCAD, LIFULL HOME's, RPLAN, Raster-to-Vector)\n   - symbol/element detection and panoptic symbol spotting (FloorPlanCAD)\n   - room-type classification",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/you-are-a-research-assistant-0ddb5802"
   },
   "/zheng-et-al-se-sont-5f85cbfb": {
     "answered_at_utc": "2026-12-05T14:15:59.803Z",
