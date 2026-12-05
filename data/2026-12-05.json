@@ -231,6 +231,136 @@
     ],
     "url": "https://sci-bot.ru/act-as-a-scientific-researcher-ac98eb5f"
   },
+  "/conduct-an-interdisciplinary-literature-review-f21657e6": {
+    "answered_at_utc": "2026-12-05T09:26:05.136Z",
+    "first_seen_utc": "2026-12-05T09:28:32Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jesp.2014.03.003",
+        "title": "Making information matter: Symmetrically appealing layouts promote issue relevance, which facilitates action and attention to argument quality",
+        "year": 2014
+      },
+      {
+        "doi": "10.1006/obhd.1994.1018",
+        "title": "Information Displays and Choice Processes: Differential Effects of Organization, Form, and Sequence",
+        "year": 1994
+      },
+      {
+        "doi": "10.1207/s15326985ep3801_2",
+        "title": "Taking the Load Off a Learner's Mind: Instructional Design for Complex Learning",
+        "year": 2003
+      },
+      {
+        "doi": "10.1007/s11423-022-10083-2",
+        "title": "How the design and complexity of concept maps influence cognitive learning processes",
+        "year": 2022
+      },
+      {
+        "doi": "10.1207/s15327051hci1903_2",
+        "title": "Modeling Information Navigation: Implications for Information Architecture",
+        "year": 2004
+      },
+      {
+        "doi": "10.1162/desi_a_00561",
+        "title": "Curb Cuts and Computers: Advocating for Design Equality in the 1980s",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/13562517.2025.2507244",
+        "title": "Accessibility and universal design in higher education curricula: implications for inclusion/exclusion",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/15710882.2020.1722175",
+        "title": "The messy complexities of democratic engagement and empowerment in participatory design – an illustrative case with a community-based organisation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1145/2662155.2662192",
+        "title": "Design decisions and the sharing of power in PD",
+        "year": 2014
+      },
+      {
+        "doi": "10.1145/3290605.3300418",
+        "title": "Ethical Dimensions of Visualization Research",
+        "year": 2019
+      },
+      {
+        "doi": "10.1145/3491102.3517630",
+        "title": "Visualization Accessibility in the Wild: Challenges Faced by Visualization Designers",
+        "year": 2022
+      },
+      {
+        "doi": "10.1177/1075547012454597",
+        "title": "Ethical Considerations of Using Narrative to Communicate Science",
+        "year": 2012
+      },
+      {
+        "doi": "10.1207/s1532754xjprr1103_02",
+        "title": "Seven Models of Framing: Implications for Public Relations",
+        "year": 1999
+      },
+      {
+        "doi": "10.1111/0022-4537.00107",
+        "title": "Restrictive Control and Information Pathologies in Organizations",
+        "year": 1999
+      },
+      {
+        "doi": "10.1177/003803857200600202",
+        "title": "Information Control as a Power Resource",
+        "year": 1972
+      },
+      {
+        "doi": "10.1287/isre.14.1.87.14765",
+        "title": "The Social Construction of Meaning: An Alternative Perspective on Information Sharing",
+        "year": 2003
+      },
+      {
+        "doi": "10.1080/21650349.2025.2575166",
+        "title": "Design and collective cognition: a semiotic-theoretical framework for understanding shared meanings",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11606-020-05912-0",
+        "title": "Health Literacy and Shared Decision-making: Exploring the Relationship to Enable Meaningful Patient Engagement in Healthcare",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/tpc.2017.2761578",
+        "title": "Use of Plain-Language Guidelines to Promote Health Literacy",
+        "year": 2017
+      },
+      {
+        "doi": "10.1145/3173574.3173677",
+        "title": "Explanations as Mechanisms for Supporting Algorithmic Transparency",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s42256-023-00623-7",
+        "title": "Introducing contextual transparency for automated decision systems",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "How does the organization and presentation of information influence people's ability to understand, evaluate, and act upon it?",
+      "How can instructional design reduce extraneous cognitive load without oversimplifying complex content?",
+      "How does information architecture and website navigation structure affect users' sense-making and ability to find information?",
+      "How does universal design and accessibility for people with disabilities benefit all users through the curb cut effect?",
+      "How does participatory design and co-design with communities support collective ownership and shared decision-making?",
+      "What ethical responsibilities do data visualization designers have when representing information on behalf of others?",
+      "How do narrative framing and storytelling in strategic communication shape audience interpretation and ethical responsibility?",
+      "How do communication practices and control over information distribute power and knowledge within organizations?",
+      "How do groups and communities collectively construct meaning and shared understanding from information?",
+      "How does plain language and health literacy support patient understanding, agency, and shared decision-making?",
+      "How can transparency and explanation be designed to preserve user agency and the ability to question automated decisions?"
+    ],
+    "question": "Conduct an interdisciplinary literature review examining the relationship between communication, information architecture, accessibility, collective meaning-making, and community participation.\n\n## Research context\n\nI am developing a professional consulting practice based on several years of practical experience in nonprofit leadership, community development, governance, fundraising, organizational design, and communication.\n\nMy work focuses on making complex information understandable, navigable, actionable, and maintainable by the people who need to use it.\n\nI am particularly interested in designing materials and systems that make relationships between pieces of information visible rather than requiring the audience to independently identify and assemble those relationships.\n\nMy existing research explores:\n\n- Strategic casemaking and framing\n- Ethical and participatory storytelling\n- Universal Design for Learning (UDL)\n- The curb-cut effect\n- Data visualization as a practice of critique and care\n- Collective identity and cognitive practices\n- Accessible technical communication\n- Cognitive load and multimedia learning\n- Community participation and collective ownership\n\n## Primary research questions\n\n1. How does the organization and presentation of information influence people's ability to understand, evaluate, question, and act upon it?\n\n2. What research examines the relationship between accessible communication, individual agency, collective decision-making, and meaningful participation?\n\n3. How can information design reduce the cognitive labor required of an audience without oversimplifying the underlying information or limiting independent interpretation?\n\n4. What ethical responsibilities do communicators and information designers have when selecting, framing, organizing, and representing information on behalf of others?\n\n5. How does communication design influence the distribution of knowledge, authority, and power within organizations and communities?\n\n6. What research supports designing organizational mater",
+    "topics": [
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/conduct-an-interdisciplinary-literature-review-f21657e6"
+  },
   "/conduct-extensive-research-on-advanced-6f1bbd2b": {
     "answered_at_utc": "2026-12-05T08:58:00.556Z",
     "first_seen_utc": "2026-12-05T08:58:25Z",
