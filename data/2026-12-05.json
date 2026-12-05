@@ -475,6 +475,115 @@
     ],
     "url": "https://sci-bot.ru/all-predators-of-cronius-ruber-ba07e245"
   },
+  "/artins-primitive-root-conjecture-which-7c951a8f": {
+    "answered_at_utc": "2026-12-05T10:57:08.594Z",
+    "first_seen_utc": "2026-12-05T10:58:57Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s40993-022-00418-6",
+        "title": "Unified treatment of Artin-type problems",
+        "year": 2022
+      },
+      {
+        "doi": "10.1017/s0305004114000450",
+        "title": "Character sums for primitive root densities",
+        "year": 2014
+      },
+      {
+        "doi": "10.1112/s0025579300008159",
+        "title": "An average result for Artin's conjecture",
+        "year": 1969
+      },
+      {
+        "doi": "10.1142/s1793042119501161",
+        "title": "Uniformly counting primes with a given primitive root and in an arithmetic progression",
+        "year": 2019
+      },
+      {
+        "doi": "10.4153/cmb-1987-012-5",
+        "title": "Some Remarks on Artin's Conjecture",
+        "year": 1987
+      },
+      {
+        "doi": "10.1016/0022-314x(83)90039-2",
+        "title": "On Artin's conjecture",
+        "year": 1983
+      },
+      {
+        "doi": "10.1090/s0002-9947-1970-0279066-3",
+        "title": "Analogues of Artin’s conjecture",
+        "year": 1970
+      },
+      {
+        "doi": "10.7169/facm/2016.55.2.5",
+        "title": "Resolving Grosswald's conjecture on GRH",
+        "year": 2016
+      },
+      {
+        "doi": "10.1515/integers-2012-0043",
+        "title": "Artin's Primitive Root Conjecture – A Survey",
+        "year": 2012
+      },
+      {
+        "doi": "10.1112/s002557930000783x",
+        "title": "On extending Artin's conjecture to composite moduli",
+        "year": 1999
+      },
+      {
+        "doi": "10.1016/j.jnt.2019.03.012",
+        "title": "Irregular primes with respect to Genocchi numbers and Artin's primitive root conjecture",
+        "year": 2019
+      },
+      {
+        "doi": "10.1006/jnth.1999.2470",
+        "title": "A Quadratic Analogue of Artin's Conjecture on Primitive Roots",
+        "year": 2000
+      },
+      {
+        "doi": "10.1016/j.ffa.2020.101713",
+        "title": "Artin's primitive root conjecture for function fields revisited",
+        "year": 2020
+      },
+      {
+        "doi": "10.7169/facm/1229696559",
+        "title": "On primes in arithmetic progression having a prescribed primitive root.II",
+        "year": 2008
+      },
+      {
+        "doi": "10.1006/jnth.2001.2706",
+        "title": "On Primitive Roots of One-Dimensional Tori",
+        "year": 2002
+      },
+      {
+        "doi": "10.1016/j.jnt.2018.12.005",
+        "title": "An explicit Chebotarev density theorem under GRH",
+        "year": 2019
+      },
+      {
+        "doi": "10.1006/jnth.2000.2512",
+        "title": "Artin's Conjecture on Average for Composite Moduli",
+        "year": 2000
+      }
+    ],
+    "queries": [
+      "Artin primitive root conjecture under generalised Riemann hypothesis for Dirichlet L-functions",
+      "unconditional results Artin primitive root conjecture almost all integers positive density",
+      "which form of the generalised Riemann hypothesis is required in Hooley's proof of Artin's primitive root conjecture Kummer fields versus Dirichlet L-functions",
+      "Heath-Brown Artin's conjecture for primitive roots at most two exceptions unconditional positive density",
+      "Frei Koymans Sofos unconditional results on Artin's primitive root conjecture positive proportion of primes near-primitive roots",
+      "unconditional lower bound for the number of primes p for which g is a primitive root modulo p",
+      "Koymans Pagano on Artin's primitive root conjecture for number fields and the density of primes with prescribed splitting conditions",
+      "recent progress on Artin's primitive root conjecture unconditional positive proportion of primes with large multiplicative order of a modulo p",
+      "Moree Sha primes for which a square is a near primitive root of index two unconditional positive density",
+      "least primitive root and simultaneous power non-residues under the generalised Riemann hypothesis for Dirichlet L-functions"
+    ],
+    "question": "Artin's primitive root conjecture: which results need only GRH for Dirichlet L-functions\nAlready have: Hooley 1967, On Artin's conjecture; Moree 2012, Artin's primitive root conjecture: a survey; Moree 2008, prescribed primitive root.\n(1) Which results toward Artin's primitive root conjecture need only the generalised Riemann hypothesis for Dirichlet L-functions, and not the Riemann hypothesis for the Kummer fields Q(ζk,a1/k)\nk​,a1/k)?\n(2) Which unconditional results (for example for almost all a, or for sets of primes of positive density) are the strongest known?\nCounts as an answer: the theorem or section with a short quote, per sub-question, or NOT FOUND.\nOutput rules: (A) answer each sub-question FOUND (citation + theorem / section number + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 30 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English.",
+    "topics": [
+      "Mathematics"
+    ],
+    "url": "https://sci-bot.ru/artins-primitive-root-conjecture-which-7c951a8f"
+  },
   "/centrifugal-casting-d0184224": {
     "answered_at_utc": "2026-12-05T10:26:31.199Z",
     "first_seen_utc": "2026-12-05T10:28:46Z",
