@@ -1,0 +1,2521 @@
+{
+  "/act-as-a-scientific-researcher-ac98eb5f": {
+    "answered_at_utc": "2026-12-05T02:15:43.627Z",
+    "first_seen_utc": "2026-12-05T03:55:43Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/esmarta66764.2025.11132186",
+        "title": "Pushing the Limits of Real-Time Face Detection: A Comparative Analysis of YOLOv11 Models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s12530-025-09699-5",
+        "title": "Comparing the efficiency of YOLO-M for face recognition in images and videos degraded by compression artifacts",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/iceei68459.2025.11330266",
+        "title": "Enhancing Real-Time Facial Emotion Detection with YOLOv12 Architecture",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icngcs64900.2025.11183336",
+        "title": "Enhancing Accuracy in Real-Time Object Detection Using YOLOv12 Model with Transformer-Based Attention Mechanisms",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jestch.2025.102161",
+        "title": "A comprehensive review on YOLO versions for object detection",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11540-026-10116-w",
+        "title": "NanoTeacher-YOLO26: Foundation-to-Edge Self-Supervised Distillation for Lightweight Potato Disease Detection",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s11042-023-16174-3",
+        "title": "Identifying emotions from facial expressions using a deep convolutional neural network-based approach",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11760-025-04676-6",
+        "title": "Enhancing DeepFace algorithm performance for emotion detection: an adaptive vision preprocessing approach using FER-2013 dataset",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/iccubea61740.2024.10775188",
+        "title": "A Comprehensive Survey and Evaluation of MediaPipe Face Mesh for Human Emotion Recognition",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s00371-024-03345-y",
+        "title": "Facial expression recognition based on local–global information reasoning and spatial distribution of landmark features",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.imavis.2023.104677",
+        "title": "A novel facial expression recognition algorithm using geometry β –skeleton in fusion based on deep CNN",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.foodqual.2016.01.008",
+        "title": "Non-verbal evaluation of acceptance of insect-based products using a simple and holistic analysis of facial expressions",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.meatsci.2023.109124",
+        "title": "Understanding consumer liking of beef patties with different firmness among younger and older adults using FaceReader™ and biometrics",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.foodqual.2022.104580",
+        "title": "Can facial expressions predict beer choices after tasting? A proof of concept study on implicit measurements for a better understanding of choice behavior among beer consumers",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s11042-022-12790-7",
+        "title": "Benchmarking deep networks for facial emotion recognition in the wild",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s00371-024-03558-1",
+        "title": "Robust consistency learning for facial expression recognition under label noise",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s41870-023-01183-0",
+        "title": "Facial expression recognition in videos using hybrid CNN & ConvLSTM",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00500-024-09668-1",
+        "title": "Modelling an efficient hybridized approach for facial emotion recognition using unconstraint videos and deep learning approaches",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11760-023-02832-4",
+        "title": "EC-RFERNet: an edge computing-oriented real-time facial expression recognition network",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11227-023-05548-x",
+        "title": "Efficient facial expression recognition framework based on edge computing",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00521-024-10351-7",
+        "title": "Exploring the potential of YOLOv8 in hybrid models for facial mask identification in diverse environments",
+        "year": 2024
+      },
+      {
+        "doi": "10.3390/foods9060774",
+        "title": "A Multisensor Data Fusion Approach for Predicting Consumer Acceptance of Food Products",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "Comparison of YOLOv8 and YOLO11 for real-time face detection accuracy and inference speed",
+      "YOLOv12 attention-centric real-time object detection architecture and benchmark comparison with YOLOv11",
+      "YOLO26 end-to-end NMS-free detector progression of YOLO versions benchmark study",
+      "comparative study of deep CNN architectures for facial expression recognition on FER2013 and RAF-DB",
+      "MediaPipe Face Mesh facial landmarks geometric features for facial expression recognition",
+      "facial expression analysis of consumers tasting food to assess acceptance liking and rejection",
+      "benchmark comparison of facial expression datasets AffectNet RAF-DB FER2013 CK+ characteristics and label noise",
+      "hybrid deep learning model combining CNN appearance features with MLP on facial landmarks for emotion classification",
+      "lightweight real-time facial expression recognition system for edge devices with face detection pipeline latency"
+    ],
+    "question": "Act as a scientific researcher specializing in computer vision and deep learning. Find 20–25 scientific articles published preferably between 2020 and 2026, prioritizing Scopus and Web of Science Q1/Q2 journals.\nProject: Development of a facial detection and automatic facial expression recognition system using static images and real-time video.\nInvestigate the following components:\n1.Facial Detection Using YOLO: Compare YOLOv8, YOLO11, YOLO12, and YOLO26. Determine which version and model variant is most suitable considering accuracy, inference speed, computational resources, and custom training.\n2.Classification Using CNN:Identify convolutional neural network architectures used for facial expression recognition and compare their performance.\n3.Geometric Feature Extraction Using MediaPipe Face Mesh:Investigate the use of facial landmarks, coordinates, and movements of the eyes, eyebrows, nose, and mouth for facial expression recognition.\n4.Classification Using MLP and Hybrid CNN + MLP Architectures: Analyze studies combining visual and geometric features through neural network fusion t:Find articles analyzing people's facial gestures and reactions when tasting food, testing products, or evaluating consumer experiences, identifying expressions associated with acceptance, enjoyment, rejection, and surprise.\n6.Datasets:Investigate FER2013, FER+, RAF-DB, AffectNet, and CK+, considering their characteristics and suitability for the seven target classes: happiness, anger, sadness, fear, surprise, disgust, and neutral.\nPresent a bibliographic matrix including authors, publication year, title, journal, quartile, research objective, methodology, models, datasets, results, limitations, and DOI.\nFinally, compare the technologies, recommend an integrated architecture for the project, and identify potential research and innovation opportunities. Use verifiable references, functional links, and APA 7th edition formatting. Do not fabricate publications or experimental results.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/act-as-a-scientific-researcher-ac98eb5f"
+  },
+  "/contexte-lithologique-du-bassint-versant-a34747d2": {
+    "answered_at_utc": "2026-12-05T01:15:47.285Z",
+    "first_seen_utc": "2026-12-05T03:55:43Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1016/j.chemer.2025.126313",
+        "title": "Geology, mineralogy, geochemistry and Sr-Nd-Pb isotopic composition of the ultrapotassic rocks and associated shoshonites of Kef Hahouner (Northeastern Algeria): New data and geodynamic implications",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.geomorph.2025.110068",
+        "title": "Active tectonics and crustal segmentation in the Soummam Basin (Algeria): A morphotectonic and structural approach",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s12145-024-01305-7",
+        "title": "A machine learning approach for RUSLE-based soil erosion modeling in Beni Haroun dam Watershed, Northeast Algeria",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/19443994.2014.939856",
+        "title": "Characterization of the salinity of the alluvial aquifer in the upper valley of Wadi Rhumel (eastern Algeria)",
+        "year": 2015
+      },
+      {
+        "doi": "10.1111/j.1365-3121.1991.tb00868.x",
+        "title": "The Numidian Sequence between Guelma and Constantine (Eastern Tell, Algeria)*",
+        "year": 1991
+      },
+      {
+        "doi": "10.1016/j.quaint.2010.08.016",
+        "title": "Estimation of suspended sediment transport in the Kebir drainage basin, Algeria",
+        "year": 2012
+      },
+      {
+        "doi": "10.2166/wst.2012.802",
+        "title": "Assessment of sediment quality and pore water ecotoxicity in Kebir Rhumel basin (NE-Algeria): a combined approach",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.chemosphere.2018.11.193",
+        "title": "Assessment of water quality at the largest dam in Algeria (Beni Haroun Dam) and effects of irrigation on soil characteristics of agricultural lands",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s00477-023-02488-z",
+        "title": "Quantifying the effect of climate variability on seasonal precipitation using Bayesian clustering approach in Kebir Rhumel Basin, Algeria",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.chemer.2013.09.009",
+        "title": "Groundwater geochemistry of Ain Azel area, Algeria",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s00704-024-04918-6",
+        "title": "Mapping of aridity in the Beni Haroun watershed, eastern Algeria",
+        "year": 2024
+      },
+      {
+        "doi": "10.2113/gssgfbull.s7-xi.1.75",
+        "title": "Le cadre structural du djebel Debar (nord du Constantinois, Algerie)",
+        "year": 1969
+      },
+      {
+        "doi": "10.1016/j.dwt.2025.101267",
+        "title": "Monitoring water quality in Beni Haroun Dam Northeastern Algeria: Application of Water Quality Index (WQI), Pollution Index (PI), and statistical analyses",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "contexte lithologique et géologique du bassin versant du Kebir-Rhumel dans le nord-est de l'Algérie",
+      "érosion hydrique et envasement du barrage Beni Haroun dans le bassin versant de l'oued Kebir-Rhumel en Algérie",
+      "transports solides en suspension et qualité des eaux de l'oued Rhumel à Constantine Algérie",
+      "les nappes telliennes et la nappe numidienne dans la région de Constantine : marnes, calcaires et flyschs",
+      "hydrogéologie des aquifères karstiques carbonatés du Constantinois et rôle des formations évaporitiques triasiques",
+      "dégradation spécifique et apport sédimentaire du bassin versant du Kebir-Rhumel estimés par des méthodes empiriques",
+      "influence de la géologie et des activités agricoles sur la qualité des eaux du lac du barrage de Beni Haroun",
+      "diapirs de trias évaporitique et structuration de la chaîne calcaire du Constantinois",
+      "lithological units and their influence on runoff and erosion in the Kebir Rhumel watershed north-eastern Algeria",
+      "hydrogéologie de la plaine semi-aride d'Ain Azel dans les hautes plaines de Sétif et qualité des eaux souterraines",
+      "géologie du site du barrage de Beni Haroun et contexte structural de la vallée de l'oued Kebir"
+    ],
+    "question": "contexte lithologique du bassint versant kebir-rhumel",
+    "topics": [
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/contexte-lithologique-du-bassint-versant-a34747d2"
+  },
+  "/create-a-report-containing-50-68d350b4": {
+    "answered_at_utc": "2026-12-05T02:20:12.755Z",
+    "first_seen_utc": "2026-12-05T03:55:43Z",
+    "lang": "pt",
+    "papers": [
+      {
+        "doi": "10.1111/os.12535",
+        "title": "Postoperative Pain Management in Total Knee Arthroplasty",
+        "year": 2019
+      },
+      {
+        "doi": "10.1056/nejmoa1712746",
+        "title": "Aspirin or Rivaroxaban for VTE Prophylaxis after Hip or Knee Arthroplasty",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s12306-025-00914-9",
+        "title": "Optimizing total knee arthroplasty recovery: the role of enhanced recovery after surgery (ERAS) protocols on clinical outcomes and patient satisfaction",
+        "year": 2025
+      },
+      {
+        "doi": "10.5435/jaaos-d-16-00635",
+        "title": "Strategies to Prevent Periprosthetic Joint Infection After Total Knee Arthroplasty and Lessen the Risk of Readmission for the Patient",
+        "year": 2017
+      },
+      {
+        "doi": "10.1302/0301-620x.98b.36430",
+        "title": "Strategies for reducing peri-operative blood loss in total knee arthroplasty",
+        "year": 2016
+      },
+      {
+        "doi": "10.2106/jbjs.rvw.20.00066",
+        "title": "Return-to-Driving Recommendations After Lower-Extremity Orthopaedic Procedures",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s00264-022-05344-x",
+        "title": "Treatment of arthrofibrosis and stiffness after total knee arthroplasty: an updated review of the literature",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.arth.2017.07.021",
+        "title": "Patient Dissatisfaction Following Total Knee Arthroplasty: A Systematic Review of the Literature",
+        "year": 2017
+      },
+      {
+        "doi": "10.1503/cmaj.190182",
+        "title": "Management of patients undergoing same-day discharge primary total hip and knee arthroplasty",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/07853890.2025.2512432",
+        "title": "A reassessment of existing systematic reviews evaluating the effectiveness of cryotherapy in patients following total knee arthroplasty",
+        "year": 2025
+      },
+      {
+        "doi": "10.1302/0301-620x.94b11.30792",
+        "title": "Wound closure",
+        "year": 2012
+      },
+      {
+        "doi": "10.1097/j.pain.0000000000000516",
+        "title": "Trends and predictors of opioid use after total knee and total hip arthroplasty",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "Multimodal analgesia and peripheral nerve blocks for postoperative pain after total knee arthroplasty",
+      "Venous thromboembolism prophylaxis after total knee arthroplasty aspirin versus anticoagulants guidelines",
+      "Enhanced recovery after surgery protocol and early mobilization in total knee arthroplasty reduces length of stay",
+      "Prevention and diagnosis of periprosthetic joint infection after total knee arthroplasty",
+      "Tranexamic acid reduces blood loss and transfusion in total knee arthroplasty",
+      "Return to driving and return to work recommendations after total knee arthroplasty",
+      "Stiffness and arthrofibrosis after total knee arthroplasty risk factors and manipulation under anesthesia",
+      "Patient satisfaction and unmet expectations after total knee arthroplasty",
+      "Same-day discharge outpatient total knee arthroplasty safety readmission and complications",
+      "Cryotherapy for pain and swelling after total knee arthroplasty evidence review",
+      "Wound closure and dressing management after total knee arthroplasty to prevent drainage and infection",
+      "Persistent opioid use after total knee arthroplasty risk factors and preoperative opioid consumption"
+    ],
+    "question": "Create a report containing 50 questions regarding the postoperative period for total knee arthroplasty (TKA).",
+    "topics": [
+      "Biomedicine",
+      "Education"
+    ],
+    "url": "https://sci-bot.ru/create-a-report-containing-50-68d350b4"
+  },
+  "/edge-electron-states-in-bi2te3-10c19ea1": {
+    "answered_at_utc": "2026-12-05T00:44:48.554Z",
+    "first_seen_utc": "2026-12-05T03:55:43Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1063/1.3671686",
+        "title": "First-Principles Study of Surface States of Bi[sub 2]Te[sub 3]",
+        "year": 2011
+      },
+      {
+        "doi": "10.1038/srep01212",
+        "title": "Dual evidence of surface Dirac states in thin cylindrical topological insulator Bi2Te3 nanowires",
+        "year": 2013
+      },
+      {
+        "doi": "10.1088/1367-2630/aacef6",
+        "title": "Connection topology of step edge state bands at the surface of a three dimensional topological insulator",
+        "year": 2018
+      },
+      {
+        "doi": "10.1063/1.5038079",
+        "title": "Tunable quantum order in bilayer Bi2Te3: Stacking dependent quantum spin Hall states",
+        "year": 2018
+      },
+      {
+        "doi": "10.1103/physrevb.94.121409",
+        "title": "Quantum Hall edge states in topological insulator nanoribbons",
+        "year": 2016
+      },
+      {
+        "doi": "10.1103/physrevb.95.155403",
+        "title": "Experimental search for one-dimensional edge states at surface steps of the topological insulator \n<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><mml:mrow><mml:msub><mml:mi>Bi</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:msub><mml:mi>Se</mml:mi><mml:mn>3</mml:mn></mml:msub></mml:mrow></mml:math>\n: Distinguishing between effects and artifacts",
+        "year": 2017
+      },
+      {
+        "doi": "10.1039/c7cp00149e",
+        "title": "Simultaneous observation of surface- and edge-states of a 2D topological insulator through scanning tunneling spectroscopy and differential conductance imaging",
+        "year": 2017
+      },
+      {
+        "doi": "10.1088/0256-307x/38/7/077301",
+        "title": "Visualizing the in-Gap States in Domain Boundaries of Ultra-Thin Topological Insulator Films",
+        "year": 2021
+      },
+      {
+        "doi": "10.1103/physrevlett.109.016801",
+        "title": "Spatial and Energy Distribution of Topological Edge States in Single Bi(111) Bilayer",
+        "year": 2012
+      },
+      {
+        "doi": "10.1103/physrevb.84.121401",
+        "title": "Spin texture on the warped Dirac-cone surface states in topological insulators",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.physe.2011.11.003",
+        "title": "Transport in three-dimensional topological insulators: Theory and experiment",
+        "year": 2012
+      },
+      {
+        "doi": "10.1088/1742-6596/400/4/042033",
+        "title": "Transport properties of defect-controlled Bi2Te3single crystals: fingerprint of surface Dirac electrons",
+        "year": 2012
+      },
+      {
+        "doi": "10.1063/1.4983684",
+        "title": "Observation of Quantum Hall effect in an ultra-thin (Bi0.53Sb0.47)2Te3 film",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "Topological edge states and Dirac surface states in the topological insulator Bi2Te3",
+      "Quantum spin Hall helical edge states in ultrathin Bi2Te3 films and nanoribbons",
+      "Scanning tunneling spectroscopy observation of one-dimensional edge states at step edges on Bi2Te3 surface",
+      "Edge channel transport and helical edge state conduction in Bi2Te3 thin film devices",
+      "One-dimensional metallic edge states along boundaries of Bi2Te3 nanoplates observed by scanning tunneling microscopy",
+      "Review of topological insulator surface and edge states in bismuth telluride family and their transport properties",
+      "First-principles study of nanoribbon edge states and spin polarization in bismuth telluride"
+    ],
+    "question": "edge electron states in Bi2Te3",
+    "topics": [
+      "Physics",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/edge-electron-states-in-bi2te3-10c19ea1"
+  },
+  "/en-tappuyant-uniquement-sur-la-615e3730": {
+    "answered_at_utc": "2026-12-05T00:57:30.061Z",
+    "first_seen_utc": "2026-12-05T03:55:43Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1177/1533317519883498",
+        "title": "Horticultural Therapy in Patients With Dementia: A Systematic Review and Meta-Analysis",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.jamda.2014.05.013",
+        "title": "What Is the Impact of Using Outdoor Spaces Such as Gardens on the Physical and Mental Well-Being of Those With Dementia? A Systematic Review of Quantitative and Qualitative Evidence",
+        "year": 2014
+      },
+      {
+        "doi": "10.1080/0361073x.2014.956618",
+        "title": "Not Just Scenery: Viewing Nature Pictures Improves Executive Attention in Older Adults",
+        "year": 2014
+      },
+      {
+        "doi": "10.1080/0361073x.2019.1627497",
+        "title": "Sometimes Nature Doesn’t Work: Absence of Attention Restoration in Older Adults Exposed to Environmental Scenes",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.gerinurse.2018.12.012",
+        "title": "Efficacy of a horticultural activity program for reducing depression and loneliness in older residents of nursing homes in Taiwan",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.archger.2026.106152",
+        "title": "Nature-based approaches to dementia, cognitive impairment, and caregiver well-being: A scoping review of gardening and therapeutic strategies",
+        "year": 2026
+      },
+      {
+        "doi": "10.1186/s13195-021-00849-w",
+        "title": "Enriched gardens improve cognition and independence of nursing home residents with dementia: a pilot controlled trial",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.npg.2016.07.002",
+        "title": "Jardin thérapeutique et démences : le dialogue comme unification des fonctions psychologiques",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.jenvp.2023.102085",
+        "title": "A meta-analysis of physiological stress responses to natural environments: Biophilia and Stress Recovery Theory perspectives",
+        "year": 2023
+      },
+      {
+        "doi": "10.3390/ijerph16101711",
+        "title": "Psycho-Physiological Stress Recovery in Outdoor Nature-Based Interventions: A Systematic Review of the Past Eight Years of Research",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.healthplace.2024.103331",
+        "title": "Contact with nature, nature prescriptions, and loneliness: Evidence from an international survey of adults in Australia, India, Singapore, the United Kingdom, and the United States",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/19012276.2023.2217521",
+        "title": "Walking alone: how movement in nature was used by older people in response to feelings of being alone during COVID-19",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jenvp.2018.08.006",
+        "title": "Nature's broken path to restoration. A critical look at Attention Restoration Theory",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.jenvp.2025.102632",
+        "title": "The relationship between nature exposures and attention restoration, as moderated by exposure duration: A systematic review and meta-analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jamda.2019.06.021",
+        "title": "The Effectiveness of Horticultural Therapy on Older Adults: A Systematic Review",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.tjpad.2025.100091",
+        "title": "Multisensory stimulation reduces neuropsychiatric symptoms and enhances cognitive function in older adults with dementia: A meta-analysis of randomized controlled trials",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Les jardins thérapeutiques et l'hortithérapie améliorent-ils l'agitation et le bien-être des personnes âgées atteintes de démence en institution ?",
+      "Théorie de la restauration de l'attention et réduction du stress : mécanismes psychologiques des effets de l'exposition à la nature chez les personnes âgées",
+      "Les interventions de jardinage et de contact avec la nature réduisent-elles les symptômes dépressifs et la solitude chez les personnes âgées vivant à domicile ?",
+      "Les jardins thérapeutiques enrichis et la stimulation sensorielle améliorent-ils l'autonomie et les fonctions cognitives des résidents atteints de troubles neurocognitifs ?",
+      "Comment le contact avec la nature agit-il sur le stress physiologique et l'humeur des personnes âgées selon la théorie de la récupération du stress ?",
+      "Le contact avec la nature et les prescriptions de nature réduisent-ils la solitude et favorisent-ils le lien social chez les adultes plus âgés ?",
+      "Quelles sont les critiques théoriques et méthodologiques de la théorie de la restauration de l'attention et de la notion de dose d'exposition à la nature ?"
+    ],
+    "question": "En t'appuyant uniquement sur la littérature scientifique disponible dans ta base de données concernant les interventions basées sur la nature auprès des personnes âgées (jardins thérapeutiques, hortithérapie, exposition à la nature, stimulation sensorielle), rédige une synthèse structurée en 4 parties pour préparer une présentation clinique en psychologie :\n1. Mécanismes et connaissances fondamentales : Quels sont les principaux modèles théoriques (ex. restauration attentionnelle, réduction du stress, biophilie) et mécanismes psychologiques expliquant les effets de la nature sur le vieillissement ?\n2. Enjeux cliniques : Quels sont les bénéfices démontrés et les enjeux cliniques majeurs pour les personnes âgées, notamment en institution ou atteintes de troubles neurocognitifs (agitation, anxiété, dépression, isolement, fonctionnement psychosocial) ?\n3. Intervention clinique et rôle du psychologue : Comment les psychologues conçoivent et utilisent concrètement ces interventions (objectifs thérapeutiques, médiation, adaptation aux capacités du patient) pour favoriser le fonctionnement psychosocial, et en quoi cela diffère d'une simple activité d'animation ?\n4. Limites de la littérature et pistes critiques : Quelles sont les principales limites méthodologiques (taille des échantillons, manque de groupes contrôles, hétérogénéité) et les freins pratiques identifiés dans les études, ainsi que les pistes d'amélioration recommandées par les chercheurs ?",
+    "topics": [
+      "Psychology",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/en-tappuyant-uniquement-sur-la-615e3730"
+  },
+  "/find-the-paper-about-dna-d09684e7": {
+    "answered_at_utc": "2026-12-05T01:43:58.487Z",
+    "first_seen_utc": "2026-12-05T03:55:43Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41598-024-54986-x",
+        "title": "Radiation exposure lymphocyte damage assessed by γ-H2AX level using flow cytometry",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.mrgentox.2021.503313",
+        "title": "Ionizing radiation-induced genotoxic and oxidative damage in peripheral lymphocytes and plasma of healthy donors",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.mrgentox.2021.503354",
+        "title": "Establishment and multiparametric-cytogenetic validation of 60Co-gamma-ray induced, phospho-gamma-H2AX calibration curve for rapid biodosimetry and triage management during radiological emergencies",
+        "year": 2021
+      },
+      {
+        "doi": "10.1093/rpd/ncaf161",
+        "title": "Quantitative analysis of γ-H2AX foci kinetics: differential DNA damage response between primary PBMCs and HEp-2 tumor cells following gamma-irradiation",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.jrras.2024.100864",
+        "title": "Assessment of DNA damage in healthcare workers occupationally exposed to low doses of ionizing radiation in the comet assay: Meta-analysis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1136/oemed-2018-105094",
+        "title": "DNA damage response in workers exposed to low-dose ionising radiation",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s10517-025-06337-7",
+        "title": "Specific Features of the Chromosomal Composition of the Micronuclei in Women Living under Chronic Radiation Exposure",
+        "year": 2025
+      },
+      {
+        "doi": "10.1504/ijlr.2016.081452",
+        "title": "Assessment of early and late DNA damages in interventional radiologists exposed to protracted low dose and dose rate of X-radiation",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/09553002.2025.2548465",
+        "title": "Correlation between DNA double strand breaks and cell death in peripheral blood lymphocytes from breast cancer patients",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.dnarep.2025.103875",
+        "title": "DNA damage response of U2OS cells to low doses of gamma radiation delivered at very low dose rate",
+        "year": 2025
+      },
+      {
+        "doi": "10.1504/ijlr.2017.087691",
+        "title": "Assessment of DNA damage in lymphocytes of Mamuju (a high background radiation area) inhabitants using alkaline single cell gel electrophoresis",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "DNA damage in peripheral blood lymphocytes in relation to radiation exposure dose",
+      "γ-H2AX foci dose-response in patients after diagnostic or therapeutic radiation exposure biological dosimetry",
+      "comet assay DNA damage in hospital workers and interventional radiologists occupationally exposed to low dose ionizing radiation",
+      "long-term follow-up chromosome aberrations and micronuclei in chronically radiation exposed populations cumulative dose",
+      "bibliometric analysis of publications on radiation-induced DNA damage research trends",
+      "DNA double-strand break biomarkers in blood lymphocytes of radiotherapy patients correlate with delivered radiation dose and normal tissue toxicity"
+    ],
+    "question": "Find the paper about “DNA damage with radiation exposure dose” over 12 years (2016-2027)",
+    "topics": [
+      "Biomedicine",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/find-the-paper-about-dna-d09684e7"
+  },
+  "/find-the-paper-about-health-c89f8936": {
+    "answered_at_utc": "2026-12-05T02:49:31.564Z",
+    "first_seen_utc": "2026-12-05T03:55:43Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1093/rpd/ncaa019",
+        "title": "OCCUPATIONAL EXPOSURE CHARACTERISTICS AND FACTORS ASSOCIATED WITH RADIATION DOSES AMONG KOREAN RADIATION WORKERS",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jtumed.2024.03.009",
+        "title": "Effects of long-term X-ray exposure on CBC among radiological department staff in Sulaimani city",
+        "year": 2024
+      },
+      {
+        "doi": "10.1093/occmed/kqaa130",
+        "title": "Occupational low-dose irradiation and cancer risk among medical radiation workers",
+        "year": 2020
+      },
+      {
+        "doi": "10.1136/oemed-2021-107452",
+        "title": "Occupational radiation exposure and cancer incidence in a cohort of diagnostic medical radiation workers in South Korea",
+        "year": 2021
+      },
+      {
+        "doi": "10.3892/mco.2018.1590",
+        "title": "Low-dose ionizing radiation increases the mortality risk of solid cancers in nuclear industry workers: A meta-analysis",
+        "year": 2018
+      },
+      {
+        "doi": "10.3390/ijerph17072328",
+        "title": "A Cohort Study of Korean Radiation Workers: Baseline Characteristics of Participants",
+        "year": 2020
+      },
+      {
+        "doi": "10.1136/bmjopen-2017-018333",
+        "title": "Occupational radiation exposure and its health effects on interventional medical workers: study protocol for a prospective cohort study",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.jvir.2017.10.008",
+        "title": "Health Effects from Occupational Radiation Exposure among Fluoroscopy-Guided Interventional Medical Workers: A Systematic Review",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/s1470-2045(26)00115-4",
+        "title": "Ionising radiation and cancer: a UN review of the recent epidemiological evidence",
+        "year": 2026
+      },
+      {
+        "doi": "10.1093/rpd/ncac033",
+        "title": "THE INFLUENCE OF LOW-DOSE OCCUPATIONAL RADIATION EXPOSURE ON PERIPHERAL BLOOD CELLS IN A COHORT OF CHINESE MEDICAL RADIATION WORKERS",
+        "year": 2022
+      },
+      {
+        "doi": "10.1038/s41416-018-0134-6",
+        "title": "The growing importance of radiation worker studies",
+        "year": 2018
+      },
+      {
+        "doi": "10.1093/ije/dyae130",
+        "title": "Healthy worker hire and survivor effects in a cohort of medical radiation workers",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "health effects on radiation workers over a 12-year follow-up period",
+      "systematic review of health effects and cancer risk among medical radiation workers occupationally exposed to low-dose ionizing radiation",
+      "cohort profile of Korean radiation workers study with long-term follow-up for health effects",
+      "twelve-year retrospective analysis of health examination and hematological outcomes among hospital radiation workers",
+      "recent comprehensive review of occupational health effects of ionizing radiation in radiation workers published in 2026",
+      "a study covering the period from 2016 to 2027 examining adverse health outcomes among radiation workers",
+      "scoping review summarizing studies on health effects of occupational radiation exposure published during 2016-2027",
+      "twelve years of medical surveillance data of radiation workers showing hematological, ocular and cancer health outcomes",
+      "review of epidemiological evidence on cancer and non-cancer health effects among radiation workers published across a twelve-year period",
+      "systematic review of the health effects of occupational ionizing radiation exposure in radiation workers covering publications from 2016 through 2027"
+    ],
+    "question": "Find the paper about “health effects on radiation workers” over 12 years (2016-2027)",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/find-the-paper-about-health-c89f8936"
+  },
+  "/how-could-i-make-slow-ff8f7a2e": {
+    "answered_at_utc": "2026-12-05T02:08:06.204Z",
+    "first_seen_utc": "2026-12-05T03:55:43Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.mehy.2018.01.012",
+        "title": "Inducing hypertrophic effects of type I skeletal muscle fibers: A hypothetical role of time under load in resistance training aimed at muscular hypertrophy",
+        "year": 2018
+      },
+      {
+        "doi": "10.1519/jsc.0000000000005302",
+        "title": "How Slow Should You Go? A Systematic Review With Meta-Analysis of the Effect of Resistance Training Repetition Tempo on Muscle Hypertrophy",
+        "year": 2025
+      },
+      {
+        "doi": "10.2478/hukin-2020-0013",
+        "title": "The Effects of Low-Load vs. High-Load Resistance Training on Muscle Fiber Hypertrophy: A Meta-Analysis",
+        "year": 2020
+      },
+      {
+        "doi": "10.1113/jp278627",
+        "title": "Higher effort, rather than higher load, for resistance exercise‐induced activation of muscle fibres",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s00421-024-05549-5",
+        "title": "Integrative effects of resistance training and endurance training on mitochondrial remodeling in skeletal muscle",
+        "year": 2024
+      },
+      {
+        "doi": "10.3389/fphys.2017.00713",
+        "title": "Impact of Resistance Training on Skeletal Muscle Mitochondrial Biogenesis, Content, and Function",
+        "year": 2017
+      },
+      {
+        "doi": "10.1152/japplphysiol.00015.2020",
+        "title": "Effects of alternating blood flow restricted training and heavy-load resistance training on myofiber morphology and mechanical muscle function",
+        "year": 2020
+      },
+      {
+        "doi": "10.1249/jes.0000000000000231",
+        "title": "Myocellular Adaptations to Low-Load Blood Flow Restricted Resistance Training",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s00421-025-05849-4",
+        "title": "The influence of high-load and combined high- and low-load resistance training on electromyographic behavior during an absolute muscular endurance task",
+        "year": 2025
+      },
+      {
+        "doi": "10.1055/a-0863-4539",
+        "title": "Brief Review: Effects of Isometric Strength Training on Strength and Dynamic Performance",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s00421-022-04906-6",
+        "title": "The role of the neural stimulus in regulating skeletal muscle hypertrophy",
+        "year": 2022
+      },
+      {
+        "doi": "10.1519/jsc.0000000000003694",
+        "title": "Neural Drive is Greater for a High-Intensity Contraction Than for Moderate-Intensity Contractions Performed to Fatigue",
+        "year": 2020
+      },
+      {
+        "doi": "10.3390/sports9020032",
+        "title": "Loading Recommendations for Muscle Strength, Hypertrophy, and Local Endurance: A Re-Examination of the Repetition Continuum",
+        "year": 2021
+      },
+      {
+        "doi": "10.1519/jsc.0000000000002345",
+        "title": "Effect of Progressive Calisthenic Push-up Training on Muscle Strength and Thickness",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "How does prolonged set duration and high time under tension during resistance training affect slow-twitch muscle fiber adaptations?",
+      "Does low-load resistance training to failure preferentially hypertrophy type I muscle fibers compared with heavy-load training?",
+      "Do low-load high-repetition resistance training and blood flow restriction training increase mitochondrial content and oxidative capacity in skeletal muscle?",
+      "Does low-load blood flow restricted resistance training produce type I fiber specific hypertrophy and greater metabolic stress than heavy loads?",
+      "How does training with long-duration sustained isometric contractions improve muscle fatigue resistance and endurance adaptations?",
+      "Are high-threshold motor units recruited during fatiguing submaximal contractions according to the size principle?",
+      "How can bodyweight calisthenics exercises such as pull-ups and dips be progressed and loaded for muscle hypertrophy and endurance?"
+    ],
+    "question": "how could I make slow twitch adaptations within the dip/pullup movements? how can I strenghten my slow twitch muscle fibers? I imagine through duration, are 4 minute sets enough time to stimulate slow twitch muscle fibers and build my oxidative system?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/how-could-i-make-slow-ff8f7a2e"
+  },
+  "/ive-been-interested-in-muscular-56e5659f": {
+    "answered_at_utc": "2026-12-05T03:13:00.431Z",
+    "first_seen_utc": "2026-12-05T03:55:43Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.3390/sports9020032",
+        "title": "Loading Recommendations for Muscle Strength, Hypertrophy, and Local Endurance: A Re-Examination of the Repetition Continuum",
+        "year": 2021
+      },
+      {
+        "doi": "10.1371/journal.pone.0208035",
+        "title": "Cluster sets vs. traditional sets: Levelling out the playing field using a power-based threshold",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s00421-025-05849-4",
+        "title": "The influence of high-load and combined high- and low-load resistance training on electromyographic behavior during an absolute muscular endurance task",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00421-024-05590-4",
+        "title": "Modelling to decipher physiological determinants of improved muscle endurance",
+        "year": 2024
+      },
+      {
+        "doi": "10.1152/ajpendo.1999.276.2.e255",
+        "title": "Effect of high-intensity exercise training on lactate/H+  transport capacity in human skeletal muscle",
+        "year": 1999
+      },
+      {
+        "doi": "10.1080/02701367.2003.10609064",
+        "title": "Training College-Age Women to Perform the Pull-Up Exercise",
+        "year": 2003
+      },
+      {
+        "doi": "10.1519/ssc.0000000000000052",
+        "title": "The Pull-up",
+        "year": 2014
+      },
+      {
+        "doi": "10.1080/02701367.1982.10605218",
+        "title": "Effects of Three Resistance Training Programs on Muscular Strength And Absolute and Relative Endurance",
+        "year": 1982
+      },
+      {
+        "doi": "10.1037/0022-3514.41.3.586",
+        "title": "Cultivating competence, self-efficacy, and intrinsic interest through proximal self-motivation.",
+        "year": 1981
+      },
+      {
+        "doi": "10.1016/j.obhdp.2017.05.001",
+        "title": "Step by step: Sub-goals as a source of motivation",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.jelekin.2016.11.004",
+        "title": "Electromyographic analysis of muscle activation during pull-up variations",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/14763141.2018.1452971",
+        "title": "Alterations in kinematics and muscle activation patterns with the addition of a kipping action during a pull-up activity",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/02640410600874849",
+        "title": "Effects of rest interval during high-repetition resistance training on strength, aerobic fitness, and repeated-sprint ability",
+        "year": 2007
+      },
+      {
+        "doi": "10.1007/s11332-023-01097-1",
+        "title": "Biomechanical characterisation of the pull-up exercise",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s40279-025-02344-w",
+        "title": "The Resistance Training Dose Response: Meta-Regressions Exploring the Effects of Weekly Volume and Frequency on Muscle Hypertrophy and Strength Gains",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s40279-022-01667-2",
+        "title": "Methods for Controlling and Reporting Resistance Training Proximity to Failure: Current Issues and Future Directions",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "high repetition resistance training to failure muscular endurance adaptations low load training",
+      "cluster sets versus traditional continuous sets repetition performance metabolite accumulation",
+      "specificity of resistance training high repetition endurance performance transfer to maximal repetitions",
+      "lactate clearance monocarboxylate transporters training adaptations skeletal muscle",
+      "blood flow restriction low load resistance training muscular endurance",
+      "pull-up training program maximal repetitions calisthenics performance",
+      "rest-pause training versus traditional training repetitions to failure adaptation",
+      "gymnastics muscle-up biomechanics strength requirements",
+      "elastic band assisted pull-up muscle activation electromyography",
+      "fatigue during repeated submaximal contractions muscle blood flow occlusion metabolite accumulation",
+      "setting proximal subgoals improves performance and motivation goal setting",
+      "kipping versus strict pull-up kinematics kinetics comparison",
+      "critical force and W prime recovery during intermittent contractions fatigue",
+      "rest redistribution of inter-set rest increases volume load resistance training"
+    ],
+    "question": "i've been interested in muscular endurance and have a goal of reaching 100 consecutive pullups and 100 consecutive dips, but i'm wondering if maybe i should just do 100 consecutive muscle ups as the goal because it combines the two exercises. I can then do more total sets including both?\n\nI'm also wondering, my plan for both pullups and dips was to do 100 highly assisted, and progressively overload by reducing the amount of assistance until I can just do 100 pullups/100 dips. But maybe I should start with a smaller goal first? like 50 pullups, 50 dips? so find the weight where I can do 50 continous, then progressively overload by reducing assistance until i'm doing 50 pullups/50 dips, then start again with 70 as the goal? one thing i'm interested in though is continuous work, so the benefits of being able to reach 70  pullups consecutively over clustering for example, increasing my ability to tolerate metabolites but also clear them",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/ive-been-interested-in-muscular-56e5659f"
+  },
+  "/narcissism-in-women-esp-mothers-ef12b4c2": {
+    "answered_at_utc": "2026-12-04T23:37:34.379Z",
+    "first_seen_utc": "2026-12-05T03:55:43Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/03004430.2018.1513924",
+        "title": "‘My life felt like a cage without an exit’ – narratives of childhood under the abuse of a narcissistic mother",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s12144-024-05683-5",
+        "title": "Parental pathological narcissism and child depression: the indirect effects of child attachment and perspective taking",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s12144-024-06993-4",
+        "title": "Maternal narcissism and child maladjustment: a dyadic study",
+        "year": 2024
+      },
+      {
+        "doi": "10.1177/00332941211027322",
+        "title": "Female Narcissism: Assessment, Aetiology, and Behavioural Manifestations",
+        "year": 2021
+      },
+      {
+        "doi": "10.1521/pedi_2019_33_442",
+        "title": "Mom-and-Pop Narcissism: The Impact of Attention Seeking and Grandiosity on Couples' Experience of the Transition to Parenthood",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s11199-024-01471-4",
+        "title": "Gendering Narcissism: Different Roots and Different Routes to Intimate Partner Violence",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/00223980.2022.2148088",
+        "title": "Parental Narcissism Leads to Anxiety and Depression in Children via Scapegoating",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.paid.2025.113046",
+        "title": "Agreement in parent-adolescent perceptions of parenting behavior: The influence of parental and adolescent narcissism and parents' remembered childhood adversity",
+        "year": 2025
+      },
+      {
+        "doi": "10.1177/2158244012470115",
+        "title": "Maternal Enmeshment",
+        "year": 2012
+      },
+      {
+        "doi": "10.1038/s44159-023-00196-7",
+        "title": "Women’s psychological distress in the perinatal period",
+        "year": 2023
+      },
+      {
+        "doi": "10.1073/pnas.1420870112",
+        "title": "Origins of narcissism in children",
+        "year": 2015
+      },
+      {
+        "doi": "10.3390/ijerph17155515",
+        "title": "The Apple of Daddy’s Eye: Parental Overvaluation Links the Narcissistic Traits of Father and Child",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s10804-023-09468-1",
+        "title": "Parental Grandiose and Vulnerable Narcissism and Helicopter Parenting: Mediation Through Parent Separation Anxiety and Parental Contingent Self-Worth",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.paid.2020.110246",
+        "title": "Recollections of parenting styles in the development of narcissism: The role of gender",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "maternal narcissism and its effects on children's psychological development",
+      "gender differences in narcissism and its association with motherhood and parenting",
+      "effects of parental narcissism on adult children's mental health and well-being",
+      "daughters of narcissistic mothers enmeshment parentification and shame in the mother-daughter relationship",
+      "pathological narcissism in women during pregnancy and postpartum depressive symptoms and parenting",
+      "parental overvaluation and warmth predicting child narcissism versus self-esteem longitudinal"
+    ],
+    "question": "narcissism in women esp mothers",
+    "topics": [
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/narcissism-in-women-esp-mothers-ef12b4c2"
+  },
+  "/prvalence-et-facteurs-favorisants-lhypocalcemie-015974a4": {
+    "answered_at_utc": "2026-12-04T22:51:12.610Z",
+    "first_seen_utc": "2026-12-05T03:55:43Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1016/j.beem.2018.05.006",
+        "title": "Hypocalcemic disorders",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s00391-026-02551-8",
+        "title": "Adjustment of total plasma calcium for albumin concentrations avoids overdiagnosis of hypocalcemia in geriatric patients",
+        "year": 2026
+      },
+      {
+        "doi": "10.11604/pamj.2014.19.183.5372",
+        "title": "La carence en vitamine D chez l’adulte au Gabon: cas isolé ou problème méconnu?",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.ando.2020.07.263",
+        "title": "Les hypocalcémies : profil épidémiologique, clinique et étiologique",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jcte.2018.05.004",
+        "title": "Incidence of hypocalcemia and hypercalcemia in hospitalized patients: Is it changing?",
+        "year": 2018
+      },
+      {
+        "doi": "10.1002/jbm4.10517",
+        "title": "Renal Contributions to\n                    <scp>Age‐Related</scp>\n                    Changes in Mineral Metabolism",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.ecl.2018.07.001",
+        "title": "Signs and Symptoms of Hypoparathyroidism",
+        "year": 2018
+      },
+      {
+        "doi": "10.21037/jlpm-20-60",
+        "title": "Ionized calcium: analytical challenges and clinical relevance",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.rhum.2025.04.008",
+        "title": "Inhibiteurs de la pompe à protons, métabolisme osseux et phosphocalcique",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/00325481.2020.1728980",
+        "title": "Hospital mortality and long-term mortality among hospitalized patients with various admission serum ionized calcium levels",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s12018-009-9038-6",
+        "title": "Vitamin D Deficiency and Its Health Consequences in Africa",
+        "year": 2009
+      },
+      {
+        "doi": "10.1186/s12882-022-02992-4",
+        "title": "Causes and outcome of acute kidney injury amongst adults patients in two hospitals of different category in Cameroon; a 5 year retrospective comparative study",
+        "year": 2022
+      },
+      {
+        "doi": "10.1136/bmj.39582.589433.be",
+        "title": "Diagnosis and management of hypocalcaemia",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.metabol.2025.156335",
+        "title": "Best practice recommendations for the diagnosis and management of hypoparathyroidism",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/ageing/18.4.230",
+        "title": "Association of Calcaemic Status with Survival of Elderly Inpatients",
+        "year": 1989
+      }
+    ],
+    "queries": [
+      "Physiopathologie de l'hypocalcémie et rôle de la vitamine D et de l'hormone parathyroïdienne dans la régulation du calcium",
+      "Prévalence de l'hypocalcémie chez les personnes âgées et facteurs de risque associés",
+      "Carence en vitamine D et statut calcique chez les adultes au Cameroun",
+      "Conséquences cliniques de l'hypocalcémie chez la personne âgée : chutes, fractures, troubles cognitifs et cardiovasculaires",
+      "Prévalence de l'hypocalcémie chez les patients hospitalisés en Afrique subsaharienne",
+      "Modifications du métabolisme phosphocalcique liées au vieillissement : absorption intestinale du calcium et fonction rénale",
+      "Manifestations cliniques de l'hypocalcémie : tétanie, convulsions, allongement du QT et insuffisance cardiaque réversible",
+      "Dosage du calcium ionisé par rapport au calcium total corrigé pour le diagnostic de l'hypocalcémie au laboratoire",
+      "Apports calciques et statut en vitamine D chez les femmes camerounaises ménopausées et risque d'ostéoporose",
+      "Étude camerounaise sur les troubles du métabolisme phosphocalcique et l'insuffisance rénale chronique à Yaoundé",
+      "Insuffisance en vitamine D chez les adultes camerounais vivant en milieu urbain",
+      "Hypocalcémie d'origine médicamenteuse : bisphosphonates, dénosumab, inhibiteurs de la pompe à protons et diurétiques",
+      "Association entre calcémie basse et mortalité chez les personnes âgées dans une cohorte prospective",
+      "Carence en vitamine D chez les personnes âgées à peau noire en Afrique subsaharienne",
+      "Prévalence de l'ostéoporose et des fractures de fragilité chez les femmes âgées au Cameroun",
+      "Démarche diagnostique étiologique devant une hypocalcémie : place de la PTH, de la 25-hydroxyvitamine D, du magnésium et de la phosphorémie"
+    ],
+    "question": "PRÉVALENCE ET FACTEURS FAVORISANTS L’HYPOCALCEMIE CHEZ LES PERSONNES Â GEES DE 45 ET PLUS À L’HOPITAL REGIONAL  ANNEXE DE DSCHANG J'ai besion d'un problemedans le quel vous definise et donner la physiologie de l'hypocacemie,les consequence clinique de l'lhypocacemie chez les sujet agees,prevalence dans le monde,situation au cameroune,les facteur favorisants connus,contexte specifique tous ca en un seul paragraphe;le diagnotic(toute les methode utiliser au laboratiore;une bonne justification scientifique.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/prvalence-et-facteurs-favorisants-lhypocalcemie-015974a4"
+  },
+  "/rdige-une-revue-de-littrature-fd3fba32": {
+    "answered_at_utc": "2026-12-04T23:56:56.853Z",
+    "first_seen_utc": "2026-12-05T03:55:43Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.3233/hab-190379",
+        "title": "Some haematological parameters among pregnant women of African descent attending antenatal clinic in Sokoto North Western Nigeria",
+        "year": 2019
+      },
+      {
+        "doi": "10.11604/pamj.2016.25.133.10610",
+        "title": "Prévalence et facteurs associés à l’anémie en grossesse à l’Hôpital Général de Douala",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/03630242.2022.2030450",
+        "title": "Prevalence and determinants of anaemia during third trimester of pregnancy: a retrospective cohort study of women in the northern region of Ghana",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/s1773-035x(10)70463-9",
+        "title": "Hémogramme et grossesse",
+        "year": 2010
+      },
+      {
+        "doi": "10.1515/cclm-2017-0804",
+        "title": "Reference intervals for biochemical, haemostatic and haematological parameters in healthy Chinese women during early and late pregnancy",
+        "year": 2018
+      },
+      {
+        "doi": "10.1002/14651858.cd001135.pub2",
+        "title": "Iron and folate supplementation in pregnancy",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.jgyn.2011.01.004",
+        "title": "Anémie par carence martiale et grossesse. Prévention et traitement",
+        "year": 2011
+      },
+      {
+        "doi": "10.1080/01443610500060628",
+        "title": "Malaria infection in pregnancy and its effects on haemoglobin levels in women from a malaria endemic area of Fako Division, South West Province, Cameroon",
+        "year": 2005
+      },
+      {
+        "doi": "10.1684/mst.2014.0392",
+        "title": "Anémie de la grossesse",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s12288-012-0175-6",
+        "title": "Physiological Changes in Hematological Parameters During Pregnancy",
+        "year": 2012
+      },
+      {
+        "doi": "10.1007/s00277-025-06566-w",
+        "title": "Adapting haematology practices for effective management of blood disorders in pregnancy in a limited resource setting",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.trstmh.2008.11.022",
+        "title": "Providing iron/folic acid tablets free of charge improves compliance in pregnant women in Senegal",
+        "year": 2009
+      },
+      {
+        "doi": "10.1111/mcn.12466",
+        "title": "Prevalence of and factors associated with antenatal care seeking and adherence to recommended iron‐folic acid supplementation among pregnant women in Zinder, Niger",
+        "year": 2018
+      },
+      {
+        "doi": "10.1186/s12905-021-01487-y",
+        "title": "Do women empowerment indicators predict receipt of quality antenatal care in Cameroon? Evidence from a nationwide survey",
+        "year": 2021
+      },
+      {
+        "doi": "10.11604/pamj.2015.20.79.4216",
+        "title": "Distribution épidémiologique de l’infection à VIH chez les femmes enceintes dans les dix régions du Cameroun et implications stratégiques pour les programmes de prévention",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.xagr.2024.100413",
+        "title": "Screening for pulmonary hypertension in pregnant women with sickle cell disease in sub-Saharan Africa",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s13224-025-02263-w",
+        "title": "Diagnostic Efficacy of Hematological Indices in Screening of Beta Thalassemia trait in Pregnancy in Low Resource Settings: A Retrospective Analysis in a Tertiary Care Center of Eastern India",
+        "year": 2025
+      },
+      {
+        "doi": "10.4081/cp.2017.888",
+        "title": "Trimester Pattern of Change and Reference Ranges of Hematological Profile Among Sudanese Women with Normal Pregnancy",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/s2222-1808(11)60036-4",
+        "title": "Hematological profile of pregnant women in southwest of Nigeria",
+        "year": 2011
+      },
+      {
+        "doi": "10.1080/17474086.2025.2527348",
+        "title": "Proactive measures to reduce maternal mortality and post-partum hemorrhage in sub-Saharan Africa: the hematology perspective",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Paramètres hématologiques des femmes enceintes au troisième trimestre de la grossesse en Afrique subsaharienne",
+      "Prévalence de l'anémie chez les femmes enceintes au Cameroun et facteurs associés à la consultation prénatale",
+      "Variations physiologiques de l'hémogramme et valeurs de référence au cours de la grossesse normale selon le trimestre",
+      "Effet de la supplémentation en fer et en acide folique sur l'hémoglobine et l'anémie chez la femme enceinte",
+      "Paludisme gestationnel et anémie chez les femmes enceintes au Cameroun",
+      "Profil hématologique et thrombopénie gestationnelle chez les femmes enceintes au Cameroun",
+      "Fréquentation des consultations prénatales et observance de la supplémentation en fer et acide folique chez les femmes enceintes au Cameroun",
+      "Anémie et grossesse dans la région de l'Ouest Cameroun Bafoussam Dschang femmes enceintes",
+      "Dépistage des hémoglobinopathies et trait drépanocytaire chez les femmes enceintes au Cameroun",
+      "Étude rétrospective de l'hémogramme des femmes enceintes hospitalisées au troisième trimestre dans un hôpital de district africain"
+    ],
+    "question": "Rédige une revue de littérature complète, compréhensible et structurée pour un protocole sur : \"Évaluation des paramètres hématologiques chez les femmes enceintes au troisième trimestre de la grossesse à l’Hôpital de District de la Mifi (Bafoussam, Ouest-Cameroun)\".\n\nCouvre les paramètres de la NFS (Hb, Ht, GR, VGM, TCMH, CCMH ; GB et formule leucocytaire ; plaquettes), les facteurs associés (âge, parité, terme, CPN, supplémentation fer/acide folique) et le contexte local.\n\nSuis exactement ce plan :\nA. Généralités\nB. Modifications hématologiques de la grossesse\nC. Facteurs influençant les paramètres\nD. Anomalies hématologiques de la grossesse\nE. Diagnostic\nF. Prise en charge et prévention (traitement, supplémentation, prévention)\nG. Travaux antérieurs (Monde, Afrique, Cameroun, Ouest)\n\nStyle académique clair, précis et bien hiérarchisé.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/rdige-une-revue-de-littrature-fd3fba32"
+  },
+  "/search-academic-databases-scopus-web-a9015819": {
+    "answered_at_utc": "2026-12-04T23:02:13.921Z",
+    "first_seen_utc": "2026-12-05T03:55:43Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.intmar.2018.07.003",
+        "title": "Digital Content Marketing's Role in Fostering Consumer Engagement, Trust, and Value: Framework, Fundamental Propositions, and Implications",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/02650487.2020.1788311",
+        "title": "Something social, something entertaining? How digital content marketing augments consumer experience and brand loyalty",
+        "year": 2020
+      },
+      {
+        "doi": "10.1002/cb.2269",
+        "title": "Social media marketing content strategy: A comprehensive framework and empirically supported guidelines for brand posts on Facebook pages",
+        "year": 2023
+      },
+      {
+        "doi": "10.1177/10949968251335616",
+        "title": "How Does Brand-Generated Content Engage Consumers? A Study on Fashion Brands’ Instagram Data",
+        "year": 2025
+      },
+      {
+        "doi": "10.1057/s41270-021-00149-0",
+        "title": "The influence of storytelling on the consumer–brand relationship experience",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.jbusres.2023.113778",
+        "title": "Social media content aesthetic quality and customer engagement: The mediating role of entertainment and impacts on brand love and loyalty",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/10496491.2023.2289931",
+        "title": "Consumer Responses to Elements of Visual Esthetics on a Brand’s Instagram Page",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.chb.2017.09.015",
+        "title": "‘Snap happy’ brands: Increasing publicity effectiveness through a snapshot aesthetic when marketing a brand on Instagram",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.jbusres.2024.114932",
+        "title": "The impact of social presence cues in social media product photos on consumers’ purchase intentions",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/10864415.2019.1683701",
+        "title": "Consumer Engagement with Brand Posts on Social Media in Consecutive Stages of the Customer Journey",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/00913367.2017.1405753",
+        "title": "Attracting Comments: Digital Engagement Metrics on Facebook and Financial Performance",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.jbusres.2021.06.033",
+        "title": "More of the same? Effects of volume and variety of social media brand engagement behavior",
+        "year": 2021
+      },
+      {
+        "doi": "10.1057/s41262-021-00268-0",
+        "title": "Branded content experience in social media settings: a consumer culture theory perspective",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "What is content marketing? Definition, conceptual foundations, and value creation for consumers",
+      "Which types of brand content on Instagram drive engagement? Informational, entertaining, inspirational and promotional posts compared",
+      "Brand storytelling on social media: how narrative content and brand values shape consumer emotions and brand perceptions",
+      "Visual brand consistency on Instagram: how consistent aesthetic style and visual identity affect brand recognition and engagement",
+      "User-generated content and online customer reviews: how consumer-generated photos and reviews influence brand evaluation and purchase intentions",
+      "How does posting frequency and content consistency over time affect social media engagement and follower growth for brands",
+      "Lifestyle branding: how brands communicate lifestyle values and aspirational identity through social media imagery",
+      "Which social media engagement metrics predict business outcomes such as clicks, conversions and sales from brand content",
+      "Inspirational brand content and consumer inspiration: does inspiring social media content increase engagement and adoption of brand-related behaviors"
+    ],
+    "question": "Search academic databases (Scopus, Web of Science, EBSCO, ScienceDirect, SpringerLink, Emerald, Google Scholar). Provide 1–3 peer-reviewed sources per claim (2015–2026), APA 7 citations, DOI links, and a brief explanation of relevance.\n\nFocus on content marketing and visual communication in social media, particularly for lifestyle brands.\n\n1. **Content Marketing:** definition; creation and distribution of valuable, relevant content; consumer needs; information, education and inspiration rather than direct selling; brand awareness and consumer relationships.\n\n2. **Content Types:** educational, inspirational, entertaining, product-related, brand image-building and community-oriented content; customer reviews and user-generated content (UGC); balancing promotional and non-promotional content.\n\n3. **Brand Storytelling:** brand origins, product inspirations, production processes, people behind the brand; communicating brand values and mission through narratives; emotional associations and consumer perception.\n\n4. **Visual Communication:** product and lifestyle photography; colors, typography, composition, lighting, textures and natural materials; visual identity, aesthetic consistency, first impressions and brand recognition; visual storytelling; communicating emotions, atmosphere and lifestyle through imagery.\n\n5. **Content and Visual Consistency:** long-term communication strategy; recognizable aesthetics across formats; audience-oriented content; strategic posting frequency; measuring effectiveness through reach, engagement, saves, shares, clicks and conversions.\n\nRequirements:\n- Peer-reviewed academic sources only.\n- Prioritize empirical studies and literature reviews.\n- Foundational older sources only if essential.\n- Avoid blogs and commercial websites.\n- Identify the strongest source for each claim.\n- Include page numbers where available.\n- Verify references and DOI links.\n- Identify research gaps rather than inventing sources.\n- Avoid general social media theories, platform descriptions and slow living philosop",
+    "topics": [
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/search-academic-databases-scopus-web-a9015819"
+  },
+  "/search-all-papers-about-gastric-9fe00a88": {
+    "answered_at_utc": "2026-12-05T00:38:12.146Z",
+    "first_seen_utc": "2026-12-05T03:55:43Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1111/j.2042-3292.2010.00153.x",
+        "title": "Primary gastric impaction in horses: A retrospective study of 20 cases (2005–2008)",
+        "year": 2010
+      },
+      {
+        "doi": "10.1111/j.2042-3306.2012.00674.x",
+        "title": "The clinical and pathological features of gastric impaction in twelve horses",
+        "year": 2012
+      },
+      {
+        "doi": "10.1111/j.2042-3292.2010.00165.x",
+        "title": "Treatment of equine gastric impaction by gastrotomy",
+        "year": 2011
+      },
+      {
+        "doi": "10.1111/j.2042-3292.2010.00173.x",
+        "title": "Motility of the equine gastrointestinal tract: Physiology and pharmacotherapy",
+        "year": 2011
+      },
+      {
+        "doi": "10.1111/j.2042-3306.1999.tb05161.x",
+        "title": "Normal equine gastroduodenal secretion and motility",
+        "year": 1999
+      },
+      {
+        "doi": "10.2746/0425164044868468",
+        "title": "Meal size and starch content affect gastric emptying in horses",
+        "year": 2004
+      },
+      {
+        "doi": "10.17221/1/2009-vetmed",
+        "title": "Pyloric stenoses in horses: a seven case reports",
+        "year": 2009
+      },
+      {
+        "doi": "10.1111/evj.13157",
+        "title": "Chronic severe pyloric lesions in horses: 47 cases",
+        "year": 2019
+      },
+      {
+        "doi": "10.2460/javma.239.8.1110",
+        "title": "Gastric and enteric phytobezoars caused by ingestion of persimmon in equids",
+        "year": 2011
+      },
+      {
+        "doi": "10.2746/042516403775467423",
+        "title": "Validation of the 13C‐octanoic acid breath test for measurement of equine gastric emptying rate of solids using radioscintigraphy",
+        "year": 2003
+      },
+      {
+        "doi": "10.1111/avj.13249",
+        "title": "Gastrojejunostomy as a treatment for gastric outflow disorders in four adult horses",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/j.1751-0813.1984.tb07239.x",
+        "title": "Gastric retention associated with a pyloric mass in two horses",
+        "year": 1984
+      },
+      {
+        "doi": "10.1111/j.1740-8261.2009.01561.x",
+        "title": "TRANSCUTANEOUS ULTRASONOGRAPHIC EVALUATION OF THE AIR‐FILLED EQUINE STOMACH AND DUODENUM FOLLOWING GASTROSCOPY",
+        "year": 2009
+      }
+    ],
+    "queries": [
+      "gastric impaction in horses: diagnosis, treatment and outcome",
+      "gastric emptying and gastric motility in healthy horses measured by scintigraphy",
+      "delayed gastric emptying and pyloric stenosis in adult horses",
+      "persimmon phytobezoar gastric impaction in a horse dissolved with cola"
+    ],
+    "question": "Search all papers about gastric motility and gastric impaction in horses please.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/search-all-papers-about-gastric-9fe00a88"
+  },
+  "/search-for-recent-peer-reviewed-38061403": {
+    "answered_at_utc": "2026-12-05T01:20:57.159Z",
+    "first_seen_utc": "2026-12-05T03:55:43Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.3390/min11060601",
+        "title": "Advances in Blast-Induced Impact Prediction—A Review of Machine Learning Applications",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s10064-023-03138-y",
+        "title": "A novel ensemble machine learning model to predict mine blasting–induced rock fragmentation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/19236026.2022.2142432",
+        "title": "Machine learning model for predicting blast fume dilution time in underground working areas",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jrmge.2024.11.041",
+        "title": "Semi-supervised method for tunnel blasting quality prediction using measurement while drilling data",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00603-024-03985-5",
+        "title": "Propagation and Prediction of Blasting Vibration on Ground Surface Induced by Underground Mining with Comparison to Vibration Inside Rock",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.dt.2025.06.019",
+        "title": "Accurate prediction of blast-induced ground vibration intensity using optimized machine learning models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s12145-024-01313-7",
+        "title": "Prediction of the mean fragment size in mine blasting operations by deep learning and grey wolf optimization algorithm",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10462-023-10524-1",
+        "title": "Development of artificial neural network based mathematical models for predicting small scale quarry powder factor for efficient fragmentation coupled with uniformity index model",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.ijrmms.2021.104839",
+        "title": "A deep learning approach for rock fragmentation analysis",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s12665-025-12170-y",
+        "title": "Predicting backbreak due to blasting using LSSVM optimized by metaheuristic algorithms",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11771-024-5699-z",
+        "title": "Enhancing rock fragmentation prediction in mining operations: A Hybrid GWO-RF model with SHAP interpretability",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10462-023-10636-8",
+        "title": "State-of-the-art review of machine learning and optimization algorithms applications in environmental effects of blasting",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s12517-023-11237-z",
+        "title": "Review of machine learning application in mine blasting",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11053-021-09960-z",
+        "title": "Novel Extreme Learning Machine-Multi-Verse Optimization Model for Predicting Peak Particle Velocity Induced by Mine Blasting",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "Application of machine learning and artificial neural networks to predict rock fragmentation and blast-induced vibrations in underground mining blasting",
+      "Machine learning prediction of blasting performance in underground mines and tunnel excavation",
+      "Hybrid intelligent models for predicting blast-induced ground vibration and air overpressure in underground mines",
+      "Optimization of underground stope long-hole blasting parameters using artificial intelligence and numerical modelling",
+      "Predicting mean fragment size and uniformity index of blasted rock in underground mining using machine learning models",
+      "Deep learning instance segmentation of rock fragmentation from muckpile images in mining blasting",
+      "Machine learning prediction of blast-induced ground vibration and damage in underground metal mine stoping with field monitoring data",
+      "Prediction of overbreak and backbreak induced by blasting using eXtreme Gradient Boosting and random forest with SHAP analysis",
+      "Review of artificial intelligence and machine learning applications in drilling and blasting operations in mining: current status and future directions",
+      "Explainable machine learning with SHAP for predicting blasting outcomes in underground mine development headings"
+    ],
+    "question": "Search for recent peer-reviewed scientific articles applying artificial intelligence to \nunderground mining blasting. Include machine learning, artificial neural networks, support \nvector machines and predictive models for rock fragmentation, blast-induced vibrations, blast \nperformance and parameter optimization. Prioritize publications from 2020 to 2026.",
+    "topics": [
+      "Computer science",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/search-for-recent-peer-reviewed-38061403"
+  },
+  "/search-for-scientific-articles-providing-e191c861": {
+    "answered_at_utc": "2026-12-05T03:07:48.960Z",
+    "first_seen_utc": "2026-12-05T03:55:43Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/j.1600-0463.2007.apm_630.x",
+        "title": "Quantification of biofilm in microtiter plates: overview of testing conditions and practical recommendations for assessment of biofilm production by staphylococci",
+        "year": 2007
+      },
+      {
+        "doi": "10.3791/2287",
+        "title": "A 96 Well Microtiter Plate-based Method for Monitoring Formation and Antifungal Susceptibility Testing of Candida albicans Biofilms",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.mimet.2014.03.016",
+        "title": "Staphylococcus epidermidis biofilm quantification: Effect of different solvents and dyes",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/s0167-7012(00)00122-6",
+        "title": "A modified microtiter-plate test for quantification of staphylococcal biofilm formation",
+        "year": 2000
+      },
+      {
+        "doi": "10.1016/j.bioflm.2019.100010",
+        "title": "Minimum information guideline for spectrophotometric and fluorometric methods to assess biofilm formation in microplates",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.mimet.2007.11.010",
+        "title": "Comparison of multiple methods for quantification of microbial biofilms grown in microtiter plates",
+        "year": 2008
+      },
+      {
+        "doi": "10.1080/10412905.2025.2595097",
+        "title": "Anti-biofilm activity of tea tree, peppermint, clove, thyme essential oils and the combination of the most effective oils with antibiotics against bacteria associated with nosocomial infections",
+        "year": 2025
+      },
+      {
+        "doi": "10.1128/aem.07499-11",
+        "title": "Selected Antimicrobial Essential Oils Eradicate Pseudomonas spp. and Staphylococcus aureus Biofilms",
+        "year": 2012
+      },
+      {
+        "doi": "10.1155/2015/871316",
+        "title": "The Effect of Essential Oils and Bioactive Fractions onStreptococcus mutansandCandida albicansBiofilms: A Confocal Analysis",
+        "year": 2015
+      },
+      {
+        "doi": "10.3390/pathogens10050515",
+        "title": "Activity of Liquid and Volatile Fractions of Essential Oils against Biofilm Formed by Selected Reference Strains on Polystyrene and Hydroxyapatite Surfaces",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s42770-023-00946-y",
+        "title": "Effect of nisin and p-coumaric acid on autoinducer-2 activity, biofilm formation, and sprE expression of Enterococcus faecalis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1371/journal.pone.0089209",
+        "title": "An In Vitro Study on the Effects of Nisin on the Antibacterial Activities of 18 Antibiotics against Enterococcus faecalis",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s11046-017-0192-y",
+        "title": "Candida albicans/Staphylococcus aureus Dual-Species Biofilm as a Target for the Combination of Essential Oils and Fluconazole or Mupirocin",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.mex.2025.103630",
+        "title": "Establishing a quantitative link between crystal violet absorbance and biomass in biofilms",
+        "year": 2025
+      },
+      {
+        "doi": "10.1017/s1479050505001948",
+        "title": "Comparison of the reflectance and Crystal Violet assays for measurement of biofilm formation by Enterococcus",
+        "year": 2005
+      },
+      {
+        "doi": "10.1111/adj.12074",
+        "title": "Effect of high‐fructose corn syrup on the acidogenicity, adherence and biofilm formation of Streptococcus mutans",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.mimet.2017.08.003",
+        "title": "Quantification of biofilm biomass by staining: Non-toxic safranin can replace the popular crystal violet",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/08927014.2024.2381587",
+        "title": "Determination of\n            in vitro\n            synergy and antibiofilm activities of antimicrobials and essential oil components",
+        "year": 2024
+      },
+      {
+        "doi": "10.1186/s12906-023-03861-9",
+        "title": "Synergistic inhibitory activity of Glycyrrhizae Radix and Rubi Fructus extracts on biofilm formation of Streptococcus mutans",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/s0167-7012(03)00034-4",
+        "title": "A microtiter-plate screening method for biofilm disinfection and removal",
+        "year": 2003
+      },
+      {
+        "doi": "10.22159/ijap.2019.v11s1.161",
+        "title": "ANTIBACTERIAL EFFICACY OF NISIN AS AN IRRIGANT AGAINST ENTEROCOCCUS FAECALIS BIOFILM",
+        "year": 2019
+      },
+      {
+        "doi": "10.1093/jac/dkp221",
+        "title": "A comparison of the activities of lacticin 3147 and nisin against drug-resistant Staphylococcus aureus and Enterococcus species",
+        "year": 2009
+      }
+    ],
+    "queries": [
+      "Protocol for biofilm formation in 96-well microplates and crystal violet assay quantification of Streptococcus mutans biofilm",
+      "Antimicrobial activity of essential oils against preformed biofilms of Candida albicans and Enterococcus faecalis",
+      "Streptococcus mutans biofilm formation in 96-well polystyrene plates with crystal violet staining protocol and sucrose",
+      "antibiofilm activity of essential oils and bacteriocins against preformed biofilms of Streptococcus mutans, Enterococcus faecalis and Candida albicans",
+      "bacteriocin nisin activity against preformed biofilms of Enterococcus faecalis and Streptococcus mutans",
+      "influence of measurement wavelength and destaining solvent on crystal violet biofilm assay absorbance readings",
+      "eradicating preformed Streptococcus mutans biofilm with plant extract or essential oil measured by crystal violet in 96-well plates"
+    ],
+    "question": "Search for scientific articles providing detailed protocols for:\n\n1. **Biofilm formation** in 96-well microplates, including inoculum concentration, culture medium, incubation conditions and duration.\n\n2. **Antimicrobial activity against preformed biofilms**, particularly using essential oils, bacteriocins or their combinations.\n\n3. **Biofilm quantification using the crystal violet assay**, including staining, solubilization methods and optical density (OD) wavelengths (570, 590, 595, 630 nm, etc.).\n\n4. **Differences in OD wavelengths:** Explain why different wavelengths are used and how solvents, protocols and microplate readers may influence measurements.\n\nPrioritize studies involving oral microorganisms (*Streptococcus mutans*, *Enterococcus faecalis* and *Candida albicans*).\n\nProvide experimental details, reagent concentrations, volumes, controls, DOI and direct article links. Compare protocols in a table and do not invent missing information.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/search-for-scientific-articles-providing-e191c861"
+  },
+  "/summarize-the-current-available-research-2e38d63d": {
+    "answered_at_utc": "2026-12-05T03:01:51.930Z",
+    "first_seen_utc": "2026-12-05T03:55:43Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jid.2024.10.098",
+        "title": "092 Efficacy and safety of the oral Bruton’s tyrosine kinase inhibitor, remibrutinib, in patients with moderate to severe hidradenitis suppurativa in a randomized, phase 2, double-blind, placebo-controlled platform study",
+        "year": 2024
+      },
+      {
+        "doi": "10.1084/jem.187.8.1235",
+        "title": "Involvement of Bruton's Tyrosine Kinase in FcεRI-dependent Mast Cell Degranulation and Cytokine Production",
+        "year": 1998
+      },
+      {
+        "doi": "10.1016/j.jaci.2024.05.025",
+        "title": "Mast cell activation syndrome: Current understanding and research needs",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/bjd.19926",
+        "title": "Identifying triggers for hidradenitis suppurativa flare: a patient survey",
+        "year": 2021
+      },
+      {
+        "doi": "10.1093/bjd/ljad414",
+        "title": "Interleukin-17A-expressing mast cells in hidradenitis suppurativa",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.immuni.2024.11.010",
+        "title": "Skin immune-mesenchymal interplay within tertiary lymphoid structures promotes autoimmune pathogenesis in hidradenitis suppurativa",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jaci.2022.08.027",
+        "title": "Remibrutinib, a novel BTK inhibitor, demonstrates promising efficacy and safety in chronic spontaneous urticaria",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s12016-019-08755-8",
+        "title": "The Relationship Between Hypermobile Ehlers-Danlos Syndrome (hEDS), Postural Orthostatic Tachycardia Syndrome (POTS), and Mast Cell Activation Syndrome (MCAS)",
+        "year": 2019
+      },
+      {
+        "doi": "10.3389/fimmu.2017.01454",
+        "title": "Bruton’s Tyrosine Kinase: An Emerging Key Player in Innate Immunity",
+        "year": 2017
+      },
+      {
+        "doi": "10.1111/bph.15182",
+        "title": "Inhibition of Bruton's TK regulates macrophage NF‐κB and NLRP3 inflammasome activation in metabolic inflammation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1126/scitranslmed.aav5908",
+        "title": "Neutrophil extracellular traps, B cells, and type I interferons contribute to immune dysregulation in hidradenitis suppurativa",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/d41573-025-00165-0",
+        "title": "FDA approves BTK inhibitor for chronic hives",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jaci.2025.09.028",
+        "title": "Remibrutinib in chronic spontaneous urticaria: 52-week results from two phase 3 studies",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.jaad.2024.07.1524",
+        "title": "Hidradenitis suppurativa pathogenesis: Extrinsic factors",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jaci.2021.03.049",
+        "title": "Multifaceted MRGPRX2: New insight into the role of mast cells in health and disease",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/14656566.2024.2393280",
+        "title": "The potential of Bruton’s tyrosine kinase (BTK) inhibitors in the pharmacotherapeutic management of immune and dermatological disease",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Bruton's tyrosine kinase inhibition as a treatment for hidradenitis suppurativa",
+      "Bruton's tyrosine kinase inhibition blocks mast cell activation and mediator release in mast cell activation syndrome",
+      "Mast cell activation syndrome clinical features diagnosis and management review",
+      "patient-reported triggers of hidradenitis suppurativa flares diet stress hormones friction",
+      "mast cells and neutrophils drive inflammation in hidradenitis suppurativa lesional skin",
+      "remibrutinib highly selective Bruton's tyrosine kinase inhibitor phase 3 chronic spontaneous urticaria REMIX results",
+      "hidradenitis suppurativa comorbid mast cell activation syndrome and hypermobility spectrum disorders",
+      "Bruton's tyrosine kinase regulates NLRP3 inflammasome activation and IL-1beta production in myeloid cells",
+      "Rhapsido remibrutinib approved for chronic spontaneous urticaria adults first approval",
+      "MRGPRX2 receptor mediates non-IgE mast cell activation in skin inflammation and hidradenitis suppurativa",
+      "BTK inhibitor treatment for refractory mast cell activation symptoms case series",
+      "Bruton's tyrosine kinase inhibitors in dermatology current and emerging indications review"
+    ],
+    "question": "Summarize the current available research on the link between BTK (the amino acid), Hidradenitis, and MCAS. Break it down in a manner where a moderately intelligent middle schooler would be able to grasp the connections. Highlight information on what causes flares, and why BTK inhibitors, like Rhapsido, work for both.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/summarize-the-current-available-research-2e38d63d"
+  },
+  "/the-crocodile-paradox-9fe999b8": {
+    "answered_at_utc": "2026-12-05T00:27:21.805Z",
+    "first_seen_utc": "2026-12-05T03:55:43Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1007/s10506-023-09351-0",
+        "title": "A formalization of the Protagoras court paradox in a temporal logic of epistemic and normative reasons",
+        "year": 2023
+      },
+      {
+        "doi": "10.1051/e3sconf/202016411022",
+        "title": "Euathlus and Crocodile paradoxes: dialectic solution’s advantages",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.langsci.2003.12.001",
+        "title": "Eubulides as a 20th-century semanticist",
+        "year": 2005
+      },
+      {
+        "doi": "10.1111/j.1755-2567.2006.tb00958.x",
+        "title": "The Paradoxes of Deontic Logic: Alive and Kicking",
+        "year": 2008
+      },
+      {
+        "doi": "10.1080/01445340.2015.1046211",
+        "title": "Mind the Croc! Rationality Gaps vis-à-vis the Crocodile Paradox",
+        "year": 2015
+      },
+      {
+        "doi": "10.1111/nous.12333",
+        "title": "Self‐prediction in practical reasoning: Its role and limits",
+        "year": 2020
+      },
+      {
+        "doi": "10.5007/1808-1711.2024.e96700",
+        "title": "The many faces of the Liar Paradox",
+        "year": 2024
+      },
+      {
+        "doi": "10.1093/mind/109.433.117",
+        "title": "The principle of uniform solution (of the paradoxes of self-reference)",
+        "year": 2000
+      },
+      {
+        "doi": "10.1016/j.jal.2005.04.004",
+        "title": "A logic for deontic dilemmas",
+        "year": 2005
+      },
+      {
+        "doi": "10.2307/2998356",
+        "title": "A Paradox of Promising",
+        "year": 1997
+      },
+      {
+        "doi": "10.1007/s11098-012-0041-2",
+        "title": "The open future, bivalence and assertion",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "What is the crocodile paradox in logic and how can it be resolved?",
+      "The crocodile paradox attributed to Eubulides and the Megarian school of logic",
+      "Conditional obligation and contrary-to-duty reasoning in deontic logic paradoxes",
+      "Self-referential promises and predictions paradoxes such as the bottle imp and the crocodile",
+      "The crocodile sophism in ancient Greek dialectic recorded by Diogenes Laertius and its treatment by ancient logicians",
+      "Dialogical logic and the analysis of eristic sophisms and fallacies in ancient Greek argumentation",
+      "Ancient legal paradoxes of Protagoras and the crocodile in the history of legal reasoning and insolubilia",
+      "Paradoxes of promises and threats analyzed with deontic logic and game theory",
+      "Self-fulfilling and self-defeating predictions as epistemic paradoxes",
+      "Leibniz's dissertation on perplexing legal cases and his solution to the Protagoras paradox",
+      "Formal logical analysis of the crocodile paradox and possible solutions",
+      "Self-prediction in practical reasoning and the limits of predicting one's own future actions",
+      "Uniform solution to the paradoxes of self-reference and the liar paradox",
+      "The unexpected hanging paradox and the logical structure of prediction paradoxes",
+      "Future contingents, bivalence and the truth value of statements about future free actions"
+    ],
+    "question": "The Crocodile Paradox",
+    "topics": [
+      "Philosophy"
+    ],
+    "url": "https://sci-bot.ru/the-crocodile-paradox-9fe999b8"
+  },
+  "/what-antipsychotics-are-available-for-0fc6feaf": {
+    "answered_at_utc": "2026-12-04T23:31:48.437Z",
+    "first_seen_utc": "2026-12-05T03:55:43Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.9740/mhc.2017.11.262",
+        "title": "Treatment of psychotic symptoms in patients with Parkinson disease",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/978-3-030-62059-2_439",
+        "title": "Pharmacotherapy of Psychosis in Parkinson’s Disease",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/s0140-6736(13)62106-6",
+        "title": "Pimavanserin for patients with Parkinson's disease psychosis: a randomised, placebo-controlled phase 3 trial",
+        "year": 2014
+      },
+      {
+        "doi": "10.1080/14656566.2024.2417733",
+        "title": "Evaluating pimavanserin tartrate as a treatment in Parkinson’s disease",
+        "year": 2024
+      },
+      {
+        "doi": "10.1002/mds.27602",
+        "title": "Update on treatments for nonmotor symptoms of Parkinson's disease—an evidence‐based medicine review",
+        "year": 2019
+      },
+      {
+        "doi": "10.1056/nejm199903113401003",
+        "title": "Low-Dose Clozapine for the Treatment of Drug-Induced Psychosis in Parkinson's Disease",
+        "year": 1999
+      },
+      {
+        "doi": "10.1136/jnnp.2003.029868",
+        "title": "Clozapine in drug induced psychosis in Parkinson's disease: a randomised, placebo controlled study with open follow up",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/j.genhosppsych.2024.02.008",
+        "title": "Second-generation antipsychotics for Parkinson's disease psychosis: A systematic review and network meta-analysis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1001/jamaneurol.2016.0031",
+        "title": "Association of Antipsychotic Use With Mortality Risk in Patients With Parkinson Disease",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/14656566.2024.2316135",
+        "title": "Parkinson’s disease psychosis management: an evidence based, experience informed, pragmatic approach",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.lanepe.2025.101569",
+        "title": "Management of Parkinson's disease psychosis—a European perspective",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/s0006-3223(02)01392-6",
+        "title": "Olanzapine in the treatment of dopamimetic-induced psychosis in patients with Parkinson’s disease",
+        "year": 2002
+      },
+      {
+        "doi": "10.1038/s41582-023-00918-8",
+        "title": "Parkinson disease psychosis: from phenomenology to neurobiological mechanisms",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Which antipsychotic drugs are used to treat Parkinson's disease psychosis induced by dopaminergic therapy?",
+      "Pimavanserin randomized controlled trial for hallucinations and delusions in Parkinson disease psychosis",
+      "Update on treatments for nonmotor symptoms of Parkinson's disease evidence-based medicine review Movement Disorder Society",
+      "Low-dose clozapine for the treatment of drug-induced psychosis in Parkinson's disease randomized double-blind placebo-controlled trial",
+      "Network meta-analysis comparing efficacy and tolerability of antipsychotics for Parkinson disease psychosis",
+      "Antipsychotic use and mortality risk in patients with Parkinson's disease",
+      "Management of Parkinson's disease psychosis in 2025: current and emerging pharmacological treatment options",
+      "Olanzapine versus placebo for psychosis in Parkinson's disease double-blind trial motor worsening"
+    ],
+    "question": "What antipsychotics are available for the treatment of Parkinson-Psychosis induced by Levodopa?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/what-antipsychotics-are-available-for-0fc6feaf"
+  },
+  "/what-are-the-best-ways-0f394bca": {
+    "answered_at_utc": "2026-12-05T01:56:50.524Z",
+    "first_seen_utc": "2026-12-05T03:55:43Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.infsof.2024.107610",
+        "title": "Using AI-based coding assistants in practice: State of affairs, perceptions, and ways forward",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.enbuild.2025.115515",
+        "title": "A large language model-based building operation and maintenance information query",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/17508975.2025.2582526",
+        "title": "Integrating artificial intelligence, building information modeling, and augmented reality to enhance facility maintenance",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/csnt64827.2025.10968728",
+        "title": "Coding Agents: A Comprehensive Survey of Automated Bug Fixing Systems and Benchmarks",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41562-024-01847-2",
+        "title": "How to write effective prompts for large language models",
+        "year": 2024
+      },
+      {
+        "doi": "10.3390/buildings14082511",
+        "title": "Utilizing Large Language Models to Illustrate Constraints for Construction Planning",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.enbuild.2023.113054",
+        "title": "A systematic comparison and evaluation of building ontologies for deploying data-driven analytics in smart buildings",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/ieeeconf65522.2025.11137227",
+        "title": "LLM-BEM: Zero-shot LLM-Agent Scheduling for Smart Building Energy Management",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/17452007.2026.2626991",
+        "title": "Supporting facility maintenance decision-making under imbalanced work orders using natural language processing and interpretable machine learning",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s00146-024-01977-1",
+        "title": "How to identify and address the real-world risks of large language models",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/00207543.2025.2472298",
+        "title": "A knowledge-graph enhanced large language model-based fault diagnostic reasoning and maintenance decision support pipeline towards industry 5.0",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s44159-025-00499-x",
+        "title": "A cognitive approach to human–AI complementarity in dynamic decision-making",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "How do developers use large language model coding assistants in professional software development workflows and what productivity effects are observed?",
+      "How can large language model agents be used for fault detection, diagnosis and predictive maintenance in building automation and HVAC systems?",
+      "How can artificial intelligence and digital twins support facility maintenance management, work order dispatching and reactive maintenance in buildings?",
+      "How effective are agentic command-line coding agents powered by large language models at resolving real software issues in repositories?",
+      "How does providing retrieval-augmented project context and documentation to large language model coding agents improve correctness and reduce hallucination?",
+      "How are large language models applied to construction project management tasks such as schedule analysis, document processing and change order management?",
+      "How is the Niagara Framework used to integrate BACnet and heterogeneous building automation systems and to expose building data for analytics?",
+      "How can LLM-based multi-agent systems control building energy systems and HVAC setpoints in real time?",
+      "How can natural language processing and machine learning classify free-text maintenance work orders to automate fault categorization and prioritization?",
+      "What are the security vulnerabilities and quality risks of code generated by large language models and how can they be mitigated?",
+      "How do non-programmers and end users use conversational large language models to write scripts and automate everyday tasks?",
+      "How should human oversight, explainability and trust calibration be designed when AI decision support systems advise technicians and operators?"
+    ],
+    "question": "what are the best ways to use claude code? for personal and for work. My work particularly is in maintenance by name, but we're managing construction in a highschool managing time with random events and broken items all the while im deeveloping niagaara and aa basis for the school to use claude code for maintenance items and automation via niagara BMS",
+    "topics": [
+      "Computer science",
+      "Education"
+    ],
+    "url": "https://sci-bot.ru/what-are-the-best-ways-0f394bca"
+  },
+  "/what-is-the-best-ipm-5ce6a940": {
+    "answered_at_utc": "2026-12-05T01:38:44.635Z",
+    "first_seen_utc": "2026-12-05T03:55:43Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/1749-4877.12940",
+        "title": "Developing an Integrated National Strategy for Varroa Mite Management in Australia: Balancing Bee Preservation and Agricultural Sustainability",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/jipm/pmz036",
+        "title": "Biology and Management of Varroa destructor (Mesostigmata: Varroidae) in Apis mellifera (Hymenoptera: Apidae) Colonies",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.cois.2025.101343",
+        "title": "Innovations in Varroa mite management",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s13280-025-02307-5",
+        "title": "Beekeeper attitudes towards the management of Varroa destructor in Australia",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/00218839.2024.2365488",
+        "title": "Varroa destructor\n            control strategies in\n            Apis mellifera\n            colonies: a meta-analysis and systematic revision on natural compounds efficacy",
+        "year": 2024
+      },
+      {
+        "doi": "10.1093/jisesa/ieae022",
+        "title": "Combined treatment with amitraz and thymol to manage Varroa destructor mites (Acari: Varroidae) in Apis mellifera honey bee colonies (Hymenoptera: Apidae)",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/00218839.2016.1222700",
+        "title": "Integrated varroa control in honey bee (Apis mellifera carnica) colonies with or without brood",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s13592-015-0363-0",
+        "title": "The development of HopGuard® as a winter treatment against Varroa destructor in colonies of Apis mellifera",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/0005772x.2003.11099587",
+        "title": "The removal of capped drone brood: an effective means of reducing the infestation of varroa in honey bee colonies",
+        "year": 2003
+      },
+      {
+        "doi": "10.1371/journal.pone.0227264",
+        "title": "Detection of amitraz resistance and reduced treatment efficacy in the Varroa Mite, Varroa destructor, within commercial beekeeping operations",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s10493-025-01082-y",
+        "title": "Assessing low-dose lithium salts for Varroa mite (Varroa destructor) management in honeybees (Apis mellifera): field efficacy and health implications",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/00218839.2023.2285159",
+        "title": "Liquid and solid matrix formic acid treatment comparison against Varroa mites in honey bee colonies",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s13592-025-01149-0",
+        "title": "Oxalic acid in cellulose strips: towards an efficient and sustainable approach for the control of Varroa destructor",
+        "year": 2025
+      },
+      {
+        "doi": "10.3390/insects11120873",
+        "title": "Geographical Distribution and Selection of European Honey Bees Resistant to Varroa destructor",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "Integrated pest management program for Varroa destructor in honey bee colonies with acaricide resistance",
+      "Varroa destructor management in Australia current situation and treatment options",
+      "formic acid and thymol efficacy against Varroa destructor in honey bee colonies field trial",
+      "efficacy of hop beta acids and formic acid formulations for Varroa destructor control in honey bee colonies",
+      "acaricide resistance in Varroa destructor populations and resistance monitoring to guide treatment rotation"
+    ],
+    "question": "what is the best IPM program for beekeeping in victoria australia.  we have resistant mites and we dont want to use oxalic vapor, happy to use all other treatment needs.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/what-is-the-best-ipm-5ce6a940"
+  },
+  "/what-is-the-purpose-of-729b7e32": {
+    "answered_at_utc": "2026-12-05T03:42:08.569Z",
+    "first_seen_utc": "2026-12-05T03:55:43Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s12142-020-00599-6",
+        "title": "Educational Values in Human Rights Treaties: UN, European, and African International Law",
+        "year": 2020
+      },
+      {
+        "doi": "10.2307/762529",
+        "title": "Notes on the Realization of the Human Right to Education",
+        "year": 1990
+      },
+      {
+        "doi": "10.1163/157181812x634463",
+        "title": "Conceptualizing the Right of Children to Adaptable Education",
+        "year": 2012
+      },
+      {
+        "doi": "10.1177/1477878511419566",
+        "title": "Human rights, capabilities and the normative basis of ‘Education for All’",
+        "year": 2011
+      },
+      {
+        "doi": "10.1007/s11217-023-09916-1",
+        "title": "Education - Servant of Many Masters or an End in Itself? Handling Confusions Around Purpose and Instrumentalism in Education",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/0305764x.2011.651204",
+        "title": "Human rights within education: assessing the justifications",
+        "year": 2012
+      },
+      {
+        "doi": "10.1080/02587203.2019.1590916",
+        "title": "The right to basic education: a comparative study of the United States, India and Brazil",
+        "year": 2019
+      },
+      {
+        "doi": "10.1111/j.1467-9752.2008.00663.x",
+        "title": "Education as a Social Right in a Diverse Society",
+        "year": 2009
+      },
+      {
+        "doi": "10.1080/00071005.2011.648605",
+        "title": "Is There A Universal Right To Higher Education?",
+        "year": 2012
+      },
+      {
+        "doi": "10.1080/1323238x.2015.11910932",
+        "title": "Lifting the cloak of conceptual confusion: exploring the meaning of the human right to higher education",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/s11159-025-10210-0",
+        "title": "Globalization, human rights and education",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/03057925.2016.1207939",
+        "title": "Private actors and the right to education",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "What is the purpose of the right to education in international human rights law?",
+      "What are the core content and state obligations of the right to education under the availability, accessibility, acceptability and adaptability framework?",
+      "How is the human right to education justified: intrinsic value versus instrumental benefits for economic growth and democracy?",
+      "How do courts enforce and give content to the right to education as a justiciable socio-economic right?",
+      "Is there a human right to higher education and what justifies it as a right?",
+      "Does the privatisation and commodification of education undermine the human right to education?"
+    ],
+    "question": "What is the purpose of the right to education, both academically and legally? (main discussions and dabates)",
+    "topics": [
+      "Law",
+      "Education"
+    ],
+    "url": "https://sci-bot.ru/what-is-the-purpose-of-729b7e32"
+  },
+  "/write-a-concise-quantitative-technical-4ac7994d": {
+    "answered_at_utc": "2026-12-05T01:34:04.904Z",
+    "first_seen_utc": "2026-12-05T03:55:43Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41592-018-0085-0",
+        "title": "Precision and accuracy of single-molecule FRET measurements—a multi-laboratory benchmark study",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41592-023-01807-0",
+        "title": "Reliability and accuracy of single-molecule FRET studies for characterization of structural dynamics and distances in proteins",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jmr.2018.01.021",
+        "title": "Optimal Tikhonov regularization for DEER spectroscopy",
+        "year": 2018
+      },
+      {
+        "doi": "10.1039/c7cp01487b",
+        "title": "Reliable nanometre-range distance distributions from 5-pulse double electron electron resonance",
+        "year": 2017
+      },
+      {
+        "doi": "10.1146/annurev-physchem-032511-143716",
+        "title": "DEER Distance Measurements on Proteins",
+        "year": 2012
+      },
+      {
+        "doi": "10.1002/anie.201500640",
+        "title": "Dependence of Distance Distributions Derived from Double Electron–Electron Resonance Pulsed EPR Spectroscopy on Pulse‐Sequence Time",
+        "year": 2015
+      },
+      {
+        "doi": "10.1098/rsif.2005.0078",
+        "title": "Analysis of single ion channel data incorporating time-interval omission and sampling",
+        "year": 2005
+      },
+      {
+        "doi": "10.1529/biophysj.103.037531",
+        "title": "Model-Based Fitting of Single-Channel Dwell-Time Distributions",
+        "year": 2004
+      },
+      {
+        "doi": "10.1038/ncomms1225",
+        "title": "Errors in the measurement of voltage-activated ion channels in cell-attached patch-clamp recordings",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/s0006-3495(98)74007-x",
+        "title": "Modalities of Distortion of Physiological Voltage Signals by Patch-Clamp Amplifiers: A Modeling Study",
+        "year": 1998
+      },
+      {
+        "doi": "10.1021/bi00408a007",
+        "title": "Mechanisms of membrane protein insertion into liposomes during reconstitution procedures involving the use of detergents. 2. Incorporation of the light-driven proton pump bacteriorhodopsin",
+        "year": 1988
+      },
+      {
+        "doi": "10.1016/0005-2736(90)90096-7",
+        "title": "A systematic study of liposome and proteoliposome reconstitution involving Bio-Bead-mediated Triton X-100 removal",
+        "year": 1990
+      },
+      {
+        "doi": "10.1016/s0006-3495(00)76713-0",
+        "title": "Size-Distribution Analysis of Macromolecules by Sedimentation Velocity Ultracentrifugation and Lamm Equation Modeling",
+        "year": 2000
+      },
+      {
+        "doi": "10.1529/biophysj.106.081372",
+        "title": "Macromolecular Size-and-Shape Distributions by Sedimentation Velocity Analytical Ultracentrifugation",
+        "year": 2006
+      },
+      {
+        "doi": "10.1038/s41467-018-06902-x",
+        "title": "Measuring macromolecular size distributions and interactions at high concentrations by sedimentation velocity",
+        "year": 2018
+      },
+      {
+        "doi": "10.1208/s12248-019-0307-0",
+        "title": "A Reappraisal of Sedimentation Nonideality Coefficients for the Analysis of Weak Interactions of Therapeutic Proteins",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.sbi.2025.103046",
+        "title": "Characterization of conformationally heterogeneous proteins by electron paramagnetic resonance spectroscopy",
+        "year": 2025
+      },
+      {
+        "doi": "10.1002/cphc.202000312",
+        "title": "Submillisecond Freezing Permits Cryoprotectant‐Free EPR Double Electron−Electron Resonance Spectroscopy",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "Precision and accuracy of single-molecule FRET measurements and correction factors gamma alpha beta determination",
+      "Reliability of DEER distance distributions depends on dipolar evolution time and Tikhonov regularization validation",
+      "How phase memory relaxation time limits the maximum accessible distance and dipolar evolution time in four-pulse DEER measurements on proteins",
+      "Fitting and analysis of single-channel records: correction for missed events and dead time in patch-clamp dwell-time distributions",
+      "Series resistance error and voltage-clamp fidelity in patch-clamp recordings of large currents: quantitative correction methods",
+      "Reconstitution of membrane proteins into liposomes by detergent removal with Bio-Beads: protein orientation and lipid-to-protein ratio",
+      "Size-distribution analysis of macromolecules by sedimentation velocity ultracentrifugation and Lamm equation modeling with c(s) regularization",
+      "Johnston-Ogston effect and hydrodynamic nonideality in sedimentation velocity analysis of concentrated protein mixtures",
+      "Comparing conformational ensembles of proteins measured by DEER in frozen solution with NMR and FRET at room temperature: effects of freezing and spin labeling"
+    ],
+    "question": "Write a concise, quantitative technical reference report on experimental and data-fitting pitfalls in single-molecule FRET (smFRET), pulsed EPR/DEER, patch-clamp electrophysiology, liposome transport assays, and analytical ultracentrifugation (AUC), grounded in primary methodology papers (e.g., Hellenkamp, Lerner, McKinney, Jeschke, Schiemann, Colquhoun, Sakmann, Rigaud, Schuck).\n\nFor each of the 6 topics below, give exact equations, quantitative validity bounds or failure thresholds, concrete red flags in published tables/figures/SI, and exact citations (author, year, journal, DOI):\n\n1. Single-molecule FRET (smFRET): shot-noise broadening limits, gamma/alpha/beta correction factors, photoblinking/photobleaching truncation, and HMM/BIC state-number overfitting in traces.\n2. Pulsed EPR / DEER (PELDOR): max reliable distance and width ceilings from dipolar evolution time tmax (r ~ tmax^(1/3)), background-subtraction bias, Tikhonov/L-curve overfitting, and modulation-depth oligomer counting.\n3. Patch-clamp electrophysiology: series-resistance voltage error (Verr = I*Rs), Bessel filtering and missed-event dead-time bias in dwell times, liquid-junction potentials, and rundown/leak subtraction.\n4. Liposome reconstitution & transport: protein orientation/sidedness bias, detergent-removal leakage and passive-permeability controls, internal-volume heterogeneity, and lipid-to-protein ratio artifacts.\n5. Analytical ultracentrifugation (AUC SV/SE): c(s) regularization and frictional-ratio (f/f0) correlation, non-ideality/Johnston-Ogston effects at high concentration, meniscus/baseline errors, and RMSD/runs-test bounds.\n6. Cross-technique integration: reconciling smFRET, DEER, AUC, and NMR populations across cryogenic vs. ambient temperatures, labeling perturbations, and concentration regimes.\n\nGuardrail: cite only verified primary sources; flag any unreadable equations, tables, or figures rather than reconstructing them.",
+    "topics": [
+      "Biomedicine",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/write-a-concise-quantitative-technical-4ac7994d"
+  },
+  "/write-a-concise-quantitative-technical-5fbf5fe5": {
+    "answered_at_utc": "2026-12-05T02:39:46.602Z",
+    "first_seen_utc": "2026-12-05T03:55:43Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1002/open.201500192",
+        "title": "Small Atomic Orbital Basis Set First‐Principles Quantum Chemical Methods for Large Molecular and Periodic Systems: A Critical Analysis of Error Sources",
+        "year": 2015
+      },
+      {
+        "doi": "10.1039/c0cp02984j",
+        "title": "A thorough benchmark of density functional methods for general main group thermochemistry, kinetics, and noncovalent interactions",
+        "year": 2011
+      },
+      {
+        "doi": "10.1021/acs.jpcb.6b07814",
+        "title": "How Large Should the QM Region Be in QM/MM Calculations? The Case of CatecholO-Methyltransferase",
+        "year": 2016
+      },
+      {
+        "doi": "10.1021/jp102971x",
+        "title": "Good Practices in Free-Energy Calculations",
+        "year": 2010
+      },
+      {
+        "doi": "10.1063/1.1924449",
+        "title": "Robust and accurate method for free-energy calculation of charged molecular systems",
+        "year": 2005
+      },
+      {
+        "doi": "10.1021/ct900565e",
+        "title": "Accurate Estimates of Free Energy Changes in Charge Mutations",
+        "year": 2010
+      },
+      {
+        "doi": "10.1021/ja105035r",
+        "title": "Assigning Stereochemistry to Single Diastereoisomers by GIAO NMR Calculation: The DP4 Probability",
+        "year": 2010
+      },
+      {
+        "doi": "10.1021/acs.joc.5b02396",
+        "title": "Beyond DP4: an Improved Probability for the Stereochemical Assignment of Isomeric Compounds using Quantum Chemical Calculations of NMR Shifts",
+        "year": 2015
+      },
+      {
+        "doi": "10.1021/bi400215w",
+        "title": "Combined Quantum Mechanics/Molecular Mechanics (QM/MM) Methods in Computational Enzymology",
+        "year": 2013
+      },
+      {
+        "doi": "10.1021/ct100578z",
+        "title": "PROPKA3: Consistent Treatment of Internal and Surface Residues in Empirical pKaPredictions",
+        "year": 2011
+      },
+      {
+        "doi": "10.1021/acs.jcim.3c00165",
+        "title": "Comparative Performance of High-Throughput Methods for Protein pKa Predictions",
+        "year": 2023
+      },
+      {
+        "doi": "10.1002/chem.201200497",
+        "title": "Supramolecular Binding Thermodynamics by Dispersion‐Corrected Density Functional Theory",
+        "year": 2012
+      },
+      {
+        "doi": "10.1021/ct100255z",
+        "title": "A Note on the Standard State’s Binding Free Energy",
+        "year": 2010
+      },
+      {
+        "doi": "10.1021/acs.organomet.8b00456",
+        "title": "Pitfalls in Computational Modeling of Chemical Reactions and How To Avoid Them",
+        "year": 2018
+      },
+      {
+        "doi": "10.1002/qua.24757",
+        "title": "Intrinsic reaction coordinate: Calculation, bifurcation, and automated search",
+        "year": 2014
+      },
+      {
+        "doi": "10.1063/1.5090222",
+        "title": "A generally applicable atomic-charge dependent London dispersion correction",
+        "year": 2019
+      },
+      {
+        "doi": "10.1021/jo3008447",
+        "title": "Application of the Multi-standard Methodology for Calculating 1H NMR Chemical Shifts",
+        "year": 2012
+      }
+    ],
+    "queries": [
+      "Grimme dispersion correction D3 D4 and basis set superposition error in density functional theory",
+      "self-interaction error delocalization error density functional theory barrier heights benchmark Goerigk Grimme",
+      "QM/MM enzyme mechanism QM region size convergence link atom boundary electrostatic embedding Senn Thiel",
+      "comparison mechanical and electrostatic embedding QM/MM boundary link atom artifacts enzyme reaction",
+      "alchemical free energy perturbation thermodynamic cycle hysteresis BAR MBAR soft-core net charge finite size PME artifacts",
+      "best practices for alchemical free energy calculations ligand binding free energy perturbations",
+      "finite size effects net charge alchemical free energy calculations Ewald periodic boundary correction",
+      "Hummer Szabo finite size corrections for charged systems Ewald summation free energy",
+      "net charge change alchemical hydration free energy Ewald finite size correction charged ligand",
+      "computational NMR chemical shift prediction DP4 stereochemical assignment Boltzmann averaging referencing errors",
+      "protein pKa prediction PROPKA H++ constant pH molecular dynamics accuracy buried residues dielectric constant",
+      "H++ web server continuum electrostatics pKa calculations proteins Anandale Onufriev",
+      "harmonic oscillator low frequency entropy quasi-RRHO thermochemistry standard state 1 atm 1 M error transition state imaginary frequency IRC",
+      "Grimme supramolecular thermochemistry treatment of low-frequency modes rigid rotor harmonic oscillator approximation",
+      "good practices in quantum chemical thermochemistry standard state low frequency entropy transition state validation",
+      "supramolecular binding thermodynamics by dispersion corrected density functional theory Grimme 2012",
+      "standard state correction 1 atm to 1 M 1.89 kcal/mol Gibbs free energy computational chemistry",
+      "transition state validation single imaginary frequency intrinsic reaction coordinate computational mechanistic study best practices",
+      "Tantillo computational mechanistic organic chemistry pitfalls and best practices",
+      "intrinsic reaction coordinate IRC calculation confirms transition state connects reactant and product",
+      "Grimme D4 generally applicable atomic charge dependent London dispersion correction 2019",
+      "referencing of calculated NMR chemical shifts TMS DSS linear regression multi-standard"
+    ],
+    "question": "Write a concise, quantitative technical reference report on computational and data-analysis pitfalls in DFT/quantum chemistry, QM/MM enzymology, alchemical free-energy perturbation (FEP/TI), QM NMR shift calculations, and protein pKa prediction, grounded in primary methodology papers (e.g., Grimme, Goerigk, Senn, Thiel, Mobley, Shirts, Wang, Tantillo, Lodewyk, Jensen, Nielsen).\n\nFor each of the 6 topics below, give exact equations, quantitative validity bounds or failure thresholds, concrete red flags in published tables/figures/SI, and exact citations (author, year, journal, DOI):\n\n1. DFT functionals, dispersion & basis sets: self-interaction/delocalization errors, missing London dispersion (D3/D4) barrier errors, basis-set superposition error (BSSE/counterpoise), and linear-dependency failures.\n2. QM/MM enzymology: QM-region size convergence (barrier shifts vs. QM atom count), link-atom/boundary-cut artifacts, mechanical vs. electrostatic embedding, and single-snapshot vs. conformational-sampling bias.\n3. Alchemical FEP & TI: thermodynamic cycle-closure hysteresis bounds, phase-space overlap (BAR/MBAR), soft-core singularity limits, and net-charge-change finite-size PME artifacts.\n4. QM NMR shift & CSA prediction: linear-scaling vs. TMS/DSS referencing errors, GIAO basis-set convergence, solvent/Boltzmann-averaging bias, and DP4/DP4+ stereochemical misassignment bounds.\n5. Protein pKa prediction: empirical (PROPKA) vs. Poisson-Boltzmann (H++) vs. constant-pH MD RMSE ceilings, buried-ionizable-residue errors, and dielectric-constant sensitivity.\n6. Transition states & thermochemistry: imaginary-frequency verification, IRC validation, harmonic-oscillator low-frequency entropy blowup (quasi-RRHO), and standard-state (1 atm vs. 1 M) 1.89 kcal/mol errors.\n\nGuardrail: cite only verified primary sources; flag any unreadable equations, tables, or figures rather than reconstructing them.",
+    "topics": [
+      "Chemistry",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/write-a-concise-quantitative-technical-5fbf5fe5"
+  },
+  "/write-a-concise-quantitative-technical-e70d24bd": {
+    "answered_at_utc": "2026-12-05T02:45:35.654Z",
+    "first_seen_utc": "2026-12-05T03:55:43Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1002/sim.4780141510",
+        "title": "Graphical methods for assessing violations of the proportional hazards assumption in cox regression",
+        "year": 1995
+      },
+      {
+        "doi": "10.1001/jama.2020.1267",
+        "title": "Why Test for Proportional Hazards?",
+        "year": 2020
+      },
+      {
+        "doi": "10.1093/aje/kwm324",
+        "title": "Immortal Time Bias in Pharmacoepidemiology",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.jclinepi.2020.03.004",
+        "title": "Ignoring competing events in the analysis of survival data may lead to biased results: a nonmathematical illustration of competing risk analysis",
+        "year": 2020
+      },
+      {
+        "doi": "10.1002/sim.7215",
+        "title": "Accounting for competing risks in randomized controlled trials: a review and recommendations for improvement",
+        "year": 2017
+      },
+      {
+        "doi": "10.1002/jrsm.1230",
+        "title": "Basics of meta‐analysis: I2 is not an absolute measure of heterogeneity",
+        "year": 2017
+      },
+      {
+        "doi": "10.1002/sim.1186",
+        "title": "Quantifying heterogeneity in a meta‐analysis",
+        "year": 2002
+      },
+      {
+        "doi": "10.1136/bmj.d4002",
+        "title": "Recommendations for examining and interpreting funnel plot asymmetry in meta-analyses of randomised controlled trials",
+        "year": 2011
+      },
+      {
+        "doi": "10.1002/sim.2889",
+        "title": "Performance of the trim and fill method in the presence of publication bias and between‐study heterogeneity",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.jclinepi.2024.111457",
+        "title": "Intention to treat and per protocol analyses: differences and similarities",
+        "year": 2024
+      },
+      {
+        "doi": "10.1136/bmj.d40",
+        "title": "Strategy for intention to treat analysis in randomised trials with missing outcome data",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/s0140-6736(05)17709-5",
+        "title": "Subgroup analysis in randomised controlled trials: importance, indications, and interpretation",
+        "year": 2005
+      },
+      {
+        "doi": "10.1111/eci.13145",
+        "title": "Understanding of interaction (subgroup) analysis in clinical trials",
+        "year": 2019
+      },
+      {
+        "doi": "10.1001/jama.291.20.2457",
+        "title": "Empirical Evidence for Selective Reporting of Outcomes in Randomized Trials",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/j.jclinepi.2021.05.003",
+        "title": "High incidence of outcome switching observed in follow-up publications of randomized controlled trials: Meta-research study",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/s0140-6736(05)66461-6",
+        "title": "Multiplicity in randomised trials I: endpoints and treatments",
+        "year": 2005
+      },
+      {
+        "doi": "10.1093/ije/dyv080",
+        "title": "Mendelian randomization with invalid instruments: effect estimation and bias detection through Egger regression",
+        "year": 2015
+      },
+      {
+        "doi": "10.1093/ije/dyw220",
+        "title": "Assessing the suitability of summary data for two-sample Mendelian randomization analyses using MR-Egger regression: the role of the I2 statistic",
+        "year": 2016
+      },
+      {
+        "doi": "10.1093/ije/dyr036",
+        "title": "Avoiding bias from weak instruments in Mendelian randomization studies",
+        "year": 2011
+      },
+      {
+        "doi": "10.1002/gepi.21998",
+        "title": "Bias due to participant overlap in two‐sample Mendelian randomization",
+        "year": 2016
+      },
+      {
+        "doi": "10.1002/sim.7992",
+        "title": "Minimum sample size for developing a multivariable prediction model: PART II ‐ binary and time‐to‐event outcomes",
+        "year": 2018
+      },
+      {
+        "doi": "10.1136/bmj.m441",
+        "title": "Calculating the sample size required for developing a clinical prediction model",
+        "year": 2020
+      },
+      {
+        "doi": "10.1002/sim.2331",
+        "title": "Dichotomizing continuous predictors in multiple regression: a bad idea",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.jclinepi.2004.04.003",
+        "title": "Automated variable selection methods for logistic regression produced unstable models for predicting acute myocardial infarction mortality",
+        "year": 2004
+      },
+      {
+        "doi": "10.1093/aje/kws412",
+        "title": "The Table 2 Fallacy: Presenting and Interpreting Confounder and Modifier Coefficients",
+        "year": 2013
+      },
+      {
+        "doi": "10.7326/m16-2607",
+        "title": "Sensitivity Analysis in Observational Research: Introducing the E-Value",
+        "year": 2017
+      },
+      {
+        "doi": "10.1097/ede.0b013e3181a819a1",
+        "title": "Overadjustment Bias and Unnecessary Adjustment in Epidemiologic Studies",
+        "year": 2009
+      },
+      {
+        "doi": "10.1093/ije/dyr041",
+        "title": "The Simpson's paradox unraveled",
+        "year": 2011
+      }
+    ],
+    "queries": [
+      "How should the proportional hazards assumption be tested using Schoenfeld residuals in Cox regression?",
+      "Immortal time bias in pharmacoepidemiology and observational studies of drug effectiveness",
+      "How to analyze survival data in the presence of competing risks cumulative incidence function versus Kaplan-Meier",
+      "I-squared is not an absolute measure of heterogeneity and should be interpreted with tau-squared and prediction intervals",
+      "Recommendations for examining and interpreting funnel plot asymmetry in meta-analyses of randomised controlled trials",
+      "How well does the trim and fill method perform in the presence of publication bias and between-study heterogeneity?",
+      "Intention-to-treat versus per-protocol analysis and the impact of post-randomisation exclusions and loss to follow-up in randomised trials",
+      "Subgroup analysis in randomised controlled trials: importance of interaction tests rather than within-subgroup significance",
+      "Outcome reporting bias and switching of primary outcomes between trial protocols and publications",
+      "Multiplicity in randomised trials: endpoints and treatments and the problem of multiple comparisons",
+      "MR-Egger regression for detecting horizontal pleiotropy in Mendelian randomization and the I2GX statistic for instrument strength",
+      "Sample overlap between exposure and outcome genome-wide association studies biases two-sample Mendelian randomization estimates",
+      "Minimum sample size for developing a multivariable prediction model with binary and time-to-event outcomes using Riley criteria",
+      "Dichotomizing continuous predictors in multiple regression is a bad idea because it loses power and misestimates effects",
+      "Automated variable selection methods for logistic regression produced unstable models and biased regression coefficients",
+      "The table 2 fallacy: presenting and interpreting confounder and modifier coefficients in epidemiologic studies",
+      "Sensitivity analysis in observational research: introducing the E-value for unmeasured confounding",
+      "Overadjustment bias and unnecessary adjustment: adjusting for mediators or colliders in epidemiologic studies",
+      "Simpson's paradox in clinical and epidemiological research: aggregation reverses the direction of association"
+    ],
+    "question": "Write a concise, quantitative technical reference report on statistical and methodological pitfalls in clinical trials, survival analysis, meta-analysis, Mendelian randomization (MR), and regression modeling, grounded in primary methodology papers (e.g., Higgins, Sterne, Egger, Suissa, Schoenfeld, Harrell, Riley, Bowden, Burgess, Schulz, Moher).\n\nFor each of the 6 topics below, give exact equations, quantitative validity bounds or failure thresholds, concrete red flags in published tables/figures/SI, and exact citations (author, year, journal, DOI):\n\n1. Survival analysis & Cox models: proportional-hazards violations (Schoenfeld residuals), immortal-time bias, competing-risk overestimation by Kaplan-Meier vs. Fine-Gray/Aalen-Johansen, and informative censoring.\n2. Meta-analysis heterogeneity & bias: why I-squared is not an absolute heterogeneity metric vs. tau-squared and 95% prediction intervals, Egger/funnel-plot power limits (k < 10), and trim-and-fill failure modes.\n3. Clinical trial analysis: intention-to-treat (ITT) vs. per-protocol attrition bias, subgroup interaction tests vs. within-subgroup p-values, outcome switching, and multiplicity across co-primary endpoints.\n4. Mendelian randomization (MR): weak-instrument threshold (F < 10) and Winner's curse, horizontal pleiotropy diagnostics (MR-Egger intercept, I2GX, weighted median), and sample-overlap bias.\n5. Regression overfitting: events-per-variable (EPV) vs. Riley minimum sample-size criteria, stepwise selection bias, dichotomizing continuous predictors (power loss), and shrinkage/optimism correction.\n6. Causal inference & confounding: collider-stratification bias (adjusting for mediators/descendants), Table 2 fallacy, residual confounding (E-value bounds), and Simpson's paradox in pooled tables.\n\nGuardrail: cite only verified primary sources; flag any unreadable equations, tables, or figures rather than reconstructing them.",
+    "topics": [
+      "Mathematics",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/write-a-concise-quantitative-technical-e70d24bd"
+  }
+}
