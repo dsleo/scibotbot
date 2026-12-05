@@ -8422,5 +8422,91 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/write-a-consice-simple-offer-d61316e4"
+  },
+  "/zheng-et-al-se-sont-5f85cbfb": {
+    "answered_at_utc": "2026-12-05T14:15:59.803Z",
+    "first_seen_utc": "2026-12-05T14:22:02Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1016/s0167-8655(98)00134-2",
+        "title": "Analysis of gray level corner detection",
+        "year": 1999
+      },
+      {
+        "doi": "10.1145/3318265.3318295",
+        "title": "A survey of image corner detection methods",
+        "year": 2019
+      },
+      {
+        "doi": "10.4103/0377-2063.83651",
+        "title": "Adaptive Corner Detection Algorithm and its Extension using Window-based Approach for Gray-scale Images",
+        "year": 2011
+      },
+      {
+        "doi": "10.1109/icvgip.2008.48",
+        "title": "A Novel Window-Based Corner Detection Algorithm for Gray-Scale Images",
+        "year": 2008
+      },
+      {
+        "doi": "10.1109/access.2020.3032751",
+        "title": "Fast Corner Detection Using Approximate Form of Second-Order Gaussian Directional Derivative",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.patcog.2015.03.021",
+        "title": "Contour-based corner detection via angle difference of principal directions of anisotropic Gaussian directional derivatives",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/s00371-024-03362-x",
+        "title": "Robust corner detection in continuous space",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/0167-8655(82)90020-4",
+        "title": "Gray-level corner detection",
+        "year": 1982
+      },
+      {
+        "doi": "10.1049/el.2010.2643",
+        "title": "Log-log scaled Harris corner detector",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.ijleo.2014.05.026",
+        "title": "Corners detection on finger vein images using the improved Harris algorithm",
+        "year": 2014
+      },
+      {
+        "doi": "10.1006/cviu.1998.0719",
+        "title": "Measuring Corner Properties",
+        "year": 1999
+      },
+      {
+        "doi": "10.23919/chicc.2019.8866560",
+        "title": "An Adaptive Corner Detection Method Based on Deep Learning",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/iccv.1998.710723",
+        "title": "Comparing and evaluating interest points",
+        "year": null
+      }
+    ],
+    "queries": [
+      "Analyse de la détection de coins sur niveaux de gris et méthodes de détection de coins",
+      "détection de coins par variation de contraste et opérateur de Harris amélioré",
+      "détecteur de coins fondé sur la direction du gradient avec suppression des fausses réponses",
+      "détection de coins multi-échelles basée sur la direction du gradient et la courbure de la surface d'intensité",
+      "détection de coins par dérivées directionnelles gaussiennes anisotropes et différence d'angle des directions principales",
+      "application des points de coin au recalage d'images et à l'étalonnage de caméras",
+      "détection de points d'intérêt par apprentissage profond comparée aux détecteurs classiques de coins"
+    ],
+    "question": "Zheng et al. se sont intéressé à une méthode de détection de coins. Quels sont les autres méthodes et applications qui ont été inspiré de cet algorithme? Quels sont les avantages et inconvénients ? Quelles sont les améliorations proposées dans la litérature ? tu peux répondre dans un texte latex. voici la référence : Zheng, Z., Wang, H., Teoh, E.K.: \n𝐴\n𝑛\n𝑎\n𝑙\n𝑦\n𝑠\n𝑖\n𝑠\n𝑜\n𝑓\n𝑔\n𝑟\n𝑎\n𝑦\n𝑙\n𝑒\n𝑣\n𝑒\n𝑙\n𝑐\n𝑜\n𝑟\n𝑛\n𝑒\n𝑟\n𝑑\n𝑒\n𝑡\n𝑒\n𝑐\n𝑡\n𝑖\n𝑜\n𝑛\n.\n𝑃\n𝑎\n𝑡\n𝑡\n𝑒\n𝑟\n𝑛\n𝑅\n𝑒\n𝑐\n𝑜\n𝑔\n𝑛\n𝑖\n𝑡\n𝑖\n𝑜\n𝑛\n𝐿\n𝑒\n𝑡\n𝑡\n𝑒\n𝑟\n𝑠\n20\n(\n2\n)\n,\n149\n−\n−\n162\n(\n1999\n)\nAnalysisofgraylevelcornerdetection.PatternRecognitionLetters20(2),149−−162(1999)",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/zheng-et-al-se-sont-5f85cbfb"
   }
 }
