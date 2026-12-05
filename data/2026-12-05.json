@@ -203,6 +203,110 @@
     ],
     "url": "https://sci-bot.ru/act-as-a-petroleum-reservoir-111f2899"
   },
+  "/act-as-a-petroleum-reservoir-6ab5d496": {
+    "answered_at_utc": "2026-12-05T17:43:16.183Z",
+    "first_seen_utc": "2026-12-05T17:53:11Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1016/j.fuel.2025.136847",
+        "title": "Prediction of oil production rate in multiple wells of a producing field applying combined deep–learning and optimization techniques",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.uncres.2026.100335",
+        "title": "Machine learning for forecasting production in tight oil reservoirs: Application to the Bakken formation of Williston basin",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/s1876-3804(20)60119-7",
+        "title": "Production prediction at ultra-high water cut stage via Recurrent Neural Network",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jgsce.2023.204944",
+        "title": "Preemptive detection of high water-cut wells in Delaware basin using a joint unsupervised and supervised learning approach",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.fuel.2022.127067",
+        "title": "Hydrocarbon production dynamics forecasting using machine learning: A state-of-the-art review",
+        "year": 2023
+      },
+      {
+        "doi": "10.2118/196152-ms",
+        "title": "Machine Learning Forecasts Oil Rate in Mature Onshore Field Jointly Driven by Water and Steam Injection",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.mlwa.2020.100013",
+        "title": "A deep gated recurrent neural network for petroleum production forecasting",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/978-3-031-35314-7_2",
+        "title": "A Review of Evaluation Metrics in Machine Learning Algorithms",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jece.2025.119675",
+        "title": "A critical review on selecting performance evaluation metrics for supervised machine learning models in wastewater quality prediction",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.geoen.2023.211486",
+        "title": "Physics-informed graph neural network for spatial-temporal production forecasting",
+        "year": 2023
+      },
+      {
+        "doi": "10.2118/180984-ms",
+        "title": "Data Driven Production Forecasting Using Machine Learning",
+        "year": 2016
+      },
+      {
+        "doi": "10.2118/201901-ms",
+        "title": "Experience in the Implementation and Research of Multilateral Horizontal Wells in the Vankor Cluster Field",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/12269328.2025.2596341",
+        "title": "Study on the seepage law of deep waterflooding in complex fluvial facies oilfields at the late high water-cut stage",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/12269328.2025.2520551",
+        "title": "Gradient boosting trees feature importance for detecting interwell connectivity in an oilfield",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.petrol.2021.109244",
+        "title": "Application of gradient boosting regression model for the evaluation of feature selection techniques in improving reservoir characterisation predictions",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "Machine learning prediction of water cut in oil wells using Random Forest, XGBoost and LSTM on real field production data",
+      "Water cut forecasting in waterflooded oil reservoirs using machine learning models XGBoost random forest",
+      "Deep learning LSTM and GRU models for predicting water cut of oil wells in waterflood fields",
+      "Walk-forward time series cross-validation and data leakage in machine learning forecasting of oil and gas production",
+      "Feature importance and SHAP analysis of injection rate, bottomhole pressure and static reservoir parameters for water cut prediction in waterflooding reservoirs",
+      "Machine learning model to predict water cut of production wells from injection-production data in a heterogeneous sandstone reservoir",
+      "Gated recurrent unit GRU neural network compared with LSTM for oil well production rate forecasting",
+      "Comparison and limitations of regression evaluation metrics MAE RMSE MAPE and R squared for model performance assessment",
+      "Data-driven water cut prediction model for waterflood reservoir using ensemble learning and dynamic production indicators",
+      "Predicting water-oil ratio and water breakthrough of horizontal oil wells with machine learning in petroleum reservoirs",
+      "Input feature construction and historical window selection for neural network production forecasting from well history data",
+      "Vankor oilfield heterogeneity water cut waterflood development of a giant field in Eastern Siberia",
+      "Lagged production variables and rolling average predictors for machine learning time series forecasting of oil rate",
+      "Random forest and gradient boosting regression predict water cut of oil production wells from production history features"
+    ],
+    "question": "Act as a petroleum reservoir engineering research assistant. I am writing Chapter 2 of my master's thesis on predicting water cut in the highly heterogeneous Vankor oilfield using Machine Learning (ML). I need to justify my choice of algorithms, features, and validation strategy.\n\nPlease find 8-10 peer-reviewed journal articles or SPE papers covering these topics:\n1. ML for water cut / oil production forecasting: Specifically using Random Forest, XGBoost, LSTM, or GRU on real field data.\n2. Feature selection (feature engineering): Papers that discuss which features (e.g., oil rate, liquid rate, BHP, injection volume, porosity, permeability, distance to injectors) are most predictive for water cut or production forecasting.\n3. Time series data preparation: Papers that explain the correct methodology for time series forecasting in petroleum engineering (e.g., lag features, rolling statistics, walk-forward validation, preventing data leakage, train/test split for time series).\n4. Evaluation metrics: Papers from the oil & gas industry explaining why specific metrics (MAE, RMSE, MAPE, R²) are chosen for production forecasting.\n\nFor each paper, provide:\n1. Full citation and DOI (Do not invent DOIs. If unsure, write \"not confirmed\").\n2. Year and Publisher.\n3. ML Algorithms used.\n4. Input features used and the target variable.\n5. Key quantitative results (metrics) and authors' conclusions.\n6. **Crucial:** A specific statement or justification I can use in my thesis. (e.g., \"Use this to justify using LSTM because it captures temporal dependencies better than standard FNN\", or \"Use this to justify excluding certain features\").\n\nReturn the result as a table. Prioritize papers from 2018-2026. Do not invent references. Limit to 10 most relevant papers.",
+    "topics": [
+      "Earth science",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/act-as-a-petroleum-reservoir-6ab5d496"
+  },
   "/act-as-a-scientific-researcher-ac98eb5f": {
     "answered_at_utc": "2026-12-05T02:15:43.627Z",
     "first_seen_utc": "2026-12-05T03:55:43Z",
@@ -5165,6 +5269,160 @@
       "Psychology"
     ],
     "url": "https://sci-bot.ru/narcissism-in-women-esp-mothers-ef12b4c2"
+  },
+  "/on-which-sourcesobservations-are-the-c8e3cf37": {
+    "answered_at_utc": "2026-12-05T17:49:04.704Z",
+    "first_seen_utc": "2026-12-05T17:53:11Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1002/joc.3370110202",
+        "title": "Class—A Canadian land surface scheme for GCMS. I. Soil model",
+        "year": 1991
+      },
+      {
+        "doi": "10.1002/joc.3370130402",
+        "title": "Class—A Canadian land surface scheme for GCMS, II. Vegetation model and coupled runs",
+        "year": 1993
+      },
+      {
+        "doi": "10.1080/07055900.2000.9649637",
+        "title": "The Canadian land surface scheme (CLASS): Its history and future",
+        "year": 2000
+      },
+      {
+        "doi": "10.1109/igarss.1997.608920",
+        "title": "Incorporating remotely-sensed land surface parameters in a land surface parameterization",
+        "year": null
+      },
+      {
+        "doi": "10.5589/m05-021",
+        "title": "Spatiotemporal variations in land surface albedo across Canada from MODIS observations",
+        "year": 2005
+      },
+      {
+        "doi": "10.1029/2004jd005579",
+        "title": "Development of land surface albedo parameterization based on Moderate Resolution Imaging Spectroradiometer (MODIS) data",
+        "year": 2005
+      },
+      {
+        "doi": "10.3390/rs11192286",
+        "title": "Comparison and Assessment of Regional and Global Land Cover Datasets for Use in CLASS over Canada",
+        "year": 2019
+      },
+      {
+        "doi": "10.1175/jhm-d-16-0153.1",
+        "title": "Evaluation of CLASS Snow Simulation over Eastern Canada",
+        "year": 2017
+      },
+      {
+        "doi": "10.1002/(sici)1097-0088(19990630)19:8<913::aid-joc408>3.0.co;2-z",
+        "title": "Simulation of alpine tundra surface microclimates using the Canadian Land Surface Scheme: I. Albedo and net radiation modelling",
+        "year": 1999
+      },
+      {
+        "doi": "10.1109/igarss.2018.8518046",
+        "title": "Mapping of Plant Functional Type from Satellite-Derived Land Cover Datasets for Climate Models",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.rse.2004.07.005",
+        "title": "The effects of sampling resolution on the surface albedos of dominant land cover types in the North American boreal region",
+        "year": 2004
+      },
+      {
+        "doi": "10.1002/2015jd023824",
+        "title": "Investigating the spread in surface albedo for snow‐covered forests in CMIP5 models",
+        "year": 2016
+      },
+      {
+        "doi": "10.1175/1520-0442(2001)014<1360:aatics>2.0.co;2",
+        "title": "An Algorithm to Infer Continental-Scale Albedo from AVHRR Data, Land Cover Class, and Field Observations of Typical BRDFs",
+        "year": 2001
+      },
+      {
+        "doi": "10.1029/2000gl011580",
+        "title": "A global albedo data set derived from AVHRR data for use in climate simulations",
+        "year": 2001
+      },
+      {
+        "doi": "10.1029/2003gl019104",
+        "title": "Land boundary conditions from MODIS data and consequences for the albedo of a climate model",
+        "year": 2004
+      },
+      {
+        "doi": "10.1080/07055900.1999.9649624",
+        "title": "Aggregation of parameters for the land surface model CLASS",
+        "year": 1999
+      },
+      {
+        "doi": "10.1080/07055900.2000.9649646",
+        "title": "Validation of the Canadian land surface scheme (class) for a subarctic open woodland",
+        "year": 2000
+      },
+      {
+        "doi": "10.1080/07055900.2000.9649640",
+        "title": "Application of the Canadian land surface scheme to a full canopy crop during a drying cycle",
+        "year": 2000
+      },
+      {
+        "doi": "10.1080/07055900.2000.9649645",
+        "title": "Comparing the performance of the Canadian land surface scheme @class) for two subarctic terrain types",
+        "year": 2000
+      },
+      {
+        "doi": "10.5194/gmd-9-323-2016",
+        "title": "Competition between plant functional types in the Canadian Terrestrial Ecosystem Model (CTEM) v. 2.0",
+        "year": 2016
+      },
+      {
+        "doi": "10.5194/bg-14-4733-2017",
+        "title": "An assessment of geographical distribution of different plant functional types over North America simulated using the CLASS–CTEM modelling framework",
+        "year": 2017
+      },
+      {
+        "doi": "10.3137/ao.440301",
+        "title": "Modified snow algorithms in the Canadian land surface scheme: Model runs and sensitivity analysis at three boreal forest stands",
+        "year": 2006
+      },
+      {
+        "doi": "10.1175/jhm-d-13-055.1",
+        "title": "Evaluation of CLASS 2.7 and 3.5 Simulations of Snow Properties from the Canadian Regional Climate Model (CRCM4) over Québec, Canada*",
+        "year": 2014
+      },
+      {
+        "doi": "10.1002/joc.3370130502",
+        "title": "Global land‐surface albedo modelling",
+        "year": 1993
+      },
+      {
+        "doi": "10.1002/hyp.10431",
+        "title": "Modified treatment of intercepted snow improves the simulated forest albedo in the Canadian Land Surface Scheme",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "What observational sources are used to prescribe background surface albedo values in the Canadian Land Surface Scheme CLASS?",
+      "\"background albedo\" Canadian Land Surface Scheme prescribed land surface parameters",
+      "CLASS Canadian Land Surface Scheme background albedo land cover table values observation",
+      "How is the background surface albedo prescribed in the Canadian Land Surface Scheme and what observations underpin its land cover values?",
+      "What is referred to as background albedo in the Canadian Land Surface Scheme and which land cover albedo dataset was used?",
+      "Canadian Land Surface Scheme CLASS technical documentation version 3.6 surface albedo parameterization land cover classes",
+      "Prescribed snow-free background albedo values for needleleaf trees broadleaf trees crops and grass in CLASS",
+      "CLASS background visible and near-infrared vegetation canopy albedo values reference table shrubs",
+      "Canadian Terrestrial Ecosystem Model CTEM background albedo plant functional type values sources",
+      "Arora 2003 Canadian Terrestrial Ecosystem Model parameterization background albedo PFT",
+      "How do prescribed background albedo values in CLASS compare with MODIS observations over Canada?",
+      "CLASS prescribed base albedo values canopy and bare soil modulated snow leaf area index",
+      "\"background albedo\" land surface model prescribed values Canadian Earth System Model land use change",
+      "In CLASS total albedo is a function of the vegetation canopy albedo controlled by background visible and near-infrared values",
+      "Canadian Land Surface Scheme vegetation albedo values taken from Wilson and Henderson-Sellers 1985"
+    ],
+    "question": "On which sources/observations are the prescribed/'background' albedo values that are used in the canadian land surface model based?",
+    "topics": [
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/on-which-sourcesobservations-are-the-c8e3cf37"
   },
   "/please-find-a-scientific-source-95ae7c65": {
     "answered_at_utc": "2026-12-05T14:33:02.338Z",
