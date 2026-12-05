@@ -475,6 +475,89 @@
     ],
     "url": "https://sci-bot.ru/all-predators-of-cronius-ruber-ba07e245"
   },
+  "/comparison-of-spatial-encodings-for-03ac6ac3": {
+    "answered_at_utc": "2026-12-05T09:59:19.580Z",
+    "first_seen_utc": "2026-12-05T10:08:50Z",
+    "lang": "zh",
+    "papers": [
+      {
+        "doi": "10.1109/tuffc.2008.613",
+        "title": "Spatial encoding using a code division technique for fast ultrasound imaging",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/s0041-624x(02)00179-8",
+        "title": "Space–time encoding for high frame rate ultrasound imaging",
+        "year": 2002
+      },
+      {
+        "doi": "10.1109/icassp.2017.7953359",
+        "title": "Simultaneous coded plane wave imaging in ultrasound: Problem formulation and constraints",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/ius62464.2025.11201601",
+        "title": "Nonlinear Ultrasound Imaging with Multiplane Wave Transmission: Comparison of Coding Matrix and Image Quality",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41598-018-27490-2",
+        "title": "Experimental 3-D Ultrasound Imaging with 2-D Sparse Arrays using Focused and Diverging Waves",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/tuffc.2005.1406543",
+        "title": "Coded excitation for diagnostic ultrasound: a system developer's perspective",
+        "year": 2005
+      },
+      {
+        "doi": "10.1088/1361-6560/aa58d7",
+        "title": "Coded excitation for diverging wave cardiac imaging: a feasibility study",
+        "year": 2017
+      },
+      {
+        "doi": "10.1088/0031-9155/60/21/8549",
+        "title": "Multiplane wave imaging increases signal-to-noise ratio in ultrafast ultrasound imaging",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/tmi.2017.2781261",
+        "title": "Ultrafast Ultrasound Imaging With Cascaded Dual-Polarity Waves",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/ultsym.2018.8579979",
+        "title": "S-Sequence Encoded Multiplane Wave Imaging: Phantom and In-Vivo Validation",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/tuffc.2018.2855042",
+        "title": "On Combination of Hadamard-Encoded Multipulses and Multiplane Wave Transmission in Contrast-Enhanced Ultrasound Imaging",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/ultsym.2017.8092620",
+        "title": "Delay-encoded harmonic imaging (DE-HI) in multiplane-wave compounding",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "Comparison of spatial encodings for ultrasound imaging",
+      "comparison of transmit spatial encoding schemes such as plane wave, diverging wave, Hadamard and sparse arrays for ultrafast ultrasound imaging",
+      "random apodization and sparse array transmit encoding for 3D ultrasound imaging with matrix arrays",
+      "implicit neural representation with positional encoding for ultrasound image reconstruction",
+      "comparison of coded excitation waveforms such as chirp, Barker and Golay codes for penetration depth and axial resolution in medical ultrasound",
+      "multiplane wave imaging increases signal-to-noise ratio in ultrafast ultrasound imaging using Hadamard encoded simultaneous plane waves",
+      "compressed sensing framework for ultrasound imaging using random encoding of transmissions and sparse recovery of channel data",
+      "learned optimization of transmit encoding sequences for ultrasound imaging using deep neural networks"
+    ],
+    "question": "Comparison of Spatial Encodings for Ultrasound Imaging",
+    "topics": [
+      "Physics",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/comparison-of-spatial-encodings-for-03ac6ac3"
+  },
   "/conduct-an-interdisciplinary-literature-review-f21657e6": {
     "answered_at_utc": "2026-12-05T09:26:05.136Z",
     "first_seen_utc": "2026-12-05T09:28:32Z",
@@ -2029,6 +2112,97 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/how-could-i-make-slow-ff8f7a2e"
+  },
+  "/information-security-implementation-on-startups-a05d2546": {
+    "answered_at_utc": "2026-12-05T10:03:52.407Z",
+    "first_seen_utc": "2026-12-05T10:08:50Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/cybersecpods.2018.8560666",
+        "title": "OWASP Top 10 - Do Startups Care?",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s11187-023-00803-0",
+        "title": "Should firms invest more in cybersecurity?",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.infsof.2020.106488",
+        "title": "Security in agile software development: A practitioner survey",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/access.2024.3372385",
+        "title": "Analysis of Strategies for the Integration of Security Practices in Agile Software Development: A Sustainable SME Approach",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/icccnt56998.2023.10307363",
+        "title": "Cyber Security Implementation Issues in Small to Medium-sized Enterprises (SMEs) and their Potential Solutions: A Comprehensive Analysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/10919392.2018.1484598",
+        "title": "Exploring SME cybersecurity practices in developing countries",
+        "year": 2018
+      },
+      {
+        "doi": "10.1145/3183519.3183539",
+        "title": "Exploration of technical debt in start-ups",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/icsme.2018.00051",
+        "title": "Embracing Technical Debt, from a Startup Company Perspective",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.infsof.2021.106700",
+        "title": "Challenges and solutions when adopting DevSecOps: A systematic review",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s10207-024-00914-z",
+        "title": "DevSecOps practices and tools",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s41125-019-00042-z",
+        "title": "A Framework for GDPR Compliance for Small- and Medium-Sized Enterprises",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s10796-019-09974-2",
+        "title": "How Data Protection Regulation Affects Startup Innovation",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.irfa.2023.103028",
+        "title": "Does cybersecurity risk stifle corporate innovation activities?",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/19393555.2024.2357310",
+        "title": "One size does not fit all: exploring the cybersecurity perspectives and engagement preferences of UK-Based small businesses",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "How do startups implement information security practices and what challenges do they face?",
+      "Which security practices do software startups adopt during agile software development?",
+      "What are the barriers and drivers for small and medium enterprises in adopting cybersecurity measures?",
+      "How do software startups manage security-related technical debt while growing rapidly?",
+      "What are the challenges and success factors when organizations adopt DevSecOps practices?",
+      "How do small companies and startups achieve privacy by design and data protection compliance such as GDPR?"
+    ],
+    "question": "information security implementation on startups",
+    "topics": [
+      "Computer science",
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/information-security-implementation-on-startups-a05d2546"
   },
   "/ive-been-interested-in-muscular-56e5659f": {
     "answered_at_utc": "2026-12-05T03:13:00.431Z",
