@@ -8302,6 +8302,79 @@
     ],
     "url": "https://sci-bot.ru/search-for-scientific-articles-providing-e191c861"
   },
+  "/sph-dynamic-refinement-de2b836c": {
+    "answered_at_utc": "2026-12-05T21:10:32.880Z",
+    "first_seen_utc": "2026-12-05T21:14:17Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.enganabound.2023.10.020",
+        "title": "A particle refinement technique with dynamic splitting and coalescing pattern for fluid-structure interaction problem",
+        "year": 2024
+      },
+      {
+        "doi": "10.1002/nme.2010",
+        "title": "Dynamic refinement and boundary contact forces in SPH with applications in fluid flow problems",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.jcp.2014.05.040",
+        "title": "Adaptive particle refinement and derefinement applied to the smoothed particle hydrodynamics method",
+        "year": 2014
+      },
+      {
+        "doi": "10.1002/nme.5128",
+        "title": "Dynamic flow‐based particle splitting in smoothed particle hydrodynamics",
+        "year": 2015
+      },
+      {
+        "doi": "10.1088/1749-4699/6/1/015009",
+        "title": "Particle refining and coarsening method for smoothed particle hydrodynamics simulations",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.enganabound.2020.06.001",
+        "title": "A particle refinement scheme with hybrid particle interacting technique for multi-resolution SPH",
+        "year": 2020
+      },
+      {
+        "doi": "10.1142/s0219876218500524",
+        "title": "Asymmetric Adaptive Particle Refinement in SPH and Its Application in Soil Cutting Problems",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s10409-023-22904-x",
+        "title": "Some topics on the smooth particle hydrodynamics method",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11433-023-2168-0",
+        "title": "An efficient multi-resolution SPH framework for multi-phase fluid-structure interactions",
+        "year": 2023
+      },
+      {
+        "doi": "10.1145/3363555",
+        "title": "Optimized Refinement for Spatially Adaptive SPH",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jcp.2017.10.041",
+        "title": "Analysis and improvements of Adaptive Particle Refinement (APR) through CPU time, accuracy and robustness considerations",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "dynamic particle refinement and splitting in smoothed particle hydrodynamics",
+      "adaptive particle refinement SPH scheme for large deformation impact problems",
+      "recent advances in adaptive particle refinement for three-dimensional SPH with variable resolution interfaces"
+    ],
+    "question": "SPH dynamic refinement",
+    "topics": [
+      "Physics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/sph-dynamic-refinement-de2b836c"
+  },
   "/summarize-the-current-available-research-2e38d63d": {
     "answered_at_utc": "2026-12-05T03:01:51.930Z",
     "first_seen_utc": "2026-12-05T03:55:43Z",
