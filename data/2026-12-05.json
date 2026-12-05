@@ -5283,6 +5283,89 @@
     ],
     "url": "https://sci-bot.ru/search-for-recent-peer-reviewed-38061403"
   },
+  "/search-for-recent-review-papers-6d21d830": {
+    "answered_at_utc": "2026-12-05T14:04:06.339Z",
+    "first_seen_utc": "2026-12-05T14:12:02Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/j.jclepro.2023.136053",
+        "title": "Application of geopolymers for treatment of industrial solid waste containing heavy metals: State-of-the-art review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1063/5.0015752",
+        "title": "Potential recycling of metallurgical slag waste into geopolymer products: A brief review",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.cscm.2022.e00933",
+        "title": "Recycling of mine tailings for the geopolymers production: A systematic review",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.jobe.2020.101734",
+        "title": "A review on geopolymer in potential coating application: Materials, preparation and basic properties",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s40831-023-00683-4",
+        "title": "Sustainable and Comprehensive Utilization of Copper Slag: A Review and Critical Analysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/21650373.2024.2434721",
+        "title": "CO\n            2\n            sequestration through alkali-activated steel slag: a review",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.susmat.2024.e00882",
+        "title": "Durability of low-carbon geopolymer concrete: A critical review",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.scitotenv.2024.170667",
+        "title": "A review of solid wastes-based stabilizers for remediating heavy metals co-contaminated soil: Applications and challenges",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.mtsust.2025.101095",
+        "title": "Machine learning and sustainable geopolymer materials: A systematic review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.conbuildmat.2023.130389",
+        "title": "A state-of-the-art review on the setting behaviours of ground granulated blast furnace slag- and metakaolin-based alkali-activated materials",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s42243-023-01108-y",
+        "title": "A review of use of metallurgical slag for its carbonation products: processes, crystallization behavior, and application status",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s42461-023-00886-z",
+        "title": "A Review on Environmental Concerns and Technological Innovations for the Valorization of Steel Industry Slag",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Metallurgical slag-based geopolymers review: recent advances, unresolved problems and research gaps",
+      "Geopolymer stabilization of mine tailings for environmental remediation and critical review of challenges",
+      "Geopolymer and alkali-activated coatings for corrosion protection and fire-resistant surface applications: review",
+      "Steel slag valorization by carbonation and alkali activation: critical review of mechanisms and research needs",
+      "Long-term durability and leaching stability of geopolymer solidified heavy metal contaminated soil: critical review of knowledge gaps",
+      "Machine learning and data-driven design of alkali-activated materials and geopolymers: review of methods and limitations",
+      "Barriers to industrial scale-up and standardization of alkali-activated slag cements: review of upscaling challenges",
+      "Recent advances in alkali-activated materials made from non-ferrous metallurgical slags such as ferronickel and copper slag for sustainable construction"
+    ],
+    "question": "Search for recent review papers and critical reviews published between 2020 and 2026 on metallurgical slag-based geopolymers, mine tailings remediation, environmental stabilization, surface coatings, and industrial waste valorization. Identify the most recent advances, unresolved problems, methodological limitations, and research gaps.",
+    "topics": [
+      "Chemistry",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/search-for-recent-review-papers-6d21d830"
+  },
   "/search-for-recent-scientific-research-897fbef2": {
     "answered_at_utc": "2026-12-05T09:53:09.696Z",
     "first_seen_utc": "2026-12-05T09:58:38Z",
