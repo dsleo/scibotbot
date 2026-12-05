@@ -3631,6 +3631,110 @@
     ],
     "url": "https://sci-bot.ru/narcissism-in-women-esp-mothers-ef12b4c2"
   },
+  "/proofs-up-to-reordering-of-9ef4169b": {
+    "answered_at_utc": "2026-12-05T13:04:05.768Z",
+    "first_seen_utc": "2026-12-05T13:11:49Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1145/174652.174655",
+        "title": "Equational inference, canonical proofs, and proof orderings",
+        "year": 1994
+      },
+      {
+        "doi": "10.1016/0304-3975(87)90065-x",
+        "title": "Observation equivalence as a testing equivalence",
+        "year": 1987
+      },
+      {
+        "doi": "10.1093/philmat/nkv014",
+        "title": "Identity in Homotopy Type Theory, Part I: The Justification of Path Induction",
+        "year": 2015
+      },
+      {
+        "doi": "10.1006/inco.2002.3147",
+        "title": "On the Strong Normalisation of Intuitionistic Natural Deduction with Permutation-Conversions",
+        "year": 2002
+      },
+      {
+        "doi": "10.1017/s0960129506005652",
+        "title": "Proofs, denotational semantics and observational equivalences in Multiplicative Linear Logic",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.apal.2008.04.002",
+        "title": "Proof nets sequentialisation in multiplicative linear logic",
+        "year": 2008
+      },
+      {
+        "doi": "10.1561/2200000004",
+        "title": "Property Testing: A Learning Theory Perspective",
+        "year": 2007
+      },
+      {
+        "doi": "10.1017/s0960129500003285",
+        "title": "Implicit exchange in multiplicative proofnets",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/j.aim.2008.07.008",
+        "title": "Convergent sequences of dense graphs I: Subgraph frequencies, metric properties and testing",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.spl.2017.01.004",
+        "title": "Testing equivalence of multinomial distributions",
+        "year": 2017
+      },
+      {
+        "doi": "10.1137/100789646",
+        "title": "On Proximity-Oblivious Testing",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/s0304-3975(02)00694-1",
+        "title": "The topology of Mazurkiewicz traces",
+        "year": 2003
+      },
+      {
+        "doi": "10.1093/philmat/nkw023",
+        "title": "Identity in Homotopy Type Theory: Part II, The Conceptual and Philosophical Status of Identity in HoTT",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s10711-012-9753-x",
+        "title": "The Sunada construction and the simple length spectrum",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.jpaa.2016.10.009",
+        "title": "String diagrams for traced and compact categories are oriented 1-cobordisms",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "proofs identified up to permutation of independent inference steps, partial commutation, trace theory of proofs",
+      "two systems satisfy the same formulas iff no test separates them expressive power testing equivalence",
+      "identity of proofs in homotopy type theory and higher-dimensional categories: when are two proofs the same",
+      "proof nets as partial orders of inferences: commuting conversions, sequentialization, when do two derivations denote the same proof net",
+      "which properties are testable with a constant number of local queries: characterization theorems and survey of property testing",
+      "isospectral manifolds: can one hear the shape of a drum, spectral invariants and Sunada construction survey",
+      "graphons and convergent sequences of dense graphs: two graphs are indistinguishable iff they have the same homomorphism densities, characterization of testable graph properties",
+      "survey of distribution testing: identity testing, closeness, sample complexity and total variation distance as supremum over events",
+      "integral probability metrics and maximum mean discrepancy: two distributions are equal if and only if no bounded continuous test function separates them",
+      "Mazurkiewicz traces and trace monoids: equivalence of interleavings of independent actions, dependence graphs, and survey of trace theory",
+      "string diagrams for braided monoidal categories as a graphical calculus for proofs modulo exchange and braiding: survey",
+      "inverse spectral problem: which geometric information does the Laplace spectrum determine, isospectral non-isometric manifolds and graphs",
+      "isospectrality and the Sunada construction: which spectral invariants distinguish manifolds, hearing the shape of a drum",
+      "homotopy type of the space of proofs of a theorem: nontrivial fundamental group or homology of proof complexes"
+    ],
+    "question": "Proofs up to reordering of independent steps, and \"same formulas iff no test separates them\" outside process theory\nAlready have: Straßburger 2019, the problem of proof identity; Dawson 2006, Why do mathematicians re-prove theorems?; Desharnais et al. 2002, bisimulation for labelled Markov processes.\n(1) Are proofs up to permutation of independent inference steps studied as traces (partially commutative words) or as braids or string diagrams, with computed invariants that separate two proofs of one theorem?\n(2) Theorems of the form \"two systems satisfy the same formulas of logic L iff no test of kind K separates them\" outside process theory: for spectra (\"hearing the shape\"), for local queries (property testing), for samples (distribution testing). Surveys, and any unified statement?\nCounts as an answer: the theorem or section with a short quote, per sub-question, or NOT FOUND.\nOutput rules: (A) answer each sub-question FOUND (citation + theorem / section number + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 30 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English.",
+    "topics": [
+      "Mathematics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/proofs-up-to-reordering-of-9ef4169b"
+  },
   "/prvalence-et-facteurs-favorisants-lhypocalcemie-015974a4": {
     "answered_at_utc": "2026-12-04T22:51:12.610Z",
     "first_seen_utc": "2026-12-05T03:55:43Z",
