@@ -5121,6 +5121,70 @@
     ],
     "url": "https://sci-bot.ru/jaimerais-obtenir-des-informations-sur-3793e6d8"
   },
+  "/je-veux-crer-une-base-821f25ad": {
+    "answered_at_utc": "2026-12-06T16:20:00.216Z",
+    "first_seen_utc": "2026-12-06T16:29:43Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1097/qmh.0000000000000220",
+        "title": "Combination of National Quality Assurance Data Collection With a Standard Operating Procedure in Community-Acquired Pneumonia: A Win-Win Strategy?",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.cmi.2022.11.023",
+        "title": "Strengths and limitations of patient registries in infective endocarditis",
+        "year": 2023
+      },
+      {
+        "doi": "10.2310/jim.0b013e3181c9f668",
+        "title": "Creation and Use of a Database in Clinical and Translational Research",
+        "year": 2010
+      },
+      {
+        "doi": "10.1097/ccm.0b013e318260c6d9",
+        "title": "Objective surveillance definitions for ventilator-associated pneumonia*",
+        "year": 2012
+      },
+      {
+        "doi": "10.1038/s44259-025-00105-3",
+        "title": "Tools and challenges in the use of routine clinical data for antimicrobial resistance surveillance",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/17476348.2024.2375426",
+        "title": "Factors associated with risk of death in hospitalized patients for exacerbation of chronic obstructive pulmonary disease: an updated scoping review",
+        "year": 2024
+      },
+      {
+        "doi": "10.1186/s12874-017-0429-y",
+        "title": "Mobile electronic versus paper case report forms in clinical trials: a randomized controlled trial",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.respe.2014.06.215",
+        "title": "Interface graphique validant la qualité des données cliniques saisies dans Excel",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "Comment concevoir un registre clinique et un formulaire standardisé de recueil de données pour les patients hospitalisés avec une pneumonie ?",
+      "Quels sont les éléments de données communs à recueillir pour un registre de maladies infectieuses et de sepsis chez les patients hospitalisés ?",
+      "Quels problèmes de qualité et d'erreurs de saisie posent les tableurs Excel utilisés comme base de données en recherche clinique ?",
+      "Quels critères définissent la pneumonie associée à la ventilation et quelles données cliniques et microbiologiques faut-il recueillir pour la surveillance ?",
+      "Comment surveiller la consommation d'antibiotiques et les résistances bactériennes à l'hôpital à partir de données standardisées ?",
+      "Quel ensemble minimal de variables et de critères de jugement faut-il définir pour une étude observationnelle sur les exacerbations de BPCO hospitalisées ?",
+      "La saisie électronique des données réduit-elle les erreurs et le temps de travail par rapport au formulaire papier dans les études cliniques ?",
+      "Quelle est la fréquence des erreurs dans les tableurs utilisés dans le secteur de la santé et comment les prévenir ?",
+      "Interface graphique validant la qualité des données cliniques saisies dans Excel avec contrôles de cohérence et de doublons"
+    ],
+    "question": "je veux créer une base de données pour un service couplant la pneumologie et les maladies infectieuses sur excel ou on pourra enregistrer les patients directement dans cette base de données numérique pour des études figures pouvez vous m'en fournir un exemplaire directement applicable dans excel fais de facon pratique avec une liste de touche et ce que je dois écrire en même temps dans excel sur une fiche que je vais tirer et je dois juste appuyer les touches pour faire en même temps",
+    "topics": [
+      "Computer science",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/je-veux-crer-une-base-821f25ad"
+  },
   "/je-veux-crer-une-base-b323581a": {
     "answered_at_utc": "2026-12-06T13:22:37.525Z",
     "first_seen_utc": "2026-12-06T13:28:54Z",
