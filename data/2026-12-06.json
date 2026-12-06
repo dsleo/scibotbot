@@ -197,6 +197,145 @@
     ],
     "url": "https://sci-bot.ru/conduct-a-critical-scientific-review-f8a5d26b"
   },
+  "/find-20-english-language-research-e72177d1": {
+    "answered_at_utc": "2026-12-06T03:52:57.079Z",
+    "first_seen_utc": "2026-12-06T03:56:24Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1109/oajpe.2021.3072369",
+        "title": "Improving Numerical Accuracy in Time-Domain Simulation for Power Electronics Circuits",
+        "year": 2021
+      },
+      {
+        "doi": "10.3390/s20216034",
+        "title": "Influence of Data Sampling Frequency on Household Consumption Load Profile Features: A Case Study in Spain",
+        "year": 2020
+      },
+      {
+        "doi": "10.1145/3408308.3427974",
+        "title": "On the Impact of Temporal Data Resolution on the Accuracy of Non-Intrusive Load Monitoring",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/sest48500.2020.9203295",
+        "title": "Impact of the Time Resolution for Data Gathering on Loss Calculation and Demand Side Flexibility",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/i2mtc60896.2024.10560907",
+        "title": "Measurement and Information Uncertainty for Highly Variable Power Profiles",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/icpics62053.2024.10796623",
+        "title": "Design of High-precision Electric Energy Metering Algorithm Based on Dual AD Pseudo Synchronous Sampling Technology",
+        "year": 2024
+      },
+      {
+        "doi": "10.3390/en13020354",
+        "title": "Influence and Impact of Data Averaging and Temporal Resolution on the Assessment of Energetic, Economic and Technical Issues of Hybrid Photovoltaic-Battery Systems",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.renene.2020.09.096",
+        "title": "Effects of smart meter time resolution when analyzing photovoltaic self-consumption system on a daily and annual basis",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s10543-023-00965-z",
+        "title": "On the stability of unevenly spaced samples for interpolation and quadrature",
+        "year": 2023
+      },
+      {
+        "doi": "10.3390/en14144074",
+        "title": "A Critical Look at Coulomb Counting Approach for State of Charge Estimation in Batteries",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jup.2020.101039",
+        "title": "Temporal aggregation: Time use methodologies applied to residential electricity demand",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/isgteurope62998.2024.10863310",
+        "title": "The resolution drives the conclusion: insights from low-energy co-housing measurements",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.dibe.2021.100046",
+        "title": "On the model granularity and temporal resolution of residential PV-battery system simulation",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.egyr.2020.03.020",
+        "title": "Effects of time resolution on finances and self-consumption when modeling domestic PV-battery systems",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s00202-024-02392-x",
+        "title": "Examining the influence of sampling frequency on state-of-charge estimation accuracy using long short-term memory models",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.energy.2020.119024",
+        "title": "Variable time-step: A method for improving computational tractability for energy system models with long-term storage",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.segan.2022.100763",
+        "title": "Uncertainty quantification in low voltage distribution grids: Comparing Monte Carlo and general polynomial chaos approaches",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.rser.2025.116130",
+        "title": "A systematic review of literature utilizing residential smart meter data",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.esr.2025.101769",
+        "title": "High-resolution energy consumption forecasting of a university campus power plant based on advanced machine learning techniques",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.epsr.2024.111092",
+        "title": "Low frequency residential load monitoring via feature fusion and deep learning",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Composite trapezoidal rule numerical integration accuracy for estimating electrical energy consumption from power measurements",
+      "Effect of temporal sampling resolution of smart meter data on residential electricity consumption estimation accuracy",
+      "Accuracy of electrical energy measurement by digital integration of instantaneous power samples in smart meters",
+      "Numerical error analysis of composite trapezoidal quadrature for discretely sampled time series with finite sampling interval",
+      "Impact of measurement interval length on computed energy use from power data loggers in buildings",
+      "Bias in estimated household energy consumption caused by averaging power over coarse reporting intervals for duty-cycled appliances",
+      "Impact of temporal data resolution on non-intrusive load monitoring accuracy",
+      "Comparison of numerical integration methods for computing energy from power measurements in photovoltaic and battery systems",
+      "How the time resolution of electricity consumption data affects annual energy totals and peak demand estimates in households",
+      "Sources of measurement error in digital energy meters due to sampling rate quantization and synchronization",
+      "Impact of smart meter data granularity on baseline estimation for residential demand response and energy savings",
+      "Numerical integration of measured load curves for calculating daily electricity consumption in distribution networks",
+      "Accuracy evaluation of low-cost smart plugs and energy monitoring devices for residential load measurement",
+      "Uncertainty quantification and error propagation in measured electricity consumption data",
+      "Calculation of delivered energy from sampled charging power profiles using interpolation and integration and resulting errors",
+      "Reconstruction of high-resolution residential load profiles from low-resolution smart meter measurements",
+      "Sampling period selection for accurate electrical energy measurement in embedded IoT energy monitors",
+      "Event-driven energy metering for accurate reconstruction of load profiles compared with interval metering",
+      "Challenges of smart meter data quality missing data and sampling interval in residential electricity analytics",
+      "Impact of time step size on the accuracy of energy system model results using representative time slices",
+      "Numerical integration algorithms for electric energy measurement of distorted and dynamic signals",
+      "Effect of temporal resolution of measured power data on photovoltaic self-consumption and battery scheduling indicators",
+      "Coulomb counting integration error and sampling interval effect on battery state of charge estimation",
+      "Energy consumption modeling by integrating measured power signals in manufacturing systems and the effect of sampling interval",
+      "How the sampling interval of smart meter data influences the accuracy of short-term residential load forecasting"
+    ],
+    "question": "Find 20 English-language research articles (2020–2026) on composite trapezoidal integration for residential electricity consumption estimation, numerical integration of power measurements, temporal sampling resolution, and numerical error analysis. Prioritize open-access, Scopus-indexed journals, real datasets, practical applications, and experimental validation. Provide titles, authors, verified DOIs, results, limitations, and research gaps.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/find-20-english-language-research-e72177d1"
+  },
   "/find-articles-describing-medical-cyclotrons-9c72d41b": {
     "answered_at_utc": "2026-12-06T01:46:12.065Z",
     "first_seen_utc": "2026-12-06T01:55:37Z",
