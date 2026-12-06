@@ -4829,6 +4829,127 @@
     ],
     "url": "https://sci-bot.ru/find-research-1-conceptualizing-love-87fb0d8d"
   },
+  "/find-scientific-articles-on-the-e3927d8a": {
+    "answered_at_utc": "2026-12-06T22:11:23.108Z",
+    "first_seen_utc": "2026-12-06T22:12:15Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.3390/ijgi9020098",
+        "title": "Towards Detecting Building Facades with Graffiti Artwork Based on Street View Images",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s10109-023-00420-1",
+        "title": "Beyond visual inspection: capturing neighborhood dynamics with historical Google Street View and deep learning-based semantic segmentation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/10350330.2025.2499729",
+        "title": "Space-time (Dis)continuities in the linguistic landscape: studies in the symbolic (Re)appropriation of public space",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s44284-023-00026-0",
+        "title": "How to love graffiti — learning from Bogotá",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/access.2024.3395374",
+        "title": "SignboardText: Text Detection and Recognition in In-the-Wild Signboard Images",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11524-019-00408-7",
+        "title": "Assessing Google Street View Image Availability in Latin American Cities",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/02665433.2024.2444657",
+        "title": "Urban surfaces, graffiti, and the right to the city",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/24694452.2025.2467330",
+        "title": "Measuring Temporal Evolution of Nationwide Urban Physical Disorder: An Approach Combining Time-Series Street View Imagery with Deep Learning",
+        "year": 2025
+      },
+      {
+        "doi": "10.3390/ijgi9060341",
+        "title": "Crowdsourcing Street View Imagery: A Comparison of Mapillary and OpenStreetCam",
+        "year": 2020
+      },
+      {
+        "doi": "10.1177/1466138118795975",
+        "title": "Red zone blues: Violence and nostalgia in Guatemala City",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/13658816.2019.1643024",
+        "title": "A human-machine adversarial scoring framework for urban perception assessment using street-view images",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/21502552.2014.878486",
+        "title": "The Murals of El Salvador: Reconstruction, Historical Memory and Whitewashing",
+        "year": 2014
+      },
+      {
+        "doi": "10.1080/23748834.2023.2207931",
+        "title": "Measuring changes in neighborhood disorder using Google Street View longitudinal imagery: a feasibility study",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/iwssip66997.2025.11151881",
+        "title": "Graffiti and Covered Material Detections in Urban Images using Deep Learning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/00330124.2024.2434453",
+        "title": "Spatial Modeling of Graffiti as a Function of Street Network Centrality: A Case Study in San Francisco",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/01436597.2020.1810009",
+        "title": "Reading socio-political and spatial dynamics through graffiti in conflict-affected societies",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.apgeog.2012.10.002",
+        "title": "Spatio-temporal analysis of graffiti occurrence in an inner-city urban environment",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/s00146-022-01592-y",
+        "title": "Characterizing the perception of urban spaces from visual analytics of street-level imagery",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "automated analysis of graffiti and street art using Google Street View imagery and computer vision",
+      "linguistic landscape analysis of public signs and semiotic landscape in Latin American cities",
+      "graffiti street art and urban space in Guatemala City",
+      "automated text detection and optical character recognition of storefront signs in street view images for linguistic landscape research",
+      "coverage and availability of open street-level imagery Mapillary for cities in the Global South and Latin America",
+      "large-scale automated mapping of murals and political graffiti with deep learning image classification datasets",
+      "measuring neighborhood physical disorder such as graffiti and litter with Google Street View imagery and machine learning",
+      "murals and collective memory of political violence and dictatorship in Guatemala and Central America",
+      "computational study extracting and mapping sign text from street view imagery to analyse urban commercial landscapes at scale",
+      "machine learning prediction of human perception of urban streetscapes using street view images and crowdsourced ratings",
+      "street art murals and urban imaginaries of memory and resistance in Central American and Andean cities",
+      "Google Street View Time Machine availability of historical imagery for longitudinal urban change studies",
+      "detecting graffiti instances on urban walls with YOLO object detection and street-level photographs",
+      "spatial distribution of graffiti and street art in relation to neighbourhood socio-economic characteristics and land use",
+      "quantifying multilingual shop signage in cities using street view imagery and optical character recognition at scale",
+      "artificial intelligence and computer vision methods applied to linguistic landscape research and semiotic analysis of urban signage"
+    ],
+    "question": "Find scientific articles on the automated spatiotemporal analysis of urban graffiti, murals, public inscriptions, and visual symbols using historical street-level imagery from Google Street View, Mapillary, or similar platforms, with a particular focus on Guatemala City.\n\nExplore computational linguistic and semiotic landscapes, street-level remote sensing, computer vision, text recognition, semantic segmentation, and temporal change detection.\n\nInclude studies examining the spatial distribution, frequency, diversity, persistence, and disappearance of words, images, and symbols, and their relationship with collective memory, urban perception, and imagination.\n\nPrioritize existing georeferenced imagery, historical image availability, open datasets, and automated methodologies that do not require physical fieldwork. Include research from Guatemala, Central America, and Latin America, as well as international methodologies transferable to Guatemala City.",
+    "topics": [
+      "Computer science",
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/find-scientific-articles-on-the-e3927d8a"
+  },
   "/from-oikonomia-to-political-economy-9cf7eb42": {
     "answered_at_utc": "2026-12-06T00:59:29.471Z",
     "first_seen_utc": "2026-12-06T01:05:20Z",
