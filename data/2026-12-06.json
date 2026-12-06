@@ -5403,6 +5403,106 @@
     ],
     "url": "https://sci-bot.ru/how-the-manosphere-uses-collective-f98b8c9a"
   },
+  "/i-am-conducting-a-scientific-f126dfff": {
+    "answered_at_utc": "2026-12-06T20:38:47.898Z",
+    "first_seen_utc": "2026-12-06T20:41:49Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1007/s10346-025-02550-7",
+        "title": "How will the projected climate change influence rainfall-induced landslides in Europe? A review of modelling approaches",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10346-025-02594-9",
+        "title": "Impact of global changes on landslide hazard and risk",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11356-024-34775-9",
+        "title": "The stability of natural and man-made unsaturated slopes influenced by different rainfall patterns",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/13416979.2025.2482218",
+        "title": "Understanding the role of vegetation root systems in the initiation of rainfall-induced shallow landslides: scaling perspectives",
+        "year": 2025
+      },
+      {
+        "doi": "10.1002/esp.2223",
+        "title": "Is climate change responsible for changing landslide activity in high mountains?",
+        "year": 2011
+      },
+      {
+        "doi": "10.1007/s40098-025-01158-x",
+        "title": "Water Balance and Slope Stability in a Changing Climate: Combinatorial Influences of Rainfall and Snowmelt-Induced Himalayan Geohazards",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10706-023-02438-0",
+        "title": "Influence of Slope Geometry on Stability of Clayey Soil Slopes",
+        "year": 2023
+      },
+      {
+        "doi": "10.2136/vzj2009.0154",
+        "title": "Effects of Saturation on Slope Stability: Laboratory Experiments Utilizing External Load",
+        "year": 2011
+      },
+      {
+        "doi": "10.1007/s10064-025-04359-z",
+        "title": "The impact of groundwater level rise on toppling failure in anti-dip slopes: A physical model study",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10064-023-03504-w",
+        "title": "Assessing the mechanical effects of vegetation on the stability of slopes with different geometries and soil types",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10064-023-03427-6",
+        "title": "Freeze-thaw cycle effects on granite and the formation mechanism of long-runout landslides: insights from the Luanshibao case study in the Tibetan Plateau, China",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41598-024-80428-9",
+        "title": "The response characteristics and stability evaluation of vegetated slope under strong wind",
+        "year": 2024
+      },
+      {
+        "doi": "10.1002/esp.3294",
+        "title": "Linking weathering and rock slope instability: non‐linear perspectives",
+        "year": 2012
+      },
+      {
+        "doi": "10.1080/19475705.2025.2569797",
+        "title": "Landslide susceptibility mapping under cropland expansion: considering root cohesion variability and land use effects on saturated hydraulic conductivity",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s41939-023-00175-8",
+        "title": "Evaluating the significance of saturation in shallow landslide failure: saturated–unsaturated soil perspective",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s41324-023-00551-z",
+        "title": "A systematic review for assessing the impact of climate change on landslides: research gaps and directions for future research",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "How does climate change affect slope stability and rainfall-induced landslides in soil and rock slopes?",
+      "How do clayey and sandy soil types control rainfall infiltration, suction loss and shallow slope stability?",
+      "How does groundwater level and pore water pressure control slope stability and factor of safety?",
+      "How do temperature changes, freeze-thaw cycles and thermal effects reduce soil and rock slope stability?",
+      "How does wind affect slope stability through tree windthrow and wind-driven erosion of slopes?",
+      "How does land use change from forest to grassland or bare soil affect landslide susceptibility?"
+    ],
+    "question": "I am conducting a scientific study entitled \"Impact of Climate Change on Slope Stability\".\n\nI have developed a preliminary geotechnical rating table in which I evaluate, on a scale from 1 to 5, how different geological(soil, rock), geometrical(height, inclination), vegetation(tall, low, absense) and hydrogeological conditions (dry, partyally saturated, saturated) influence slope stability under four climate-related factors: rainfall, temperature, wind and groundwater effects.\n\nI would like you to act as a scientific literature research assistant.\n\nI need you to identify relevant scientific publications that will help me justify the scores. For each parameter and climate-related factor, please:\n\nFind relevant peer-reviewed scientific articles explaining the physical and geotechnical mechanisms involved.\n\nProvide bibliographical references, DOI or direct links to the publications.\n\nSummarize the specific findings that could help me evaluate the influence of each condition on slope stability.\n\nHighlight scientific evidence supporting or contradicting a potentially high or low influence.\n\nSuggest relevant keywords and additional scientific references when necessary.\n\nPay particular attention to the relationships between:\n\nGeological materials (fractured rock, sandy soils and clayey soils).\n\nVegetation cover (tall vegetation, low vegetation and absence of vegetation).\n\nSlope height and inclination.\n\nGroundwater level and soil saturation.\n\nRainfall, temperature variations, wind and groundwater effects.\n\nImportant requirements:\n\nPrioritize peer-reviewed scientific publications and established geotechnical research.\n\nDo not invent references, DOIs or scientific findings.\n\nDo not simply confirm my assumptions; include contradictory evidence when available.\n\nClearly identify which physical mechanisms are supported by each publication.\n\nProvide references in APA 7 format.\n\nMy objective is to use the scientific literature to independently determine and justify each rating in my geotechnical susceptibility assessment.",
+    "topics": [
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/i-am-conducting-a-scientific-f126dfff"
+  },
   "/i-am-looking-for-advancements-bc9c7ea4": {
     "answered_at_utc": "2026-12-06T12:37:18.281Z",
     "first_seen_utc": "2026-12-06T12:38:42Z",
@@ -12024,6 +12124,97 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/write-a-concise-quantitative-technical-0d296e79"
+  },
+  "/write-a-concise-quantitative-technical-2d0cae03": {
+    "answered_at_utc": "2026-12-06T20:36:08.381Z",
+    "first_seen_utc": "2026-12-06T20:41:49Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/ja036166s",
+        "title": "On the Value of c:  Can Low Affinity Systems Be Studied by Isothermal Titration Calorimetry?",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/j.ab.2011.07.027",
+        "title": "Revisiting the optimal cvalue for isothermal titration calorimetry",
+        "year": 2011
+      },
+      {
+        "doi": "10.3390/ijms10083457",
+        "title": "Analysis of Cooperativity by Isothermal Titration Calorimetry",
+        "year": 2009
+      },
+      {
+        "doi": "10.1529/biophysj.106.086561",
+        "title": "Exact Analysis of Heterotropic Interactions in Proteins: Characterization of Cooperative Ligand Binding by Isothermal Titration Calorimetry",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.ab.2011.03.024",
+        "title": "Systematic errors in isothermal titration calorimetry: Concentrations and baselines",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/s0003-2697(03)00406-8",
+        "title": "A study of statistical error in isothermal titration calorimetry",
+        "year": 2003
+      },
+      {
+        "doi": "10.1515/bc.2007.018",
+        "title": "Comparative thermodynamic analysis of cyclic nucleotide binding to protein kinase A",
+        "year": 2007
+      },
+      {
+        "doi": "10.1038/s43586-023-00199-x",
+        "title": "Isothermal titration calorimetry",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/0003-2697(89)90213-3",
+        "title": "Rapid measurement of binding constants and heats of binding using a new titration calorimeter",
+        "year": 1989
+      },
+      {
+        "doi": "10.1016/s0006-3495(96)79403-1",
+        "title": "Evaluation of linked protonation effects in protein binding reactions using isothermal titration calorimetry",
+        "year": 1996
+      },
+      {
+        "doi": "10.1146/annurev-biophys-083012-130318",
+        "title": "Entropy-Enthalpy Compensation: Role and Ramifications in Biomolecular Ligand Recognition and Design",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.ymeth.2014.09.010",
+        "title": "A unified framework based on the binding polynomial for characterizing biological systems by isothermal titration calorimetry",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.tca.2020.178626",
+        "title": "A practical method to evaluate major statistical errors in isothermal titration calorimetry",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.ab.2010.11.002",
+        "title": "Simultaneous determination of equilibrium constants and enthalpy changes by titration calorimetry: Methods, instruments, and uncertainties",
+        "year": 2011
+      }
+    ],
+    "queries": [
+      "Wiseman c-value criterion for reliable isothermal titration calorimetry determination of binding constants and enthalpy",
+      "thermodynamic linkage and cooperativity in two-ligand binding to a protein measured by isothermal titration calorimetry coupling free energy",
+      "van't Hoff enthalpy versus calorimetric enthalpy discrepancy in isothermal titration calorimetry and statistical error analysis of binding parameters",
+      "isothermal titration calorimetry of protein kinase binding nucleotide ATP and peptide substrate cooperativity thermodynamics",
+      "enthalpy-entropy compensation in biomolecular binding thermodynamics and rigorous interpretation of calorimetric data",
+      "recommendations and best practice guidelines for reporting isothermal titration calorimetry data in publications"
+    ],
+    "question": "Write a concise, quantitative technical report on thermodynamic consistency, linkage cycles, and error diagnostics in isothermal titration calorimetry (ITC) of two-ligand enzyme systems (e.g., nucleotide plus peptide inhibitor binding to a protein kinase). Cover:\n\n1. Exact thermodynamic identities: DeltaG = RT ln(Kd) = -RT ln(Ka) and DeltaG = DeltaH - T DeltaS at 298-300 K (RT = 0.592-0.596 kcal/mol). Quantify the Kd fold-error corresponding to discrepancies of 2.3-2.7 kcal/mol and 8.3 kcal/mol between reported DeltaG, RT ln(Kd), and DeltaH - T DeltaS, and explain why such violations are physically impossible under equilibrium thermodynamics.\n\n2. Allosteric cooperativity and thermodynamic cycle closure: define the cooperativity factor sigma = Kd(apo)/Kd(nucleotide) and coupling free energy DeltaDeltaG = -RT ln(sigma). Specify the exact stoichiometric, concentration, and baseline-heat errors that distort sigma or cause apparent sign inversions in -T DeltaS.\n\n3. Wiseman c-value regimes (c = n M / Kd): give exact quantitative bounds for reliable Kd, DeltaH, and n estimation (10 <= c <= 500 vs. low-c < 5 and high-c > 1000 limits), and explain when isotherms lose independent identifiability of Kd vs. DeltaH.\n\n4. Practical forensic checklist: how to audit published ITC summary tables for unit mismatches (kJ/mol vs. kcal/mol, cal/mol vs. kcal/mol), ln vs. log10 errors, wrong temperature T, or mismatched Kd/DeltaG/DeltaH/-T DeltaS rows.\n\nCite primary peer-reviewed biophysics and calorimetry literature (e.g., Wiseman et al., Turnbull & Daranas, Tellinghuisen, Freire, Chaires) with exact equations and DOIs. If any cited table, equation, or figure is unreadable or inaccessible, flag it rather than guessing.",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/write-a-concise-quantitative-technical-2d0cae03"
   },
   "/write-a-concise-quantitative-technical-d60d71ec": {
     "answered_at_utc": "2026-12-06T07:08:45.635Z",
