@@ -2935,5 +2935,97 @@
       "Psychology"
     ],
     "url": "https://sci-bot.ru/what-kind-of-scientific-research-3d614ab7"
+  },
+  "/write-a-concise-quantitative-technical-0d296e79": {
+    "answered_at_utc": "2026-12-06T06:56:27.813Z",
+    "first_seen_utc": "2026-12-06T06:56:57Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/ar050087z",
+        "title": "NMR Structure Determination of Protein−Ligand Complexes by Lanthanide Labeling",
+        "year": 2007
+      },
+      {
+        "doi": "10.1146/annurev.biophys.093008.131321",
+        "title": "Protein NMR Using Paramagnetic Ions",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.pnmrs.2013.03.001",
+        "title": "Conformational dynamics and distribution of nitroxide spin labels",
+        "year": 2013
+      },
+      {
+        "doi": "10.1002/pro.576",
+        "title": "Exploring sparsely populated states of macromolecules by diamagnetic and paramagnetic NMR relaxation",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.jmr.2006.10.003",
+        "title": "Practical aspects of 1H transverse paramagnetic relaxation enhancement measurements on macromolecules",
+        "year": 2007
+      },
+      {
+        "doi": "10.1021/ja0028626",
+        "title": "Magnetic Susceptibility Tensor Anisotropies for a Lanthanide Ion Series in a Fixed Protein Matrix",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/j.pnmrs.2016.11.001",
+        "title": "Pseudocontact shifts in biomolecular NMR using paramagnetic metal tags",
+        "year": 2017
+      },
+      {
+        "doi": "10.1002/cphc.200700510",
+        "title": "Strategies for Measurements of Pseudocontact Shifts in Protein NMR Spectroscopy",
+        "year": 2007
+      },
+      {
+        "doi": "10.1039/c2cc17900h",
+        "title": "Thiol–ene reaction: a versatile tool in site-specific labelling of proteins with chemically inert tags for paramagnetic NMR",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.jmr.2011.07.014",
+        "title": "Evaluation of spin labels for in-cell EPR by analysis of nitroxide reduction in cell extract of Xenopus laevis oocytes",
+        "year": 2011
+      },
+      {
+        "doi": "10.1002/anie.201007168",
+        "title": "Structural Analysis of Large Protein Complexes Using Solvent Paramagnetic Relaxation Enhancements",
+        "year": 2011
+      },
+      {
+        "doi": "10.1002/mrc.1811",
+        "title": "Paramagnetic tagging of diamagnetic proteins for solution NMR",
+        "year": 2006
+      }
+    ],
+    "queries": [
+      "Pseudocontact shifts in protein NMR arising from magnetic susceptibility anisotropy of lanthanide tags",
+      "Nitrile oxide spin label MTSL site-directed spin labeling gives paramagnetic relaxation enhancement without pseudocontact shifts in protein NMR",
+      "Site-directed spin labeling with MTSL and heteronuclear NMR mapping macromolecular interactions Battiste Wagner",
+      "Theory practice and applications of paramagnetic relaxation enhancement for the characterization of transient low-population states of biological macromolecules",
+      "Practical aspects of proton transverse paramagnetic relaxation enhancement measurements on macromolecules",
+      "Bleaney theory predicts magnitude of magnetic susceptibility anisotropy tensor of lanthanide ions and pseudocontact shift magnitudes for Tb Dy Tm Yb",
+      "Design and applications of lanthanide chelating tags for pseudocontact shift NMR spectroscopy with biomacromolecules review",
+      "Magnetic susceptibility anisotropy of a nitroxide radical from g-tensor anisotropy produces negligible pseudocontact shift compared with lanthanides",
+      "Ascorbate reduction of nitroxide spin label for diamagnetic reference causes pH and ionic strength dependent chemical shift changes in protein NMR spectra",
+      "Control experiments with diamagnetic analogue of MTSL reveal chemical shift perturbations caused by cysteine mutation and spin labeling",
+      "Utilization of site-directed spin labeling and high-resolution heteronuclear NMR for mapping of macromolecular interactions",
+      "How to prepare diamagnetic reference sample by reducing nitroxide spin label with ascorbic acid for paramagnetic relaxation enhancement measurements",
+      "Pitfalls and artifacts in interpreting chemical shift changes between paramagnetic and diamagnetic states of tagged proteins",
+      "Site-directed spin labeling of proteins for NMR distance measurements practical guide sample preparation and data analysis",
+      "Effect of MTSL spin labeling on protein structure and stability monitored by NMR chemical shifts of wild-type and labeled protein",
+      "Spin label reduction by ascorbate produces hydroxylamine and the nitroxide form can be restored by oxidation with ferricyanide in EPR and NMR experiments",
+      "ascorbate-induced chemical shift perturbations in protein NMR spectra"
+    ],
+    "question": "Write a concise, quantitative technical reference on paramagnetic relaxation enhancement (PRE) versus pseudocontact shifts (PCS) in solution protein NMR using nitroxide spin labels (such as MTSL) versus anisotropic paramagnetic tags (lanthanides or transition metals), grounded in primary methodology papers (e.g., Otting, Clore, Iwahara, Battiste, Wagner, Pintacuda, Su).\n\nSpecifically provide exact equations, quantitative bounds, and citations (author, year, journal, DOI) for:\n1. Magnetic susceptibility anisotropy tensor (Delta chi ax, Delta chi rh) required for observable 1H/15N PCS in solution NMR, and why nitroxide radicals (MTSL, g approx 2.006, isotropic S = 1/2) produce negligible or zero PCS even when completely immobilized on a protein.\n2. Expected upper bound (in ppm) on any nitroxide-induced PCS at 10-20 Angstrom versus lanthanide tags (Tm3+, Tb3+, Dy3+, Yb3+).\n3. Common non-PCS artifacts that produce apparent chemical-shift differences between oxidized (paramagnetic) and ascorbate-reduced (diamagnetic) MTSL-labeled protein HSQC spectra (e.g., pH/ionic-strength shift from ascorbic acid addition, diamagnetic structural perturbation upon nitroxide reduction to hydroxylamine, or residual free radical/salt effects).\n4. Required experimental controls to distinguish true paramagnetic PCS from diamagnetic/ascorbate chemical shift perturbations.\n\nGuardrail: cite only verified primary sources; flag any unreadable equations, tables, or figures rather than reconstructing them.",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/write-a-concise-quantitative-technical-0d296e79"
   }
 }
