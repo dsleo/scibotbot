@@ -197,6 +197,126 @@
     ],
     "url": "https://sci-bot.ru/conduct-a-critical-scientific-review-f8a5d26b"
   },
+  "/find-20-additional-peer-reviewed-8f1ba767": {
+    "answered_at_utc": "2026-12-06T04:55:14.402Z",
+    "first_seen_utc": "2026-12-06T04:56:25Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1007/s12190-024-02194-1",
+        "title": "Numerical solution, convergence and stability of error to solve quadratic mixed integral equation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.rser.2025.116130",
+        "title": "A systematic review of literature utilizing residential smart meter data",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.epsr.2026.112807",
+        "title": "Probabilistic analysis of electricity load forecasting errors",
+        "year": 2026
+      },
+      {
+        "doi": "10.1109/isgteurope62998.2024.10863310",
+        "title": "The resolution drives the conclusion: insights from low-energy co-housing measurements",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11356-023-31656-5",
+        "title": "Smart meter for the estimation of power quality indices based on second-order generalized integrator",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.rser.2025.116255",
+        "title": "Reproducible non-intrusive load monitoring: A survey of open-source methods and practical challenges",
+        "year": 2026
+      },
+      {
+        "doi": "10.1109/eem64765.2025.11050246",
+        "title": "Impact of 15-Minutes Measurement Interval in Smart Metering on Peak Power Estimation and Network Capacity Planning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.esr.2025.102017",
+        "title": "Estimating the best-fit parameters of Weibull distribution with numerical methods for wind energy assessment: A case study in China",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.enbuild.2025.115432",
+        "title": "Analyzing and predicting residential electricity consumption using smart meter data: A copula-based approach",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.apenergy.2023.122413",
+        "title": "A machine learning framework to estimate residential electricity demand based on smart meter electricity, climate, building characteristics, and socioeconomic datasets",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.eneco.2024.107933",
+        "title": "Modeling daily energy use in British homes amidst the electricity market crisis: Insights from smart meter and socio-technical data",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.enbuild.2025.115350",
+        "title": "Detecting residential power peaks for innovative tariff designs: A living lab experiment",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.enbuild.2025.115910",
+        "title": "Measured energy demand of dwellings in Great Britain: The influence of physical, occupant and behavioural factors",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.asoc.2025.113497",
+        "title": "A hyperparameter-space clustering methodology of residential electricity loads",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.enbuild.2025.115558",
+        "title": "Analysing the impact of electric vehicle charging on households: An interrelated load profile generation approach",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/eeeic/icpseurope64998.2025.11169161",
+        "title": "An Analysis of Data Quality and Time Resolution in Clustering Based on Polish Prosumer Real World Data",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "composite trapezoidal rule numerical integration error convergence accuracy assessment",
+      "impact of smart meter sampling interval on residential electricity consumption estimates accuracy",
+      "estimating electrical energy from instantaneous power samples integration error measurement",
+      "effect of temporal resolution of metered load profiles on estimated annual electricity consumption of households",
+      "numerical integration trapezoidal rule for wind turbine power curve annual energy production estimation",
+      "comparing numerical integration methods to compute energy consumption from power time series measurements in buildings",
+      "state of charge estimation using improved ampere-hour integration with trapezoidal rule for lithium-ion batteries",
+      "numerical quadrature schemes for energy accounting from measured power data in smart grids",
+      "impact of low sampling rate on non-intrusive load monitoring accuracy with smart meter interval data",
+      "agreement between hourly and 15-minute smart meter data aggregation for billing and annual consumption totals",
+      "missing data and measurement errors in smart meter datasets effect on annual energy consumption estimation",
+      "event-driven sampling versus periodic sampling for electrical energy metering accuracy",
+      "lossy compression of smart meter load profiles and reconstruction error in energy data",
+      "accuracy evaluation of low-cost IoT electrical energy monitoring devices compared with reference power analyzer measurements",
+      "smart meter data analytics review applications methods and open research challenges",
+      "sampling frequency and integration method effects on calculated energy in power electronic converters and drives",
+      "measurement uncertainty of annual electricity consumption values derived from monitored data in residential buildings",
+      "comparison of trapezoidal Simpson and Gaussian quadrature accuracy in applied engineering calculations",
+      "wind energy potential assessment comparing numerical integration methods trapezoidal Simpson for Weibull distribution",
+      "effect of sampling interval on photovoltaic energy yield estimation from monitored power data",
+      "sharp error bounds and corrected trapezoidal quadrature rules recent advances",
+      "estimating aggregate residential electricity consumption from a sample of smart meters and extrapolation accuracy",
+      "composite Newton-Cotes formulas accuracy when integrating hourly load data to obtain daily energy demand",
+      "energy throughput calculation by integrating power measurements and effect of sampling interval on battery degradation assessment",
+      "smart meter data quality issues preprocessing outliers and their impact on energy analysis results"
+    ],
+    "question": "Find 20 additional peer-reviewed scientific articles written in English and published between 2022 and 2026 for a research paper entitled “Accuracy Assessment of the Composite Trapezoidal Rule for Residential Electrical Energy Consumption Estimation.”\n\nFocus on:\n\n- Composite trapezoidal rule and numerical integration.\n- Electrical energy estimation from real power measurements.\n- Temporal sampling resolution and smart meter data.\n- Residential electricity consumption.\n- Numerical approximation errors and convergence.\n- Experimental validation using real datasets.\n\nPrioritize open-access articles indexed in Scopus or Web of Science, preferably Q1–Q2, with practical applications rather than purely theoretical studies.\n\nFor each article, provide authors, year, original title, journal, quartile, verified DOI, full-text link, methodology, quantitative results, limitations, and potential research gap.\n\nUse reliable scientific databases and official publisher websites. Do not fabricate references, DOIs, quartiles, or experimental results.\n\nProvide APA 7th edition references. Keep all article titles in English and present the analysis in academic Spanish.",
+    "topics": [
+      "Mathematics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/find-20-additional-peer-reviewed-8f1ba767"
+  },
   "/find-20-english-language-research-e72177d1": {
     "answered_at_utc": "2026-12-06T03:52:57.079Z",
     "first_seen_utc": "2026-12-06T03:56:24Z",
@@ -1630,6 +1750,94 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/the-patient-has-had-an-4d3bd718"
+  },
+  "/verify-these-3-citing-claims-b41ddeef": {
+    "answered_at_utc": "2026-12-06T04:49:04.249Z",
+    "first_seen_utc": "2026-12-06T04:56:25Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.neurobiolaging.2014.05.034",
+        "title": "CDK5-mediated phosphorylation and autophagy of RKIP regulate neuronal death in Parkinson's disease",
+        "year": 2014
+      },
+      {
+        "doi": "10.1002/jcc.23354",
+        "title": "CHARMM36 all-atom additive protein force field: Validation based on comparison to NMR data",
+        "year": 2013
+      },
+      {
+        "doi": "10.1038/nmeth.4067",
+        "title": "CHARMM36m: an improved force field for folded and intrinsically disordered proteins",
+        "year": 2016
+      },
+      {
+        "doi": "10.1073/pnas.1702599114",
+        "title": "Binding mechanism and dynamic conformational change of C subunit of PKA with different pathways",
+        "year": 2017
+      },
+      {
+        "doi": "10.1073/pnas.1102701108",
+        "title": "Dynamically committed, uncommitted, and quenched states encoded in protein kinase A revealed by NMR spectroscopy",
+        "year": 2011
+      },
+      {
+        "doi": "10.1038/nchembio.452",
+        "title": "Dynamics connect substrate recognition to catalysis in protein kinase A",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.sbi.2024.102890",
+        "title": "Exploring the conformational landscape of protein kinases",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jbc.2024.108039",
+        "title": "Crystallographic, kinetic, and calorimetric investigation of PKA interactions with L-type calcium channels and Rad GTPase",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/febs.12462",
+        "title": "Role of conformational entropy in the activity and regulation of the catalytic subunit of protein kinase <scp>A</scp>",
+        "year": 2013
+      },
+      {
+        "doi": "10.1002/prot.22711",
+        "title": "Improved side‐chain torsion potentials for the Amber ff99SB protein force field",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.jmb.2024.168871",
+        "title": "Allosteric changes in the conformational landscape of Src kinase upon substrate binding",
+        "year": 2025
+      },
+      {
+        "doi": "10.1126/sciadv.aav0482",
+        "title": "Zooming in on protons: Neutron structure of protein kinase A trapped in a product complex",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "Structural insights into PKA catalytic domain interactions with protein substrates using X-ray crystallography and cryo-EM reveal an open conformation",
+      "Cyclin-dependent kinase 5 phosphorylates RKIP at Thr42 leading to release of Raf-1 in neurons",
+      "Yoo 2025 Journal of Biological Chemistry crystal structure of PKA catalytic subunit bound to a folded protein substrate reveals open conformation",
+      "CHARMM36 all-atom additive protein force field based on comparison to NMR data Huang MacKerell 2013",
+      "protein kinase A catalytic subunit structure bound to full-length protein substrate non-canonical phosphorylation site 2025 Journal of Biological Chemistry",
+      "crystal structure of cAMP-dependent protein kinase catalytic subunit in complex with a folded protein substrate reveals an open kinase conformation",
+      "structural basis for phosphorylation of a folded globular protein substrate by the catalytic subunit of protein kinase A beyond short peptides",
+      "kinases are typically crystallized with short peptide substrates, but recent structures with folded protein substrates show a more open kinase conformation",
+      "cryo-EM structure of protein kinase A catalytic subunit bound to a folded globular substrate protein shows open active site cleft",
+      "PKA catalytic subunit structure with a folded substrate protein reveals substrate-induced opening of the kinase domain and flexibility",
+      "how protein kinase A recognizes extended protein substrates: structures reveal an open conformation of the kinase domain accommodating a folded substrate",
+      "Yoo 2025 structure of the catalytic subunit of protein kinase A bound to a substrate protein cryo-EM and crystallography Journal of Biological Chemistry",
+      "structural analysis of PKA catalytic subunit with a bulky folded substrate protein expanded active site cleft open conformation flexibility of the kinase",
+      "Journal of Biological Chemistry 2025 volume 301 article 108039 protein kinase A catalytic subunit protein substrate structure"
+    ],
+    "question": "Verify these 3 citing claims against the full text, tables, figures, and SI of each cited paper. State SUPPORTED, PARTIALLY SUPPORTED, UNSUPPORTED, or CONTRADICTED, quoting exact text/numbers and giving the DOI.\n\n1. Claim: \"However, recent structural studies using X-ray and cryo-EM have provided insights into PKA-C interactions with larger protein substrates. Notably, these observations revealed that the kinase conformation when bound to substrates is more open, which underscores the inherent flexibility of the enzyme.\"\nCited: Yoo et al. (2025), J. Biol. Chem. 301, 108039. Check whether PKA-C was crystallized with full-length folded protein substrates or short peptides, and whether PKA-C adopts a more open conformation.\n\n2. Claim: \"In neurons, RKIP can be phosphorylated by cyclin-dependent kinase 5 at Thr42, leading to the release of Raf-1.\"\nCited: Wen et al. (2014), Neurobiol. Aging 35, 2870-2880. Check whether CDK5 phosphorylates RKIP at Thr42 and whether this causes release of Raf-1 or a different mechanism (e.g., autophagy/CMA degradation).\n\n3. Claim: \"Independent samplings were performed by using the CHARMM36m force field or the AMBER99SB-ILDN, both with TIP3P explicit water model and neutralizing ions.\"\nCited: Huang and MacKerell Jr. (2013), J. Comput. Chem. 34, 2135-2145. Check whether this 2013 paper defines CHARMM36 or CHARMM36m (and when CHARMM36m was actually published).\n\nGuardrail: cite only verified primary text; flag any unreadable equations, tables, or figures rather than reconstructing them.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-these-3-citing-claims-b41ddeef"
   },
   "/what-is-the-current-state-88db9b2a": {
     "answered_at_utc": "2026-12-06T03:02:15.860Z",
