@@ -10674,6 +10674,75 @@
     ],
     "url": "https://sci-bot.ru/verify-these-3-citing-claims-c2db7f4f"
   },
+  "/verify-these-4-citing-claims-97ceb12c": {
+    "answered_at_utc": "2026-12-06T20:27:45.083Z",
+    "first_seen_utc": "2026-12-06T20:31:45Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.molcel.2007.06.028",
+        "title": "A Molecular Brake in the Kinase Hinge Region Regulates the Activity of Receptor Tyrosine Kinases",
+        "year": 2007
+      },
+      {
+        "doi": "10.1038/ncomms8877",
+        "title": "Structural and dynamic insights into the energetics of activation loop rearrangement in FGFR1 kinase",
+        "year": 2015
+      },
+      {
+        "doi": "10.1002/humu.22726",
+        "title": "ProKinO: A Unified Resource for Mining the Cancer Kinome",
+        "year": 2015
+      },
+      {
+        "doi": "10.1002/iub.2253",
+        "title": "Emerging roles of the αC‐β4 loop in protein kinase structure, function, evolution, and disease",
+        "year": 2020
+      },
+      {
+        "doi": "10.1021/ct300400x",
+        "title": "Optimization of the Additive CHARMM All-Atom Protein Force Field Targeting Improved Sampling of the Backbone ϕ, ψ and Side-Chain χ1 and χ2 Dihedral Angles",
+        "year": 2012
+      },
+      {
+        "doi": "10.1002/(sici)1096-987x(199709)18:12<1463::aid-jcc4>3.0.co;2-h",
+        "title": "LINCS: A linear constraint solver for molecular simulations",
+        "year": 1997
+      },
+      {
+        "doi": "10.1093/bioinformatics/btt499",
+        "title": "A general species delimitation method with applications to phylogenetic placements",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.softx.2015.06.001",
+        "title": "GROMACS: High performance molecular simulations through multi-level parallelism from laptops to supercomputers",
+        "year": 2015
+      },
+      {
+        "doi": "10.1038/nmeth.4067",
+        "title": "CHARMM36m: an improved force field for folded and intrinsically disordered proteins",
+        "year": 2016
+      },
+      {
+        "doi": "10.1146/annurev-biochem-060614-034402",
+        "title": "A Structural Perspective on the Regulation of the Epidermal Growth Factor Receptor",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "Structural basis for the autoinhibition of the epidermal growth factor receptor kinase and activation by asymmetric dimerization",
+      "Kinase domain mutations in cancer: mechanistic insights from the catalytic domain structural analysis of the alphaC-beta4 loop",
+      "GROMACS 4.5 a high-throughput and highly parallel open source molecular simulation toolkit",
+      "CHARMM36a1 modified version of the CHARMM36 additive protein force field with adjusted backbone CMAP potential"
+    ],
+    "question": "Verify these 4 citing claims from a structural biology paper on protein kinase A (PKA-C) against the cited primary sources. For each, give: (a) verdict (SUPPORTED, PARTIALLY SUPPORTED, UNSUPPORTED, CONTRADICTED); (b) what the source actually studied; and (c) verbatim quotes or numbers. If any cited table, equation, or figure is unreadable or inaccessible, flag it rather than guessing.\n\n1. Claim: \"Also, studies on EGFR (epidermal growth factor receptor) and ErbB2 kinases led to the hypothesis that the alphaC-beta4 loop may act as a molecular brake\"\nCited: Chen et al. (2007), Mol. Cell 27:717-730 (10.1016/j.molcel.2007.06.028); Klein et al. (2015), Nat. Commun. 6:7877 (10.1038/ncomms8877). Check whether either studies EGFR/ErbB2 or FGFR kinases and hinge vs. alphaC-beta4 mechanisms.\n\n2. Claim: \"Therefore, it is not surprising that activating mutations and in-frame insertions in the alphaC-beta4 loop are frequently found in kinase-related cancers and somatic oncogenic mutations such as P101S, P101L, and L103F\"\nCited: McSkimming et al. (2015), Hum. Mutat. 36:175-186 (10.1002/humu.22726). Check whether P101S, P101L, or L103F (or PKA-C alphaC-beta4 oncogenic mutations) appear in this paper.\n\n3. Claim: \"Additionally, these human mutations display a gradual response to drugs, which can be exploited for designing selective inhibitors against EGFR pathological mutants\"\nCited: Yeung et al. (2020), IUBMB Life 72:1189-1202 (10.1002/iub.2253). Check whether it reports gradual drug responses for designing selective EGFR mutant inhibitors.\n\n4. Claim: \"simulations ... were performed simultaneously using GROMACS 4.6 ... with CHARMM36a1 force field\"\nCited: Hess et al. (1997), J. Comput. Chem. 18:1463-1472 (for GROMACS 4.6) and Best et al. (2012), J. Chem. Theory Comput. 8:3257-3273 (10.1021/ct300400x, for CHARMM36a1). Verify what each paper actually introduces.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/verify-these-4-citing-claims-97ceb12c"
+  },
   "/what-are-the-current-novel-8660983f": {
     "answered_at_utc": "2026-12-06T16:35:56.909Z",
     "first_seen_utc": "2026-12-06T16:39:53Z",
