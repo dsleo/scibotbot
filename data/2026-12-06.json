@@ -12170,6 +12170,69 @@
     ],
     "url": "https://sci-bot.ru/what-pedagogical-perspectives-do-teachers-5268e47b"
   },
+  "/what-research-predicts-stock-market-f6b4b267": {
+    "answered_at_utc": "2026-12-06T21:24:36.552Z",
+    "first_seen_utc": "2026-12-06T21:32:07Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jfineco.2025.104153",
+        "title": "Why does options market information predict stock returns?",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jempfin.2023.101442",
+        "title": "Option gamma and stock returns",
+        "year": 2023
+      },
+      {
+        "doi": "10.1002/fut.22095",
+        "title": "Index options open interest and stock market returns",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s43546-023-00487-4",
+        "title": "Predicting European stock returns using machine learning",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s42521-023-00076-y",
+        "title": "Can deep neural networks outperform Fama-MacBeth regression and other supervised learning approaches in stock returns prediction with asset-pricing factors?",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jfineco.2021.04.029",
+        "title": "Hedging demand and market intraday momentum",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jfineco.2013.12.004",
+        "title": "Does option trading convey stock price information?",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.jbef.2023.100881",
+        "title": "Can a machine learn from behavioral biases? Evidence from stock return predictability of deep learning models",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "How do options market signals and dealer gamma exposure predict stock market movements?",
+      "Does dealer gamma exposure from option open interest predict future stock returns and market volatility?",
+      "How does aggregate index option gamma exposure by option dealers affect intraday stock market returns and volatility?",
+      "Which machine learning models best predict stock market returns and prices using financial and options data?",
+      "Do machine learning and deep learning models using option-implied information improve stock return forecasts?",
+      "Do option market maker gamma imbalances predict next-day absolute returns and market volatility?",
+      "Does option order flow and implied volatility spread forecast future stock returns?",
+      "Can option-implied volatility and option trading features improve machine learning forecasts of stock market returns?"
+    ],
+    "question": "What research predicts stock market movements, including options market signals, gamma exposure, and machine learning models?",
+    "topics": [
+      "Economics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/what-research-predicts-stock-market-f6b4b267"
+  },
   "/when-a-steam-locomotive-generates-96315cdf": {
     "answered_at_utc": "2026-12-06T18:47:37.195Z",
     "first_seen_utc": "2026-12-06T18:50:34Z",
