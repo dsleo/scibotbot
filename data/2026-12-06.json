@@ -1594,6 +1594,122 @@
     ],
     "url": "https://sci-bot.ru/find-original-research-journals-investigating-addac21f"
   },
+  "/find-peer-reviewed-literature-foundational-51eeb269": {
+    "answered_at_utc": "2026-12-06T09:56:45.811Z",
+    "first_seen_utc": "2026-12-06T09:57:58Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.prp.2023.154482",
+        "title": "Cancer stem cell-mediated drug resistance: A comprehensive gene expression profile analysis in breast cancer",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.asoc.2011.11.008",
+        "title": "eXploratory K-Means: A new simple and efficient algorithm for gene clustering",
+        "year": 2012
+      },
+      {
+        "doi": "10.1111/jcmm.15432",
+        "title": "Identification of castration‐resistant prostate cancer‐related hub genes using weighted gene co‐expression network analysis",
+        "year": 2020
+      },
+      {
+        "doi": "10.1002/jcc.21334",
+        "title": "AutoDock Vina: Improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading",
+        "year": 2009
+      },
+      {
+        "doi": "10.1021/acs.jcim.8b00312",
+        "title": "Evaluation of AutoDock and AutoDock Vina on the CASF-2013 Benchmark",
+        "year": 2018
+      },
+      {
+        "doi": "10.1021/acs.jcim.6b00740",
+        "title": "Protein–Ligand Scoring with Convolutional Neural Networks",
+        "year": 2017
+      },
+      {
+        "doi": "10.1039/d5ra05526a",
+        "title": "Assessing the accuracy of binding pose prediction for kinase proteins and 7-azaindole inhibitors: a study with AutoDock4, Vina, DOCK 6, and GNINA 1.0",
+        "year": 2025
+      },
+      {
+        "doi": "10.1021/acs.jcim.4c01429",
+        "title": "CACHE Challenge #1: Docking with GNINA Is All You Need",
+        "year": 2024
+      },
+      {
+        "doi": "10.1021/acs.jcim.9b00778",
+        "title": "Autodock Vina Adopts More Accurate Binding Poses but Autodock4 Forms Better Binding Affinity",
+        "year": 2019
+      },
+      {
+        "doi": "10.1093/bioinformatics/btaa1005",
+        "title": "DeepPurpose: a deep learning library for drug–target interaction prediction",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.compbiomed.2025.110438",
+        "title": "Drug-target interaction/affinity prediction: Deep learning models and advances review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00210-025-04729-0",
+        "title": "Integrated bioinformatics and molecular docking ıdentify CCNB1, CDK1, and CYP1A2 as therapeutic targets of phytochemicals in hepatocellular carcinoma",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s40203-023-00162-4",
+        "title": "Network analysis and molecular docking studies of quercetin as a potential treatment for prostate cancer",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41375-024-02137-6",
+        "title": "Mapping AML heterogeneity - multi-cohort transcriptomic analysis identifies novel clusters and divergent ex-vivo drug responses",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.compbiolchem.2025.108459",
+        "title": "Transcriptomic analysis of human castration-resistant prostate cancer: Insights into novel therapeutic strategies",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.clinbiochem.2008.04.026",
+        "title": "Expression analysis and clinical utility of L-Dopa decarboxylase (DDC) in prostate cancer",
+        "year": 2008
+      },
+      {
+        "doi": "10.1186/s13321-021-00540-0",
+        "title": "GraphDTI: A robust deep learning predictor of drug-target interactions from multiple heterogeneous data",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s40203-025-00465-8",
+        "title": "Exploring the therapeutic potential of brown seaweed Sargassum cristaefolium: in vitro and in silico insights into antioxidant, antibacterial, and anticancer properties",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "k-means clustering of time-course microarray gene expression data to identify genes associated with acquired therapy resistance in cancer",
+      "elbow method and silhouette coefficient validation for choosing the optimal number of k-means clusters in gene expression analysis",
+      "identifying castration-resistant prostate cancer associated genes by clustering transcriptomic datasets from Gene Expression Omnibus and validating hub genes",
+      "AutoDock Vina empirical scoring function and its limitations in protein-ligand docking virtual screening",
+      "GNINA deep learning convolutional neural network scoring and rescoring for molecular docking improves pose prediction accuracy over AutoDock Vina",
+      "GNINA 1.0 molecular docking with deep learning default scoring outperforms Vina on DUD-E and LIT-PCBA benchmarks",
+      "DeepPurpose deep learning toolkit for drug-target interaction prediction from SMILES strings and protein sequences",
+      "integrated bioinformatics and molecular docking of natural product phytochemicals against prostate cancer targets combined with gene expression analysis",
+      "clustering time-series gene expression trajectories of cancer cells during drug treatment reveals resistance signatures",
+      "dopa decarboxylase DDC expression in neuroendocrine and castration-resistant prostate cancer as a therapeutic target",
+      "Sargassum brown seaweed phytochemicals anticancer activity and molecular docking against prostate cancer targets"
+    ],
+    "question": "Find peer-reviewed literature (foundational papers and 2021–2026 oncology/phytochemical studies) for Section II.D (\"Hybrid Machine Learning Pipeline\") of my paper on targeting Dopa Decarboxylase (DDC, PDB: 1JS3) with Sargassum polycystum phytochemicals against castration-resistant prostate cancer (CRPC).\n\nProvide 3 verified papers per topic:\n1. K-Means Clustering: Longitudinal/time-course cancer transcriptomics (e.g., GEO microarray/GSE8702, Z-score scaling, Elbow/Silhouette validation) for identifying therapy-resistance genes.\n2. AutoDock Vina: Empirical scoring function, conformational search, and limitations in virtual screening.\n3. GNINA: 3D Convolutional Neural Network (CNN) docking/rescoring and accuracy gains over Vina.\n4. DeepPurpose: Supervised ANN/deep learning Drug-Target Interaction (DTI) prediction from SMILES and protein sequences as orthogonal validation.\n5. Hybrid ML–Docking Pipelines: Studies combining transcriptomic clustering with consensus docking/ML screening for cancer or natural products.",
+    "topics": [
+      "Biomedicine",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/find-peer-reviewed-literature-foundational-51eeb269"
+  },
   "/find-research-1-conceptualizing-love-87fb0d8d": {
     "answered_at_utc": "2026-12-06T09:29:35.377Z",
     "first_seen_utc": "2026-12-06T09:38:29Z",
@@ -2385,6 +2501,87 @@
       "Earth science"
     ],
     "url": "https://sci-bot.ru/les-purificateurs-dair-ont-ils-2100ac05"
+  },
+  "/les-recommandations-2018-sur-la-c6e681e7": {
+    "answered_at_utc": "2026-12-06T09:51:54.909Z",
+    "first_seen_utc": "2026-12-06T09:57:58Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1016/j.jacc.2019.09.012",
+        "title": "ACC/AHA/HRS Versus ESC Guidelines for the Diagnosis and Management of Syncope",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.ijcard.2019.02.021",
+        "title": "Emergency department management of patients with syncope according to the 2018 ESC guidelines: Main innovations and aspect deserving a further improvement",
+        "year": 2019
+      },
+      {
+        "doi": "10.4081/ecj.2018.7509",
+        "title": "Management of transient loss of consciousness in emergency department: what’s new from 2018 European Society of Cardiology guidelines?",
+        "year": 2018
+      },
+      {
+        "doi": "10.1136/emermed-2018-207767",
+        "title": "Approach to syncope in the emergency department",
+        "year": 2018
+      },
+      {
+        "doi": "10.1001/jama.2017.21992",
+        "title": "Evaluation and Management of Patients With Syncope",
+        "year": 2018
+      },
+      {
+        "doi": "10.4081/ecj.2018.7543",
+        "title": "Syncope in the older patient: initial evaluation and Emergency Department management according to 2018 European Society of Cardiology guidelines",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.ijcard.2024.132301",
+        "title": "Usefulness of last generation insertable cardiac monitors in the diagnosis of unexplained syncope",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/17434440.2023.2168189",
+        "title": "Effectiveness and safety of implantable loop recorder and clinical utility of remote monitoring in patients with unexplained, recurrent, traumatic syncope",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10286-020-00738-6",
+        "title": "Recommendations for tilt table testing and other provocative cardiovascular autonomic tests in conditions that may cause transient loss of consciousness",
+        "year": 2021
+      },
+      {
+        "doi": "10.1093/eurheartj/ehab084",
+        "title": "Tilt testing remains a valuable asset",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.cpcardiol.2020.100677",
+        "title": "Fitness to Drive After Syncope and/or in Cardiovascular Disease – An Overview and Practical Advice",
+        "year": 2021
+      },
+      {
+        "doi": "10.1056/nejmcp2517255",
+        "title": "Syncope",
+        "year": 2026
+      }
+    ],
+    "queries": [
+      "recommandations 2018 de la Société européenne de cardiologie sur la syncope diagnostic et prise en charge",
+      "algorithme diagnostique de la syncope évaluation initiale stratification du risque critères à haut risque",
+      "2018 ESC Guidelines for the diagnosis and management of syncope European Heart Journal full document",
+      "indication du moniteur cardiaque implantable dans la syncope inexpliquée selon les recommandations 2018 et son rendement diagnostique",
+      "test d'inclinaison sur table basculante dans le diagnostic de la syncope vasovagale et de l'hypotension orthostatique recommandations",
+      "restrictions de conduite automobile après une syncope recommandations et unité de syncope organisation des soins",
+      "prise en charge de l'hypotension orthostatique neurogène recommandations traitement non pharmacologique midodrine fludrocortisone"
+    ],
+    "question": "les recommandations 2018 sur la syncope : bien détaillé et explique les algorythme et les tableaux dedans",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/les-recommandations-2018-sur-la-c6e681e7"
   },
   "/methodological-perspectives-regarding-prison-education-1b38b96a": {
     "answered_at_utc": "2026-12-06T07:26:00.445Z",
