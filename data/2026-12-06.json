@@ -295,6 +295,118 @@
     ],
     "url": "https://sci-bot.ru/present-evidence-if-any-of-3216c842"
   },
+  "/provide-peer-reviewed-scientific-articles-db3bfd74": {
+    "answered_at_utc": "2026-12-06T01:20:52.223Z",
+    "first_seen_utc": "2026-12-06T01:25:30Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1007/s12159-016-0151-x",
+        "title": "A methodology to develop collaborative robotic cyber physical systems for production environments",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s10845-023-02137-w",
+        "title": "Collaborative robots in manufacturing and assembly systems: literature review and future research agenda",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00170-023-10942-z",
+        "title": "A general cost model to assess the implementation of collaborative robots in assembly processes",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/00207543.2020.1870758",
+        "title": "Deploying cobots in collaborative systems: major considerations and productivity analysis",
+        "year": 2021
+      },
+      {
+        "doi": "10.23919/date.2019.8714830",
+        "title": "A Methodology for Comparative Analysis of Collaborative Robots for Industry 4.0",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.jmsy.2022.02.005",
+        "title": "Harmonizing ergonomics and economics of assembly lines using collaborative robots and exoskeletons",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.ifacol.2019.11.131",
+        "title": "Process optimisation using collaborative robots - comparative case study",
+        "year": 2019
+      },
+      {
+        "doi": "10.1115/detc2018-85860",
+        "title": "Challenges in Sustainable Manufacturing With Industrial and Collaborative Robots: A Case Study",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/telecom66943.2025.11304022",
+        "title": "Performance and Economic Analysis of an Automated Assembly Line with Collaborative Robots",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.promfg.2020.01.046",
+        "title": "An evaluation methodology for the conversion of manual assembly systems into human-robot collaborative workcells",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/icte58739.2023.10488658",
+        "title": "Cobots in SMEs: Implementation Processes, Challenges, and Success Factors",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jengtecman.2020.101574",
+        "title": "Factors influencing the intention of managers to adopt collaborative robots (cobots) in manufacturing organizations",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s10845-023-02142-z",
+        "title": "Intelligent cobot systems: human-cobot collaboration in manufacturing",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.ifacol.2019.11.473",
+        "title": "Assembly Line Balancing with Collaborative Robots under consideration of Ergonomics: a cost-oriented approach",
+        "year": 2019
+      },
+      {
+        "doi": "10.1051/matecconf/201929902008",
+        "title": "The future of industry with collaborative robots",
+        "year": 2019
+      },
+      {
+        "doi": "10.1088/1757-899x/862/3/032075",
+        "title": "Cobots and the benefits of their implementation in intelligent manufacturing",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.promfg.2017.09.015",
+        "title": "Integration of a collaborative robot in a U-shaped production line: a real case study",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.rcim.2024.102937",
+        "title": "Reviewing human-robot collaboration in manufacturing: Opportunities and challenges in the context of industry 5.0",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Collaborative robots as cyber-physical systems in Industry 4.0 manufacturing",
+      "Economic analysis and return on investment of collaborative robot implementation in manufacturing",
+      "Comparison of collaborative robots versus traditional industrial robots in cycle time, speed and payload limitations",
+      "Case study of collaborative robot cell implementation in a Spanish or European small and medium enterprise with payback period",
+      "Decision support framework for choosing between industrial robot and collaborative robot automation based on cost-benefit analysis",
+      "Adoption barriers and investment decision for collaborative robots in European small and medium-sized manufacturing enterprises",
+      "Collaborative robots in smart factories as cyber-physical production systems with sensors, IoT connectivity and market growth",
+      "Collaborative robot implementation in Spanish automotive supplier plant productivity improvement industrial case study"
+    ],
+    "question": "Provide peer-reviewed scientific articles (with full IEEE citation details and DOI) for an industrial automation engineering paper covering two specific areas: (1) a brief overview of collaborative robots (cobots) as connected cyber-physical systems in Industry 4.0, and (2) primarily, quantitative and technical studies on the economic viability, ROI, integration costs, cycle times, payload/speed trade-offs, and decision criteria (when it is profitable vs. when traditional industrial robots are better) in manufacturing—preferably referencing European, Spanish, or major industrial leaders (Germany, Japan, USA). Exclude detailed ISO safety standards and communication protocols.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/provide-peer-reviewed-scientific-articles-db3bfd74"
+  },
   "/rethinking-tourism-payments-468da4c3": {
     "answered_at_utc": "2026-12-06T01:09:44.364Z",
     "first_seen_utc": "2026-12-06T01:15:55Z",
