@@ -390,6 +390,69 @@
     ],
     "url": "https://sci-bot.ru/give-me-research-into-why-905918a0"
   },
+  "/la-comprehension-et-les-problemes-ac1711dd": {
+    "answered_at_utc": "2026-12-06T02:01:10.129Z",
+    "first_seen_utc": "2026-12-06T02:05:34Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1039/c3lc90067c",
+        "title": "Probing cell–cell communication with microfluidic devices",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.cell.2016.02.049",
+        "title": "Reverse Engineering Human Pathophysiology with Organs-on-Chips",
+        "year": 2016
+      },
+      {
+        "doi": "10.1021/acs.chemrev.7b00534",
+        "title": "New Technologies for Analysis of Extracellular Vesicles",
+        "year": 2018
+      },
+      {
+        "doi": "10.7150/thno.20576",
+        "title": "Role of Extracellular Vesicles in Viral and Bacterial Infections: Pathogenesis, Diagnostics, and Therapeutics",
+        "year": 2018
+      },
+      {
+        "doi": "10.3390/cancers12040857",
+        "title": "Tunneling Nanotubes and Tumor Microtubes in Cancer",
+        "year": 2020
+      },
+      {
+        "doi": "10.1002/jcp.27072",
+        "title": "Cell communication by tunneling nanotubes: Implications in disease and therapeutic applications",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41576-025-00824-3",
+        "title": "Decoding cell–cell communication using spatial transcriptomics",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41596-025-01140-0",
+        "title": "Advancing cell–cell communication analysis from single-cell genomics data",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/cmi.13336",
+        "title": "Organ‐on‐chip to investigate host‐pathogens interactions",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "Comment les technologies de microfluidique et d'organes sur puce permettent d'étudier la communication intercellulaire lors de la propagation des maladies ?",
+      "Comment les vésicules extracellulaires transmettent des maladies entre cellules et quelles technologies permettent de les isoler et de les analyser ?",
+      "Comment les nanotubes membranaires et les jonctions communicantes permettent-ils aux cellules de transmettre le cancer et les pathogènes ?",
+      "Comment les technologies de transcriptomique spatiale et d'analyse unicellulaire permettent-elles de cartographier la communication entre cellules dans les tissus malades ?"
+    ],
+    "question": "la comprehension et les problemes de l'intercellulaire dans la propagation des maladies du point de vue technologique",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/la-comprehension-et-les-problemes-ac1711dd"
+  },
   "/present-evidence-if-any-of-3216c842": {
     "answered_at_utc": "2026-12-06T00:33:39.487Z",
     "first_seen_utc": "2026-12-06T00:35:25Z",
