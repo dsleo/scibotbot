@@ -2246,6 +2246,109 @@
     ],
     "url": "https://sci-bot.ru/provide-articles-in-which-a-f030fb23"
   },
+  "/provide-papers-regarding-small-uav-c53770ae": {
+    "answered_at_utc": "2026-12-06T08:13:38.860Z",
+    "first_seen_utc": "2026-12-06T08:17:34Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s42401-023-00203-y",
+        "title": "Novel empirical models for estimating aerodynamic coefficients of small UAV propellers",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/iatmsi60426.2024.10503396",
+        "title": "Comparative Analysis of Toroidal Propeller and APC Propeller Performance for UAV using Computational Fluid Dynamics",
+        "year": 2024
+      },
+      {
+        "doi": "10.2514/6.2008-406",
+        "title": "Validation of Vortex Propeller Theory for UAV Design with Uncertainty Analysis",
+        "year": 2008
+      },
+      {
+        "doi": "10.1007/s42496-022-00140-7",
+        "title": "CFD Analysis, Experimental Validation and Optimization of an Octocopter Drone with Counter-Rotating Propellers",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.matpr.2022.10.201",
+        "title": "Numerical performance analysis of a twin blade drone rotor propeller",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s40430-024-04854-6",
+        "title": "Evaluation of the helicoidal surface theory for the noise prediction of small UAS propellers",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s40430-025-05977-0",
+        "title": "Developing a compact load cell to measure thrust and torque in small propeller testing",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icmt65201.2025.11061317",
+        "title": "Determination of Aerodynamic Characteristics of Propellers by Wind Tunnel Measurements",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s42401-025-00365-x",
+        "title": "Effect of amplitude and wavelength of tubercles on propeller performance",
+        "year": 2025
+      },
+      {
+        "doi": "10.2514/1.c033622",
+        "title": "Blade Element Momentum Modeling of Low-Reynolds Electric Propulsion Systems",
+        "year": 2017
+      },
+      {
+        "doi": "10.2514/1.c033618",
+        "title": "Experimental and Numerical Study of Micro-Aerial-Vehicle Propeller Performance in Oblique Flow",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/miltechs.2019.8870045",
+        "title": "Evaluation of BEM Calculation Method used for Low-Reynolds Propellers",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/icmt65201.2025.11061273",
+        "title": "Acoustic Measurements of UAV Propulsion System with Toroidal Propellers",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ast.2020.106048",
+        "title": "Investigation of small-scale propellers under non-axial inflow conditions",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/icuas.2019.8798082",
+        "title": "Propulsion System Modeling for Small Fixed-Wing UAVs",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/metroaerospace.2018.8453604",
+        "title": "Design and Performance Evaluation of Drone Propellers",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "small UAV propeller performance analysis methodologies with experimental validation error sizes, including toroidal propellers",
+      "toroidal propeller aerodynamic performance experimental measurement and CFD validation for drones",
+      "toroidal propeller versus conventional propeller thrust coefficient figure of merit experimental bench measurements",
+      "blade element momentum theory prediction of small UAV propeller performance compared with wind tunnel measurements percentage error",
+      "toroidal propeller design thrust noise reduction aerodynamic analysis",
+      "closed-loop toroidal propeller for unmanned aerial vehicle aerodynamic performance study",
+      "RANS CFD simulation of small drone propeller thrust and torque with experimental validation and percentage error",
+      "experimental thrust and torque measurements of toroidal propellers compared with conventional propellers"
+    ],
+    "question": "Provide papers regarding small UAV propeller analysis or toroidal propeller analysis of various methodologies with provided error sizes",
+    "topics": [
+      "Physics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/provide-papers-regarding-small-uav-c53770ae"
+  },
   "/provide-peer-reviewed-scientific-articles-db3bfd74": {
     "answered_at_utc": "2026-12-06T01:20:52.223Z",
     "first_seen_utc": "2026-12-06T01:25:30Z",
