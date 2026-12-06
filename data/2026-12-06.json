@@ -7389,6 +7389,98 @@
     ],
     "url": "https://sci-bot.ru/literature-reviewspecial-needs-education-in-b0a3c3d1"
   },
+  "/looking-for-two-or-three-c90c09f7": {
+    "answered_at_utc": "2026-12-06T21:06:26.134Z",
+    "first_seen_utc": "2026-12-06T21:12:12Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/tro.2023.3344027",
+        "title": "Cutaneous/Tactile Haptic Feedback in Robotic Teleoperation: Motivation, Survey, and Perspectives",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s43154-021-00062-5",
+        "title": "A Review of NASA Human-Robot Interaction in Space",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.actaastro.2013.11.025",
+        "title": "Effects of EVA spacesuit glove on grasping and pinching tasks",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.apergo.2018.02.008",
+        "title": "Effects of EVA glove on hand dexterity at low temperature and low pressure",
+        "year": 2018
+      },
+      {
+        "doi": "10.2514/6.2010-6214",
+        "title": "A Novel Method for Quantifying Helmeted Field of View of a                                                         Space Suit - and What it Means for Constellation",
+        "year": 2010
+      },
+      {
+        "doi": "10.4271/2008-01-2108",
+        "title": "Perceptual Challenges of Lunar Operations",
+        "year": 2008
+      },
+      {
+        "doi": "10.4271/961531",
+        "title": "A Computer Controlled Power Tool for Servicing the Hubble Space Telescope",
+        "year": 1996
+      },
+      {
+        "doi": "10.2514/6.2011-5147",
+        "title": "Spacesuits and EVA Gloves Evolution and Future Trends of Extravehicular Activity Gloves",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.arcontrol.2016.09.003",
+        "title": "Predictive control approaches for bilateral teleoperation",
+        "year": 2016
+      },
+      {
+        "doi": "10.1088/2516-1091/ac8193",
+        "title": "A review on interaction control for contact robots through intent detection",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.asoc.2024.112235",
+        "title": "A survey on hand gesture recognition based on surface electromyography: Fundamentals, methods, applications, challenges and future trends",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.cja.2025.103423",
+        "title": "A comprehensive review of tactile sensing technologies in space robotics",
+        "year": 2025
+      },
+      {
+        "doi": "10.4271/891472",
+        "title": "A Human Factors Evaluation of Extravehicular Activity Gloves",
+        "year": 1989
+      },
+      {
+        "doi": "10.1145/3651993",
+        "title": "Impact of Haptic Feedback in High Latency Teleoperation for Space Applications",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "review of haptic feedback for teleoperation of robotic manipulators in space applications",
+      "extravehicular activity pressure glove effects on hand dexterity and grip force",
+      "EVA helmet field of view restriction and glare effects on astronaut visual performance",
+      "Pistol Grip Tool torque measurement extravehicular activity astronaut drilling forces",
+      "astronaut EVA hand tool pistol grip tool torque limiter bolt driving evaluation on orbit",
+      "review of bilateral teleoperation control architectures and stability for time-delayed force feedback systems",
+      "surface electromyography based human intention detection for controlling robotic hands and exoskeletons review"
+    ],
+    "question": "Looking for two or three review papers each on control, haptic feedback, and EVA glove and helmet limits, plus one source for PGT torque and trigger sensing.          Context: The Goal of this project  create a 10 minute presentation on a theoretical Human Machine Interaction project show the research development and evaluation of the concept applying taught principles of Haptics, Brain machine interfaces and EDI. the project must show that I understand the taught priciples.\nA thorough Explanation of how the concept would be lab tested & field is also needed.\nBrief: A space agency comes to you with an unusual constraint. Their astronauts have perfectly capable hands, sealed inside rigid, pressurized gloves that strip away fine dexterity and almost all sense of touch, while the helmet fights their vision with glare and a narrow field of view. The agency wants a way for the operator to control a tool or manipulator through intention, and to feel what that tool is doing.",
+    "topics": [
+      "Computer science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/looking-for-two-or-three-c90c09f7"
+  },
   "/methodological-perspectives-regarding-prison-education-1b38b96a": {
     "answered_at_utc": "2026-12-06T07:26:00.445Z",
     "first_seen_utc": "2026-12-06T07:27:09Z",
@@ -10858,6 +10950,98 @@
       "Earth science"
     ],
     "url": "https://sci-bot.ru/uses-of-sargassum-seaweed-5c00d94d"
+  },
+  "/using-participatory-design-to-integrate-17950f30": {
+    "answered_at_utc": "2026-12-06T21:09:12.249Z",
+    "first_seen_utc": "2026-12-06T21:12:12Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1016/j.ijcci.2021.100353",
+        "title": "Using participatory design to integrate stakeholder voices in the creation of a culturally relevant computing curriculum",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/15391523.2024.2402354",
+        "title": "An interaction analysis of a computer science co-design conversation on cultural relevance and its implications for design",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ijcci.2021.100353",
+        "title": "Using participatory design to integrate stakeholder voices in the creation of a culturally relevant computing curriculum",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/09523987.2024.2436742",
+        "title": "A framework to guide the design of culturally relevant computer science learning experiences",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/15391523.2024.2399278",
+        "title": "Questioning the why and the how: Collective transformative agency of experienced teachers co-designing a justice-oriented high school introductory computing program",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/15391523.2024.2402348",
+        "title": "Culturally-sustaining and revitalizing computer science education for Indigenous students",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/respect55273.2022.00010",
+        "title": "Teachers as Curriculum Co-designers: Supporting Professional Learning and Curriculum Implementation in a CSforAll RPP Project",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/15391523.2024.2399280",
+        "title": "Advancing culturally responsive-sustaining computer science through K-12 teacher professional development strategies",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/respect60069.2023.00037",
+        "title": "Culturally Sustaining-Revitalizing Approaches to Computer Science Education in Southern AZ",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11528-022-00820-y",
+        "title": "Ancestral Computing for Sustainability: Centering Indigenous Epistemologies in Researching Computer Science Education",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/15710882.2026.2616030",
+        "title": "Facilitating with care: reimagining participatory design through feminist ethics",
+        "year": 2026
+      },
+      {
+        "doi": "10.1145/2662155.2662197",
+        "title": "The culture question in participatory design",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.ijcci.2021.100353",
+        "title": "Using participatory design to integrate stakeholder voices in the creation of a culturally relevant computing curriculum",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/15710882.2025.2597895",
+        "title": "Co-designing with rural schools: a framework for designing nutrition learning material",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11423-023-10301-5",
+        "title": "Co-creating curriculum with students, teachers, and practitioners in a technology-enhanced environment",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "How can participatory design be used to integrate stakeholder voices in creating a culturally relevant computing curriculum?",
+      "Co-designing with teachers, families and community stakeholders to create culturally sustaining computer science curriculum in rural schools"
+    ],
+    "question": "Using participatory design to integrate stakeholder voices in the creation of a culturally relevant computing curriculum",
+    "topics": [
+      "Computer science",
+      "Education"
+    ],
+    "url": "https://sci-bot.ru/using-participatory-design-to-integrate-17950f30"
   },
   "/verify-these-3-citing-claims-b41ddeef": {
     "answered_at_utc": "2026-12-06T04:49:04.249Z",
