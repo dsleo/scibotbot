@@ -1450,6 +1450,106 @@
     ],
     "url": "https://sci-bot.ru/find-articles-journals-investigating-the-ead87f5c"
   },
+  "/find-original-research-articles-journals-6dfe6826": {
+    "answered_at_utc": "2026-12-06T11:38:08.513Z",
+    "first_seen_utc": "2026-12-06T11:38:47Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s11306-024-02121-2",
+        "title": "Analysis of the metabolic profile of humans naturally exposed to RF-EM radiation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/26896583.2020.1865027",
+        "title": "Longitudinal metabolic alterations in plasma of rats exposed to low doses of high linear energy transfer radiation",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/09553002.2025.2470225",
+        "title": "Potential biomarkers of chronic low-dose radiation exposure for nuclear medicine technologists",
+        "year": 2025
+      },
+      {
+        "doi": "10.1039/d1mo00399b",
+        "title": "An integrative chemometric approach and correlative metabolite networking of LC-MS and 1H NMR based urine metabolomics for radiation signatures",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/13510002.2015.1101891",
+        "title": "Redox status in workers occupationally exposed to long-term low levels of ionizing radiation: A pilot study",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/09553002.2023.2258194",
+        "title": "Redox dysregulation in imaging professionals occupationally exposed to ionizing and non-ionizing radiation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/09553002.2024.2387054",
+        "title": "Targeted lipidomics-based study of radiation-induced metabolite profiles changes in plasma of total body irradiation cases",
+        "year": 2024
+      },
+      {
+        "doi": "10.1002/stem.5530150722",
+        "title": "Investigation of the impact of radiation dose on hormones, biologically active metabolites and immunoglobulins in chernobyl accident recovery workers",
+        "year": 2009
+      },
+      {
+        "doi": "10.1177/0960327113482477",
+        "title": "Blood biomarkers in metal scrap workers accidentally exposed to ionizing radiation",
+        "year": 2013
+      },
+      {
+        "doi": "10.3390/antiox9090778",
+        "title": "Redox Status, Dose and Antioxidant Intake in Healthcare Workers Occupationally Exposed to Ionizing Radiation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s11306-016-1092-8",
+        "title": "Metabolomics reveals dose effects of low-dose chronic exposure to uranium in rats: identification of candidate biomarkers in urine samples",
+        "year": 2016
+      },
+      {
+        "doi": "10.1667/rr14091.1",
+        "title": "Global Metabolomic Identification of Long-Term Dose-Dependent Urinary Biomarkers in Nonhuman Primates Exposed to Ionizing Radiation",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/s12668-025-02111-1",
+        "title": "The Assessment of Biological and Physical Dosimetry for Monitoring Radiography Staff Exposed to Low Doses of Ionizing Radiation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1039/d2mo00274d",
+        "title": "Plasma metabolomic signatures from patients following high-dose total body irradiation",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Metabolomic alterations and metabolic biomarkers in workers occupationally exposed to chronic low-dose ionizing radiation",
+      "Serum metabolomics of hospital radiation workers chronically exposed to low-dose ionizing radiation using LC-MS",
+      "Urinary metabolomics profile of nuclear industry radiation workers occupationally exposed to low dose ionizing radiation",
+      "Metabolomic and lipidomic analysis of serum from hospital radiation technologists with chronic occupational radiation exposure",
+      "Metabolomic signature of chronic low dose radiation exposure in humans living in high natural background radiation areas",
+      "Metabolomics study of cyclotron and nuclear medicine staff exposed to neutron and gamma radiation measuring oxidative stress metabolites",
+      "Mass spectrometry based metabolomics reveals metabolic changes in serum of workers occupationally exposed to ionizing radiation",
+      "Nuclear power plant workers low dose radiation biomarkers metabolomics blood samples",
+      "Changes in amino acid and lipid metabolism in humans chronically exposed to low doses of ionizing radiation at workplace",
+      "UPLC-MS/MS targeted metabolomics of serum bile acids fatty acids and amino acids in radiation-exposed medical workers",
+      "Metabolic profile and oxidative stress markers in radiology technicians occupationally exposed to X-ray radiation",
+      "Metabolite alterations in nuclear fuel facility and uranium processing workers exposed to internally deposited radionuclides",
+      "Metabolomics of blood from people chronically exposed to low-dose ionizing radiation after the Chernobyl accident reveals altered energy and lipid metabolism",
+      "Occupational exposure to low-dose ionizing radiation and the human metabolome: interventional cardiologists and radiation therapists",
+      "Acylcarnitine and amino acid profiles in plasma of humans exposed to low dose ionizing radiation as markers of mitochondrial fatty acid oxidation",
+      "Metabolomics as a biomonitoring tool for occupational cohorts exposed to genotoxic and radiation hazards in hospitals and nuclear facilities"
+    ],
+    "question": "Find original research articles journals investigating metabolomic alterations and metabolic biomarkers in workers occupationally exposed to chronic low-dose ionizing radiation. Focus on serum, plasma, blood, and urinary metabolomics, including targeted and untargeted metabolomics, lipidomics, amino acid metabolism, energy metabolism, nucleotide metabolism, mitochondrial dysfunction, oxidative stress, and radiation-related metabolic disturbances. Prioritize studies involving cyclotron workers, nuclear medicine workers, nuclear industry workers, medical radiation workers, and workers exposed to neutron and gamma radiation. Include studies using LC-MS, LC-MS/MS, GC-MS, UHPLC-MS, and NMR spectroscopy. Exclude review articles, systematic reviews, and meta-analyses.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/find-original-research-articles-journals-6dfe6826"
+  },
   "/find-original-research-articles-journals-7df1712e": {
     "answered_at_utc": "2026-12-06T10:30:06.508Z",
     "first_seen_utc": "2026-12-06T10:38:06Z",
@@ -2542,6 +2642,119 @@
       "History"
     ],
     "url": "https://sci-bot.ru/i-want-to-find-three-fc9e7577"
+  },
+  "/identify-and-discuss-fully-the-ffa63c3e": {
+    "answered_at_utc": "2026-12-06T11:34:09.366Z",
+    "first_seen_utc": "2026-12-06T11:38:47Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/0260741820080107",
+        "title": "Television as an Agent for Change in Kenya",
+        "year": 1982
+      },
+      {
+        "doi": "10.1080/17531055.2012.669574",
+        "title": "Natural cultural sites of Kenya: changing contexts, changing meanings",
+        "year": 2012
+      },
+      {
+        "doi": "10.1080/0305006750110302",
+        "title": "Curriculum Innovations and Traditional Culture: A Case History of Kenya",
+        "year": 1975
+      },
+      {
+        "doi": "10.1080/03057920802351713",
+        "title": "Education and cultural hybridity: what cultural values should be imparted to students in Kenya?",
+        "year": 2009
+      },
+      {
+        "doi": "10.1080/18146627.2024.2396599",
+        "title": "Changing Life Values, Constraints, and Agency—A Case Study of Pastoral Muslim Schoolgirls in Wardei Community in Kenya",
+        "year": 2024
+      },
+      {
+        "doi": "10.1386/jams.9.2.277_1",
+        "title": "Social media, youth and everyday life in Kenya",
+        "year": 2017
+      },
+      {
+        "doi": "10.1111/socf.12452",
+        "title": "When Family Replaced Friendship: Mobile Communication and Network Change in Kenya",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/13621025.2018.1494903",
+        "title": "Pentecostal intimacies: women and intimate citizenship in the ministry of repentance and holiness in Kenya",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/13504630500161490",
+        "title": "Age, Power and Sex in Modern Kenya: A Tale of Two Marriages",
+        "year": 2005
+      },
+      {
+        "doi": "10.1080/0376835x.2017.1318701",
+        "title": "Comparing family changes in two rural areas of Kenya: Past legacies and present realities",
+        "year": 2017
+      },
+      {
+        "doi": "10.1177/0002716213480792",
+        "title": "Dimensions of Rural-to-Urban Migration and Premarital Pregnancy in Kenya",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.sciaf.2021.e00881",
+        "title": "The evolving cultural values and their implications on the Maasai Pastoralists, Kajiado County, Kenya",
+        "year": 2021
+      },
+      {
+        "doi": "10.1525/ae.2001.28.4.881",
+        "title": "The Maasai and the Lion King: Authenticity, Nationalism, and Globalization in African Tourism",
+        "year": 2001
+      },
+      {
+        "doi": "10.1080/00020184.2018.1452860",
+        "title": "Alternative Rites of Passage: Faith, rights, and performance in FGM/C abandonment campaigns in Kenya",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/13691058.2018.1449890",
+        "title": "Understanding different positions on female genital cutting among Maasai and Samburu communities in Kenya: a cultural psychological perspective",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/13696815.2015.1117962",
+        "title": "Sheng: the expanding domains of an urban youth vernacular",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/18125980.2016.1249159",
+        "title": "Popular music and identity formation among Kenyan youth",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/13504630.2025.2545997",
+        "title": "Masculine authority and climate adaptation in pastoralist Kenya",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "What are the major agents of cultural change in Kenya?",
+      "How has formal schooling and education transformed traditional cultural practices and values in Kenya?",
+      "How are mobile phones and social media changing social and cultural life in Kenya?",
+      "How has Pentecostal Christianity reshaped cultural practices, marriage and gender relations in Kenya?",
+      "How does rural-to-urban migration and urbanisation change family structures and cultural practices in Kenya?",
+      "How does tourism and the commodification of culture affect Maasai cultural practices and identity in Kenya?",
+      "How do women's rights organisations and alternative rites of passage campaigns change female genital cutting practices in Kenya?",
+      "How does globalisation and popular culture shape youth identities and language use in urban Kenya?"
+    ],
+    "question": "Identify and discuss fully the major agents of cultural change in Kenya",
+    "topics": [
+      "Humanities",
+      "History"
+    ],
+    "url": "https://sci-bot.ru/identify-and-discuss-fully-the-ffa63c3e"
   },
   "/investigate-recent-research-published-between-ea3a0059": {
     "answered_at_utc": "2026-12-06T03:11:05.326Z",
