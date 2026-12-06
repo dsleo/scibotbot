@@ -289,6 +289,114 @@
     ],
     "url": "https://sci-bot.ru/find-articles-describing-medical-cyclotrons-9c72d41b"
   },
+  "/find-articles-journals-investigating-the-ead87f5c": {
+    "answered_at_utc": "2026-12-06T02:46:55.999Z",
+    "first_seen_utc": "2026-12-06T02:55:58Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.13075/ijomeh.1896.01992",
+        "title": "Exposure to ionizing radiation by service personnel working with cyclotrons used to produce radiopharmaceuticals in PET diagnostics",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/09553002.2019.1571255",
+        "title": "Chronic low dose exposure of hospital workers to ionizing radiation leads to increased micronuclei frequency and reduced antioxidants in their peripheral blood lymphocytes",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.nucmedbio.2009.02.003",
+        "title": "Evaluation of the genotoxic effects of chronic low-dose ionizing radiation exposure on nuclear medicine workers",
+        "year": 2009
+      },
+      {
+        "doi": "10.1080/09553002.2025.2470225",
+        "title": "Potential biomarkers of chronic low-dose radiation exposure for nuclear medicine technologists",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/rpd/ncq588",
+        "title": "Workplace monitoring of mixed neutron-photon radiation fields and its contribution to external dosimetry",
+        "year": 2011
+      },
+      {
+        "doi": "10.1093/rpd/ncaa012",
+        "title": "LEVELS OF EXPOSURE TO IONIZING RADIATION AMONG THE PERSONNEL ENGAGED IN CYCLOTRON OPERATION AND THE PERSONNEL ENGAGED IN THE PRODUCTION OF RADIOPHARMACEUTICALS, BASED ON RADIATION MONITORING SYSTEM",
+        "year": 2020
+      },
+      {
+        "doi": "10.1667/0033-7587(2001)155[0417:cabfis]2.0.co;2",
+        "title": "Cytogenetic Analyses by FluorescenceIn SituHybridization (FISH) in Hospital Workers Occupationally Exposed to Low Levels of Ionizing Radiation",
+        "year": 2001
+      },
+      {
+        "doi": "10.1539/joh.14-0154-oa",
+        "title": "Evaluation of DNA damage in lymphocytes of radiology personnel by comet assay",
+        "year": 2015
+      },
+      {
+        "doi": "10.1093/rpd/ncac033",
+        "title": "THE INFLUENCE OF LOW-DOSE OCCUPATIONAL RADIATION EXPOSURE ON PERIPHERAL BLOOD CELLS IN A COHORT OF CHINESE MEDICAL RADIATION WORKERS",
+        "year": 2022
+      },
+      {
+        "doi": "10.1093/occmed/kqaa130",
+        "title": "Occupational low-dose irradiation and cancer risk among medical radiation workers",
+        "year": 2020
+      },
+      {
+        "doi": "10.1161/circinterventions.115.003273",
+        "title": "Occupational Health Risks in Cardiac Catheterization Laboratory Workers",
+        "year": 2016
+      },
+      {
+        "doi": "10.1097/hp.0b013e3181ad8192",
+        "title": "INTAKE RISK AND DOSE EVALUATION METHODS FOR WORKERS IN RADIOCHEMISTRY LABS OF A MEDICAL CYCLOTRON FACILITY",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.mrgentox.2020.503152",
+        "title": "Antioxidant status and cytogenetic damage in hospital workers occupationally exposed to low dose ionizing radiation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1177/0146645315623158",
+        "title": "Evidence for variation in human radiosensitivity and its potential impact on radiological protection",
+        "year": 2016
+      },
+      {
+        "doi": "10.1093/occmed/49.6.353",
+        "title": "Radiation-induced chromosomal aberrations and haematological alterations in hospital workers",
+        "year": 1999
+      },
+      {
+        "doi": "10.1038/s41598-023-42139-5",
+        "title": "Effects of low-dose ionizing radiation on genomic instability in interventional radiology workers",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "biological and health effects of occupational ionizing radiation exposure among workers in medical cyclotron facilities",
+      "chromosomal aberrations and micronuclei in medical radiation workers chronically exposed to low doses of ionizing radiation",
+      "genotoxic effects and DNA damage in nuclear medicine workers chronically exposed to low-dose ionizing radiation",
+      "neutron and photon mixed radiation fields occupational exposure cyclotron workers biological dosimetry",
+      "radiation exposure and neutron dose to staff working at a PET cyclotron facility",
+      "chromosome translocations detected by FISH in peripheral lymphocytes of occupationally exposed radiation workers",
+      "individual radiosensitivity and DNA repair capacity in occupationally radiation-exposed hospital workers",
+      "DNA damage and repair in peripheral blood lymphocytes of radiation workers assessed by comet assay and gamma-H2AX",
+      "hematological alterations and blood cell changes in medical radiation workers chronically exposed to low dose ionizing radiation",
+      "long-term health effects and cancer risk among medical radiation workers occupationally exposed to low-dose ionizing radiation",
+      "cataract and cardiovascular disease risk in medical radiation workers with chronic low-dose occupational exposure",
+      "cytogenetic damage in cyclotron workers occupationally exposed to neutrons and gamma radiation",
+      "inter-individual variation in radiosensitivity biomarkers among occupationally exposed medical radiation workers"
+    ],
+    "question": "Find articles journals investigating the biological and health effects of occupational ionizing radiation exposure among workers in medical cyclotron facilities. Focus on chronic low-dose radiation exposure, mixed neutron and photon radiation fields, chromosomal aberrations, chromosome translocations, micronuclei, DNA damage, oxidative stress, individual radiosensitivity, hematological alterations, and long-term health effects.",
+    "topics": [
+      "Biomedicine",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/find-articles-journals-investigating-the-ead87f5c"
+  },
   "/from-oikonomia-to-political-economy-9cf7eb42": {
     "answered_at_utc": "2026-12-06T00:59:29.471Z",
     "first_seen_utc": "2026-12-06T01:05:20Z",
