@@ -305,6 +305,94 @@
     ],
     "url": "https://sci-bot.ru/conduct-a-critical-scientific-review-f8a5d26b"
   },
+  "/diet-and-predatory-behaviour-of-4d9af8d4": {
+    "answered_at_utc": "2026-12-06T08:18:30.619Z",
+    "first_seen_utc": "2026-12-06T08:27:46Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.3856/vol45-issue3-fulltext-8",
+        "title": "Feeding ecology of the green turtle Chelonia mydas in northern Peru",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s00227-013-2339-9",
+        "title": "A jellyfish diet for the herbivorous green turtle Chelonia mydas in the temperate SW Atlantic",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/s00227-020-03786-8",
+        "title": "A global review of green turtle diet: sea surface temperature as a potential driver of omnivory levels",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s00227-025-04700-w",
+        "title": "Seasonally migrating juvenile green turtles (Chelonia mydas) feeding on gelatinous prey exhibit better nutritional status than resident herbivorous individuals",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.marenvres.2024.106529",
+        "title": "Fine-scale foraging ecology and habitat use of sympatric green and hawksbill turtles in the Western Indian ocean",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s00227-023-04385-z",
+        "title": "The foraging ecology of green turtles (Chelonia mydas) in New Caledonia",
+        "year": 2024
+      },
+      {
+        "doi": "10.1002/ecs2.3479",
+        "title": "Large‐scale patterns of green turtle trophic ecology in the eastern Pacific Ocean",
+        "year": 2021
+      },
+      {
+        "doi": "10.1017/s0025315402006689",
+        "title": "Novel insights into green sea turtle behaviour using animal-borne video cameras",
+        "year": 2002
+      },
+      {
+        "doi": "10.4031/002533207787441953",
+        "title": "Using Animal-Borne Imaging to Assess Green Turtle (Chelonia mydas) Foraging Ecology in Moreton Bay, Australia",
+        "year": 2007
+      },
+      {
+        "doi": "10.1038/srep28015",
+        "title": "The feeding habit of sea turtles influences their reaction to artificial marine debris",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.gecco.2020.e01417",
+        "title": "Animal-borne video reveals atypical behaviour in provisioned green turtles: A global perspective of a widespread tourist activity",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jembe.2007.12.013",
+        "title": "A review of lethal and non-lethal effects of predators on adult marine turtles",
+        "year": 2008
+      },
+      {
+        "doi": "10.1371/journal.pone.0051927",
+        "title": "A Comparison of the Seasonal Movements of Tiger Sharks and Green Turtles Provides Insight into Their Predator-Prey Relationship",
+        "year": 2012
+      }
+    ],
+    "queries": [
+      "What is the diet and predatory behaviour of the green sea turtle Chelonia mydas?",
+      "Do green sea turtles actively hunt and prey on fish and invertebrates rather than only grazing?",
+      "Green turtles feeding on fish and invertebrates in Fiji: an omnivorous diet revealed by stomach contents and stable isotopes",
+      "Direct underwater observations of green turtles capturing and eating jellyfish and other animal prey",
+      "Observations of green sea turtles attacking, catching and eating fish or seabirds as prey",
+      "How do tiger sharks and other predators influence green turtle foraging behaviour and habitat use?",
+      "Green turtle diet in Fiji includes fish and marine invertebrates",
+      "Diet of green turtles Chelonia mydas in Fiji: evidence of omnivory and fish consumption"
+    ],
+    "question": "Diet and predatory behaviour of Chelonia mydas",
+    "topics": [
+      "Biomedicine",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/diet-and-predatory-behaviour-of-4d9af8d4"
+  },
   "/diet-of-aulostomus-strigosus-a10b3aa1": {
     "answered_at_utc": "2026-12-06T07:18:34.816Z",
     "first_seen_utc": "2026-12-06T07:27:09Z",
@@ -1492,6 +1580,93 @@
       "Psychology"
     ],
     "url": "https://sci-bot.ru/give-me-research-into-why-905918a0"
+  },
+  "/having-a-hard-time-finding-2ed187d6": {
+    "answered_at_utc": "2026-12-06T08:27:29.451Z",
+    "first_seen_utc": "2026-12-06T08:27:46Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41597-025-05035-3",
+        "title": "The OPS-SAT benchmark for detecting anomalies in satellite telemetry",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41597-025-05751-w",
+        "title": "Correction: The OPS-SAT benchmark for detecting anomalies in satellite telemetry",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s42064-023-0196-y",
+        "title": "The OPS-SAT case: A data-centric competition for onboard satellite image classification",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/edis63605.2024.10783288",
+        "title": "Detection and Prediction of Satellite Telemetry Anomalies",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/aero55745.2023.10115783",
+        "title": "Spacecraft Time-Series Online Anomaly Detection Using Deep Learning",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00521-023-08213-9",
+        "title": "Spacecraft anomaly detection with attention temporal convolution networks",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s42952-025-00347-x",
+        "title": "On the use of supervised anomaly detection algorithms for extremely imbalanced data",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s42486-024-00160-1",
+        "title": "A novel asymmetric loss function for deep clustering-based health monitoring and anomaly detection for spacecraft telemetry",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/issre62328.2024.00017",
+        "title": "TimeSeriesBench: An Industrial-Grade Benchmark for Time Series Anomaly Detection Models",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11760-024-03797-8",
+        "title": "Positive and unlabeled learning on generating strategy for weakly anomaly detection",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.patrec.2022.12.009",
+        "title": "Active anomaly detection based on deep one-class classification",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Look ma, no ground truth! On building supervised anomaly detection from OPS-SAT telemetry",
+      "Look ma no ground truth supervised anomaly detection from satellite telemetry without labels",
+      "Look ma no ground truth",
+      "Kotowski Ruszczak Nalepa OPS-SAT telemetry anomaly detection dataset",
+      "Building supervised anomaly detection from OPS-SAT telemetry using pseudo labels and expert annotations",
+      "No ground truth anomaly detection in satellite telemetry with supervised learning and onboard deployment",
+      "On building supervised anomaly detection from OPS-SAT telemetry",
+      "Bogdan Ruszczak OPS-SAT anomaly detection onboard satellite experiment",
+      "OPS-SAT-AD dataset benchmark anomaly detection satellite telemetry preprint",
+      "Machine learning anomaly detection validated on board OPS-SAT satellite",
+      "data-driven anomaly detection on board OPS-SAT CubeSat experiment with ground truth labels",
+      "arXiv preprint about building supervised anomaly detection from OPS-SAT telemetry by Ruszczak Kotowski Evans Nalepa",
+      "OPSSAT-AD dataset Zenodo repository telemetry segments anomaly labels",
+      "Evaluation pitfalls and label errors in time series anomaly detection benchmarks",
+      "Current time series anomaly detection benchmarks are flawed and should not be used",
+      "Positive and unlabeled learning for anomaly detection when only a few labeled anomalies are available",
+      "OPSSAT-AD telemetry benchmark dataset 10.5281/zenodo"
+    ],
+    "question": "having a hard time finding Look ma, no ground truth! On building supervised anomaly detection from OPS-SAT telemetry",
+    "topics": [
+      "Computer science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/having-a-hard-time-finding-2ed187d6"
   },
   "/how-do-they-get-from-697d064e": {
     "answered_at_utc": "2026-12-06T06:58:10.726Z",
@@ -2828,6 +3003,75 @@
       "Psychology"
     ],
     "url": "https://sci-bot.ru/revue-de-littrature-sur-le-ee723c7b"
+  },
+  "/search-for-recent-scientific-articles-175ac785": {
+    "answered_at_utc": "2026-12-06T08:22:10.721Z",
+    "first_seen_utc": "2026-12-06T08:27:46Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1007/s12665-022-10678-1",
+        "title": "Mineralogical and geochemical characterization of the tailings from the former lead–zinc flotation plant of Boquira mine, Brazil",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s10653-023-01513-y",
+        "title": "Mineralogical and chemical characterization of mining waste and utilization for carbon sequestration through mineral carbonation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s12665-023-10838-x",
+        "title": "ERT-assisted assessment of geochemical characteristics of tailings profile and environmental risks of heavy metals: a study on a typical sulfide tailings pond",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.sciaf.2024.e02350",
+        "title": "Geochemical characterization of waste rock dump and its potential to predict acid mine drainage",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jhazmat.2022.128778",
+        "title": "Controlling microbial arsenite oxidation and mobilization in arsenite-adsorbed iron minerals: The Influence of pH conditions and mineralogical composition",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s11356-023-30357-3",
+        "title": "Statistics in identifying factors that control the geochemical distribution of potentially polluting elements over a tailings pond surface: a case study",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11356-023-27896-0",
+        "title": "Reducing toxic element leaching in mine tailings with natural zeolite clinoptilolite",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11368-024-03812-y",
+        "title": "Optimizing biological and physicochemical properties of acidic mine tailings through combined organo-mineral amendments and topsoil application",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/b978-0-323-91283-9.00003-1",
+        "title": "Geochemical evaluation of sulfidic tailings and cemented paste backfill with respect to environmental impacts",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11356-023-26933-2",
+        "title": "Evaluation on leachability of heavy metals from tailings: risk factor identification and cumulative influence",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Chemical and mineralogical characterization of mine tailings and their environmental stability",
+      "Secondary iron oxide and sulfate minerals controlling arsenic and metal mobility in weathered sulfide mine tailings",
+      "Particle size fractions control the distribution and bioavailability of potentially toxic elements in mine tailings",
+      "Iron ore tailings mineralogy goethite hematite and silicate minerals controlling trace element release"
+    ],
+    "question": "Search for recent scientific articles published between 2022 and 2026 investigating the chemical, mineralogical, and geochemical characterization of mine tailings. Focus on mineral phases, sulfide minerals, iron oxides, silicates, potentially toxic elements, particle size distribution, and their influence on environmental stability and remediation strategies.",
+    "topics": [
+      "Earth science",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/search-for-recent-scientific-articles-175ac785"
   },
   "/sebagai-seorang-akademisi-dan-praktisi-95cc6b97": {
     "answered_at_utc": "2026-12-06T04:34:13.507Z",
