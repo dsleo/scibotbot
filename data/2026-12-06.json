@@ -4855,6 +4855,121 @@
     ],
     "url": "https://sci-bot.ru/i-am-looking-for-advancements-bc9c7ea4"
   },
+  "/i-am-writing-a-machine-765d24e5": {
+    "answered_at_utc": "2026-12-06T17:59:03.029Z",
+    "first_seen_utc": "2026-12-06T18:00:12Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.catena.2022.106862",
+        "title": "Using homosoils to enrich sparse soil data infrastructure: An example from Mali",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11104-024-06568-z",
+        "title": "Emerging ecological trends in West Africa: implications on soil organic matter and other soil quality indicators",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s43017-021-00243-y",
+        "title": "Predicting agricultural soil carbon using machine learning",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s13369-022-07575-x",
+        "title": "Prediction of Soil Organic Matter with Deep Learning",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.geoderma.2025.117223",
+        "title": "The problematic case of data leakage: A case for leave-profile-out cross-validation in 3-dimensional digital soil mapping",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.geodrs.2024.e00766",
+        "title": "Influence of sample size, model selection, and land use on prediction accuracy of soil properties",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.grj.2017.06.001",
+        "title": "Soil legacy data rescue via GlobalSoilMap and other international and national initiatives",
+        "year": 2017
+      },
+      {
+        "doi": "10.1111/j.1475-2743.2009.00202.x",
+        "title": "Harmonized soil profile data for applications at global and continental scales: updates to the WISE database",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.chemosphere.2006.04.051",
+        "title": "Fabricating data: How substituting values for nondetects can ruin results, and what can be done about it",
+        "year": 2006
+      },
+      {
+        "doi": "10.1021/es071301c",
+        "title": "Evaluation of Statistical Treatments of Left-Censored Environmental Data using Coincident Uncensored Data Sets: I. Summary Statistics",
+        "year": 2008
+      },
+      {
+        "doi": "10.1007/s10705-023-10303-y",
+        "title": "Spatial prediction of soil micronutrients using machine learning algorithms integrated with multiple digital covariates",
+        "year": 2023
+      },
+      {
+        "doi": "10.1371/journal.pone.0125814",
+        "title": "Mapping Soil Properties of Africa at 250 m Resolution: Random Forests Significantly Improve Current Predictions",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.geodrs.2023.e00614",
+        "title": "Predicting soil carbon stock in remote areas of the Central Amazon region using machine learning techniques",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41597-024-03213-3",
+        "title": "A dataset for soil organic carbon in agricultural systems for the Southeast Asia region",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41467-020-18321-y",
+        "title": "Spatial validation reveals poor predictive performance of large-scale ecological mapping models",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.ecolmodel.2021.109692",
+        "title": "Spatial cross-validation is not the right way to evaluate map accuracy",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s11430-022-1032-2",
+        "title": "An empirical approach to predict regional organic carbon in deep soils",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s12145-024-01298-3",
+        "title": "Quantification and mapping of the carbon sequestration potential of soils via a quantile regression forest model",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "DATA4C harmonized tropical soil dataset soil organic carbon database West Africa",
+      "machine learning prediction of soil organic carbon from soil physicochemical properties texture pH cation exchange capacity nitrogen",
+      "spatial cross-validation overestimates prediction accuracy in digital soil mapping compared to random cross-validation",
+      "WoSIS global soil profile database harmonized soil data quality and data gaps Africa",
+      "treating values below the detection limit censored data in soil and environmental chemistry statistical methods substitution",
+      "imputation of missing values in soil property datasets before machine learning modelling",
+      "predicting soil organic carbon in tropical and sub-Saharan African soils using random forest with soil texture pH and climate covariates",
+      "DATA4C database soil carbon data tropical countries open access dataset description",
+      "spatial cross-validation reveals overoptimistic performance of large-scale ecological and carbon mapping models under spatial autocorrelation",
+      "estimating soil organic carbon from routinely measured soil properties such as clay content pH cation exchange capacity and total nitrogen using regression models"
+    ],
+    "question": "I am writing a machine learning paper that predicts soil organic carbon (Corg) from the DATA4C tropical soil dataset (31,980 samples, 58 tropical countries, 2002–2022), using predictors Ntot, CECCobalti, pHwater, Clays, and TotalSilt. Find related literature on two fronts: (1) the data: studies using or benchmarking soil databases such as DATA4C and WoSIS, especially tropical soil datasets and their documented limitations (censored below-LOD values, missing sampling depth, uneven country coverage); and (2) the methods: machine learning studies predicting soil organic carbon or Corg from soil physicochemical properties (texture, pH, CEC, nitrogen), including common preprocessing choices (handling sub-detection-limit values, imputation of missing predictors), model choices, and validation designs such as spatial or country-grouped cross-validation. For each relevant paper, give the citation, a one-sentence summary of what it did, and note which of my variables or cleaning decisions it supports or challenges.",
+    "topics": [
+      "Computer science",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/i-am-writing-a-machine-765d24e5"
+  },
   "/i-want-to-check-if-37f10a51": {
     "answered_at_utc": "2026-12-06T17:35:28.696Z",
     "first_seen_utc": "2026-12-06T17:40:13Z",
@@ -6612,6 +6727,94 @@
       "History"
     ],
     "url": "https://sci-bot.ru/peut-on-parler-de-colonisation-a92cfd0b"
+  },
+  "/please-help-me-make-a-7f0f92ef": {
+    "answered_at_utc": "2026-12-06T17:50:50.667Z",
+    "first_seen_utc": "2026-12-06T18:00:12Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/idh.12539",
+        "title": "Efficacy of erythritol powder air‐polishing in active and supportive periodontal therapy: A systematic review and meta‐analysis",
+        "year": 2021
+      },
+      {
+        "doi": "10.1111/jcpe.12289",
+        "title": "Subgingival air‐polishing with erythritol during periodontal maintenance",
+        "year": 2014
+      },
+      {
+        "doi": "10.1111/idh.12835",
+        "title": "Impact of air‐polishing with erythritol on exposed root dentin: A randomized clinical trial",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.cden.2015.06.010",
+        "title": "Does Gingival Recession Require Surgical Treatment?",
+        "year": 2015
+      },
+      {
+        "doi": "10.1111/idh.12812",
+        "title": "Air‐polishing followed by ultrasonic calculus removal for the treatment of gingivitis: A 12‐month, split‐mouth randomized controlled clinical trial",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/idh.12537",
+        "title": "Clinical evaluation of air polishing with erythritol powder followed by ultrasonic calculus removal versus conventional ultrasonic debridement and rubber cup polishing for the treatment of gingivitis: A split‐mouth randomized controlled clinical trial",
+        "year": 2021
+      },
+      {
+        "doi": "10.1034/j.1600-051x.29.s3.10.x",
+        "title": "A systematic review of the prevalence of root sensitivity following periodontal therapy",
+        "year": 2002
+      },
+      {
+        "doi": "10.1902/jop.2014.140539",
+        "title": "Bruxism Is Unlikely to Cause Damage to the Periodontium: Findings From a Systematic Literature Assessment",
+        "year": 2015
+      },
+      {
+        "doi": "10.1002/jper.20-0598",
+        "title": "Occlusal trauma is associated with periodontitis: A retrospective case‐control study",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s00784-025-06282-9",
+        "title": "Varying responses to periodontal treatment in different extent of plaque-induced gingivitis: a prospective cohort study",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/idh.12120",
+        "title": "A systematic review on the effects of air polishing devices on oral tissues",
+        "year": 2015
+      },
+      {
+        "doi": "10.1902/jop.2014.130629",
+        "title": "Three‐Dimensional Defect Evaluation of Air Polishing on Extracted Human Roots",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.jdent.2020.103498",
+        "title": "Effect of desensitizing agents on dentin hypersensitivity after non-surgical periodontal therapy: A systematic review and meta-analysis",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "Is erythritol powder air polishing safe and effective for removing subgingival biofilm in patients with gingival recession and dentin hypersensitivity?",
+      "How does air polishing with erythritol powder affect dentin and cementum surface loss and does it cause or worsen root hypersensitivity?",
+      "Does professional removal of supragingival calculus and biofilm reduce gingival inflammation and stop further gingival recession?",
+      "Can air polishing alone remove dental calculus or is subsequent ultrasonic instrumentation required for calculus removal in the treatment of gingivitis?",
+      "How common is dentin hypersensitivity after scaling and root planing and how can it be prevented or managed?",
+      "Does occlusal trauma or bruxism cause periodontal attachment loss and gingival recession, and does occlusal adjustment improve periodontal outcomes?",
+      "Does gingival inflammation resolution after nonsurgical periodontal therapy cause gingival shrinkage and apparent increase of recession?",
+      "Does air polishing with glycine or erythritol powder reduce dentin hypersensitivity in patients with exposed root surfaces?",
+      "Which desensitizing agents are most effective for managing dentin hypersensitivity in patients with exposed root surfaces?"
+    ],
+    "question": "Please help me make a clinical decision. A patient has a restoration with a flat contour, which triggered parafunctional habits and pain. Her muscles have now relaxed, but the contact point still requires adjustment. The patient also has some deposits on her teeth; she is experiencing progressive gingival recession due to calculus at the gum line, which has made the area sensitive. Should I proceed with a cleaning using erythritol powder and scaling in the affected areas, or should I wait two months—until the contact points are corrected and the situation has stabilized—before performing the cleaning?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/please-help-me-make-a-7f0f92ef"
   },
   "/post-feminism-1734136d": {
     "answered_at_utc": "2026-12-06T07:58:12.373Z",
@@ -8528,6 +8731,99 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/systematic-literature-review-of-published-e57a5ff9"
+  },
+  "/the-impact-of-digitalization-on-6b472bc1": {
+    "answered_at_utc": "2026-12-06T17:54:38.722Z",
+    "first_seen_utc": "2026-12-06T18:00:12Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s13198-023-01949-6",
+        "title": "Influences of Indian postal service quality factors on customer satisfaction amidst Covid-19 pandemic: an empirical study",
+        "year": 2023
+      },
+      {
+        "doi": "10.2139/ssrn.3346379",
+        "title": "The Transformation of Postal Services in Light of Technological Developments and Users’ Needs",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/13675567.2017.1288712",
+        "title": "Providing solution to last mile challenges in postal operations",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.retrec.2024.101446",
+        "title": "Innovations in last mile logistics: Towards inclusivity, resilience and sustainability",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.actpsy.2024.104462",
+        "title": "Last-mile delivery during COVID-19: A systematic review of parcel locker adoption and consumer experience",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jbusres.2017.11.033",
+        "title": "What's in the parcel locker? Exploring customer value in e-commerce last mile delivery",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/14783363.2013.807681",
+        "title": "The influence of electronic service quality on loyalty in postal services: the mediating role of satisfaction",
+        "year": 2013
+      },
+      {
+        "doi": "10.1108/01409171311306391",
+        "title": "The paths from service quality dimensions to customer loyalty",
+        "year": 2013
+      },
+      {
+        "doi": "10.1017/s1474746415000391",
+        "title": "Changing Service Provision in Rural Areas and the Possible Impact on Older People: A Case Example of Compulsory Post Office Closures and Outreach Services in England",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.jup.2021.101189",
+        "title": "Strategies to reduce postal network access points: from demographic to spatial distribution criteria",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/10580530.2016.1220216",
+        "title": "Are U.K. Citizens Satisfied With E-Government Services? Identifying and Testing Antecedents of Satisfaction",
+        "year": 2016
+      },
+      {
+        "doi": "10.3390/su12219088",
+        "title": "Trust in Courier Services and Its Antecedents as a Determinant of Perceived Service Quality and Future Intention to Use Courier Service",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/16258312.2025.2452148",
+        "title": "Connecting the dots: investigating the relationships between customer preferences, innovation and last-mile delivery adoption: a mediated model",
+        "year": 2025
+      },
+      {
+        "doi": "10.1179/102452910x12837703615490",
+        "title": "Financial Inclusion and Social Protection: A Case for India Post",
+        "year": 2010
+      }
+    ],
+    "queries": [
+      "How does digitalization affect customer experience in postal services?",
+      "Digital transformation strategies of postal operators and omnichannel customer experience in last-mile parcel delivery",
+      "Customer satisfaction and adoption of parcel lockers and self-service technologies in postal delivery",
+      "Electronic service quality and customer loyalty in postal and courier delivery companies",
+      "Digital inclusion of older adults and vulnerable customers using post office digital services",
+      "Post offices as access points for electronic government services and citizen satisfaction",
+      "Real-time parcel tracking information and mobile applications influence customer experience and trust in delivery services",
+      "Digitization of postal financial services and financial inclusion through post office networks"
+    ],
+    "question": "THE IMPACT OF DIGITALIZATION ON CUSTOMER EXPERIENCE IN POSTAL SERVICES.",
+    "topics": [
+      "Economics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/the-impact-of-digitalization-on-6b472bc1"
   },
   "/the-innovation-paradox-of-tax-ba348807": {
     "answered_at_utc": "2026-12-06T14:40:43.116Z",
