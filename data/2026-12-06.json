@@ -3028,6 +3028,96 @@
     ],
     "url": "https://sci-bot.ru/how-do-they-get-from-697d064e"
   },
+  "/i-am-looking-for-advancements-bc9c7ea4": {
+    "answered_at_utc": "2026-12-06T12:37:18.281Z",
+    "first_seen_utc": "2026-12-06T12:38:42Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.euromechsol.2025.105634",
+        "title": "Modeling the biomechanical properties of soft biological tissues: Constitutive theories",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11071-024-09754-x",
+        "title": "Dynamic modeling of three-dimensional muscle wrapping based on absolute nodal coordinate formulation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ijnonlinmec.2020.103662",
+        "title": "Usability of finite elements based on the absolute nodal coordinate formulation for deformation analysis of the Achilles tendon",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.ijnonlinmec.2014.06.010",
+        "title": "Modeling the dynamics of filaments for medical applications",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s11044-022-09852-x",
+        "title": "Predictive multibody dynamic simulation of human neuromusculoskeletal systems: a review",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/rbme.2017.2773521",
+        "title": "Deformable Models for Surgical Simulation: A Survey",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s44287-024-00025-w",
+        "title": "A roadmap for the development of human body digital twins",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jbiomech.2023.111893",
+        "title": "Quantification of soft tissue artifacts using CT registration and subject-specific multibody modeling",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11044-015-9476-5",
+        "title": "Nonlinear model order reduction for flexible multibody dynamics: a modal derivatives approach",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/10255842.2020.1761960",
+        "title": "Prediction of patellofemoral joint kinematics and contact through co-simulation of rigid body dynamics and nonlinear finite element analysis",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.piutam.2017.03.003",
+        "title": "Soft Machines: Challenges to Computational Dynamics",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.actbio.2026.02.022",
+        "title": "State-of-the-art and tomorrow’s challenges and opportunities in constitutive modeling of soft biological tissues with a focus on arterial, cardiac and brain biomechanics",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s11044-023-09876-x",
+        "title": "Multibody dynamics modeling of human mandibular musculoskeletal system and its applications in surgical planning",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "mathematical modelling of flexible soft bodies in multibody dynamics of human organs and tissue",
+      "absolute nodal coordinate formulation for modeling soft tissue deformation in flexible multibody systems",
+      "Cosserat rod model of surgical suture and soft tissue interaction for real-time simulation",
+      "musculoskeletal multibody dynamics with deformable ligaments and cartilage contact modeling of human joints",
+      "real-time reduced-order and data-driven surrogate models of soft organ deformation for surgical simulation",
+      "digital twin patient-specific biomechanical model of organs for clinical decision support",
+      "constitutive artificial neural networks for automated discovery of soft tissue material models",
+      "model order reduction and component mode synthesis for flexible multibody systems with large deformations",
+      "absolute nodal coordinate formulation solid and shell elements for nearly incompressible hyperelastic bodies",
+      "co-simulation coupling multibody dynamics with finite element models of soft tissue in biomechanical systems",
+      "review of flexible multibody dynamics methods for biomechanical soft tissue simulation with large deformations and contact"
+    ],
+    "question": "I am looking for advancements in mathematical modelling of flexible bodies (soft bodies) in multibody dynamics systems of human organs and tissue",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/i-am-looking-for-advancements-bc9c7ea4"
+  },
   "/i-want-to-find-three-fc9e7577": {
     "answered_at_utc": "2026-12-06T09:05:15.948Z",
     "first_seen_utc": "2026-12-06T09:07:51Z",
