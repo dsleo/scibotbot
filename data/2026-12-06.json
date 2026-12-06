@@ -2714,6 +2714,82 @@
     ],
     "url": "https://sci-bot.ru/having-a-hard-time-finding-2ed187d6"
   },
+  "/having-a-hard-time-finding-df3e3e36": {
+    "answered_at_utc": "2026-12-06T12:10:42.089Z",
+    "first_seen_utc": "2026-12-06T12:19:02Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41597-025-05035-3",
+        "title": "The OPS-SAT benchmark for detecting anomalies in satellite telemetry",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41597-025-05751-w",
+        "title": "Correction: The OPS-SAT benchmark for detecting anomalies in satellite telemetry",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s42064-023-0196-y",
+        "title": "The OPS-SAT case: A data-centric competition for onboard satellite image classification",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/edis63605.2024.10783288",
+        "title": "Detection and Prediction of Satellite Telemetry Anomalies",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s42486-024-00160-1",
+        "title": "A novel asymmetric loss function for deep clustering-based health monitoring and anomaly detection for spacecraft telemetry",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/aero55745.2023.10115783",
+        "title": "Spacecraft Time-Series Online Anomaly Detection Using Deep Learning",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/issre62328.2024.00017",
+        "title": "TimeSeriesBench: An Industrial-Grade Benchmark for Time Series Anomaly Detection Models",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/icassp49357.2023.10095163",
+        "title": "Smoothing Point Adjustment-Based Evaluation of Time Series Anomaly Detection",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s42452-025-07312-7",
+        "title": "A comprehensive survey on techniques, challenges, evaluation metrics and applications of deep learning models for anomaly detection",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00521-023-08213-9",
+        "title": "Spacecraft anomaly detection with attention temporal convolution networks",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/space63117.2024.10667898",
+        "title": "SADDLE: Spacecraft Anomaly Detection using Deep Learning",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Look ma, no ground truth: on building supervised anomaly detection from OPS-SAT telemetry",
+      "anomaly detection deployed on board the OPS-SAT satellite using machine learning telemetry",
+      "on-board anomaly detection in satellite telemetry using handcrafted features for resource-constrained CubeSat",
+      "current time series anomaly detection benchmarks are flawed and point adjustment inflates performance",
+      "interactive web tool for visualization and labelling of satellite telemetry by spacecraft operators building annotated datasets",
+      "impact of label noise and unreliable anomaly annotations on evaluating anomaly detection models",
+      "European Space Agency benchmark for anomaly detection in satellite telemetry dataset ESA-ADB"
+    ],
+    "question": "having a hard time finding Look ma, no ground truth! On building supervised anomaly detection from OPS-SAT telemetry\nit dosent seem to be doi indexed \nnot totally sure but seems its IAC paper ID: IAC-23,B6,3,5,x78668",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/having-a-hard-time-finding-df3e3e36"
+  },
   "/heyo-can-you-briefly-1-6f585466": {
     "answered_at_utc": "2026-12-06T11:54:04.007Z",
     "first_seen_utc": "2026-12-06T11:58:33Z",
@@ -4487,6 +4563,78 @@
       "Humanities"
     ],
     "url": "https://sci-bot.ru/provide-update-references-for-this-ad258126"
+  },
+  "/puissances-extra-africaines-et-recompositions-225c574e": {
+    "answered_at_utc": "2026-12-06T12:15:48.651Z",
+    "first_seen_utc": "2026-12-06T12:19:02Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1080/0163660x.2025.2480518",
+        "title": "A Neglected Region? The Strategic Value of the South Atlantic",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/03071847.2025.2589832",
+        "title": "Oil Trilateralism in the South Atlantic",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/03071847.2019.1700684",
+        "title": "China as an Atlantic Naval Power",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/19448953.2023.2236513",
+        "title": "Exploring the Maritime Nexus in Turkey’s African Agenda",
+        "year": 2023
+      },
+      {
+        "doi": "10.1590/s0102-8529.2017390200006",
+        "title": "Stretching the Limits? Strengths and Pitfalls of South Atlantic Security Regionalism",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/21528586.2024.2416386",
+        "title": "Re-imagining the Global South: perspectives from the South Atlantic",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/19392206.2025.2594225",
+        "title": "Rebalancing Securitization and Militarization in Africa? Understanding Emerging Patterns and Dynamics in an Era of Shifting Global Geopolitics",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/00908320.2024.2410752",
+        "title": "The Case of the Martin Vaz Rocks and Other Brazilian Offshore Archipelagos: A Further Step Toward the “Territorialization” of the South Atlantic",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/13523260.2025.2500262",
+        "title": "Making peace by fighting war: Competing visions of conflict management and African agency in the “new scramble for Africa”",
+        "year": 2025
+      },
+      {
+        "doi": "10.1590/s0102-8529.2017390200008",
+        "title": "A Blue BRICS, Maritime Security, and the South Atlantic",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "Les puissances extra-africaines et les recompositions géostratégiques dans l'Atlantique Sud",
+      "La présence croissante de la Chine et de la Russie dans l'océan Atlantique Sud et ses implications stratégiques",
+      "La Turquie et les États du Golfe étendent leur influence navale et portuaire sur la côte atlantique africaine",
+      "Le Partenariat pour la coopération atlantique et les nouvelles formes de gouvernance de l'océan Atlantique",
+      "L'influence russe au Sahel et la question de l'accès à l'océan Atlantique pour la Russie",
+      "La militarisation des ports et des littoraux africains dans le contexte de la rivalité entre grandes puissances",
+      "La coopération navale entre l'Inde, le Brésil et l'Afrique du Sud et l'émergence d'un ordre maritime dans l'Atlantique Sud"
+    ],
+    "question": "Puissances extra-africaines et recompositions géostratégiques AtlantiqueSud",
+    "topics": [
+      "Earth science",
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/puissances-extra-africaines-et-recompositions-225c574e"
   },
   "/raw-material-fiber-judgement-inspecting-6ab309cb": {
     "answered_at_utc": "2026-12-06T05:12:47.177Z",
