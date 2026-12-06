@@ -1890,6 +1890,80 @@
     ],
     "url": "https://sci-bot.ru/find-peer-reviewed-literature-foundational-51eeb269"
   },
+  "/find-published-studies-that-explain-087e5c92": {
+    "answered_at_utc": "2026-12-06T10:59:33.649Z",
+    "first_seen_utc": "2026-12-06T11:08:16Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s43017-021-00243-y",
+        "title": "Predicting agricultural soil carbon using machine learning",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s43247-023-00830-5",
+        "title": "Soil organic carbon models need independent time-series validation for reliable prediction",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s12665-024-11960-0",
+        "title": "Assessing the performance of machine learning models for predicting soil organic carbon variability across diverse landforms",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/13416979.2024.2436748",
+        "title": "A new approach in soil organic carbon estimation using machine learning algorithms: a study in a tropical forest in Vietnam",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10661-025-14656-5",
+        "title": "Spatial prediction of soil carbon with deterministic and covariate-integrated geostatistical models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.geodrs.2024.e00766",
+        "title": "Influence of sample size, model selection, and land use on prediction accuracy of soil properties",
+        "year": 2024
+      },
+      {
+        "doi": "10.1590/s0100-06832012000400003",
+        "title": "Digital soil mapping: strategy for data pre-processing",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.geoderma.2023.116553",
+        "title": "Divergence metrics for determining optimal training sample size in digital soil mapping",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.geodrs.2024.e00874",
+        "title": "Soil sampling design matters - Enhancing the efficiency of digital soil mapping at the field scale",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.geodrs.2022.e00513",
+        "title": "Effects of different sources and spatial resolutions of environmental covariates on predicting soil organic carbon using machine learning in a semi-arid region of Iran",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s10661-021-09543-8",
+        "title": "Spatial prediction of soil organic carbon stocks in an arid rangeland using machine learning algorithms",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "How do researchers prepare soil data, select predictors, and validate models for predicting soil organic carbon?",
+      "Digital soil mapping of soil organic carbon with machine learning: feature selection and cross-validation uncertainty",
+      "Sample size, data pretreatment, and spatial cross-validation effects on digital soil mapping accuracy for soil organic carbon",
+      "Random versus spatial cross-validation causes overoptimistic accuracy in soil organic carbon machine learning mapping"
+    ],
+    "question": "Find published studies that explain how researchers prepare soil data, select predictors, and validate models for predicting soil organic carbon.",
+    "topics": [
+      "Earth science",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/find-published-studies-that-explain-087e5c92"
+  },
   "/find-research-1-conceptualizing-love-87fb0d8d": {
     "answered_at_utc": "2026-12-06T09:29:35.377Z",
     "first_seen_utc": "2026-12-06T09:38:29Z",
