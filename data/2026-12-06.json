@@ -397,6 +397,179 @@
     ],
     "url": "https://sci-bot.ru/calibration-of-forecasts-made-by-45111073"
   },
+  "/calibration-of-forecasts-made-by-7ffb6cf8": {
+    "answered_at_utc": "2026-12-06T13:07:52.957Z",
+    "first_seen_utc": "2026-12-06T13:08:43Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1086/699976",
+        "title": "Predicting Experimental Results: Who Knows What?",
+        "year": 2018
+      },
+      {
+        "doi": "10.1126/science.aaz1704",
+        "title": "Predict science to improve science",
+        "year": 2019
+      },
+      {
+        "doi": "10.1073/pnas.1516179112",
+        "title": "Using prediction markets to estimate the reproducibility of scientific research",
+        "year": 2015
+      },
+      {
+        "doi": "10.1038/s41562-024-01962-0",
+        "title": "Predicting replicability of COVID-19 social science preprints",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.joep.2018.10.009",
+        "title": "Predicting replication outcomes in the Many Labs 2 study",
+        "year": 2019
+      },
+      {
+        "doi": "10.1177/2515245920919667",
+        "title": "Laypeople Can Predict Which Social-Science Studies Will Be Replicated Successfully",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s42256-024-00976-7",
+        "title": "What large language models know and what people think they know",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/jamiaopen/ooaf058",
+        "title": "A study of calibration as a measurement of trustworthiness of large language models in biomedical natural language processing",
+        "year": 2025
+      },
+      {
+        "doi": "10.1136/bmj-2023-074821",
+        "title": "Evaluation of clinical prediction models (part 3): calculating the sample size required for an external validation study",
+        "year": 2024
+      },
+      {
+        "doi": "10.1002/sim.9025",
+        "title": "Minimum sample size for external validation of a clinical prediction model with a binary outcome",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41586-026-10742-x",
+        "title": "Large language models can predict the results of social science experiments",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/s41586-025-10078-y",
+        "title": "Investigating the replicability of the social and behavioural sciences",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/s41562-022-01517-1",
+        "title": "Insights into the accuracy of social scientists’ forecasts of societal change",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.ijforecast.2019.02.012",
+        "title": "Predicting/hypothesizing the findings of the M4 Competition",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s10115-025-02428-z",
+        "title": "ChatGPT struggles to recognize reproducible science",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s44355-026-00053-3",
+        "title": "Across generations, sizes, and types, large language models poorly report self-confidence in gastroenterology clinical reasoning tasks",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.inffus.2025.104057",
+        "title": "Survey of uncertainty estimation in LLMs - Sources, methods, applications, and challenges",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.jbusres.2014.03.002",
+        "title": "Measuring overconfidence: Methodological problems and statistical artifacts",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s10994-025-06844-8",
+        "title": "A calibration test for evaluating set-based epistemic uncertainty representations",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10648-023-09819-0",
+        "title": "How Accurate Are Our Students? A Meta-analytic Systematic Review on Self-assessment Scoring Accuracy",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11409-024-09381-2",
+        "title": "Who can predict their performance more accurately? An investigation of undergraduate students’ self-assessment behavior in mathematics courses",
+        "year": 2024
+      },
+      {
+        "doi": "10.1177/1745691615577794",
+        "title": "Identifying and Cultivating Superforecasters as a Method of Improving Probabilistic Predictions",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.ijforecast.2017.04.002",
+        "title": "A neglected dimension of good forecasting judgment: The questions we choose also matter",
+        "year": 2017
+      },
+      {
+        "doi": "10.1186/s12916-019-1466-7",
+        "title": "Calibration: the Achilles heel of predictive analytics",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.ijforecast.2025.01.003",
+        "title": "Individual foresight: Concept, operationalization, and correlates",
+        "year": 2025
+      },
+      {
+        "doi": "10.1177/2515245920958687",
+        "title": "Many Labs 5: Testing Pre-Data-Collection Peer Review as an Intervention to Increase Replicability",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/d41586-020-00672-7",
+        "title": "A controlled trial for reproducibility",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "researchers predict the outcome of their own experiments and their predictions are scored for calibration",
+      "original authors predict whether their own studies will replicate in prediction markets",
+      "research teams forecast their own study effect sizes before running the experiment and their forecasts are scored for accuracy",
+      "scientists' own predictions about whether their published findings would replicate and these self-predictions were compared with replication outcomes",
+      "language models' verbalized confidence on mathematical reasoning tasks evaluated with Brier score and expected calibration error",
+      "large language models are overconfident in their answers and confidence calibration is measured with expected calibration error",
+      "expected calibration error estimator is biased with small sample size and requires many samples for reliable estimation",
+      "minimum sample size required for external validation of a prediction model to estimate calibration accurately",
+      "self-prediction of own research results by the research team and Brier score calibration measure in metascience",
+      "large language model agents making probabilistic forecasts scored by Brier score against realised outcomes",
+      "authors of original studies were asked to predict the replicability of their own studies and their predictions were compared to replication results",
+      "social scientists made forecasts about the results of their own studies before data collection and these forecasts were compared to the findings",
+      "researchers bet on the replicability of their own published studies and their self-assessed probabilities were compared with replication outcomes",
+      "study teams predicted whether their own analyses would reproduce when reanalysed by independent analysts and predictions were scored",
+      "reinforcement learning with verifiable rewards degrades confidence calibration of reasoning models on math benchmarks",
+      "self-consistency based confidence estimates for large language model reasoning are evaluated with Brier score and calibration curves",
+      "ChatGPT confidence ratings on math word problems are overconfident and calibration is poor on GSM8K",
+      "proper scoring rules Brier score logarithmic score for evaluating probabilistic predictions and uncertainty quantification of language models",
+      "how many items are needed to reliably measure overconfidence and calibration in judgment studies",
+      "students' self-assessment calibration of their own mathematics exam performance accuracy bias measures",
+      "comparing researchers' preregistered predictions of their own study outcomes with the results obtained",
+      "statistical power and number of forecast questions needed to reliably estimate forecaster skill and calibration in forecasting tournaments",
+      "multi-lab replication study in which the original authors forecast their own effect size before data collection"
+    ],
+    "question": "Calibration of forecasts made by research teams or automated agents about their own results\nAlready have: Forsell et al. 2019, Predicting replication outcomes in the Many Labs 2 study; Pawel, Held 2020, Probabilistic forecasting of replication studies; Benjamin et al. 2017, Can cancer researchers judge whether preclinical reports will reproduce.\n(1) Studies that score researchers' or teams' forecasts about the outcomes of their own experiments or proofs (Brier score, logarithmic score, calibration curves), as opposed to forecasts about others' work.\n(2) Studies that score the self-assessed confidence of automated agents or language models on research or mathematical tasks against outcomes; which scoring rules and calibration measures are used?\n(3) What is known about how many forecasts are needed before a calibration estimate is informative?\nCounts as an answer: the theorem or section with a short quote, per sub-question, or NOT FOUND.\nOutput rules: (A) answer each sub-question FOUND (citation + theorem / section number + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 30 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English.",
+    "topics": [
+      "Mathematics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/calibration-of-forecasts-made-by-7ffb6cf8"
+  },
   "/cholesterol-in-finland-806ca1b7": {
     "answered_at_utc": "2026-12-06T11:50:32.822Z",
     "first_seen_utc": "2026-12-06T11:58:33Z",
