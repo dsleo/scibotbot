@@ -2957,6 +2957,90 @@
     ],
     "url": "https://sci-bot.ru/find-peer-reviewed-literature-foundational-51eeb269"
   },
+  "/find-peer-reviewed-studies-that-248cea3a": {
+    "answered_at_utc": "2026-12-06T15:26:27.692Z",
+    "first_seen_utc": "2026-12-06T15:29:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s43017-021-00243-y",
+        "title": "Predicting agricultural soil carbon using machine learning",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.geoderma.2025.117223",
+        "title": "The problematic case of data leakage: A case for leave-profile-out cross-validation in 3-dimensional digital soil mapping",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s12561-023-09408-3",
+        "title": "Statistical Methods for Modeling Exposure Variables Subject to Limit of Detection",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.geoderma.2024.116873",
+        "title": "A framework for optimizing environmental covariates to support model interpretability in digital soil mapping",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.geoderma.2025.117200",
+        "title": "A novel potential outlier recognition approach considering local heterogeneity enhancement to improve the quality of soil datasets",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/ecog.02881",
+        "title": "Cross‐validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.geoderma.2024.117026",
+        "title": "On the effectiveness of multi-scale landscape metrics in soil organic carbon mapping",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s43017-023-00414-z",
+        "title": "Using principal component analysis to explore multi-variable relationships",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.geoderma.2024.117066",
+        "title": "Using combustion analysis to simultaneously measure soil organic and inorganic carbon",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s12145-025-01822-z",
+        "title": "Prediction and mapping of soil organic carbon stock via large datasets coupled with pedotransfer functions",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jsames.2023.104282",
+        "title": "Statistical issues. Comment on “proximal sensor data fusion for tropical soil property prediction: Soil fertility properties”",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.geoderma.2023.116374",
+        "title": "Recognition of potential outliers in soil datasets from the perspective of geographical context for improving farm-level soil mapping accuracies",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Digital soil mapping of soil organic carbon: predictor selection and model evaluation for machine learning",
+      "Spatial cross-validation for evaluating digital soil mapping predictions and map uncertainty",
+      "Handling values below the detection limit and missing data in soil carbon measurements for statistical analysis",
+      "Principal component analysis and variance inflation factor to reduce multicollinearity among environmental covariates in soil property prediction",
+      "Outlier and anomaly detection in large soil spectral libraries and soil datasets before modelling",
+      "Spatial blocking and leave-one-out cross-validation strategies give more realistic error estimates for spatial prediction models",
+      "Harmonizing legacy soil profile data and gap-filling missing soil property values for national soil organic carbon mapping",
+      "Measurement detection limits and analytical method comparability of soil organic carbon in acidic forest soils",
+      "Imputation of missing soil property values combined with random forest modelling in digital soil mapping"
+    ],
+    "question": "Find peer-reviewed studies that explain and justify the data and methods used to predict soil organic carbon, focusing on predictor selection, handling missing and below-detection readings, regression evaluation with geographic splits, PCA, and anomaly detection.",
+    "topics": [
+      "Earth science",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/find-peer-reviewed-studies-that-248cea3a"
+  },
   "/find-published-scientific-papers-or-827ded04": {
     "answered_at_utc": "2026-12-06T12:54:00.487Z",
     "first_seen_utc": "2026-12-06T12:58:42Z",
