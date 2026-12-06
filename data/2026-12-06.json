@@ -581,6 +581,90 @@
     ],
     "url": "https://sci-bot.ru/give-me-research-into-why-905918a0"
   },
+  "/investigate-recent-research-published-between-ea3a0059": {
+    "answered_at_utc": "2026-12-06T03:11:05.326Z",
+    "first_seen_utc": "2026-12-06T03:15:52Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/j.conbuildmat.2025.143697",
+        "title": "Comparative reactivity and microstructural characterization of mineral wastes in alkali activated binders",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11356-022-20331-w",
+        "title": "One-part alkali-activated slag binder for cemented fine tailings backfill: proportion optimization and properties evaluation",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.jenvman.2022.114473",
+        "title": "Sustainable and efficient stabilization/solidification of Pb, Cr, and Cd in lead-zinc tailings by using highly reactive pozzolanic solid waste",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s11368-023-03475-1",
+        "title": "Valorization of waste mill tailings from small-scale mining through geopolymerization: strength, durability, and heavy metal leaching potential",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.conbuildmat.2025.140923",
+        "title": "Characterisation and activation of graphite mine tailings for use in cementitious binders",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10163-025-02303-7",
+        "title": "Stabilization of iron ore tailings with fly ash as binder material for sustainable backfill applications: mechanical, environmental, and microstructural assessment",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s12665-024-11821-w",
+        "title": "Solidification/stabilization of composite heavy metals using red mud-blast furnace slag based geopolymer",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11356-023-27895-1",
+        "title": "Upcycling sulphidic copper tailings into alkali-activated slag materials: effect of the sulfur content",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s12613-022-2540-2",
+        "title": "Carbonate-activated binder modified by supplementary materials for mine backfill and the associated heavy metal immobilization effects",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.cemconres.2025.107897",
+        "title": "Unravelling the role of iron oxidation states in alkali-activated slags: A multinuclear solid-state NMR study on polymerization and structural evolution",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.conbuildmat.2022.127437",
+        "title": "Reaction kinetics, microstructure and phase evolution of alkali-activated Si-Mn slag during early age",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s42461-023-00759-5",
+        "title": "Effect of Alkali-Activated Slag and Phosphogypsum Binder on the Strength and Workability of Cemented Paste Backfill and Its Environmental Impact",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.psep.2024.10.093",
+        "title": "Performance and hydration mechanism of MSWI FA-barium slag-based all-solid waste binder",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "microstructural and physicochemical characterization of alkali-activated slag binders using XRD, SEM-EDS and FTIR",
+      "stabilization of mine tailings with slag-based geopolymer binder: heavy metal immobilization and leaching analysis by ICP",
+      "alkali-activated slag-fly ash binder for copper-zinc tailings backfill hydration products characterized by XRD SEM-EDS and thermogravimetric analysis",
+      "FTIR and XPS spectroscopic characterization of reaction products and gel structure evolution in alkali-activated slag pastes"
+    ],
+    "question": "Investigate recent research published between 2020 and 2026 on the microstructural and physicochemical characterization of slag-based binders and stabilized mine tailings using XRD, SEM-EDS, FTIR, ICP, and other complementary analytical techniques.",
+    "topics": [
+      "Chemistry",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/investigate-recent-research-published-between-ea3a0059"
+  },
   "/la-comprehension-et-les-problemes-ac1711dd": {
     "answered_at_utc": "2026-12-06T02:01:10.129Z",
     "first_seen_utc": "2026-12-06T02:05:34Z",
