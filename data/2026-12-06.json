@@ -8477,6 +8477,114 @@
     ],
     "url": "https://sci-bot.ru/verify-these-3-citing-claims-c2db7f4f"
   },
+  "/what-are-the-current-novel-8660983f": {
+    "answered_at_utc": "2026-12-06T16:35:56.909Z",
+    "first_seen_utc": "2026-12-06T16:39:53Z",
+    "lang": "el",
+    "papers": [
+      {
+        "doi": "10.1109/tvlsi.2016.2520979",
+        "title": "Low-Power FPGA Design Using Memoization-Based Approximate Computing",
+        "year": 2016
+      },
+      {
+        "doi": "10.1145/3125501.3125518",
+        "title": "Hardware approximate computing",
+        "year": 2017
+      },
+      {
+        "doi": "10.7873/date.2015.1113",
+        "title": "Computing Approximately, and Efficiently",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/cases.2015.7324540",
+        "title": "Approximate acceleration: A path through the era of dark silicon and big data",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/aspdac.2017.7858314",
+        "title": "Approximate logic synthesis for FPGA by wire removal and local function change",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/fpl.2018.00014",
+        "title": "Embracing Diversity: Enhanced DSP Blocks for Low-Precision Deep Learning on FPGAs",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/icfpt47387.2019.00066",
+        "title": "Lightweight Programmable DSP Block Overlay for Streaming Neural Network Acceleration",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/tpds.2024.3453310",
+        "title": "SC-CGRA: An Energy-Efficient CGRA Using Stochastic Computing",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/tcad.2018.2858338",
+        "title": "Architecture Considerations for Stochastic Computing Accelerators",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/icecs.2018.8618062",
+        "title": "Can Approximate Computing Reduce Power Consumption on FPGAs?",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/tcsi.2024.3416204",
+        "title": "Hardware-Efficient Multipliers With FPGA-Based Approximation for Error-Resilient Applications",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/tc.2020.2978817",
+        "title": "LUTNet: Learning FPGA Configurations for Highly Efficient Neural Network Inference",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/fccm62733.2025.00015",
+        "title": "A FeFET-Based Compute-in-Memory Architecture on FPGA for Neural Network Inference",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.sysarc.2024.103257",
+        "title": "Design-time methodology for optimizing mixed-precision CPU architectures on FPGA",
+        "year": 2024
+      },
+      {
+        "doi": "10.1145/2897937.2898005",
+        "title": "Designing approximate circuits using clock overgating",
+        "year": 2016
+      },
+      {
+        "doi": "10.1145/3195970.3195993",
+        "title": "Approximate on-the-fly coarse-grained reconfigurable acceleration for general-purpose applications",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s11390-023-2537-y",
+        "title": "A Survey of Approximate Computing: From Arithmetic Units Design to High-Level Applications",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "approximate computing optimizations in FPGA architecture and CAD flow",
+      "FPGA architecture with approximate arithmetic units and voltage over-scaling for energy-efficient approximate computing",
+      "overclocking field-programmable gate arrays for approximate computing to improve throughput",
+      "approximate logic synthesis for lookup-table based FPGA mapping exploiting don't cares",
+      "precision-scalable DSP block architecture in FPGA for reduced precision neural network acceleration",
+      "stochastic computing on FPGA energy efficiency compared to binary arithmetic for error tolerant applications",
+      "approximate computing on FPGAs using voltage over-scaling and timing error tolerance to save energy",
+      "lookup table based compute-in-memory architecture inside FPGA fabric for binary neural network acceleration",
+      "survey of approximate computing techniques and quality scaling for reconfigurable FPGA accelerators recent review"
+    ],
+    "question": "What are the current novel ideas on FPGA fabric architecture changes for approximate computing applications",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/what-are-the-current-novel-8660983f"
+  },
   "/what-are-the-outcomes-and-6ef8db1f": {
     "answered_at_utc": "2026-12-06T15:38:41.160Z",
     "first_seen_utc": "2026-12-06T15:39:55Z",
