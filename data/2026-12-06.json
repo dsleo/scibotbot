@@ -785,6 +785,97 @@
     ],
     "url": "https://sci-bot.ru/find-20-english-language-research-e72177d1"
   },
+  "/find-all-papers-recording-ferret-ed37c0a9": {
+    "answered_at_utc": "2026-12-06T07:54:15.568Z",
+    "first_seen_utc": "2026-12-06T07:57:38Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/s0736-4679(98)00008-0",
+        "title": "Childhood Risks from the Ferret",
+        "year": 1998
+      },
+      {
+        "doi": "10.1674/0003-0031-169.2.422",
+        "title": "Prairie Dog Aboveground Aggressive Behavior Towards Black-footed Ferrets",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/s0006-3207(00)00187-7",
+        "title": "The impact of predation by introduced mammals on endemic shorebirds in New Zealand: a conservation perspective",
+        "year": 2001
+      },
+      {
+        "doi": "10.1111/j.1474-919x.1983.tb03095.x",
+        "title": "Predation by mustelids and rodents on the eggs and chicks of native and introduced birds in Kowhai Bush, New Zealand",
+        "year": 1983
+      },
+      {
+        "doi": "10.1001/jama.1988.03720130069032",
+        "title": "Severe Facial Injuries to Infants due to Unprovoked Attacks by Pet Ferrets",
+        "year": 1988
+      },
+      {
+        "doi": "10.1016/j.jflm.2007.05.003",
+        "title": "Injuries inflicted by a pet ferret on a child: morphological aspects and comparison with other mammalian pet bite marks",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/s0006-3207(01)00248-8",
+        "title": "Causes of mortality at nests of ground-nesting birds in the Upper Waitaki Basin, South Island, New Zealand: a 5-year video study",
+        "year": 2002
+      },
+      {
+        "doi": "10.1080/03014223.2000.9518210",
+        "title": "Movements by stoats (\n                    Mustela erminea\n                    ) and ferrets (\n                    M. furo\n                    ) through rank grass of yellow‐eyed penguin (\n                    Megadyptes antipodes\n                    ) breeding areas",
+        "year": 2000
+      },
+      {
+        "doi": "10.1644/10-mamm-s-115.1",
+        "title": "Mortality of Siberian polecats and black-footed ferrets released onto prairie dog colonies",
+        "year": 2011
+      },
+      {
+        "doi": "10.1644/12-mamm-a-298.1",
+        "title": "American badgers selectively excavate burrows in areas used by black-footed ferrets: implications for predator avoidance",
+        "year": 2013
+      },
+      {
+        "doi": "10.1080/03014223.1976.9517917",
+        "title": "Food habits of the ferret\n                    (Mustela putorius furo\n                    L.) at Pukepuke Lagoon, New Zealand",
+        "year": 1976
+      },
+      {
+        "doi": "10.1007/s15014-023-4839-5",
+        "title": "Bissverletzungen durch Haus- und Wildtiere",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/01584197.2019.1595661",
+        "title": "Camera trapping of Grey-faced Petrel (Pterodroma gouldi) breeding burrows reveals interactions with introduced mammals throughout the breeding season",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/00480169.2022.2154716",
+        "title": "Causes of mortality of kiwi (Apteryx spp.) in New Zealand: a retrospective analysis of post-mortem records, 2010–2020",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Records of ferret attacks on wildlife and other animals",
+      "Ferrets as introduced predators attacking native birds such as kiwi in New Zealand",
+      "Ferret bite injuries to humans: case reports and rabies risk",
+      "Ferret predation on kiwi chicks and eggs recorded by camera traps and radio telemetry",
+      "Predators that kill black-footed ferrets, including badgers, coyotes and raptors",
+      "Ferret predation recorded at seabird colonies such as albatross and petrels",
+      "Ferrets killing kiwi and other large native birds in New Zealand forests"
+    ],
+    "question": "Find all papers recording ferret attacks",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/find-all-papers-recording-ferret-ed37c0a9"
+  },
   "/find-articles-describing-medical-cyclotrons-9c72d41b": {
     "answered_at_utc": "2026-12-06T01:46:12.065Z",
     "first_seen_utc": "2026-12-06T01:55:37Z",
