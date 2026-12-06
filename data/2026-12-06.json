@@ -1450,6 +1450,97 @@
     ],
     "url": "https://sci-bot.ru/find-articles-journals-investigating-the-ead87f5c"
   },
+  "/find-original-research-articles-journals-7df1712e": {
+    "answered_at_utc": "2026-12-06T10:30:06.508Z",
+    "first_seen_utc": "2026-12-06T10:38:06Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1269/jrr.08034",
+        "title": "Gene Expression Profiles in Radiation Workers Occupationally Exposed to Ionizing Radiation",
+        "year": 2009
+      },
+      {
+        "doi": "10.1667/rr13645.1",
+        "title": "Independent Validation of Candidate Genes Identified after a Whole Genome Screening on Mayak Workers Exposed to Prolonged Occupational Radiation",
+        "year": 2014
+      },
+      {
+        "doi": "10.1667/rr1545.1",
+        "title": "Gene Expression Changes in Medical Workers Exposed to Radiation",
+        "year": 2009
+      },
+      {
+        "doi": "10.1097/hp.0000000000000018",
+        "title": "Gene Expression Analysis in Mayak Workers With Prolonged Occupational Radiation Exposure",
+        "year": 2014
+      },
+      {
+        "doi": "10.1177/15593258221088745",
+        "title": "Analysis of circRNA-miRNA-mRNA Regulatory Network in Peripheral Blood of Radiation Workers",
+        "year": 2022
+      },
+      {
+        "doi": "10.1093/jrr/rrab091",
+        "title": "Transcriptomic profiling reveals gene expression in human peripheral blood after exposure to low-dose ionizing radiation",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/09553002.2025.2470225",
+        "title": "Potential biomarkers of chronic low-dose radiation exposure for nuclear medicine technologists",
+        "year": 2025
+      },
+      {
+        "doi": "10.1155/2014/456323",
+        "title": "MicroRNA Expression Profiling Altered by Variant Dosage of Radiation Exposure",
+        "year": 2014
+      },
+      {
+        "doi": "10.1667/rr13758.1",
+        "title": "Association of Radiation-Induced Genes with Noncancer Chronic Diseases in Mayak Workers Occupationally Exposed to Prolonged Radiation",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.exphem.2007.01.012",
+        "title": "Multivariate analysis of low-dose radiation–associated changes in cytokine gene expression profiles using microarray technology",
+        "year": 2007
+      },
+      {
+        "doi": "10.1177/1559325819891378",
+        "title": "Assessment of Genomic Instability in Medical Workers Exposed to Chronic Low-Dose X-Rays in Northern China",
+        "year": 2019
+      },
+      {
+        "doi": "10.1177/1559325820904600",
+        "title": "Screening for Potential Biomarkers in Peripheral Blood From Miners Exposed to Radon Radiation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1371/journal.pone.0187274",
+        "title": "Global transcriptome profile reveals abundance of DNA damage response and repair genes in individuals from high level natural radiation areas of Kerala coast",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "transcriptomic gene expression profiling in peripheral blood of radiation workers occupationally exposed to chronic low-dose ionizing radiation",
+      "circular RNA and long non-coding RNA expression profiles in radiation-exposed workers peripheral blood",
+      "microRNA expression changes in nuclear medicine technologists and hospital radiation workers chronically exposed to low doses",
+      "long non-coding RNA and mRNA expression microarray analysis in lymphocytes of occupationally radiation-exposed hospital workers",
+      "RNA sequencing whole blood of nuclear power plant workers chronically exposed to low dose radiation identifies differentially expressed genes",
+      "differentially expressed microRNAs as biomarkers in peripheral blood lymphocytes of radiation workers chronically exposed",
+      "gene expression and DNA repair gene polymorphisms in industrial radiographers and workers exposed to neutron and gamma radiation",
+      "transcriptome sequencing identifies differentially expressed genes related to DNA repair and immune response in occupational low-dose radiation exposed populations",
+      "screening biomarkers in peripheral blood of radiation-exposed workers by high-throughput sequencing of lncRNA and mRNA",
+      "individual radiosensitivity transcriptional response in lymphocytes of occupationally exposed workers and cyclotron personnel",
+      "whole-transcriptome RNA sequencing reveals lncRNA and mRNA signatures in medical X-ray workers with chronic radiation exposure",
+      "novel transcriptomic biomarkers in occupationally radiation-exposed health care personnel identified by next-generation sequencing of blood"
+    ],
+    "question": "Find original research articles journals investigating transcriptomic alterations and gene expression profiles in radiation workers occupationally exposed to chronic low-dose ionizing radiation. Focus on RNA sequencing (RNA-seq), whole-transcriptome sequencing, messenger RNA (mRNA), microRNA (miRNA), long non-coding RNA (lncRNA), circular RNA (circRNA), and differentially expressed genes associated with DNA damage, DNA repair, oxidative stress, inflammation, apoptosis, immune responses, genomic instability, and individual radiosensitivity.\nPrioritize studies involving cyclotron workers, nuclear medicine workers, nuclear industry workers, medical radiation workers, industrial radiographers, and workers exposed to neutron and gamma radiation. Include studies using peripheral blood, lymphocytes, or peripheral blood mononuclear cells (PBMCs). Exclude review articles, systematic reviews, meta-analyses, bibliometric studies, and study protocols.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/find-original-research-articles-journals-7df1712e"
+  },
   "/find-original-research-articles-published-195e998d": {
     "answered_at_utc": "2026-12-06T07:45:32.558Z",
     "first_seen_utc": "2026-12-06T07:47:26Z",
@@ -3306,6 +3397,80 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/provide-articles-in-which-a-f030fb23"
+  },
+  "/provide-papers-on-aerodynamic-analysis-05408914": {
+    "answered_at_utc": "2026-12-06T10:33:51.388Z",
+    "first_seen_utc": "2026-12-06T10:38:06Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s42401-023-00203-y",
+        "title": "Novel empirical models for estimating aerodynamic coefficients of small UAV propellers",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/iatmsi60426.2024.10503396",
+        "title": "Comparative Analysis of Toroidal Propeller and APC Propeller Performance for UAV using Computational Fluid Dynamics",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s42496-022-00140-7",
+        "title": "CFD Analysis, Experimental Validation and Optimization of an Octocopter Drone with Counter-Rotating Propellers",
+        "year": 2023
+      },
+      {
+        "doi": "10.2514/6.2015-4112",
+        "title": "A Preliminary Database for Low Reynolds Number Propeller Performance Validations",
+        "year": 2015
+      },
+      {
+        "doi": "10.1017/aer.2017.32",
+        "title": "Blade element momentum theory extended to model low Reynolds number propeller performance",
+        "year": 2017
+      },
+      {
+        "doi": "10.2514/6.2008-406",
+        "title": "Validation of Vortex Propeller Theory for UAV Design with Uncertainty Analysis",
+        "year": 2008
+      },
+      {
+        "doi": "10.2514/1.c033618",
+        "title": "Experimental and Numerical Study of Micro-Aerial-Vehicle Propeller Performance in Oblique Flow",
+        "year": 2017
+      },
+      {
+        "doi": "10.2514/1.c033622",
+        "title": "Blade Element Momentum Modeling of Low-Reynolds Electric Propulsion Systems",
+        "year": 2017
+      },
+      {
+        "doi": "10.3390/aerospace4010010",
+        "title": "3D CFD Simulation and Experimental Validation of Small APC Slow Flyer Propeller Blade",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/icmt65201.2025.11061273",
+        "title": "Acoustic Measurements of UAV Propulsion System with Toroidal Propellers",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Aerodynamic analysis of small UAV toroidal propellers validated by wind tunnel experiments",
+      "Toroidal propeller thrust performance computational fluid dynamics and experimental measurement",
+      "Experimental validation of CFD simulations for small unmanned aerial vehicle propeller thrust and torque",
+      "Blade element momentum theory prediction of small UAV propeller performance compared with wind tunnel measurements",
+      "Aerodynamic performance characteristics of toroidal propellers for drones",
+      "Toroidal propeller design and aerodynamic testing for unmanned aerial systems",
+      "Numerical and experimental study of toroidal marine propeller hydrodynamic performance",
+      "Computational fluid dynamics of a small UAV propeller using sliding mesh compared with experimental thrust measurements",
+      "Toroidal propeller noise reduction and thrust measurement experiment"
+    ],
+    "question": "Provide papers on aerodynamic analysis of small UAV toroidal propellers or conventional propellers conducted using different methodologies and validation with physical experiments",
+    "topics": [
+      "Physics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/provide-papers-on-aerodynamic-analysis-05408914"
   },
   "/provide-papers-regarding-small-uav-c53770ae": {
     "answered_at_utc": "2026-12-06T08:13:38.860Z",
