@@ -965,6 +965,82 @@
     ],
     "url": "https://sci-bot.ru/contexte-climatique-du-bassin-versant-a4d86d8a"
   },
+  "/could-you-compare-maestro2-vs-a01e054b": {
+    "answered_at_utc": "2026-12-06T13:10:17.420Z",
+    "first_seen_utc": "2026-12-06T13:18:48Z",
+    "lang": "el",
+    "papers": [
+      {
+        "doi": "10.1038/s41433-024-03165-3",
+        "title": "Imaging the optic nerve with optical coherence tomography",
+        "year": 2024
+      },
+      {
+        "doi": "10.2147/opth.s155229",
+        "title": "The development of a reference database with the Topcon 3D OCT-1 Maestro",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41598-023-43230-7",
+        "title": "Agreement and precision of wide and cube scan measurements between swept-source and spectral-domain OCT in normal and glaucoma eyes",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jdiacomp.2018.08.010",
+        "title": "Evaluation of a combination digital retinal camera with spectral-domain optical coherence tomography (SD-OCT) that might be used for the screening of diabetic retinopathy with telemedicine: A pilot study",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s40123-021-00377-8",
+        "title": "Agreement Between Spectral-Domain and Swept-Source Optical Coherence Tomography Retinal Thickness Measurements in Macular and Retinal Disease",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41433-022-02376-w",
+        "title": "A systematic evaluation of human expert agreement on optical coherence tomography biomarkers using multiple devices",
+        "year": 2022
+      },
+      {
+        "doi": "10.1167/iovs.11-8644",
+        "title": "Retinal Nerve Fiber Layer Thickness Reproducibility Using Seven Different OCT Instruments",
+        "year": 2012
+      },
+      {
+        "doi": "10.1007/s10792-025-03899-3",
+        "title": "Comparison of the diagnostic performance of two spectral-domain OCT machines in detecting glaucoma in high and non-high axial myopia eyes",
+        "year": 2025
+      },
+      {
+        "doi": "10.4103/0974-9233.102745",
+        "title": "The effect of software upgrade on optical coherence tomography measurement of the retinal nerve fiber layer thickness",
+        "year": 2012
+      },
+      {
+        "doi": "10.1007/s00417-022-05963-5",
+        "title": "A normative database of wide-field swept-source optical coherence tomography angiography quantitative metrics in a large cohort of healthy adults",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Topcon Maestro 2 optical coherence tomography automated fundus camera imaging performance",
+      "Topcon 3D OCT-1 Maestro 2 reproducibility of retinal nerve fibre layer and macular thickness measurements",
+      "evaluation of the new Topcon Maestro swept-source OCT device for widefield retinal imaging and glaucoma diagnosis",
+      "Topcon Maestro3 OCT new generation device clinical study",
+      "Maestro2 automated spectral-domain OCT with 12x9 mm wide scan clinical application in retina clinic",
+      "deep learning glaucoma detection using Topcon Maestro OCT wide scan images diagnostic accuracy",
+      "fully automated OCT combined with nonmydriatic fundus camera for diabetic retinopathy screening in primary eye care",
+      "choroidal thickness measurements agreement between Topcon swept-source Triton and spectral-domain OCT devices",
+      "review of commercially available optical coherence tomography devices and their technical specifications comparison",
+      "effect of software version upgrade on optical coherence tomography retinal nerve fibre layer thickness measurements",
+      "OCT angiography repeatability in healthy eyes measured with Topcon Maestro 2 device",
+      "new automated OCT system from Topcon with wide field angiography and artificial intelligence features announcement"
+    ],
+    "question": "could you compare MAESTRO2 VS MAESTRO3 OF TOPCON",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/could-you-compare-maestro2-vs-a01e054b"
+  },
   "/diet-and-predatory-behaviour-of-06105fc4": {
     "answered_at_utc": "2026-12-06T10:21:06.756Z",
     "first_seen_utc": "2026-12-06T10:28:20Z",
