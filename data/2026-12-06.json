@@ -764,6 +764,120 @@
     ],
     "url": "https://sci-bot.ru/find-articles-journals-investigating-the-ead87f5c"
   },
+  "/find-original-research-journals-investigating-addac21f": {
+    "answered_at_utc": "2026-12-06T06:44:07.171Z",
+    "first_seen_utc": "2026-12-06T06:46:53Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1093/rpd/ncw292",
+        "title": "A cytogenetic biomonitoring of industrial radiographers occupationally exposed to low levels of ionizing radiation by using cbmn assay",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s12668-025-02111-1",
+        "title": "The Assessment of Biological and Physical Dosimetry for Monitoring Radiography Staff Exposed to Low Doses of Ionizing Radiation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1667/rr14125.1",
+        "title": "Chromosome Aberrations Determined by FISH in Radiation Workers from the Sellafield Nuclear Facility",
+        "year": 2015
+      },
+      {
+        "doi": "10.1093/jrr/rrt018",
+        "title": "Chromosome analysis of nuclear power plant workers using fluorescence in situ hybridization and Giemsa assay",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.jrras.2015.12.004",
+        "title": "Chromosomal aberrations and oxidative DNA adduct 8-hydroxy-2-deoxyguanosine as biomarkers of radiotoxicity in radiation workers",
+        "year": 2016
+      },
+      {
+        "doi": "10.1177/1559325818820649",
+        "title": "Serum 8-Hydroxy-2′-Deoxyguanosine Level as a Potential Biomarker of Oxidative DNA Damage Induced by Ionizing Radiation in Human Peripheral Blood",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.radphyschem.2020.109298",
+        "title": "Assessment of personnel absorbed dose at an 18-MeV dual beam cyclotron facility",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.apradiso.2009.12.002",
+        "title": "Diagnostic assessment to estimate and minimize neutron dose rates received by occupationally exposed individuals at cyclotron facilities",
+        "year": 2010
+      },
+      {
+        "doi": "10.1088/0952-4746/15/3/003",
+        "title": "Translocation frequencies in lymphocytes of long term radiation workers",
+        "year": 1995
+      },
+      {
+        "doi": "10.1080/09553009514550231",
+        "title": "Occupational Exposure to Radiation Induces an Adaptive Response in Human Lymphocytes",
+        "year": 1995
+      },
+      {
+        "doi": "10.1080/09553002.2019.1571255",
+        "title": "Chronic low dose exposure of hospital workers to ionizing radiation leads to increased micronuclei frequency and reduced antioxidants in their peripheral blood lymphocytes",
+        "year": 2019
+      },
+      {
+        "doi": "10.1504/ijlr.2016.081452",
+        "title": "Assessment of early and late DNA damages in interventional radiologists exposed to protracted low dose and dose rate of X-radiation",
+        "year": 2016
+      },
+      {
+        "doi": "10.1093/oxfordjournals.rpd.a006629",
+        "title": "Determination of Personal Dose Equivalents in Accelerator Radiation Fields",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/j.radmeas.2008.01.018",
+        "title": "Radiation protection of workers associated with secondary neutrons produced by medical linear accelerators",
+        "year": 2008
+      },
+      {
+        "doi": "10.1002/gcc.20217",
+        "title": "Complex chromosome aberrations persist in individuals many years after occupational exposure to densely ionizing radiation: An mFISH study",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.mrfmmm.2005.06.024",
+        "title": "Possible genetic damage in the Czech nuclear power plant workers",
+        "year": 2006
+      },
+      {
+        "doi": "10.1667/rr13413.1",
+        "title": "Association of Chromosome Translocation Rate with Low Dose Occupational Radiation Exposures in U.S. Radiologic Technologists",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.nucmedbio.2009.02.003",
+        "title": "Evaluation of the genotoxic effects of chronic low-dose ionizing radiation exposure on nuclear medicine workers",
+        "year": 2009
+      }
+    ],
+    "queries": [
+      "Cytogenetic biodosimetry in radiation workers occupationally exposed to mixed neutron and photon radiation at cyclotron and particle accelerator facilities",
+      "Chromosome translocations measured by FISH in peripheral blood lymphocytes of nuclear industry workers with cumulative occupational radiation dose",
+      "Dicentric chromosomes and micronuclei in hospital staff working at a proton therapy cyclotron facility exposed to secondary neutrons",
+      "Oxidative stress biomarkers and DNA strand breaks in peripheral blood lymphocytes of occupationally radiation-exposed workers",
+      "Neutron and photon dose assessment for occupationally exposed staff at a medical cyclotron facility using bubble detectors and thermoluminescent dosimeters",
+      "Individual in vitro radiosensitivity of lymphocytes from radiation workers in relation to occupational dose and translocation frequency",
+      "Gamma-H2AX foci and DNA double-strand breaks in circulating lymphocytes of hospital radiation workers low dose occupational exposure",
+      "Biological dosimetry and cytogenetic examination of workers at a high-energy proton accelerator research facility exposed to neutrons",
+      "Individual variation in lymphocyte chromosome radiosensitivity measured in vitro in relation to occupational radiation exposure history"
+    ],
+    "question": "Find original research journals investigating the relationship between occupational radiation dose, cumulative radiation exposure, and biological responses in radiation workers, particularly those exposed to mixed neutron and photon radiation fields in cyclotron and particle accelerator facilities. Focus on physical dosimetry, cytogenetic biodosimetry, chromosome translocations, DNA damage, oxidative stress, and individual radiosensitivity. Exclude reviews, systematic reviews, meta-analyses, and bibliometric studies.",
+    "topics": [
+      "Biomedicine",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/find-original-research-journals-investigating-addac21f"
+  },
   "/from-oikonomia-to-political-economy-9cf7eb42": {
     "answered_at_utc": "2026-12-06T00:59:29.471Z",
     "first_seen_utc": "2026-12-06T01:05:20Z",
