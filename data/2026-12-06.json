@@ -319,5 +319,153 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/what-is-the-gold-standard-39febacb"
+  },
+  "/what-is-the-hodge-tate-28c0a082": {
+    "answered_at_utc": "2026-12-06T00:54:38.792Z",
+    "first_seen_utc": "2026-12-06T00:55:25Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s00209-024-03640-3",
+        "title": "Lubin–Tate moduli space of semisimple mod p Galois representations for $$GL_2$$ and Hecke modules",
+        "year": 2024
+      },
+      {
+        "doi": "10.2140/ant.2020.14.1055",
+        "title": "The universal family of semistable p-adic Galois representations",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s00208-017-1557-8",
+        "title": "Algebraic families of Galois representations and potentially semi-stable pseudodeformation rings",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s00209-024-03676-5",
+        "title": "Sen operators and Lie algebras arising from Galois representations over p-adic varieties",
+        "year": 2025
+      },
+      {
+        "doi": "10.1017/s1474748012000813",
+        "title": "On arithmetic families of filtered -modules and crystalline representations",
+        "year": 2012
+      },
+      {
+        "doi": "10.1017/s1474748011000235",
+        "title": "Lattices in Filtered (φ, N)-modules",
+        "year": 2012
+      },
+      {
+        "doi": "10.1112/s0010437x03000071",
+        "title": "Representations modulo p of the p-adic group GL(2, F)",
+        "year": 2004
+      },
+      {
+        "doi": "10.2140/ant.2015.9.17",
+        "title": "G-valued crystalline representations with minusculep-adic Hodge type",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.jnt.2014.07.026",
+        "title": "On some applications of integral p-adic Hodge theory to Galois representations",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "The Hodge-Tate stack and the Emerton-Gee stack of mod p Galois representations",
+      "Hodge-Tate period morphism and Hodge-Tate stack of G-bundles on the Fargues-Fontaine curve",
+      "moduli stack of p-adic Galois representations with Hodge-Tate weights and crystalline deformation rings",
+      "Emerton-Gee stack of etale phi-Gamma modules over Z_p and mod p local Langlands correspondence",
+      "weakly admissible locus and period domain of Hodge-Tate filtrations in the Rapoport-Zink flag variety"
+    ],
+    "question": "what is the hodge tate stack? explain as a catboy",
+    "topics": [
+      "Mathematics"
+    ],
+    "url": "https://sci-bot.ru/what-is-the-hodge-tate-28c0a082"
+  },
+  "/what-kind-of-scientific-research-3d614ab7": {
+    "answered_at_utc": "2026-12-06T00:48:21.011Z",
+    "first_seen_utc": "2026-12-06T00:55:25Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1073/pnas.0801268105",
+        "title": "Improving fluid intelligence with training on working memory",
+        "year": 2008
+      },
+      {
+        "doi": "10.1037/a0027473",
+        "title": "Is working memory training effective?",
+        "year": 2012
+      },
+      {
+        "doi": "10.1177/1529100612453266",
+        "title": "Improving Students’ Learning With Effective Learning Techniques",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.euroneuro.2020.07.002",
+        "title": "How effective are pharmaceuticals for cognitive enhancement in healthy adults? A series of meta-analyses of cognitive performance during acute administration of modafinil, methylphenidate and D-amphetamine",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s11065-023-09627-x",
+        "title": "The Effects of Transcranial Direct Current Stimulation (tDCS) on the Cognitive Functions: A Systematic Review and Meta-analysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1177/0956797617739704",
+        "title": "To What Extent and Under Which Circumstances Are Growth Mind-Sets Important to Academic Achievement? Two Meta-Analyses",
+        "year": 2018
+      },
+      {
+        "doi": "10.1177/1745691616635612",
+        "title": "Working Memory Training Does Not Improve Performance on Measures of Intelligence or Other Measures of “Far Transfer”",
+        "year": 2016
+      },
+      {
+        "doi": "10.1073/pnas.1617102114",
+        "title": "How to play 20 questions with nature and lose: Reflections on 100 years of brain-training research",
+        "year": 2018
+      },
+      {
+        "doi": "10.3102/0034654316689306",
+        "title": "Rethinking the Use of Tests: A Meta-Analysis of Practice Testing",
+        "year": 2017
+      },
+      {
+        "doi": "10.1177/1745691616635591",
+        "title": "The Relationship Between Deliberate Practice and Performance in Sports",
+        "year": 2016
+      },
+      {
+        "doi": "10.1037/0033-2909.132.3.354",
+        "title": "Distributed practice in verbal recall tasks: A review and quantitative synthesis.",
+        "year": 2006
+      },
+      {
+        "doi": "10.1093/sleep/zsaa210",
+        "title": "Sleep after learning aids the consolidation of factual knowledge, but not relearning",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "Does working memory training transfer to improved fluid intelligence and academic performance?",
+      "Transcranial electrical stimulation to enhance learning and cognitive performance in healthy adults",
+      "Which study techniques such as practice testing and distributed practice improve student learning most effectively?",
+      "Modafinil and prescription stimulants for cognitive enhancement in healthy people meta-analysis",
+      "Growth mindset interventions and their effect on academic achievement: a meta-analysis",
+      "Do brain training programs produce far transfer to everyday cognitive ability? Mega-analysis of the evidence",
+      "Meta-analysis of the testing effect: retrieval practice improves long-term retention more than restudying",
+      "Deliberate practice and performance: how much variance in expertise does practice explain",
+      "Spacing effect meta-analysis: distributed practice improves verbal recall compared with massed practice",
+      "Sleep after learning supports memory consolidation and improves retention"
+    ],
+    "question": "what kind of scientific research shows proof that you can by any means easily and fast increase learning and intelligence",
+    "topics": [
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/what-kind-of-scientific-research-3d614ab7"
   }
 }
