@@ -2590,6 +2590,91 @@
     ],
     "url": "https://sci-bot.ru/verify-these-3-citing-claims-b41ddeef"
   },
+  "/verify-these-3-citing-claims-c2db7f4f": {
+    "answered_at_utc": "2026-12-06T07:12:33.545Z",
+    "first_seen_utc": "2026-12-06T07:17:37Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1128/mcb.01271-08",
+        "title": "Raf Kinase Inhibitory Protein Function Is Regulated via a Flexible Pocket and Novel Phosphorylation-Dependent Mechanism",
+        "year": 2009
+      },
+      {
+        "doi": "10.1126/sciadv.adf4936",
+        "title": "Cryo-EM analysis of scorpion toxin binding to Ryanodine Receptors reveals subconductance that is abolished by PKA phosphorylation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1073/pnas.2409049121",
+        "title": "The structures of protein kinase A in complex with CFTR: Mechanisms of phosphorylation and noncatalytic activation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.bbrc.2013.07.039",
+        "title": "Solution structure and backbone dynamics of human Raf-1 kinase inhibitor protein",
+        "year": 2013
+      },
+      {
+        "doi": "10.1073/pnas.2409049121",
+        "title": "The structures of protein kinase A in complex with CFTR: Mechanisms of phosphorylation and noncatalytic activation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.sbi.2024.102890",
+        "title": "Exploring the conformational landscape of protein kinases",
+        "year": 2024
+      },
+      {
+        "doi": "10.1371/journal.pone.0010479",
+        "title": "Characterization of the Raf Kinase Inhibitory Protein (RKIP) Binding Pocket: NMR-Based Screening Identifies Small-Molecule Ligands",
+        "year": 2010
+      },
+      {
+        "doi": "10.1073/pnas.2007910117",
+        "title": "Simple binding of protein kinase A prior to phosphorylation allows CFTR anion channels to be opened by nucleotides",
+        "year": 2020
+      },
+      {
+        "doi": "10.1002/pro.5560021003",
+        "title": "Crystal structures of the myristylated catalytic subunit of cAMP‐dependent protein kinase reveal open and closed conformations",
+        "year": 1993
+      },
+      {
+        "doi": "10.1126/science.1862342",
+        "title": "Crystal Structure of the Catalytic Subunit of Cyclic Adenosine Monophosphate-Dependent Protein Kinase",
+        "year": 1991
+      },
+      {
+        "doi": "10.1073/pnas.2409049121",
+        "title": "The structures of protein kinase A in complex with CFTR: Mechanisms of phosphorylation and noncatalytic activation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1073/pnas.1702599114",
+        "title": "Binding mechanism and dynamic conformational change of C subunit of PKA with different pathways",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "Granovsky 2009 Raf kinase inhibitor protein RKIP NMR backbone dynamics relaxation order parameters binding pocket flexibility",
+      "Haji-Ghassemi 2023 cryo-EM structure PKA catalytic subunit RyR1 ryanodine receptor phosphorylation",
+      "Raf kinase inhibitory protein function is regulated via a flexible pocket and novel phosphorylation-dependent intermolecular interaction",
+      "structures of CFTR bound to protein kinase A catalytic subunit phosphorylation open conformation",
+      "Fiedorczuk Chen 2024 CFTR structures reveal mechanism of phosphorylation by PKA catalytic subunit cryo-EM",
+      "structural basis of CFTR regulation by protein kinase A phosphorylation of the R domain",
+      "cryo-EM structure of human CFTR bound to the catalytic subunit of protein kinase A reveals kinase conformation",
+      "crystal structure of the catalytic subunit of cAMP-dependent protein kinase bound to a peptide inhibitor adopts a closed bilobal conformation",
+      "how does protein kinase A catalytic subunit recognize extended protein substrates beyond the consensus peptide docking site",
+      "what conformational state of the PKA catalytic subunit is observed when it is bound to the CFTR regulatory domain"
+    ],
+    "question": "Verify these 3 citing claims against the full text, tables, figures, and SI of each cited paper. State SUPPORTED, PARTIALLY SUPPORTED, UNSUPPORTED, or CONTRADICTED, quoting exact text/numbers and giving the DOI.\n\n1. Claim: \"Overall, the relaxation data and the fitted order parameters reported in Figure S2 are similar to the previous studies carried out by Granovsky et al. on RKIP. ... These regions [residues 80-125 and 135-150] were previously identified by Granovsky et al. as responsible for the flexibility of the binding pocket of RKIP.\"\nCited: Granovsky et al. (2009), Mol. Cell Biol. 29, 1306-1320. Check whether 15N T1/T2/HX-NOE relaxation or Lipari-Szabo order parameters were measured and which residues were identified as flexible.\n\n2. Claim: \"However, recent structural studies using X-ray and cryo-EM have provided insights into PKA-C interactions with larger protein substrates. Notably, these observations revealed that the kinase conformation when bound to substrates is more open, which underscores the inherent flexibility of the enzyme.\"\nCited: Haji-Ghassemi et al. (2023), Sci. Adv. 9, eadf4936. Check whether any structure of PKA-C bound to RyR (or any PKA-C conformation) was determined.\n\n3. Claim: Same sentence as Claim 2 above (X-ray/cryo-EM structures of PKA-C with larger protein substrates revealing a more open kinase conformation when bound to substrates).\nCited: Fiedorczuk et al. (2024), PNAS 121, e2409049121. Check what PKA-C conformations (open vs. closed/intermediate) were observed in the CFTR-bound structures.\n\nGuardrail: cite only verified primary text; flag any unreadable equations, tables, or figures rather than reconstructing them.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/verify-these-3-citing-claims-c2db7f4f"
+  },
   "/what-is-the-current-state-88db9b2a": {
     "answered_at_utc": "2026-12-06T03:02:15.860Z",
     "first_seen_utc": "2026-12-06T03:05:59Z",
@@ -3206,5 +3291,133 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/write-a-concise-quantitative-technical-0d296e79"
+  },
+  "/write-a-concise-quantitative-technical-d60d71ec": {
+    "answered_at_utc": "2026-12-06T07:08:45.635Z",
+    "first_seen_utc": "2026-12-06T07:17:37Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1148/radiol.2020191145",
+        "title": "The Image Biomarker Standardization Initiative: Standardized                     Quantitative Radiomics for High-Throughput Image-based                     Phenotyping",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s42256-024-00797-8",
+        "title": "A causal perspective on dataset bias in machine learning for medical imaging",
+        "year": 2024
+      },
+      {
+        "doi": "10.1371/journal.pmed.1002683",
+        "title": "Variable generalization performance of a deep learning model to detect pneumonia in chest radiographs: A cross-sectional study",
+        "year": 2018
+      },
+      {
+        "doi": "10.1039/c7sc02664a",
+        "title": "MoleculeNet: a benchmark for molecular machine learning",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.jeconom.2021.03.014",
+        "title": "Difference-in-differences with variation in treatment timing",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jeconom.2020.12.001",
+        "title": "Difference-in-Differences with multiple time periods",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.patter.2023.100804",
+        "title": "Leakage and the reproducibility crisis in machine-learning-based science",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/icassp49357.2023.10095163",
+        "title": "Smoothing Point Adjustment-Based Evaluation of Time Series Anomaly Detection",
+        "year": 2023
+      },
+      {
+        "doi": "10.1145/3394486.3403076",
+        "title": "Towards Deeper Graph Neural Networks",
+        "year": 2020
+      },
+      {
+        "doi": "10.1257/aer.20211063",
+        "title": "Valid t-ratio Inference for IV",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.jeconom.2025.105951",
+        "title": "The robust F-statistic as a test for weak instruments",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10994-024-06630-y",
+        "title": "Reducing cross-validation variance through seed blocking in hyperparameter tuning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jeconom.2007.05.005",
+        "title": "Manipulation of the running variable in the regression discontinuity design: A density test",
+        "year": 2008
+      },
+      {
+        "doi": "10.1038/s41746-025-01963-x",
+        "title": "The evaluation illusion of large language models in medicine",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10994-020-05910-7",
+        "title": "Evaluating time series forecasting models: an empirical study on performance estimation methods",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.csda.2017.11.003",
+        "title": "A note on the validity of cross-validation for evaluating autoregressive time series prediction",
+        "year": 2018
+      },
+      {
+        "doi": "10.1021/acs.jcim.9b00237",
+        "title": "Analyzing Learned Molecular Representations for Property Prediction",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s41562-025-02224-3",
+        "title": "High variability in LLMs’ analogical reasoning",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "shortcut learning in medical imaging AI: confounding by scanner and hospital tags causes overoptimistic performance",
+      "The Image Biomarker Standardization Initiative standardized quantitative radiomics reproducibility of features across software",
+      "Variable generalization performance of a deep learning model to detect pneumonia in chest radiographs, confounding by hospital and dataset origin",
+      "Towards a rigorous evaluation of time-series anomaly detection point-adjust F1 score inflation",
+      "A fair comparison of graph neural networks for graph classification reproducibility evaluation protocol",
+      "MoleculeNet benchmark molecular machine learning random split versus scaffold split generalization",
+      "Difference-in-differences with variation in treatment timing two-way fixed effects negative weights Goodman-Bacon",
+      "Difference-in-differences with multiple time periods Callaway Sant'Anna group-time average treatment effects",
+      "Judging LLM-as-a-judge with MT-Bench and Chatbot Arena position bias self-enhancement bias",
+      "large language models are not fair evaluators position bias in LLM judging",
+      "point adjustment protocol overestimates anomaly detection performance even random anomaly scores get high F1",
+      "Leakage and the reproducibility crisis in machine-learning-based science",
+      "deeper insights into graph convolutional networks over-smoothing performance degrades with increasing depth",
+      "valid t-ratio inference for instrumental variables with weak instruments tF adjustment",
+      "accounting for variance in machine learning benchmarks random seed variation and hyperparameter tuning budgets",
+      "manipulation of the running variable in regression discontinuity density test McCrary",
+      "investigating data contamination and memorization in large language model benchmarks",
+      "LLM judge pairwise comparison position bias verbosity bias self-preference consistency with human judgments",
+      "prompt sensitivity large language models performance varies with prompt wording and format benchmark evaluation",
+      "evaluating time series forecasting models performance estimation methods random cross-validation invalid for autocorrelated data",
+      "graph neural networks versus simple descriptors and fingerprints for molecular property prediction are GNNs necessary",
+      "statistical significance testing of differences between language model evaluation scores confidence intervals paired tests",
+      "LLM judge agreement with human preferences above 80 percent but suffers from position and verbosity bias quantified with controlled experiments"
+    ],
+    "question": "Write a concise, quantitative technical reference report on experimental and data-analysis pitfalls in medical imaging AI/radiomics, time-series forecasting/anomaly detection, graph neural networks (GNNs), LLM evaluation, quasi-experimental econometrics, and ML benchmarking, grounded in primary methodology papers (e.g., Zech, Zwanenburg, Kim, Errica, Zheng, Goodman-Bacon, Callaway, Lee, Bouthillier).\n\nFor each of the 6 topics below, give exact equations, quantitative validity bounds or failure thresholds, concrete red flags in published tables/figures/SI, and exact citations (author, year, journal, DOI):\n\n1. Medical imaging AI and radiomics: shortcut learning on scanner/hospital tags, patient- vs. slice-level leakage, external-validation AUC drop, and IBSI radiomics instability across kernels/binning.\n2. Time-series forecasting and anomaly detection: look-ahead scaler leakage, point-adjust F1 inflation on random scores, and random-split invalidity under autocorrelation vs. walk-forward CV.\n3. Graph neural networks (GNNs) and molecular ML: transductive vs. inductive leakage, over-smoothing/over-squashing, random vs. scaffold/sequence-identity split inflation, and MLP/fingerprint parity.\n4. LLM and foundation-model evaluation: benchmark contamination/memorization, prompt-sensitivity variance, LLM-as-a-judge position/verbosity/self-preference bias, and paired significance testing.\n5. Econometrics and causal inference: staggered DiD TWFE negative-weight bias, weak-IV F-statistic/tF adjustment bounds, and regression-discontinuity manipulation/bandwidth checks.\n6. ML reproducibility and benchmarking: adaptive test-set overfitting, random-seed variance exceeding claimed SOTA gains, and compute-unmatched hyperparameter budgets.\n\nGuardrail: cite only verified primary sources; flag any unreadable equations, tables, or figures rather than reconstructing them.",
+    "topics": [
+      "Computer science",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/write-a-concise-quantitative-technical-d60d71ec"
   }
 }
