@@ -4594,6 +4594,113 @@
     ],
     "url": "https://sci-bot.ru/methodological-perspectives-regarding-prison-education-1b38b96a"
   },
+  "/ok-a-lot-of-work-686b9100": {
+    "answered_at_utc": "2026-12-06T13:55:22.389Z",
+    "first_seen_utc": "2026-12-06T13:59:11Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1002/hipo.23525",
+        "title": "Adult neurogenesis in the hippocampus",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.cell.2016.10.021",
+        "title": "Adult Neurogenesis in the Hippocampus: From Stem Cells to Behavior",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.stem.2018.04.004",
+        "title": "Human Adult Neurogenesis: Evidence and Remaining Questions",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.ceca.2022.102686",
+        "title": "Centering on synaptic vesicle release",
+        "year": 2023
+      },
+      {
+        "doi": "10.1146/annurev-physiol-021113-170338",
+        "title": "Molecular Mechanisms for Synchronous, Asynchronous, and Spontaneous Neurotransmitter Release",
+        "year": 2014
+      },
+      {
+        "doi": "10.1146/annurev-physiol-021014-071753",
+        "title": "Long-Term Potentiation: From CaMKII to AMPA Receptor Trafficking",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.neures.2021.08.001",
+        "title": "Molecular mechanism of hippocampal long-term potentiation – Towards multiscale understanding of learning and memory",
+        "year": 2022
+      },
+      {
+        "doi": "10.1152/physiol.00004.2019",
+        "title": "Brain Rhythms During Sleep and Memory Consolidation: Neurobiological Insights",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.neuropsychologia.2025.109320",
+        "title": "Memory consolidation during sleep: a facilitator of new learning?",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.conb.2017.08.010",
+        "title": "With or without you: predictive coding and Bayesian inference in the brain",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/s41593-023-01458-6",
+        "title": "Bayesian encoding and decoding as distinct perspectives on neural coding",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41593-024-01705-4",
+        "title": "Explaining dopamine through prediction errors and beyond",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41583-024-00898-8",
+        "title": "The curious case of dopaminergic prediction errors and learning associative information beyond value",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/nn.3952",
+        "title": "What does gamma coherence tell us about inter-regional neural communication?",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.neuron.2024.05.015",
+        "title": "Dynamic assemblies of parvalbumin interneurons in brain oscillations",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s42255-025-01404-9",
+        "title": "The neuron–astrocyte metabolic unit as a cornerstone of brain energy metabolism in health and disease",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41583-021-00535-8",
+        "title": "Energy matters: presynaptic metabolism and the maintenance of synaptic transmission",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "How does adult hippocampal neurogenesis contribute to learning and memory in the human brain?",
+      "What are the molecular mechanisms of synaptic vesicle exocytosis and neurotransmitter release at central synapses?",
+      "What are the molecular mechanisms of long-term potentiation and how does CaMKII mediate synaptic plasticity?",
+      "How does sleep consolidate memory through hippocampal replay and synaptic homeostasis?",
+      "How does the brain implement predictive coding and Bayesian inference in perception?",
+      "How does dopamine signal reward prediction error and modulate learning and motivation?",
+      "How do neural oscillations coordinate communication between brain regions during cognition?",
+      "How do astrocytes and neuron-glia metabolic coupling support synaptic transmission and brain energetics?"
+    ],
+    "question": "Ok a lot of work for you to do here: First give me keywords to search to find up to date research for what I should learn about these processes of the brain. Order them in a chronological order which makes the most sense for someone wanting to really understand the processes and quality of research. After you do that, I want you to try to find the research yourself in your best ability and do a similar chronological order that makes sense. Make sure to separate the keyword search and that order and your research order that you gave.",
+    "topics": [
+      "Neuroscience"
+    ],
+    "url": "https://sci-bot.ru/ok-a-lot-of-work-686b9100"
+  },
   "/peut-on-parler-de-colonisation-a92cfd0b": {
     "answered_at_utc": "2026-12-06T04:10:57.324Z",
     "first_seen_utc": "2026-12-06T04:16:34Z",
