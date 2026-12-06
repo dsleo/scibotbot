@@ -7250,6 +7250,90 @@
     ],
     "url": "https://sci-bot.ru/what-kind-of-scientific-research-3d614ab7"
   },
+  "/where-does-this-come-from-c2b39ba0": {
+    "answered_at_utc": "2026-12-06T14:04:02.814Z",
+    "first_seen_utc": "2026-12-06T14:09:04Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1002/maco.200403858",
+        "title": "Electrolytic pickling of duplex stainless steel",
+        "year": 2005
+      },
+      {
+        "doi": "10.1149/1.1524185",
+        "title": "Effect of Electrolyte Flow on the Bubble Coverage of Vertical Gas-Evolving Electrodes",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/s0013-4686(00)00513-2",
+        "title": "The bubble coverage of gas-evolving electrodes in a flowing electrolyte",
+        "year": 2000
+      },
+      {
+        "doi": "10.1155/2020/4562418",
+        "title": "Pickling Behaviour of 2205 Duplex Stainless Steel Hot‐Rolled Strips in Sulfuric Acid Electrolytes",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.corsci.2008.07.004",
+        "title": "Electrolytic pickling of the oxide layer on hot-rolled 304 stainless steel in sodium sulphate",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.electacta.2017.03.116",
+        "title": "The Quantities Affecting the Bubble Coverage of Gas-Evolving Electrodes",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.electacta.2010.08.101",
+        "title": "On the gas-evolution efficiency of electrodes I – Theoretical",
+        "year": 2011
+      },
+      {
+        "doi": "10.1007/s13538-013-0131-4",
+        "title": "Physics of Electrolytic Gas Evolution",
+        "year": 2013
+      },
+      {
+        "doi": "10.1002/eng2.12245",
+        "title": "Laboratory‐scale simulation of industrial neutral electrolytic pickling as a bipolar system—Parameters affecting indirect polarization pickling of annealed stainless steel",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.esci.2024.100353",
+        "title": "Bubble evolution dynamics in alkaline water electrolysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/0360-3199(82)90038-6",
+        "title": "Gas bubble behaviour during water electrolysis",
+        "year": 1982
+      },
+      {
+        "doi": "10.1179/174328105x23996",
+        "title": "Improvement of the electrolytic metal pickling process by inter-electrode insulation",
+        "year": 2005
+      }
+    ],
+    "queries": [
+      "Electrolytic pickling of duplex stainless steel current efficiency oxygen evolution",
+      "bubble coverage on electrode surface gas evolution efficiency mass transfer flow velocity",
+      "bubble coverage of gas-evolving electrodes in a flowing medium",
+      "pickling behaviour of 2205 duplex stainless steel hot-rolled strips in sulfuric acid electrolyte",
+      "electrolytic pickling of the oxide layer on hot-rolled 304 stainless steel in sodium sulphate neutral electrolyte",
+      "quantities affecting the bubble coverage of gas-evolving electrodes current density wettability",
+      "on the gas-evolution efficiency of electrodes fraction of product evolved as gas bubbles",
+      "industrial pickling line stainless steel electrolytic pickling acid mixed acid process review",
+      "neutral electrolytic pickling of stainless steel strip current utilization efficiency improved by flow velocity",
+      "forced convection removes bubbles from electrode surface increasing active area and current efficiency in water electrolysis"
+    ],
+    "question": "where does this come from? \"Duplex stainless steels (e.g., 2205) are significantly more difficult to pickle than standard austenitic grades. Electrolytic pre-pickling has proven to be a key enabling step for these materials. However, current utilization efficiency is poor — only a maximum of about 20% of the current supplied to the oxidized steel surface goes toward dissolution reactions, with the remaining ~80% consumed by oxygen gas evolution. Bubble coverage on the electrode surface reduces the active area, and flow velocity in the range of 0.02–0.3 m/s can decrease bubble coverage from 30% to 2%, improving efficiency.\"",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/where-does-this-come-from-c2b39ba0"
+  },
   "/write-a-concise-quantitative-technical-0d296e79": {
     "answered_at_utc": "2026-12-06T06:56:27.813Z",
     "first_seen_utc": "2026-12-06T06:56:57Z",
