@@ -1159,6 +1159,107 @@
     ],
     "url": "https://sci-bot.ru/the-patient-has-had-an-4d3bd718"
   },
+  "/what-is-the-current-state-88db9b2a": {
+    "answered_at_utc": "2026-12-06T03:02:15.860Z",
+    "first_seen_utc": "2026-12-06T03:05:59Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.molliq.2022.120678",
+        "title": "Synergistic and antagonistic effects in micellization of mixed surfactants",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.fluid.2025.114608",
+        "title": "Modeling liquid-liquid equilibria and aggregate formation in aqueous surfactant solutions",
+        "year": 2026
+      },
+      {
+        "doi": "10.1021/la000397k",
+        "title": "A Theoretical Analysis of Synergistic Effects in Mixed Surfactant Systems",
+        "year": 2000
+      },
+      {
+        "doi": "10.1016/j.ijpharm.2022.121473",
+        "title": "Predicting nanoemulsion formulation and studying the synergism mechanism between surfactant and cosurfactant: A combined computational and experimental approach",
+        "year": 2022
+      },
+      {
+        "doi": "10.1021/la980153o",
+        "title": "Prediction of Critical Micelle Concentrations of Nonideal Ternary Surfactant Mixtures",
+        "year": 1998
+      },
+      {
+        "doi": "10.1006/jcis.1997.5318",
+        "title": "Demixing in Ternary Mixed Micelles",
+        "year": 1998
+      },
+      {
+        "doi": "10.1039/d5dd00058k",
+        "title": "A classification-based methodology for the estimation of binary surfactant critical micelle concentrations",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11743-013-1463-3",
+        "title": "On the Applicability of the Regular Solution Theory to Multicomponent Systems",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.jcis.2006.07.012",
+        "title": "Are the mixtures of homologous surfactants ideal?",
+        "year": 2006
+      },
+      {
+        "doi": "10.1021/la020789m",
+        "title": "Molecular Interactions of Surfactants in Mixed Monolayers at the Air/Aqueous Solution Interface and in Mixed Micelles in Aqueous Media:  The Regular Solution Approach",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/j.compchemeng.2025.109085",
+        "title": "Predicting the temperature-dependent CMC of surfactant mixtures with graph neural networks",
+        "year": 2025
+      },
+      {
+        "doi": "10.1021/acs.jpcb.2c08232",
+        "title": "Can Machine Learning Predict the Phase Behavior of Surfactants?",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jcis.2022.06.034",
+        "title": "Machine learning hybrid approach for the prediction of surface tension profiles of hydrocarbon surfactants in aqueous solution",
+        "year": 2022
+      },
+      {
+        "doi": "10.1021/jp4001253",
+        "title": "Computer Simulation–Molecular-Thermodynamic Framework to Predict the Micellization Behavior of Mixtures of Surfactants: Application to Binary Surfactant Mixtures",
+        "year": 2013
+      },
+      {
+        "doi": "10.1021/acs.langmuir.7b02813",
+        "title": "Micellization and Partition Equilibria in Mixed Nonionic/Ionic Micellar Systems: Predictions with Molecular Models",
+        "year": 2017
+      },
+      {
+        "doi": "10.1002/cite.201700061",
+        "title": "Predicting Critical Micelle Concentrations with Molecular Dynamics Simulations and COSMOmic",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "How is the beta interaction parameter modelled for synergism in mixed surfactant systems?",
+      "Predicting interaction parameters in multicomponent mixed micelles from molecular structure without fitting to critical micelle concentration data",
+      "Extension of Rubingh regular solution theory to ternary and multicomponent surfactant mixtures with interaction parameters",
+      "Composition dependent interaction parameter beta in nonideal mixed surfactant micelles beyond regular solution theory",
+      "Recent molecular thermodynamic and machine learning models for predicting synergism in ternary and multicomponent surfactant mixtures",
+      "COSMO-RS and molecular simulation prediction of surfactant interaction parameters in mixed micelles"
+    ],
+    "question": "what is the current state of the art on modelling the beta parameter for surfactant synergism in multicomponent surfactant mixtures?",
+    "topics": [
+      "Chemistry",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/what-is-the-current-state-88db9b2a"
+  },
   "/what-is-the-gold-standard-39febacb": {
     "answered_at_utc": "2026-12-06T00:11:13.402Z",
     "first_seen_utc": "2026-12-06T00:15:08Z",
