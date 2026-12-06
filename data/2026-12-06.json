@@ -2373,6 +2373,107 @@
     ],
     "url": "https://sci-bot.ru/investigate-recent-research-published-between-ea3a0059"
   },
+  "/is-there-any-research-being-07701aa6": {
+    "answered_at_utc": "2026-12-06T10:09:00.601Z",
+    "first_seen_utc": "2026-12-06T10:17:59Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/j.1551-2916.2005.00691.x",
+        "title": "Gas Release and Foam Formation During Melting and Fining of Glass",
+        "year": 2005
+      },
+      {
+        "doi": "10.1111/jace.15361",
+        "title": "Spatial distribution of nucleated bubbles in molten glasses undergoing coalescence and growth",
+        "year": 2017
+      },
+      {
+        "doi": "10.1002/sia.1911",
+        "title": "Porosity in ancient glass from Syria (c. 800\n                    <scp>AD</scp>\n                    ) using gas adsorption and atomic force microscopy",
+        "year": 2004
+      },
+      {
+        "doi": "10.1038/s41567-025-02892-y",
+        "title": "The past and present of frozen bubbles",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/0022-3093(80)90491-3",
+        "title": "Multibubble dissolution in glass melts",
+        "year": 1980
+      },
+      {
+        "doi": "10.1111/j.1151-2916.1986.tb04720.x",
+        "title": "Behavior of Multicomponent Gas Bubbles in Glass Melts",
+        "year": 1986
+      },
+      {
+        "doi": "10.1016/j.ceramint.2020.02.215",
+        "title": "In situ characterization of foam morphology during melting of simulated waste glass using x-ray computed tomography",
+        "year": 2020
+      },
+      {
+        "doi": "10.1364/ao.24.000275",
+        "title": "Micro-Raman spectroscopy: a technique for analyzing bubbles in glass",
+        "year": 1985
+      },
+      {
+        "doi": "10.1016/0022-3093(86)90461-8",
+        "title": "Defects in specialty and container glasses",
+        "year": 1986
+      },
+      {
+        "doi": "10.1364/oe.10.000603",
+        "title": "Motion of bubble in solid by femtosecond laser pulses",
+        "year": 2002
+      },
+      {
+        "doi": "10.1016/j.optcom.2011.05.060",
+        "title": "Generation of bubbles in glass by a femtosecond laser",
+        "year": 2011
+      },
+      {
+        "doi": "10.2478/s11532-014-0510-x",
+        "title": "Glass foam from window panes and bottle glass wastes",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.jnoncrysol.2012.10.029",
+        "title": "Numerical study of glass fining in a pot melting space with different melt-flow patterns",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.applthermaleng.2023.121022",
+        "title": "Detailed comparison of physical fining methods in an industrial glass melting furnace using coupled CFD simulations",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/0022-3093(86)90450-3",
+        "title": "Glass experiments in space",
+        "year": 1986
+      }
+    ],
+    "queries": [
+      "bubble formation and growth in glass melts during melting and fining",
+      "air bubbles entrapped in ancient glass as indicator of glass working technology",
+      "dissolution and shrinkage of gas bubbles in glass melts modelling fining kinetics",
+      "X-ray computed microtomography imaging of bubbles and vesicles inside glass",
+      "vesicles and gas bubbles in obsidian and volcanic glass nucleation and growth",
+      "seeds and blisters gas inclusions as defects in container glass production quality control",
+      "femtosecond laser induced micro-voids and bubbles inside bulk glass for optical data storage",
+      "gas bubbles preserved in archaeological glass beads reveal manufacturing technology and raw materials",
+      "foamed glass made from waste glass with gas bubbles for thermal insulation",
+      "computational fluid dynamics simulation of bubble removal and fining in industrial glass melting furnaces",
+      "bubble behavior in glass melts under microgravity experiments onboard the International Space Station"
+    ],
+    "question": "is there any research being done about the bubbles inside glass ?",
+    "topics": [
+      "Chemistry",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/is-there-any-research-being-07701aa6"
+  },
   "/la-comprehension-et-les-problemes-ac1711dd": {
     "answered_at_utc": "2026-12-06T02:01:10.129Z",
     "first_seen_utc": "2026-12-06T02:05:34Z",
