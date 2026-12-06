@@ -1772,6 +1772,130 @@
     ],
     "url": "https://sci-bot.ru/conduct-a-critical-scientific-review-f8a5d26b"
   },
+  "/conduct-an-evidence-based-literature-b99829f5": {
+    "answered_at_utc": "2026-12-06T19:53:57.968Z",
+    "first_seen_utc": "2026-12-06T20:01:34Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1007/s11390-024-4058-8",
+        "title": "A Communication Theory Perspective on Prompting Engineering Methods for Large Language Models",
+        "year": 2024
+      },
+      {
+        "doi": "10.1177/0261927x15625444",
+        "title": "As in the Question, So in the Answer? Language Style of Human and Machine Speakers Affects Interlocutors’ Convergence on Wordings",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.chb.2025.108759",
+        "title": "The influence of persona and conversational task on social interactions with a LLM-controlled embodied conversational agent",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/satml64287.2025.00011",
+        "title": "Get My Drift? Catching LLM Task Drift with Activation Deltas",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/geroni/igab023",
+        "title": "Understanding Elderspeak: An Evolutionary Concept Analysis",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.actpsy.2025.105036",
+        "title": "Cringe, lit, or mid: affective and cognitive effects of youth slang in an educational chatbot",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/access.2025.3548967",
+        "title": "LLM-Based Text Style Transfer: Have We Taken a Step Forward?",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.chbah.2025.100219",
+        "title": "Exploring the use of generative text AI in design creativity inquiries",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41562-024-01847-2",
+        "title": "How to write effective prompts for large language models",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/pacrim61180.2024.10690183",
+        "title": "Detecting Unintended Changes of AI Character Personality on Large Language Models",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ijhcs.2025.103444",
+        "title": "Personalized explanations for clinician-AI interaction in breast imaging diagnosis by adapting communication to expertise levels",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10209-023-01000-2",
+        "title": "Speaking, fast or slow: how conversational agents’ rate of speech influences user experience",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41562-024-01953-1",
+        "title": "An empirical investigation of the impact of ChatGPT on creativity",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s42256-024-00820-y",
+        "title": "The benefits, risks and bounds of personalizing the alignment of large language models to individuals",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ijhcs.2023.103181",
+        "title": "Exploring how politeness impacts the user experience of chatbots for mental health support",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/14790718.2025.2577171",
+        "title": "Stylistic expressions of respect across English, Russian, and Japanese sociolinguistic contexts",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/jamia/ocae294",
+        "title": "Establishing best practices in large language model research: an application to repeat prompting",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/incit63192.2024.10810615",
+        "title": "Addressing Sociolinguistic Challenges in Machine Translation: An LLM-Based Approach for Politeness and Formality",
+        "year": 2024
+      },
+      {
+        "doi": "10.1145/3449287",
+        "title": "To Trust or to Think",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "communication accommodation theory linguistic style matching in human-LLM conversation and trust",
+      "LLM persona drift in long multi-turn dialogue and how to prevent it",
+      "chatbot over-accommodation elderspeak patronizing simplified language effects on recipients",
+      "LLM conversational agents asking too many questions verbosity and user experience in brainstorming support",
+      "large language model chatbot supporting idea development brainstorming creativity session with users asking clarifying questions",
+      "controlling LLM output formality and style with system prompts versus few-shot demonstrations style transfer",
+      "lost in the middle long context language models fail to use information from the middle of the prompt",
+      "conversational agent asks clarification questions effect on user trust and interruption of task flow",
+      "adapting explanation detail and terminology to user's level of expertise in dialogue systems",
+      "psychological safety and creative self-efficacy when sharing early ideas with an AI chatbot",
+      "sycophancy of large language models agreeing with users and its risks",
+      "formal versus informal address forms in German French Russian chatbots politeness norms multilingual dialogue",
+      "repeating the instruction at the end of the prompt improves instruction following in large language models",
+      "cognitive forcing functions that make users think reduce overreliance on AI explanations but lower satisfaction"
+    ],
+    "question": "Conduct an evidence-based literature review (peer-reviewed 2023–2026: CHI, CSCW, ACL, EMNLP, NeurIPS, IUI, HCI/psycholinguistics) for engineering a non-directive idea-facilitation chatbot running on an open-weight 70B LLM (no fine-tuning, OpenAI-compatible API).\n\nCONTEXT: Multi-turn 1-on-1 dialogues (5–15 turns) helping diverse creators—from everyday people to university professors—unpack raw ideas while a background LLM extracts facts into a formal document. Failure modes on our 70B model: (1) over-formal/academic default; (2) multi-turn register drift back to complex wording 2–3 turns after \"speak simpler\" (worsened by formal background summaries); (3) naive simplification sounding patronizing/childish; (4) stacked questions & verbosity.\n\nANSWER WITH EMPIRICAL EVIDENCE (WHAT WORKS VS. FAILS):\n1. Communication Accommodation Theory (CAT) & Linguistic Style Matching (LSM) in LLM chat: how lexical/register convergence affects trust, psychological safety, and creative self-efficacy; where helpful accommodation crosses into patronizing over-accommodation.\n2. Cold-start register & expertise inference (1–3 short turns, low latency): lexical heuristics vs. hidden LLM classifiers vs. decoupling \"respectful peer tone\" from \"lexical depth\" (including multilingual EN/RU/DE/FR).\n3. Preventing multi-turn register drift & state-summary contamination in open-weight 70B models (inference/prompt level): recency-anchored dynamic prompts, few-shot anchors vs. negative stop-word lists (ironic priming), isolating formal memory from chat voice, decoding controls.\n4. Meta-checks (e.g., \"stay technical or use simpler words?\"): empirical HCI evidence on agency vs. flow disruption.\n5. Known anti-patterns in adaptive tone/persona bots.\n\nOUTPUT: Citations (Author, Year, Venue, DOI/arXiv), a \"Works vs. Fails\" table, and 3–5 testable prompt/architecture hypotheses.",
+    "topics": [
+      "Computer science",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/conduct-an-evidence-based-literature-b99829f5"
+  },
   "/conduct-an-extensive-critical-review-bbaed55c": {
     "answered_at_utc": "2026-12-06T09:35:19.505Z",
     "first_seen_utc": "2026-12-06T09:38:29Z",
@@ -11283,6 +11407,85 @@
       "Psychology"
     ],
     "url": "https://sci-bot.ru/what-kind-of-scientific-research-3d614ab7"
+  },
+  "/what-pedagogical-perspectives-do-teachers-5268e47b": {
+    "answered_at_utc": "2026-12-06T20:00:20.596Z",
+    "first_seen_utc": "2026-12-06T20:01:34Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/10511253.2014.882962",
+        "title": "Prison-based Education and Its New Pedagogical Perspective",
+        "year": 2014
+      },
+      {
+        "doi": "10.1111/j.1468-2311.2008.00536.x",
+        "title": "The ‘Inside’ Story: Practitioner Perspectives on Teaching in Prison",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.tate.2009.06.020",
+        "title": "Learning behind bars: Education in prisons",
+        "year": 2010
+      },
+      {
+        "doi": "10.1177/0741713618774412",
+        "title": "“Being a Presence to Each Other”: Adult Educators Who Foster Empowerment With Incarcerated Women",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/02601370.2025.2464673",
+        "title": "The importance of the workplace in building prison teachers’ learning and knowledge: a study from Portugal",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/02601370.2025.2465740",
+        "title": "Research on education in prisons: a scoping review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1177/0741713619889589",
+        "title": "“Living More Through Knowing More”: College Education in Prison Classrooms",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/0260137910100104",
+        "title": "Prison educators’ practice of adult education in prison education programmes: A Canadian case study",
+        "year": 1991
+      },
+      {
+        "doi": "10.1080/02601370.2018.1551798",
+        "title": "Strategic learning ideologies in prison education programs",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/978-3-030-86830-7",
+        "title": "Histories and Philosophies of Carceral Education",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/10511253.2025.2500332",
+        "title": "Teaching Introduction to Walls to Bridges in a Canadian Prison: A Flipped Classroom Approach to Making Access and Inclusion Matter",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/13569783.2018.1494563",
+        "title": "Did that really happen? The marginalising of fiction in the prison education classroom",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "What pedagogical perspectives do teachers use in prison education contexts?",
+      "Teachers' pedagogical beliefs and instructional practices in prison education",
+      "Pedagogical approaches and teaching philosophies used by prison educators critical pedagogy and andragogy",
+      "A study of pedagogical perspectives among teachers working in prison education"
+    ],
+    "question": "What pedagogical perspectives do teachers in the prison education context use?",
+    "topics": [
+      "Education",
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/what-pedagogical-perspectives-do-teachers-5268e47b"
   },
   "/when-a-steam-locomotive-generates-96315cdf": {
     "answered_at_utc": "2026-12-06T18:47:37.195Z",
