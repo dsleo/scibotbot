@@ -2764,6 +2764,94 @@
     ],
     "url": "https://sci-bot.ru/do-we-know-about-the-a71eab7f"
   },
+  "/draft-a-well-detailed-lecture-9b61df5a": {
+    "answered_at_utc": "2026-12-06T19:36:36.656Z",
+    "first_seen_utc": "2026-12-06T19:41:51Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1119/1.4813064",
+        "title": "Introducing fluid dynamics using dimensional analysis",
+        "year": 2013
+      },
+      {
+        "doi": "10.1146/annurev-fluid-122109-160652",
+        "title": "Experimental Studies of Transition to Turbulence in a Pipe",
+        "year": 2011
+      },
+      {
+        "doi": "10.1088/1742-6596/916/1/012038",
+        "title": "The principle and applications of Bernoulli equation",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s00397-025-01488-w",
+        "title": "Fifty shades of yield stress fluids: rheological challenges and engineering perspectives",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.petrol.2011.08.008",
+        "title": "Discharge coefficient performance of Venturi, standard concentric orifice plate, V-cone and wedge flow meters at low Reynolds numbers",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/s1385-8947(01)00254-6",
+        "title": "Improved explicit equations for estimation of the friction factor in rough and smooth pipes",
+        "year": 2002
+      },
+      {
+        "doi": "10.3390/proceedings2231410",
+        "title": "NPSH Experimental Data for Two Centrifugal Pumps",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.ces.2005.05.068",
+        "title": "Flow through packed bed reactors: 1. Single-phase flow",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.cherd.2008.03.007",
+        "title": "On dimensionless numbers",
+        "year": 2008
+      },
+      {
+        "doi": "10.1039/b906343a",
+        "title": "Microchemical systems for continuous-flow synthesis",
+        "year": 2009
+      },
+      {
+        "doi": "10.1063/1.2716824",
+        "title": "Mass-controlled capillary viscometer for a Newtonian liquid: Viscosity of water at different temperatures",
+        "year": 2007
+      },
+      {
+        "doi": "10.1119/1.2768700",
+        "title": "Thinking About Bernoulli",
+        "year": 2007
+      }
+    ],
+    "queries": [
+      "Dimensional analysis and the Buckingham Pi theorem applied to fluid mechanics problems",
+      "Reynolds number and the transition from laminar to turbulent flow in a pipe",
+      "Bernoulli equation and mechanical energy balance for incompressible fluid flow in pipes",
+      "rheology of non-Newtonian fluids shear thinning viscosity measurement viscometer",
+      "shear-thinning and yield stress non-Newtonian fluid flow behaviour in pipes and processing equipment",
+      "flow rate measurement with venturi meter and orifice plate discharge coefficient",
+      "friction factor and pressure drop in rough pipes Colebrook equation Moody diagram",
+      "centrifugal pump performance curves and cavitation NPSH in chemical process pumping",
+      "pressure drop through packed beds of particles Ergun equation flow resistance in catalyst beds",
+      "similarity criteria and scale-up using dimensionless groups in chemical engineering",
+      "laminar flow in microfluidic channels for continuous flow chemical synthesis and mixing",
+      "temperature dependence of viscosity of liquids and gases and its measurement with capillary viscometer",
+      "students misconceptions about Bernoulli principle and pressure in flowing fluids teaching"
+    ],
+    "question": "draft a well detailed lecture notes for year 2 undergraduate chemistry students on handling of fluids, conservation laws and dimensional analysis applied to a moving fluid.",
+    "topics": [
+      "Chemistry",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/draft-a-well-detailed-lecture-9b61df5a"
+  },
   "/est-ce-que-les-efforts-9969d212": {
     "answered_at_utc": "2026-12-06T07:04:24.859Z",
     "first_seen_utc": "2026-12-06T07:07:03Z",
@@ -9580,6 +9668,101 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/systematic-literature-review-of-published-e57a5ff9"
+  },
+  "/systematic-scientific-literature-search-kolmogorov-46acb102": {
+    "answered_at_utc": "2026-12-06T19:32:08.432Z",
+    "first_seen_utc": "2026-12-06T19:41:51Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/s0167-7152(97)00020-5",
+        "title": "A multivariate Kolmogorov-Smirnov test of goodness of fit",
+        "year": 1997
+      },
+      {
+        "doi": "10.1016/0167-7152(92)90128-r",
+        "title": "On the multivariate Kolmogorov–Smirnov distribution",
+        "year": 1992
+      },
+      {
+        "doi": "10.1080/01966324.1996.10737415",
+        "title": "Minimum Kolmogorov Distance Estimates for Multivariate Parametrized Families",
+        "year": 1996
+      },
+      {
+        "doi": "10.1093/mnras/225.1.155",
+        "title": "A multidimensional version of the Kolmogorov–Smirnov test",
+        "year": 1987
+      },
+      {
+        "doi": "10.1016/j.csda.2016.07.014",
+        "title": "A fast algorithm for two-dimensional Kolmogorov–Smirnov two sample tests",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.jmva.2012.01.002",
+        "title": "A direct bootstrapping technique and its application to a novel goodness of fit test",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.spl.2007.02.008",
+        "title": "Universal residuals: A multivariate transformation",
+        "year": 2007
+      },
+      {
+        "doi": "10.1080/01621459.1997.10474010",
+        "title": "A Multidimensional Goodness-of-Fit Test Based on Interpoint Distances",
+        "year": 1997
+      },
+      {
+        "doi": "10.1006/jmva.1997.1672",
+        "title": "Goodness-of-Fit Tests for a Multivariate Distribution by the Empirical Characteristic Function",
+        "year": 1997
+      },
+      {
+        "doi": "10.1080/00031305.2024.2356095",
+        "title": "On Misuses of the Kolmogorov–Smirnov Test for One-Sample Goodness-of-Fit",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/00031305.2025.2588131",
+        "title": "Nonparametric Block Bootstrap Kolmogorov-Smirnov Goodness-of-Fit Test",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.cam.2022.114494",
+        "title": "Using space filling curves to compare two multivariate distributions with distribution-free tests",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.csda.2009.04.004",
+        "title": "Generalized Cramér–von Mises goodness-of-fit tests for multivariate distributions",
+        "year": 2009
+      },
+      {
+        "doi": "10.1080/10485252.2018.1486402",
+        "title": "A consistent goodness-of-fit test for huge dimensional and functional data",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "Multivariate Kolmogorov-Smirnov goodness-of-fit test for multivariate distributions",
+      "Kolmogorov distance between multivariate distributions and empirical process limit theory",
+      "Kolmogorov-Smirnov supremum statistic for multivariate distributions using data depth or halfspace projections",
+      "one-sample goodness-of-fit test using Rosenblatt transformation to uniformity with bootstrap calibration in several dimensions",
+      "multidimensional goodness-of-fit test based on interpoint distances",
+      "omnibus goodness-of-fit test for multivariate distributions based on the empirical characteristic function",
+      "bootstrap calibration of critical values for Kolmogorov-Smirnov goodness-of-fit test",
+      "space filling curves to compare two multivariate distributions with distribution-free tests",
+      "generalized Cramér-von Mises goodness-of-fit tests for multivariate distributions",
+      "consistent goodness-of-fit test for high-dimensional and functional data with bootstrap"
+    ],
+    "question": "# SYSTEMATIC SCIENTIFIC LITERATURE SEARCH: KOLMOGOROV DISTANCE, MULTIVARIATE KOLMOGOROV–SMIRNOV TESTS, AND GOODNESS-OF-FIT TESTING FOR MULTIVARIATE DISTRIBUTIONS\n\n## 1. General objective\n\nConduct a comprehensive and specialized scientific literature search on the generalization of the Kolmogorov–Smirnov (KS) distance to the multivariate setting, with particular emphasis on one-sample goodness-of-fit tests for multivariate distributions.\n\nDo not restrict the search to papers explicitly using the expression \"Multivariate Kolmogorov–Smirnov test\". Also search for research on distances, discrepancies, supremum statistics, empirical processes, null distributions, calibration methods, data transformations, and statistically related approaches.\n\nThe ultimate research objective is to develop a mathematically rigorous multivariate goodness-of-fit test based on the Kolmogorov–Smirnov philosophy, with a well-defined test statistic, demonstrable theoretical properties, and a valid calibration procedure.\n\nIdentify both direct contributions and alternative methods that may help establish, compare, or improve the proposed approach.\n\n## 2. Main search: Multivariate KS tests and goodness-of-fit\n\n### A. Multivariate Kolmogorov–Smirnov tests\n\nSearch for scientific publications using the following expressions:\n\n- \"Multivariate Kolmogorov-Smirnov test\"\n- \"Multivariate Kolmogorov Smirnov goodness-of-fit test\"\n- \"Kolmogorov-Smirnov test for multivariate distributions\"\n- \"Multivariate goodness-of-fit tests based on empirical distribution functions\"\n- \"Multivariate Kolmogorov distance\"\n- \"Kolmogorov distance between multivariate distributions\"\n- \"Multidimensional Kolmogorov-Smirnov statistic\"\n- \"Generalization of the Kolmogorov-Smirnov test to several dimensions\"\n- \"Distribution-free multivariate goodness-of-fit test\"\n- \"One-sample multivariate Kolmogorov-Smirnov test\"\n\n### B. Kolmogorov distances and discrepancies\n\nInvestigate:\n\n- \"Kolmogorov distance for multivariate distributions\"\n- \"Multivariate Kolmogorov metric\"\n- \"Multidimensional",
+    "topics": [
+      "Mathematics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/systematic-scientific-literature-search-kolmogorov-46acb102"
   },
   "/the-impact-of-digitalization-on-6b472bc1": {
     "answered_at_utc": "2026-12-06T17:54:38.722Z",
