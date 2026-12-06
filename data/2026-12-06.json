@@ -1,4 +1,87 @@
 {
+  "/act-as-an-expert-computational-c0d9fe84": {
+    "answered_at_utc": "2026-12-06T22:28:44.382Z",
+    "first_seen_utc": "2026-12-06T22:32:29Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41592-025-02626-1",
+        "title": "Atomic context-conditioned protein sequence design using LigandMPNN",
+        "year": 2025
+      },
+      {
+        "doi": "10.1126/science.add2187",
+        "title": "Robust deep learning–based protein sequence design using ProteinMPNN",
+        "year": 2022
+      },
+      {
+        "doi": "10.1038/s41467-023-38328-5",
+        "title": "Improving de novo protein binder design with deep learning",
+        "year": 2023
+      },
+      {
+        "doi": "10.1126/science.adl2528",
+        "title": "Generalized biomolecular modeling and design with RoseTTAFold All-Atom",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41586-023-06415-8",
+        "title": "De novo design of protein structure and function with RFdiffusion",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41589-025-02062-4",
+        "title": "Deep learning-enabled design of macrocyclic peptide binders",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41586-025-09747-9",
+        "title": "Computational enzyme design by catalytic motif scaffolding",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41594-025-01669-4",
+        "title": "Computational design of sequence-specific DNA-binding proteins",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41592-025-02975-x",
+        "title": "Atom-level enzyme active site scaffolding using RFdiffusion2",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41551-025-01404-w",
+        "title": "Rapid clearance of achiral small-molecule drugs using de novo-designed proteins and their cyclic and mirror-image variants",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41586-025-09721-5",
+        "title": "Atomically accurate de novo design of antibodies with RFdiffusion",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41587-024-02127-0",
+        "title": "Machine learning for functional protein design",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "LigandMPNN atomic context ligand-aware protein sequence design message passing neural network",
+      "ProteinMPNN robust deep learning based protein sequence design",
+      "de novo design of small molecule binding proteins using RFdiffusion all-atom and LigandMPNN iterative redesign nanomolar affinity",
+      "improving de novo protein binder design with deep learning hallucination and in silico screening success rates",
+      "generalized biomolecular modeling and design with RoseTTAFold All-Atom and RFdiffusion All-Atom small molecule binder design",
+      "de novo small-molecule binding proteins designed in NTF2 scaffolds bind apixaban SN-38 hydroxyprogesterone with nanomolar affinity",
+      "computational design of sequence-specific DNA-binding proteins major groove recognition using LigandMPNN",
+      "atom-level enzyme active site scaffolding with RFdiffusion2 and sequence design using LigandMPNN for catalysis"
+    ],
+    "question": "Act as an expert computational chemist and computational structural biologist that also is an expert in didactic and learning/memory theory. What is LigandMPNN, how does it work and what are the most important applications of protein design using it in drug discovery? Thoroughly explain the method and then shortly go into the most important examples in how this method can aid drug discovery efforts. Make your report in a highly educative fashion suitable for a graduate level computational chemist.",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/act-as-an-expert-computational-c0d9fe84"
+  },
   "/agis-en-qualite-de-professeur-9f7890c2": {
     "answered_at_utc": "2026-12-06T02:24:17.983Z",
     "first_seen_utc": "2026-12-06T02:25:47Z",
@@ -5705,6 +5788,94 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/how-the-manosphere-uses-collective-f98b8c9a"
+  },
+  "/i-am-conducting-a-literature-fd46e173": {
+    "answered_at_utc": "2026-12-06T22:22:59.654Z",
+    "first_seen_utc": "2026-12-06T22:32:29Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.scitotenv.2021.151727",
+        "title": "New insight into the response and transport of nitrate in karst groundwater to rainfall events",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.chemosphere.2022.137435",
+        "title": "Spatiotemporal variability and control factors of NO3− in a polluted karst water system of an agricultural wetland in South China",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jhydrol.2020.125803",
+        "title": "Antecedent rainfall and land use controlling the fate of nitrogen in karst urban rivers, elucidated by an isotopic approach",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.envpol.2020.114835",
+        "title": "Nitrate sources and biogeochemical processes in karst underground rivers impacted by different anthropogenic input characteristics",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s12665-023-10980-6",
+        "title": "Dynamic characteristics of nitrogen transport in various land use in a typical karst catchment during rainfall events",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.agee.2019.106787",
+        "title": "Rainfall driven nitrate transport in agricultural karst surface river system: Insight from high resolution hydrochemistry and nitrate isotopes",
+        "year": 2020
+      },
+      {
+        "doi": "10.1002/jeq2.20578",
+        "title": "Complex hydrology and variability of nitrogen sources in a karst watershed",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.scitotenv.2022.158136",
+        "title": "Identification of nitrogen sources and cycling along freshwater river to estuarine water continuum using multiple stable isotopes",
+        "year": 2022
+      },
+      {
+        "doi": "10.1086/694906",
+        "title": "Nitrification increases nitrogen export from a tropical river network",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/s0009-2541(01)00318-7",
+        "title": "Determination of the sources of nitrate contamination in karst springs using isotopic and chemical indicators",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/j.jes.2025.04.005",
+        "title": "Hydrochemical characteristics, evolution, and controlling factors of a karstic river with reservoirs: Insights from spatial-temporal analysis",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.jhydrol.2024.131724",
+        "title": "Unveiling the hydrological response of NO3-rich springs to seasonal snowmelt in a karstic carbonate upland",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Dissolved inorganic nitrogen dynamics and groundwater-surface water interactions in a mountainous karst river",
+      "Spatial and seasonal variations of dissolved inorganic nitrogen in a subtropical karst river",
+      "Nitrate sources and transformations along a karst river using dual isotopes and water chemistry",
+      "Nitrate sources and biogeochemical processes in karst underground rivers impacted by anthropogenic inputs",
+      "Nitrogen dynamics in a tropical mountainous karst river catchment with groundwater contributions",
+      "Longitudinal patterns of nitrate and ammonium concentrations along a large karst river influenced by tributaries and groundwater",
+      "Tropical karst river nitrate isotopes and land use in a mountainous catchment",
+      "Groundwater discharge and baseflow nitrate contributions to a karst river",
+      "Multiple stable isotopes identify nitrogen sources and cycling along a river to estuary continuum",
+      "Nitrogen concentrations and sources in rivers draining tropical karst landscapes",
+      "Nitrate and ammonium export from a tropical karst catchment in Puerto Rico or the Caribbean",
+      "Nitrate contamination of tropical island karst springs and streams",
+      "Hydrological response of nitrate-rich karst springs to seasonal snowmelt in a carbonate upland"
+    ],
+    "question": "I am conducting a literature review on dissolved inorganic nitrogen (DIN: NH₄⁺, NO₂⁻, and NO₃⁻) in rivers draining mountainous karst catchments, with particular interest in groundwater–surface water interactions.\n\n**Main research question:**\n\nHow do DIN concentrations and the relative proportions of nitrogen species vary spatially and temporally in mountainous karst rivers, and what evidence exists for the influence of groundwater inputs, hydrological conditions, and anthropogenic pressures?\n\nPlease identify and critically compare peer-reviewed studies addressing:\n\n1. Longitudinal variations in DIN concentrations and speciation along karst rivers.\n2. Seasonal or hydrological variations in DIN, including rainfall, low-flow conditions, and baseflow.\n3. Groundwater contributions to riverine nitrogen concentrations, including groundwater discharge and mixing.\n4. Anthropogenic nitrogen inputs, especially municipal wastewater and agriculture.\n5. Potential nitrogen transformations, including nitrification, denitrification, assimilation, and mineralization.\n6. Methods used to distinguish nitrogen sources, transport mechanisms, groundwater mixing, and in-stream transformations.\n\nPrioritize river-focused studies conducted in mountainous tropical and subtropical karst environments. Include studies from other karst regions when they provide important methodological or conceptual evidence.\n\n**For each study, extract:**\n- Full bibliographic reference and DOI.\n- Geographic location and karst setting.\n- Aquatic compartments sampled (river, groundwater, springs).\n- Nitrogen species measured.\n- Spatial and temporal sampling design.\n- Hydrological and hydrochemical variables.\n- Analytical methods.\n- Main findings.\n- Evidence supporting the interpretation of nitrogen sources and processes.\n- Limitations and relevance to the research question.\n\nDistinguish observed concentration patterns from inferred mechanisms and directly demonstrated processes.\n\nIdentify knowledge gaps based on the reviewed evidence, distinguishing gaps explicitl",
+    "topics": [
+      "Earth science",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/i-am-conducting-a-literature-fd46e173"
   },
   "/i-am-conducting-a-scientific-f126dfff": {
     "answered_at_utc": "2026-12-06T20:38:47.898Z",
