@@ -2280,6 +2280,108 @@
     ],
     "url": "https://sci-bot.ru/find-peer-reviewed-literature-foundational-51eeb269"
   },
+  "/find-published-scientific-papers-or-827ded04": {
+    "answered_at_utc": "2026-12-06T12:54:00.487Z",
+    "first_seen_utc": "2026-12-06T12:58:42Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s00170-023-12082-w",
+        "title": "A monocular-based tracking framework for industrial augmented reality applications",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/ic3d.2017.8251909",
+        "title": "A markerless 3D tracking approach for augmented reality applications",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/racss.2012.6212701",
+        "title": "Implementation of 3D object recognition and tracking",
+        "year": 2012
+      },
+      {
+        "doi": "10.1109/ictacs59847.2023.10390072",
+        "title": "Leveraging Unity 3D and Vuforia Engine for Augmented Reality Application Development",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/cbase64041.2024.10824452",
+        "title": "Optical motion capture application based on Unity3D and MediaPipe",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/icpr48806.2021.9412445",
+        "title": "Mobile Augmented Reality: Fast, Precise, and Smooth Planar Object Tracking",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/cisp-bmei48845.2019.8965907",
+        "title": "Implementation and Verification of a Virtual Testing System Based on ROS and Unity for Computer Vision Algorithms",
+        "year": 2019
+      },
+      {
+        "doi": "10.3390/app11136006",
+        "title": "Augmented Reality and Machine Learning Incorporation Using YOLOv3 and ARKit",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/cac63892.2024.10865537",
+        "title": "Simulation Analysis of Spatial and Temporal Registration Algorithm Based on Unity Toolbox",
+        "year": 2024
+      },
+      {
+        "doi": "10.1145/3428361.3432076",
+        "title": "Exploring the Performance of Graphically Designed AR Markers",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s41133-023-00060-6",
+        "title": "Machine Vision for Device Tracking in a Smart Manufacturing Environment Based on Augmented Reality",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/iccse.2015.7250394",
+        "title": "The design and research of the somatosensory interaction system based on kinect and unity 3D",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/icscss57650.2023.10169855",
+        "title": "Augmented Reality-based Indoor Navigation using Unity Engine",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/icarcv.2016.7838616",
+        "title": "A target tracking realization method of UAV simulation training system",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s13198-023-01988-z",
+        "title": "Simulation of autopilot system based on target tracking algorithm",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "object tracking algorithms implemented in the Unity game engine for augmented reality and computer vision",
+      "Unity engine implementation of markerless object tracking and six-degree-of-freedom pose estimation for augmented reality",
+      "real-time object tracking system developed with Unity3D and a depth camera",
+      "Using the Unity game engine with Vuforia image targets to build an augmented reality tracking application",
+      "AR Foundation plane detection and image tracking in Unity mobile augmented reality",
+      "robot object tracking algorithm simulated in the Unity game engine",
+      "YOLO object detection and tracking integrated into Unity for augmented reality or robotics",
+      "six-degree-of-freedom optical tracking for virtual reality head-mounted display implemented in Unity",
+      "multi-object tracking and data association implemented in the Unity engine for simulation and visualization",
+      "evaluation of marker-based tracking accuracy in Unity Vuforia augmented reality assembly",
+      "three-dimensional model target tracking with Vuforia in Unity for industrial augmented reality",
+      "Kinect skeleton tracking and gesture recognition application built in Unity3D",
+      "visual servoing target tracking simulation in Unity3D for robot or camera control"
+    ],
+    "question": "Find published scientific papers or publications regarding object-tracking algorithms in Unity.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/find-published-scientific-papers-or-827ded04"
+  },
   "/find-published-studies-that-explain-087e5c92": {
     "answered_at_utc": "2026-12-06T10:59:33.649Z",
     "first_seen_utc": "2026-12-06T11:08:16Z",
