@@ -4869,6 +4869,105 @@
     ],
     "url": "https://sci-bot.ru/identify-and-discuss-fully-the-ffa63c3e"
   },
+  "/in-hemodialysis-urea-rebound-develops-81b24c5e": {
+    "answered_at_utc": "2026-12-06T16:51:10.885Z",
+    "first_seen_utc": "2026-12-06T16:59:46Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.3390/membranes11070506",
+        "title": "Analytical Solutions of a Two-Compartment Model Based on the Volume-Average Theory for Blood Toxin Concentration during and after Dialysis",
+        "year": 2021
+      },
+      {
+        "doi": "10.1088/1742-6596/546/1/012022",
+        "title": "Post-dialysis urea concentration: comparison between one- compartment model and two-compartment model",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/s1350-4533(96)00029-x",
+        "title": "Estimation of parameters in a two-pool urea kinetic model for hemodialysis",
+        "year": 1997
+      },
+      {
+        "doi": "10.1088/0031-9155/40/12/001",
+        "title": "A mathematical analysis of a two-compartment model of urea kinetics",
+        "year": 1995
+      },
+      {
+        "doi": "10.1038/ki.1994.334",
+        "title": "Urea kinetic modeling: An in vitro and in vivo comparative study",
+        "year": 1994
+      },
+      {
+        "doi": "10.1159/000189473",
+        "title": "Agreement between the Classical Urea Kinetic Model and Direct Dialysis Quantification: Importance of Urea Rebound",
+        "year": 1996
+      },
+      {
+        "doi": "10.1111/j.1525-139x.1992.tb00133.x",
+        "title": "Refining the Model of Urea Kinetics: Compartment Effects",
+        "year": 1992
+      },
+      {
+        "doi": "10.1109/iembs.1994.415374",
+        "title": "A new analytic model of urea kinetics oriented to parameter estimation",
+        "year": null
+      },
+      {
+        "doi": "10.1097/00002480-199307000-00086",
+        "title": "A Regional Blood Circulation Alternative to In-series Two Compartment Urea Kinetic Modeling",
+        "year": 1993
+      },
+      {
+        "doi": "10.1093/ndt/gfp023",
+        "title": "A diffusion-adjusted regional blood flow model to predict solute kinetics during haemodialysis",
+        "year": 2009
+      },
+      {
+        "doi": "10.1038/ki.1996.438",
+        "title": "Cardiac output and urea kinetics in dialysis patients: Evidence supporting the regional blood flow model",
+        "year": 1996
+      },
+      {
+        "doi": "10.1097/01.asn.0000103871.20736.0c",
+        "title": "Factors that Affect Postdialysis Rebound in Serum Urea Concentration, Including the Rate of Dialysis",
+        "year": 2004
+      },
+      {
+        "doi": "10.1111/j.1774-9987.2005.00231.x",
+        "title": "Mathematical Analysis of Urea Rebound in Long‐term Hemodialysis Patients",
+        "year": 2005
+      },
+      {
+        "doi": "10.1038/ki.1996.534",
+        "title": "The post-hemodialysis rebound: Predicting and quantifying its effect on Kt/V",
+        "year": 1996
+      },
+      {
+        "doi": "10.1159/000046955",
+        "title": "Using Artificial Intelligence to Predict the Equilibrated Postdialysis Blood Urea Concentration",
+        "year": 2001
+      },
+      {
+        "doi": "10.1007/s10047-023-01416-w",
+        "title": "Rapid prototyping of multi-compartment models for urea kinetics in hemodialysis: a System Dynamics approach",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Mathematical models of post-dialysis urea rebound in hemodialysis and their clinical interpretation",
+      "Quantifying post-dialysis urea rebound and equilibrated Kt/V using two-compartment urea kinetic models",
+      "Regional blood flow versus two-compartment diffusion model for urea rebound during hemodialysis",
+      "Simple equation to predict post-dialysis urea rebound from dialysis dose and treatment time",
+      "Recent mathematical modeling of urea rebound and solute kinetics in hemodialysis 2022 2023 2024"
+    ],
+    "question": "In hemodialysis urea rebound develops at the end of the treatment. I ask for some suggestions on which mathematical model i should apply for governing the rebound",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/in-hemodialysis-urea-rebound-develops-81b24c5e"
+  },
   "/investigate-recent-research-published-between-ea3a0059": {
     "answered_at_utc": "2026-12-06T03:11:05.326Z",
     "first_seen_utc": "2026-12-06T03:15:52Z",
