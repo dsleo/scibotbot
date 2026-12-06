@@ -840,6 +840,99 @@
     ],
     "url": "https://sci-bot.ru/present-evidence-if-any-of-3216c842"
   },
+  "/provide-articles-in-which-a-f030fb23": {
+    "answered_at_utc": "2026-12-06T03:26:47.357Z",
+    "first_seen_utc": "2026-12-06T03:36:09Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.5408/1089-9995-52.4.386",
+        "title": "Development of a Low Cost, Portable Multi-Channel Seismic Data Acquisition System for Classroom Experiments and Independent Studies",
+        "year": 2004
+      },
+      {
+        "doi": "10.1071/aseg2018abm2_1h",
+        "title": "How to build your own simple, low-cost, seismic system",
+        "year": 2018
+      },
+      {
+        "doi": "10.3390/s19194087",
+        "title": "Geophonino-W: A Wireless Multichannel Seismic Noise Recorder System for Array Measurements",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/jsen.2016.2592960",
+        "title": "A Computer-Aided Data Acquisition System for Multichannel Seismic Monitoring and Recording",
+        "year": 2016
+      },
+      {
+        "doi": "10.3390/electronics8091035",
+        "title": "Design and Implementation of an Arduino-Based Plug-and-Play Acquisition System for Seismic Noise Measurements",
+        "year": 2019
+      },
+      {
+        "doi": "10.4028/www.scientific.net/amr.684.398",
+        "title": "The Design of Acquisition System of Compact Seismic Recorder",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/s11001-021-09453-x",
+        "title": "Development of a portable 3D seismic survey system for nearshore surveys and the first case study offshore Pohang, South Korea",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/oceans.1981.1151457",
+        "title": "A Versatile Multi-Channel Data Acquisition System for Seismic and Acoustic Applications",
+        "year": 1981
+      },
+      {
+        "doi": "10.1016/j.cageo.2016.05.014",
+        "title": "Development and programming of Geophonino: A low cost Arduino-based seismic recorder for vertical geophones",
+        "year": 2016
+      },
+      {
+        "doi": "10.1785/0220150091",
+        "title": "Using an Arduino Seismograph to Raise Awareness of Earthquake Hazard Through a Multidisciplinary Approach",
+        "year": 2016
+      },
+      {
+        "doi": "10.4028/www.scientific.net/amr.684.477",
+        "title": "Seismic Data Collection Circuit Design of Seismograph Used in Complex Mountainous Area",
+        "year": 2013
+      },
+      {
+        "doi": "10.1109/icosp.2010.5655739",
+        "title": "Design of seismic data acquisition system",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/0745-7138(82)90001-x",
+        "title": "The design of a microprocessor-based instrument for the seismic interrogation of rock masses",
+        "year": 1982
+      }
+    ],
+    "queries": [
+      "development of a low-cost custom-built data acquisition system for refraction seismic exploration",
+      "Arduino-based multichannel seismograph for shallow seismic refraction surveys in engineering geophysics",
+      "low-cost open-source seismograph for active source shallow seismic refraction and MASW field surveys",
+      "custom-built multichannel seismic refraction instrument for near-surface velocity structure using microcontroller and geophone array",
+      "development of an inexpensive seismic recorder for engineering refraction surveys first arrival picking",
+      "portable seismic data acquisition system based on FPGA or ARM for shallow exploration engineering geophysics",
+      "self-developed seismic acquisition system used for seismic refraction tomography investigation of landslide and bedrock depth",
+      "sound card based seismic data acquisition using geophones for shallow refraction experiments",
+      "low-cost Arduino seismometer built for teaching geophysics field camp refraction experiment",
+      "design and implementation of multichannel seismic signal conditioning and digitizing board with delta-sigma ADC for refraction seismology field equipment",
+      "development of a simple seismic refraction tool using geophone and microcontroller for shallow subsurface characterization and bedrock depth",
+      "open hardware seismic acquisition device for geophysical field surveys published in HardwareX",
+      "in-house built seismic refraction array with hammer source applied to site investigation of dam foundation and rippability"
+    ],
+    "question": "Provide articles in which a own-made data acquisition system for refraction seismology explorations are developed",
+    "topics": [
+      "Earth science",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/provide-articles-in-which-a-f030fb23"
+  },
   "/provide-peer-reviewed-scientific-articles-db3bfd74": {
     "answered_at_utc": "2026-12-06T01:20:52.223Z",
     "first_seen_utc": "2026-12-06T01:25:30Z",
