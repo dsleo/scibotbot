@@ -114,6 +114,98 @@
     ],
     "url": "https://sci-bot.ru/conduct-a-critical-scientific-review-f8a5d26b"
   },
+  "/find-articles-describing-medical-cyclotrons-9c72d41b": {
+    "answered_at_utc": "2026-12-06T01:46:12.065Z",
+    "first_seen_utc": "2026-12-06T01:55:37Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1097/mnm.0000000000000598",
+        "title": "Practical experience and challenges in the operation of medical cyclotron",
+        "year": 2017
+      },
+      {
+        "doi": "10.1142/s0217732317400156",
+        "title": "Radioprotection guidelines for the safe use and decommissioning of a medical cyclotron",
+        "year": 2017
+      },
+      {
+        "doi": "10.13075/ijomeh.1896.01992",
+        "title": "Exposure to ionizing radiation by service personnel working with cyclotrons used to produce radiopharmaceuticals in PET diagnostics",
+        "year": 2022
+      },
+      {
+        "doi": "10.1093/rpd/ncaa012",
+        "title": "LEVELS OF EXPOSURE TO IONIZING RADIATION AMONG THE PERSONNEL ENGAGED IN CYCLOTRON OPERATION AND THE PERSONNEL ENGAGED IN THE PRODUCTION OF RADIOPHARMACEUTICALS, BASED ON RADIATION MONITORING SYSTEM",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.radphyschem.2020.109298",
+        "title": "Assessment of personnel absorbed dose at an 18-MeV dual beam cyclotron facility",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.apradiso.2009.12.002",
+        "title": "Diagnostic assessment to estimate and minimize neutron dose rates received by occupationally exposed individuals at cyclotron facilities",
+        "year": 2010
+      },
+      {
+        "doi": "10.1088/1742-6596/1046/1/012016",
+        "title": "In-situ determination of residual specific activity in activated concrete walls of a PET-cyclotron room",
+        "year": 2018
+      },
+      {
+        "doi": "10.1097/00004032-199412000-00005",
+        "title": "Residual Long-lived Radioactivity Distribution in the Inner Concrete Wall of a Cyclotron Vault",
+        "year": 1994
+      },
+      {
+        "doi": "10.1093/rpd/ncm077",
+        "title": "Neutron spectrometry in a PET cyclotron with a Bonner sphere system",
+        "year": 2007
+      },
+      {
+        "doi": "10.1063/1.2356448",
+        "title": "Spectra and Neutron Dosimetry Inside a PET Cyclotron Vault Room",
+        "year": 2006
+      },
+      {
+        "doi": "10.1093/rpd/ncp283",
+        "title": "Measurements and evaluation of the risks due to external radiation exposures and to intake of activated elements for operational staff engaged in the maintenance of medical cyclotrons",
+        "year": 2009
+      },
+      {
+        "doi": "10.1142/s0217732317400144",
+        "title": "Characterization of 41Ar production in air at a PET cyclotron facility",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/s0969-8043(99)00248-1",
+        "title": "Improved target system for production of high purity [18F]fluorine via the 18O(p,n)18F reaction",
+        "year": 2000
+      },
+      {
+        "doi": "10.1016/j.radphyschem.2012.12.036",
+        "title": "Radiation protection aspects of the operation in a cyclotron facility",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "medical cyclotron operating principles and radionuclide production for PET radiopharmaceuticals",
+      "secondary neutron dose equivalent measurements around a medical cyclotron vault",
+      "neutron and gamma radiation exposure of staff working at a PET cyclotron facility assessed with dosimeters",
+      "induced radioactivity in concrete walls and cyclotron components measured by gamma spectrometry after proton irradiation",
+      "neutron energy spectrum inside a PET cyclotron vault measured with Bonner sphere spectrometer and Monte Carlo simulation",
+      "air activation and airborne radioactive releases from a medical cyclotron facility argon-41 nitrogen-13",
+      "fluorine-18 production yield via the oxygen-18 proton neutron reaction and target design at a small medical cyclotron"
+    ],
+    "question": "Find articles describing medical cyclotrons, their operating principles, radionuclide production, radiation field characteristics, secondary neutron production, gamma radiation, induced radioactivity, and occupational radiation exposure among cyclotron workers. Exclude review articles, systematic reviews, meta-analyses, and bibliometric studies",
+    "topics": [
+      "Physics",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/find-articles-describing-medical-cyclotrons-9c72d41b"
+  },
   "/from-oikonomia-to-political-economy-9cf7eb42": {
     "answered_at_utc": "2026-12-06T00:59:29.471Z",
     "first_seen_utc": "2026-12-06T01:05:20Z",
