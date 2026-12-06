@@ -985,6 +985,125 @@
     ],
     "url": "https://sci-bot.ru/find-articles-journals-investigating-the-ead87f5c"
   },
+  "/find-original-research-articles-published-195e998d": {
+    "answered_at_utc": "2026-12-06T07:45:32.558Z",
+    "first_seen_utc": "2026-12-06T07:47:26Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/09553002.2025.2470225",
+        "title": "Potential biomarkers of chronic low-dose radiation exposure for nuclear medicine technologists",
+        "year": 2025
+      },
+      {
+        "doi": "10.1177/1559325819891378",
+        "title": "Assessment of Genomic Instability in Medical Workers Exposed to Chronic Low-Dose X-Rays in Northern China",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.mrfmmm.2005.06.024",
+        "title": "Possible genetic damage in the Czech nuclear power plant workers",
+        "year": 2006
+      },
+      {
+        "doi": "10.1038/s41598-025-07030-5",
+        "title": "Evidence for a transgenerational mutational signature from ionizing radiation exposure in humans",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.modpat.2022.100004",
+        "title": "Whole-Genome Sequencing Reveals Mutational Signatures Related to Radiation-Induced Sarcomas and DNA-Damage-Repair Pathways",
+        "year": 2023
+      },
+      {
+        "doi": "10.1093/rpd/ncw292",
+        "title": "A cytogenetic biomonitoring of industrial radiographers occupationally exposed to low levels of ionizing radiation by using cbmn assay",
+        "year": 2016
+      },
+      {
+        "doi": "10.3390/app9235175",
+        "title": "Influence of Polymorphisms of DNA Repair and GST Genes on Genotoxic Damage and Mutagen Sensitivity in Workers Occupationally Exposed to Very Low Doses of Ionizing Radiation",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.mrgentox.2009.08.007",
+        "title": "Micronucleus-centromere assay and DNA repair gene polymorphism in lymphocytes of industrial radiographers",
+        "year": 2009
+      },
+      {
+        "doi": "10.1097/hp.0000000000000018",
+        "title": "Gene Expression Analysis in Mayak Workers With Prolonged Occupational Radiation Exposure",
+        "year": 2014
+      },
+      {
+        "doi": "10.1177/15593258221088745",
+        "title": "Analysis of circRNA-miRNA-mRNA Regulatory Network in Peripheral Blood of Radiation Workers",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.mrfmmm.2009.04.003",
+        "title": "Genetic polymorphisms in XRCC1, OGG1, APE1 and XRCC3 DNA repair genes, ionizing radiation exposure and chromosomal DNA damage in interventional cardiologists",
+        "year": 2009
+      },
+      {
+        "doi": "10.1667/rr13645.1",
+        "title": "Independent Validation of Candidate Genes Identified after a Whole Genome Screening on Mayak Workers Exposed to Prolonged Occupational Radiation",
+        "year": 2014
+      },
+      {
+        "doi": "10.1038/ncomms12605",
+        "title": "Mutational signatures of ionizing radiation in second malignancies",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.xgen.2024.100499",
+        "title": "Quantitative and qualitative mutational impact of ionizing radiation on normal cells",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41598-018-33066-x",
+        "title": "Multisite de novo mutations in human offspring after paternal exposure to ionizing radiation",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.ijheh.2005.01.027",
+        "title": "Assessment of DNA damage in nuclear medicine personnel – comparative study with the alkaline comet assay and the chromosome aberration test",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.jrras.2015.12.004",
+        "title": "Chromosomal aberrations and oxidative DNA adduct 8-hydroxy-2-deoxyguanosine as biomarkers of radiotoxicity in radiation workers",
+        "year": 2016
+      },
+      {
+        "doi": "10.1038/ncomms12484",
+        "title": "Clonal haematopoiesis harbouring AML-associated mutations is ubiquitous in healthy adults",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "genomic alterations and mutational signatures in nuclear industry workers chronically exposed to low-dose ionizing radiation",
+      "clonal hematopoiesis in radiation-exposed workers next-generation sequencing",
+      "somatic mutations identified by whole genome sequencing in blood of Chernobyl cleanup workers exposed to ionizing radiation",
+      "clonal hematopoiesis somatic mutations in blood of Mayak nuclear workers exposed to prolonged gamma radiation",
+      "cyclotron workers occupational neutron exposure chromosome aberrations genomic damage biomonitoring",
+      "DNA repair gene polymorphisms XRCC1 XRCC3 hOGG1 genotyping and chromosomal damage in industrial radiographers occupationally exposed to low dose radiation",
+      "clonal hematopoiesis driver mutations in atomic bomb survivors and Chernobyl liquidators detected by deep sequencing",
+      "next-generation sequencing based genomic biomarkers in peripheral blood of occupationally radiation-exposed hospital and nuclear workers copy number variation",
+      "RNA sequencing transcriptome profiling of radiation workers reveals differentially expressed genes and pathways related to chronic low dose exposure",
+      "targeted deep sequencing of myeloid malignancy genes detects clonal hematopoiesis in occupationally radiation-exposed workers cohort",
+      "mutational signatures in radon-induced lung cancer of uranium miners whole genome sequencing",
+      "duplex sequencing of somatic mutations in blood cells of humans exposed to ionizing radiation",
+      "cytogenetic damage in workers exposed to neutron radiation at cyclotron and accelerator facilities dicentric chromosomes FISH dosimetry",
+      "DNA damage and chromosomal aberrations in nuclear medicine technologists occupationally exposed to gamma emitting radiopharmaceuticals",
+      "clonal hematopoiesis with DNMT3A and TET2 mutations in patients after radiotherapy and in radiation-exposed populations"
+    ],
+    "question": "Find original research articles published in journals investigating genomic alterations and genomic biomarkers associated with occupational exposure to ionizing radiation in humans, particularly among cyclotron workers, nuclear medicine workers, nuclear industry workers, and industrial radiographers. Focus on chronic low-dose radiation exposure, neutron and gamma radiation, somatic mutations, genetic polymorphisms, DNA repair genes, individual radiosensitivity, genomic instability, mutational signatures, structural genomic variations, and clonal hematopoiesis. Prioritize studies using whole genome sequencing (WGS), whole exome sequencing (WES), next-generation sequencing (NGS), targeted DNA sequencing, and genotyping.Include original research articles published between 2016 and 2026, with exceptions for relevant foundational studies. Exclude systematic reviews, narrative reviews, meta-analyses, and bibliometric studies",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/find-original-research-articles-published-195e998d"
+  },
   "/find-original-research-journals-investigating-addac21f": {
     "answered_at_utc": "2026-12-06T06:44:07.171Z",
     "first_seen_utc": "2026-12-06T06:46:53Z",
@@ -2774,6 +2893,70 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/the-patient-has-had-an-4d3bd718"
+  },
+  "/uses-of-sargassum-seaweed-5c00d94d": {
+    "answered_at_utc": "2026-12-06T07:39:56.486Z",
+    "first_seen_utc": "2026-12-06T07:47:26Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jenvman.2021.112013",
+        "title": "Valorization of pelagic sargassum biomass into sustainable applications: Current trends and challenges",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s10811-022-02877-x",
+        "title": "Potential application of pelagic Sargassum spp. in animal feeding",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.jece.2020.103941",
+        "title": "What do we know about the utilization of the Sargassum species as biosorbents of trace metals in Brazil?",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s10811-024-03361-4",
+        "title": "Sargassum spp. and Ascophyllum nodosum seaweed extract formulations improve plant growth and alter the bacterial dynamics in hydroponically cultivated lettuce",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.algal.2025.104488",
+        "title": "Harnessing Sargassum inundation biomass: Biobased products versus energy valorisation",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s40203-025-00465-8",
+        "title": "Exploring the therapeutic potential of brown seaweed Sargassum cristaefolium: in vitro and in silico insights into antioxidant, antibacterial, and anticancer properties",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.clcb.2024.100117",
+        "title": "Seaweed waste in eco-friendly construction materials: Valorization of Sargassum ash as a mineral addition in fiber cements",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.carbpol.2020.116419",
+        "title": "Alginate extraction from Sargassum seaweed in the Caribbean region: Optimization using response surface methodology",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "What are the uses and valorization applications of Sargassum seaweed?",
+      "Can pelagic Sargassum seaweed be used as animal feed and what are its nutritional limitations?",
+      "How is Sargassum seaweed used as a biosorbent for removing heavy metals from water?",
+      "How can Sargassum seaweed extracts be used as biostimulants and fertilizers in agriculture?",
+      "Sargassum muticum seaweed extract improves lettuce seed germination and plant growth as a biostimulant",
+      "Can Sargassum biomass be converted into biogas bioethanol or biodiesel as a renewable energy feedstock?",
+      "What bioactive compounds from Sargassum have antioxidant antimicrobial anticancer or pharmaceutical applications?",
+      "Can Sargassum seaweed ash be used as a pozzolanic material or additive in cement and construction materials?",
+      "What are the industrial applications of alginate extracted from Sargassum in food cosmetics and biomedical products?"
+    ],
+    "question": "uses of sargassum seaweed",
+    "topics": [
+      "Biomedicine",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/uses-of-sargassum-seaweed-5c00d94d"
   },
   "/verify-these-3-citing-claims-b41ddeef": {
     "answered_at_utc": "2026-12-06T04:49:04.249Z",
