@@ -305,6 +305,120 @@
     ],
     "url": "https://sci-bot.ru/conduct-a-critical-scientific-review-f8a5d26b"
   },
+  "/conduct-an-extensive-critical-review-bbaed55c": {
+    "answered_at_utc": "2026-12-06T09:35:19.505Z",
+    "first_seen_utc": "2026-12-06T09:38:29Z",
+    "lang": "de",
+    "papers": [
+      {
+        "doi": "10.1007/978-3-031-76335-9_7",
+        "title": "Assessing the Potential and Limits of Large Language Models in Qualitative Coding",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10515-023-00407-8",
+        "title": "Large language models for qualitative research in software engineering: exploring opportunities and challenges",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/icprs66293.2025.11302863",
+        "title": "A Large Language Model Approach for In-Depth Qualitative Text Analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11135-025-02199-3",
+        "title": "Thematic analysis of interview data with ChatGPT: designing and testing a reliable research protocol for qualitative research",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/wsese66602.2025.00013",
+        "title": "Applications and Implications of Large Language Models in Qualitative Analysis: A New Frontier for Empirical Software Engineering",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/08824096.2024.2327547",
+        "title": "From manual to machine: assessing the efficacy of large language models in content analysis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/10494820.2024.2408554",
+        "title": "From hype to evidence: exploring large language models for inter-group bias classification in higher education",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/08824096.2024.2410263",
+        "title": "Coding latent concepts: a human and LLM-coordinated content analysis procedure",
+        "year": 2024
+      },
+      {
+        "doi": "10.1145/3173574.3173922",
+        "title": "Semi-Automated Coding for Qualitative Research",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s00146-025-02422-7",
+        "title": "Exploring automation bias in human–AI collaboration: a review and implications for explainable AI",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/10474412.2025.2529271",
+        "title": "Assessing the Interrater Agreement of Artificial Intelligence Transcript Analysis for Use in Consultation Training",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/bigdata62323.2024.10826109",
+        "title": "LLM Chain Ensembles for Scalable and Accurate Data Annotation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1162/coli.07-034-r2",
+        "title": "Inter-Coder Agreement for Computational Linguistics",
+        "year": 2008
+      },
+      {
+        "doi": "10.1080/14780887.2025.2585840",
+        "title": "Exploring ChatGPT’s potential as a qualitative research partner: researcher and participant perspectives on AI-generated insights",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/dsaa65442.2025.11248029",
+        "title": "Abstention is all you need",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/pnasnexus/pgae165",
+        "title": "Coding with the machines: machine-assisted coding of rare event data",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "How accurately can large language models apply a predefined human-developed codebook to qualitative interview transcripts?",
+      "Comparing large language models and human researchers on qualitative interview coding: reliability and agreement",
+      "Self-consistency with multiple sampling passes improves reliability of large language model text annotation",
+      "Human review of AI-generated qualitative codes: effects on accuracy, workload and researcher trust",
+      "Evaluating inter-rater agreement between ChatGPT and human coders for qualitative content analysis of interview transcripts",
+      "Applying large language models to deductive coding of interview transcripts in empirical software engineering: precision and recall compared to human raters",
+      "Large language models as automated annotators of text: validity, reliability, and correlated errors compared to human annotators",
+      "Eliciting confidence and calibration from large language models for text classification: uncertainty, abstention and selective prediction",
+      "Stability of large language model coding across repeated runs and prompt variants: intra-model reliability in qualitative analysis",
+      "CollabCoder workflow for rigorous collaborative qualitative analysis with large language models and human verification",
+      "Automation bias and anchoring when humans review machine-generated labels and predictions",
+      "Open-weight locally deployable small language models for coding sensitive qualitative interview data: accuracy and cost",
+      "Conformal prediction and selective classification to make large language model text annotation reliable with abstention",
+      "Majority voting over multiple large language model runs improves label accuracy compared with a single run",
+      "Systematic review of studies using large language models for qualitative data analysis and coding in health and social research",
+      "Guidance and reporting standards for validating LLM-assisted qualitative coding and content analysis",
+      "Why agreement coefficients such as Cohen's kappa are problematic for evaluating large language model annotation validity and alternatives",
+      "Shared training data and model families cause correlated errors that inflate agreement between AI annotators",
+      "Per-code accuracy and F1 scores when GPT-4 applies a coding scheme to semi-structured interview transcripts compared with expert human coding"
+    ],
+    "question": "Conduct an extensive, critical review of the scientific literature on the use of large language models for automated deductive qualitative content analysis, qualitative interview coding, and computer-assisted qualitative data analysis.\n\nIdentify relevant peer-reviewed journal articles, conference papers, methodological publications, empirical studies, systematic reviews, and recent preprints addressing the following research questions:\n\n1. How accurately can large language models apply predefined, human-developed codebooks to qualitative interview transcripts, particularly at the level of individual text segments or meaningful passages?\n\n2. What empirical evidence exists regarding the effectiveness of repeated coding, multiple independent coding passes, self-consistency, self-reflection, automated verification, error correction, and adjudication in improving qualitative coding accuracy?\n\n3. Are there controlled studies comparing such approaches against single-pass coding or alternative approaches under an equivalent number of model calls or comparable computational budgets?\n\n4. What evidence exists concerning blind versus non-blind secondary coding, anchoring effects, confirmation bias, correlated errors, and false agreement between AI-based coders?\n\n5. Which methods have been proposed to detect false negatives, missed relevant passages, incomplete coding, and systematic omissions in automated qualitative analysis?\n\n6. How should the quality of automated qualitative coding be evaluated against independent human annotations, particularly when coding units differ, multiple codes overlap, or uncertainty is present?\n\n7. What evidence exists regarding the suitability of smaller, open-weight, locally deployable, or computationally inexpensive language models for qualitative coding?\n\n8. What methods are available for assessing uncertainty, abstention, selective prediction, calibration, and reliability in automated text annotation?\n\n9. How does human review of AI-generated qualitative coding affect accuracy, workload, an",
+    "topics": [
+      "Computer science",
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/conduct-an-extensive-critical-review-bbaed55c"
+  },
   "/contexte-climatique-du-bassin-versant-a4d86d8a": {
     "answered_at_utc": "2026-12-06T08:35:49.730Z",
     "first_seen_utc": "2026-12-06T08:38:00Z",
@@ -1479,6 +1593,95 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/find-original-research-journals-investigating-addac21f"
+  },
+  "/find-research-1-conceptualizing-love-87fb0d8d": {
+    "answered_at_utc": "2026-12-06T09:29:35.377Z",
+    "first_seen_utc": "2026-12-06T09:38:29Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1521/jscp.2000.19.1.117",
+        "title": "A Prolegomenon to an Epidemiology of Love: Theory, Measurement, and Health Outcomes",
+        "year": 2000
+      },
+      {
+        "doi": "10.1080/00223980.2024.2307284",
+        "title": "The Meanings of Love: An Introduction",
+        "year": 2024
+      },
+      {
+        "doi": "10.1177/0146167218771324",
+        "title": "Well-Being Correlates of Perceived Positivity Resonance: Evidence From Trait and Episode-Level Assessments",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.paid.2019.109620",
+        "title": "Psychological well-being and personality traits are associated with experiencing love in everyday life",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/10570314.2014.927071",
+        "title": "Relational and Health Correlates of Affection Deprivation",
+        "year": 2014
+      },
+      {
+        "doi": "10.1080/10510974.2016.1205641",
+        "title": "Affection Deprivation Is Associated With Physical Pain and Poor Sleep Quality",
+        "year": 2016
+      },
+      {
+        "doi": "10.1037/bul0000123",
+        "title": "The interpersonal theory of suicide: A systematic review and meta-analysis of a decade of cross-national research.",
+        "year": 2017
+      },
+      {
+        "doi": "10.1093/cercor/bhae331",
+        "title": "Six types of loves differentially recruit reward and social cognition brain areas",
+        "year": 2024
+      },
+      {
+        "doi": "10.1037/a0013262",
+        "title": "Open hearts build lives: Positive emotions, induced through loving-kindness meditation, build consequential personal resources.",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.cpr.2011.07.003",
+        "title": "Loving-kindness and compassion meditation: Potential for psychological interventions",
+        "year": 2011
+      },
+      {
+        "doi": "10.1080/17439760.2015.1117127",
+        "title": "Social connectedness as a source and consequence of meaning in life",
+        "year": 2015
+      },
+      {
+        "doi": "10.1177/0146167213499186",
+        "title": "To Belong Is to Matter",
+        "year": 2013
+      },
+      {
+        "doi": "10.1111/famp.12873",
+        "title": "What makes people feel loved? An exploratory study on core elements of love across family, romantic, and friend relationships",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "How is love conceptualized beyond romantic love, and why does the definition matter for health and wellbeing?",
+      "Does perceived positivity resonance predict lower loneliness beyond general positive emotion?",
+      "felt love in everyday life predicts psychological well-being and personality in experience sampling study",
+      "affection deprivation is associated with loneliness and psychological distress",
+      "thwarted belongingness and perceived burdensomeness predict suicidal ideation in the interpersonal theory of suicide",
+      "neural correlates of love across different relationship types fMRI activation in reward circuitry",
+      "loving-kindness meditation increases positive emotions social connection and personal resources in randomized trial",
+      "positivity resonance with familiar others is associated with lower loneliness in Japan",
+      "positive relationships and belongingness predict meaning in life and eudaimonic well-being",
+      "frequency and intensity of love feelings for different objects form a continuum from weak to strong love"
+    ],
+    "question": "Find research: 1. Conceptualizing love and why it matters\nConceptualizare iubire, dincolo de iubirea romantica si evidentiere importanta\n traita frecvent, consecinte pozitive, iar absenta sa, efecte negative: diminished love—whether manifested as low positivity resonance, low everyday felt love, affection deprivation, thwarted reciprocal care, or blocked compassion flows—predicts severe, multi-system psychological and physiological morbidity.\nPsychopathology, Mood Disorders, and Suicidal Risk Diminished interpersonal love consistently tracks internalizing psychopathology above and beyond general positive mood. Across everyday EMA studies, lower felt-love baselines correlate with lower psychological well-being, purpose, and optimism and higher Neuroticism (Oravecz et al., 2020)\nExistential Meaning, Prosociality, and Relational Erosion\n Decreased positivity resonance also erodes eudaimonic meaning in life.\npositivity resonance and positive social affect directly counter loneliness above and beyond solitary positive emotion. In U.S. community and daily-diary studies, Major et al. (2018) showed that trait and episode-level perceived positivity resonance predicted substantially lower loneliness even after controlling for daily pleasant emotions and total social interaction time. Replicating this cross-culturally in Japan, Kang, Otake, and Hitokoto (2025) found that positivity resonance with familiar others correlated strongly and inversely with UCLA loneliness (r = −.46, p < .01) and remained a potent unique predictor of lower loneliness (β = −.42, p < .01) after controlling for PANAS positive affect\nCrucially, closer affiliative bonds (parent–child, romantic, and close friendship love) produced significantly stronger and more widespread activation across the brain's reward circuitry—encompassing structures such as the striatum, ventral pallidum, thalamus, ventromedial prefrontal cortex, medial preoptic area, and septo-hypothalamic region (Bortolini et al., 2024, cited in Rinne et al., 2024)—than love for strangers, p",
+    "topics": [
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/find-research-1-conceptualizing-love-87fb0d8d"
   },
   "/from-oikonomia-to-political-economy-9cf7eb42": {
     "answered_at_utc": "2026-12-06T00:59:29.471Z",
