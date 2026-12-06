@@ -270,6 +270,76 @@
     ],
     "url": "https://sci-bot.ru/are-people-with-long-hair-1d3ec35a"
   },
+  "/are-there-any-papers-on-33c2589e": {
+    "answered_at_utc": "2026-12-06T17:30:36.835Z",
+    "first_seen_utc": "2026-12-06T17:40:13Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s10822-013-9634-x",
+        "title": "Limiting assumptions in molecular modeling: electrostatics",
+        "year": 2013
+      },
+      {
+        "doi": "10.1002/qua.560090835",
+        "title": "Charges and bond energies in the analysis of quantum chemistry calculations",
+        "year": 2009
+      },
+      {
+        "doi": "10.1063/1.1689633",
+        "title": "Quantum capping potentials with point charges: A simple QM/MM approach for the calculation of large-molecule NMR shielding tensors",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/s0010-4655(00)00071-0",
+        "title": "Accurate crystal fields for embedded cluster calculations",
+        "year": 2000
+      },
+      {
+        "doi": "10.1021/acs.jctc.0c00339",
+        "title": "Multistate QM/QM Extrapolation of UV/Vis Absorption Spectra with Point Charge Embedding",
+        "year": 2020
+      },
+      {
+        "doi": "10.1021/acs.jctc.5b00650",
+        "title": "Chromophore–Protein Coupling beyond Nonpolarizable Models: Understanding Absorption in Green Fluorescent Protein",
+        "year": 2015
+      },
+      {
+        "doi": "10.1063/1.2976570",
+        "title": "Applications and assessment of QM:QM electronic embedding using generalized asymmetric Mulliken atomic charges",
+        "year": 2008
+      },
+      {
+        "doi": "10.1080/00268970802077850",
+        "title": "The effect of MM polarization on the QM/MM transition state stabilization: application to chorismate mutase",
+        "year": 2008
+      },
+      {
+        "doi": "10.1063/1.476482",
+        "title": "A systematic study of water models for molecular simulation: Derivation of water models optimized for use with a reaction field",
+        "year": 1998
+      },
+      {
+        "doi": "10.1063/1.3687238",
+        "title": "A set of molecular models for alkali and halide ions in aqueous solution",
+        "year": 2012
+      }
+    ],
+    "queries": [
+      "representing an ion or charged group as a single point charge in quantum mechanical calculations",
+      "simple point charge SPC and SPC/E water model molecular dynamics simulations of liquid water",
+      "point charge embedding QM/MM model of the environment for excited state calculations of chromophores in proteins",
+      "how the choice of point charges for the MM region affects QM/MM energies and how point charges represent metal ions in enzymes",
+      "alkali halide ions modeled as single point charges with Lennard-Jones parameters reproduce hydration free energies in molecular dynamics"
+    ],
+    "question": "are there any papers on using single point charge in computational chemistry",
+    "topics": [
+      "Chemistry",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/are-there-any-papers-on-33c2589e"
+  },
   "/as-you-know-freud-posits-ea7dc688": {
     "answered_at_utc": "2026-12-06T05:03:48.007Z",
     "first_seen_utc": "2026-12-06T05:06:23Z",
@@ -4784,6 +4854,113 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/i-am-looking-for-advancements-bc9c7ea4"
+  },
+  "/i-want-to-check-if-37f10a51": {
+    "answered_at_utc": "2026-12-06T17:35:28.696Z",
+    "first_seen_utc": "2026-12-06T17:40:13Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1145/1279740.1279760",
+        "title": "Live coding practice",
+        "year": 2007
+      },
+      {
+        "doi": "10.1080/09298215.2019.1604762",
+        "title": "Live coding helps to distinguish between embodied and propositional improvisation",
+        "year": 2019
+      },
+      {
+        "doi": "10.1145/2556288.2557049",
+        "title": "Coding livecoding",
+        "year": 2014
+      },
+      {
+        "doi": "10.1162/lmj_a_00056",
+        "title": "Algorithms as Scores: Coding Live Music",
+        "year": 2011
+      },
+      {
+        "doi": "10.1080/14794713.2016.1227603",
+        "title": "Cognitive load and live coding: a comparison with improvisation using traditional instruments",
+        "year": 2016
+      },
+      {
+        "doi": "10.1145/2384716.2384736",
+        "title": "Developing a new computer music programming language in the 'research through design' context",
+        "year": 2012
+      },
+      {
+        "doi": "10.1080/17459737.2025.2469183",
+        "title": "Abstract representations for musical models: towards a metalanguage for music",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/14794713.2016.1227593",
+        "title": "Sonic Pi – performance in education, technology and art",
+        "year": 2016
+      },
+      {
+        "doi": "10.1386/jmte.9.1.95_1",
+        "title": "Educational design of live coding environments for the browser",
+        "year": 2016
+      },
+      {
+        "doi": "10.1145/2633638.2633647",
+        "title": "Making programming languages to dance to",
+        "year": 2014
+      },
+      {
+        "doi": "10.1145/3356590.3356843",
+        "title": "Digital Expression and Representation of Rhythm",
+        "year": 2019
+      },
+      {
+        "doi": "10.1162/comj_a_00216",
+        "title": "Herding Cats: Observing Live Coding in the Wild",
+        "year": 2014
+      },
+      {
+        "doi": "10.1080/09298215.2024.2442355",
+        "title": "Human–machine agencies in live coding for music performance",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/srep00834",
+        "title": "Neural Correlates of Lyrical Improvisation: An fMRI Study of Freestyle Rap",
+        "year": 2012
+      },
+      {
+        "doi": "10.1080/09298215.2018.1516784",
+        "title": "Flowprints: A revised method for visualising flow in rap",
+        "year": 2018
+      },
+      {
+        "doi": "10.1017/s1355771819000463",
+        "title": "Idiomatic Patterns and Aesthetic Influence in Computer Music Languages",
+        "year": 2020
+      },
+      {
+        "doi": "10.1162/comj_a_00026",
+        "title": "Designing Constraints: Composing and Performing with Digital Musical Systems",
+        "year": 2010
+      }
+    ],
+    "queries": [
+      "How do live coding programming languages shape musical performance practice and expressivity?",
+      "Designing programming languages and notations for live coding musicians, cognitive dimensions of notation",
+      "Comparing live coding environments and languages for usability and learnability: TidalCycles, Sonic Pi, SuperCollider",
+      "TidalCycles mini-notation pattern language for musical live coding and its design",
+      "Taxonomy and design space of live coding systems and levels of liveness in music performance",
+      "Freestyle rap improvisation as real-time verbal composition: cognitive processes and flow in improvised performance",
+      "How notation and programming language syntax shape musical thinking and constrain what performers can express"
+    ],
+    "question": "I want to check if there is related literature on my proposal for my Master's thesis topic \"Performable Syntax\" with the following short description:\n\"Viewing Livecoding languages from the angle of a time traveling freestyle rap performer this thesis seeks to understand languages' performability through comparing different Livecoding languages, their architecture and approaches Livecoders choose to indulge in during their performances, as well as delving deeper into the effect differences in syntax have. The practical piece would be either an architecture proposal for such languages or a new syntax for an already existing Livecoding framework, e.g. SuperDirt.\"\n\nThe problem the thesis is supposed to adress is the following:\n\"A lot of different Live Coding languages with different syntax are freely available to use and open source. The problem arises for people interested in beginning to livecode not knowing which language to choose. Which one fits to their way of thinking about their respective medium, which one provides the needed complexity, or on the other hand the abstractions to be able to quickly arise at the desired goal.\"\n\nIf you also have suggestions for readjusting the framing of the topic or leaning the topic into a different direction please be sure to describe it to me.",
+    "topics": [
+      "Computer science",
+      "Arts"
+    ],
+    "url": "https://sci-bot.ru/i-want-to-check-if-37f10a51"
   },
   "/i-want-to-find-three-fc9e7577": {
     "answered_at_utc": "2026-12-06T09:05:15.948Z",
@@ -9784,6 +9961,114 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/where-does-this-come-from-c2b39ba0"
+  },
+  "/which-easy-things-can-really-de5089f0": {
+    "answered_at_utc": "2026-12-06T17:38:27.252Z",
+    "first_seen_utc": "2026-12-06T17:40:13Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41562-023-01625-6",
+        "title": "Healthy lifestyle is linked to gains in disease-free life expectancy in China",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.exger.2023.112222",
+        "title": "Mapping the trajectory of healthy aging: Insights from longitudinal cohort studies examining lifestyle factors",
+        "year": 2023
+      },
+      {
+        "doi": "10.1093/eurjpc/zwad229",
+        "title": "The association between daily step count and all-cause and cardiovascular mortality: a meta-analysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1001/jama.2020.1382",
+        "title": "Association of Daily Step Count and Step Intensity With Mortality Among US Adults",
+        "year": 2020
+      },
+      {
+        "doi": "10.1093/eurheartj/ehy695",
+        "title": "Association of estimated sleep duration and naps with mortality and cardiovascular events: a study of 116 632 people from 21 countries",
+        "year": 2018
+      },
+      {
+        "doi": "10.1093/sleep/zsad285",
+        "title": "Consistency is key: sleep regularity predicts all-cause mortality",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41562-023-01611-y",
+        "title": "Social relationships and mortality",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10433-022-00740-z",
+        "title": "Loneliness, social network size and mortality in older adults: a meta-analysis",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/s0140-6736(12)61720-6",
+        "title": "The 21st century hazards of smoking and benefits of stopping: a prospective study of one million women in the UK",
+        "year": 2013
+      },
+      {
+        "doi": "10.2105/ajph.92.6.990",
+        "title": "Benefits of Smoking Cessation for Longevity",
+        "year": 2002
+      },
+      {
+        "doi": "10.1093/advances/nmz041",
+        "title": "Adherence to the Mediterranean Diet in Relation to All-Cause Mortality: A Systematic Review and Dose-Response Meta-Analysis of Prospective Cohort Studies",
+        "year": 2019
+      },
+      {
+        "doi": "10.1056/nejmoa025039",
+        "title": "Adherence to a Mediterranean Diet and Survival in a Greek Population",
+        "year": 2003
+      },
+      {
+        "doi": "10.1136/bmj.l6669",
+        "title": "Healthy lifestyle and life expectancy free of cancer, cardiovascular disease, and type 2 diabetes: prospective cohort study",
+        "year": 2020
+      },
+      {
+        "doi": "10.1001/jamainternmed.2020.0618",
+        "title": "Association of Healthy Lifestyle With Years Lived Without Major Chronic Diseases",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41591-022-02101-w",
+        "title": "Vigorous intermittent lifestyle physical activity improves mortality risk",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.atherosclerosis.2023.117300",
+        "title": "Daily stair climbing, disease susceptibility, and risk of atherosclerotic cardiovascular disease: A prospective cohort study",
+        "year": 2023
+      },
+      {
+        "doi": "10.1093/aje/kwac039",
+        "title": "Association Between Ultra-Processed Food Intake and All-Cause Mortality: A Systematic Review and Meta-Analysis",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "simple lifestyle habits associated with longer life expectancy and healthy aging",
+      "daily step counts and all-cause mortality risk in adults",
+      "sleep duration and daytime napping in relation to all-cause and cardiovascular mortality",
+      "social connection, loneliness and social isolation as risk factors for mortality",
+      "smoking cessation and life expectancy gains after quitting smoking at different ages",
+      "Mediterranean diet adherence and risk of all-cause mortality and cardiovascular disease",
+      "combined low-risk lifestyle factors and life expectancy free of chronic disease in US cohorts",
+      "healthy lifestyle and life expectancy free of cancer cardiovascular disease and diabetes in the Nurses' Health Study and Health Professionals Follow-up Study",
+      "ultra-processed food consumption and risk of all-cause mortality meta-analysis"
+    ],
+    "question": "which easy things can really help to live longer and healthier?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/which-easy-things-can-really-de5089f0"
   },
   "/write-a-concise-quantitative-technical-0d296e79": {
     "answered_at_utc": "2026-12-06T06:56:27.813Z",
