@@ -1782,6 +1782,79 @@
     ],
     "url": "https://sci-bot.ru/methods-in-behavioral-science-6def3120"
   },
+  "/personality-sexism-beliefs-and-false-0054a8f3": {
+    "answered_at_utc": "2026-12-07T05:37:38.499Z",
+    "first_seen_utc": "2026-12-07T05:44:30Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1007/s12144-021-02278-2",
+        "title": "Lies and imagined intent to lie: Personality, sexism beliefs and false claims of assault",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/1068316x.2025.2504011",
+        "title": "Rape myth acceptance, sexism, and mental representations of women who have experienced sexual assault",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/13218719.2024.2314000",
+        "title": "Investigating the role of psychopathic personality traits, gender and ethnicity in rape myth acceptance",
+        "year": 2024
+      },
+      {
+        "doi": "10.1177/1077801220913632",
+        "title": "Does Sexism Mediate the Gender and Rape Myth Acceptance Relationship?",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.paid.2021.110792",
+        "title": "Dark Tetrad personality traits and the propensity to lie across multiple contexts",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.paid.2019.01.033",
+        "title": "Dark triad traits and women's use of sexual deception",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/09589236.2016.1194260",
+        "title": "Police officers’ perceptions of false allegations of rape",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/10439463.2021.1893725",
+        "title": "Lying about sexual assault: a qualitative study of detective perspectives on false reporting",
+        "year": 2021
+      },
+      {
+        "doi": "10.1111/lasr.12060",
+        "title": "Unfounding Sexual Assault: Examining the Decision to Unfound and Identifying False Reports",
+        "year": 2014
+      },
+      {
+        "doi": "10.1111/j.2044-8333.2011.02013.x",
+        "title": "Sidetracked by emotion: Observers’ ability to discriminate genuine and fabricated sexual assault allegations",
+        "year": 2011
+      },
+      {
+        "doi": "10.1080/1068316x.2017.1290236",
+        "title": "Situational variables or beliefs? A multifaceted approach to understanding blame attributions",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "How do personality traits and sexist beliefs relate to beliefs about false claims of sexual assault?",
+      "Do dark triad personality traits predict everyday lying and willingness to deceive?",
+      "How frequently are rape allegations determined to be false by police and what factors influence these determinations?",
+      "Which observer attitudes and individual differences predict disbelief of sexual assault complainants and victim blame?"
+    ],
+    "question": "Personality, sexism beliefs and false claims of assault",
+    "topics": [
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/personality-sexism-beliefs-and-false-0054a8f3"
+  },
   "/please-pull-the-most-relevant-4be130cc": {
     "answered_at_utc": "2026-12-06T23:54:17.272Z",
     "first_seen_utc": "2026-12-07T00:02:42Z",
@@ -1862,6 +1935,92 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/please-pull-the-most-relevant-4be130cc"
+  },
+  "/please-search-for-any-evidence-300b1fde": {
+    "answered_at_utc": "2026-12-07T05:34:45.220Z",
+    "first_seen_utc": "2026-12-07T05:44:30Z",
+    "lang": "pt",
+    "papers": [
+      {
+        "doi": "10.1007/s10071-017-1069-7",
+        "title": "Extended spider cognition",
+        "year": 2017
+      },
+      {
+        "doi": "10.1111/jzo.70030",
+        "title": "Cognition in spiders: Small brains on eight legs gain traction",
+        "year": 2025
+      },
+      {
+        "doi": "10.1002/jeab.189",
+        "title": "The execution of planned detours by spider-eating predators",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.anbehav.2019.04.012",
+        "title": "Miniature spiders (with miniature brains) forget sooner",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s10071-020-01428-6",
+        "title": "Did we find a copycat? Do as I Do in a domestic cat (Felis catus)",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41598-019-40616-4",
+        "title": "Domestic cats (Felis catus) discriminate their names from other words",
+        "year": 2019
+      },
+      {
+        "doi": "10.2502/janip.59.2.1",
+        "title": "How should we study social intelligence in cats?",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.beproc.2013.12.015",
+        "title": "Association and reversal learning abilities in a jumping spider",
+        "year": 2014
+      },
+      {
+        "doi": "10.1098/rsfs.2016.0035",
+        "title": "Representation of different exact numbers of prey by a spider-eating predator",
+        "year": 2017
+      },
+      {
+        "doi": "10.1017/s0140525x07001021",
+        "title": "Cognitive achievements with a miniature brain: The lesson of jumping spiders",
+        "year": 2007
+      },
+      {
+        "doi": "10.1037/0735-7036.106.4.404",
+        "title": "Object permanence in cats (Felis catus): An ecological approach to the study of invisible displacements.",
+        "year": 1992
+      },
+      {
+        "doi": "10.1126/science.7652573",
+        "title": "Complex Cooperative Strategies in Group-Territorial African Lions",
+        "year": 1995
+      },
+      {
+        "doi": "10.1016/j.anbehav.2017.08.015",
+        "title": "Social spiders: mildly successful social animals with much untapped research potential",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "What evidence shows that spiders have sophisticated cognition such as learning, memory, attention, and decision-making?",
+      "What is known about cognition in domestic cats and other Felidae, including memory, learning, attention, and problem solving?",
+      "A review of cognitive abilities and intelligence in cats: perception, learning, memory and social cognition",
+      "Do spiders represent numbers and quantity, and what experiments show numerical cognition in jumping spiders?",
+      "Can cats solve problems by causal reasoning and means-end understanding, and how flexible is their problem solving?",
+      "How do lions and other wild felids cooperate, communicate and assess group mates, and what does this reveal about their social cognition?",
+      "Do social spiders recognize individuals and show social cognition, cooperation, or collective prey capture?"
+    ],
+    "question": "Please, search for any evidence that spiders have cognition (any or multiple of it's subcategories like perception, attention, memory and learning, language, executive function, reasoning and judgement and social cognition) that can rival with mammals from the family Felidae.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/please-search-for-any-evidence-300b1fde"
   },
   "/prepare-a-six-month-step-7bb8d248": {
     "answered_at_utc": "2026-12-07T04:31:13.992Z",
@@ -2018,6 +2177,113 @@
       "Arts"
     ],
     "url": "https://sci-bot.ru/psychology-of-the-format-of-58fff7aa"
+  },
+  "/search-for-recent-studies-published-9ebaffd0": {
+    "answered_at_utc": "2026-12-07T05:42:51.344Z",
+    "first_seen_utc": "2026-12-07T05:44:30Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1007/s40831-022-00618-5",
+        "title": "Effect of Mass Ratio and Milling on Compressive Strength and Corrosion Resistance of Blast-Furnace Slag/Fly Ash Geopolymer Activated by Solid Alkali Activator",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.conbuildmat.2022.127437",
+        "title": "Reaction kinetics, microstructure and phase evolution of alkali-activated Si-Mn slag during early age",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.cemconcomp.2021.104368",
+        "title": "A mix design methodology of slag and fly ash-based alkali-activated paste",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.cscm.2025.e04839",
+        "title": "High efficiency preparation of superfine steel slag particles and the effects on hydration of Portland cement",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.mtcomm.2024.111006",
+        "title": "Effect of ground granulated blast-furnace slag slurries by wet-grinding on the mechanical properties and hydration process of hemihydrate phosphogypsum",
+        "year": 2024
+      },
+      {
+        "doi": "10.3390/ma12203447",
+        "title": "Effects of Fineness and Chemical Composition of Blast Furnace Slag on Properties of Alkali-Activated Binder",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.pce.2022.103241",
+        "title": "The investigation on properties of sodium sulfate-activated mortar incorporating steel slag with various replacement ratio and particle size",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.conbuildmat.2025.143697",
+        "title": "Comparative reactivity and microstructural characterization of mineral wastes in alkali activated binders",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10853-021-06682-8",
+        "title": "Review: alkali-activated blast furnace slag for eco-friendly binders",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.cemconcomp.2022.104727",
+        "title": "Hydration and rheology of activated ultra-fine ground granulated blast furnace slag with carbide slag and anhydrous phosphogypsum",
+        "year": 2022
+      },
+      {
+        "doi": "10.3390/min9110714",
+        "title": "Grinding Kinetics of Slag and Effect of Final Particle Size on the Compressive Strength of Alkali Activated Materials",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s10751-024-02117-3",
+        "title": "Role of particle size on the mechanical and microstructural properties of fly ash-based geopolymer",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s42243-023-01003-6",
+        "title": "Mechanical properties and durability of alkali-activated steel slag–blastfurnace slag cement",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11356-024-35731-3",
+        "title": "Novel LCA-centric mix design approach for alkali-activated EAF slag with hybrid optimization techniques",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.conbuildmat.2023.130389",
+        "title": "A state-of-the-art review on the setting behaviours of ground granulated blast furnace slag- and metakaolin-based alkali-activated materials",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Influence of particle size distribution and specific surface area of ground granulated blast furnace slag on alkali activation and compressive strength of geopolymers",
+      "Effect of slag fineness and grinding time on the reaction kinetics and strength development of alkali-activated slag pastes",
+      "Particle size distribution of slag as a design parameter for alkali-activated materials: influence of coarse and fine fractions on reactivity and strength",
+      "Ultrafine grinding of steel slag to improve reactivity and compressive strength of alkali-activated steel slag cementitious materials",
+      "Mechanical activation of granulated blast furnace slag by grinding changes its amorphous structure, dissolution kinetics and reactivity in alkaline solution",
+      "What role does the fineness of the slag precursor play in the fresh properties, setting time and compressive strength of alkali-activated slag concrete",
+      "Effect of slag particle size fractions on pore structure, permeability and durability of alkali-activated slag mortars",
+      "Trade-off between additional grinding energy and reactivity gain when using finer slag in low-carbon alkali-activated binders: environmental and carbon footprint assessment",
+      "Grinding time and fineness of ferronickel slag affecting reactivity, strength and microstructure of alkali-activated mortar and concrete",
+      "Influence of slag fineness and particle size distribution on rheology, yield stress and workability of alkali-activated slag pastes and mortars",
+      "Optimum slag fineness balancing early strength gain against increased water demand and shrinkage in alkali-activated slag systems",
+      "Comparison of coarse slag aggregate and finely ground slag powder in geopolymer concrete: effect on mechanical properties and microstructure",
+      "Degree of reaction and reaction kinetics of alkali-activated slag measured as a function of the slag particle size distribution and Blaine fineness",
+      "How does the Blaine fineness of ground granulated blast furnace slag influence compressive strength, shrinkage and durability of alkali-activated concrete mixes",
+      "Effect of steel slag powder fineness and dosage on compressive strength and volume stability of alkali-activated steel slag blended cements",
+      "Leaching of heavy metals and environmental safety of alkali-activated slag binders as a function of precursor fineness and microstructure",
+      "Effect of grinding fineness of slag on compressive strength and microstructure of alkali-activated slag-fly ash geopolymer concrete prepared with sodium silicate"
+    ],
+    "question": "Search for recent studies published between 2020 and 2026 investigating the influence of particle size distribution, specific surface area, grinding, and fineness of metallurgical slags on alkali activation, geopolymerization, mechanical properties, and environmental performance. Include comparisons between coarse and finely ground slags.",
+    "topics": [
+      "Chemistry",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/search-for-recent-studies-published-9ebaffd0"
   },
   "/self-assembling-biomachines-585dc163": {
     "answered_at_utc": "2026-12-07T04:01:40.078Z",
