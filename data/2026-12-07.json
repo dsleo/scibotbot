@@ -7448,6 +7448,135 @@
     ],
     "url": "https://sci-bot.ru/investigate-recent-experimental-studies-published-75e23ec8"
   },
+  "/is-it-possible-to-embed-9f63c484": {
+    "answered_at_utc": "2026-12-07T21:15:55.826Z",
+    "first_seen_utc": "2026-12-07T21:19:19Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/msp.2011.14",
+        "title": "Malicious PDF Documents Explained",
+        "year": 2011
+      },
+      {
+        "doi": "10.1109/msec.2018.2875879",
+        "title": "Digital Investigation of PDF Files: Unveiling Traces of Embedded Malware",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.cose.2014.10.014",
+        "title": "Detection of malicious PDF files and directions for enhancements: A state-of-the art survey",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.istr.2009.04.001",
+        "title": "A look at Portable Document Format vulnerabilities",
+        "year": 2009
+      },
+      {
+        "doi": "10.1145/961511.961640",
+        "title": "Interactive teaching materials in PDF using JavaScript",
+        "year": 2003
+      },
+      {
+        "doi": "10.1109/malware.2018.8659374",
+        "title": "Is eval () Evil : A study of JavaScript in PDF malware",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/tla.2012.6222583",
+        "title": "Analyzing characteristics of malicious PDFs",
+        "year": 2012
+      },
+      {
+        "doi": "10.1108/lht-06-2015-0068",
+        "title": "Beyond TIFF and JPEG2000: PDF/A as an OAIS submission information package container",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/eurospw61312.2024.00065",
+        "title": "Exploring the Malicious Document Threat Landscape: Towards a Systematic Approach to Detection and Analysis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/iccis.2013.44",
+        "title": "Analysis on Sandbox Technology of Adobe Reader X",
+        "year": 2013
+      },
+      {
+        "doi": "10.1109/pst.2012.6297926",
+        "title": "PDF Scrutinizer: Detecting JavaScript-based attacks in PDF documents",
+        "year": 2012
+      },
+      {
+        "doi": "10.1145/3338504.3357341",
+        "title": "Unacceptable Behavior",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/spices.2015.7091371",
+        "title": "Ensemble learning for detection of malicious content embedded in PDF documents",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/icccs55188.2022.10079419",
+        "title": "PDF Malware Analysis",
+        "year": 2022
+      },
+      {
+        "doi": "10.1145/3342558.3351873",
+        "title": "More than just digital paper-hidden features of the PDF format",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/cmpcon.1995.512412",
+        "title": "Acrobat 2.0 [multimedia systems]",
+        "year": 1995
+      },
+      {
+        "doi": "10.1109/apsec.2011.41",
+        "title": "Techniques for Analysing PDF Malware",
+        "year": 2011
+      },
+      {
+        "doi": "10.1109/tifs.2025.3599320",
+        "title": "The Implications of Insecure Use of Fonts Against PDF Documents and Web Pages",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/978-3-642-03599-9",
+        "title": "PDF@Flash",
+        "year": 2010
+      }
+    ],
+    "queries": [
+      "Can executable code be embedded inside PDF files and how is JavaScript used in malicious PDF documents?",
+      "Technical analysis of PDF file structure, embedded file streams, Launch actions, and security risks",
+      "How do modern PDF readers handle embedded executable file attachments and Launch actions?",
+      "PDF file attachments as malware attack vector and how PDF viewers restrict embedded executable payloads",
+      "PDF 2.0 specification security changes deprecation of Launch actions and embedded files",
+      "History and versioning of PDF embedded file specifications and launch actions from PDF 1.1 onward",
+      "Portable Document Format interactive features embedded files JavaScript actions and their security implications",
+      "Current PDF malware trends and modern PDF reader sandboxing against embedded JavaScript and executable payloads",
+      "PDF/A-3 embedded files specification version and file attachment annotations",
+      "Embedded files in PDF/A-3 for long-term archiving and PDF specification conformance",
+      "Analysis of PDF EmbeddedFile streams, Filespec dictionaries, and EF entries in malicious documents",
+      "CVE-2010-1240 Adobe Reader launch action embedded executable attack analysis",
+      "Browser built-in PDF viewers JavaScript support and restrictions on embedded files compared to Adobe Acrobat",
+      "PDF file attachment annotations and JavaScript APIs that launch or extract embedded files",
+      "PDF 1.4 embedded file stream and file specification dictionary technical overview",
+      "ISO 32000-2 PDF 2.0 new features and changes for document engineers",
+      "Embedded Flash SWF and ActionScript in PDF documents as an attack vector",
+      "PDF.js and PDFium support for JavaScript actions and embedded files limitations",
+      "PDF 2.0 deprecates XFA forms and Launch actions due to security concerns",
+      "Deprecated features in PDF 2.0 including XFA, RichMedia, and Launch actions"
+    ],
+    "question": "Is it possible to embed an executable code inside a PDF file today ? If not, was it possible in older PDF versions ? What's the technical details about this ?",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/is-it-possible-to-embed-9f63c484"
+  },
   "/is-there-any-book-related-c4d1f50e": {
     "answered_at_utc": "2026-12-07T06:22:03.152Z",
     "first_seen_utc": "2026-12-07T06:24:34Z",
@@ -11841,6 +11970,91 @@
       "Philosophy"
     ],
     "url": "https://sci-bot.ru/studies-at-the-intersection-of-76e7ec25"
+  },
+  "/suggest-a-research-problem-concerning-79ae8fef": {
+    "answered_at_utc": "2026-12-07T21:10:38.797Z",
+    "first_seen_utc": "2026-12-07T21:19:19Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.5840/du2007175/629",
+        "title": "Polish Art—Between Universal and Native",
+        "year": 2007
+      },
+      {
+        "doi": "10.2307/1483335",
+        "title": "Die \"Auferstehung Christi\" im Krakauer Marienaltar. Zum Problem von Korper und Bewegung in der Kunst von Veit Stoss",
+        "year": 1988
+      },
+      {
+        "doi": "10.5612/slavicreview.71.3.0489",
+        "title": "Delayed Discovery or Willful Forgetting? The Reception of Polish Classical Modernism in America",
+        "year": 2012
+      },
+      {
+        "doi": "10.1163/187180007782347610",
+        "title": "Jewish Art, Naturally",
+        "year": 2007
+      },
+      {
+        "doi": "10.2752/174967708783389841",
+        "title": "Sources of Modernity: The Interpretations of Vernacular Crafts in Polish Design around 1900",
+        "year": 2008
+      },
+      {
+        "doi": "10.1177/1350506820941249",
+        "title": "Politics of all-women exhibitions today: The case of Poland",
+        "year": 2020
+      },
+      {
+        "doi": "10.1093/jhc/fhw021",
+        "title": "Connoisseurship from below",
+        "year": 2016
+      },
+      {
+        "doi": "10.1093/jdh/14.2.105",
+        "title": "Finding Poland in the Margins: The Case of the Zakopane Style",
+        "year": 2001
+      },
+      {
+        "doi": "10.1163/18763316-04604002",
+        "title": "From Abramtsevo to Zakopane: Folk Art and National Ideals in Russia and Eastern Europe",
+        "year": 2019
+      },
+      {
+        "doi": "10.5406/jaesteduc.50.1.0016",
+        "title": "Commissioning the (Art)Work: From Singular Authorship to Collective Creatorship",
+        "year": 2016
+      },
+      {
+        "doi": "10.1017/s0667237808000047",
+        "title": "Constructing a Polish Landscape: The Example of the Carpathian Frontier",
+        "year": 2008
+      },
+      {
+        "doi": "10.1080/17496772.2025.2560715",
+        "title": "More Than a Marginal Man in a Marginal History: Craftsman Roj and Regionalist Architecture in Zakopane",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "What are the major unresolved research problems in the history of Polish medieval and early modern art?",
+      "How has scholarship interpreted the workshop organization and attribution of the Veit Stoss Altarpiece in Kraków?",
+      "How did Polish art historiography construct a national canon and marginalize multicultural or non-Polish artists?",
+      "How did Jewish artists negotiate Polish national identity and modern art in the interwar period?",
+      "How did medieval Gothic art in Poland become part of modern national identity and heritage discourse?",
+      "How can we recover the role of women artists and craftswomen in Polish art around 1900 and the interwar period?",
+      "How did the art market, collectors, and dealers shape nineteenth-century Polish painting?",
+      "How did Byzantine and Ruthenian artistic traditions shape medieval painting in Poland and the Polish-Lithuanian Commonwealth?",
+      "How was peasant and folk art appropriated in the making of Polish national design and how were its makers credited?",
+      "What do we know about the Górale carpenters and craftsmen who built the Zakopane Style?"
+    ],
+    "question": "Suggest a research problem concerning historical Polish art.",
+    "topics": [
+      "Arts",
+      "History"
+    ],
+    "url": "https://sci-bot.ru/suggest-a-research-problem-concerning-79ae8fef"
   },
   "/summarize-studies-with-suramin-in-d6e07d7e": {
     "answered_at_utc": "2026-12-07T19:39:59.903Z",
