@@ -5209,6 +5209,73 @@
     ],
     "url": "https://sci-bot.ru/identify-and-critically-summarize-original-f7d6af36"
   },
+  "/image-processing-b4cbfbc9": {
+    "answered_at_utc": "2026-12-07T17:04:12.624Z",
+    "first_seen_utc": "2026-12-07T17:10:31Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.dsp.2023.104187",
+        "title": "Recent progress in digital image restoration techniques: A review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/icst46873.2019.9047683",
+        "title": "An Overview of Popular Digital Image Processing Filtering Operations",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.inffus.2024.102608",
+        "title": "Image segmentation review: Theoretical background and recent advances",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.media.2017.07.005",
+        "title": "A survey on deep learning in medical image analysis",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.sigpro.2022.108821",
+        "title": "A comprehensive experiment-based review of low-light image enhancement methods and benchmarking low-light image quality assessment",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/tpami.2020.2982166",
+        "title": "Deep Learning for Image Super-Resolution: A Survey",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.neunet.2020.07.025",
+        "title": "Deep learning on image denoising: An overview",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.inpa.2021.02.005",
+        "title": "A survey of high resolution image processing techniques for cereal crop growth monitoring",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.engappai.2023.106361",
+        "title": "Learning-driven lossy image compression: A comprehensive survey",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "What are the fundamental methods and techniques of digital image processing?",
+      "How are image segmentation techniques classified and evaluated in a review of segmentation methods?",
+      "How is deep learning applied to medical image analysis and processing in clinical practice?",
+      "What are recent deep learning methods for low-light image enhancement and contrast improvement?",
+      "What are the recent advances in single image super-resolution using deep neural networks?",
+      "How do transformer and CNN architectures perform for image denoising?",
+      "How is image processing used in remote sensing and agriculture for crop and land monitoring?",
+      "How is deep learning used for image compression and learned image coding?"
+    ],
+    "question": "image processing",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/image-processing-b4cbfbc9"
+  },
   "/impact-de-la-surdit-congnitale-66be82fa": {
     "answered_at_utc": "2026-12-07T08:27:43.412Z",
     "first_seen_utc": "2026-12-07T08:35:35Z",
@@ -6825,6 +6892,86 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/moca-h-cultural-adaptation-and-7564c99f"
+  },
+  "/modern-civil-engineering-28839f08": {
+    "answered_at_utc": "2026-12-07T17:00:04.100Z",
+    "first_seen_utc": "2026-12-07T17:10:31Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s40098-024-00899-5",
+        "title": "Sustainability and Resilience: A New Paradigm in Geotechnical and Geoenvironmental Engineering",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s42107-025-01511-8",
+        "title": "Emerging trends in machine learning applications for structural health monitoring of bridges",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.techsoc.2024.102519",
+        "title": "Infrastructure digital twin technology: A new paradigm for future construction industry",
+        "year": 2024
+      },
+      {
+        "doi": "10.1680/jsmic.19.00011",
+        "title": "Moving from building information models to digital twins for operation and maintenance",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jobe.2026.116731",
+        "title": "Low-carbon concrete for sustainable construction: A comprehensive review of performance characteristics, implementation challenges, and decarbonization pathways",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.conbuildmat.2024.139087",
+        "title": "Low-carbon cementitious materials: Scale-up potential, environmental impact and barriers",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s44359-025-00047-z",
+        "title": "3D printing technology in concrete construction",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/tse/tdaa007",
+        "title": "An integrated review of automation and robotic technologies for structural prefabrication and construction",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/23789689.2025.2496053",
+        "title": "An integrated framework to sustainable and resilient infrastructure design and management in a changing climate",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/10286608.2015.1025385",
+        "title": "Guiding principles for infrastructure climate change risk and adaptation studies",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/17452007.2020.1781588",
+        "title": "Building design and construction strategies for a circular economy",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jclepro.2019.119238",
+        "title": "The circular economy in the construction and demolition waste sector – A review and an integrative model approach",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "What are the main trends and emerging technologies shaping modern civil engineering practice?",
+      "How are digital twins and building information modelling used for managing construction and infrastructure assets?",
+      "How can low-carbon concrete and alternative cementitious materials reduce embodied carbon in construction?",
+      "How are robotics, automation and 3D concrete printing transforming construction and prefabrication processes?",
+      "How is climate change adaptation and resilience being incorporated into the planning and design of infrastructure systems?",
+      "How can circular economy principles and the reuse of construction and demolition waste be implemented in civil engineering projects?"
+    ],
+    "question": "modern civil engineering",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/modern-civil-engineering-28839f08"
   },
   "/natural-way-of-reducing-food-0018969f": {
     "answered_at_utc": "2026-12-07T16:03:09.542Z",
