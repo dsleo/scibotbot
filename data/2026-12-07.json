@@ -1,0 +1,83 @@
+{
+  "/please-pull-the-most-relevant-4be130cc": {
+    "answered_at_utc": "2026-12-06T23:54:17.272Z",
+    "first_seen_utc": "2026-12-07T00:02:42Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1039/d0cp00561d",
+        "title": "The challenging playground of astrochemistry: an integrated rotational spectroscopy – quantum chemistry strategy",
+        "year": 2020
+      },
+      {
+        "doi": "10.1039/d3fd00052d",
+        "title": "Hunting for interstellar molecules: rotational spectra of reactive species",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.saa.2025.125811",
+        "title": "Theoretical study of aromatic and N-heterocycles: Potential carriers of interstellar aromatic infrared bands",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.saa.2006.09.007",
+        "title": "Theoretical infrared spectra of large polycyclic aromatic hydrocarbons",
+        "year": 2007
+      },
+      {
+        "doi": "10.1039/c5cp03393d",
+        "title": "Quantum chemical protocols for modeling reactions and spectra in astrophysical ice analogs: the challenging case of the C+ + H2O reaction in icy grain mantles",
+        "year": 2015
+      },
+      {
+        "doi": "10.1088/0004-637x/754/1/24",
+        "title": "COMPUTATIONAL STUDY OF INTERSTELLAR GLYCINE FORMATION OCCURRING AT RADICAL SURFACES OF WATER-ICE DUST PARTICLES",
+        "year": 2012
+      },
+      {
+        "doi": "10.1088/0004-637x/762/2/121",
+        "title": "THE POSSIBLE INTERSTELLAR ANION CH2CN–: SPECTROSCOPIC CONSTANTS, VIBRATIONAL FREQUENCIES, AND OTHER CONSIDERATIONS",
+        "year": 2012
+      },
+      {
+        "doi": "10.1039/c7cp06546a",
+        "title": "The anharmonic quartic force field infrared spectra of hydrogenated and methylated PAHs",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.molap.2015.07.001",
+        "title": "Excited vibrational level rotational constants for SiC2: A sensitive molecular diagnostic for astrophysical conditions",
+        "year": 2015
+      },
+      {
+        "doi": "10.1017/s1743921319007592",
+        "title": "Prebiotic molecules in interstellar space: Rotational spectroscopy and quantum chemistry",
+        "year": 2019
+      },
+      {
+        "doi": "10.1039/c6cp06457d",
+        "title": "Quantum tunneling during interstellar surface-catalyzed formation of water: the reaction H + H2O2 → H2O + OH",
+        "year": 2016
+      },
+      {
+        "doi": "10.1021/acs.jpclett.6b01637",
+        "title": "Quantum Tunneling Enhancement of the C + H2O and C + D2O Reactions at Low Temperature",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "quantum chemical calculations of rovibrational spectra of molecules detected in interstellar space",
+      "theoretical infrared spectra of polycyclic aromatic hydrocarbons as carriers of unidentified interstellar infrared emission bands",
+      "computational study of molecule formation on interstellar and cometary ice grain surfaces quantum chemistry",
+      "anharmonic quartic force field computed vibrational frequencies to aid infrared detection of candidate interstellar molecules",
+      "theoretical spectroscopy of molecules detected in comet comae and their formation pathways",
+      "quantum tunneling and computed rate constants for low temperature interstellar reactions feeding astrochemical models"
+    ],
+    "question": "please pull the most relevant papers from computational chemistry that have astrochemistry as an end goal (so explaining stelar, interstelar comet chemistry etc) particularly if they deal with spectra",
+    "topics": [
+      "Chemistry",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/please-pull-the-most-relevant-4be130cc"
+  }
+}
