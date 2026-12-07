@@ -716,6 +716,85 @@
     ],
     "url": "https://sci-bot.ru/caudal-gland-in-dogs-8c13eb9a"
   },
+  "/do-literature-review-on-ai-4ebfdd2e": {
+    "answered_at_utc": "2026-12-07T08:39:41.320Z",
+    "first_seen_utc": "2026-12-07T08:45:17Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1103/physrevlett.127.126403",
+        "title": "Learning the Exchange-Correlation Functional from Nature with Fully Differentiable Density Functional Theory",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41467-020-17265-7",
+        "title": "Machine learning accurate exchange and correlation functionals of the electronic density",
+        "year": 2020
+      },
+      {
+        "doi": "10.1103/vm99-khkz",
+        "title": "Machine learning semilocal exchange-correlation functionals for Kohn-Sham density functional theory of the Hubbard model",
+        "year": 2025
+      },
+      {
+        "doi": "10.1021/acs.jpclett.9b02422",
+        "title": "Machine Learning the Physical Nonlocal Exchange–Correlation Functional of Density-Functional Theory",
+        "year": 2019
+      },
+      {
+        "doi": "10.1021/jacsau.5c00632",
+        "title": "Machine Learning Accurate Exchange–Correlation Potentials for Reducing Delocalization Error in Density Functional Theory",
+        "year": 2025
+      },
+      {
+        "doi": "10.1103/physrevresearch.4.013106",
+        "title": "Machine-learning-based exchange correlation functional with physical asymptotic constraints",
+        "year": 2022
+      },
+      {
+        "doi": "10.1103/physrevlett.108.253002",
+        "title": "Finding Density Functionals with Machine Learning",
+        "year": 2012
+      },
+      {
+        "doi": "10.1038/s43588-024-00605-8",
+        "title": "Overcoming the barrier of orbital-free density functional theory for molecular systems using deep learning",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s42254-026-00948-3",
+        "title": "Learning density functionals with differentiable DFT",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.jcp.2016.01.034",
+        "title": "Development of an exchange–correlation functional with uncertainty quantification capabilities for density functional theory",
+        "year": 2016
+      },
+      {
+        "doi": "10.1039/d3dd00114h",
+        "title": "Incorporation of density scaling constraint in density functional design via contrastive representation learning",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Machine learning exchange-correlation functional for Kohn-Sham density functional theory",
+      "symbolic regression discovering analytic exchange-correlation functional density functional theory",
+      "deep learning density functional that solves the fractional electron and fractional spin problem",
+      "nonlocal machine learning exchange-correlation functional with exact constraints and derivative discontinuity for three-dimensional systems",
+      "uncertainty quantification and active learning of machine-learned exchange-correlation functionals for out-of-distribution density regions",
+      "learning the adiabatic connection integrand and coupling-constant dependence of exchange-correlation with machine learning",
+      "equivariant graph neural network learning a density functional and its functional derivative from the electron density",
+      "multi-fidelity transfer learning of a universal machine-learned density functional across molecules and solids",
+      "distilling a neural network density functional into a closed-form analytic expression interpretable formula discovery"
+    ],
+    "question": "Do literature review on AI-inspired XC functional for KS equation. Identify research gaps and look for novel and publishable ideas. The idea must be simulable using CPUs/GPUs and one has never done before.",
+    "topics": [
+      "Physics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/do-literature-review-on-ai-4ebfdd2e"
+  },
   "/do-literature-review-on-ai-752a0db3": {
     "answered_at_utc": "2026-12-07T05:05:23.834Z",
     "first_seen_utc": "2026-12-07T05:14:14Z",
@@ -3700,6 +3779,108 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/trichomonad-squirrel-monkeys-dna-extraction-652bff1b"
+  },
+  "/type-dtablissement-priv-vs-public-607620f7": {
+    "answered_at_utc": "2026-12-07T08:43:59.732Z",
+    "first_seen_utc": "2026-12-07T08:45:17Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1080/0141192910170301",
+        "title": "Attainment at Primary Schools: an analysis of variations between schools",
+        "year": 1991
+      },
+      {
+        "doi": "10.4314/afrrev.v3i5.51165",
+        "title": "Influence of environment on secondary school students’ reading effectiveness in uyo local government area of Akwa Ibom state, Nigeria",
+        "year": 2010
+      },
+      {
+        "doi": "10.1080/09243453.2017.1382540",
+        "title": "Do schools affect girls’ and boys’ reading performance differently? A multilevel study on the gendered effects of school resources and school practices",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/18146627.2022.2151924",
+        "title": "When Boys Read better than Girls: The Correlation between Gender Disparities in Schooling Participation and Reading Performance in Sub-Saharan Africa",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/09243453.2018.1520132",
+        "title": "The relative effectiveness of private and public schools: evidence from Kenya",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/03054985.2016.1215611",
+        "title": "Does private schooling narrow wealth inequalities in learning outcomes? Evidence from East Africa",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.appdev.2024.101652",
+        "title": "Parental factors, learning-related skills and academic skills in rural Côte d'Ivoire",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.isci.2024.110848",
+        "title": "Identifying key factors of reading achievement: A machine learning approach",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/j.1467-9817.2008.01389.x",
+        "title": "Gender differences in reading ability and attitudes: examining where these differences lie",
+        "year": 2009
+      },
+      {
+        "doi": "10.1002/pits.22330",
+        "title": "Why do girls do better in reading than boys? How parental emotional contagion explains gender differences in reading achievement",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/01443410.2021.1953445",
+        "title": "Linking student, home, and school factors to reading achievement: the mediating role of reading self-efficacy",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/10573569.2025.2509505",
+        "title": "Teacher Support, Reading Enjoyment, and Self-Efficacy: Predictors of Student Reading Engagement and Volume",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/00220388.2018.1453604",
+        "title": "Teacher Gender, Student Gender, and Primary School Achievement: Evidence from Ten Francophone African Countries",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/s0305-750x(01)00061-4",
+        "title": "Primary Education Quality in Francophone Sub-Saharan Africa: Determinants of Learning Achievement and Efficiency Considerations",
+        "year": 2001
+      },
+      {
+        "doi": "10.1111/1467-8268.12615",
+        "title": "Improving learning outcomes in francophone Africa: More resources or improved efficiency?",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/09645292.2022.2052807",
+        "title": "Academic achievements in Sub-Saharan Africa: contexts, peers and inequalities",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "Quel est l'effet du type d'école, privée ou publique, sur les performances en lecture des élèves du primaire ?",
+      "Pourquoi les filles obtiennent-elles de meilleurs résultats en compréhension de lecture que les garçons à l'école primaire ?",
+      "Les écoles privées à faible coût améliorent-elles les acquis scolaires des enfants en Afrique subsaharienne par rapport aux écoles publiques ?",
+      "Évaluation des compétences en lecture des élèves du primaire en Côte d'Ivoire et facteurs de réussite scolaire",
+      "Rôle des attitudes, de la motivation et des stéréotypes de genre dans les écarts de compréhension en lecture entre filles et garçons",
+      "Le sentiment d'efficacité personnelle scolaire et l'engagement des élèves prédisent-ils la réussite en lecture ?",
+      "Comparaison des acquis scolaires des élèves des écoles privées et publiques aux évaluations PASEC en Afrique de l'Ouest francophone"
+    ],
+    "question": "« Type d’établissement (privé vs public) et performances en lecture chez des élèves en Cours élémentaire deuxième année de sexes différents à Abidjan (Côte d’Ivoire) ».\n-\tSur la base du sujet de recherche qui précède, indique des travaux scientifiques récents organisés sous des axes de recherche sur lesquels, l’on peut se fonder pour conduire la recherche. Pour chaque étude, il faut indiquer, le contexte, l’objectif des auteurs, l’échantillon d’étude, les instruments de recherche utilisés, les résultats obtenus, les limites ou insuffisances de l’étude.\n-\tIndique également les théories psychologiques appropriées ou adaptées à cette thématique pour élucider ou expliquer les résultats obtenus\n-\tIndique aussi l’intérêt psychologique de l’étude\n-\tAdopte un style narratif soutenu et cohérent ;\n-\tN’oublie pas d’indiquer les références bibliographiques selon les normes APA 7e édition et les DOI si disponibles !",
+    "topics": [
+      "Education",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/type-dtablissement-priv-vs-public-607620f7"
   },
   "/voici-mon-thme-de-recherche-5b0d10ec": {
     "answered_at_utc": "2026-12-07T07:19:35.317Z",
