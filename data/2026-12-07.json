@@ -179,6 +179,102 @@
     ],
     "url": "https://sci-bot.ru/ai-text-detection-2258ed6c"
   },
+  "/aiml-for-solving-milp-fast-ae9307d8": {
+    "answered_at_utc": "2026-12-07T14:38:40.988Z",
+    "first_seen_utc": "2026-12-07T14:47:15Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s11590-024-02100-5",
+        "title": "Learning to project in a criterion space search algorithm: an application to multi-objective binary linear programming",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.cie.2024.109984",
+        "title": "An incremental method-based machine learning approach for max–min knapsack with multiple scenarios",
+        "year": 2024
+      },
+      {
+        "doi": "10.1287/ijoc.2016.0723",
+        "title": "A Machine Learning-Based Approximation of Strong Branching",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.knosys.2022.109455",
+        "title": "Learning to branch with Tree-aware Branching Transformers",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.ejor.2020.07.063",
+        "title": "Machine learning for combinatorial optimization: A methodological tour d’horizon",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s11750-017-0451-6",
+        "title": "On learning and branching: a survey",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s10732-023-09512-z",
+        "title": "Learning fine-grained search space pruning and heuristics for combinatorial optimization",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s42256-022-00468-6",
+        "title": "Combinatorial optimization with physics-inspired graph neural networks",
+        "year": 2022
+      },
+      {
+        "doi": "10.1021/acs.iecr.2c02734",
+        "title": "Supervised Machine Learning for Understanding and Improving the Computational Performance of Chemical Production Scheduling MIP Models",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/s1571-0653(04)00008-3",
+        "title": "Values Suggestion in Mixed Integer Programming by Machine Learning Algorithm",
+        "year": 1999
+      },
+      {
+        "doi": "10.1007/s40305-023-00493-1",
+        "title": "MILP Acceleration: A Survey from Perspectives of Simplex Initialization and Learning-Based Branch and Bound",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10479-023-05508-x",
+        "title": "Automatic MILP solver configuration by learning problem similarities",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.egyr.2023.04.210",
+        "title": "An ultra-fast optimization algorithm for unit commitment based on neural branching",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.epsr.2022.108275",
+        "title": "Learning to accelerate globally optimal solutions to the AC Optimal Power Flow problem",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "Machine learning to accelerate mixed-integer linear programming solvers",
+      "Learning to branch: imitation learning for variable selection in branch-and-bound for integer programming",
+      "Machine learning for combinatorial optimization: a methodological tour d'horizon survey",
+      "Reinforcement learning for selecting cutting planes in mixed integer programming",
+      "Graph neural network guided primal heuristics to find feasible solutions for mixed integer linear programs",
+      "Predicting optimal solutions of mixed integer linear programs with graph neural networks to warm-start solvers",
+      "Predicting the difficulty and solving time of mixed integer programming instances using machine learning features",
+      "Machine learning for presolve and model reduction in mixed integer programming",
+      "Deep reinforcement learning for node selection in branch and bound search trees",
+      "Algorithm selection and per-instance algorithm configuration of MIP solvers using instance features",
+      "Learning-based cut selection to speed up branch-and-cut solvers",
+      "Learning large neighborhood search policies to improve primal solutions in mixed integer programming"
+    ],
+    "question": "AI/ML for solving MILP fast",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/aiml-for-solving-milp-fast-ae9307d8"
+  },
   "/all-preys-of-the-caretta-c3d78ca9": {
     "answered_at_utc": "2026-12-07T07:06:17.918Z",
     "first_seen_utc": "2026-12-07T07:14:39Z",
@@ -4929,6 +5025,93 @@
       "Literature"
     ],
     "url": "https://sci-bot.ru/is-there-any-book-related-c4d1f50e"
+  },
+  "/is-this-true-intermediate-scenario-5a174cbf": {
+    "answered_at_utc": "2026-12-07T14:41:39.574Z",
+    "first_seen_utc": "2026-12-07T14:47:15Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1073/pnas.2007117117",
+        "title": "RCP8.5 tracks cumulative CO\n                    2\n                    emissions",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41467-024-52437-9",
+        "title": "High radiative forcing climate scenario relevance analyzed with a ten-million-member ensemble",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41612-024-00693-3",
+        "title": "Halving of the uncertainty in projected warming over the past decade",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.oneear.2023.08.019",
+        "title": "Taking stock of nationally determined contributions: Continued ratcheting of ambition is critical to limit global warming to 1.5°C",
+        "year": 2023
+      },
+      {
+        "doi": "10.1073/pnas.2017124117",
+        "title": "RCP8.5 is a problematic scenario for near-term emissions",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41558-025-02246-9",
+        "title": "A year above 1.5 °C signals that Earth is most probably within the 20-year period that will reach the Paris Agreement limit",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s43017-025-00658-x",
+        "title": "Global carbon emissions and decarbonization in 2024",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41586-019-1368-z",
+        "title": "Estimating and tracking the remaining carbon budget for stringent climate targets",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/nclimate3352",
+        "title": "Less than 2 °C warming by 2100 unlikely",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/s41467-025-62983-5",
+        "title": "Plausible global emissions scenario for 2 °C aligned with China’s net-zero pathway",
+        "year": 2025
+      },
+      {
+        "doi": "10.1002/2016gl069563",
+        "title": "What would it take to achieve the Paris temperature targets?",
+        "year": 2016
+      },
+      {
+        "doi": "10.1038/s41558-024-02079-y",
+        "title": "Reconsidering and rescaling climate change predictions for coral reefs",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.gsf.2023.101774",
+        "title": "Impacts and risks of “realistic” global warming projections for the 21st century",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Is RCP8.5 a plausible baseline scenario for future climate change?",
+      "Projected global warming under current policies and pledged Nationally Determined Contributions compared with 1.5 and 2 °C pathways",
+      "Realization of Paris Agreement pledges may limit warming just below 2 degrees Celsius",
+      "How plausible is the low-emission SSP1-2.6 sustainability pathway given recent global emission trends?",
+      "Indicators of global climate change annual update human-induced warming reached and remaining carbon budget",
+      "Probabilistic assessment of warming implied by implemented climate policies from 2020 to 2100 shows around 2.5 to 3 degrees",
+      "What does the SSP1-2.6 scenario assume about near-term emission reductions, net zero timing and carbon dioxide removal?",
+      "Updated pledges and net zero targets could limit warming to about 2.1 °C whereas current policies imply 2.6 °C"
+    ],
+    "question": "is this true Intermediate scenario is considered more plausible than high-emission scenarios and what about SSP1.2.6 under current emission and policy trend?",
+    "topics": [
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/is-this-true-intermediate-scenario-5a174cbf"
   },
   "/is-vit-b-12-injection-9f6eebc4": {
     "answered_at_utc": "2026-12-07T04:04:59.484Z",
