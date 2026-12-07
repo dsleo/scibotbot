@@ -675,6 +675,91 @@
     ],
     "url": "https://sci-bot.ru/are-there-any-specific-mathematical-bacf578a"
   },
+  "/both-kinch-et-al-2016-ad878bbf": {
+    "answered_at_utc": "2026-12-07T11:31:47.896Z",
+    "first_seen_utc": "2026-12-07T11:36:20Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1088/0004-637x/777/1/11",
+        "title": "A MONTE CARLO CODE FOR RELATIVISTIC RADIATION TRANSPORT AROUND KERR BLACK HOLES",
+        "year": 2013
+      },
+      {
+        "doi": "10.1038/s41467-024-51257-1",
+        "title": "Radiative plasma simulations of black hole accretion flow coronae in the hard and soft states",
+        "year": 2024
+      },
+      {
+        "doi": "10.1088/2041-8205/808/2/l37",
+        "title": "ON ESTIMATING THE HIGH-ENERGY CUTOFF IN THE X-RAY SPECTRA OF BLACK HOLES VIA REFLECTION SPECTROSCOPY",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/s10509-024-04333-3",
+        "title": "What is the hard spectral state in X-ray binaries? Insights from GRRMHD accretion flows simulations and polarization of their X-ray emission",
+        "year": 2024
+      },
+      {
+        "doi": "10.1051/0004-6361/201628721",
+        "title": "Systematic comparison of photoionised plasma codes with application to spectroscopic studies of AGN in X-rays",
+        "year": 2016
+      },
+      {
+        "doi": "10.1086/374594",
+        "title": "HARM: A Numerical Scheme for General Relativistic Magnetohydrodynamics",
+        "year": 2003
+      },
+      {
+        "doi": "10.3847/1538-4357/ab1261",
+        "title": "Constraining the Size of the Corona with Fully Relativistic Calculations of Spectra of Extended Coronae. I. The Monte Carlo Radiative Transfer Code",
+        "year": 2019
+      },
+      {
+        "doi": "10.1093/mnras/stae696",
+        "title": "Local models of two-temperature accretion disc coronae – II. Ion thermal conduction and the absence of disc evaporation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1086/304632",
+        "title": "Self‐consistent Thermal Accretion Disk Corona Models for Compact Objects. I. Properties of the Corona and the Spectrum of Escaping Radiation",
+        "year": 1997
+      },
+      {
+        "doi": "10.3847/2041-8213/aa8034",
+        "title": "The Radiative Efficiency and Spectra of Slowly Accreting Black Holes from Two-temperature GRRMHD Simulations",
+        "year": 2017
+      },
+      {
+        "doi": "10.3390/atoms9010012",
+        "title": "The XSTAR Atomic Database",
+        "year": 2021
+      },
+      {
+        "doi": "10.1103/4sth-rnwv",
+        "title": "Measuring black hole spins with x-ray reflection spectroscopy: A GRMHD outlook",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Kinch accretion disk corona Comptonization GRMHD Monte Carlo radiative transfer electron temperature",
+      "Nagele self-consistent electron temperature accretion disk atmosphere XSTAR ptransx Comptonization",
+      "Pandurata Monte Carlo Comptonization code for black hole accretion flows and coronae",
+      "coupling general relativistic magnetohydrodynamic simulations with Comptonization radiative transfer to produce self-consistent X-ray spectra of black hole coronae",
+      "Kinch black hole X-ray binary corona Comptonization XSTAR modeling of the reflection spectrum",
+      "general relativistic MHD simulation used as input to Monte Carlo Comptonization modeling of the hard state spectrum of Cygnus X-1",
+      "XSTAR photoionization code for the structure of X-ray illuminated accretion disk atmospheres",
+      "HARM3D general relativistic magnetohydrodynamics code for accretion flows onto black holes",
+      "relativistic Monte Carlo Comptonization in Kerr spacetime for coronal X-ray emission from black hole binaries",
+      "electron temperature of the accretion disk corona determined self-consistently from balance between turbulent heating and Compton cooling in a two-temperature flow"
+    ],
+    "question": "Both Kinch et al. (2016, 2019, 2021) and Nagele et al. (2026) use the exact same three-stage, first-principles post-processing architecture (pipeline) rather than relying on phenomenological models; \n𝐺\n𝑅\n𝑀\n𝐻\n𝐷\n𝐹\n𝑙\n𝑢\n𝑖\n𝑑\n𝐼\n𝑛\n𝑝\n𝑢\n𝑡\n𝑠\n(\n𝐻\n𝐴\n𝑅\n𝑀\n3\n𝐷\n)\n,\n𝐶\n𝑜\n𝑟\n𝑜\n𝑛\n𝑎\n𝑙\n𝑀\n𝑜\n𝑛\n𝑡\n𝑒\n𝐶\n𝑎\n𝑟\n𝑙\n𝑜\n𝑇\n𝑟\n𝑎\n𝑛\n𝑠\n𝑝\n𝑜\n𝑟\n𝑡\n(\n𝑃\n𝐴\n𝑁\n𝐷\n𝑈\n𝑅\n𝐴\n𝑇\n𝐴\n)\n,\n𝐷\n𝑖\n𝑠\n𝑘\n𝐴\n𝑡\n𝑚\n𝑜\n𝑠\n𝑝\nℎ\n𝑒\n𝑟\n𝑒\n𝑆\n𝑜\n𝑙\n𝑣\n𝑒\n𝑟\n(\n𝑝\n𝑡\n𝑟\n𝑎\n𝑛\n𝑠\n𝑥\n+\n𝑋\n𝑆\n𝑇\n𝐴\n𝑅\n)\n𝑎\n𝑛\n𝑑\n𝐼\n𝑡\n𝑒\n𝑟\n𝑎\n𝑡\n𝑖\n𝑣\n𝑒\n𝑆\n𝑒\n𝑙\n𝑓\n−\n𝐶\n𝑜\n𝑛\n𝑠\n𝑖\n𝑠\n𝑡\n𝑒\n𝑛\n𝑐\n𝑦\n𝑜\n𝑛\n𝑑\n𝑒\n𝑡\n𝑒\n𝑟\n𝑚\n𝑖\n𝑛\n𝑖\n𝑛\n𝑔\n𝑇\n𝑒\n,\n𝑒\n𝑥\n𝑝\n𝑙\n𝑎\n𝑖\n𝑛\n𝑤\n𝑖\n𝑡\nℎ\n𝐹\n𝑒\n𝑦\n𝑛\n𝑚\n𝑎\n𝑛\n𝑡\n𝑒\n𝑐\nℎ\n𝑛\n𝑖\n𝑞\n𝑢\n𝑒\n𝑏\n𝑟\n𝑒\n𝑎\n𝑘\n𝑑\n𝑜\n𝑤\n𝑛\n𝑡\n𝑒\n𝑚\n𝑝\n𝑙\n𝑎\n𝑡\n𝑒\nGRMHDFluidInputs(HARM3D),CoronalMonteCarloTransport(PANDURATA),DiskAtmosphereSolver(ptransx+XSTAR)andIterativeSelf−ConsistencyondeterminingT\ne\n\t​\n\n,explainwithFeynmantechniquebreakdowntemplate",
+    "topics": [
+      "Physics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/both-kinch-et-al-2016-ad878bbf"
+  },
   "/caudal-gland-in-dogs-8c13eb9a": {
     "answered_at_utc": "2026-12-07T03:05:49.140Z",
     "first_seen_utc": "2026-12-07T03:13:34Z",
@@ -2356,6 +2441,76 @@
       "History"
     ],
     "url": "https://sci-bot.ru/gramsci-passive-revolution-revisited-55f02993"
+  },
+  "/history-of-building-set-toys-6fc7de46": {
+    "answered_at_utc": "2026-12-07T11:26:56.215Z",
+    "first_seen_utc": "2026-12-07T11:36:20Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1093/jdh/epaa029",
+        "title": "The Other Side of Play: Fear and Frustration in the Design, Consumption and Use of Construction Sets",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/07341510801900300",
+        "title": "Playing outside the box – on LEGO toys and the changing world of construction play",
+        "year": 2008
+      },
+      {
+        "doi": "10.1080/00309230.2010.513688",
+        "title": "“Their little wooden bricks”: a history of the material culture of kindergarten in the United States",
+        "year": 2011
+      },
+      {
+        "doi": "10.1080/14780038.2017.1314581",
+        "title": "‘Engineering for Boys’: Meccano and the Shaping of a Technical Vision of Boyhood in Twentieth-Century Britain",
+        "year": 2017
+      },
+      {
+        "doi": "10.1093/jdh/11.4.323",
+        "title": "Design in the British Toy Industry since 1945",
+        "year": 1998
+      },
+      {
+        "doi": "10.1353/jsh.2005.0053",
+        "title": "Japan, the U.S. and the Globalization of Children's Consumer Culture",
+        "year": 2005
+      },
+      {
+        "doi": "10.1086/433197",
+        "title": "Creative Playthings",
+        "year": 2004
+      },
+      {
+        "doi": "10.1093/jdh/epu032",
+        "title": "Architecture on the Carpet: The Curious Tale of Construction Toys and the Genesis of Modern Buildings * Modernist Complexity on a Small Scale: The Dandanah Glass Building Blocks of 1920 from an Object-based Research Perspective",
+        "year": 2014
+      },
+      {
+        "doi": "10.1371/journal.pone.0190651",
+        "title": "LEGO products have become more complex",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "History of construction toys and building blocks in the development of childhood play",
+      "The history of the LEGO company and the development of the plastic building brick toy",
+      "Friedrich Froebel kindergarten gifts building blocks and the origins of educational construction play materials",
+      "The history of Meccano and metal construction sets as engineering education for boys",
+      "Anker stone building blocks and the German construction toy industry before the First World War",
+      "The twentieth-century toy industry, mass production and the commercialization of children's play",
+      "Lincoln Logs, Tinkertoys and the early twentieth-century American construction toy industry",
+      "Bauhaus toy design and modernist building blocks for children",
+      "Digitization of construction play: programmable robotics kits and virtual building in the twenty-first century",
+      "Kindergarten block play and its influence on modern architecture and design education"
+    ],
+    "question": "history of building set toys",
+    "topics": [
+      "History",
+      "Education"
+    ],
+    "url": "https://sci-bot.ru/history-of-building-set-toys-6fc7de46"
   },
   "/hoclnaocl-008-product-like-lavanox-3bcba8a6": {
     "answered_at_utc": "2026-12-07T03:20:27.077Z",
@@ -4300,6 +4455,209 @@
     ],
     "url": "https://sci-bot.ru/psychology-of-the-format-of-58fff7aa"
   },
+  "/rank-top-5-naturals-validated-90d28e0f": {
+    "answered_at_utc": "2026-12-07T10:22:49.907Z",
+    "first_seen_utc": "2026-12-07T11:36:20Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.bbabio.2024.149501",
+        "title": "The subtherapeutic dose of valproic acid induces the activity of cardiolipin-dependent proteins",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.tem.2021.11.003",
+        "title": "Alpha-Ketoglutarate dietary supplementation to improve health in humans",
+        "year": 2022
+      },
+      {
+        "doi": "10.1093/ajcn/85.5.1222",
+        "title": "Effects of fish-oil supplementation on myocardial fatty acids in humans",
+        "year": 2007
+      },
+      {
+        "doi": "10.3390/ijms131115447",
+        "title": "Dietary Docosahexaenoic Acid (22:6) Incorporates into Cardiolipin at the Expense of Linoleic Acid (18:2): Analysis and Potential Implications",
+        "year": 2012
+      },
+      {
+        "doi": "10.1007/s40279-018-0936-y",
+        "title": "Training-Induced Changes in Mitochondrial Content and Respiratory Function in Human Skeletal Muscle",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s00421-022-05120-0",
+        "title": "Mitochondrial response to inactivity-induced muscle disuse and exercise training",
+        "year": 2023
+      },
+      {
+        "doi": "10.1093/gerona/61.6.534",
+        "title": "Effects of Exercise on Mitochondrial Content and Function in Aging Human Skeletal Muscle",
+        "year": 2006
+      },
+      {
+        "doi": "10.1038/s43587-024-00595-2",
+        "title": "A conserved complex lipid signature marks human muscle aging and responds to short-term exercise",
+        "year": 2024
+      },
+      {
+        "doi": "10.1097/jes.0b013e3182141f80",
+        "title": "Mitochondrial Protection by Resveratrol",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.ejphar.2022.175342",
+        "title": "Resveratrol improves diabetic cardiomyopathy by preventing asymmetric dimethylarginine-caused peroxisome proliferator-activated receptor-γ coactivator-1α acetylation",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.tjnut.2023.12.037",
+        "title": "Consuming a Linoleate-Rich Diet Increases Concentrations of Tetralinoleoyl Cardiolipin in Mouse Liver and Alters Hepatic Mitochondrial Respiration",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.biocel.2021.106050",
+        "title": "The ketogenic diet as a therapeutic intervention strategy in mitochondrial disease",
+        "year": 2021
+      },
+      {
+        "doi": "10.1111/j.1600-079x.2010.00759.x",
+        "title": "Melatonin, cardiolipin and mitochondrial bioenergetics in health and disease",
+        "year": 2010
+      },
+      {
+        "doi": "10.1096/fj.05-4692com",
+        "title": "Protective effect of melatonin against mitochondrial dysfunction associated with cardiac ischemiareperfusion: role of cardiolipin",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/0005-2736(92)90103-s",
+        "title": "The effect of aging and acetyl-l-carnitine on the activity of the phosphate carrier and on the phospholipid composition in rat heart mitochondria",
+        "year": 1992
+      },
+      {
+        "doi": "10.1016/j.mad.2005.12.004",
+        "title": "Mitochondrial membrane damage during aging process in rat heart: Potential efficacy of l-carnitine and dl α lipoic acid",
+        "year": 2006
+      },
+      {
+        "doi": "10.1093/cvr/cvs118",
+        "title": "Dietary linoleate preserves cardiolipin and attenuates mitochondrial dysfunction in the failing rat heart",
+        "year": 2012
+      },
+      {
+        "doi": "10.1093/jn/121.7.956",
+        "title": "Cardiolipins from Rats Fed Different Dietary Lipids Affect Bovine Heart Cytochrome c Oxidase Activity",
+        "year": 1991
+      },
+      {
+        "doi": "10.1016/j.cmet.2024.01.007",
+        "title": "Ketone flux through BDH1 supports metabolic remodeling of skeletal and cardiac muscles in response to intermittent time-restricted feeding",
+        "year": 2024
+      },
+      {
+        "doi": "10.1096/fj.00-0764fje",
+        "title": "Caloric restriction decreases mitochondrial free radical generation at complex I and lowers oxidative damage to mitochondrial DNA in the rat heart",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/j.bbamem.2018.10.016",
+        "title": "Cardiolipin mediates curcumin interactions with mitochondrial membranes",
+        "year": 2019
+      },
+      {
+        "doi": "10.1139/cjpp-2013-0055",
+        "title": "Curcumin protects rat heart mitochondria against anoxia–reoxygenation induced oxidative injury",
+        "year": 2013
+      },
+      {
+        "doi": "10.1038/s41598-021-95353-4",
+        "title": "Berberine elevates cardiolipin in heart of offspring from mouse dams with high fat diet-induced gestational diabetes mellitus",
+        "year": 2021
+      },
+      {
+        "doi": "10.3389/fphys.2018.01042",
+        "title": "Berberine Could Ameliorate Cardiac Dysfunction via Interfering Myocardial Lipidomic Profiles in the Rat Model of Diabetic Cardiomyopathy",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.bbabio.2010.05.007",
+        "title": "Dietary supplementation with docosahexaenoic acid, but not eicosapentaenoic acid, dramatically alters cardiac mitochondrial phospholipid fatty acid composition and prevents permeability transition",
+        "year": 2010
+      },
+      {
+        "doi": "10.1186/s12944-018-0845-y",
+        "title": "Omega-3 and omega-6 fatty acid differentially impact cardiolipin remodeling in activated macrophage",
+        "year": 2018
+      },
+      {
+        "doi": "10.1113/jphysiol.2013.267336",
+        "title": "Omega‐3 supplementation alters mitochondrial membrane composition and respiration kinetics in human skeletal muscle",
+        "year": 2014
+      },
+      {
+        "doi": "10.3389/fphys.2019.00348",
+        "title": "Incorporation of Omega-3 Fatty Acids Into Human Skeletal Muscle Sarcolemmal and Mitochondrial Membranes Following 12 Weeks of Fish Oil Supplementation",
+        "year": 2019
+      },
+      {
+        "doi": "10.1113/jphysiol.2012.230185",
+        "title": "Biomarkers of mitochondrial content in skeletal muscle of healthy young human subjects",
+        "year": 2012
+      },
+      {
+        "doi": "10.1093/gerona/glt107",
+        "title": "Markers of Human Skeletal Muscle Mitochondrial Biogenesis and Quality Control: Effects of Age and Aerobic Exercise Training",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.bbadis.2018.08.025",
+        "title": "The role of mitochondrial cardiolipin in heart function and its implication in cardiac disease",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.bbadis.2020.165744",
+        "title": "Mitochondrial dysfunction in metabolic and cardiovascular diseases associated with cardiolipin remodeling",
+        "year": 2020
+      },
+      {
+        "doi": "10.1096/fj.05-4535fje",
+        "title": "Reversal of mitochondrial defects before ischemia protects the aged heart",
+        "year": 2006
+      },
+      {
+        "doi": "10.1093/gerona/61.7.650",
+        "title": "L-Carnitine and  -Lipoic Acid Improve Age-Associated Decline in Mitochondrial Respiratory Chain Activity of Rat Heart Muscle",
+        "year": 2006
+      }
+    ],
+    "queries": [
+      "natural compounds that increase cardiolipin levels in humans",
+      "omega-3 docosahexaenoic acid supplementation modifies cardiolipin fatty acid composition in human tissues",
+      "exercise training increases cardiolipin content in human skeletal muscle mitochondria",
+      "cardiolipin as a marker of mitochondrial content in human skeletal muscle and its increase with exercise in older adults",
+      "resveratrol prevents cardiolipin oxidation and preserves mitochondrial function",
+      "ketogenic diet or ketone bodies increase cardiolipin content in mitochondria",
+      "linoleic acid rich safflower oil supplementation increases tetralinoleoyl cardiolipin in peripheral blood mononuclear cells of healthy adults",
+      "dietary intervention increases cardiolipin linoleic acid content in human blood cells randomized controlled trial",
+      "melatonin protects cardiolipin from oxidation and improves mitochondrial cardiolipin content",
+      "acetyl-L-carnitine or L-carnitine restores cardiolipin content in aging heart mitochondria",
+      "measuring cardiolipin species in human peripheral blood mononuclear cells after increasing dietary linoleic acid intake",
+      "caloric restriction or intermittent fasting preserves cardiolipin content in heart and skeletal muscle",
+      "curcumin or quercetin protects cardiolipin from peroxidation and preserves mitochondrial cardiolipin",
+      "taurine influences cardiolipin content and mitochondrial membrane phospholipids",
+      "berberine increases cardiolipin biosynthesis and mitochondrial cardiolipin content",
+      "cardiolipin content measured in human skeletal muscle biopsies before and after endurance training intervention",
+      "coenzyme Q10 supplementation increases mitochondrial cardiolipin and respiratory chain supercomplexes",
+      "fish oil supplementation alters mitochondrial membrane phospholipid fatty acids in human skeletal muscle",
+      "cardiolipin depletion in the failing human heart and in human aging mitochondria"
+    ],
+    "question": "rank top 5 naturals validated in research to increase cardiolipin in humans",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/rank-top-5-naturals-validated-90d28e0f"
+  },
   "/refractive-indexes-of-cornea-for-9c5fef1f": {
     "answered_at_utc": "2026-12-07T09:44:41.065Z",
     "first_seen_utc": "2026-12-07T09:45:50Z",
@@ -4424,6 +4782,114 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/refractive-indexes-of-cornea-for-9c5fef1f"
+  },
+  "/research-if-mesh-networks-would-0f0e37a8": {
+    "answered_at_utc": "2026-12-07T11:34:58.488Z",
+    "first_seen_utc": "2026-12-07T11:36:20Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/iceamst67459.2025.11335642",
+        "title": "Satellite-Free Long Range Communication using MeshDriven LoRa Networks for Disaster Zones",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/ghtc.2013.6713717",
+        "title": "A survey on Wireless Mesh Network applications in rural areas and emerging countries",
+        "year": 2013
+      },
+      {
+        "doi": "10.3390/electronics9040696",
+        "title": "A Visitor Assistance System Based on LoRa for Nature Forest Parks",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/jiot.2020.3017044",
+        "title": "LoRa System for Search and Rescue: Path-Loss Models and Procedures in Mountain Scenarios",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s11036-023-02177-9",
+        "title": "Using Wireless Network Sensors as a New Medium of Communication for Sustainable Eco-cultural Tourism",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/978-3-030-48652-5_18",
+        "title": "Internet of Things and Ubiquitous Computing in the Tourism Domain",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/icerect65215.2025.11377475",
+        "title": "SafeHaven-FOSS: Offline Emergency Communication App Using Bluetooth Mesh and Wi-Fi Direct",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/ants56424.2022.10227790",
+        "title": "Mesh Network Based Mobile Communication",
+        "year": 2022
+      },
+      {
+        "doi": "10.3390/s21103315",
+        "title": "Opportunistic Network Algorithms for Internet Traffic Offloading in Music Festival Scenarios",
+        "year": 2021
+      },
+      {
+        "doi": "10.3390/s21134314",
+        "title": "A LoRa-Based Mesh Network for Peer-to-Peer Long-Range Communication",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/icecie66637.2025.11363862",
+        "title": "Practical Evaluation of Ranging Performance of 923 MHz LoRa with Meshtastic",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/1528008x.2024.2344634",
+        "title": "Investigating Tourists’ Mobile Technology Resistance Behavior: An Application of Innovation Resistance Theory",
+        "year": 2024
+      },
+      {
+        "doi": "10.1177/1468797619899343",
+        "title": "Travel connectivity",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.tourman.2017.02.022",
+        "title": "Coping with the risk of internet connectivity in hotels: Perspectives from American consumers traveling internationally",
+        "year": 2017
+      },
+      {
+        "doi": "10.1504/ijahuc.2014.064339",
+        "title": "A wireless navigation and healthcare system for group recreational cycling",
+        "year": 2014
+      },
+      {
+        "doi": "10.1109/twc.2009.080596",
+        "title": "Providing group tour guide by RFIDs and wireless sensor networks",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.tourman.2020.104098",
+        "title": "Digital free tourism – An exploratory study of tourist motivations",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "mesh networks for off-grid communication among travelers and hikers without cellular coverage",
+      "LoRa based tracking and communication system for hikers and tourists in mountain areas without network coverage",
+      "wireless mesh network deployment in tourist destinations and smart tourism services for visitors",
+      "smartphone-based offline peer-to-peer mesh messaging applications using Bluetooth for communication when internet is unavailable",
+      "factors influencing tourists' intention to adopt and use mobile communication applications technology acceptance model in travel",
+      "opportunistic device-to-device data sharing among people at large events and festivals without internet access",
+      "performance evaluation and scalability of LoRa mesh networks such as Meshtastic for community and outdoor use",
+      "tourists dependence on free Wi-Fi and mobile roaming costs abroad connectivity needs during travel",
+      "wireless digital tour guide system for group tours keeping tourists connected with the guide"
+    ],
+    "question": "research if mesh networks would be popular / useful in trips",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/research-if-mesh-networks-would-0f0e37a8"
   },
   "/revue-de-littrature-sur-les-d0432832": {
     "answered_at_utc": "2026-12-07T09:39:08.385Z",
