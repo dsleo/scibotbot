@@ -1,4 +1,89 @@
 {
+  "/how-stable-is-the-pvd-aa70319f": {
+    "answered_at_utc": "2026-12-07T00:43:08.223Z",
+    "first_seen_utc": "2026-12-07T00:43:18Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/0040-6090(75)90062-0",
+        "title": "Low temperature interdiffusion in the Au-Pd and Au-Rh thin film couples",
+        "year": 1975
+      },
+      {
+        "doi": "10.1016/j.tsf.2008.04.087",
+        "title": "Adhesion of rhodium films on metallic substrates",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/0040-6090(72)90058-2",
+        "title": "Sputtering of rhodium films",
+        "year": 1972
+      },
+      {
+        "doi": "10.1051/epjconf/20100640006",
+        "title": "Buckle Driven Delamination in Thin Hard Film Compliant Substrate Systems",
+        "year": 2010
+      },
+      {
+        "doi": "10.1007/bf03215474",
+        "title": "Solid solubility metastable extension of some transition metals in gold",
+        "year": 1998
+      },
+      {
+        "doi": "10.1016/j.fusengdes.2010.12.038",
+        "title": "Reflective metallic coatings for first mirrors on ITER",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.vacuum.2024.113645",
+        "title": "Thermal stability of gold films on titanium-adhered silicon substrate",
+        "year": 2024
+      },
+      {
+        "doi": "10.1557/jmr.2018.287",
+        "title": "Creep behavior of gold thin films investigated by bulge testing at room and elevated temperature",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/1359-6454(95)00282-0",
+        "title": "Surface segregation in thin films",
+        "year": 1996
+      },
+      {
+        "doi": "10.1016/j.actamat.2022.118633",
+        "title": "Effect of biaxial strain on grain growth in nanocrystalline films: Coupling between grain-boundary energy and strain energy",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11837-025-07698-0",
+        "title": "Understanding the Origins of Residual Stress in Thin Films Through Measurements and Modeling",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "thermal stability of rhodium thin film deposited on gold substrate interdiffusion",
+      "magnetron sputtered rhodium coating adhesion and residual stress on gold",
+      "rhodium thin films sputter deposition microstructure hardness electrical resistivity",
+      "gold rhodium phase diagram limited solid solubility immiscible system",
+      "hard coating on soft substrate plastic deformation delamination buckles thin film on compliant substrate",
+      "rhodium coating oxidation behavior and thermal degradation at elevated temperature in air",
+      "porosity and corrosion resistance of thin rhodium electrodeposits on gold substrate",
+      "surface segregation of gold on rhodium surface energy annealing thin film bilayer",
+      "thermal stability of rhodium coatings for ITER first mirrors grain growth annealing",
+      "residual stress evolution with film thickness in sputtered refractory metal thin films",
+      "interface adhesion between two metals without intermetallic compound immiscible weak bonding",
+      "annealing induced interdiffusion and interfacial stability of rhodium gold multilayer films",
+      "thermal stress and cracking of hard coating on gold due to coefficient of thermal expansion mismatch",
+      "rhodium coating on gold electrical contacts wear reliability sliding",
+      "grain growth and thermal stability of nanocrystalline rhodium films at elevated temperature"
+    ],
+    "question": "How stable is the PVD-deposition of a 0.5 µm layer made of rhodium on pure gold?",
+    "topics": [
+      "Chemistry",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/how-stable-is-the-pvd-aa70319f"
+  },
   "/latest-books-and-papers-on-f38301ec": {
     "answered_at_utc": "2026-12-07T00:23:51.929Z",
     "first_seen_utc": "2026-12-07T00:32:58Z",
