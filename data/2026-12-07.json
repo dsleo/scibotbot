@@ -4592,6 +4592,85 @@
     ],
     "url": "https://sci-bot.ru/in-adults-with-idiopathic-normal-f082eeec"
   },
+  "/in-the-paper-doi-101021acschemrev7b00570-344d14a9": {
+    "answered_at_utc": "2026-12-07T14:12:18.809Z",
+    "first_seen_utc": "2026-12-07T14:17:02Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/acs.chemrev.7b00570",
+        "title": "Perturbations of Native Membrane Protein Structure in Alkyl Phosphocholine Detergents: A Critical Assessment of NMR and Biophysical Studies",
+        "year": 2018
+      },
+      {
+        "doi": "10.1021/ja407424v",
+        "title": "Dangerous Liaisons between Detergents and Membrane Proteins. The Case of Mitochondrial Uncoupling Protein 2",
+        "year": 2013
+      },
+      {
+        "doi": "10.1111/febs.15629",
+        "title": "Structural models of mitochondrial uncoupling proteins obtained in DPC micelles are not functionally relevant",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/nature12179",
+        "title": "Crystal structure of the integral membrane diacylglycerol kinase",
+        "year": 2013
+      },
+      {
+        "doi": "10.1038/s42003-021-01802-1",
+        "title": "Structure of membrane diacylglycerol kinase in lipid bilayers",
+        "year": 2021
+      },
+      {
+        "doi": "10.1126/science.1248725",
+        "title": "Structure of the Mitochondrial Translocator Protein in Complex with a Diagnostic Ligand",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s00249-020-01487-0",
+        "title": "Membrane-embedded TSPO: an NMR view",
+        "year": 2020
+      },
+      {
+        "doi": "10.1021/bi036129d",
+        "title": "Stability of KcsA Tetramer Depends on Membrane Lateral Pressure",
+        "year": 2004
+      },
+      {
+        "doi": "10.1002/anie.201608246",
+        "title": "Micelles, Bicelles, and Nanodiscs: Comparing the Impact of Membrane Mimetics on Membrane Protein Backbone Dynamics",
+        "year": 2016
+      },
+      {
+        "doi": "10.1021/acs.jpclett.8b00269",
+        "title": "How Detergent Impacts Membrane Proteins: Atomic-Level Views of Mitochondrial Carriers in Dodecylphosphocholine",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.bpj.2017.09.019",
+        "title": "Mitochondrial ADP/ATP Carrier in Dodecylphosphocholine Binds Cardiolipins with Non-native Affinity",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "Uncoupling protein UCP2 structure determined by NMR in DPC micelles is not a native-like fold",
+      "Mitochondrial carriers refolded in dodecyl phosphocholine lose substrate specificity and ligand binding affinity",
+      "Solution NMR structure of diacylglycerol kinase in DPC micelles differs from crystal structure",
+      "translocator protein TSPO NMR structure in DPC micelles compared with crystal structure in DDM",
+      "KcsA potassium channel tetramer stability in DPC micelles versus lipid bilayers",
+      "phospholamban structure and dynamics differ in DPC micelles compared with lipid bilayer solid-state NMR",
+      "outer membrane protein OmpX refolding in DPC micelles compared to lipid bilayer structure and dynamics",
+      "How detergent impacts membrane proteins atomic-level views of mitochondrial carriers in dodecylphosphocholine",
+      "solubilization of adenosine receptor in DPC inactivates ligand binding compared with DDM"
+    ],
+    "question": "In the paper DOI 10.1021/acs.chemrev.7b00570 (Perturbations of Native Membrane Protein Structure in Alkyl Phosphocholine Detergents: A Critical Assessment of NMR and Biophysical Studies, Chem Rev 2018), what are the main claims, and exactly what experimental evidence supports each one? Give the sample type, method, and key quantitative results, and note any claim that the data do not fully support.",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/in-the-paper-doi-101021acschemrev7b00570-344d14a9"
+  },
   "/investigate-recent-experimental-research-published-0d90d28d": {
     "answered_at_utc": "2026-12-07T09:46:15.575Z",
     "first_seen_utc": "2026-12-07T09:46:38Z",
@@ -6869,6 +6948,82 @@
       "Humanities"
     ],
     "url": "https://sci-bot.ru/revue-de-littrature-sur-les-d0432832"
+  },
+  "/rna-seq-rna-extraction-klebsiella-31f52347": {
+    "answered_at_utc": "2026-12-07T14:15:21.518Z",
+    "first_seen_utc": "2026-12-07T14:17:02Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.microb.2025.100305",
+        "title": "An optimised bead beating RNA extraction method for tough-to-lyse gram-positive bacteria",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/1462-2920.13016",
+        "title": "Deep transcriptome profiling of clinical\n                    <scp>\n                      K\n                    </scp>\n                    lebsiella pneumoniae\n                    isolates reveals strain and sequence type‐specific adaptation",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/s00203-024-04077-2",
+        "title": "Effective RNA isolation method for gram-positive and acid-fast bacteria: metamorphosed from conventional RNA isolation techniques",
+        "year": 2024
+      },
+      {
+        "doi": "10.1186/s12864-016-2557-x",
+        "title": "Transcriptional profiling of Klebsiella pneumoniae defines signatures for planktonic, sessile and biofilm-dispersed cells",
+        "year": 2016
+      },
+      {
+        "doi": "10.1128/mbio.00010-20",
+        "title": "A Simple, Cost-Effective, and Robust Method for rRNA Depletion in RNA-Sequencing Studies",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s00284-025-04674-4",
+        "title": "Genome-Wide DNA Methylation and RNA Analysis Reveal Epigenetic and Transcriptomic Changes in Carbapenem-Resistant Klebsiella pneumoniae Strains",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.mib.2014.11.011",
+        "title": "Quantitative bacterial transcriptomics with RNA-seq",
+        "year": 2015
+      },
+      {
+        "doi": "10.1038/srep06216",
+        "title": "Genomic and transcriptomic analysis of NDM-1 Klebsiella pneumoniae in spaceflight reveal mechanisms underlying environmental adaptability",
+        "year": 2014
+      },
+      {
+        "doi": "10.3389/fmicb.2017.01830",
+        "title": "A Laboratory Methodology for Dual RNA-Sequencing of Bacteria and their Host Cells In Vitro",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.isci.2025.114107",
+        "title": "Reversible phenotypic resistance to phage infection via capsule downregulation in Klebsiella pneumoniae",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Optimized RNA extraction protocol for Klebsiella pneumoniae suitable for RNA sequencing transcriptome analysis",
+      "Transcriptomic analysis of Klebsiella pneumoniae by RNA sequencing to identify genes involved in virulence and antibiotic resistance",
+      "Dual RNA sequencing of host cells infected with Klebsiella pneumoniae reveals bacterial and host transcriptome during infection",
+      "Comparison of methods for total RNA isolation from Gram-negative bacteria for transcriptome sequencing quality and yield",
+      "Klebsiella pneumoniae transcriptomic response to antibiotic exposure revealed by RNA sequencing differential gene expression",
+      "Capsular polysaccharide interferes with nucleic acid extraction from encapsulated Klebsiella pneumoniae and methods to remove capsule before lysis",
+      "Evaluation of ribosomal RNA depletion strategies for bacterial RNA sequencing of total RNA",
+      "Hfq-dependent small regulatory RNAs in Klebsiella pneumoniae identified by RNA sequencing and co-immunoprecipitation",
+      "Comparison of RNA stabilization and harvesting methods for bacterial transcriptome profiling by RNA sequencing",
+      "Bacterial gene expression of Klebsiella pneumoniae during in vivo infection measured directly from clinical samples using RNA sequencing",
+      "Transcriptional adaptation of Klebsiella pneumoniae growing in human urine or serum revealed by RNA-seq metabolic adaptation",
+      "dual RNA-seq of pathogen and host simultaneously from infected host tissue methodological challenges host RNA depletion"
+    ],
+    "question": "RNA-seq, RNA extraction Klebsiella",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/rna-seq-rna-extraction-klebsiella-31f52347"
   },
   "/role-act-as-a-research-583265d7": {
     "answered_at_utc": "2026-12-07T10:22:47.588Z",
