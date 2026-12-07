@@ -407,6 +407,100 @@
     ],
     "url": "https://sci-bot.ru/everyday-prison-abolition-45e67335"
   },
+  "/find-me-source-regarding-this-df2942aa": {
+    "answered_at_utc": "2026-12-07T05:00:58.310Z",
+    "first_seen_utc": "2026-12-07T05:04:16Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/s0190-9622(08)81279-0",
+        "title": "Culture media for growing dermatophytes",
+        "year": 1994
+      },
+      {
+        "doi": "10.1128/jcm.01814-09",
+        "title": "Comparison of Inhibitory Mold Agar to Sabouraud Dextrose Agar as a Primary Medium for Isolation of Fungi",
+        "year": 2010
+      },
+      {
+        "doi": "10.1128/jcm.41.1.467-468.2003",
+        "title": "Evaluation of New Medium for Identification of Dermatophytes and Primary Dimorphic Pathogens",
+        "year": 2003
+      },
+      {
+        "doi": "10.3906/sag-1405-77",
+        "title": "Comparison of the contamination rates of culture media used for isolation and identification of dermatophytes",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/13693780802108458",
+        "title": "Diagnostic value of morphological, physiological and biochemical tests in distinguishingTrichophyton rubrumfromTrichophyton mentagrophytescomplex",
+        "year": 2008
+      },
+      {
+        "doi": "10.1093/ajcp/74.2.197",
+        "title": "Utilization of Standard Laboratory Methods in the Laboratory Diagnosis of Problem Dermatophytes",
+        "year": 1980
+      },
+      {
+        "doi": "10.1684/ejd.2008.0565",
+        "title": "A new medium for diagnosis of dermatophyte infection",
+        "year": 2009
+      },
+      {
+        "doi": "10.1080/00362176385190281",
+        "title": "Effective dehydrated media with surfactants for identification ofCandida albicans",
+        "year": 1963
+      },
+      {
+        "doi": "10.1590/s1517-83822003000500003",
+        "title": "Quality control for microbiological culture media: Is it enough to follow the NCCLS M22-A2 procedures?",
+        "year": 2003
+      },
+      {
+        "doi": "10.3109/13693786.2012.680506",
+        "title": "Borelli's lactritmel agar induces conidiation in rare-macroconidia producing dermatophytic fungi",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/s0196-4399(96)80001-8",
+        "title": "Culture and Identification of Dermatophytes",
+        "year": 1996
+      },
+      {
+        "doi": "10.1111/myc.12484",
+        "title": "Evaluation of incubation time for dermatophytes cultures",
+        "year": 2016
+      },
+      {
+        "doi": "10.1111/j.1365-2672.1987.tb02416.x",
+        "title": "The effect of a surfactant in media for the enumeration, growth and identification of airborne fungi",
+        "year": 1987
+      },
+      {
+        "doi": "10.1080/23144599.2020.1850204",
+        "title": "Recent trends in rapid diagnostic techniques for dermatophytosis",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "Sabouraud dextrose agar versus corn meal Tween 80 agar for growth and microscopic morphology of dermatophytes",
+      "cornmeal agar with Tween 80 for induction of conidiation and pigment production in Trichophyton species identification",
+      "CMT80 medium corn meal Tween 80 agar evaluation novel culture medium compared with reference media for dermatophyte growth and morphology",
+      "differentiation of Trichophyton rubrum and Trichophyton interdigitale using corn meal agar with Tween 80 and urease test",
+      "evaluation of mycological culture media for dermatophytes using radial growth rate, sporulation and pigment production as assessment criteria",
+      "CMT80 agar medium for fungal morphology identification",
+      "quality control and performance testing of microbiological culture media using reference strains and comparative growth productivity",
+      "macroconidia and microconidia production of dermatophytes on different culture media comparison for identification",
+      "in-house prepared culture medium compared with commercial Sabouraud dextrose agar for isolation of dermatophytes from clinical specimens growth and colony characteristics",
+      "polysorbate Tween 80 surfactant added to solid media influences mycelial growth and conidiation of moulds"
+    ],
+    "question": "Find me source regarding this: Conventional Mycological Reference Media and medium evaluation methodology (straightforward. SDA (growth comparator) and CMT80 (morphologic comparator) and state their distinct purposes).",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/find-me-source-regarding-this-df2942aa"
+  },
   "/find-paper-on-how-to-311f9fb6": {
     "answered_at_utc": "2026-12-07T02:45:47.496Z",
     "first_seen_utc": "2026-12-07T02:53:31Z",
@@ -2429,6 +2523,73 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/what-is-the-latest-research-af1918de"
+  },
+  "/what-role-does-ai-play-68efd9ad": {
+    "answered_at_utc": "2026-12-07T04:56:12.899Z",
+    "first_seen_utc": "2026-12-07T05:04:16Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.tics.2025.08.002",
+        "title": "Can AI really help solve the loneliness epidemic?",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41562-026-02516-2",
+        "title": "Interaction with AI companions and psychological well-being",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.neuron.2025.04.034",
+        "title": "Will our social brain inherently shape and be shaped by interactions with AI?",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s43681-023-00348-8",
+        "title": "Human/AI relationships: challenges, downsides, and impacts on human/human relationships",
+        "year": 2023
+      },
+      {
+        "doi": "10.1126/scirobotics.adi6347",
+        "title": "Enhancing social connectedness with companion robots using AI",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10389-025-02554-6",
+        "title": "Association of using AI tools for personal conversation with social disconnectedness outcomes",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.techsoc.2026.103229",
+        "title": "AI companions and subjective well-being: Moderation by social connectedness and loneliness",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s12144-024-06809-5",
+        "title": "How loneliness leads to the conversational AI usage intention: the roles of anthropomorphic interface, para-social interaction",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.chb.2023.107760",
+        "title": "How social anxiety leads to problematic use of conversational AI: The roles of loneliness, rumination, and mind perception",
+        "year": 2023
+      },
+      {
+        "doi": "10.1556/2006.2023.00057",
+        "title": "Social chatbot use (e.g., ChatGPT) among individuals with social deficits: Risks and opportunities",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "How does artificial intelligence shape human social connection and loneliness?",
+      "Can AI be used to facilitate and strengthen human-to-human social connection rather than replace it?",
+      "Do AI chatbots help socially anxious people practice social skills and connect with others?"
+    ],
+    "question": "What role does AI play in connection?",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/what-role-does-ai-play-68efd9ad"
   },
   "/what-roles-do-basophils-play-f2ba9290": {
     "answered_at_utc": "2026-12-07T02:04:52.677Z",
