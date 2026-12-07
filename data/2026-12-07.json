@@ -1,4 +1,89 @@
 {
+  "/find-papers-about-knowledge-collapse-d9a055fc": {
+    "answered_at_utc": "2026-12-07T01:08:28.049Z",
+    "first_seen_utc": "2026-12-07T01:13:09Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s00146-023-01674-5",
+        "title": "Losing the information war to adversarial AI",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/15228053.2023.2269714",
+        "title": "Being informed by artificial intelligence",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41562-024-01959-9",
+        "title": "How large language models can reshape collective intelligence",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41586-024-07566-y",
+        "title": "AI models collapse when trained on recursively generated data",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s00146-025-02533-1",
+        "title": "Generative bias: widespread, unexpected, and uninterpretable biases in generative models and their implications",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00146-025-02515-3",
+        "title": "Metric monoculture: how AI’s flat intelligence erases cultural wisdom",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00146-025-02630-1",
+        "title": "When AI turns culture into slop",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/edth.70037",
+        "title": "The Worrisome Potential of Outsourcing Critical Thinking to Artificial Intelligence",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s44159-025-00517-y",
+        "title": "Artificial intelligence is not a substitute for human intelligence",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00146-025-02658-3",
+        "title": "The epistemic revolution of AI: reconfiguring the foundations of scientific knowledge",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/08874417.2025.2582050",
+        "title": "Cognitive Risks of AI: Literacy, Trust, and Critical Thinking",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41562-026-02550-0",
+        "title": "The shrinking landscape of linguistic diversity in the age of large language models",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/s41550-025-02738-w",
+        "title": "The indiscriminate adoption of AI threatens the foundations of academia",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "knowledge collapse caused by artificial intelligence and information technology",
+      "AI and the problem of knowledge collapse from reliance on large language models",
+      "model collapse when generative models are trained on their own recursively generated data",
+      "knowledge collapse as narrowing of the diversity of publicly available knowledge and culture from AI usage",
+      "cognitive offloading to AI assistants leads to deskilling and loss of human knowledge and critical thinking",
+      "AI and the problem of knowledge collapse Peterson"
+    ],
+    "question": "find papers about knowledge collapse due to technology and ai",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/find-papers-about-knowledge-collapse-d9a055fc"
+  },
   "/how-stable-is-the-pvd-aa70319f": {
     "answered_at_utc": "2026-12-07T00:43:08.223Z",
     "first_seen_utc": "2026-12-07T00:43:18Z",
