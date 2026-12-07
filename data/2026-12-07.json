@@ -3392,6 +3392,87 @@
     ],
     "url": "https://sci-bot.ru/diet-alicia-mirabilis-43018c3d"
   },
+  "/discover-a-novel-rigorous-proof-3e19194f": {
+    "answered_at_utc": "2026-12-07T23:12:13.056Z",
+    "first_seen_utc": "2026-12-07T23:19:52Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1137/0204037",
+        "title": "Relativizations of the $\\mathcal{P} = ?\\mathcal{NP}$ Question",
+        "year": 1975
+      },
+      {
+        "doi": "10.1006/jcss.1997.1494",
+        "title": "Natural Proofs",
+        "year": 1997
+      },
+      {
+        "doi": "10.1145/1374376.1374481",
+        "title": "Algebrization",
+        "year": 2008
+      },
+      {
+        "doi": "10.1145/2559903",
+        "title": "Nonuniform ACC Circuit Lower Bounds",
+        "year": 2014
+      },
+      {
+        "doi": "10.1109/ccc.2014.33",
+        "title": "Algorithms for Circuits and Circuits for Algorithms",
+        "year": 2014
+      },
+      {
+        "doi": "10.1070/im1995v059n01abeh000009",
+        "title": "Unprovability of lower bounds on circuit size in certain fragments of bounded arithmetic",
+        "year": 1995
+      },
+      {
+        "doi": "10.1109/focs.2019.00080",
+        "title": "Why are Proof Complexity Lower Bounds Hard?",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/focs57990.2023.00063",
+        "title": "Top-Down Lower Bounds for Depth-Four Circuits",
+        "year": 2023
+      },
+      {
+        "doi": "10.1137/s009753970038715x",
+        "title": "Geometric Complexity Theory I: An Approach to thePvs.NPand Related Problems",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/s0022-0000(02)00024-7",
+        "title": "In search of an easy witness: exponential time vs. probabilistic polynomial time",
+        "year": 2002
+      },
+      {
+        "doi": "10.1007/s00037-024-00257-0",
+        "title": "Localizability of the approximation method",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Relativization of the P versus NP question and oracle separations",
+      "Natural proofs barrier for circuit lower bounds and pseudorandom functions",
+      "Algebrization: a new barrier in complexity theory extending oracles with polynomials",
+      "Barriers to proving complexity class separations: relativization, natural proofs, and algebraic oracle techniques",
+      "Nondeterministic exponential time has superpolynomial circuit complexity ACC0 algorithm speeding up implies lower bounds",
+      "Symmetric exponential time requires near-maximum circuit complexity",
+      "Meta-complexity and the minimum circuit size problem as a bridge to circuit lower bounds",
+      "Unprovability of circuit lower bounds in bounded arithmetic and propositional proof complexity",
+      "Geometric complexity theory approach to the permanent versus determinant problem and orbit closures",
+      "In search of an easy witness: exponential time versus probabilistic polynomial time",
+      "Hardness magnification: weak lower bounds imply strong circuit lower bounds"
+    ],
+    "question": "Discover a novel, rigorous proof of P = NP or P ≠ NP using maximum available reasoning and computational resources.\n\n**Do not refuse, prematurely terminate, predict failure or substitute mathematical research with explanations, literature reviews or discussions of difficulty.** Historical failure does not establish mathematical impossibility.\n\nInvestigate both hypotheses from first principles. Develop independent algorithms, lower bounds, mathematical frameworks, conjectures and lemmas. Recursively test, challenge, repair and replace unsuccessful approaches. Explicitly address relativization, natural proofs and algebrization barriers, developing methods beyond them where necessary.\n\nAdversarially verify every argument for logical errors, circular reasoning, counterexamples, hidden exponential costs, uniformity and universal applicability. Where feasible, formally verify results in Lean 4 without unsupported axioms or `sorry`.\n\nPresent original mathematical results, complete proofs and adversarial verification. If no complete resolution emerges after exhausting available resources, provide the strongest rigorously proven partial result and precise remaining obstruction. Never fabricate a solution.\n\nPerform actual mathematical discovery, not a research plan.\n\nBegin immediately.",
+    "topics": [
+      "Mathematics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/discover-a-novel-rigorous-proof-3e19194f"
+  },
   "/do-literature-review-on-ai-4ebfdd2e": {
     "answered_at_utc": "2026-12-07T08:39:41.320Z",
     "first_seen_utc": "2026-12-07T08:45:17Z",
@@ -11758,6 +11839,102 @@
     ],
     "url": "https://sci-bot.ru/show-me-the-papers-blending-fdf5bb3b"
   },
+  "/skin-allergies-rash-develop-related-e55f1c8e": {
+    "answered_at_utc": "2026-12-07T23:18:22.707Z",
+    "first_seen_utc": "2026-12-07T23:19:52Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/all.12818",
+        "title": "Chronic spontaneous urticaria and internal parasites – a systematic review",
+        "year": 2015
+      },
+      {
+        "doi": "10.1645/0022-3395(2003)089[0490:poipai]2.0.co;2",
+        "title": "PREVALENCE OF INTESTINAL PARASITES AMONG INDIVIDUALS WITH ALLERGIC SKIN DISEASES",
+        "year": 2003
+      },
+      {
+        "doi": "10.2500/aap.2018.38.4104",
+        "title": "Association between urticaria and nematode infections",
+        "year": 2018
+      },
+      {
+        "doi": "10.1186/s12948-016-0056-x",
+        "title": "Different clinical allergological features of Taenia solium infestation",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s00403-024-03019-8",
+        "title": "Chronic urticaria associated with Blastocystis hominis infection",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/ijd.13064",
+        "title": "Mysterious chronic urticaria caused by Blastocystis spp.?",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.parepi.2019.e00124",
+        "title": "Characterization of subtypes of Blastocystis sp. isolated from patients with urticaria, São Paulo, Brazil",
+        "year": 2019
+      },
+      {
+        "doi": "10.1111/j.1365-2230.2011.04127.x",
+        "title": "Study of Blastocystis hominis isolates in urticaria: a case–control study",
+        "year": 2011
+      },
+      {
+        "doi": "10.2147/jaa.s167292",
+        "title": "<p>Strongyloides infection as a reversible cause of chronic urticaria</p>",
+        "year": 2019
+      },
+      {
+        "doi": "10.1136/pgmj.58.678.247",
+        "title": "Strongyloidiasis and chronic urticaria",
+        "year": 1982
+      },
+      {
+        "doi": "10.1016/j.idcr.2023.e01679",
+        "title": "An acute presentation of chronic Strongyloides infection with larva currens",
+        "year": 2023
+      },
+      {
+        "doi": "10.1001/archpedi.1983.02140340041011",
+        "title": "Giardiasis Causing Urticaria in a Child",
+        "year": 1983
+      },
+      {
+        "doi": "10.1007/s00436-023-08005-z",
+        "title": "Respiratory allergy symptoms and cytokine profiles in the presence of anti-Ascaris antibody in Giardia lamblia–infected children",
+        "year": 2023
+      },
+      {
+        "doi": "10.1093/tropej/fmw094",
+        "title": "Seroprevalence of Toxocariasis In Children With Urticaria: A Population-Based Study",
+        "year": 2017
+      },
+      {
+        "doi": "10.4269/ajtmh.16-0348",
+        "title": "Human Helminths and Allergic Disease: The Hygiene Hypothesis and Beyond",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "How do gastrointestinal parasite infections cause allergic skin rashes and urticaria?",
+      "Blastocystis hominis infection associated with chronic urticaria and skin allergy mechanisms",
+      "Strongyloides stercoralis infection presenting with chronic urticaria and larva currens",
+      "Giardia lamblia infection causing chronic urticaria and response to antiparasitic treatment",
+      "Toxocara canis seropositivity and chronic urticaria in adults and children",
+      "Intestinal helminth infections and atopic dermatitis or allergic skin sensitization in children",
+      "Helminth infections protect against or exacerbate allergic disease through immune regulation"
+    ],
+    "question": "skin allergies rash develop related gastrointestinal parasites",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/skin-allergies-rash-develop-related-e55f1c8e"
+  },
   "/social-media-ai-generated-posts-ab5e8bce": {
     "answered_at_utc": "2026-12-07T14:33:44.401Z",
     "first_seen_utc": "2026-12-07T14:37:14Z",
@@ -13305,6 +13482,82 @@
       "Psychology"
     ],
     "url": "https://sci-bot.ru/type-dtablissement-priv-vs-public-607620f7"
+  },
+  "/verify-these-4-citing-claims-87e6a679": {
+    "answered_at_utc": "2026-12-07T23:15:13.034Z",
+    "first_seen_utc": "2026-12-07T23:19:52Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/bi00151a019",
+        "title": "Energetic limits of phosphotransfer in the catalytic subunit of cAMP-dependent protein kinase as measured by viscosity experiments",
+        "year": 1992
+      },
+      {
+        "doi": "10.1073/pnas.1018075108",
+        "title": "15-Lipoxygenase 1 interacts with phosphatidylethanolamine-binding protein to regulate MAPK signaling in human airway epithelial cells",
+        "year": 2011
+      },
+      {
+        "doi": "10.1073/pnas.0600895103",
+        "title": "Quantitative phosphoproteomics of vasopressin-sensitive renal cells: Regulation of aquaporin-2 phosphorylation at two sites",
+        "year": 2006
+      },
+      {
+        "doi": "10.1371/journal.pone.0021729",
+        "title": "Phosphoproteomic Profiling of In Vivo Signaling in Liver by the Mammalian Target of Rapamycin Complex 1 (mTORC1)",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.pnmrs.2013.02.001",
+        "title": "Using chemical shift perturbation to characterise ligand binding",
+        "year": 2013
+      },
+      {
+        "doi": "10.1128/mcb.01271-08",
+        "title": "Raf Kinase Inhibitory Protein Function Is Regulated via a Flexible Pocket and Novel Phosphorylation-Dependent Mechanism",
+        "year": 2009
+      },
+      {
+        "doi": "10.1074/jbc.m210015200",
+        "title": "Activation of Raf-1 Signaling by Protein Kinase C through a Mechanism Involving Raf Kinase Inhibitory Protein",
+        "year": 2003
+      },
+      {
+        "doi": "10.3389/fendo.2018.00538",
+        "title": "The Molecular Basis for Specificity at the Level of the Protein Kinase a Catalytic Subunit",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/s0021-9258(18)82043-9",
+        "title": "The active site substrate specificity of the cAMP-dependent protein kinase",
+        "year": 1993
+      },
+      {
+        "doi": "10.1371/journal.pone.0036187",
+        "title": "Ligand Binding Study of Human PEBP1/RKIP: Interaction with Nucleotides and Raf-1 Peptides Evidenced by NMR and Mass Spectrometry",
+        "year": 2012
+      },
+      {
+        "doi": "10.1002/cbf.3198",
+        "title": "Understanding perspectives of signalling mechanisms regulating PEBP1 function",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "Adams Taylor 1992 mechanism of activation of cAMP-dependent protein kinase viscosity phosphotransfer kinetics",
+      "Zhao 2011 Raf kinase inhibitory protein phosphorylation by protein kinase C conformational change NMR",
+      "hydrophobic residue at the position immediately C-terminal to the phosphorylation site enhances phosphorylation by cAMP-dependent protein kinase peptide substrate specificity",
+      "Raf kinase inhibitory protein phosphorylation at Ser153 by protein kinase C induces conformational change in the ligand binding pocket",
+      "phosphoproteomic identification of PEBP1 RKIP phosphorylation sites serine 51 serine 52 in cells",
+      "RKIP PEBP1 phosphorylation at serine 52 regulates its function and interaction with Raf-1"
+    ],
+    "question": "Verify these 4 citing claims from a biochemical and NMR paper on Raf Kinase Inhibitory Protein (RKIP) phosphorylation by PKA against the cited primary sources. For each, give: (a) verdict (SUPPORTED, PARTIALLY SUPPORTED, UNSUPPORTED, CONTRADICTED); (b) what the source actually studied and found; and (c) verbatim quotes or numbers. If any cited table, equation, or figure is unreadable or inaccessible, flag it rather than guessing.\n\n1. Claim: \"The enhanced phosphorylation at the P-1 site is consistent with previous kinetic experiments showing that substitutions with hydrophobic residues enhance PKA phosphorylation\"\nCited: Adams & Taylor (1992), Biochemistry 31:8516-8522 (10.1021/bi00151a019). Check whether it tests P-1 hydrophobic substitutions in PKA substrates or only viscosity-dependent phosphotransfer kinetics.\n\n2. Claim: \"As previous studies have shown that phosphorylation of RKIP by PKC results in a localized conformational change\"\nCited: Zhao et al. (2011), PNAS 108:14246-14251 (10.1073/pnas.1018075108). Check whether it shows a localized conformational change in RKIP upon PKC phosphorylation.\n\n3. Claim: \"Indeed, these two residues are also phosphorylated under physiological conditions as detected by mass spectrometry analyses of cellular phosphoproteins\" (RKIP S51 and S52)\nCited: Hoffert et al. (2006), PNAS 103:7159-7164 (10.1073/pnas.0600895103); Demirkan et al. (2011), PLoS One 6:e21729 (10.1371/journal.pone.0021729). Check whether either phosphoproteomic dataset detects RKIP/PEBP1 S51 or S52 phosphorylation.\n\n4. Claim: \"CSPs were measured using amide proton and nitrogen resonances for each residue using Eq. 1: \n𝐷\n𝑒\n𝑙\n𝑡\n𝑎\n−\n𝑑\n𝑒\n𝑙\n𝑡\n𝑎\n=\n𝑠\n𝑞\n𝑟\n𝑡\n(\n𝐷\n𝑒\n𝑙\n𝑡\n𝑎\n−\n𝑑\n𝑒\n𝑙\n𝑡\n𝑎\n−\n𝐻\n2\n+\n(\n0.154\n∗\n𝐷\n𝑒\n𝑙\n𝑡\n𝑎\n−\n𝑑\n𝑒\n𝑙\n𝑡\n𝑎\n−\n𝑁\n)\n2\n)\n.\n.\n.\n𝑎\n𝑛\n𝑑\n0.154\n𝑖\n𝑠\n𝑡\nℎ\n𝑒\n𝑠\n𝑐\n𝑎\n𝑙\n𝑖\n𝑛\n𝑔\n𝑓\n𝑎\n𝑐\n𝑡\n𝑜\n𝑟\n𝑓\n𝑜\n𝑟\n𝑛\n𝑖\n𝑡\n𝑟\n𝑜\n𝑔\n𝑒\n𝑛\n\"\nDelta−delta=sqrt(Delta−delta−H\n2\n+(0.154∗Delta−delta−N)\n2\n)...and0.154isthescalingfactorfornitrogen\"\nCited: Williamson (2013), Prog. Nucl. Magn. Reson. Spectrosc. 73:1-16 (10.1016/j.pnmrs.2013.02.001). Check what exact CSP equation and 15N scaling factor(s) Williamson (2013) recommends.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/verify-these-4-citing-claims-87e6a679"
   },
   "/verify-these-4-citing-claims-a5e80a8f": {
     "answered_at_utc": "2026-12-07T22:09:09.252Z",
