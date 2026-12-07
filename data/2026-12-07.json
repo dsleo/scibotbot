@@ -176,6 +176,92 @@
     ],
     "url": "https://sci-bot.ru/a-critical-theory-useful-in-f23a7e9d"
   },
+  "/act-as-an-academic-research-dc067882": {
+    "answered_at_utc": "2026-12-07T20:39:21.713Z",
+    "first_seen_utc": "2026-12-07T20:49:03Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1007/s11600-023-01023-6",
+        "title": "Monthly streamflow prediction and performance comparison of machine learning and deep learning methods",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11269-023-03579-w",
+        "title": "A Comparative Study on Forecasting of Long-term Daily Streamflow using ANN, ANFIS, BiLSTM and CNN-GRU-LSTM",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11269-024-04052-y",
+        "title": "A Comparative Assessment of Machine Learning and Deep Learning Models for the Daily River Streamflow Forecasting",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s40808-022-01626-w",
+        "title": "Recurrent neural networks for rainfall-runoff modeling of small Amazon catchments",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s00704-022-04181-7",
+        "title": "Daily average relative humidity forecasting with LSTM neural network and ANFIS approaches",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.aiig.2025.100143",
+        "title": "Generating high-resolution climate data in the Andes using artificial intelligence: A lightweight alternative to the WRF model",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00704-023-04773-x",
+        "title": "Deep learning–based long short-term memory recurrent neural networks for monthly rainfall forecasting in Ghana, West Africa",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00703-024-01053-9",
+        "title": "Precipitation forecasting using random forest over an ecuadorian andes basin",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10489-025-07074-0",
+        "title": "SFM_MF: A streamflow forecasting model based on model fusion for small-sample data in small and medium-sized rivers",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s13201-025-02535-w",
+        "title": "Developing a novel layer network structure for a LSTM model to predict mean monthly river streamflow",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/access.2024.3412948",
+        "title": "Mountain Flood Level Forecasting in Small Watersheds Based on Recurrent Neural Networks and Multi-Dimensional Data",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s40314-025-03438-x",
+        "title": "A machine learning algorithm for uncertainty quantification in climate precipitation prediction over South America",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jsames.2022.104151",
+        "title": "Hydrological modeling in a region with sparsely observed data in the eastern Central Andes of Peru, Amazon",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "LSTM recurrent neural network forecasting of meteorological or hydrological time series in the Peruvian Andes",
+      "comparison of LSTM with ARIMA and machine learning baselines for monthly streamflow forecasting",
+      "Long short-term memory neural networks for forecasting rainfall and temperature in Peru",
+      "deep learning LSTM forecasting of water resources in the tropical Andes of Peru and Bolivia",
+      "LSTM and GRU models for streamflow prediction in Peruvian rivers of the Amazon basin",
+      "forecasting climate and hydrological variables in the Peruvian Andes using recurrent neural networks and ENSO indices"
+    ],
+    "question": "Act as an academic research assistant. Find recent peer-reviewed scientific articles (published between 2021 and 2026) that apply Recurrent Neural Networks (RNN, LSTM, GRU, or BiLSTM) to regional time-series forecasting, preferably in Andean, tropical mountain, or Peruvian contexts (such as meteorological, climatic, hydrological, agricultural, or socioeconomic time series).\n\nFocus on studies that provide:\n1. Methodological best practices for preprocessing, normalization, sliding-window sequence construction, hyperparameter tuning, and time-series cross-validation (especially implementations in R or comparable statistical workflows).\n2. Comparative benchmarks against classical or machine learning baselines (such as ARIMA, SARIMA, Random Forest, or XGBoost) and standard error metrics (RMSE, MAE, MAPE, R²).\n3. Limitations, data-size challenges (4 to 5 years of historical records), and strategies to prevent overfitting in recurrent architectures.\n\nFor each recommended paper, provide:\n- Full citation (authors, year, title, journal) and exact DOI.\n- Dataset scope and neural network architecture used.\n- Key quantitative results and how they support the methodology or discussion sections of an applied RNN research article.",
+    "topics": [
+      "Computer science",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/act-as-an-academic-research-dc067882"
+  },
   "/actionable-methods-for-improving-working-5c657021": {
     "answered_at_utc": "2026-12-07T18:04:29.235Z",
     "first_seen_utc": "2026-12-07T18:08:22Z",
@@ -3951,6 +4037,102 @@
       "Humanities"
     ],
     "url": "https://sci-bot.ru/everyday-prison-abolition-45e67335"
+  },
+  "/feed-in-this-textwlaborate-on-bd4369c6": {
+    "answered_at_utc": "2026-12-07T20:44:07.374Z",
+    "first_seen_utc": "2026-12-07T20:49:03Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/10137548.2011.674694",
+        "title": "Looking in, looking out: the self-reflexive mode of representation in a selection of contemporary South African documentary films",
+        "year": 2011
+      },
+      {
+        "doi": "10.5153/sro.148",
+        "title": "Reflections in an Unblinking Eye: Negotiating Identity in the                     Production of a Documentary",
+        "year": 1998
+      },
+      {
+        "doi": "10.1177/2158244019846684",
+        "title": "At the Crossroads of the Body and the Word: Interrogating Culture Through a Performance Paradigm",
+        "year": 2019
+      },
+      {
+        "doi": "10.1162/105420402320351468",
+        "title": "Toward a Topography of Cross-Cultural Theatre Praxis",
+        "year": 2002
+      },
+      {
+        "doi": "10.1017/s0307883311000460",
+        "title": "Space and Actor Formation",
+        "year": 2011
+      },
+      {
+        "doi": "10.1353/atj.2017.0028",
+        "title": "Ritual Liminality and Frame: What Did Barbosa See When He Saw the Theyyam?",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/19443927.2022.2162572",
+        "title": "Performingwhiledocumenting or how to enhance thenarrative agencyof a camera",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/14682761.2018.1504268",
+        "title": "Documentation with the result of its own performing",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/13569783.2019.1643709",
+        "title": "Towards docuvention: the multiplicities of documentary practices in Practice as Research (PaR) Applied Theatre",
+        "year": 2019
+      },
+      {
+        "doi": "10.3138/ctr.162.012",
+        "title": "Performance Art, Pornography, and the Mis-spectator: The Ethics of Documenting Participatory Performance",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/10462937.2024.2445383",
+        "title": "What performance/studies does (now)",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/09650792.2018.1507832",
+        "title": "Encounters in the third space: constructing the researcher’s role in collaborative action research",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/10350330.2012.740205",
+        "title": "Camera as sign: on the ethics of unconcealment in documentary film and video",
+        "year": 2013
+      },
+      {
+        "doi": "10.1080/25741136.2024.2371533",
+        "title": "The Female Gaze in Documentary: an international perspective",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Richard Schechner performance theory showing doing restored behavior not not me",
+      "reflexive documentary camera gaze self-reflexivity and the filmmaker appearing on screen",
+      "restored behavior and the performer's doubled consciousness in intercultural performance theory",
+      "Homi Bhabha third space hybridity in performance and rehearsal",
+      "the rehearsal room as a third space collaborative devising and documentation of performance process",
+      "liminality and liminoid threshold in Victor Turner ritual performance theory",
+      "video documentation of live performance and the camera as a participant observer",
+      "autoethnography performance practice as research the artist researcher filming herself",
+      "Schechner restored behaviour twice behaved behaviour performer double negativity training",
+      "ethics of filming participants and consent in participatory performance documentation",
+      "what is performance studies showing doing explaining showing doing definition of performance as ritual play",
+      "researcher's role in the third space of collaborative action research between artists and academics"
+    ],
+    "question": "feed in this text,wlaborate on it with direct quotations and page numbers from peer reviewed resources:While capturing the project Third Space ,  my good friend and artist David Rych ( his biography is added to the text in chapter 5) gazes at us with the camera holding on his shoulder, however, we agreed on fixing another camera in the corner of the rehearsal room with wide angle lens capturing and gazing at all of us, which I deliberately editted into the final film, the camera, which gazes at all of us, is narrating the narrator(David Rych) as well as us( Dr Alissa Clarke and Dr. Harriet Curtis), as performers. In these parts of the footage, audience members can see the whole thing from the point of view of an unpoliced camera, which is narrating the whole interaction between us , even the performance of David Rych, who steps into a liminal state, and  creates a \"not-not-me\" dynamic as Richard Schechner, frames it in Performance Studies An Introduction. And I am particularly interested in demonstrating Schechner’s performance theory, \"showing doing\" means pointing to, underlining, or displaying an action which is what performing actually is to me. Schechner elaborated on this matter and wrote ‘Being is existence itself. “Doing\" is the activity of all that exists, from quarks to sentient beings to super galactic strings. \"Showing doing\" is performing: pointing to, underlining, and displaying doing. \"Explaining 'showing doing\"' is the work of Performance Studies’(Schechner, 2013, p.28).",
+    "topics": [
+      "Arts"
+    ],
+    "url": "https://sci-bot.ru/feed-in-this-textwlaborate-on-bd4369c6"
   },
   "/find-10-scientific-articles-published-0315ebb0": {
     "answered_at_utc": "2026-12-07T10:25:42.121Z",
@@ -8678,6 +8860,89 @@
       "Psychology"
     ],
     "url": "https://sci-bot.ru/natural-way-of-reducing-food-0018969f"
+  },
+  "/nerve-adaptation-to-electrical-stimulation-9e174e81": {
+    "answered_at_utc": "2026-12-07T20:47:20.355Z",
+    "first_seen_utc": "2026-12-07T20:49:03Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1088/1741-2552/aab790",
+        "title": "Sensory adaptation to electrical stimulation of the somatosensory nerves",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.celrep.2024.113695",
+        "title": "Neural population dynamics reveals disruption of spinal circuits’ responses to proprioceptive input during electrical stimulation of sensory afferents",
+        "year": 2024
+      },
+      {
+        "doi": "10.1088/1741-2552/aaadc0",
+        "title": "Challenges associated with nerve conduction block using kilohertz electrical stimulation",
+        "year": 2018
+      },
+      {
+        "doi": "10.1002/(sici)1097-4598(199910)22:10<1393::aid-mus9>3.0.co;2-e",
+        "title": "Evolution and resolution of stimulation-induced axonal injury in peripheral nerve",
+        "year": 1999
+      },
+      {
+        "doi": "10.1038/s41467-024-51443-1",
+        "title": "Theta-burst direct electrical stimulation remodels human brain networks",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.neuron.2023.11.022",
+        "title": "Activity-dependent recruitment of inhibition and excitation in the awake mammalian cortex during electrical stimulation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.neuron.2024.01.015",
+        "title": "Does high-frequency stimulation of sensory axons break the causal link between pain relief and paresthesia?",
+        "year": 2024
+      },
+      {
+        "doi": "10.15424/bioelectronmed.2015.00005",
+        "title": "Chronic Electrical Nerve Stimulation as a Therapeutic Intervention for Peripheral Nerve Repair",
+        "year": 2015
+      },
+      {
+        "doi": "10.14814/phy2.12814",
+        "title": "Ionic mechanisms maintaining action potential conduction velocity at high firing frequencies in an unmyelinated axon",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.sjpain.2014.05.013",
+        "title": "Ionic mechanisms of post spike excitability changes during high-frequency firing rates",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.celrep.2024.115159",
+        "title": "Spike frequency adaptation in primate lateral prefrontal cortex neurons results from interplay between intrinsic properties and circuit dynamics",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41582-025-01131-5",
+        "title": "From adaptive deep brain stimulation to adaptive circuit targeting",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "What are the mechanisms of nerve adaptation to electrical stimulation?",
+      "How do peripheral motor axons accommodate to sustained electrical stimulation and develop conduction block?",
+      "What forms of synaptic and network plasticity are induced by electrical brain stimulation?",
+      "What happens to axonal excitability and conduction during chronic peripheral nerve stimulation?",
+      "What ionic mechanisms underlie spike-frequency adaptation and fatigue in axons during prolonged electrical stimulation?",
+      "Does habituation or tolerance develop during chronic deep brain and peripheral nerve stimulation?",
+      "How does the node of Ranvier adapt to high-frequency extracellular stimulation?",
+      "How can stimulation protocols mitigate adaptation and habituation during neurostimulation?"
+    ],
+    "question": "Nerve adaptation to electrical stimulation",
+    "topics": [
+      "Neuroscience",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/nerve-adaptation-to-electrical-stimulation-9e174e81"
   },
   "/peptides-in-radiopharmacy-in-green-41055535": {
     "answered_at_utc": "2026-12-07T19:19:51.316Z",
