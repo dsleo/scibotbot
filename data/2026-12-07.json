@@ -1302,6 +1302,91 @@
     ],
     "url": "https://sci-bot.ru/everyday-prison-abolition-45e67335"
   },
+  "/find-10-scientific-articles-published-0315ebb0": {
+    "answered_at_utc": "2026-12-07T10:25:42.121Z",
+    "first_seen_utc": "2026-12-07T10:25:48Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/j.jhydrol.2024.132596",
+        "title": "A deep learning model coupled with metaheuristic optimization for urban rainfall prediction",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11269-022-03393-w",
+        "title": "Effect of Gradient Descent Optimizers and Dropout Technique on Deep Learning LSTM Performance in Rainfall-runoff Modeling",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.jhydrol.2022.128882",
+        "title": "An improved GEV boosting method for imbalanced data classification with application to short-term rainfall prediction",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s13042-024-02488-7",
+        "title": "Rainfall prediction using time series data based on RSJSO_BiLSTM",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s40808-025-02523-8",
+        "title": "Rainfall prediction using stacked deep learning networks",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icsgrc65918.2025.11159675",
+        "title": "Optimizing Machine Learning for Imbalanced Rainfall Data Prediction",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11356-023-28734-z",
+        "title": "A novel model for rainfall prediction using hybrid stochastic-based Bayesian optimization algorithm",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s40808-025-02630-6",
+        "title": "Activation function impact on rainfall prediction: comparative insights across ML and DL architectures",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jhydrol.2022.128463",
+        "title": "Short-term rainfall forecasting using machine learning-based approaches of PSO-SVR, LSTM and CNN",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s11600-023-01241-y",
+        "title": "Daily air temperature forecasting using LSTM-CNN and GRU-CNN models",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jhydrol.2022.128197",
+        "title": "Adaptive precipitation nowcasting using deep learning and ensemble modeling",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.atmosres.2024.107385",
+        "title": "Toward an improved ensemble of multi-source daily precipitation via joint machine learning classification and regression",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "methodological improvement of LSTM and GRU architectures for binary precipitation occurrence prediction using historical meteorological time series",
+      "hyperparameter optimization of LSTM networks for rainfall prediction and classification performance",
+      "binary classification of rainfall occurrence rain or no rain using LSTM and GRU with imbalanced class data",
+      "comparison of activation functions in LSTM and GRU networks for time series forecasting",
+      "hourly precipitation nowcasting with deep learning classifying rain versus no-rain events",
+      "focal loss and cost-sensitive learning for imbalanced binary time series classification with recurrent neural networks",
+      "effect of alternative activation functions such as swish and PReLU in LSTM and GRU hidden layers on forecasting accuracy",
+      "improved GRU network with attention mechanism for short-term precipitation forecasting compared with standard LSTM and GRU",
+      "deep learning LSTM forecasting of precipitation in the tropical Andes and Peru with limited meteorological station data",
+      "joint classification of precipitation occurrence and regression of amount using machine learning ensemble"
+    ],
+    "question": "Find 10 scientific articles, published between 2022 and 2025, that propose methodological improvements for recurrent neural networks—specifically LSTM and GRU architectures—applied to the binary prediction of precipitation occurrence, using historical meteorological time series.\n\nOur research project aims to predict the occurrence of precipitation (rain/no rain) for the following hour in Chachapoyas, Peru, using LSTM and GRU models alongside historical meteorological data covering the 2021–2026 period.\n\nWe seek to identify scientific methodologies that can be replicated and adapted to our dataset, with the goal of enhancing the predictive performance of our initial models.\n\nPrioritize studies that address the following aspects:\n\n- Optimization of recurrent neural network architectures.\n- Selection and comparison of activation functions.\n- Hyperparameter optimization.\n- Improvements in training, convergence, and generalization.\n- Classification performance under conditions of imbalanced precipitation data.\n\nStudies utilizing hourly or daily meteorological observations may be included, provided their methodologies are adaptable to the classification of precipitation occurrence on an hourly scale.\n\nGive priority to reproducible experimental studies that compare modified LSTM or GRU models against conventional architectures, evaluating their performance using metrics such as accuracy, precision, recall, F1-score, ROC-AUC, or PR-AUC.\n\nFor each article, provide the following information: title, authors, year, dataset(s) used, the proposed methodological improvement, results obtained, DOI, and its applicability to our research project.",
+    "topics": [
+      "Computer science",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/find-10-scientific-articles-published-0315ebb0"
+  },
   "/find-me-an-examples-articles-037d9dba": {
     "answered_at_utc": "2026-12-07T09:35:38.339Z",
     "first_seen_utc": "2026-12-07T09:35:52Z",
@@ -3974,6 +4059,100 @@
     ],
     "url": "https://sci-bot.ru/revue-de-littrature-sur-les-d0432832"
   },
+  "/role-act-as-a-research-583265d7": {
+    "answered_at_utc": "2026-12-07T10:22:47.588Z",
+    "first_seen_utc": "2026-12-07T10:25:48Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s44267-024-00070-x",
+        "title": "An empirical study of LLaMA3 quantization: from LLMs to MLLMs",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/icdcsw63273.2025.00058",
+        "title": "Edge-First Language Model Inference: Models, Metrics, and Tradeoffs",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/ijcnn64981.2025.11228317",
+        "title": "LLMs at the Edge: Performance and Efficiency Evaluation with Ollama on Diverse Hardware",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icccs61882.2024.10603291",
+        "title": "Performance Evaluation of Vector Embeddings with Retrieval-Augmented Generation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/ase63991.2025.00330",
+        "title": "Exploring Autonomous Agents: A Closer Look at Why They Fail When Completing Tasks",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.iotcps.2026.03.001",
+        "title": "Securing LLM agents: From prompt sanitization to autonomous red teaming and beyond",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/iiswc63097.2024.00024",
+        "title": "Understanding Performance Implications of LLM Inference on CPUs",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/jstsp.2025.3579203",
+        "title": "A Review of Faithfulness Metrics for Hallucination Assessment in Large Language Models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/resgenxai64788.2025.11344045",
+        "title": "Comparison of Chunking Techniques Across Diverse Document Types in NLP Retrieval Tasks",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/ispass64960.2025.00015",
+        "title": "Characterizing and Optimizing LLM Inference Workloads on CPU-GPU Coupled Architectures",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/cicc63670.2025.10983416",
+        "title": "Key, Value, Compress: A Systematic Exploration of KV Cache Compression Techniques",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/iccike67021.2025.11318213",
+        "title": "Assessing RAG: A Comprehensive Review of Evaluation Frameworks",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/aiware69974.2025.00034",
+        "title": "Benchmarking Web API Integration Code Generation",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "How does quantisation (4-bit versus 8-bit, GPTQ, AWQ, GGUF) affect the accuracy and memory footprint of locally deployed large language models?",
+      "A survey of on-device large language model inference: memory constraints, offloading and edge deployment systems",
+      "Empirical benchmarking of local LLM runtimes llama.cpp Ollama LM Studio throughput latency on consumer hardware",
+      "How does chunking strategy and embedding model size affect retrieval-augmented generation quality on personal document collections?",
+      "How reliable is function calling and tool use in 7B and 14B open-source language model agents, and what failure modes occur?",
+      "Benchmarking tool-calling accuracy of small open language models versus large models with JSON schema constrained decoding",
+      "Prompt injection attacks and data leakage risks in LLM agent systems with retrieval and tool access: defence strategies",
+      "Hybrid CPU-GPU weight offloading for LLM inference: how PCIe bandwidth and memory bandwidth limit token generation speed",
+      "Measuring hallucination rates of open-source language models: benchmarks and detection methods for factual reliability",
+      "Comparative study of fixed-size, semantic and recursive text chunking strategies for retrieval augmented generation accuracy",
+      "Small language models as autonomous agents: capabilities, tool-use limitations and cost-efficiency compared to large language models",
+      "GPU architecture and compute capability constraints on low-bit quantized LLM inference kernels, memory bandwidth bound decoding on consumer graphics cards",
+      "KV cache memory footprint limits context length for 7B models on 8 GB VRAM, grouped-query attention and KV cache quantization tradeoffs",
+      "Evaluation framework for retrieval-augmented generation with reference-free metrics such as faithfulness, answer relevance and context precision",
+      "Hallucination of API calls and function arguments in LLM tool invocation, and constrained decoding to enforce valid JSON output"
+    ],
+    "question": "ROLE\nAct as a research assistant specialising in on-device / local large language model (LLM) deployment and applied machine-learning systems engineering.\n\nCONTEXT\n- I am an engineer building a personal learning-automation system with specialised AI agents (research, email checking, study support).\n- I want to run the AI locally rather than in the cloud, for privacy, cost and learning how it works.\n- My hardware: Windows, AMD 6700 CPU, NVIDIA GTX 1070 (8 GB VRAM, Pascal architecture, CUDA compute capability 6.1, no tensor cores), 32 GB system RAM.\n- My experience: new to running models locally.\n\nRESEARCH QUESTION\nWhat does current peer-reviewed research and authoritative technical literature show as best practice for building and running a local AI system on older consumer hardware with 8 GB of VRAM?\n\nCover, in this order of priority:\n1. Hardware fit: which inference methods and runtimes still support Pascal GPUs (compute capability 6.1), and what performance to expect versus newer cards; when CPU + RAM offloading helps or hurts.\n2. Model selection: how model size (e.g. 3B–14B parameters), quantisation (4-bit vs 8-bit; GGUF, AWQ, GPTQ) and context length trade off against accuracy, speed and memory within 8 GB VRAM + 32 GB RAM.\n3. Inference stack: how local runtimes (e.g. llama.cpp, Ollama, LM Studio) compare on throughput, latency and ease of use on Windows.\n4. Retrieval-augmented generation (RAG) over personal notes: chunking, small embedding models that run alongside an LLM in limited memory, vector stores, and how retrieval quality is evaluated.\n5. Agents on small local models: reliability of tool-use / function-calling with 7B–14B open models, and known failure modes.\n6. Evaluation and safety: how to measure whether a local setup is \"good enough\" (benchmarks, hallucination rate) and how to secure it (prompt injection, data leakage).\n\nSCOPE\n- Published 2023–2026; English.\n- Peer-reviewed papers, arXiv preprints, and benchmark/technical reports from recognised groups.\n- Prioritise empirical comparisons and ben",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/role-act-as-a-research-583265d7"
+  },
   "/search-for-recent-scientific-studies-59094b16": {
     "answered_at_utc": "2026-12-07T07:45:07.945Z",
     "first_seen_utc": "2026-12-07T07:54:43Z",
@@ -4704,6 +4883,118 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/steel-416r-381897ed"
+  },
+  "/survey-the-optical-effects-of-f9eb0329": {
+    "answered_at_utc": "2026-12-07T10:19:33.475Z",
+    "first_seen_utc": "2026-12-07T10:25:48Z",
+    "lang": "zh",
+    "papers": [
+      {
+        "doi": "10.1016/j.photonics.2011.07.003",
+        "title": "Quantized longitudinal exciton-polaritons in periodic metal–semiconductor nanostructures",
+        "year": 2012
+      },
+      {
+        "doi": "10.1063/1.1555834",
+        "title": "Optical manifestation of quantized longitudinal polarization waves of excitons in thin films",
+        "year": 2003
+      },
+      {
+        "doi": "10.1063/1.3284656",
+        "title": "Polariton effects in the dielectric function of ZnO excitons obtained by ellipsometry",
+        "year": 2010
+      },
+      {
+        "doi": "10.1063/1.119471",
+        "title": "An optical spectroscopy for detecting quantized polarization waves of excitons",
+        "year": 1997
+      },
+      {
+        "doi": "10.1002/pssb.2221490223",
+        "title": "Theory of Inelastic Low‐Energy Electron Scattering with Generation of Surface and Bulk Excitons in Molecular Crystals",
+        "year": 1988
+      },
+      {
+        "doi": "10.1088/0022-3719/16/19/012",
+        "title": "Response of exciton polariton spectra and electric fields to different additional boundary conditions",
+        "year": 1983
+      },
+      {
+        "doi": "10.1021/acs.nanolett.4c01797",
+        "title": "Probing the Polarization of Low-Energy Excitations in 2D Materials from Atomic Crystals to Nanophotonic Arrays Using Momentum-Resolved Electron Energy Loss Spectroscopy",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/0022-2313(76)90080-6",
+        "title": "Luminescence from excitonic polaritons in CdS",
+        "year": 1976
+      },
+      {
+        "doi": "10.1016/0370-1573(90)90036-2",
+        "title": "Physics of excitonic quasiparticles: beyond conventional polaritons",
+        "year": 1990
+      },
+      {
+        "doi": "10.1006/spmi.1994.1092",
+        "title": "Polaritons in semiconductor/insulator superlattices with nonlocal excitonic response",
+        "year": 1994
+      },
+      {
+        "doi": "10.1016/s0022-2313(99)00365-8",
+        "title": "Transverse and longitudinal characters of excitons in spherical and cylindrical quantum dots",
+        "year": 2000
+      },
+      {
+        "doi": "10.1103/physrevb.30.1090",
+        "title": "Reflectance of two-dimensional excitons in GaAs-AlGaAs quantum wells",
+        "year": 1984
+      },
+      {
+        "doi": "10.1016/0378-4363(77)90066-3",
+        "title": "Long-range exchange splitting in excitons",
+        "year": 1977
+      }
+    ],
+    "queries": [
+      "What are the optical effects of longitudinal excitonic waves and longitudinal-transverse exciton splitting?",
+      "How do longitudinal excitons and additional light waves manifest in the optical reflectivity of spatially dispersive semiconductors?",
+      "Electron energy loss spectroscopy of longitudinal excitons in two-dimensional semiconductors",
+      "Probing excitons with electron energy-loss spectroscopy in momentum space",
+      "Longitudinal-transverse splitting and spatial dispersion of exciton polaritons in bulk crystals",
+      "Longitudinal exciton resonances in ZnO observed by polarized reflectivity and ellipsometry",
+      "Longitudinal excitons and out-of-plane optical response in layered van der Waals semiconductors",
+      "Nonlocal electrodynamics of excitons and the optical role of longitudinal polarization waves",
+      "Additional light waves and the optical reflectivity spectrum near exciton resonance",
+      "Longitudinal exciton Davydov splitting and optical selection rules in molecular crystals",
+      "Out-of-plane dipole excitons and longitudinal optical response in monolayer transition metal dichalcogenides",
+      "Longitudinal exciton depolarization shift in semiconductor quantum wells and microcavities",
+      "Longitudinal exciton mode strong coupling in semiconductor microcavities",
+      "Longitudinal exciton polaritons and spatial dispersion in lead halide perovskites",
+      "Longitudinal exciton modes in semiconductor nanoparticles and their optical absorption",
+      "Longitudinal polarization waves of excitons and their role in polariton lasing and light amplification",
+      "Longitudinal excitons in semiconductors optical spectra and dispersion",
+      "Electron energy-loss spectroscopy of surface and bulk exciton polaritons in ionic crystals",
+      "Pekar additional boundary conditions and the dielectric formalism of exciton polaritons",
+      "Longitudinal exciton polaritons in monolayer semiconductors and metasurfaces",
+      "Momentum-resolved electron energy loss spectroscopy of excitons in atomically thin materials",
+      "Longitudinal exciton polariton resonances in CdS and CdSe crystals",
+      "Longitudinal exciton polaritons in two-dimensional Rydberg materials and their optical signatures",
+      "Longitudinal exciton polaritons in hyperbolic and anisotropic media",
+      "Longitudinal exciton polarization and optical anisotropy in organic semiconductor crystals",
+      "Longitudinal exciton modes in semiconductor superlattices and multiple quantum wells",
+      "Longitudinal exciton resonance and surface charge effects in semiconductor quantum dots",
+      "Longitudinal exciton states in quantum wells and their optical transitions",
+      "Out-of-plane exciton dipoles and longitudinal optical fields in monolayer materials",
+      "Longitudinal exciton in GaAs quantum wells observed by reflection spectroscopy",
+      "Surface longitudinal exciton modes and their optical excitation at interfaces",
+      "Longitudinal excitons in monolayer WSe2 and MoS2 probed by momentum-resolved spectroscopy"
+    ],
+    "question": "Survey the optical effects of longitudinal excitonic waves.",
+    "topics": [
+      "Physics",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/survey-the-optical-effects-of-f9eb0329"
   },
   "/the-rooster-prince-85a7c08c": {
     "answered_at_utc": "2026-12-07T05:08:07.662Z",
