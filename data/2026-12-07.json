@@ -1515,6 +1515,81 @@
     ],
     "url": "https://sci-bot.ru/conjugation-protocols-of-streptavidin-conjugated-640e4834"
   },
+  "/create-a-literature-review-section-98f1c701": {
+    "answered_at_utc": "2026-12-07T12:46:00.233Z",
+    "first_seen_utc": "2026-12-07T12:46:51Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/ijcs.70127",
+        "title": "Consumer Repair Decision‐Making: A Systematic Literature Review and Future Research Agenda",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jclepro.2023.139705",
+        "title": "From “right to repair” to “willingness to repair”: Exploring consumer's perspective to product lifecycle extension",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s13243-025-00152-z",
+        "title": "Remanufactured consumer goods buying intention in circular economy: Insight of value-belief-norm theory, self-identity theory",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jclepro.2022.130969",
+        "title": "Drivers of the consumers’ intention to use repair services, repair networks and to self-repair",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.resconrec.2024.108036",
+        "title": "Electrical and electronic equipment repair in a circular economy: Investigating consumer behaviour in Hong Kong",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.clrc.2025.100375",
+        "title": "Proposing a multi-level perspective of the influencing factors of repair behaviours of household electrical appliances",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.envdev.2023.100928",
+        "title": "When virtue is its own reward: How norms influence consumers’ willingness to recycle and reuse",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10551-023-05569-9",
+        "title": "Exercising the “Right to Repair”: A Customer’s Perspective",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00267-023-01828-7",
+        "title": "It Takes Two to Tango: How Ability and Morality Shape Consumers’ Willingness to Refill and Reuse",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "How does the Value-Belief-Norm theory explain consumer repair behavior and repair intentions for products?",
+      "Applying the value-belief-norm theory to consumers' repair intentions and pro-environmental repair behavior",
+      "What factors influence consumers' repair and replacement decisions for household appliances according to value-belief-norm theory?",
+      "What drives consumers to repair broken products? An empirical study applying values, beliefs and personal norms",
+      "How do personal values and moral norms motivate consumers to repair clothing and extend product lifetimes?",
+      "Does the norm activation model explain repair behavior and willingness to repair products?",
+      "Extending the value-belief-norm framework to explain repair intentions for electronic products and household appliances",
+      "Parajuly personal values beliefs and attitudes as drivers of repair intention for electronic products",
+      "Consumers' repair of electrical and electronic products: the role of values, beliefs, personal norms and ability",
+      "What is the current state and future research agenda of value-belief-norm theory in sustainable consumer behaviour?",
+      "How does value-belief-norm theory explain circular economy behaviours such as repairing, reusing and remanufactured product adoption?",
+      "Personal norms and value orientations as predictors of repair intention in the circular economy",
+      "Value-belief-norm model of smartphone repair and replacement behaviour among young consumers",
+      "An empirical test of value-belief-norm theory on product repair and maintenance behavior",
+      "Consumer perspectives on repairing electronic products and the role of personal values and attitudes by Parajuly",
+      "Survey of consumer repair behaviour for electronic products in Denmark by Parajuly and colleagues"
+    ],
+    "question": "create a literature review section that links consumer repair behavior with the value belief norm theory, cite the sources in apa 7 style and rely more on recent work (2023 and beyond)",
+    "topics": [
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/create-a-literature-review-section-98f1c701"
+  },
   "/critically-compare-the-available-estimates-5e0e0647": {
     "answered_at_utc": "2026-12-07T12:05:17.058Z",
     "first_seen_utc": "2026-12-07T12:06:22Z",
@@ -5328,6 +5403,82 @@
       "Arts"
     ],
     "url": "https://sci-bot.ru/psychology-of-the-format-of-58fff7aa"
+  },
+  "/radio-signal-recognition-using-cnn-68aa6557": {
+    "answered_at_utc": "2026-12-07T12:37:42.181Z",
+    "first_seen_utc": "2026-12-07T12:46:51Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1109/lwc.2019.2900247",
+        "title": "Spectrum Analysis and Convolutional Neural Network for Automatic Modulation Recognition",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s11042-023-15814-y",
+        "title": "Automatic modulation recognition using CNN deep learning models",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10489-022-04374-7",
+        "title": "Enhancing the generalization ability of deep learning model for radio signal modulation recognition",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/dyspan.2017.7920754",
+        "title": "Deep architectures for modulation recognition",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/iccspa61559.2024.10794386",
+        "title": "Optimizing Radio Frequency Fingerprinting for Device Classification: A Study Towards Lightweight DL Models",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/taes.2019.2891155",
+        "title": "Deep Learning Based Radio-Signal Identification With Hardware Design",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s10489-024-06202-6",
+        "title": "Efficient convolutional dual-attention transformer for automatic modulation recognition",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10115-023-02041-y",
+        "title": "An efficient automatic modulation recognition using time–frequency information based on hybrid deep learning and bagging approach",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/access.2019.2960775",
+        "title": "Data Augmentation for Deep Learning-Based Radio Modulation Classification",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/tccn.2024.3400525",
+        "title": "Augmenting Radio Signals With Wavelet Transform for Deep Learning-Based Modulation Recognition",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/tnnls.2021.3085433",
+        "title": "A Survey of Modulation Classification Using Deep Learning: Signal Representation and Data Preprocessing",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "automatic modulation recognition of radio signals using convolutional neural networks",
+      "deep learning model generalization improvement for radio signal modulation recognition under low SNR",
+      "lightweight CNN model for radio signal recognition deployed on edge devices with limited computing resources",
+      "convolutional vision transformer hybrid network for automatic modulation classification of wireless signals",
+      "data augmentation and few-shot learning for radio signal classification with limited training samples",
+      "survey of deep learning techniques for modulation classification challenges and future research directions"
+    ],
+    "question": "radio signal recognition using CNN",
+    "topics": [
+      "Computer science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/radio-signal-recognition-using-cnn-68aa6557"
   },
   "/rank-top-5-naturals-validated-90d28e0f": {
     "answered_at_utc": "2026-12-07T10:22:49.907Z",
