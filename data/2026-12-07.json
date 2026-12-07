@@ -176,6 +176,94 @@
     ],
     "url": "https://sci-bot.ru/a-critical-theory-useful-in-f23a7e9d"
   },
+  "/a-rolling-horizon-job-shop-16798ff1": {
+    "answered_at_utc": "2026-12-07T21:41:26.138Z",
+    "first_seen_utc": "2026-12-07T21:49:59Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/j.cie.2026.111943",
+        "title": "Impact of optimization scope on solution quality and stability in dynamic flexible job shop rescheduling",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s10845-025-02645-x",
+        "title": "Systematic review and future directions in dynamic flexible job shop scheduling: a decade of research",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.promfg.2019.02.006",
+        "title": "A Review of Dynamic Job Shop Scheduling Techniques",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/ical.2007.4338679",
+        "title": "Rolling Horizon Procedure for Large-scale Job-shop Scheduling Problems",
+        "year": 2007
+      },
+      {
+        "doi": "10.1088/1757-899x/688/5/055058",
+        "title": "Dynamic Schedule Method Based on Rolling Horizon Procedure for a Discrete Manufacturing Shop with Uncertain Processing Time",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/002075497195074",
+        "title": "Rescheduling job shops under random disruptions",
+        "year": 1997
+      },
+      {
+        "doi": "10.1109/wsc68292.2025.11338922",
+        "title": "A Heuristic-Based Rolling Horizon Method for Dynamic and Stochastic Unrelated Parallel Machine Scheduling",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/09511929208944524",
+        "title": "Analysis of periodic and event-driven rescheduling policies in dynamic shops",
+        "year": 1992
+      },
+      {
+        "doi": "10.1080/00207543.2018.1456700",
+        "title": "A framework for dynamic rescheduling problems",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.compind.2007.05.009",
+        "title": "Stability-oriented evaluation of rescheduling strategies, by using simulation",
+        "year": 2007
+      },
+      {
+        "doi": "10.1080/00207543.2025.2550454",
+        "title": "Dynamic flexible job shop scheduling problem considering multiple types of dynamic events",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10845-023-02161-w",
+        "title": "Smart scheduling of dynamic job shop based on discrete event simulation and deep reinforcement learning",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s12065-024-00976-x",
+        "title": "A two-level evolutionary algorithm for dynamic scheduling in flexible job shop environment",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.cie.2025.111471",
+        "title": "Dynamic dispatching rule selection for the job shop scheduling problem",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "A rolling horizon job shop rescheduling strategy in the dynamic environment",
+      "rolling horizon rescheduling strategy for job shop scheduling under disruptions",
+      "event-driven and periodic rescheduling policy comparison in dynamic job shop scheduling",
+      "rolling horizon job shop rescheduling with look-ahead window and partial schedule generation"
+    ],
+    "question": "A rolling horizon job shop rescheduling strategy in the dynamic environment",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/a-rolling-horizon-job-shop-16798ff1"
+  },
   "/act-as-an-academic-research-dc067882": {
     "answered_at_utc": "2026-12-07T20:39:21.713Z",
     "first_seen_utc": "2026-12-07T20:49:03Z",
@@ -5860,6 +5948,94 @@
       "History"
     ],
     "url": "https://sci-bot.ru/how-did-delaware-corporate-law-ed8b0a70"
+  },
+  "/how-do-i-solve-pnp-76a97bc5": {
+    "answered_at_utc": "2026-12-07T21:48:47.981Z",
+    "first_seen_utc": "2026-12-07T21:49:59Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/icrtit.2011.5972506",
+        "title": "Tutorial: Current state of P vs NP problem",
+        "year": 2011
+      },
+      {
+        "doi": "10.1145/1374376.1374481",
+        "title": "Algebrization",
+        "year": 2008
+      },
+      {
+        "doi": "10.1006/jcss.1997.1494",
+        "title": "Natural Proofs",
+        "year": 1997
+      },
+      {
+        "doi": "10.1145/2432596.2432607",
+        "title": "Proving lower bound",
+        "year": 2013
+      },
+      {
+        "doi": "10.1137/s009753970038715x",
+        "title": "Geometric Complexity Theory I: An Approach to thePvs.NPand Related Problems",
+        "year": 2001
+      },
+      {
+        "doi": "10.1109/focs.2016.49",
+        "title": "No Occurrence Obstructions in Geometric Complexity Theory",
+        "year": 2016
+      },
+      {
+        "doi": "10.2178/jsl/1203350791",
+        "title": "Consequences of the provability of NP ⊆ P/poly",
+        "year": 2007
+      },
+      {
+        "doi": "10.2178/bsl/1203350879",
+        "title": "The Complexity of Propositional Proofs",
+        "year": 2007
+      },
+      {
+        "doi": "10.1145/1806689.1806723",
+        "title": "Improving exhaustive search implies superpolynomial lower bounds",
+        "year": 2010
+      },
+      {
+        "doi": "10.1017/9781009611664",
+        "title": "Proof Complexity Generators",
+        "year": 2025
+      },
+      {
+        "doi": "10.1145/3129173.3129180",
+        "title": "Some ways of thinking algorithmically about impossibility",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.dam.2007.03.023",
+        "title": "Open problems around exact algorithms",
+        "year": 2008
+      },
+      {
+        "doi": "10.1145/3434387",
+        "title": "Fine-Grained Time Complexity of Constraint Satisfaction Problems",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "Why is the P versus NP problem so hard to resolve, and what barriers prevent a proof?",
+      "Circumventing the natural proofs barrier: nontrivial algorithms imply circuit lower bounds (Ryan Williams)",
+      "The status of the P versus NP problem survey Fortnow",
+      "Geometric complexity theory approach towards proving permanent requires large circuits and separating complexity classes",
+      "Is it possible that P versus NP is independent of the axioms of set theory, and what does proof complexity say?",
+      "Nondeterministic time versus ACC circuits lower bound via the algorithmic method for diagonalization",
+      "Proving that nondeterministic exponential time does not have polynomial size constant depth circuits with mod gates",
+      "Strong Exponential Time Hypothesis and fine-grained complexity conditional lower bounds for NP-hard problems"
+    ],
+    "question": "how do i solve p=np",
+    "topics": [
+      "Mathematics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/how-do-i-solve-pnp-76a97bc5"
   },
   "/how-do-teachers-interpret-and-66f660e0": {
     "answered_at_utc": "2026-12-07T15:48:39.178Z",
