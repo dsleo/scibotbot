@@ -1630,6 +1630,87 @@
     ],
     "url": "https://sci-bot.ru/chloride-xps-signal-in-inorganic-41454b44"
   },
+  "/cnn-for-signal-recognition-6297455f": {
+    "answered_at_utc": "2026-12-07T17:33:49.212Z",
+    "first_seen_utc": "2026-12-07T17:38:00Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1109/lwc.2019.2900247",
+        "title": "Spectrum Analysis and Convolutional Neural Network for Automatic Modulation Recognition",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s11042-023-15814-y",
+        "title": "Automatic modulation recognition using CNN deep learning models",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11042-023-16536-x",
+        "title": "EEG temporal information-based 1-D convolutional neural network for motor imagery classification",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11517-023-02931-x",
+        "title": "EEG-FMCNN: A fusion multi-branch 1D convolutional neural network for EEG-based motor imagery classification",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11042-023-17619-5",
+        "title": "Improved ECG heartbeat classification based on 1-D convolutional neural networks",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11042-022-14302-z",
+        "title": "2D-wavelet encoded deep CNN for image-based ECG classification",
+        "year": 2023
+      },
+      {
+        "doi": "10.1155/2017/8617315",
+        "title": "Bearing Fault Detection by One‐Dimensional Convolutional Neural Networks",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s11071-024-09389-y",
+        "title": "An intelligent bearing fault diagnosis framework: one-dimensional improved self-attention-enhanced CNN and empirical wavelet transform",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/lcomm.2018.2871465",
+        "title": "Specific Emitter Identification via Convolutional Neural Networks",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s11276-023-03241-8",
+        "title": "Slice combination convolutional neural network based radio frequency fingerprint identification for Internet of Things",
+        "year": 2023
+      },
+      {
+        "doi": "10.1186/s13634-021-00821-8",
+        "title": "Radar signal recognition based on triplet convolutional neural network",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/icassp.2017.7952594",
+        "title": "Automatic radar waveform recognition based on time-frequency analysis and convolutional neural network",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "convolutional neural network for automatic modulation recognition of radio signals",
+      "convolutional neural network classification of EEG signals for motor imagery brain-computer interface",
+      "deep convolutional neural network for ECG arrhythmia heartbeat classification",
+      "one-dimensional convolutional neural network for bearing fault diagnosis using raw vibration signals",
+      "radio frequency fingerprinting specific emitter identification using convolutional neural networks",
+      "convolutional neural network for radar signal recognition and SAR automatic target recognition using time-frequency images"
+    ],
+    "question": "cnn for signal recognition",
+    "topics": [
+      "Computer science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/cnn-for-signal-recognition-6297455f"
+  },
   "/color-correction-strategy-for-yellowing-faead45d": {
     "answered_at_utc": "2026-12-07T10:34:42.330Z",
     "first_seen_utc": "2026-12-07T10:35:47Z",
