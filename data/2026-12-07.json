@@ -4927,6 +4927,110 @@
     ],
     "url": "https://sci-bot.ru/in-adults-with-idiopathic-normal-f082eeec"
   },
+  "/in-species-distribution-modeling-maxent-c83e84d3": {
+    "answered_at_utc": "2026-12-07T15:16:11.104Z",
+    "first_seen_utc": "2026-12-07T15:17:20Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1007/s11252-023-01431-y",
+        "title": "A methodological framework for prioritizing habitat patches in urban ecosystems based on landscape functional connectivity",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.gecco.2023.e02569",
+        "title": "A multi-species approach for protected areas ecological network construction based on landscape connectivity",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00267-022-01783-9",
+        "title": "Integrating Habitat Availability, Permeability, and Configuration in a Model of Landscape Connectivity: The Contribution of Habitat’s Site-to-Site",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/01431161.2024.2421949",
+        "title": "The role of remote sensing in species distribution models: a review",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ecolind.2025.113486",
+        "title": "Identifying priority restoration areas based on ecological security pattern: implications for ecological restoration planning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s12524-023-01758-1",
+        "title": "A Scoping Review of Modelling Techniques for Ecological Connectivity in Heterogeneous Landscape",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/j.0906-7590.2005.03957.x",
+        "title": "Selecting thresholds of occurrence in the prediction of species distributions",
+        "year": 2005
+      },
+      {
+        "doi": "10.1111/jbi.12058",
+        "title": "Selecting thresholds for the prediction of species occurrence with presence‐only data",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.actao.2007.02.001",
+        "title": "Threshold criteria for conversion of probability of species presence to either–or presence–absence",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.jnc.2024.126771",
+        "title": "Prediction of the potential dispersal corridors for Gaoligong hoolock gibbon in northern Yingjiang, Yunnan, China",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.gecco.2025.e03626",
+        "title": "Integrating MaxEnt and InVEST modeling methods to identify priority areas for the conservation of emblematic and endemic wildlife in the Peruvian Tropical Andes",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ecoinf.2025.103363",
+        "title": "A high resolution spatial modelling framework for landscape-level, strategic conservation planning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ecolmodel.2008.05.015",
+        "title": "A comparison of the performance of threshold criteria for binary classification in terms of predicted prevalence and kappa",
+        "year": 2008
+      },
+      {
+        "doi": "10.1007/s10661-023-11749-x",
+        "title": "Landscape resistance index aiming at functional forest connectivity",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s44415-025-00037-w",
+        "title": "Assessing spatiotemporal LULC changes using NDVI and EVI in a freshwater swamp forest of Bangladesh",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Reclassifying MaxEnt habitat suitability with thresholds to delineate core habitat patches for connectivity analysis",
+      "Least-cost corridors and circuit theory connectivity using habitat suitability models and land cover resistance surfaces",
+      "Integrating MaxEnt species distribution model with remote sensing vegetation indices to map forest habitat and ecological corridors",
+      "Selecting a probability threshold to convert continuous MaxEnt habitat suitability into binary suitable habitat maps",
+      "Combining habitat suitability maps with forest cover masks to define core habitat patches for least-cost corridor modelling of forest-dependent species",
+      "MaxEnt overpredicts suitable habitat into unsuitable land cover causing commission errors and need for post-processing",
+      "Identifying ecological sources for an ecological security pattern by reclassifying high habitat suitability and excluding built-up land and cropland",
+      "The role of remote sensing vegetation indices in species distribution models review",
+      "Selecting thresholds of occurrence in the prediction of species distributions to convert probabilities into binary maps",
+      "Using habitat suitability models as resistance surfaces and defining core habitat for Linkage Mapper connectivity analyses in tropical forest species",
+      "Restricting predicted suitable habitat to natural vegetation land cover classes to remove false positives in presence-only distribution models",
+      "Ecological network for forest-dependent birds combining MaxEnt habitat suitability with forest cover and least-cost corridors",
+      "Extracting ecological source patches from MaxEnt suitable habitat within forest land to build ecological corridors with Linkage Mapper pinch point mapper",
+      "Using NDVI and EVI thresholds to map forest cover and habitat quality for wildlife conservation planning"
+    ],
+    "question": "\"In species distribution modeling (MaxEnt) and functional connectivity studies (Linkage Mapper or Circuitscape), what peer-reviewed articles justify performing a post-hoc refinement by reclassifying and intersecting high habitat suitability thresholds (e.g., ≥ 0.70 or median of training presences) with high vegetation index thresholds (EVI or NDVI) to eliminate non-forest land cover and delineate core habitat patches? Provide specific references with DOIs and summarize their methodological rationale in Spanish.\"",
+    "topics": [
+      "Earth science",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/in-species-distribution-modeling-maxent-c83e84d3"
+  },
   "/in-the-paper-doi-101021acschemrev7b00570-344d14a9": {
     "answered_at_utc": "2026-12-07T14:12:18.809Z",
     "first_seen_utc": "2026-12-07T14:17:02Z",
@@ -5090,6 +5194,109 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/investigate-recent-experimental-research-published-0d90d28d"
+  },
+  "/investigate-recent-experimental-studies-published-75e23ec8": {
+    "answered_at_utc": "2026-12-07T15:09:39.613Z",
+    "first_seen_utc": "2026-12-07T15:17:20Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/j.mineng.2022.107855",
+        "title": "Improving the sustainable management of mining tailings through microbially induced calcite precipitation: A review",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/10962247.2020.1779148",
+        "title": "A wind tunnel and field evaluation of various dust suppressants",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s11356-025-36449-6",
+        "title": "Influence of biopolymers on geotechnical properties and erosion resistance of colliery spoil dumps",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10653-024-02119-8",
+        "title": "Combined use of chemical dust suppressant and herbaceous plants for tailings dust control",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s00128-022-03679-0",
+        "title": "Study on Tailings Covering System Constructed by Geological Polymerization of Mine Waste. Part 2: Simulation of Oxidation Inhibition of Overburden on Acid-producing Tailings",
+        "year": 2022
+      },
+      {
+        "doi": "10.1680/jenge.18.00089",
+        "title": "Improving dust resistance of mine tailings using green biopolymer",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.conbuildmat.2023.134263",
+        "title": "Experimental study on the effect of cementation curing time on MICP bio-cemented tailings",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s40996-023-01190-y",
+        "title": "Toward Industrialization of Microbially Induced Carbonate Precipitation for Wind Erosion Suppression: Novel Methodology, Challenges, and Opportunities",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11356-023-25680-8",
+        "title": "Experimental study on dynamic behavior of polyacrylamide-reinforced tailings",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11368-025-04125-4",
+        "title": "Microbially induced calcium carbonate precipitation (MICP) reduces sandbank dust emission during flood recession process",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jece.2025.120838",
+        "title": "Study on the dust suppression performance of sodium alginate hydrogel modified with gallic acid in open-pit coal mines",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s11368-023-03475-1",
+        "title": "Valorization of waste mill tailings from small-scale mining through geopolymerization: strength, durability, and heavy metal leaching potential",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s12665-023-10943-x",
+        "title": "Runoff and soil loss characteristics on sandy soil slope with new chemical sand-fixing agent under simulated rainfall",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Recent experimental studies evaluating surface coatings and encapsulation technologies to reduce wind erosion, water erosion, dust generation, and particulate matter dispersion from mine tailings deposits",
+      "Experimental evaluation of polymer dust suppressant coatings on mine tailings to reduce wind erosion and particulate matter emissions",
+      "Laboratory wind tunnel experiments testing biopolymer and lignosulfonate binders for dust control and erosion resistance of metal mine tailings",
+      "Microbially induced calcite precipitation wind tunnel tests on mine tailings surfaces for dust suppression and erosion control",
+      "Enzyme-induced carbonate precipitation or biocementation field experiments for dust and wind erosion control on mine tailings storage facilities",
+      "Development and performance testing of dust suppressants specifically for mine tailings ponds and tailings beaches",
+      "Laboratory rainfall simulation and flume experiments testing surface covers and binders to control water erosion of mine tailings",
+      "Wind tunnel study of polyacrylamide and polymer stabilizers reducing wind erosion of metal mine tailings",
+      "Fugitive dust emission from mine tailings suppressed by crust-forming surface treatments measured with wind tunnel or PI-SWERL",
+      "Copper and iron tailings dust control using chemical suppressants evaluated by wind erosion tests and surface strength",
+      "Lignosulfonate and biopolymer surface amendment reducing dust emissions and improving erosion resistance of sulfide mine tailings",
+      "Xanthan gum treatment of mine tailings to prevent wind erosion and dust generation in laboratory wind tunnel",
+      "Biocementation of mine tailings using ureolytic bacteria to form erosion-resistant crust and suppress dust emissions",
+      "Surface crust strength and dust suppression efficiency of polymer-treated mine tailings under drying and abrasion",
+      "Encapsulation or coating of sulfide tailings particles with polymers and cementitious materials to prevent oxidation and dust",
+      "Biopolymer and polymer soil amendments reducing rainfall runoff erosion and sediment loss from tailings slopes",
+      "Field trial of dust suppressant application on an active tailings storage facility measuring PM10 concentrations",
+      "Experimental study of erosion resistance of cemented paste tailings surfaces under rainfall and runoff",
+      "MICP biocementation of tailings experimental study of surface strength and wind erosion resistance",
+      "Recent experiments on erosion-resistant covers for tailings storage facilities under rainfall and surface water flow",
+      "Novel dust suppressant for mine tailings with polymer network tested by wind erosion and penetration resistance 2025",
+      "Geopolymer and alkali-activated surface layers for encapsulating mine tailings and resisting wind and water erosion",
+      "Simulated rainfall experiments on tailings slopes treated with polymer stabilizers to reduce runoff sediment yield"
+    ],
+    "question": "Investigate recent experimental studies published between 2020 and 2026 evaluating surface coatings and encapsulation technologies to reduce wind erosion, water erosion, dust generation, and particulate matter dispersion from mine tailings deposits",
+    "topics": [
+      "Earth science",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/investigate-recent-experimental-studies-published-75e23ec8"
   },
   "/is-there-any-book-related-c4d1f50e": {
     "answered_at_utc": "2026-12-07T06:22:03.152Z",
@@ -9611,6 +9818,104 @@
       "Earth science"
     ],
     "url": "https://sci-bot.ru/what-are-some-methods-to-55d0aebe"
+  },
+  "/what-are-the-effects-of-b738441b": {
+    "answered_at_utc": "2026-12-07T15:11:58.799Z",
+    "first_seen_utc": "2026-12-07T15:17:20Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.japh.2023.08.001",
+        "title": "Effects of progesterone on gender affirmation outcomes as part of feminizing hormone therapy",
+        "year": 2024
+      },
+      {
+        "doi": "10.1186/s40360-023-00724-4",
+        "title": "Addition of progesterone to feminizing gender-affirming hormone therapy in transgender individuals for breast development: a randomized controlled trial",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.eprac.2022.08.012",
+        "title": "Progestogen Use in Gender-Affirming Hormone Therapy: A Systematic Review",
+        "year": 2022
+      },
+      {
+        "doi": "10.1530/ec-22-0170",
+        "title": "Effects of low-dose oral micronised progesterone on sleep, psychological distress, and breast development in transgender individuals undergoing feminising hormone therapy: a prospective controlled study",
+        "year": 2022
+      },
+      {
+        "doi": "10.4331/wjbc.v13.i3.66",
+        "title": "Progesterone in gender-affirming therapy of trans women",
+        "year": 2022
+      },
+      {
+        "doi": "10.1097/ebp.0000000000002707",
+        "title": "In patients undergoing feminizing hormonal therapy, does adding progesterone influence breast development?",
+        "year": 2026
+      },
+      {
+        "doi": "10.1210/jc.2018-01777",
+        "title": "Progesterone Is Important for Transgender Women’s Therapy—Applying Evidence for the Benefits of Progesterone in Ciswomen",
+        "year": 2019
+      },
+      {
+        "doi": "10.1210/jc.2018-02253",
+        "title": "Medroxyprogesterone Acetate in Gender-Affirming Therapy for Transwomen: Results From a Retrospective Study",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.conctc.2026.101683",
+        "title": "Progesterone in feminizing gender affirming hormone therapy: study protocol for a randomized placebo-controlled trial",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.jcjd.2021.09.119",
+        "title": "Progesterone Therapy Use and Safety in Male to Female Transgender Patients",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jtha.2024.05.015",
+        "title": "Thrombotic risk associated with gender-affirming hormone therapy",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/26895269.2025.2551143",
+        "title": "Assessment of breast and prostate cancer risk in trans and gender diverse individuals receiving gender-affirming hormone therapy",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.eprac.2025.06.028",
+        "title": "Progestogen Experience Among Transgender Women and Gender Diverse Adults Assigned Male at Birth in the United States",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/26895269.2025.2590036",
+        "title": "The effects of gender affirming hormone treatment on transgender women’s musculoskeletal health: a systematic review and meta-analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.4158/ep-2019-0183",
+        "title": "A Review of Breast Development in Cisgender Women and Implications for Transgender Women",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "What are the effects of progesterone in transfeminine hormone therapy for transgender women?",
+      "Randomized controlled trial of progesterone addition to feminizing hormone therapy for breast development in transgender women",
+      "Clinical outcomes and adverse effects of progesterone or progestogens in transgender women systematic review meta-analysis",
+      "Medroxyprogesterone acetate added to estradiol and spironolactone in transgender women breast development and testosterone levels",
+      "Progesterone and breast volume in transgender women results from three-dimensional imaging study 2025",
+      "Progesterone use and cardiovascular, lipid, thromboembolic, and bone health risks in transgender women",
+      "Progesterone in transfeminine gender-affirming care narrative review 2025 benefits and risks",
+      "Micronized progesterone effects on breast development in transgender women meta-analysis 2025"
+    ],
+    "question": "what are the effects of progesterone in trans MTF?",
+    "topics": [
+      "Biomedicine",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/what-are-the-effects-of-b738441b"
   },
   "/what-are-the-new-materials-98d7a029": {
     "answered_at_utc": "2026-12-07T08:16:04.189Z",
