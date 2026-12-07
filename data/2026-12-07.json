@@ -320,6 +320,101 @@
     ],
     "url": "https://sci-bot.ru/caudal-gland-in-dogs-8c13eb9a"
   },
+  "/do-literature-review-on-ai-752a0db3": {
+    "answered_at_utc": "2026-12-07T05:05:23.834Z",
+    "first_seen_utc": "2026-12-07T05:14:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1103/physrevlett.127.126403",
+        "title": "Learning the Exchange-Correlation Functional from Nature with Fully Differentiable Density Functional Theory",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41467-020-17265-7",
+        "title": "Machine learning accurate exchange and correlation functionals of the electronic density",
+        "year": 2020
+      },
+      {
+        "doi": "10.1021/jacsau.5c00632",
+        "title": "Machine Learning Accurate Exchange–Correlation Potentials for Reducing Delocalization Error in Density Functional Theory",
+        "year": 2025
+      },
+      {
+        "doi": "10.1103/physrevresearch.4.013106",
+        "title": "Machine-learning-based exchange correlation functional with physical asymptotic constraints",
+        "year": 2022
+      },
+      {
+        "doi": "10.1021/acs.jpclett.9b02422",
+        "title": "Machine Learning the Physical Nonlocal Exchange–Correlation Functional of Density-Functional Theory",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s42254-026-00948-3",
+        "title": "Learning density functionals with differentiable DFT",
+        "year": 2026
+      },
+      {
+        "doi": "10.1039/d4cp00878b",
+        "title": "Deep Mind 21 functional does not extrapolate to transition metal chemistry",
+        "year": 2024
+      },
+      {
+        "doi": "10.1103/vm99-khkz",
+        "title": "Machine learning semilocal exchange-correlation functionals for Kohn-Sham density functional theory of the Hubbard model",
+        "year": 2025
+      },
+      {
+        "doi": "10.1103/physrevlett.108.253002",
+        "title": "Finding Density Functionals with Machine Learning",
+        "year": 2012
+      },
+      {
+        "doi": "10.1103/physrevb.110.075130",
+        "title": "Nonlocal machine-learned exchange functional for molecules and solids",
+        "year": 2024
+      },
+      {
+        "doi": "10.1021/acs.jctc.4c00999",
+        "title": "Training Machine-Learned Density Functionals on Band Gaps",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s43588-024-00605-8",
+        "title": "Overcoming the barrier of orbital-free density functional theory for molecular systems using deep learning",
+        "year": 2024
+      },
+      {
+        "doi": "10.1103/physreva.101.050501",
+        "title": "Machine learning exchange-correlation potential in time-dependent density-functional theory",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41467-025-66450-z",
+        "title": "Real-space machine learning of correlation density functionals",
+        "year": 2025
+      },
+      {
+        "doi": "10.1021/acs.jctc.3c00600",
+        "title": "Artificial Neural Network-Based Density Functional Approach for Adiabatic Energy Differences in Transition Metal Complexes",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "machine learning exchange-correlation functional for Kohn-Sham density functional theory",
+      "DM21 deep learning density functional fractional electron fractional spin delocalization error",
+      "local hybrid functional with machine-learned exact exchange energy density and fractional charge constraints",
+      "equivariant message passing neural network representation of electron density for nonlocal density functional",
+      "benchmarking transferability and out-of-distribution failure of machine-learned density functionals for strongly correlated and transition metal systems"
+    ],
+    "question": "Do literature review on AI-inspired XC functional in Kohn-Sham equation. Look for research gaps and novel ideas simulable and publishable. The ideas must be possible to simulate using GPUs/CPUs. You might try different flavours of complicated AI models.",
+    "topics": [
+      "Physics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/do-literature-review-on-ai-752a0db3"
+  },
   "/everyday-prison-abolition-45e67335": {
     "answered_at_utc": "2026-12-07T04:19:41.377Z",
     "first_seen_utc": "2026-12-07T04:23:57Z",
@@ -2021,6 +2116,64 @@
       "Humanities"
     ],
     "url": "https://sci-bot.ru/show-me-the-papers-blending-fdf5bb3b"
+  },
+  "/the-rooster-prince-85a7c08c": {
+    "answered_at_utc": "2026-12-07T05:08:07.662Z",
+    "first_seen_utc": "2026-12-07T05:14:14Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1080/15401383.2015.1130667",
+        "title": "Jewish Stories in Mental Health Counseling",
+        "year": 2016
+      },
+      {
+        "doi": "10.1177/136346159903600401",
+        "title": "Narrative Construction of Distress and Therapy: A Model Based on Work with Ultra-Orthodox Jews",
+        "year": 1999
+      },
+      {
+        "doi": "10.1176/ajp.128.12.1581",
+        "title": "A Precedent for Modern Psychotherapeutic Techniques: One Thousand Years Ago",
+        "year": 1972
+      },
+      {
+        "doi": "10.1515/asch-2019-0009",
+        "title": "Medizin zwischen Mythos und Magie",
+        "year": 2019
+      },
+      {
+        "doi": "10.1353/hbr.2016.0009",
+        "title": "The Lost Princess, A Tale by Rabbi Nachman of Breslav: Reparation of the Soul and the Power of Yearning",
+        "year": 2016
+      },
+      {
+        "doi": "10.1017/s1352465800015253",
+        "title": "The Wonder-Rabbi of Kuzmir as a Behaviour Therapist",
+        "year": 1996
+      },
+      {
+        "doi": "10.1017/s0269889700001939",
+        "title": "Between Sacred and Medical Realities: Culturally Sensitive Therapy with Jewish Ultra-Orthodox Patients",
+        "year": 1995
+      },
+      {
+        "doi": "10.1080/14725886.2017.1351603",
+        "title": "Performing the past in hasidic tales",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "The Rooster Prince, Rabbi Nachman of Bratslav's Hasidic tale, and its interpretation in psychotherapy and psychiatry",
+      "The Turkey Prince tale of Rabbi Nachman of Breslov as a parable about treating mental illness by entering the patient's world",
+      "Rabbi Nachman of Bratslav's stories and their significance for psychoanalysis, literature and narrative theory",
+      "Hasidic parable about a prince who believed he was a rooster and the sage who imitated him until he was cured"
+    ],
+    "question": "The Rooster Prince",
+    "topics": [
+      "Literature"
+    ],
+    "url": "https://sci-bot.ru/the-rooster-prince-85a7c08c"
   },
   "/trichomonad-squirrel-monkeys-dna-extraction-652bff1b": {
     "answered_at_utc": "2026-12-07T00:12:40.577Z",
