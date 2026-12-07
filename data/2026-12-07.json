@@ -675,6 +675,130 @@
     ],
     "url": "https://sci-bot.ru/are-there-any-specific-mathematical-bacf578a"
   },
+  "/artins-primitive-root-conjecture-which-da3e80fa": {
+    "answered_at_utc": "2026-12-07T11:51:17.900Z",
+    "first_seen_utc": "2026-12-07T11:56:19Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s40993-022-00418-6",
+        "title": "Unified treatment of Artin-type problems",
+        "year": 2022
+      },
+      {
+        "doi": "10.1017/s0305004114000450",
+        "title": "Character sums for primitive root densities",
+        "year": 2014
+      },
+      {
+        "doi": "10.1112/s0025579300008159",
+        "title": "An average result for Artin's conjecture",
+        "year": 1969
+      },
+      {
+        "doi": "10.1142/s1793042119501161",
+        "title": "Uniformly counting primes with a given primitive root and in an arithmetic progression",
+        "year": 2019
+      },
+      {
+        "doi": "10.7169/facm/1689",
+        "title": "Optimal groups for the $r$-rank Artin Conjecture",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.jnt.2018.12.005",
+        "title": "An explicit Chebotarev density theorem under GRH",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.ffa.2020.101713",
+        "title": "Artin's primitive root conjecture for function fields revisited",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/0022-314x(83)90039-2",
+        "title": "On Artin's conjecture",
+        "year": 1983
+      },
+      {
+        "doi": "10.4153/cmb-1987-012-5",
+        "title": "Some Remarks on Artin's Conjecture",
+        "year": 1987
+      },
+      {
+        "doi": "10.1006/jnth.2000.2512",
+        "title": "Artin's Conjecture on Average for Composite Moduli",
+        "year": 2000
+      },
+      {
+        "doi": "10.1006/ffta.1995.1030",
+        "title": "On Artin′s Conjecture over Function Fields",
+        "year": 1995
+      },
+      {
+        "doi": "10.1515/crll.2003.022",
+        "title": "On generalizing Artins conjecture on primitive roots to composite moduli",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/j.jnt.2016.06.012",
+        "title": "A multiquadratic field generalization of Artin's conjecture",
+        "year": 2017
+      },
+      {
+        "doi": "10.1017/s0004972719000443",
+        "title": "PRIMES IN ARITHMETIC PROGRESSIONS AND NONPRIMITIVE ROOTS",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.jnt.2019.03.012",
+        "title": "Irregular primes with respect to Genocchi numbers and Artin's primitive root conjecture",
+        "year": 2019
+      },
+      {
+        "doi": "10.1006/jnth.1996.0044",
+        "title": "On the Order of Finitely Generated Subgroups of Q*(modp) and Divisors ofp−1",
+        "year": 1996
+      },
+      {
+        "doi": "10.1006/jnth.1998.2319",
+        "title": "On ther-rank Artin Conjecture, II",
+        "year": 1999
+      },
+      {
+        "doi": "10.1006/jnth.1999.2409",
+        "title": "On Primes in Arithmetic Progression Having a Prescribed Primitive Root",
+        "year": 1999
+      },
+      {
+        "doi": "10.1006/jnth.1999.2470",
+        "title": "A Quadratic Analogue of Artin's Conjecture on Primitive Roots",
+        "year": 2000
+      },
+      {
+        "doi": "10.1090/s0002-9947-1970-0279066-3",
+        "title": "Analogues of Artin’s conjecture",
+        "year": 1970
+      }
+    ],
+    "queries": [
+      "Artin's primitive root conjecture under the generalised Riemann hypothesis for Dirichlet L-functions",
+      "unconditional results Artin primitive root conjecture positive density of primes",
+      "Heath-Brown Artin's conjecture for primitive roots one of 2, 3, 5 is a primitive root modulo infinitely many primes",
+      "Koymans Pagano higher rank Artin primitive root conjecture density of primes",
+      "Artin's primitive root conjecture over number fields Frei Koymans Sofos conditional on generalised Riemann hypothesis",
+      "Hooley's proof of Artin's conjecture requires the Riemann hypothesis only for Dirichlet L-functions rather than for Kummer fields",
+      "doctoral thesis and expository survey on Artin's primitive root conjecture and its generalisations",
+      "Pappalardi density of primes where a finitely generated subgroup contains a primitive root and the r-rank Artin problem",
+      "weaker hypothesis than GRH zero-free region for Dedekind zeta functions of Kummer fields implies positive density of primes with prescribed primitive root",
+      "simultaneous primitive roots Schinzel Wójcik conjecture and Matthews generalisation of Artin's conjecture"
+    ],
+    "question": "Artin's primitive root conjecture: which results need only GRH for Dirichlet L-functions\nAlready have: Hooley 1967, On Artin's conjecture; Moree 2012, Artin's primitive root conjecture: a survey; Moree 2008, prescribed primitive root.\n(1) Which results toward Artin's primitive root conjecture need only the generalised Riemann hypothesis for Dirichlet L-functions, and not the Riemann hypothesis for the Kummer fields Q(ζ\nk\n,\na\n1\n/\nk\n)\nk\n​\t\n ,a \n1/k\n )?\n(2) Which unconditional results (for example for almost all a, or for sets of primes of positive density) are the strongest known?\nCounts as an answer: the theorem or section with a short quote, per sub-question, or NOT FOUND.\nOutput rules: (A) answer each sub-question FOUND (citation + theorem / section number + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 30 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English.",
+    "topics": [
+      "Mathematics"
+    ],
+    "url": "https://sci-bot.ru/artins-primitive-root-conjecture-which-da3e80fa"
+  },
   "/both-kinch-et-al-2016-ad878bbf": {
     "answered_at_utc": "2026-12-07T11:31:47.896Z",
     "first_seen_utc": "2026-12-07T11:36:20Z",
@@ -3705,6 +3829,87 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/itraconazole-topical-creme-for-the-1cc153b2"
+  },
+  "/je-minteresse-aux-rflexes-archaques-635d2b70": {
+    "answered_at_utc": "2026-12-07T11:52:54.344Z",
+    "first_seen_utc": "2026-12-07T11:56:19Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1080/03004430.2025.2596692",
+        "title": "Relationships among integration of Primitive reflexes and motor competence in children",
+        "year": 2025
+      },
+      {
+        "doi": "10.7748/ncyp.2019.e1132",
+        "title": "Retained primitive reflexes in children, clinical implications and targeted home-based interventions",
+        "year": 2020
+      },
+      {
+        "doi": "10.5114/aoms.2016.60503",
+        "title": "Persistence of primitive reflexes and associated motor problems in healthy preschool children",
+        "year": 2018
+      },
+      {
+        "doi": "10.3390/ijerph17218210",
+        "title": "Primitive Reflex Activity in Relation to the Sensory Profile in Healthy Preschool Children",
+        "year": 2020
+      },
+      {
+        "doi": "10.2147/ndt.s49343",
+        "title": "Persisting primitive reflexes in medication-na&iuml;ve girls with attention-deficit and hyperactivity disorder",
+        "year": 2013
+      },
+      {
+        "doi": "10.3389/fpubh.2020.431835",
+        "title": "Persistent Childhood Primitive Reflex Reduction Effects on Cognitive, Sensorimotor, and Academic Performance in ADHD",
+        "year": 2020
+      },
+      {
+        "doi": "10.1177/1367493518760736",
+        "title": "Retained primitive reflexes: Perceptions of parents who have used Rhythmic Movement Training with their children",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s41252-023-00357-y",
+        "title": "Effects of an Exercise Program Based on Rhythmic Movements on Coordination, Motor Control, and Reading Ability in Dyslexic Children: a Case Series",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10803-022-05880-w",
+        "title": "Brief Report: Differential Persistence of Primary Reflexes for Children with Autism Spectrum Disorder: A Systematic Replication",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/03004279.2021.1895276",
+        "title": "Neuromotor readiness for school: the primitive reflex status of young children at the start and end of their first year at school in the United Kingdom",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/19411243.2021.1910606",
+        "title": "Primitive reflex retention and attention among preschool children",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.neurenf.2019.11.003",
+        "title": "Psychomotricité et trouble du déficit de l’attention/hyperactivité : évaluation d’un programme de rééducation basé sur des mises en situation rythmique",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "Quel est l'impact des réflexes archaïques non intégrés sur le développement de l'enfant ?",
+      "Quelle est la prévalence des réflexes primitifs persistants chez les enfants en bonne santé d'âge préscolaire ?",
+      "Les réflexes primitifs persistants sont-ils associés au trouble du déficit de l'attention avec hyperactivité et aux difficultés émotionnelles chez l'enfant ?",
+      "Les programmes de mouvements rythmiques permettent-ils de réintégrer les réflexes primitifs et d'améliorer l'attention et les apprentissages des enfants ?",
+      "Les enfants avec trouble du spectre de l'autisme présentent-ils davantage de réflexes primitifs persistants ?",
+      "Quels signes d'alerte chez l'enfant doivent faire penser à des réflexes primitifs non intégrés lors d'un dépistage ?"
+    ],
+    "question": "Je m'interesse aux réflexes archaïques et aux conséquences sur le développement des enfants quand les reflexes archaïques n'ont pas été bien intégré. \nQue dit la science a propos de l'influence de ses reflexes sur la gestion des émotions, le developpement social, les apprentissages, le developpement moteur ?\nEst-ce un problème qui concerne beaucoup d'enfants ? \nY a-t-il des signes repères qui permettent de se dire qu'un enfant est concerné par ce problème ?\nComment faire pour intégrer correctement les réflexes si c'est effectivement un problème ?",
+    "topics": [
+      "Neuroscience",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/je-minteresse-aux-rflexes-archaques-635d2b70"
   },
   "/latest-books-and-papers-on-f38301ec": {
     "answered_at_utc": "2026-12-07T00:23:51.929Z",
