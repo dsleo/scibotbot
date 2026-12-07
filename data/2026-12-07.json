@@ -1057,5 +1057,403 @@
     "question": "What are your thoughts on TMS (transcranial magnetic stimulation) as a treatment for depression, OCD, ADHD, and nervous system tension? Also, could you tell me what Joyce McDougall, Mark Solms, and Jamieson Webster have to say about somatization?",
     "topics": [],
     "url": "https://sci-bot.ru/what-are-your-thoughts-on-2ec356f2"
+  },
+  "/which-published-papers-used-a-70bdc5a0": {
+    "answered_at_utc": "2026-12-07T00:31:53.006Z",
+    "first_seen_utc": "2026-12-07T01:43:13Z",
+    "lang": "de",
+    "papers": [
+      {
+        "doi": "10.1007/978-1-0716-1948-3_9",
+        "title": "Fluorescent Immunohistochemistry",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.labinv.2023.100175",
+        "title": "Whole-Slide Imaging, Mutual Information Registration for Multiplex Immunohistochemistry and Immunofluorescence",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.xpro.2025.103640",
+        "title": "Protocol for 3D multiplexed fluorescent imaging of pulmonary TB lesions using Opal-TSA dyes for signal amplification",
+        "year": 2025
+      },
+      {
+        "doi": "10.1053/j.semdp.2024.05.001",
+        "title": "Review of immunohistochemistry techniques: Applications, current status, and future perspectives",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41568-023-00657-4",
+        "title": "Multiplex protein imaging in tumour biology",
+        "year": 2024
+      },
+      {
+        "doi": "10.5858/arpa.2014-0083-ra",
+        "title": "Overview of Automated Immunohistochemistry",
+        "year": 2014
+      },
+      {
+        "doi": "10.1179/his.1998.21.2.135",
+        "title": "Automating Special Stains Using a Commercial Autostainer",
+        "year": 1998
+      },
+      {
+        "doi": "10.1016/j.pathol.2017.11.087",
+        "title": "An automated staining protocol for seven-colour immunofluorescence of human tissue sections for diagnostic and prognostic use",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/01478885.2023.2278384",
+        "title": "Immunohistochemistry as an assay",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s43018-023-00590-3",
+        "title": "Shooting for multiplexed pathology with Orion",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.acthis.2018.05.002",
+        "title": "Multiple immunolabeling with antibodies from the same host species in combination with tyramide signal amplification",
+        "year": 2018
+      },
+      {
+        "doi": "10.1002/cac2.12023",
+        "title": "Overview of multiplex immunohistochemistry/immunofluorescence techniques in the era of cancer immunotherapy",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jim.2019.06.011",
+        "title": "Optimisation of multiplex immunofluorescence for a non-spectral fluorescence scanning system",
+        "year": 2019
+      },
+      {
+        "doi": "10.3791/58390",
+        "title": "Automated Multiplex Immunofluorescence Panel for Immuno-oncology Studies on Formalin-fixed Carcinoma Tissue Specimens",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.labinv.2024.102128",
+        "title": "Development of a Multiplex Immunofluorescence Assay for Tumor Microenvironment Studies of Human and Murine Merkel Cell Carcinoma",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10911-021-09479-2",
+        "title": "Characterizing the Tumor Immune Microenvironment with Tyramide-Based Multiplex Immunofluorescence",
+        "year": 2020
+      },
+      {
+        "doi": "10.1002/1878-0261.12764",
+        "title": "A robust multiplex immunofluorescence and digital pathology workflow for the characterisation of the tumour immune microenvironment",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41598-017-13942-8",
+        "title": "Validation of multiplex immunofluorescence panels using multispectral microscopy for immune-profiling of formalin-fixed and paraffin-embedded human tumor tissues",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.ejca.2019.01.051",
+        "title": "Multispectral imaging for quantitative and compartment specific immune profiling of cancer tissue",
+        "year": 2019
+      },
+      {
+        "doi": "10.1186/s40425-016-0115-3",
+        "title": "Multiplexed tissue biomarker imaging",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.ccell.2023.01.010",
+        "title": "Spatial profiling technologies illuminate the tumor microenvironment",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10549-023-06860-z",
+        "title": "Comparison of breast cancer HER-2 receptor testing with immunohistochemistry and in situ hybridization",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/s0168-8278(22)02136-5",
+        "title": "Characterization and clinical correlation of the immune contexture in intrahepatic cholangiocarcinoma using multiplex immunohistochemistry",
+        "year": 2022
+      },
+      {
+        "doi": "10.1038/s41568-025-00872-1",
+        "title": "The immune microenvironment of colorectal cancer",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.humpath.2025.105987",
+        "title": "Immune profiling may improve risk stratification in early-stage colorectal carcinoma",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.oraloncology.2024.107151",
+        "title": "The characterization of tumor immune microenvironment after neoadjuvant immunotherapy in head and neck squamous cell cancer using multiplex immunohistochemistry",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/his.12240",
+        "title": "A novel, automated technology for multiplex biomarker imaging and application to breast cancer",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.tranon.2025.102512",
+        "title": "An anti-CEA affibody showing high-definition staining in human pancreatic cancer tissue sections and selective tumor targeting in vivo",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.modpat.2023.100197",
+        "title": "Multiplex Immunohistochemistry and Immunofluorescence: A Practical Update for Pathologists",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00428-023-03598-3",
+        "title": "Prognostic value and clinicopathological roles of the tumor immune microenvironment in salivary duct carcinoma",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41375-023-01911-2",
+        "title": "Characterization of immune exhaustion and suppression in the tumor microenvironment of splenic marginal zone lymphoma",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.adcanc.2023.100096",
+        "title": "Spatial analysis of the metastatic brain tumor immune and extracellular matrix microenvironment",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s43586-022-00156-0",
+        "title": "Spectral cytometry on highly autofluorescent samples",
+        "year": 2022
+      },
+      {
+        "doi": "10.1038/s41592-021-01203-6",
+        "title": "Spatial omics and multiplexed imaging to explore cancer biology",
+        "year": 2021
+      },
+      {
+        "doi": "10.1039/c9lc00979e",
+        "title": "An integrated microfluidic system for rapid, automatic and high-throughput staining of clinical tissue samples for diagnosis of ovarian cancer",
+        "year": 2020
+      },
+      {
+        "doi": "10.4049/jimmunol.1701262",
+        "title": "Eight-Color Multiplex Immunohistochemistry for Simultaneous Detection of Multiple Immune Checkpoint Molecules within the Tumor Microenvironment",
+        "year": 2018
+      },
+      {
+        "doi": "10.1186/2051-1426-3-s2-p94",
+        "title": "New method for immunoprofiling of the tumor microenvironment of cancer patients by opal multiplex quantitative immunofluorescence (IF) assay",
+        "year": 2015
+      },
+      {
+        "doi": "10.1002/cti2.1183",
+        "title": "Immune contexture analysis in immuno‐oncology: applications and challenges of multiplex fluorescent immunohistochemistry",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.pathol.2017.11.014",
+        "title": "Biomarkers of response and resistance to combined anti-CTLA-4 and anti-PD-1 immunotherapy in melanoma patients utilising multiplex immunofluorescence",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41374-020-0429-0",
+        "title": "Brightfield multiplex immunohistochemistry with multispectral imaging",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.pathol.2023.12.016",
+        "title": "From analog-to-digital: challenges for anatomical pathology",
+        "year": 2024
+      },
+      {
+        "doi": "10.1136/jitc-2023-006923",
+        "title": "Multiplex imaging in immuno-oncology",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41416-024-02882-6",
+        "title": "Spatial analysis by current multiplexed imaging technologies for the molecular characterisation of cancer tissues",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41551-017-0131-8",
+        "title": "Multiplexed imaging for diagnosis and therapy",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/s41592-024-02538-6",
+        "title": "Highly multiplexed imaging in the omics era: understanding tissue structures in health and disease",
+        "year": 2024
+      },
+      {
+        "doi": "10.1586/14737159.2015.1069182",
+        "title": "Recent developments in multiplexing techniques for immunohistochemistry",
+        "year": 2015
+      },
+      {
+        "doi": "10.1038/s41598-019-41119-y",
+        "title": "Ultra-fast and automated immunohistofluorescent multistaining using a microfluidic tissue processor",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s10014-023-00467-4",
+        "title": "Integrated analysis of multiple methods reveals characteristics of the immune microenvironment in medulloblastoma",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41416-023-02331-w",
+        "title": "Immunohistochemical characterisation of the immune landscape in primary uveal melanoma and liver metastases",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41684-023-01228-8",
+        "title": "A novel mouse skin array to study tumor immune phenotypes",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41571-024-00926-7",
+        "title": "Spatial landscapes of cancers: insights and opportunities",
+        "year": 2024
+      },
+      {
+        "doi": "10.4143/crt.2023.1302",
+        "title": "Applicability of Spatial Technology in Cancer Research",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41596-023-00941-5",
+        "title": "Spatial analysis of tissue immunity and vascularity by light sheet fluorescence microscopy",
+        "year": 2024
+      },
+      {
+        "doi": "10.3389/fmolb.2021.674747",
+        "title": "Multiplex Immunofluorescence and Multispectral Imaging: Forming the Basis of a Clinical Test Platform for Immuno-Oncology",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/s1470-2045(10)70009-7",
+        "title": "Multiplexed imaging in cancer diagnosis: applications and future advances",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.canrad.2018.07.031",
+        "title": "Analyse du microenvironnement immunitaire par immunohistochimie multiplex dans le cancer bronchopulmonaire non à petites cellules localement évolué : principes et perspectives",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.modpat.2022.100003",
+        "title": "An Automated Pipeline for Differential Cell Counts on Whole-Slide Bone Marrow Aspirate Smears",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00259-022-05975-7",
+        "title": "New and effective EGFR-targeted fluorescence imaging technology for intraoperative rapid determination of lung cancer in freshly isolated tissue",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s00604-023-05663-9",
+        "title": "Redox-labelled detection probe enabled immunoassay for simultaneous detection of multiple cancer biomarkers",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.aca.2025.343743",
+        "title": "Immunofluorescent analysis of exosomes using a microchip filled with transparent antibody-conjugated beads for breast cancer liquid biopsy",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.microc.2025.114562",
+        "title": "Ultrasensitive multiplexed detection of cancer biomarker proteins using SPR imaging",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41571-024-00946-3",
+        "title": "Molecular imaging supports the development of multispecific cancer antibodies",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.mcpro.2025.101034",
+        "title": "Multi-omics Characterization of Acquired Olaparib Resistance in BRCA1 and BRCA2 Mutant Breast Cancer Cell Lines",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00604-023-05898-6",
+        "title": "“One suction and one extrusion” mode-based wash-free platform for determination of breast cancer cell-derived exosomes",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.intonc.2025.06.001",
+        "title": "A fully automated quantitative analysis method based on deep learning algorithms for immunohistochemical staining expression intensities",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41592-023-01935-7",
+        "title": "Advancing multiplexed imaging for enhanced tissue complexity analysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.xcrm.2024.101740",
+        "title": "The spatial multi-omics revolution in cancer therapy: Precision redefined",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.xpro.2023.102803",
+        "title": "Characterization of immune populations in the tumor microenvironment of diffuse midline glioma orthotopic mouse models by flow cytometry",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Parhelia stainer Akoya Opal multiplex immunofluorescence",
+      "\"Parhelia\" automated slide stainer multiplex immunofluorescence",
+      "Parhelia Biosciences automated multiplex staining instrument Opal",
+      "\"Parhelia\" stainer immunohistochemistry",
+      "automated staining platform for Opal multiplex immunofluorescence in formalin-fixed paraffin-embedded tissues",
+      "Parhelia",
+      "Akoya automated stainer Opal multiplex immunofluorescence instrument",
+      "multiplex immunofluorescence Opal automated staining Leica Bond RX protocol",
+      "review of automated multiplex immunofluorescence staining platforms for tissue biomarkers",
+      "Parhelia staining system multiplex immunofluorescence",
+      "Parhelia automated staining platform",
+      "Parhelia Opal reagents multiplex immunofluorescence staining",
+      "Parhelia Biosciences Inc automated slide staining",
+      "multiplex immunofluorescence automated stainer 2025 cancer tissue",
+      "Opal 7-color Automation IHC Kit Leica BOND RX multiplex immunofluorescence",
+      "Parhelia high-throughput staining instrument spatial biology Opal",
+      "automated multiplex immunofluorescence using Ventana Discovery Ultra and Opal reagents",
+      "Opal multiplex immunofluorescence performed on an automated slide stainer 2024",
+      "tissue sections were stained using a Parhelia automated stainer",
+      "automated 6-plex Opal immunofluorescence protocol BOND RX cancer tissue",
+      "multiplex immunofluorescence on a Leica Bond RX using Opal 7 color kit cancer immunology",
+      "multiplex immunofluorescence using an automated stainer Opal 6-plex tumor microenvironment",
+      "automated immunostainer for Opal multiplex immunofluorescence BOND RX Ventana Discovery comparison",
+      "Leica BOND RX Opal multiplex immunofluorescence validation study tumor tissue",
+      "Opal 7 color automated immunofluorescence on BOND RX colorectal cancer immune microenvironment",
+      "Opal multiplex immunofluorescence BOND RX automated staining in human tumors",
+      "\"Opal 7-Color Automation IHC Kit\" BOND RX multiplex immunofluorescence",
+      "Opal tyramide signal amplification multiplex immunofluorescence tumor immune microenvironment study",
+      "automated multiplex immunohistochemistry Bond RX Opal 7-Color IHC kit spatial analysis",
+      "Ventana Discovery Ultra autostainer Opal multiplex immunofluorescence 7-color protocol",
+      "multiplex immunofluorescence Opal automated stainer cancer tissue biomarker study",
+      "multiplex immunofluorescence Opal 7 color automated staining cancer immunology study",
+      "Opal multiplex quantitative immunofluorescence Vectra automated staining clinical tumor samples",
+      "multiplex immunofluorescence Opal PD-1 PD-L1 spatial proximity melanoma immunotherapy",
+      "BOND RX Opal 7-Color Automation IHC Kit multiplex immunofluorescence protocol cancer",
+      "multiplex immunofluorescence Opal automation in clinical pathology review",
+      "spatial profiling tumor microenvironment multiplex imaging review",
+      "multiplexed imaging for diagnosis and therapy review",
+      "multiplexed immunohistochemistry review automated staining platforms clinical implementation",
+      "tumor immune microenvironment multiplex immunohistochemistry Opal staining clinical tissue",
+      "multiplex immunofluorescence spatial analysis cancer review 2024",
+      "comparison of multiplex immunofluorescence staining platforms Opal automated",
+      "Opal multiplex immunofluorescence BOND RX automated staining platform in cancer research",
+      "multiplex immunofluorescence review techniques applications cancer"
+    ],
+    "question": "Which published papers used a Parhelia stainer with Akoya Opal reagents for multiplex immunofluorescence? Please list each paper with its DOI or link and note the stainer model and Opal kit if reported.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/which-published-papers-used-a-70bdc5a0"
   }
 }
