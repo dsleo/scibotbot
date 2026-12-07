@@ -834,6 +834,70 @@
     ],
     "url": "https://sci-bot.ru/all-preys-of-the-mobula-ed4e6ba4"
   },
+  "/answer-in-english-verify-two-7f8e42e9": {
+    "answered_at_utc": "2026-12-07T20:27:22.102Z",
+    "first_seen_utc": "2026-12-07T20:29:04Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/j.mhpa.2021.100403",
+        "title": "The effects of a single session of mindful exercise on anxiety: A systematic review and meta-analysis",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.mhpa.2014.08.001",
+        "title": "The effect of Tai Chi and Qigong practice on depression and anxiety symptoms: A systematic review and meta-regression analysis of randomized controlled trials",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.ctim.2024.103094",
+        "title": "Effects and safety of the traditional Chinese exercise baduanjin on depression and anxiety in COVID-19 patients: A systematic review and meta-analysis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1186/1472-6882-14-8",
+        "title": "Managing stress and anxiety through qigong exercise in healthy adults: a systematic review and meta-analysis of randomized controlled trials",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s11325-023-02881-6",
+        "title": "Effects of different Chinese traditional exercises on sleep quality and mental health of adults: systematic review and meta-analysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1186/s12906-020-02967-8",
+        "title": "The effect of tai chi and Qigong exercise on depression and anxiety of individuals with substance use disorders: a systematic review and meta-analysis",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.psychres.2021.114046",
+        "title": "The anxiolytic effects of exercise for people with anxiety and related disorders: An update of the available meta-analytic evidence",
+        "year": 2021
+      },
+      {
+        "doi": "10.3390/ijerph17228692",
+        "title": "Comparing Mindful and Non-Mindful Exercises on Alleviating Anxiety Symptoms: A Systematic Review and Meta-Analysis",
+        "year": 2020
+      },
+      {
+        "doi": "10.1089/acm.2007.7166",
+        "title": "Biopsychosocial Effects of\n                    Qigong\n                    as a Mindful Exercise for People with Anxiety Disorders: A Speculative Review",
+        "year": 2007
+      }
+    ],
+    "queries": [
+      "Wang Qi Dishman qigong exercise anxiety systematic review meta-analysis 2021",
+      "Does qigong exercise reduce anxiety symptoms in adults, and are there meta-analyses published around 2021?",
+      "Which researchers named Wang and Dishman have co-authored reviews on traditional Chinese exercise and mental health outcomes?",
+      "Dishman's 2021 meta-analysis on a single session of mindful exercise and anxiety, and whether any co-author named Wang or Qi contributed to it"
+    ],
+    "question": "Answer in English. Verify two references and report only what the articles themselves state, quoting all numbers exactly.\n\n1) DOI 10.1016/j.mhpa.2021.100403 - \"The effects of a single session of mindful exercise on anxiety: A systematic review and meta-analysis\", Mental Health and Physical Activity, 2021. Give the complete author list in order, volume and article number. Then report: how many Qigong studies and how many total participants; the pooled effect size on anxiety for Qigong, for yoga and for Tai Chi, and whether the Tai Chi effect was statistically significant; what the authors say about the number of studies and their methodological quality; and their conclusion about a single session of mindful exercise.\n\n2) DOI 10.1016/j.mhpa.2014.08.001 - \"The effect of Tai Chi and Qigong practice on depression and anxiety symptoms: a systematic review and meta-regression analysis of randomized controlled trials\", Mental Health and Physical Activity, 2014. Give the complete author list, volume, issue and pages. Then report: the number of RCTs and participants, and how many trials addressed anxiety specifically; the pooled effect sizes for anxiety and for depression; what the meta-regression found about session duration, weekly frequency (specifically whether practicing up to six days per week was associated with larger effects) and intervention length; and whether the authors concluded there was a benefit for anxiety symptoms.\n\n3) Does a 2021 systematic review or meta-analysis on qigong, tai chi or mindful exercise and anxiety exist with authors Wang, Qi and Dishman? If yes, give the DOI and full citation. If not, say so explicitly and state which of the two papers above is most likely being confused with it.",
+    "topics": [
+      "Biomedicine",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/answer-in-english-verify-two-7f8e42e9"
+  },
   "/any-information-on-personal-names-ebe1cca3": {
     "answered_at_utc": "2026-12-07T12:19:12.600Z",
     "first_seen_utc": "2026-12-07T12:26:48Z",
