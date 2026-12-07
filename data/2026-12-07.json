@@ -742,6 +742,126 @@
     ],
     "url": "https://sci-bot.ru/anytime-valid-and-sequential-testing-9a2e55ea"
   },
+  "/anytime-valid-and-sequential-testing-f9dca30d": {
+    "answered_at_utc": "2026-12-07T12:55:34.318Z",
+    "first_seen_utc": "2026-12-07T12:56:34Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/j.spl.2023.109835",
+        "title": "Exact anytime-valid confidence intervals for contingency tables and beyond",
+        "year": 2023
+      },
+      {
+        "doi": "10.1093/jrsssb/qkaf014",
+        "title": "Sequential Monte Carlo testing by betting",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/jrsssb/qkad009",
+        "title": "Estimating means of bounded random variables by betting",
+        "year": 2023
+      },
+      {
+        "doi": "10.1093/biomet/asaf020",
+        "title": "The only admissible way of merging arbitrary e-values",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/biomet/asad057",
+        "title": "E-values as unnormalized weights in multiple testing",
+        "year": 2023
+      },
+      {
+        "doi": "10.1093/jrsssb/qkae011",
+        "title": "Safe testing",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s00362-025-01788-6",
+        "title": "A solution to the p-hacking problem with a general robust significance test under variance uncertainty",
+        "year": 2026
+      },
+      {
+        "doi": "10.1177/096228020000900506",
+        "title": "An overview of group sequential methods in longitudinal clinical trials",
+        "year": 2000
+      },
+      {
+        "doi": "10.1093/biomet/asac064",
+        "title": "Gaussian universal likelihood ratio testing",
+        "year": 2022
+      },
+      {
+        "doi": "10.3758/s13423-020-01803-x",
+        "title": "Why optional stopping can be a problem for Bayesians",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.spl.2025.110462",
+        "title": "A new and flexible class of sharp asymptotic time-uniform confidence sequences",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/bib/bbad241",
+        "title": "E-value: a superior alternative toP-value and its adjustments in DNA methylation studies",
+        "year": 2023
+      },
+      {
+        "doi": "10.3934/jdg.2014.1.497",
+        "title": "A prequential test for exchangeable theories",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.jclinepi.2023.09.014",
+        "title": "The use of the E-value for sensitivity analysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.ijar.2025.109550",
+        "title": "On the optimality of coin-betting for mean estimation",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Anytime-valid inference using e-values, e-processes and test martingales for sequential hypothesis testing",
+      "Safe testing with e-values and growth-rate optimality: a unified framework for anytime-valid inference",
+      "Combining e-values from independent or dependent tests: merging procedures and their validity",
+      "Game-theoretic statistics and safe anytime-valid inference: a primer on e-processes and confidence sequences",
+      "Vovk and Wang e-values calibration combination and applications",
+      "Tests that remain valid under optional stopping and continuation based on nonnegative supermartingales and betting strategies",
+      "Estimating means of bounded random variables by betting yields tight confidence sequences",
+      "Admissible ways of combining sequential e-values into a single e-value by the martingale method",
+      "E-values can be merged by taking products or weighted averages and calibrated into p-values for testing a single hypothesis",
+      "Safe testing framework with e-values, growth-rate optimality and the optional continuation principle in hypothesis testing",
+      "Time-uniform nonparametric nonasymptotic confidence sequences via mixture martingales for the mean and regression parameters",
+      "A confidence sequence is a sequence of confidence sets that remains valid at arbitrary data-dependent stopping times",
+      "Anytime-valid sequential tests for online controlled experiments and continuous monitoring of A/B tests",
+      "A safe anytime-valid t-test based on e-values with right Haar prior and default Bayes factors",
+      "E-values for clinical trials: anytime-valid inference as an alternative to group sequential designs for interim analyses",
+      "False discovery rate control with e-values and the e-Benjamini-Hochberg procedure under arbitrary dependence",
+      "Universal inference using the split likelihood ratio test statistic as an e-value for composite null hypotheses",
+      "Meta-analysis of replication studies using e-values and the ALL-IN method for anytime-valid evidence synthesis",
+      "Optional stopping during data collection and its effects on p-values, Bayes factors and likelihood ratios in psychology",
+      "Sequential testing of quantiles and other functionals using e-processes and anytime-valid confidence sequences",
+      "Calibrating an e-value into a p-value and merging several e-values into a single e-value using admissible e-merging functions",
+      "Exact anytime-valid tests for small samples using betting on exchangeable or sign-symmetric data",
+      "Sequential monitoring and change detection in public health surveillance using martingale-based anytime-valid tests",
+      "Backtesting risk forecasts and forecast calibration using martingale-based e-values in finance",
+      "A tutorial introduction to e-values and safe anytime-valid testing for applied researchers",
+      "Game-theoretic foundations of probability and finance: developing probability theory through betting games and test martingales",
+      "A survey of sequential analysis covering the sequential probability ratio test, repeated significance testing, alpha spending and confidence sequences",
+      "Online control of false discovery rate in sequential multiple testing with e-values and alpha investing",
+      "Doctoral dissertation on anytime-valid inference, e-values and growth-optimal safe tests",
+      "Review and overview of safe anytime-valid methods: e-values, e-processes, test martingales and confidence sequences for practitioners"
+    ],
+    "question": "Anytime-valid and sequential testing for pre-registered tests that are examined more than once\nKnown but not held (do not re-report): Shafer, Testing by betting.\n(1) Which methods (e-values, e-processes, test martingales, testing by betting, confidence sequences) give valid error control when a pre-registered hypothesis test is looked at several times as data accumulate, and what do they require of the stopping rule?\n(2) How are e-values combined across several independent or dependent tests, and what is the standard guidance for a small number of observations (under 30)?\n(3) Surveys or textbooks that are the standard references for practitioners.\nCounts as an answer: the theorem or section with a short quote, per sub-question, or NOT FOUND.\nOutput rules: (A) answer each sub-question FOUND (citation + theorem / section number + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 30 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English.",
+    "topics": [
+      "Mathematics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/anytime-valid-and-sequential-testing-f9dca30d"
+  },
   "/are-there-any-specific-mathematical-bacf578a": {
     "answered_at_utc": "2026-12-07T07:26:06.772Z",
     "first_seen_utc": "2026-12-07T07:35:07Z",
