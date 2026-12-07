@@ -2923,6 +2923,91 @@
     ],
     "url": "https://sci-bot.ru/find-papers-about-knowledge-collapse-d9a055fc"
   },
+  "/find-recent-peer-reviewed-research-db936d2f": {
+    "answered_at_utc": "2026-12-07T13:56:37.551Z",
+    "first_seen_utc": "2026-12-07T13:57:31Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1080/17480930.2025.2508820",
+        "title": "Optimising bench-level energy distribution based on drilling error measurements in the mining industry",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jrmge.2025.01.024",
+        "title": "Evaluation of rock mass quality and its mechanical properties through digital drilling process monitoring",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.cie.2024.110805",
+        "title": "A framework to define, design and construct digital twins in the mining industry",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10064-023-03429-4",
+        "title": "Evaluating the structure and mechanical properties of deep rock masses based on drilling process monitoring and borehole televiewer",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10462-023-10636-8",
+        "title": "State-of-the-art review of machine learning and optimization algorithms applications in environmental effects of blasting",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.gsme.2024.03.007",
+        "title": "Research progress and prospects of intelligent technology in underground mining of hard rock mines",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11771-024-5699-z",
+        "title": "Enhancing rock fragmentation prediction in mining operations: A Hybrid GWO-RF model with SHAP interpretability",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.tust.2020.103556",
+        "title": "Reduction of tunnel blasting induced ground vibrations using advanced electronic detonators",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s00603-024-03848-z",
+        "title": "Determination of Optimal Burden for Ringhole Blasting in Underground Hard Rock Mining Under Varying Geotechnical Properties",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jsasus.2025.05.003",
+        "title": "Advances in automation and robotics: The state of the emerging future mining industry",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/17480930.2025.2559668",
+        "title": "Simultaneous optimisation of short-term production scheduling with blast block model in open pit mines using a new search algorithm",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s42461-025-01451-6",
+        "title": "Automatic Discontinuity Characterisation Using Structure-from-Motion Multi-View Stereo (SfM-MVS) Photogrammetry in an Underground Mine in Southwestern Ghana",
+        "year": 2026
+      }
+    ],
+    "queries": [
+      "Digital technologies for optimizing underground production blasting and drilling operations",
+      "Digital twin of underground mine and blasting process for production optimization",
+      "Measurement while drilling data analysis to characterize rock mass for blast design in underground mines",
+      "Machine learning and data-driven models for predicting blasting fragmentation and optimizing blast design in mines",
+      "Automation and robotics for drilling and blasting in underground hard rock mining",
+      "Using drill monitoring data to evaluate blasthole quality and improve blasting outcomes",
+      "Integrating drilling and blasting data with 3D block models for short-term mine planning and ore recovery",
+      "Digital electronic detonators and precise initiation timing improve fragmentation and control vibration in underground blasting",
+      "Production drilling data analysis for rock mass characterization and blast design in sublevel caving underground mine",
+      "Post-blast fragmentation measurement using photogrammetry and image analysis for blast performance evaluation in underground mines"
+    ],
+    "question": "Find recent peer-reviewed research on digital technologies used to optimize underground production blasting. Include digital mine planning, automated drilling data acquisition, digital twins, integrated blasting platforms, data analytics and data-driven decision-making. Prioritize scientific publications from 2020 to 2026.",
+    "topics": [
+      "Earth science",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/find-recent-peer-reviewed-research-db936d2f"
+  },
   "/find-xps-of-inorganic-nitride-eb778278": {
     "answered_at_utc": "2026-12-07T09:52:37.289Z",
     "first_seen_utc": "2026-12-07T10:35:47Z",
@@ -3710,6 +3795,97 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/how-does-the-direct-chemotactic-400034f7"
+  },
+  "/how-does-training-of-hrv-2c44c29f": {
+    "answered_at_utc": "2026-12-07T13:49:13.040Z",
+    "first_seen_utc": "2026-12-07T13:57:31Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/j.autneu.2012.05.004",
+        "title": "Heart rate variability during static and dynamic breath-hold dives in elite divers",
+        "year": 2012
+      },
+      {
+        "doi": "10.3357/asem.2142.2008",
+        "title": "Static Apnea Effect on Heart Rate and Its Variability in Elite Breath-Hold Divers",
+        "year": 2008
+      },
+      {
+        "doi": "10.1111/j.1475-097x.2011.01070.x",
+        "title": "Heart rate variability in free diving athletes",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.resp.2023.104168",
+        "title": "Physiological responses during static apnoea efforts in elite and novice breath-hold divers before and after two weeks of dry apnoea training",
+        "year": 2024
+      },
+      {
+        "doi": "10.1515/jcim-2020-0528",
+        "title": "A preliminary systematic review and meta-analysis on the effects of heart rate variability biofeedback on heart rate variability and respiration of athletes",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s10484-023-09605-2",
+        "title": "Influence of Respiratory Frequency of Slow-Paced Breathing on Vagally-Mediated Heart Rate Variability",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/1750984x.2025.2541350",
+        "title": "Monitoring training adaptation: a scoping review of the relationship between self-reported subjective variables and resting vagally-mediated heart rate variability (vmHRV) in adult athletes",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00421-026-06474-5",
+        "title": "A dive into the physiological responses to O2- and CO2-tables in freedivers",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s00421-024-05563-7",
+        "title": "A dive into the physiological responses to maximal apneas, O2 and CO2 tables in apnea novices",
+        "year": 2024
+      },
+      {
+        "doi": "10.1249/mss.0000000000000910",
+        "title": "Individual Endurance Training Prescription with Heart Rate Variability",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s00421-024-05601-4",
+        "title": "Orthostatic testing for heart rate and heart rate variability monitoring in exercise science and practice",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s00421-021-04664-x",
+        "title": "Physiology, pathophysiology and (mal)adaptations to chronic apnoeic training: a state-of-the-art review",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s10484-023-09600-7",
+        "title": "The Effect of Heart Rate Variability Biofeedback on Basketball Performance Tests",
+        "year": 2023
+      },
+      {
+        "doi": "10.3390/su13147775",
+        "title": "Slow-Paced Breathing: Influence of Inhalation/Exhalation Ratio and of Respiratory Pauses on Cardiac Vagal Activity",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "Heart rate variability in freedivers during breath-hold diving and apnea training",
+      "Heart rate variability biofeedback with slow paced breathing to increase vagal tone in athletes",
+      "Physiological responses to CO2 and O2 tables training in freedivers",
+      "Voluntary activation of the diving reflex increases cardiac vagal activity in humans",
+      "Heart rate variability guided training prescription improves endurance training adaptation",
+      "Relationship between resting heart rate variability and breath-hold performance in divers across a training season",
+      "Slow breathing training reduces chemosensitivity and increases breath-hold duration in divers"
+    ],
+    "question": "How does training of HRV should be for a Freediving?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/how-does-training-of-hrv-2c44c29f"
   },
   "/how-mechanically-stable-would-be-1fab95c7": {
     "answered_at_utc": "2026-12-07T09:29:13.164Z",
@@ -6503,6 +6679,114 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/research-if-mesh-networks-would-0f0e37a8"
+  },
+  "/restauration-herbier-marin-dans-la-f06fe821": {
+    "answered_at_utc": "2026-12-07T13:54:01.034Z",
+    "first_seen_utc": "2026-12-07T13:57:31Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1016/j.jhazmat.2024.133863",
+        "title": "Restoration of degraded estuarine and marine ecosystems: A systematic review of rehabilitation methods in Europe",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/0044-8486(74)90032-5",
+        "title": "Transplantation of the seagrass Thalassia testudinum König",
+        "year": 1974
+      },
+      {
+        "doi": "10.1016/s0304-3770(96)01068-6",
+        "title": "Leaf dimensions of transplants of Thalassia testudinum in a Mexican Caribbean reef lagoon",
+        "year": 1996
+      },
+      {
+        "doi": "10.1017/s1755267213000961",
+        "title": "Occurrence of the alien seagrass Halophila stipulacea in Martinique (French West Indies)",
+        "year": 2013
+      },
+      {
+        "doi": "10.3389/fmars.2020.00300",
+        "title": "The Tropical Seagrass Halophila stipulacea: Reviewing What We Know From Its Native and Invasive Habitats, Alongside Identifying Knowledge Gaps",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.marpolbul.2019.110578",
+        "title": "Taking advantage of seagrass recovery potential to develop novel and effective meadow rehabilitation methods",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.scitotenv.2025.179325",
+        "title": "Meta-analysis reveals the effectiveness and best practices for the iconic Mediterranean seagrass restoration",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ecss.2025.109353",
+        "title": "Ecological restoration measures for shallow coastal habitats of the Baltic Sea and the Skagerrak – effectiveness, costs and knowledge gaps",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/0304-3770(79)90062-7",
+        "title": "The flowering and fruiting of restored Thalassia beds: A preliminary note",
+        "year": 1979
+      },
+      {
+        "doi": "10.1016/0304-3770(80)90037-6",
+        "title": "Occurrence of seeds and seedlings of Thalassia testudinum banks ex König in the Florida keys (U.S.A.)",
+        "year": 1980
+      },
+      {
+        "doi": "10.1111/1365-2745.13021",
+        "title": "Megaherbivores may impact expansion of invasive seagrass in the Caribbean",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.aquabot.2012.06.007",
+        "title": "Effects of the invasive seagrass Halophila stipulacea on the native seagrass, Syringodium filiforme, and associated fish and epibiota communities in the Eastern Caribbean",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.jembe.2013.03.014",
+        "title": "Variability in herbivory in subtropical seagrass ecosystems and implications for seagrass transplanting",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.marenvres.2024.106918",
+        "title": "Different thermal regimes and susceptibility to herbivory do not constrain seagrass seedling restoration",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.marpolbul.2021.112646",
+        "title": "Selection of parameters for seagrass management: Towards the development of integrated indicators for French Antilles",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.ecss.2026.109762",
+        "title": "Increasing ocean temperature reduces primary productivity in three Caribbean seagrass species: implications for future ecosystem function",
+        "year": 2026
+      },
+      {
+        "doi": "10.1186/s12870-022-03647-0",
+        "title": "Sand supplementation favors tropical seagrass Thalassia hemprichii in eutrophic bay: implications for seagrass restoration and management",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "méthodes de restauration des herbiers marins dans les Caraïbes",
+      "transplantation de Thalassia testudinum pour restaurer les herbiers marins tropicaux",
+      "Halophila stipulacea espèce invasive dans les Caraïbes expansion des herbiers marins",
+      "efficacité des techniques de restauration des herbiers marins tropicaux par boutures et semis",
+      "restauration des herbiers marins aux Antilles retours d'expérience et recommandations pour la gestion côtière",
+      "propagation par graines et semis pour restaurer les herbiers tropicaux de Thalassia",
+      "facteurs de réussite et d'échec de la transplantation d'herbiers marins : choix du site, herbivorie et substrat",
+      "herbiers marins de Martinique état des lieux et pressions anthropiques sur les prairies sous-marines des Petites Antilles"
+    ],
+    "question": "restauration herbier marin dans la Caraibes sans oublier le cas d'Halophila stupilaceae, connaitre les méthodes de restaurations d'herbe a tortue et lamentin pour un projet en Martinique",
+    "topics": [
+      "Earth science",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/restauration-herbier-marin-dans-la-f06fe821"
   },
   "/revue-de-littrature-sur-les-d0432832": {
     "answered_at_utc": "2026-12-07T09:39:08.385Z",
