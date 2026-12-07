@@ -1782,6 +1782,82 @@
     ],
     "url": "https://sci-bot.ru/how-stable-is-the-pvd-aa70319f"
   },
+  "/how-to-download-multiple-papers-bd68d758": {
+    "answered_at_utc": "2026-12-07T08:49:19.522Z",
+    "first_seen_utc": "2026-12-07T08:55:32Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/10920277.2024.2416903",
+        "title": "NLP-Powered Repository and Search Engine for Academic Papers: A Case Study on Cyber Risk Literature with CyLit",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/15424065.2012.651576",
+        "title": "Making Bibliographic Researchers More Efficient: Tools for Organizing and Downloading PDFs, Part 1",
+        "year": 2012
+      },
+      {
+        "doi": "10.1093/grurint/ikaf029",
+        "title": "The Paradox of Lawful Text and Data Mining? Some Experiences from the Research Sector and Where We (Should) Go from Here",
+        "year": 2025
+      },
+      {
+        "doi": "10.6017/ital.v38i3.11009",
+        "title": "Assessing the Effectiveness of Open Access Finding Tools",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.infsof.2023.107251",
+        "title": "Retrieving arXiv, SocArXiv, and SSRN metadata for initial review screening",
+        "year": 2023
+      },
+      {
+        "doi": "10.3390/publications7010018",
+        "title": "Seeking, Reading, and Use of Scholarly Articles: An International Study of Perceptions and Behavior of Researchers",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/07317131.2020.1810442",
+        "title": "Comparing Open Access Search Tools to Improve Interlibrary Loan Fulfillment Efficiency",
+        "year": 2020
+      },
+      {
+        "doi": "10.1087/20120106",
+        "title": "Journal article mining: the scholarly publishers' perspective",
+        "year": 2012
+      },
+      {
+        "doi": "10.1007/s42979-023-01687-3",
+        "title": "PubExN: An Automated PubMed Bulk Article Extractor with Affiliation Normalization Package",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jclinepi.2022.10.009",
+        "title": "Deduplicating records in systematic reviews: there are free, accurate automated ways to do so",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s13042-022-01710-8",
+        "title": "Leveraging deep learning for automatic literature screening in intelligent bibliometrics",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "Automated crawling and downloading of full-text scientific articles for building a literature corpus",
+      "Reference management software such as Zotero for organizing and retrieving PDF full texts of scientific papers",
+      "Text and data mining licences and copyright exceptions for bulk downloading full-text scholarly articles",
+      "OpenAlex and Unpaywall open scholarly metadata services for discovering open access full text locations",
+      "How researchers obtain full-text articles through Sci-Hub, ResearchGate or interlibrary loan",
+      "Publisher application programming interfaces providing programmatic access to full-text articles for text mining",
+      "Reproducible systematic literature search across multiple bibliographic databases with deduplication and screening workflow"
+    ],
+    "question": "how to download multiple papers",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/how-to-download-multiple-papers-bd68d758"
+  },
   "/i-need-raw-genomic-integration-8ea265bd": {
     "answered_at_utc": "2026-12-07T02:13:13.616Z",
     "first_seen_utc": "2026-12-07T02:13:20Z",
