@@ -89,6 +89,96 @@
     ],
     "url": "https://sci-bot.ru/369-does-psychoanalysis-actually-help-d31f5c80"
   },
+  "/ai-text-detection-2258ed6c": {
+    "answered_at_utc": "2026-12-07T06:03:21.710Z",
+    "first_seen_utc": "2026-12-07T06:04:21Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.cosrev.2025.100793",
+        "title": "AI-generated text detection: A comprehensive review of methods, datasets, and applications",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/03007995.2024.2310086",
+        "title": "Between human and AI: assessing the reliability of AI text detection tools",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/wifs58808.2023.10374576",
+        "title": "Three Bricks to Consolidate Watermarks for Large Language Models",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10462-025-11222-w",
+        "title": "Building intelligence identification system via large language model watermarking: a survey and beyond",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10772-024-10144-2",
+        "title": "Robustness of generative AI detection: adversarial attacks on black-box neural text detectors",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/icme55011.2023.00484",
+        "title": "Adversarial Attacks on Generated Text Detectors",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.patter.2023.100779",
+        "title": "GPT detectors are biased against non-native English writers",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.xcrp.2023.101769",
+        "title": "Perfect detection of computer-generated text faces fundamental challenges",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41562-026-02420-9",
+        "title": "Why artificial intelligence detectors could penalize academic writing",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.nexres.2026.101396",
+        "title": "AI detecting AI in academic writing: Why most AI detector findings are false",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s40979-023-00146-z",
+        "title": "Testing of detection tools for AI-generated text",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10758-025-09884-0",
+        "title": "Efficacy of AI-Text Detection Tools in Distinguishing Student-Produced, AI-Edited, and AI-Generated Essays",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10115-025-02637-6",
+        "title": "Synergizing linguistic features and transformer networks for detecting AI-generated text",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s00701-025-06622-4",
+        "title": "Can we trust academic AI detective? Accuracy and limitations of AI-output detectors",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "How can AI-generated text be reliably detected, and what are the main methods and their limitations?",
+      "Statistical watermarking of large language model outputs for reliable detection of machine-generated text",
+      "Paraphrasing attacks and adversarial evasion defeat machine-generated text detectors",
+      "AI text detectors falsely flag writing by non-native English speakers as AI-generated",
+      "Zero-shot detection of machine-generated text using log-likelihood curvature and cross-perplexity of two language models",
+      "Systematic comparison of commercial AI writing detection tools accuracy on student essays and academic texts"
+    ],
+    "question": "ai text detection",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/ai-text-detection-2258ed6c"
+  },
   "/anytime-valid-and-sequential-testing-9a2e55ea": {
     "answered_at_utc": "2026-12-07T01:32:55.652Z",
     "first_seen_utc": "2026-12-07T01:33:19Z",
@@ -2284,6 +2374,79 @@
       "Earth science"
     ],
     "url": "https://sci-bot.ru/search-for-recent-studies-published-9ebaffd0"
+  },
+  "/seeking-bio-or-auto-biography-da2d565f": {
+    "answered_at_utc": "2026-12-07T06:00:11.660Z",
+    "first_seen_utc": "2026-12-07T06:04:21Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/09608788.2024.2325391",
+        "title": "Contested spiritualism: Ravaisson’s\n            French Philosophy in the Nineteenth Century",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/09608788.2020.1748566",
+        "title": "Théodule Ribot and the spiritualist tradition: the philosophical roots of scientific psychology",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/0964704x.2019.1683434",
+        "title": "Matter over mind? The rise and fall of phrenology in nineteenth-century France",
+        "year": 2019
+      },
+      {
+        "doi": "10.5840/philtoday19681235",
+        "title": "French Spiritualism: background and basic tenets",
+        "year": 1968
+      },
+      {
+        "doi": "10.5840/newscholas194115215",
+        "title": "French Spiritualism",
+        "year": 1941
+      },
+      {
+        "doi": "10.1017/s1026881200042896",
+        "title": "Notice sur la vie et les travaux de M. Gustave Ador, par M. Charles Lyon-Caen, Secrétaire perpétuel de l'Académie des Sciences morales et politiques. — Paris, Firmin-Didot, 1929. In-40 (230×283), 36 p.",
+        "year": 1930
+      },
+      {
+        "doi": "10.1353/hph.0.0033",
+        "title": "The Effects of the Agrégation de Philosophie on Twentieth-Century French Philosophy",
+        "year": 2008
+      },
+      {
+        "doi": "10.7208/chicago/9780226855882.001.0001",
+        "title": "The Sciences of the Soul",
+        "year": 2011
+      },
+      {
+        "doi": "10.1080/00033790.2023.2200716",
+        "title": "Analytical essay on the faculties of the soul",
+        "year": 2023
+      },
+      {
+        "doi": "10.5840/chiasmi2000276",
+        "title": "Le philosophe et la psychologie",
+        "year": 2000
+      }
+    ],
+    "queries": [
+      "biography of Adolphe Garnier French philosopher Traité des facultés de l'âme",
+      "Adolphe Garnier faculty psychology spiritualism nineteenth-century French philosophy history",
+      "Adolphe Garnier critique of phrenology and the study of the brain in 1830s France",
+      "Who was Adolphe Garnier and what did he contribute to nineteenth-century French philosophy and psychology?",
+      "the eclectic school's theory of the faculties of the soul in nineteenth-century French spiritualism",
+      "Adolphe Garnier professor of philosophy Sorbonne nineteenth century career academic biography notice",
+      "the teaching of philosophy in French lycées and the agrégation in the nineteenth century",
+      "How did nineteenth-century French philosophers such as Adolphe Garnier classify the faculties of the soul?",
+      "Traité des facultés de l'âme 1852 spiritualist psychology of the will, freedom and the self in France"
+    ],
+    "question": "seeking bio- or auto- biography on adolphe garnier",
+    "topics": [
+      "Philosophy"
+    ],
+    "url": "https://sci-bot.ru/seeking-bio-or-auto-biography-da2d565f"
   },
   "/self-assembling-biomachines-585dc163": {
     "answered_at_utc": "2026-12-07T04:01:40.078Z",
