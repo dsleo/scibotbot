@@ -13306,6 +13306,81 @@
     ],
     "url": "https://sci-bot.ru/type-dtablissement-priv-vs-public-607620f7"
   },
+  "/verify-these-4-citing-claims-a5e80a8f": {
+    "answered_at_utc": "2026-12-07T22:09:09.252Z",
+    "first_seen_utc": "2026-12-07T22:09:28Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1534/genetics.106.059238",
+        "title": "Using Substrate-Binding Variants of the cAMP-Dependent Protein Kinase to Identify Novel Targets and a Kinase Domain Important for Substrate Interactions in Saccharomyces cerevisiae",
+        "year": 2006
+      },
+      {
+        "doi": "10.1534/genetics.109.102178",
+        "title": "Distal Recognition Sites in Substrates Are Required for Efficient Phosphorylation by the cAMP-Dependent Protein Kinase",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.jmb.2023.167999",
+        "title": "Novel LRR-ROC Motif That Links the N- and C-terminal Domains in LRRK2 Undergoes an Order–Disorder Transition Upon Activation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1371/journal.pone.0004746",
+        "title": "Identifying Critical Non-Catalytic Residues that Modulate Protein Kinase A Activity",
+        "year": 2009
+      },
+      {
+        "doi": "10.1038/nature08902",
+        "title": "RAF inhibitors transactivate RAF dimers and ERK signalling in cells with wild-type BRAF",
+        "year": 2010
+      },
+      {
+        "doi": "10.1073/pnas.1111239108",
+        "title": "Chemical genetic strategy for targeting protein kinases based on covalent complementarity",
+        "year": 2011
+      },
+      {
+        "doi": "10.1074/jbc.m805862200",
+        "title": "Contribution of Non-catalytic Core Residues to Activity and Regulation in Protein Kinase A",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/s0022-2836(03)00518-7",
+        "title": "Mutants of Protein Kinase A that Mimic the ATP-binding Site of Protein Kinase B (AKT)",
+        "year": 2003
+      },
+      {
+        "doi": "10.1002/iub.2253",
+        "title": "Emerging roles of the αC‐β4 loop in protein kinase structure, function, evolution, and disease",
+        "year": 2020
+      },
+      {
+        "doi": "10.1371/journal.pbio.1001680",
+        "title": "Deciphering the Structural Basis of Eukaryotic Protein Kinase Regulation",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/s0021-9258(18)31532-1",
+        "title": "Rational scanning mutagenesis of a protein kinase identifies functional regions involved in catalysis and substrate interactions",
+        "year": 1991
+      }
+    ],
+    "queries": [
+      "Which residues form the hydrophobic shell (SH1, SH2, SH3) around the adenine ring of ATP in the protein kinase A catalytic subunit, and is the gatekeeper residue M120 part of it?",
+      "Has the phenylalanine 100 to alanine mutation in the alphaC-beta4 loop of the cAMP-dependent protein kinase catalytic subunit been described and characterized?",
+      "Is the alphaC-beta4 loop of the kinase N-terminal lobe a hotspot for oncogenic mutations in the epidermal growth factor receptor and other tyrosine kinases?",
+      "Deciphering the structural basis of eukaryotic protein kinase regulation: hydrophobic core, regulatory spine and shell residues that surround the adenine ring, and effects of their mutation on activity and disease",
+      "Rational scanning mutagenesis of protein kinase A identifying residues in the alphaC-beta4 loop and adenine binding pocket that affect catalysis and substrate interactions",
+      "Experimental mutation of the HxN histidine/phenylalanine in the alphaC-beta4 loop of PKA or EGFR and its effect on ATP binding, C-helix positioning and kinase activity"
+    ],
+    "question": "Verify these 4 citing claims from a structural biology paper on the protein kinase A (PKA) catalytic subunit against the cited primary sources. For each, give: (a) verdict (SUPPORTED, PARTIALLY SUPPORTED, UNSUPPORTED, CONTRADICTED); (b) what the source actually studied and found; and (c) verbatim quotes or numbers. If any cited table, equation, or figure is unreadable or inaccessible, flag it rather than guessing.\n\n1. Claim: \"Another mutation that lies in the alphaC-beta4 loop, F100A, was recently described\"\nCited: Deminoff et al. (2006), Genetics 173:1909-1917 (10.1534/genetics.106.059238); Deminoff et al. (2009), Genetics 182:529-539 (10.1534/genetics.109.102178). Check whether either describes or tests F100A (or its yeast Tpk1 equivalent) in the alphaC-beta4 loop.\n\n2. Claim: \"H158 is conserved as a histidine or phenylalanine in most kinases and in the EGF receptor and in other tyrosine kinases this region is a hot spot for oncogenic mutations\"\nCited: Weng et al. (2023), J. Mol. Biol. 435:167999 (10.1016/j.jmb.2023.167999). Check whether it studies EGFR, tyrosine kinases, H158, or oncogenic mutations in that region.\n\n3. Claim: \"When all of the residues comprising the hydrophobic shell around the adenine ring of ATP were mutated to alanine, and analyzed in a yeast screen, only two were found to block viability, F327 and L173\"\nCited: Kennedy et al. (2009), PLoS ONE 4:e4746 (10.1371/journal.pone.0004746). Check which exact residues were mutated to alanine and whether only F327 and L173 blocked viability.\n\n4. Claim: \"This hydrophobic residue also touches the well-studied gate-keeper residue, which in PKA is M120; the gatekeeper is another shell residue (SH3)\"\nCited: Poulikakos et al. (2010), Nature 464:427-430 (10.1038/nature08902); Garske et al. (2011), PNAS 108:15046-15052 (10.1073/pnas.1111239108). Check whether either defines PKA M120 or the gatekeeper as \"shell residue (SH3)\".",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-these-4-citing-claims-a5e80a8f"
+  },
   "/voici-mon-thme-de-recherche-5b0d10ec": {
     "answered_at_utc": "2026-12-07T07:19:35.317Z",
     "first_seen_utc": "2026-12-07T07:24:46Z",
