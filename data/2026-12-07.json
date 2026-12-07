@@ -2575,6 +2575,96 @@
     ],
     "url": "https://sci-bot.ru/psychology-of-the-format-of-58fff7aa"
   },
+  "/search-for-recent-scientific-studies-59094b16": {
+    "answered_at_utc": "2026-12-07T07:45:07.945Z",
+    "first_seen_utc": "2026-12-07T07:54:43Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/j.ijimpeng.2022.104367",
+        "title": "Numerical study on blast-induced fragmentation in deep rock mass",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.compgeo.2024.106404",
+        "title": "Numerical study on the dynamic fragmentation of rock under cyclic blasting and different in-situ stresses",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.simpat.2020.102119",
+        "title": "Numerical simulation of rock mass blasting using particle flow code and particle expansion loading algorithm",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.simpat.2022.102686",
+        "title": "Numerical simulation of rock mass blasting vibration using particle flow code and particle expansion loading algorithm",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.engfracmech.2025.111251",
+        "title": "Numerical study on rock blasting fragmentation under the coupling effect of strength and environmental factors",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.compgeo.2023.105271",
+        "title": "Development of a finite-discrete element method with finite-strain elasto-plasticity and cohesive zone models for simulating the dynamic fracture of rocks",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.simpat.2024.102975",
+        "title": "Three-dimensional finite element simulation and reconstruction of jointed rock masses for bench blasting",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.engfracmech.2023.109727",
+        "title": "Numerical modelling of rock fragmentation under high in-situ stresses and short-delay blast loading",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.simpat.2025.103079",
+        "title": "Peridynamics simulating of dynamics crack propagation in rock mass under blasting load",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s42461-023-00899-8",
+        "title": "Optimization of Blast Design Parameter for Ring Blasting in Underground Hard Rock Mine Using Numerical Simulation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.tust.2020.103352",
+        "title": "Numerical simulation of blasting in confined fractured rocks using an immersed-body fluid-solid interaction model",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s40571-015-0053-8",
+        "title": "Numerical study of contributions of shock wave and gas penetration toward induced rock damage during blasting",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/s11043-023-09597-w",
+        "title": "Dynamic damage and fracture characteristics of granite under cyclic impact simulated with coupled finite-difference and discrete element methods",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.compgeo.2023.105312",
+        "title": "Numerical investigation on rock fragmentation under decoupled charge blasting",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Numerical simulation of underground rock blasting using finite element and discrete element methods",
+      "Particle flow code PFC2D simulation of blasting damage and fragmentation in rock",
+      "Coupled finite-discrete element method FDEM simulation of bench blasting and rock fragmentation",
+      "Coupled SPH-FEM simulation of detonation gas flow and rock fragmentation in blasting",
+      "Computational fluid dynamics modelling of detonation gas penetration into fractures and coupling with rock damage during blasting"
+    ],
+    "question": "Search for recent scientific studies using numerical methods to simulate underground rock blasting. Include finite element methods, discrete element methods, computational fluid dynamics, particle flow codes and coupled numerical approaches. Identify their applications, advantages, limitations and validation methods. Prioritize publications from 2020 to 2026.",
+    "topics": [
+      "Earth science",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/search-for-recent-scientific-studies-59094b16"
+  },
   "/search-for-recent-studies-published-9ebaffd0": {
     "answered_at_utc": "2026-12-07T05:42:51.344Z",
     "first_seen_utc": "2026-12-07T05:44:30Z",
