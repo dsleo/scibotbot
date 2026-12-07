@@ -289,6 +289,114 @@
     ],
     "url": "https://sci-bot.ru/how-stable-is-the-pvd-aa70319f"
   },
+  "/i-need-raw-genomic-integration-8ea265bd": {
+    "answered_at_utc": "2026-12-07T02:13:13.616Z",
+    "first_seen_utc": "2026-12-07T02:13:20Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.ebiom.2018.07.008",
+        "title": "Integration Mapping of piggyBac-Mediated CD19 Chimeric Antigen Receptor T Cells Analyzed by Novel Tagmentation-Assisted PCR",
+        "year": 2018
+      },
+      {
+        "doi": "10.1182/blood.2021010858",
+        "title": "Investigation of product-derived lymphoma following infusion of piggyBac-modified CD19 chimeric antigen receptor T cells",
+        "year": 2021
+      },
+      {
+        "doi": "10.1172/jci86721",
+        "title": "Phase I trials using Sleeping Beauty to generate CD19-specific CAR T cells",
+        "year": 2016
+      },
+      {
+        "doi": "10.1038/s41408-025-01260-6",
+        "title": "Donor-derived CARCIK-CD19 cells engineered with Sleeping Beauty transposon in acute lymphoblastic leukemia relapsed after allogeneic transplantation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/mt.2016.11",
+        "title": "Genome-wide Profiling Reveals Remarkable Parallels Between Insertion Site Selection Properties of the MLV Retrovirus and the piggyBac Transposon in Primary Human CD4+ T Cells",
+        "year": 2016
+      },
+      {
+        "doi": "10.1182/blood.2021010813",
+        "title": "Development of CAR T-cell lymphoma in 2 of 10 patients effectively treated withpiggyBac-modified CD19 CAR T cells",
+        "year": 2021
+      },
+      {
+        "doi": "10.1089/hum.2017.207",
+        "title": "Preclinical Efficacy and Safety of CD19CAR Cytokine-Induced Killer Cells Transfected with Sleeping Beauty Transposon for the Treatment of Acute Lymphoblastic Leukemia",
+        "year": 2018
+      },
+      {
+        "doi": "10.1097/cji.0b013e3181b2914c",
+        "title": "Genome-wide Mapping of PiggyBac Transposon Integrations in Primary Human T Cells",
+        "year": 2009
+      },
+      {
+        "doi": "10.1089/hum.2009.114",
+        "title": "piggyBac\n                    Transposon/Transposase System to Generate CD19-Specific T Cells for the Treatment of B-Lineage Malignancies",
+        "year": 2010
+      },
+      {
+        "doi": "10.1038/mt.2011.129",
+        "title": "Manipulating piggyBac Transposon Chromosomal Integration Site Selection in Human Cells",
+        "year": 2011
+      },
+      {
+        "doi": "10.1371/journal.pone.0112712",
+        "title": "Genomic Analysis of Sleeping Beauty Transposon Integration in Human Somatic Cells",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.omtm.2025.101425",
+        "title": "Generation and GMP scale-up of human CAR-T cells using non-viral Sleeping Beauty transposons for B cell malignances",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jcyt.2015.05.013",
+        "title": "Low-cost generation of Good Manufacturing Practice–grade CD19-specific chimeric antigen receptor–expressing T cells using piggyBac gene transfer and patient-derived materials",
+        "year": 2015
+      },
+      {
+        "doi": "10.1093/nar/gkv017",
+        "title": "Evaluating the potential for undesired genomic effects of the piggyBac transposon system in human cells",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.omtm.2017.12.003",
+        "title": "Enhanced Expression of Anti-CD19 Chimeric Antigen Receptor in piggyBac Transposon-Engineered T Cells",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.jcyt.2019.03.562",
+        "title": "Matched sibling donor-derived piggybac CAR19 T cells induce remission of relapsed/refractory CD19+ malignancy following haematopoietic stem cell transplant",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "Investigation of product-derived lymphoma following infusion of piggyBac-modified CD19 CAR T cells",
+      "piggyBac transposon insertion sites in human CD19 CAR T cells integration site analysis",
+      "T cell lymphoma arising after piggyBac-modified CD19 CAR T cell infusion vector insertion site analysis",
+      "Sleeping Beauty CARCIK-CD19 integration sites in patients with B-cell acute lymphoblastic leukemia",
+      "Sleeping Beauty engineered CAR T cells achieve antileukemic activity without severe toxicities in relapsed refractory B-ALL",
+      "phase I trial of Sleeping Beauty transposon CD19-specific CAR T cells in patients with advanced lymphoid malignancies",
+      "nonviral Sleeping Beauty CD19 CAR cytokine induced killer cells first in human integration site clonal tracking",
+      "sonication linker mediated PCR retrieval of vector integration sites reveals polyclonal repertoire of gene modified T cells",
+      "T cell lymphoma derived from piggyBac transposon modified CAR19 T cell product in a patient insertional mutagenesis case report",
+      "genome-wide integration site profiling of Sleeping Beauty transposon in human hematopoietic stem and progenitor cells",
+      "piggyBac transposon insertion site sequencing dataset deposited in GEO for human primary T cells and hematopoietic cells",
+      "vector integration site sequencing of CAR T cell products and lymphoma clones from patients receiving piggyBac CD19 CAR T cells",
+      "long-term persistence and integration site clonal analysis of transposon engineered CAR T cells in treated patients",
+      "autologous CARCIK-CD19 Sleeping Beauty engineered cytokine induced killer T cells phase 1 dose escalation in B-cell acute lymphoblastic leukemia Milan"
+    ],
+    "question": "I need raw genomic integration-site coordinate lists for two DNA transposons in\nHUMAN cells, from MULTIPLE INDEPENDENT experiments (separate patients, donors,\nor replicate transfections — not one pooled list).\n\nTARGET PAPERS — for each, find and give me the direct download URL of any\nsupplementary table or repository accession (GEO / SRA / BioProject / Zenodo /\nEGA / dbGaP) containing PER-SITE genomic coordinates:\n\npiggyBac\n1. Micklethwaite et al., Blood 2021;138(16):1391-1405.\n   doi 10.1182/blood.2021010858\n   \"Investigation of product-derived lymphoma following infusion of\n   piggyBac-modified CD19 CAR T cells\"\n2. Bishop et al., Blood 2021;138(16):1504-1509. doi 10.1182/blood.2021010813\n3. GEO series GSE58744 (piggyBac insertion sites, human)\n\nSleeping Beauty\n4. FT01 / CARCIK-CD19 trial, Nature Blood Cancer Journal 2025,\n   doi 10.1038/s41408-025-01260-6 — integration sites for 15 patients\n5. Magnani et al., Sleeping Beauty CARCIK-CD19 B-ALL trial (Italian,\n   ~2020-2022) — states data deposited at NCBI; find the accession\n6. Kebriaei et al., J Clin Invest 2016;126(9):3363-3376, doi 10.1172/JCI86721\n\nALSO: search GEO, SRA and BioProject directly for any other HUMAN piggyBac or\nSleeping Beauty integration-site mapping dataset where sites are reported\nSEPARATELY per patient / donor / replicate.\n\nFOR EACH DATASET FOUND, REPORT:\n- citation + DOI\n- accession and/or direct supplementary-file URL\n- genome build (hg19 / hg38 / GRCh37 / GRCh38)\n- how many independent samples, and whether per-sample site lists are separable\n- number of sites per sample\n- file format (xlsx / csv / bed / fastq) and whether coordinates are already\n  called or only raw reads are deposited\n- access level: open, controlled (dbGaP/EGA), or request-only\n\nWHAT I DO NOT WANT: pooled \"all samples combined\" site lists, motif/consensus\nsummaries, chromatin-state analyses, or papers without per-site coordinates.\n\nIf a paper has no deposited per-site data, say so explicitly rather than\nsubstituting a different dataset.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/i-need-raw-genomic-integration-8ea265bd"
+  },
   "/identify-and-critically-summarize-original-f7d6af36": {
     "answered_at_utc": "2026-12-07T01:28:43.562Z",
     "first_seen_utc": "2026-12-07T01:33:19Z",
@@ -1057,6 +1165,78 @@
     "question": "What are your thoughts on TMS (transcranial magnetic stimulation) as a treatment for depression, OCD, ADHD, and nervous system tension? Also, could you tell me what Joyce McDougall, Mark Solms, and Jamieson Webster have to say about somatization?",
     "topics": [],
     "url": "https://sci-bot.ru/what-are-your-thoughts-on-2ec356f2"
+  },
+  "/what-roles-do-basophils-play-f2ba9290": {
+    "answered_at_utc": "2026-12-07T02:04:52.677Z",
+    "first_seen_utc": "2026-12-07T02:13:20Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/cea.13117",
+        "title": "Important and specific role for basophils in acute allergic reactions",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.coi.2014.07.004",
+        "title": "Basophils have emerged as a key player in immunity",
+        "year": 2014
+      },
+      {
+        "doi": "10.1111/all.12072",
+        "title": "Basophils are recruited to inflamed lungs and exacerbate memory <scp>T</scp>h2 responses in mice and humans",
+        "year": 2012
+      },
+      {
+        "doi": "10.1111/j.1365-2567.2011.03530.x",
+        "title": "Understanding the roles of basophils: breaking dawn",
+        "year": 2012
+      },
+      {
+        "doi": "10.1111/j.1749-6632.2010.05918.x",
+        "title": "New insights into basophil biology: initiators, regulators, and effectors of type 2 inflammation",
+        "year": 2011
+      },
+      {
+        "doi": "10.2332/allergolint.08-rai-0059",
+        "title": "New Insights into the Roles for Basophils in Acute and Chronic Allergy",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.jid.2023.12.024",
+        "title": "Basophils Play a Protective Role in the Recovery of Skin Barrier Function from Mechanical Injury in Mice",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jdermsci.2018.03.007",
+        "title": "Recent advancement in the mechanism of basophil activation",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.alit.2017.04.007",
+        "title": "Emerging roles of basophils in allergic inflammation",
+        "year": 2017
+      },
+      {
+        "doi": "10.1155/2016/8232830",
+        "title": "The Evolution of Human Basophil Biology from Neglect towards Understanding of Their Immune Functions",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "What roles do basophils play in acute inflammation?",
+      "Basophils as innate immune cells in acute inflammation and bacterial infection",
+      "Basophils promote neutrophil recruitment and acute lung injury during inflammation",
+      "The role of basophils in sepsis and systemic inflammatory response",
+      "Basophils as initiators and amplifiers of acute inflammation",
+      "Basophil effector mechanisms histamine leukotriene platelet-activating factor in acute inflammation",
+      "Basophils in acute tissue injury and ischemia reperfusion inflammation",
+      "Human basophil activation degranulation and mediator release in allergic inflammation"
+    ],
+    "question": "What roles do basophils play in acute inflammation?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/what-roles-do-basophils-play-f2ba9290"
   },
   "/which-published-papers-used-a-70bdc5a0": {
     "answered_at_utc": "2026-12-07T00:31:53.006Z",
