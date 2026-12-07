@@ -1,4 +1,124 @@
 {
+  "/anytime-valid-and-sequential-testing-9a2e55ea": {
+    "answered_at_utc": "2026-12-07T01:32:55.652Z",
+    "first_seen_utc": "2026-12-07T01:33:19Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1093/biomet/asae066",
+        "title": "Anytime-valid and asymptotically efficient inference driven by predictive recursion",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.spl.2023.109835",
+        "title": "Exact anytime-valid confidence intervals for contingency tables and beyond",
+        "year": 2023
+      },
+      {
+        "doi": "10.1093/jrsssb/qkae011",
+        "title": "Safe testing",
+        "year": 2024
+      },
+      {
+        "doi": "10.1093/biomet/asad057",
+        "title": "E-values as unnormalized weights in multiple testing",
+        "year": 2023
+      },
+      {
+        "doi": "10.1073/pnas.1922664117",
+        "title": "Universal inference",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.spl.2025.110462",
+        "title": "A new and flexible class of sharp asymptotic time-uniform confidence sequences",
+        "year": 2025
+      },
+      {
+        "doi": "10.1214/aos/1176343406",
+        "title": "On Confidence Sequences",
+        "year": 1976
+      },
+      {
+        "doi": "10.1109/sist61657.2025.11139233",
+        "title": "Improvements to sequential approaches in A/B testing",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/07474946.2020.1726686",
+        "title": "Sequential tests of multiple hypotheses controlling false discovery and nondiscovery rates",
+        "year": 2020
+      },
+      {
+        "doi": "10.1093/biomet/asaf020",
+        "title": "The only admissible way of merging arbitrary e-values",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/biomet/asaa027",
+        "title": "Combining p-values via averaging",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.ijar.2007.12.001",
+        "title": "A survey of the theory of coherent lower previsions",
+        "year": 2008
+      },
+      {
+        "doi": "10.1007/s11749-023-00861-2",
+        "title": "Hypothesis testing in adaptively sampled data: ART to maximize power beyond iid sampling",
+        "year": 2023
+      },
+      {
+        "doi": "10.1002/sim.4780131308",
+        "title": "Interim analysis: The alpha spending function approach",
+        "year": 1994
+      },
+      {
+        "doi": "10.1007/s43441-025-00898-5",
+        "title": "Sequential Monitoring of Clinical Trials with Weighted Logrank Test in the Presence of Random Delayed Treatment Effect",
+        "year": 2025
+      },
+      {
+        "doi": "10.1145/3041021.3054196",
+        "title": "A Nonparametric Sequential Test for Online Randomized Experiments",
+        "year": 2017
+      },
+      {
+        "doi": "10.1093/jrsssb/qkae071",
+        "title": "Proposer of the vote of thanks to Grünwald, de Heide, and Koolen and contribution to the Discussion of ‘Safe testing’",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s00362-023-01432-1",
+        "title": "Group sequential tests: beyond exponential family models",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "anytime-valid inference e-values e-processes confidence sequences for testing hypotheses at arbitrary stopping times",
+      "Safe testing with e-values and the GROW criterion for optional stopping and continuation",
+      "Game-theoretic statistics and safe anytime-valid inference: a survey of e-values and test martingales",
+      "E-values: calibration, combination and applications for merging several tests",
+      "Universal inference: valid hypothesis tests and confidence intervals without regularity conditions via split likelihood ratio",
+      "Time-uniform nonparametric confidence sequences via nonnegative supermartingales with boundary crossing probabilities",
+      "Test martingales, Bayes factors and p-values convertibility of evidence in sequential experiments",
+      "False discovery rate control with e-values for multiple hypothesis testing under arbitrary dependence",
+      "How to merge several e-values into a single e-value: product for independent studies and averaging under arbitrary dependence",
+      "A survey of safe anytime-valid inference: e-values, e-processes, confidence sequences and their relation to game-theoretic probability",
+      "Anytime-valid e-value tests with small sample sizes: power and practical guidance when fewer than 30 observations are available",
+      "Group sequential clinical trial designs with alpha spending functions for pre-specified interim analyses and repeated looks at accumulating data",
+      "Anytime-valid log-rank test and e-values for clinical trials and survival analysis under continuous monitoring",
+      "Always valid inference for continuous monitoring of online A/B tests with mixture sequential probability ratio and confidence sequences",
+      "Sample size planning and expected stopping time for safe e-value tests: how much data is needed to reject with a GROW e-variable",
+      "A review and practical introduction to sequential tests that remain valid under optional stopping for applied researchers"
+    ],
+    "question": "Anytime-valid and sequential testing for pre-registered tests that are examined more than once\nKnown but not held (do not re-report): Shafer, Testing by betting.\n(1) Which methods (e-values, e-processes, test martingales, testing by betting, confidence sequences) give valid error control when a pre-registered hypothesis test is looked at several times as data accumulate, and what do they require of the stopping rule?\n(2) How are e-values combined across several independent or dependent tests, and what is the standard guidance for a small number of observations (under 30)?\n(3) Surveys or textbooks that are the standard references for practitioners.\nCounts as an answer: the theorem or section with a short quote, per sub-question, or NOT FOUND.\nOutput rules: (A) answer each sub-question FOUND (citation + theorem / section number + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 30 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English.",
+    "topics": [
+      "Mathematics"
+    ],
+    "url": "https://sci-bot.ru/anytime-valid-and-sequential-testing-9a2e55ea"
+  },
   "/find-papers-about-knowledge-collapse-d9a055fc": {
     "answered_at_utc": "2026-12-07T01:08:28.049Z",
     "first_seen_utc": "2026-12-07T01:13:09Z",
@@ -168,6 +288,103 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/how-stable-is-the-pvd-aa70319f"
+  },
+  "/identify-and-critically-summarize-original-f7d6af36": {
+    "answered_at_utc": "2026-12-07T01:28:43.562Z",
+    "first_seen_utc": "2026-12-07T01:33:19Z",
+    "lang": "pt",
+    "papers": [
+      {
+        "doi": "10.1038/s41598-024-67810-3",
+        "title": "Functional evaluation of germline TP53 variants identified in Brazilian families at-risk for Li–Fraumeni syndrome",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.lana.2024.100982",
+        "title": "Personalized screening strategies for TP53 R337H carriers: a retrospective cohort study of tumor spectrum in Li-Fraumeni syndrome adult carriers",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.xhgg.2023.100244",
+        "title": "Multiple TP53 p.R337H haplotypes and implications for tumor susceptibility",
+        "year": 2024
+      },
+      {
+        "doi": "10.3389/fonc.2022.836937",
+        "title": "Breast Cancer Phenotype Associated With Li-Fraumeni Syndrome: A Brazilian Cohort Enriched by TP53 p.R337H Carriers",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s00438-025-02250-w",
+        "title": "Clinical classification and molecular interpretation of germline pathogenic TP53 variations detected by multigene panel testing in patients with possible cancer predisposition",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41467-025-63528-6",
+        "title": "TP53 variant clusters stratify phenotypic diversity in germline carriers and reveal an osteosarcoma-prone subgroup",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/jnci/djag015",
+        "title": "Urgent need to recognize that disease-causing\n                    TP53\n                    variants with atypical penetrance require distinct clinical recommendations",
+        "year": 2026
+      },
+      {
+        "doi": "10.1093/jncics/pkaf008",
+        "title": "Cancer risk in carriers of TP53 germline variants grouped into different functional categories",
+        "year": 2025
+      },
+      {
+        "doi": "10.1200/jco.2012.46.3711",
+        "title": "Impact of Neonatal Screening and Surveillance for the TP53 R337H Mutation on Early Detection of Childhood Adrenocortical Tumors",
+        "year": 2013
+      },
+      {
+        "doi": "10.3390/cancers11111804",
+        "title": "Penetrance of the TP53 R337H Mutation and Pediatric Adrenocortical Carcinoma Incidence Associated with Environmental Influences in a 12-Year Observational Cohort in Southern Brazil",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s10689-022-00326-9",
+        "title": "Pilot study of the prevalence of autoimmune disorders in Li-Fraumeni syndrome",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "germline TP53 p.R337H mutation Li-Fraumeni syndrome in Brazil",
+      "XAF1 polymorphism modifies age of onset in TP53 p.R337H carriers",
+      "newborn screening population prevalence of TP53 p.R337H carriers in southern Brazil",
+      "clinical surveillance of Li-Fraumeni syndrome TP53 carriers in Brazil whole-body MRI outcomes",
+      "pediatric adrenocortical tumors in Brazil TP53 R337H mutation clinical outcomes and prognosis",
+      "clinical characterization of Brazilian Li-Fraumeni syndrome cohort with TP53 germline variants 2023",
+      "structural and biochemical mechanism of TP53 R337H tetramerization domain pH sensitivity mutant p53",
+      "adrenocortical carcinoma in children with germline TP53 R337H in southern Brazil epidemiology and survival",
+      "prevalence of germline TP53 pathogenic variants in Brazilian patients with early-onset cancer undergoing multigene panel testing",
+      "Bittar germline TP53 variants of uncertain significance in Brazilian families with Li-Fraumeni syndrome",
+      "reproductive and hormonal risk factors for breast cancer in women carrying the TP53 p.R337H founder mutation",
+      "cost-effectiveness of surveillance for TP53 p.R337H carriers in the Brazilian public health system",
+      "Li-Fraumeni syndrome in Brazil familial cancer registry clinical features of TP53 p.R337H families",
+      "cancer incidence in relatives of children with adrenocortical tumors carrying TP53 R337H in Parana Brazil",
+      "variant-specific genotype-phenotype correlations in Li-Fraumeni syndrome large cohort analysis cancer risk by TP53 variant type",
+      "lung cancer risk among TP53 p.R337H mutation carriers in Brazil",
+      "single-center experience of Li-Fraumeni syndrome surveillance in Brazil 2024",
+      "germline TP53 R337H in Brazilian patients with sarcomas and brain tumors prevalence and characteristics",
+      "Iberian origin of the TP53 p.R337H founder mutation in Portuguese and Spanish families",
+      "TP53 p.R337H carriers identified through cascade testing family members cancer risk and outcomes",
+      "choroid plexus carcinoma in Brazilian children and germline TP53 mutations outcomes",
+      "allele frequency of TP53 p.R337H in different regions of Brazil systematic review and meta-analysis",
+      "TP53 p.R337H testing in Brazilian women with early-onset breast cancer frequency and clinical implications",
+      "cohort of TP53 mutation carriers followed at a reference cancer center in southern Brazil long-term follow-up",
+      "prostate cancer and other adult tumors in male carriers of the TP53 p.R337H founder mutation",
+      "conditional pH-dependent destabilization of p53 R337H mutant protein tetramer formation in cells",
+      "genetic testing access and cascade testing for Li-Fraumeni syndrome in the Brazilian public health system",
+      "newborn screening for the TP53 R337H variant in Brazil ethical and implementation considerations"
+    ],
+    "question": "Identify and critically summarize original scientific studies published between January 2022 and December 2026 concerning germline TP53 p.R337H and Li-Fraumeni syndrome in Brazil. Focus on molecular mechanisms, genetic modifiers and haplotypes, penetrance, cancer risk, tumor spectrum, population frequency, clinical surveillance, and genotype-phenotype relationships. For each study, provide the full title, authors, year, journal, DOI or PMID, study design, population, sample size, principal findings, and limitations. Distinguish original research from review articles. Do not invent references or numerical findings, and explicitly indicate when information cannot be verified.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/identify-and-critically-summarize-original-f7d6af36"
   },
   "/latest-books-and-papers-on-f38301ec": {
     "answered_at_utc": "2026-12-07T00:23:51.929Z",
@@ -507,6 +724,122 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/please-pull-the-most-relevant-4be130cc"
+  },
+  "/show-me-the-papers-blending-fdf5bb3b": {
+    "answered_at_utc": "2026-12-07T01:24:36.144Z",
+    "first_seen_utc": "2026-12-07T01:33:19Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1177/1329878x0009400106",
+        "title": "‘McLuhanist’ Societal Projections and Social Theory: Some Reflections",
+        "year": 2000
+      },
+      {
+        "doi": "10.3390/philosophies1020141",
+        "title": "Marshall McLuhan: The Possibility of Re-Reading His Notion of Medium",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/03085140220151855",
+        "title": "Implosion, simulation and the pseudo-event: a critique of McLuhan",
+        "year": 2002
+      },
+      {
+        "doi": "10.1177/0196859909338409",
+        "title": "Grounding Critical Communication Studies: An Inquiry Into the Communication Theory of Karl Marx",
+        "year": 2009
+      },
+      {
+        "doi": "10.1177/1527476417712459",
+        "title": "Literal Media Ecology: Crisis in the Conditions of Production",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/10304319309365595",
+        "title": "Communications and the materialist conception of history: Marx, Innis and technology",
+        "year": 1993
+      },
+      {
+        "doi": "10.3817/0373015075",
+        "title": "McLuhanacy: Counterrevolution in Cultural Theory",
+        "year": 1973
+      },
+      {
+        "doi": "10.22230/cjc.2015v40n4a2948",
+        "title": "The Medium is the Marketplace: Digital Systems and the Intensification of Consumption",
+        "year": 2015
+      },
+      {
+        "doi": "10.1177/1367877914544731",
+        "title": "Leftist vs. (neo)liberal scripts for the (media) future: Enzensberger’s ‘Constituents of a theory of the media’",
+        "year": 2014
+      },
+      {
+        "doi": "10.1080/15456870.2019.1574798",
+        "title": "The message is the medium: immaterialism and McLuhan’s Poetic Excess",
+        "year": 2019
+      },
+      {
+        "doi": "10.1177/027046769801800603",
+        "title": "Digital Technology and the Mythologies of Globalization",
+        "year": 1998
+      },
+      {
+        "doi": "10.1007/s10624-023-09691-y",
+        "title": "Digital dialectics: culture, labor, and power in informational capitalism",
+        "year": 2023
+      },
+      {
+        "doi": "10.1177/0163443711404463",
+        "title": "Audience labor in the new media environment: A Marxian revisiting of the audience commodity",
+        "year": 2011
+      },
+      {
+        "doi": "10.1177/1329878x0009400107",
+        "title": "‘Everyone's Deep Politics Began to Show’: Bursting the Acoustic Space of Herbert M. McLuhan",
+        "year": 2000
+      },
+      {
+        "doi": "10.1080/23808985.2017.1374201",
+        "title": "Critical approaches to communication technology – the past five years",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/13183222.2011.11009057",
+        "title": "Media Studies and the Double Dialectic of Information",
+        "year": 2011
+      },
+      {
+        "doi": "10.1177/13505084231180288",
+        "title": "The passive revolution is televised: The dominant ideology of media capitalism",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/23311983.2023.2224602",
+        "title": "Beyond technophilia: A critique of media globalization",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Blending McLuhan and Marx to critique technological determinism in media theory",
+      "Reconciling McLuhan's medium theory with Marxist political economy of communication",
+      "Baudrillard's critique of Marx and McLuhan in the political economy of the sign and media",
+      "Autonomist Marxist media theory combining McLuhan with Marx's general intellect and cognitive capitalism",
+      "Media ecology lacks a theory of capitalism and class: assessing McLuhan's legacy for critical political economy",
+      "Historical materialism of media technology: means of communication as productive forces and relations of production",
+      "Enzensberger's constituents of a theory of the media and the Marxist critique of McLuhan's electronic consciousness",
+      "Paul Grosswiler argues that McLuhan's method is dialectical and compatible with critical theory and Marxism",
+      "Critique of the global village myth: digital capitalism, class power and technological togetherness",
+      "Dallas Smythe's critique of McLuhan and the blindspot of Western Marxism in audience commodity theory",
+      "Why McLuhan needs Marx: technological determinism and the critique of the political economy of digital media"
+    ],
+    "question": "show me the papers blending mcluhan and marx to discuss media/technology determinism by order of citations",
+    "topics": [
+      "Philosophy",
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/show-me-the-papers-blending-fdf5bb3b"
   },
   "/trichomonad-squirrel-monkeys-dna-extraction-652bff1b": {
     "answered_at_utc": "2026-12-07T00:12:40.577Z",
