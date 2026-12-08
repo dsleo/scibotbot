@@ -90,6 +90,147 @@
     ],
     "url": "https://sci-bot.ru/corticonuclear-corticoreticular-and-reticulonuclear-to-a495e0ca"
   },
+  "/give-me-a-timeline-of-62e3b19e": {
+    "answered_at_utc": "2026-12-08T00:41:30.931Z",
+    "first_seen_utc": "2026-12-08T00:50:03Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/00295450.2024.2365486",
+        "title": "CFD Modeling of Aerosol Transport and Deposition Using a Drift-Flux Model",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s40571-025-01016-w",
+        "title": "Numerical study of thermophoretic deposition of particles in a microchannel with multivibrating elastic ribbons",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/s0017-9310(98)00135-5",
+        "title": "Thermophoretic deposition of small particles in a direct numerical simulation of turbulent channel flow",
+        "year": 1998
+      },
+      {
+        "doi": "10.1016/j.ijthermalsci.2021.107337",
+        "title": "Simulation of unsteady thermal-flow field for modified chemical vapor deposition (MCVD) process",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.jaerosci.2018.11.012",
+        "title": "The role of molecule-surface interaction in thermophoresis of an aerosol particle",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.pnucene.2023.104797",
+        "title": "Study on aerosol thermophoretic force and thermophoresis deposition model in reactor building",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.applthermaleng.2008.05.008",
+        "title": "Thermophoresis of particles in aqueous solution in micro-channel",
+        "year": 2009
+      },
+      {
+        "doi": "10.1007/s41810-024-00232-w",
+        "title": "Numerical Research on Aerosol Transport and Deposition Inside a Heat Exchanger Tube Based on Lagrange Methodology",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.fuel.2023.128360",
+        "title": "A unified model of slagging particle deposition behavior with thermophoresis and dynamic mesh based on OpenFOAM",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.vacuum.2022.111062",
+        "title": "Thermophoretic force on a sphere of arbitrary thermal conductivity in a rarefied gas",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.powtec.2011.03.008",
+        "title": "An integrated theoretical fouling model for convective heating surfaces in coal-fired boilers",
+        "year": 2011
+      },
+      {
+        "doi": "10.1007/s12206-025-0217-2",
+        "title": "Development of a thermophoretic precipitator for direct capture of particles in diesel engine exhaust and analysis of capture mechanism with CFD simulation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.powtec.2022.117616",
+        "title": "Numerical investigation of particle size distribution, particle transport and deposition in a modified chemical vapor deposition process",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.powtec.2014.03.019",
+        "title": "Three-dimensional simulation of multilayer particle deposition in an obstructed channel flow",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.net.2023.04.014",
+        "title": "Improvement and validation of aerosol models for natural deposition mechanism in reactor containment",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.partic.2013.03.004",
+        "title": "Numerical study of aerosol particle deposition in simple and converging–diverging micro-channels with a slip boundary condition at the wall",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.ijheatmasstransfer.2016.04.023",
+        "title": "Analysis of flow induced by temperature fields in ratchet-like microchannels by Direct Simulation Monte Carlo",
+        "year": 2016
+      },
+      {
+        "doi": "10.1063/1.1581555",
+        "title": "Thermophoresis in Rarefied Gas Flows",
+        "year": 2003
+      },
+      {
+        "doi": "10.1080/02786826.2018.1498588",
+        "title": "Thermophoresis at small but finite Péclet numbers",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/02786826.2011.569777",
+        "title": "Thermophoresis of a Spherical Particle: Reassessment, Clarification, and New Analysis",
+        "year": 2011
+      }
+    ],
+    "queries": [
+      "CFD simulation of thermophoretic deposition of aerosol particles in gas flow using ANSYS Fluent",
+      "Numerical simulation of thermophoretic particle deposition in a microchannel using COMSOL Multiphysics",
+      "OpenFOAM simulation of thermophoretic particle deposition in turbulent channel flow",
+      "Thermophoretic force and particle deposition simulation with ANSYS Fluent in a heated tube",
+      "Direct simulation Monte Carlo of thermophoresis of aerosol particles in a gas at low pressure",
+      "COMSOL Multiphysics simulation of thermophoresis particle trajectory in a microfluidic channel with temperature gradient",
+      "Lagrangian particle tracking of thermophoretic deposition in a heat exchanger tube using computational fluid dynamics",
+      "Open source CFD solver for aerosol particle thermophoresis in rarefied gas",
+      "CFD simulation of aerosol deposition in a containment with thermophoresis and diffusiophoresis using OpenFOAM",
+      "Lattice Boltzmann simulation of thermophoretic particle motion in a gas channel",
+      "DSMC calculation of thermophoretic force on a spherical particle in rarefied gas flow",
+      "Computational fluid dynamics simulation of thermophoretic deposition of particles in a turbulent pipe flow",
+      "Numerical study of thermophoretic deposition in laminar tube flow with variable properties",
+      "CFD modeling of particle deposition in ventilation ducts including thermophoresis and turbophoresis",
+      "Numerical simulation of thermophoretic particle deposition in a channel with ribs or obstacles",
+      "Numerical investigation of thermophoretic deposition on heat transfer surfaces in coal-fired boilers",
+      "CFD simulation of thermophoretic particle collection in a thermal precipitator",
+      "Numerical analysis of thermophoretic deposition of nanoparticles in a tube with a temperature gradient",
+      "Three-dimensional CFD simulation of thermophoretic deposition of aerosol particles in a laminar flow reactor",
+      "Lagrangian stochastic simulation of turbulent particle dispersion in the presence of thermophoresis",
+      "CFD analysis of aerosol thermophoretic deposition in a nuclear reactor containment under natural convection",
+      "Numerical simulation of thermophoretic motion of aerosol particles in a microchannel gas flow",
+      "CFD simulation of thermophoretic deposition of fine particles on a cooled cylinder in cross flow",
+      "DSMC simulation of thermal creep and thermophoresis in a microchannel at high Knudsen number",
+      "Lattice Boltzmann method for thermophoretic motion of a spherical particle in a gas",
+      "Numerical solution of thermophoresis of a sphere in a rarefied gas over the whole range of Knudsen number"
+    ],
+    "question": "Give me a timeline of the research that has been done on gas thermophoresis, focusing on SIMULATION. If it's entirely simulation-based, great, and using software like StarCCM+, Ansys, Comsol, and OpenFOAM. Especially from the last 15 years.",
+    "topics": [
+      "Physics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/give-me-a-timeline-of-62e3b19e"
+  },
   "/ptfe-paste-composite-extrusion-1e0e787d": {
     "answered_at_utc": "2026-12-08T00:20:16.898Z",
     "first_seen_utc": "2026-12-08T00:30:50Z",
@@ -361,5 +502,91 @@
       "Earth science"
     ],
     "url": "https://sci-bot.ru/search-for-recent-studies-published-5cf95931"
+  },
+  "/what-is-the-current-research-06ef0477": {
+    "answered_at_utc": "2026-12-08T00:43:43.369Z",
+    "first_seen_utc": "2026-12-08T00:50:03Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1177/0146167217739264",
+        "title": "Interpersonal Processes of Couples’ Daily Support for Goal Pursuit: The Example of Physical Activity",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.cpr.2025.102587",
+        "title": "Dyadic coping and relationship satisfaction among couples with a chronic illness: A meta-analytical actor–partner interdependence model",
+        "year": 2025
+      },
+      {
+        "doi": "10.1037/a0034006",
+        "title": "Common dyadic coping is indirectly related to dietary and exercise adherence via patient and partner diabetes efficacy.",
+        "year": 2013
+      },
+      {
+        "doi": "10.1177/0146167212457075",
+        "title": "Distinguishing Autonomous and Directive Forms of Goal Support",
+        "year": 2012
+      },
+      {
+        "doi": "10.1177/0146167221997630",
+        "title": "The Role of Individual and Dyadic Planning in Couples’ Daily Goal Pursuits",
+        "year": 2021
+      },
+      {
+        "doi": "10.1037/1091-7527.25.2.204",
+        "title": "Couples' support provision during illness: The role of perceived emotional responsiveness.",
+        "year": 2007
+      },
+      {
+        "doi": "10.1177/1049732315583980",
+        "title": "Partner Facilitation and Partner Interference in Individuals’ Weight Loss Goals",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/10428194.2016.1194983",
+        "title": "Dyadic coping of patients with hematologic malignancies and their partners and its relation to quality of life – a longitudinal study",
+        "year": 2016
+      },
+      {
+        "doi": "10.1037/hea0000423",
+        "title": "Effects of dyadic planning on physical activity in couples: A randomized controlled trial.",
+        "year": 2017
+      },
+      {
+        "doi": "10.1111/j.1467-9280.2009.02362.x",
+        "title": "Perceived Support for Promotion-Focused and Prevention-Focused Goals",
+        "year": 2009
+      },
+      {
+        "doi": "10.1037/0022-3514.87.5.631",
+        "title": "A Secure Base: Responsive Support of Goal Strivings and Exploration in Adult Intimate Relationships.",
+        "year": 2004
+      },
+      {
+        "doi": "10.1093/abm/kax047",
+        "title": "Daily Communal Coping in Couples With Type 2 Diabetes: Links to Mood and Self-Care",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "How does partner support and dyadic coping in close relationships affect health-related goal striving and goal attainment?",
+      "What role does positive and negative dyadic coping play in patients' adjustment to chronic illness and health behavior goals?",
+      "Does dyadic coping predict health behavior adherence and illness management in couples facing chronic disease?",
+      "How does partner responsiveness and autonomy support influence emotional experiences and goal progress in personal goal pursuit?",
+      "Does dyadic coping support personal goal progress and positive affect in couples during everyday goal pursuit?",
+      "How do different spousal support behaviors affect negative affect and psychological adjustment during goal pursuit in couples with illness?",
+      "What emotional costs and benefits arise when romantic partners support or undermine personal health goals?",
+      "How are positive and negative dyadic coping related to distress and quality of life in couples coping with cancer?",
+      "Does positive dyadic coping promote physical activity and healthy eating in couples from the general population?",
+      "How does perceived partner support for health goals shape positive and negative affect and goal-related self-conscious emotions?",
+      "How does dyadic coping relate to diabetes distress and self-management behaviors in couples with type 2 diabetes?"
+    ],
+    "question": "What is the current research evidence: how different types of partner support (especiallly dyadic coping) in close relationships may affect the individual's health-related goal striving - that is, self-defined goals that aim to reach health-relevant outcomes: their progress, attainment and associated emotional experiences? Both in general population and in patients with chronic illness.",
+    "topics": [
+      "Psychology",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/what-is-the-current-research-06ef0477"
   }
 }
