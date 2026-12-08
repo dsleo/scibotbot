@@ -6901,6 +6901,88 @@
     ],
     "url": "https://sci-bot.ru/please-provide-a-literature-review-b741d226"
   },
+  "/please-retrieve-some-latest-progresses-5aba01f8": {
+    "answered_at_utc": "2026-12-08T20:55:22.519Z",
+    "first_seen_utc": "2026-12-08T20:58:20Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s00289-025-05937-7",
+        "title": "Polymeric bio-scaffolds in combination with conductive materials for cardiac tissue engineering",
+        "year": 2025
+      },
+      {
+        "doi": "10.1097/mat.0000000000000655",
+        "title": "Biomineralized Conductive PEDOT:PSS-Coated PLA/PHBV/HA Nanofibrous Membranes",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41378-025-00948-w",
+        "title": "PEDOT:PSS-based bioelectronics for brain monitoring and modulation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41928-024-01179-z",
+        "title": "Stable and reliable bio-interfacing electrodes based on conductive hydrogels",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s42114-023-00814-1",
+        "title": "A capacitive polypyrrole-wrapped carbon cloth/bacterial cellulose antibacterial dressing with electrical stimulation for infected wound healing",
+        "year": 2024
+      },
+      {
+        "doi": "10.1002/adhm.202001384",
+        "title": "Conductive Materials for Healing Wounds: Their Incorporation in Electroactive Wound Dressings, Characterization, and Perspectives",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jmbbm.2024.106540",
+        "title": "Biodegradable polyvinyl alcohol/nano-hydroxyapatite composite membrane enhanced by MXene nanosheets for guided bone regeneration",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s00289-022-04616-1",
+        "title": "Fabrication of conductive hybrid scaffold based on polyaniline/polyvinyl alcohol–chitosan nanoparticles for skin tissue engineering application",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.mtbio.2024.101064",
+        "title": "Conductive and alignment-optimized porous fiber conduits with electrical stimulation for peripheral nerve regeneration",
+        "year": 2024
+      },
+      {
+        "doi": "10.1002/jbm.a.37595",
+        "title": "Review on electrically conductive smart nerve guide conduit for peripheral nerve regeneration",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41428-025-01024-w",
+        "title": "Preparation and application of flexible carbon nanofiber membranes via electrospinning: from stress dispersion to multifunctionality",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.eurpolymj.2023.112257",
+        "title": "Carbon nanotube-based biocompatible polymer nanocomposites as an emerging tool for biomedical applications",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "biomedical conductive membranes based on polypyrrole, polyaniline and PEDOT for tissue engineering",
+      "PEDOT:PSS conductive hydrogel bioelectronic interface electrodes for neural recording and stimulation",
+      "polypyrrole conductive membrane for wound healing and antibacterial electrical stimulation",
+      "polyaniline-based electroactive nanofibrous membrane for nerve regeneration and skeletal muscle tissue engineering",
+      "MXene and carbon nanotube incorporated conductive fibrous membranes for bone regeneration and osteogenic differentiation",
+      "electrically conductive polymer nerve guidance conduit with electrical stimulation for peripheral nerve regeneration",
+      "carbon-based conductive biomaterials graphene and carbon nanotube membranes for electroactive tissue engineering and biosensing"
+    ],
+    "question": "Please retrieve some latest progresses regarding biomedical conductive membranes, such as PPy, PANI, PEDOT, and some carbon materials.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/please-retrieve-some-latest-progresses-5aba01f8"
+  },
   "/prise-en-charge-dune-infection-ad813cba": {
     "answered_at_utc": "2026-12-08T04:32:52.904Z",
     "first_seen_utc": "2026-12-08T04:41:18Z",
