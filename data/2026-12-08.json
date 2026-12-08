@@ -1,4 +1,102 @@
 {
+  "/5-search-for-recent-scientific-72bbea4e": {
+    "answered_at_utc": "2026-12-08T08:00:44.107Z",
+    "first_seen_utc": "2026-12-08T08:28:24Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/j.tust.2020.103556",
+        "title": "Reduction of tunnel blasting induced ground vibrations using advanced electronic detonators",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.ijmst.2017.07.004",
+        "title": "Reliability analysis for mine blast performance based on delay type and firing time",
+        "year": 2018
+      },
+      {
+        "doi": "10.1590/s0370-44672013000300016",
+        "title": "A review of the benefits of electronic detonators",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.proeng.2014.09.052",
+        "title": "The Latest Generation of the Electronic System Enhanced Safety and Productivity",
+        "year": 2014
+      },
+      {
+        "doi": "10.1088/1742-6596/1952/3/032008",
+        "title": "Experimental Research on Reasonable Time Difference of Electronic Detonators Based on MATLAB",
+        "year": 2021
+      },
+      {
+        "doi": "10.1371/journal.pone.0212745",
+        "title": "Tunnel millisecond-delay controlled blasting based on the delay time calculation method and digital electronic detonators to reduce structure vibration effects",
+        "year": 2019
+      },
+      {
+        "doi": "10.1088/1742-6596/1682/1/012076",
+        "title": "Research on Underground Remote Control Detonation System",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/emie67682.2025.11369377",
+        "title": "A Clock Calibration Method for Networked Electronic Detonators",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.powtec.2011.04.006",
+        "title": "Characterization of fragment size vis-à-vis delay timing in quarry blasts",
+        "year": 2011
+      },
+      {
+        "doi": "10.1109/icmeas58693.2023.10429834",
+        "title": "Engineering Parameters Affecting Blast-Induced Rock Fragmentation: A Short Review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10064-023-03199-z",
+        "title": "Blasting vibration response and safety control of mountain tunnel",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00603-023-03237-y",
+        "title": "A Case Study on Trim Blast Fragmentation Optimization Using the MBF Model and the MSW Blast Vibration Model at an Open Pit Mine in Canada",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.tust.2021.103975",
+        "title": "Parameter calculation of the initiating circuit with mixed use of nonel detonators and electronic detonators in tunnel controlled-blasting",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.tust.2018.01.014",
+        "title": "Short-delay blasting with single free surface: Results of experimental tests",
+        "year": 2018
+      },
+      {
+        "doi": "10.1002/geot.202200037",
+        "title": "Contribution of modern blasting technology to achieve accurate contour profiles in tunneling",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "electronic detonators timing accuracy fragmentation underground mining blasting",
+      "improving rock fragmentation using electronic detonators in mine blasting case study",
+      "comparison of electronic and non-electric initiation systems in underground mine development blasting productivity",
+      "high-precision electronic detonator delay time optimization for rock damage control in deep underground excavation",
+      "electronic initiation blasting in underground metal mine stope fragmentation oversize boulders reduction",
+      "blast fragmentation size distribution comparison between digital electronic detonators and pyrotechnic delays in quarry production blasting",
+      "digital electronic detonator applications in underground roadway excavation and coal mine blasting vibration control",
+      "precise delay sequencing with electronic detonators in large diameter longhole stoping underground mine",
+      "electronic detonators reduce overbreak and improve tunnel profile smooth blasting contour holes field study"
+    ],
+    "question": "5.\tSearch for recent scientific studies evaluating electronic detonators and advanced initiation systems in underground mining. Focus on timing accuracy, blast sequencing, fragmentation control, vibration reduction, operational efficiency and comparisons with conventional initiation systems. Prioritize publications from 2020 to 2026.",
+    "topics": [
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/5-search-for-recent-scientific-72bbea4e"
+  },
   "/advanced-bamboo-genetic-engineering-desert-0b371901": {
     "answered_at_utc": "2026-12-08T06:26:03.246Z",
     "first_seen_utc": "2026-12-08T06:29:30Z",
@@ -483,6 +581,74 @@
       "Humanities"
     ],
     "url": "https://sci-bot.ru/can-you-explain-to-me-cca1e4b3"
+  },
+  "/cnn-for-radio-signal-recognition-3c8d4b6d": {
+    "answered_at_utc": "2026-12-08T08:04:36.172Z",
+    "first_seen_utc": "2026-12-08T08:28:24Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1109/lwc.2019.2900247",
+        "title": "Spectrum Analysis and Convolutional Neural Network for Automatic Modulation Recognition",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/lcomm.2018.2809732",
+        "title": "Robust Automated VHF Modulation Recognition Based on Deep Convolutional Neural Networks",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/twc.2025.3532438",
+        "title": "A Contrastive Learner for Automatic Modulation Classification",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.phycom.2023.102170",
+        "title": "A lightweight multi-feature fusion structure for automatic modulation classification",
+        "year": 2023
+      },
+      {
+        "doi": "10.1186/s13634-021-00821-8",
+        "title": "Radar signal recognition based on triplet convolutional neural network",
+        "year": 2021
+      },
+      {
+        "doi": "10.1103/xw99-zq7j",
+        "title": "Identification and denoising of radio signals from cosmic-ray air showers using convolutional neural networks",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s11276-023-03241-8",
+        "title": "Slice combination convolutional neural network based radio frequency fingerprint identification for Internet of Things",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10207-023-00801-z",
+        "title": "Radio frequency fingerprinting techniques for device identification: a survey",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10489-022-04374-7",
+        "title": "Enhancing the generalization ability of deep learning model for radio signal modulation recognition",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s13042-025-02608-x",
+        "title": "Modulation recognition based on adaptive denoising residual neural network",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "convolutional neural network for radio signal modulation recognition",
+      "transfer learning and few-shot learning for automatic modulation classification with limited samples",
+      "radio frequency fingerprint identification of wireless devices using convolutional neural networks"
+    ],
+    "question": "cnn for radio signal recognition",
+    "topics": [
+      "Computer science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/cnn-for-radio-signal-recognition-3c8d4b6d"
   },
   "/corticonuclear-corticoreticular-and-reticulonuclear-to-a495e0ca": {
     "answered_at_utc": "2026-12-07T23:54:54.326Z",
@@ -1000,6 +1166,84 @@
       "Earth science"
     ],
     "url": "https://sci-bot.ru/dual-foraging-strategy-in-seabirds-476da199"
+  },
+  "/facteurs-favorisant-la-survenue-de-b68f769f": {
+    "answered_at_utc": "2026-12-08T08:23:00.787Z",
+    "first_seen_utc": "2026-12-08T08:28:24Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1684/mst.2017.0671",
+        "title": "Fréquence de l’ascaridiose chez les enfants",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.trstmh.2008.12.014",
+        "title": "Socio-environmental factors and ascariasis infection among school-aged children in Ilobu, Osun State, Nigeria",
+        "year": 2009
+      },
+      {
+        "doi": "10.1007/s40475-015-0064-9",
+        "title": "Human Ascariasis: Diagnostics Update",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.jped.2024.02.001",
+        "title": "Abdominal complications of ascariasis in childhood",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.micinf.2010.09.012",
+        "title": "Ascaris and ascariasis",
+        "year": 2011
+      },
+      {
+        "doi": "10.1590/s0074-02762003000900008",
+        "title": "Evolution of ascariasis in humans and pigs: a multi-disciplinary approach",
+        "year": 2003
+      },
+      {
+        "doi": "10.1007/s11686-025-01109-9",
+        "title": "Effectiveness of Anthelmintic Therapy and Determinants of Ascaris lumbricoides Infection among School-Aged Children: A Community-Based Cross-Sectional Study in Rural Khyber Pakhtunkhwa, Pakistan",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.parepi.2024.e00379",
+        "title": "Prevalence and associated risk factors of soil-transmitted helminth infections among schoolchildren in Mekan Eyesus town, northwestern Ethiopia",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s12639-024-01681-3",
+        "title": "Are artefacts misleading the diagnosis of Ascaris lumbricoides in microscopy? Observations",
+        "year": 2024
+      },
+      {
+        "doi": "10.1055/s-0037-1599117",
+        "title": "Imaging and Management of Childhood Ascariasis",
+        "year": 2017
+      },
+      {
+        "doi": "10.1017/s0031182009005952",
+        "title": "Predisposition to ascariasis: patterns, mechanisms and implications",
+        "year": 2009
+      },
+      {
+        "doi": "10.2991/jegh.k.190219.001",
+        "title": "Prevalence, Characteristics, Risk Factors, and Impact of Intestinal Parasitic Infections on School Children in Jeddah, Western Saudi Arabia",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "Quels sont les facteurs de risque favorisant la survenue de l'ascaridiose chez les enfants ?",
+      "Quelles sont les méthodes de diagnostic biologique et moléculaire de l'ascaridiose chez l'enfant ?",
+      "histoire de la découverte d'Ascaris lumbricoides et paléoparasitologie de l'ascaridiose",
+      "prévalence de l'ascaridiose et facteurs associés chez les écoliers en zone rurale africaine"
+    ],
+    "question": "facteurs favorisant la survenue de l'ascaridiose chez les anfant donne l'historique les cause facteur favorisants et les different methode de diagnostique",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/facteurs-favorisant-la-survenue-de-b68f769f"
   },
   "/find-peer-reviewed-journal-articles-83fa8785": {
     "answered_at_utc": "2026-12-08T02:40:08.922Z",
@@ -2249,6 +2493,68 @@
       "Humanities"
     ],
     "url": "https://sci-bot.ru/in-qualitative-research-in-the-696a7f5d"
+  },
+  "/in-the-paper-doi-101016s0006-fa8a795a": {
+    "answered_at_utc": "2026-12-08T08:14:47.190Z",
+    "first_seen_utc": "2026-12-08T08:28:24Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/s0006-3495(03)74681-5",
+        "title": "NMR Solution Structure and Topological Orientation of Monomeric Phospholamban in Dodecylphosphocholine Micelles",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/j.ijbiomac.2022.10.164",
+        "title": "Effects of membrane lipids on phospholamban pentameric channel structure and ion transportation mechanisms",
+        "year": 2023
+      },
+      {
+        "doi": "10.1021/ja026507m",
+        "title": "Solid-State NMR and Rigid Body Molecular Dynamics To Determine Domain Orientations of Monomeric Phospholamban",
+        "year": 2002
+      },
+      {
+        "doi": "10.1073/pnas.0904290106",
+        "title": "Structure and topology of monomeric phospholamban in lipid membranes determined by a hybrid solution and solid-state NMR approach",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.bbamem.2024.184370",
+        "title": "Pathological mutations in the phospholamban cytoplasmic region affect its topology and dynamics modulating the extent of SERCA inhibition",
+        "year": 2024
+      },
+      {
+        "doi": "10.1074/jbc.272.24.15061",
+        "title": "Phospholamban Inhibitory Function Is Activated by Depolymerization",
+        "year": 1997
+      },
+      {
+        "doi": "10.1016/j.abb.2025.110432",
+        "title": "Calcium-dependent levels of phospholamban pentamer in native heart membranes reflect interactions of monomers with calcium-free SERCA2a",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.bpj.2019.01.013",
+        "title": "The Phospholamban Pentamer Alters Function of the Sarcoplasmic Reticulum Calcium Pump SERCA",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "NMR structure of monomeric phospholamban in DPC micelles Biophysical Journal 2003",
+      "Monomeric phospholamban AFA mutant structure and function in lipid membranes",
+      "Phospholamban structure in DPC micelles versus lipid bilayers and its regulatory function",
+      "Solid-state NMR and rigid body molecular dynamics determine domain orientations of monomeric phospholamban",
+      "AFA phospholamban mutant is a fully functional stable monomer with inhibitory activity indistinguishable from wild type",
+      "Phospholamban transmembrane cysteine mutants monomeric and functional inhibition of SERCA",
+      "Phospholamban pentamer monomer equilibrium in native heart membranes regulates SERCA"
+    ],
+    "question": "In the paper DOI 10.1016/s0006-3495(03)74681-5 (NMR structure of monomeric phospholamban in DPC micelles, Biophysical Journal 2003), what are the main claims, and exactly what experimental evidence supports each one? Give the sample type, method, and key quantitative results, and note any claim that the data do not fully support.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/in-the-paper-doi-101016s0006-fa8a795a"
   },
   "/inflammation-a-mediator-between-hypertension-8f02dabb": {
     "answered_at_utc": "2026-12-08T01:53:56.950Z",
