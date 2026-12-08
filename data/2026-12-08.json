@@ -2229,6 +2229,90 @@
     ],
     "url": "https://sci-bot.ru/what-methodological-technical-human-and-c6f200f3"
   },
+  "/what-research-gaps-and-future-8e2316f9": {
+    "answered_at_utc": "2026-12-08T04:23:24.044Z",
+    "first_seen_utc": "2026-12-08T04:31:02Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.fsisyn.2025.100645",
+        "title": "Evaluating bias in forensic evidence: From expert analysis to AI-based decision tools",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s13198-023-02111-y",
+        "title": "Artificial intelligence in forensic psychiatry: admissibility and relevance before courts",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/1556-4029.70035",
+        "title": "<scp>AI</scp> as a decision support tool in forensic image analysis: A pilot study on integrating large language models into crime scene investigation workflows",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.fsigen.2025.103225",
+        "title": "Ethical and security challenges in AI for forensic genetics: From bias to adversarial attacks",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/13600834.2025.2537514",
+        "title": "The role of explainability and human intervention in AI decisions: jurisdictional and regulatory aspects",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.fsisyn.2024.100569",
+        "title": "A practical approach to mitigating cognitive bias effects in forensic casework",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.fsisyn.2023.100341",
+        "title": "Reducing the impact of cognitive bias in decision making: Practical actions for forensic science practitioners",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41598-023-31821-3",
+        "title": "A comparative analysis of human and AI performance in forensic estimation of physical attributes",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/00450618.2024.2326857",
+        "title": "Humans and machine: computer-assisted consensus amongst forensic examiners",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s43681-024-00473-y",
+        "title": "Algorithmic evidence in U.S criminal sentencing",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s00146-023-01673-6",
+        "title": "Machine learning in bail decisions and judges’ trustworthiness",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00146-025-02422-7",
+        "title": "Exploring automation bias in human–AI collaboration: a review and implications for explainable AI",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/10345329.2025.2527994",
+        "title": "Beyond black boxes and biases: advancing artificial intelligence in sentencing",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "How can AI-assisted forensic decision-making be validated for admissibility in court, and what are the research gaps in bias mitigation and explainability?",
+      "Which bias mitigation strategies such as linear sequential unmasking and blind verification have been empirically tested in forensic decision-making?",
+      "How does human-AI collaboration affect expert performance and over-reliance in forensic identification tasks, and how should such systems be validated?",
+      "What legal standards govern the admissibility of machine learning and algorithmic evidence in criminal proceedings and how do courts assess reliability?"
+    ],
+    "question": "What research gaps and future lines emerge from the current evidence regarding bias mitigation strategies, interface and protocol design, explainability, and the validation of AI-assisted forensic decision-making for admissibility in court?",
+    "topics": [
+      "Law",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/what-research-gaps-and-future-8e2316f9"
+  },
   "/write-me-a-step-by-73adc8e0": {
     "answered_at_utc": "2026-12-08T04:02:26.238Z",
     "first_seen_utc": "2026-12-08T04:11:04Z",
