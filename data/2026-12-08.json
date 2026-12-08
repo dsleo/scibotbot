@@ -1276,5 +1276,82 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/what-is-the-current-research-06ef0477"
+  },
+  "/what-is-the-difference-between-4d1d7035": {
+    "answered_at_utc": "2026-12-08T01:41:38.507Z",
+    "first_seen_utc": "2026-12-08T01:50:26Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/00031305.2013.839482",
+        "title": "Intro Stats Students Need Both Confidence and Tolerance (Intervals)",
+        "year": 2013
+      },
+      {
+        "doi": "10.1051/ijmqe/2012029",
+        "title": "Confidence intervals and other statistical intervals in metrology",
+        "year": 2012
+      },
+      {
+        "doi": "10.1177/0962280220961793",
+        "title": "Reference range: Which statistical intervals to use?",
+        "year": 2020
+      },
+      {
+        "doi": "10.1186/s40488-021-00123-2",
+        "title": "Tolerance intervals in statistical software and robustness under model misspecification",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/00224065.1969.11980369",
+        "title": "Finding an Interval for the Next Observation from a Normal Distribution",
+        "year": 1969
+      },
+      {
+        "doi": "10.3758/s13423-013-0572-3",
+        "title": "Robust misinterpretation of confidence intervals",
+        "year": 2014
+      },
+      {
+        "doi": "10.1080/03610928608829278",
+        "title": "Tolerance limits - a review",
+        "year": 1986
+      },
+      {
+        "doi": "10.1080/00224065.1977.11980758",
+        "title": "Sample Sizes to Set Tolerance Limits",
+        "year": 1977
+      },
+      {
+        "doi": "10.1080/10543406.2014.972512",
+        "title": "Using Tolerance Intervals for Assessment of Pharmaceutical Quality",
+        "year": 2014
+      },
+      {
+        "doi": "10.1198/004017004000000518",
+        "title": "Bayesian Prediction Intervals and Their Relationship to Tolerance Intervals",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/j.chemolab.2007.03.002",
+        "title": "Using the correct intervals for prediction: A tutorial on tolerance intervals for ordinary least-squares regression",
+        "year": 2007
+      }
+    ],
+    "queries": [
+      "What is the difference between a tolerance interval and a confidence interval in statistics?",
+      "Tolerance intervals applied to process capability and quality control in manufacturing",
+      "Misinterpretation of confidence intervals in medical research and what they do not say about individual patients",
+      "Relationship between tolerance limits and confidence bounds for population percentiles and quantiles",
+      "Sample size required for a tolerance interval to cover a large proportion of the population with high confidence",
+      "Using tolerance intervals to demonstrate conformance with specification limits for pharmaceutical products",
+      "Difference between beta-content and beta-expectation tolerance intervals",
+      "Statistical intervals explained for laboratory professionals: confidence, prediction, and tolerance intervals"
+    ],
+    "question": "what is the difference between a tolerance interval and a confidence interval",
+    "topics": [
+      "Mathematics"
+    ],
+    "url": "https://sci-bot.ru/what-is-the-difference-between-4d1d7035"
   }
 }
