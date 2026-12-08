@@ -1,4 +1,79 @@
 {
+  "/ai-use-in-layoffs-9d1cfb44": {
+    "answered_at_utc": "2026-12-08T01:20:02.208Z",
+    "first_seen_utc": "2026-12-08T01:20:16Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s10676-021-09619-6",
+        "title": "The ethical use of artificial intelligence in human resource management: a decision-making framework",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.techsoc.2024.102755",
+        "title": "Artificial Intelligence: Intensifying or mitigating unemployment?",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/09585192.2024.2441448",
+        "title": "Do algorithms play fair? Analysing the perceived fairness of HR-decisions made by algorithms and their impacts on gig-workers",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/1748-8583.12258",
+        "title": "Algorithmic management and app‐work in the gig economy: A research agenda for employment relations and HRM",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.irfa.2025.104378",
+        "title": "Analyzing the market's reaction to AI narratives in corporate filings",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/13504851.2026.2629456",
+        "title": "Artificial intelligence investment and corporate labour demand: evidence from corporate hiring",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.clsr.2023.105848",
+        "title": "GDPR-compliant AI-based automated decision-making in the world of work",
+        "year": 2023
+      },
+      {
+        "doi": "10.1177/20319525231167982",
+        "title": "Between risk mitigation and labour rights enforcement: Assessing the transatlantic race to govern AI-driven decision-making through a comparative lens",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00146-023-01719-9",
+        "title": "Generative AI, generating precariousness for workers?",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.techsoc.2026.103523",
+        "title": "The impact of AI adoption in the workplace on knowledge workers' career commitment: A job insecurity perspective",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.im.2024.104036",
+        "title": "Investigating employees’ occupational risks and benefits resulting from artificial intelligence: An empirical analysis",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "How is artificial intelligence used by employers to make layoff and workforce reduction decisions?",
+      "Algorithmic management and automated dismissal decisions in the gig economy: deactivation and worker rights",
+      "Firms attributing workforce reductions to artificial intelligence adoption and AI washing in corporate layoff announcements",
+      "Regulating algorithmic management at work: the EU AI Act high-risk classification of employment decisions and worker data protection",
+      "Employee perceptions of AI-driven job insecurity and workplace surveillance affecting well-being and turnover intentions"
+    ],
+    "question": "ai use in layoffs",
+    "topics": [
+      "Economics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/ai-use-in-layoffs-9d1cfb44"
+  },
   "/corticonuclear-corticoreticular-and-reticulonuclear-to-a495e0ca": {
     "answered_at_utc": "2026-12-07T23:54:54.326Z",
     "first_seen_utc": "2026-12-08T00:00:19Z",
@@ -230,6 +305,99 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/give-me-a-timeline-of-62e3b19e"
+  },
+  "/if-a-patient-had-dormant-957ede34": {
+    "answered_at_utc": "2026-12-08T01:16:58.968Z",
+    "first_seen_utc": "2026-12-08T01:20:16Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/dth.13990",
+        "title": "Premature graying of hair: Risk factors, co‐morbid conditions, pharmacotherapy and reversal—A systematic review and meta‐analysis",
+        "year": 2020
+      },
+      {
+        "doi": "10.4103/0378-6323.116733",
+        "title": "Premature graying of hair",
+        "year": 2013
+      },
+      {
+        "doi": "10.7554/elife.67437",
+        "title": "Quantitative mapping of human hair greying and reversal in relation to life stress",
+        "year": 2021
+      },
+      {
+        "doi": "10.5021/ad.2018.30.4.397",
+        "title": "Three Streams for the Mechanism of Hair Graying",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.amjmed.2020.09.044",
+        "title": "Reappraisal: Premature Graying of Hair",
+        "year": 2021
+      },
+      {
+        "doi": "10.1001/archderm.1989.01670160079015",
+        "title": "Segmented Heterochromia in Black Scalp Hair Associated With Iron-Deficiency Anemia",
+        "year": 1989
+      },
+      {
+        "doi": "10.1007/s13555-018-0278-6",
+        "title": "The Role of Vitamins and Minerals in Hair Loss: A Review",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.jdermsci.2021.01.007",
+        "title": "Telogen Effluvium – a review of the science and current obstacles",
+        "year": 2021
+      },
+      {
+        "doi": "10.1126/science.1099593",
+        "title": "Mechanisms of Hair Graying: Incomplete Melanocyte Stem Cell Maintenance in the Niche",
+        "year": 2005
+      },
+      {
+        "doi": "10.1046/j.1365-2133.2004.05787.x",
+        "title": "Human hair greying is linked to a specific depletion of hair follicle melanocytes affecting both the bulb and the outer root sheath",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/j.jaad.2018.12.047",
+        "title": "White hair in alopecia areata: Clinical forms and proposed physiopathologic mechanisms",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/jdv.20311",
+        "title": "Hair regrowth in alopecia areata and re‐pigmentation in vitiligo in response to treatment: Commonalities and differences",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/jid.2015.354",
+        "title": "A Guide to Studying Human Hair Follicle Cycling In Vivo",
+        "year": 2016
+      },
+      {
+        "doi": "10.1038/s41580-023-00662-3",
+        "title": "Local and systemic mechanisms that control the hair follicle stem cell niche",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Iron deficiency causes telogen effluvium and hair regrowth after iron supplementation",
+      "Reversal of premature hair greying canities repigmentation after treatment of underlying cause",
+      "Quantitative mapping of human hair greying and repigmentation in relation to life stress",
+      "Melanocyte stem cell exhaustion and hair greying cellular mechanism",
+      "Repigmentation of grey hair after iron therapy in iron deficiency anaemia case report",
+      "Vellus hair miniaturization and transition to terminal hair pigmentation in the hair growth cycle",
+      "The role of vitamins and minerals in hair loss a review",
+      "Telogen effluvium pathophysiology diagnosis and management review",
+      "Repigmentation of white hair after recovery from alopecia areata and inflammatory scalp disease"
+    ],
+    "question": "If a patient had dormant hair follicles for three years due to an iron deficiency, and now that the deficiency has been corrected, her hair has started to grow back—is it possible that the vellus (fine/peach-fuzz) hairs she previously had have grown out as long, grey hairs? Will these hairs fall out and eventually be replaced by hair with a normal color, or will they remain this way? Is it ever possible for greying to be reversed? Could there be some other deficiency involved? Under what circumstances can greying be reversed?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/if-a-patient-had-dormant-957ede34"
   },
   "/les-hypermetrope-non-corrig-ont-8b21a3d8": {
     "answered_at_utc": "2026-12-08T01:06:47.674Z",
