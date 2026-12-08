@@ -165,6 +165,89 @@
     ],
     "url": "https://sci-bot.ru/corticonuclear-corticoreticular-and-reticulonuclear-to-a495e0ca"
   },
+  "/find-peer-reviewed-journal-articles-83fa8785": {
+    "answered_at_utc": "2026-12-08T02:40:08.922Z",
+    "first_seen_utc": "2026-12-08T02:40:37Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/02786826.2011.569777",
+        "title": "Thermophoresis of a Spherical Particle: Reassessment, Clarification, and New Analysis",
+        "year": 2011
+      },
+      {
+        "doi": "10.1080/02786826.2018.1498588",
+        "title": "Thermophoresis at small but finite Péclet numbers",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.vacuum.2022.111062",
+        "title": "Thermophoretic force on a sphere of arbitrary thermal conductivity in a rarefied gas",
+        "year": 2022
+      },
+      {
+        "doi": "10.1017/jfm.2016.464",
+        "title": "Measurement of negative thermophoretic force",
+        "year": 2016
+      },
+      {
+        "doi": "10.1017/jfm.2018.907",
+        "title": "Thermophoresis of a spherical particle: modelling through moment-based, macroscopic transport equations",
+        "year": 2019
+      },
+      {
+        "doi": "10.1017/jfm.2020.523",
+        "title": "Drag and thermophoresis on a sphere in a rarefied gas based on the Cercignani–Lampis model of gas–surface interaction",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/s0997-7546(03)00017-7",
+        "title": "Application of the Cercignani–Lampis scattering kernel to calculations of rarefied gas flows. II. Slip and jump coefficients",
+        "year": 2003
+      },
+      {
+        "doi": "10.1080/02786820300921",
+        "title": "Comment on \"Thermophoresis of a Near-Wall Particle at Great Knudsen Numbers\"",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/j.jaerosci.2012.03.006",
+        "title": "Effects of thermal stress slip on thermophoresis and photophoresis",
+        "year": 2012
+      },
+      {
+        "doi": "10.1103/physreve.111.035106",
+        "title": "Experiments on the thermophoretic force on particles in the transition regime of rarefied flows",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/s0021-8502(01)00211-7",
+        "title": "Experimental measurements on thermophoresis in the transition region",
+        "year": 2002
+      },
+      {
+        "doi": "10.1080/02786826.2010.510493",
+        "title": "Thermophoresis of a Micro-Particle in Gaseous Media with Effect of Thermal Stress Slip",
+        "year": 2010
+      }
+    ],
+    "queries": [
+      "Thermophoresis of a spherical particle: reassessment, clarification, and new analysis",
+      "critical reassessment of thermophoretic force equations compared with experimental data in the transition regime",
+      "thermophoretic force on a sphere in rarefied gas: comparison of kinetic theory predictions with new experimental measurements over wide Knudsen number range",
+      "regularized 13-moment equations for thermophoresis of a spherical particle and comparison with BGK kinetic solutions",
+      "new measurements of thermophoretic velocity of aerosol particles in gases and comparison with theoretical models in slip flow regime",
+      "Kalempa Sharipov thermophoresis of a spherical particle with Cercignani-Lampis scattering kernel and accommodation coefficients compared with Li and Davis experiment",
+      "improved interpolation formula for the thermophoretic force covering the whole range of Knudsen numbers and comparison with existing formulae",
+      "experimental benchmark of thermophoretic force on levitated microparticles in rarefied gas compared with kinetic theory predictions over transition regime"
+    ],
+    "question": "Find peer-reviewed journal articles published between 2000 and 2026 on thermophoresis in gases that act as critical reassessments, re-analyses, or model-vs-experiment benchmarking studies rather than broad general reviews.\n\nSpecifically look for papers—similar in spirit to John B. Young (2011), \"Thermophoresis of a Spherical Particle: Reassessment, Clarification, and New Analysis\" (Aerosol Science and Technology)—that:\n1. Re-examine, clarify, or correct existing analytical, kinetic, or semi-empirical equations (e.g., Epstein, Brock, Derjaguin, Talbot, Waldmann, Sone/Takata, Grad 13-moment / R13, or transition-regime interpolations), including definitions, slip/jump/creep coefficients, or Knudsen/conductivity dependencies.\n2. Compare or fit those equations directly against published experimental datasets (or new benchmark measurements) across regimes (continuum, slip, transition, free-molecular).\n3. Propose refined equations, adjusted parameters, or regime-specific fits based on the comparison with experimental data.",
+    "topics": [
+      "Physics",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/find-peer-reviewed-journal-articles-83fa8785"
+  },
   "/give-me-a-timeline-of-62e3b19e": {
     "answered_at_utc": "2026-12-08T00:41:30.931Z",
     "first_seen_utc": "2026-12-08T00:50:03Z",
