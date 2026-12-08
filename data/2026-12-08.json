@@ -180,6 +180,144 @@
     ],
     "url": "https://sci-bot.ru/ai-use-in-layoffs-9d1cfb44"
   },
+  "/calibration-of-forecasts-made-by-9fa858aa": {
+    "answered_at_utc": "2026-12-08T06:58:53.149Z",
+    "first_seen_utc": "2026-12-08T06:59:32Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41562-024-01962-0",
+        "title": "Predicting replicability of COVID-19 social science preprints",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.joep.2019.01.006",
+        "title": "Preregistration and reproducibility",
+        "year": 2019
+      },
+      {
+        "doi": "10.1371/journal.pone.0188246",
+        "title": "Crowdsourcing prior information to improve study design and data analysis",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/s44355-026-00053-3",
+        "title": "Across generations, sizes, and types, large language models poorly report self-confidence in gastroenterology clinical reasoning tasks",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.inffus.2025.104057",
+        "title": "Survey of uncertainty estimation in LLMs - Sources, methods, applications, and challenges",
+        "year": 2026
+      },
+      {
+        "doi": "10.1002/sim.9025",
+        "title": "Minimum sample size for external validation of a clinical prediction model with a binary outcome",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.ijforecast.2017.04.002",
+        "title": "A neglected dimension of good forecasting judgment: The questions we choose also matter",
+        "year": 2017
+      },
+      {
+        "doi": "10.1175/2007waf2007049.1",
+        "title": "Sampling Uncertainty and Confidence Intervals for the Brier Score and Brier Skill Score",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.jml.2018.07.004",
+        "title": "The statistical significance filter leads to overoptimistic expectations of replicability",
+        "year": 2018
+      },
+      {
+        "doi": "10.1111/jphs.12132",
+        "title": "Accuracy of pharmaceutical company licensing predictions: projected versus actual licensing dates",
+        "year": 2016
+      },
+      {
+        "doi": "10.1387/theoria.10758",
+        "title": "Revisiting the reliability of published mathematical proofs: where do we go next?",
+        "year": 2014
+      },
+      {
+        "doi": "10.1002/aic.18661",
+        "title": "Do large language models “understand” their knowledge?",
+        "year": 2024
+      },
+      {
+        "doi": "10.1073/pnas.1909046117",
+        "title": "Estimating the deep replicability of scientific findings using human and artificial intelligence",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41467-025-56117-0",
+        "title": "A comprehensive assessment of current methods for measuring metacognition",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41586-024-07930-y",
+        "title": "Larger and more instructable language models become less reliable",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/isit57864.2024.10619313",
+        "title": "Generalization and Informativeness of Conformal Prediction",
+        "year": 2024
+      },
+      {
+        "doi": "10.1073/pnas.1406138111",
+        "title": "Accuracy of forecasts in strategic intelligence",
+        "year": 2014
+      },
+      {
+        "doi": "10.1080/0020174x.2025.2450598",
+        "title": "On the attribution of confidence to large language models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41586-026-10742-x",
+        "title": "Large language models can predict the results of social science experiments",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.ijforecast.2015.05.001",
+        "title": "A parsimonious explanation of observed biases when forecasting one’s own performance",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "researchers predict the outcome of their own experiments and calibration is scored with Brier score",
+      "original authors predict the probability that their own published finding will replicate",
+      "researchers' self-predictions of the effect sizes and outcomes of their own preregistered studies are overconfident",
+      "prior distributions elicited from trial investigators about their own trial treatment effect compared with observed results calibration",
+      "authors asked to bet on or predict the replicability of their own studies showed overoptimistic self-forecasts",
+      "large language models' verbalized confidence is overconfident and poorly calibrated on mathematical reasoning tasks, measured with expected calibration error and Brier score",
+      "calibration of language model confidence on mathematical reasoning benchmarks improved by sampling multiple answers and temperature scaling",
+      "AI agents predict the probability that they will succeed at a task and their self-assessed confidence is overconfident compared with actual success rate",
+      "a survey of uncertainty quantification and calibration methods for large language models including verbalized confidence and conformal prediction",
+      "minimum sample size needed to reliably estimate calibration slope and calibration-in-the-large for external validation of a prediction model",
+      "how many forecasting questions are needed to reliably measure an individual forecaster's calibration and resolution",
+      "expected calibration error estimator is biased and high variance when the number of test samples is small, binning bias",
+      "confidence intervals and required sample size for verification statistics of probability forecasts, how many forecast cases needed for stable Brier score",
+      "researchers forecast the results of their own planned experiments and forecasts are compared with the results actually obtained",
+      "original authors predicted the replicability of their own findings and were more optimistic than independent assessors",
+      "predicted effect sizes stated in registered report stage one protocols compared with observed effect sizes in stage two",
+      "pharmaceutical companies' internal forecasts of probability of success for their own drug programmes are overoptimistic compared with actual success rates",
+      "mathematicians' confidence that their own proofs are correct and how errors are detected by formal verification",
+      "how many trials are needed to obtain reliable estimates of metacognitive sensitivity and confidence calibration",
+      "researchers predict whether their own manuscript will be accepted or their grant funded and their self-assessed probabilities are overoptimistic",
+      "large language models overconfident when interpreting statistical evidence and p-values in scientific claims",
+      "conformal prediction finite-sample coverage guarantee requires a minimum number of calibration points depending on the miscoverage level",
+      "large language models asked to assess whether a scientific claim will replicate give overconfident probability estimates",
+      "self-forecasting by research teams of their own study outcomes, preregistered predictions scored against obtained results"
+    ],
+    "question": "Calibration of forecasts made by research teams or automated agents about their own results\nAlready have: Forsell et al. 2019, Predicting replication outcomes in the Many Labs 2 study; Pawel, Held 2020, Probabilistic forecasting of replication studies; Benjamin et al. 2017, Can cancer researchers judge whether preclinical reports will reproduce.\n(1) Studies that score researchers' or teams' forecasts about the outcomes of their own experiments or proofs (Brier score, logarithmic score, calibration curves), as opposed to forecasts about others' work.\n(2) Studies that score the self-assessed confidence of automated agents or language models on research or mathematical tasks against outcomes; which scoring rules and calibration measures are used?\n(3) What is known about how many forecasts are needed before a calibration estimate is informative?\nCounts as an answer: the theorem or section with a short quote, per sub-question, or NOT FOUND.\nOutput rules: (A) answer each sub-question FOUND (citation + theorem / section number + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 30 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English.",
+    "topics": [
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/calibration-of-forecasts-made-by-9fa858aa"
+  },
   "/can-ketoconazole-topical-be-used-b198aaa8": {
     "answered_at_utc": "2026-12-08T06:00:26.961Z",
     "first_seen_utc": "2026-12-08T06:20:06Z",
