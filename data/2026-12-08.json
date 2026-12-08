@@ -6002,6 +6002,115 @@
     ],
     "url": "https://sci-bot.ru/mineral-transformation-by-micro-organisms-e6bf1022"
   },
+  "/ok-a-lot-of-work-e67cb5ac": {
+    "answered_at_utc": "2026-12-08T17:22:42.598Z",
+    "first_seen_utc": "2026-12-08T17:27:01Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41583-024-00898-8",
+        "title": "The curious case of dopaminergic prediction errors and learning associative information beyond value",
+        "year": 2025
+      },
+      {
+        "doi": "10.1523/jneurosci.3904-10.2011",
+        "title": "Dopamine-Mediated Reinforcement Learning Signals in the Striatum and Ventromedial Prefrontal Cortex Underlie Value-Based Choices",
+        "year": 2011
+      },
+      {
+        "doi": "10.1038/s41467-021-21315-z",
+        "title": "Expectations of reward and efficacy guide cognitive control allocation",
+        "year": 2021
+      },
+      {
+        "doi": "10.1093/cercor/bhy310",
+        "title": "Roles of Ventromedial Prefrontal Cortex and Anterior Cingulate in Subjective Valuation of Prospective Effort",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.neuron.2023.10.038",
+        "title": "Striatal dopamine integrates cost, benefit, and motivation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.bpsgos.2022.02.010",
+        "title": "Toward a Unifying Account of Dopamine’s Role in Cost-Benefit Decision Making",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41562-023-01573-1",
+        "title": "Rethinking model-based and model-free influences on mental effort and striatal prediction errors",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.neuron.2013.11.028",
+        "title": "Neural Computations Underlying Arbitration between Model-Based and Model-free Learning",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.smrv.2025.102114",
+        "title": "The impact of sleep loss on decision making: Opening the cognitive black box",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.cobeha.2016.11.015",
+        "title": "Stress and decision making: effects on valuation, learning, and risk-taking",
+        "year": 2017
+      },
+      {
+        "doi": "10.1177/2167702620949236",
+        "title": "Physical- and Cognitive-Effort-Based Decision-Making in Depression: Relationships to Symptoms and Functioning",
+        "year": 2020
+      },
+      {
+        "doi": "10.1111/jcpp.12496",
+        "title": "Annual Research Review: Transdiagnostic neuroscience of child and adolescent mental disorders – differentiating decision making in attention‐deficit/hyperactivity disorder, conduct disorder, depression, and anxiety",
+        "year": 2015
+      },
+      {
+        "doi": "10.1097/wnr.0b013e328346e16e",
+        "title": "Reduced striatal dopamine D2 receptors in people with Internet addiction",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.addbeh.2025.108346",
+        "title": "Differential neural reward processes in internet addiction: A systematic review of brain imaging research",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.dcn.2015.12.010",
+        "title": "The dual systems model: Review, reappraisal, and reaffirmation",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s10648-023-09838-x",
+        "title": "A Systematic Review of Interventions to Reduce Academic Procrastination and Implications for Instructor-based Classroom Interventions",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.neuroimage.2025.121029",
+        "title": "Neuroanatomical and functional substrates of the short video addiction and its association with brain transcriptomic and cellular architecture",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Reward prediction error, dopamine and value learning in ventromedial prefrontal cortex and ventral striatum",
+      "The expected value of control: how the anterior cingulate cortex integrates effort costs and benefits to determine how much cognitive control to allocate",
+      "Tonic versus phasic dopamine, incentive salience wanting versus liking, and dopamine as opportunity cost of effort",
+      "Model-free versus model-based reinforcement learning and arbitration between habitual and goal-directed control in the brain",
+      "Stress and sleep loss impair prefrontal cortex function and shift motivation toward habitual behaviour, and adolescent dual systems model of risky decision making",
+      "Effort-based decision making deficits in depression and anhedonia, and delay aversion and delay discounting in ADHD",
+      "Dopamine D2 receptor availability in behavioural addictions such as internet gaming disorder and problematic short-form video and pornography use",
+      "Is the dual systems model of adolescent risk taking supported? Critiques of the imbalance between reward sensitivity and cognitive control in adolescence",
+      "Evidence-based strategies to reduce effort avoidance and procrastination: implementation intentions, temptation bundling, self-control strategies and behavioural activation"
+    ],
+    "question": "Ok a lot of work for you to do here: First give me keywords to search to find up to date research for what I should learn about these processes of the brain. Order them in a chronological order which makes the most sense for someone wanting to really understand the processes and quality of research. After you do that, I want you to try to find the research yourself in your best ability and do a similar chronological order that makes sense. Make sure to separate the keyword search and that order and your research order that you gave.\n\nMAIN QUESTION\nHow does the brain decide whether a task is worth the effort, and what does the best current evidence say about why that process might break down in my situation?\n\nTOPICS TO COVER (in this learning order)\n1. How the brain learns and assigns value: reward prediction error, dopamine, and the vmPFC/OFC/ventral striatum \"valuation system.\"\n2. How costs are weighed against benefits: effort (physical and mental), delay discounting, risk, and opportunity cost. Include the expected value of control framework and the role of the anterior cingulate cortex.\n3. Dopamine specifics: phasic vs tonic dopamine, dopamine and effort/vigor, and \"wanting\" vs \"liking\" (incentive salience). Also cover the debate over whether tonic dopamine encodes opportunity cost.\n4. Habits vs deliberate choice (model-free vs model-based learning) and how the brain arbitrates between them.\n5. Factors that shift the calculation: stress and prefrontal function, sleep loss, and adolescent brain development (including debates about the \"dual systems\" model).\n6. Clinical conditions that can produce this pattern: ADHD (delay aversion, delay discounting), depression/anhedonia (effort-based decision-making), and anxiety.\n7. Heavy use of high-reward digital activities: short-form video, gaming, and pornography. Cover attention, motivation, effort willingness, and dopamine/reward-system findings. Include the evidence on dopamine D2 receptor imaging in behavioral addictions.\n8. Practical strategies: what evidence exist",
+    "topics": [
+      "Neuroscience",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/ok-a-lot-of-work-e67cb5ac"
+  },
   "/please-provide-a-literature-review-b741d226": {
     "answered_at_utc": "2026-12-08T13:16:04.591Z",
     "first_seen_utc": "2026-12-08T13:24:02Z",
