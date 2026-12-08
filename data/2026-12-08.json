@@ -945,6 +945,111 @@
     ],
     "url": "https://sci-bot.ru/search-for-recent-studies-published-5cf95931"
   },
+  "/segmentation-of-a-symbol-stream-64a2dc2e": {
+    "answered_at_utc": "2026-12-08T01:38:15.904Z",
+    "first_seen_utc": "2026-12-08T01:40:26Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1239/jap/1421763331",
+        "title": "Lumpings of Markov Chains, Entropy Rate Preservation, and Higher-Order Lumpability",
+        "year": 2014
+      },
+      {
+        "doi": "10.1017/s0021900200107338",
+        "title": "Exact and ordinary lumpability in finite Markov chains",
+        "year": 1994
+      },
+      {
+        "doi": "10.1016/j.cosrev.2025.100802",
+        "title": "Information-theoretic reduction of Markov chains",
+        "year": 2026
+      },
+      {
+        "doi": "10.1109/tac.2019.2945891",
+        "title": "A Generalized Framework For Kullback–Leibler Markov Aggregation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1214/aoms/1177704864",
+        "title": "Markov Renewal Processes with Finitely Many States",
+        "year": 1961
+      },
+      {
+        "doi": "10.1017/s0021900200038055",
+        "title": "On weak lumpability in Markov chains",
+        "year": 1989
+      },
+      {
+        "doi": "10.1016/j.cognition.2011.04.001",
+        "title": "A computational model of word segmentation from continuous speech using transitional probabilities of atomic acoustic events",
+        "year": 2011
+      },
+      {
+        "doi": "10.1109/acc.2009.5160607",
+        "title": "An information-theoretic framework to aggregate a Markov chain",
+        "year": 2009
+      },
+      {
+        "doi": "10.1007/bf00534764",
+        "title": "A splitting technique for Harris recurrent Markov chains",
+        "year": 1978
+      },
+      {
+        "doi": "10.1108/03684921311295466",
+        "title": "Statistical versus optimal partitioning for block entropies",
+        "year": 2013
+      },
+      {
+        "doi": "10.1109/cdc.2011.6161404",
+        "title": "A counterexample to aggregation based model reduction of Hidden Markov Models",
+        "year": 2011
+      },
+      {
+        "doi": "10.1109/cdc.2010.5717118",
+        "title": "Aggregation-based model reduction of a Hidden Markov Model",
+        "year": 2010
+      },
+      {
+        "doi": "10.1109/9.895565",
+        "title": "Lumpable hidden Markov models-model reduction and reduced complexity filtering",
+        "year": 2000
+      },
+      {
+        "doi": "10.1109/tit.2014.2314094",
+        "title": "Context Tree Estimation in Variable Length Hidden Markov Models",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "lumpability and aggregation of finite Markov chains conditions under which a lumped process is again Markov",
+      "segmentation of a symbol stream into chunks as a Markov process with variable length blocks",
+      "lumpability of hidden Markov models aggregation of states and when the aggregated hidden Markov model exists",
+      "entropy rate of block segmentation renewal process and information-theoretic definition of words in a symbol stream",
+      "Markov renewal process obtained by observing a Markov chain at random stopping times and semi-Markov chain of segments",
+      "unsupervised word segmentation by detecting entropy peaks at boundaries in unsegmented text",
+      "lumping of hidden Markov models and synchronization in computational mechanics causal state aggregation",
+      "minimum description length segmentation of a symbol sequence into a vocabulary of substrings model selection",
+      "branching entropy criterion for unsupervised segmentation of unsegmented Chinese text into words",
+      "information-theoretic state aggregation of Markov chains based on Kullback-Leibler divergence approximate lumpability",
+      "Gurvits Ledoux lumpability of hidden Markov models a linear algebraic approach and nowhere dense property",
+      "variable length Markov chains with context tree aggregation of past history choosing relevant contexts",
+      "statistical learning of word boundaries from transitional probabilities in continuous speech segmentation",
+      "entropy-based dynamic tokenization and patch boundaries in byte-level language models",
+      "Nummelin splitting and regeneration times for Markov chains independent cycles",
+      "hidden semi-Markov model segmentation of sequences into variable length segments",
+      "learning an unknown lumpable state partition from data for Markov chain aggregation",
+      "counterexample to aggregation based model reduction of hidden Markov models",
+      "subword tokenization as a stochastic segmentation of text and statistical properties of the resulting token sequence",
+      "exact lumpability of hidden Markov models when the hidden state process can be aggregated preserving hidden Markov structure"
+    ],
+    "question": "Segmentation of a symbol stream as aggregation of a Markov chain, for entropy-based or learned boundary rules\nAlready have: Pagnoni et al. 2024, Byte Latent Transformer; Kemeny et al. 1976, Finite Markov Chains.\n(1) Is segmentation of a text or symbol stream studied as aggregation (lumping) of a Markov chain or a hidden Markov process, with conditions under which the segmented sequence is again Markov?\n(2) Are such conditions known for boundary rules that depend on an entropy estimate or are learned, as opposed to a fixed vocabulary?\nCounts as an answer: the theorem or section with a short quote, per sub-question, or NOT FOUND.\nOutput rules: (A) answer each sub-question FOUND (exact citation + theorem/page + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 25 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English.",
+    "topics": [
+      "Mathematics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/segmentation-of-a-symbol-stream-64a2dc2e"
+  },
   "/segmentation-of-a-symbol-stream-a576ecc4": {
     "answered_at_utc": "2026-12-08T01:27:01.179Z",
     "first_seen_utc": "2026-12-08T01:30:53Z",
