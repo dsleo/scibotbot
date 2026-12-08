@@ -570,6 +570,78 @@
     ],
     "url": "https://sci-bot.ru/hull-mounted-sonar-paper-e19bff3d"
   },
+  "/hypercube-q3-effective-resistance-spectral-1b6a308e": {
+    "answered_at_utc": "2026-12-08T03:19:15.436Z",
+    "first_seen_utc": "2026-12-08T03:20:54Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1515/zna-2003-9-1003",
+        "title": "A Simple Method for Computing Resistance Distance",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/j.dam.2011.06.027",
+        "title": "Resistance distances and the Kirchhoff index in Cayley graphs",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.physa.2019.123076",
+        "title": "On the resistance diameter of hypercubes",
+        "year": 2020
+      },
+      {
+        "doi": "10.1049/ip-cds:19970729",
+        "title": "New results on the resistance of an n-cube",
+        "year": 1997
+      },
+      {
+        "doi": "10.14419/ijet.v7i4.10.21287",
+        "title": "Bounds of Laplacian Energy of a Hypercube Graph",
+        "year": 2018
+      },
+      {
+        "doi": "10.1088/0305-4470/37/26/004",
+        "title": "Theory of resistor networks: the two-point resistance",
+        "year": 2004
+      },
+      {
+        "doi": "10.1080/03081087.2013.877011",
+        "title": "Some results on resistance distances and resistance matrices",
+        "year": 2014
+      },
+      {
+        "doi": "10.1088/1742-5468/2014/09/p09016",
+        "title": "A generalised formulation of the Laplacian approach to resistor networks",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.physa.2017.12.005",
+        "title": "A discrete random walk on the hypercube",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "What is the effective resistance between vertices of a hypercube graph and how is it computed from Laplacian eigenvalues?",
+      "How do the eigenvalues of the hypercube graph determine its resistance distance and Kirchhoff index?",
+      "Resistance distance between antipodal vertices in a hypercube network with unit resistors",
+      "A closed-form formula for resistance distance between vertices at a given Hamming distance in the hypercube",
+      "Narraway resistance between two vertices of an n-dimensional cube depends only on their distance",
+      "The Laplacian spectrum of the hypercube has eigenvalue 2k with multiplicity binomial coefficient d choose k",
+      "Effective resistance is a quadratic form of the Moore-Penrose pseudoinverse of the graph Laplacian",
+      "Resistance distance in distance-regular graphs and the hypercube as a distance-regular graph",
+      "Exact Kirchhoff index of the hypercube Q_n in terms of harmonic numbers",
+      "Kirchhoff index and Wiener index of hypercube graphs compared",
+      "Commute time of random walks on the hypercube equals its effective resistance times twice the number of edges",
+      "Relationship between effective resistance, commute time, and hitting time in hypercube interconnection networks",
+      "Spectral graph theory of the cube Q3 using character vectors and Laplacian eigenvalues"
+    ],
+    "question": "hypercube Q3 effective resistance spectral",
+    "topics": [
+      "Mathematics"
+    ],
+    "url": "https://sci-bot.ru/hypercube-q3-effective-resistance-spectral-1b6a308e"
+  },
   "/i-am-taking-a-nursing-24efc803": {
     "answered_at_utc": "2026-12-08T01:29:39.638Z",
     "first_seen_utc": "2026-12-08T01:30:53Z",
@@ -1793,5 +1865,96 @@
       "Mathematics"
     ],
     "url": "https://sci-bot.ru/what-is-the-difference-between-4d1d7035"
+  },
+  "/what-methodological-technical-human-and-c6f200f3": {
+    "answered_at_utc": "2026-12-08T03:15:16.003Z",
+    "first_seen_utc": "2026-12-08T03:20:54Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1007/s00414-022-02928-5",
+        "title": "Applications of artificial intelligence in forensic sciences: C﻿urrent potential benefits, limitations and perspectives",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.forsciint.2025.112548",
+        "title": "A responsible artificial intelligence framework for forensic science",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41598-023-31821-3",
+        "title": "A comparative analysis of human and AI performance in forensic estimation of physical attributes",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s13198-023-02111-y",
+        "title": "Artificial intelligence in forensic psychiatry: admissibility and relevance before courts",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.fsisyn.2025.100645",
+        "title": "Evaluating bias in forensic evidence: From expert analysis to AI-based decision tools",
+        "year": 2025
+      },
+      {
+        "doi": "10.1002/wfs2.1434",
+        "title": "Explainable artificial intelligence for digital forensics",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.fsigen.2025.103225",
+        "title": "Ethical and security challenges in AI for forensic genetics: From bias to adversarial attacks",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.fsidi.2024.301737",
+        "title": "Artificial intelligence in mobile forensics: A survey of current status, a use case analysis and AI alignment objectives",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/1556-4029.70035",
+        "title": "<scp>AI</scp> as a decision support tool in forensic image analysis: A pilot study on integrating large language models into crime scene investigation workflows",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00500-023-08604-z",
+        "title": "Keeping judges in the loop: a human–machine collaboration strategy against the blind spots of AI in criminal justice",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/10192557.2025.2583310",
+        "title": "AI evidence in criminal proceedings in China: challenges and solutions",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00146-024-02032-9",
+        "title": "Predicting crime or perpetuating bias? The AI dilemma",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/29979676.2024.2401758",
+        "title": "Challenges in Modeling, Interpreting, and Drawing Conclusions from Images as Forensic Evidence",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "What methodological, technical, human and legal challenges limit the reliable integration of artificial intelligence into forensic decision-making?",
+      "How ecologically valid are experimental studies evaluating artificial intelligence tools in forensic casework?",
+      "What evidentiary standards and admissibility rules apply to artificial intelligence outputs in criminal courts?",
+      "How does automation bias and over-reliance on AI decision support affect forensic examiners and criminal justice professionals?",
+      "What are the technical limits of explainable artificial intelligence for transparent forensic evidence and expert testimony?",
+      "How should forensic AI tools be validated for reliability under Daubert and criminal evidence law?",
+      "What training and competency requirements do forensic examiners need to use AI tools appropriately and avoid misuse?",
+      "What is known about the ecological validity gap between forensic laboratory experiments and actual casework?",
+      "How do large language models perform as decision support tools in forensic image analysis and crime scene workflows?",
+      "What legal challenges arise when AI-generated evidence is used in criminal proceedings in China?",
+      "Why do AI validation studies in forensic science often fail to generalize to real casework data?"
+    ],
+    "question": "What methodological, technical, human and legal challenges limit the reliable integration of AI into forensic decision-making, including ecological validity of experimental studies, transparency of AI outputs, examiner training and over-reliance, and the evidentiary standards required for courtroom use?",
+    "topics": [
+      "Law",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/what-methodological-technical-human-and-c6f200f3"
   }
 }
