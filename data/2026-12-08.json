@@ -9476,6 +9476,106 @@
     ],
     "url": "https://sci-bot.ru/what-does-an-overestimation-in-0b9051a9"
   },
+  "/what-does-empirical-hci-research-a4d542b8": {
+    "answered_at_utc": "2026-12-08T17:12:37.548Z",
+    "first_seen_utc": "2026-12-08T17:17:01Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1109/vlhcc.2010.47",
+        "title": "Studying Onboarding to Improve Program Comprehension Tool Support",
+        "year": 2010
+      },
+      {
+        "doi": "10.1007/s11423-017-9560-z",
+        "title": "Supporting motivation, task performance and retention in video tutorials for software training",
+        "year": 2017
+      },
+      {
+        "doi": "10.1002/leap.1075",
+        "title": "Evidence‐based design for discoverability: A case study",
+        "year": 2017
+      },
+      {
+        "doi": "10.1145/3027063.3027128",
+        "title": "The Onboarding Effect",
+        "year": 2017
+      },
+      {
+        "doi": "10.1145/3196709.3196727",
+        "title": "Generating Mobile Application Onboarding Insights Through Minimalist Instruction",
+        "year": 2018
+      },
+      {
+        "doi": "10.1145/3461778.3462047",
+        "title": "Is it Better With Onboarding? Improving First-Time Cryptocurrency App Experiences",
+        "year": 2021
+      },
+      {
+        "doi": "10.1145/2380116.2380131",
+        "title": "GamiCAD",
+        "year": 2012
+      },
+      {
+        "doi": "10.1145/2556288.2556954",
+        "title": "CADament",
+        "year": 2014
+      },
+      {
+        "doi": "10.1145/1054972.1055047",
+        "title": "Stencils-based tutorials",
+        "year": 2005
+      },
+      {
+        "doi": "10.1145/1999030.1999050",
+        "title": "Improving learning transfer from stencils-based tutorials",
+        "year": 2011
+      },
+      {
+        "doi": "10.1207/s15327051hci0803_1",
+        "title": "Animated Demonstrations for Learning Procedural Computer-Based Tasks",
+        "year": 1993
+      },
+      {
+        "doi": "10.1016/0953-5438(94)90002-7",
+        "title": "Learning to use a spreadsheet by doing and by watching",
+        "year": 1994
+      },
+      {
+        "doi": "10.1145/1753326.1753552",
+        "title": "ToolClips",
+        "year": 2010
+      },
+      {
+        "doi": "10.1145/1297144.1297165",
+        "title": "Toward a more accurate view of when and how people seek help with computer applications",
+        "year": 2007
+      },
+      {
+        "doi": "10.1145/2207676.2208358",
+        "title": "Discovery-based games for learning software",
+        "year": 2012
+      }
+    ],
+    "queries": [
+      "effectiveness of onboarding tutorials and in-app product tours for software learning and task performance",
+      "coach marks and tooltips in user interface: do they improve feature discovery and learnability",
+      "onboarding design in mobile applications and its effect on user retention and engagement: empirical study",
+      "GamiCAD gamified interactive tutorial for first-time users of computer-aided design software",
+      "stencils-based interactive tutorials overlaying guidance on the interface evaluation study",
+      "animated demonstrations versus text instructions for learning computer-based procedures retention after one week",
+      "ToolClips contextual video tooltips helping users understand unfamiliar interface functionality",
+      "survey of HCI experts on the usefulness of help systems and user onboarding perceived effectiveness",
+      "systematic literature review of user onboarding research in human-computer interaction",
+      "Jigsaw game helping users discover features of image editing software through play"
+    ],
+    "question": "What does empirical HCI research show about the effectiveness of in-app product tours and onboarding tutorials (step-by-step overlays, tooltips, coach marks, guided walkthroughs) in software? Summarize the main findings on learning, task performance, retention and user satisfaction, cite the key studies with their method and sample size, and point out contradictory or null results.",
+    "topics": [
+      "Computer science",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/what-does-empirical-hci-research-a4d542b8"
+  },
   "/what-helps-when-you-already-71ab2185": {
     "answered_at_utc": "2026-12-08T08:56:04.817Z",
     "first_seen_utc": "2026-12-08T09:05:11Z",
