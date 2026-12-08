@@ -1319,6 +1319,82 @@
     ],
     "url": "https://sci-bot.ru/ptfe-paste-composite-extrusion-1e0e787d"
   },
+  "/regulondb-version-60-gene-regulation-1d570a6d": {
+    "answered_at_utc": "2026-12-08T03:53:59.117Z",
+    "first_seen_utc": "2026-12-08T04:01:14Z",
+    "lang": "zh",
+    "papers": [
+      {
+        "doi": "10.1093/nar/gkad1072",
+        "title": "RegulonDB v12.0: a comprehensive resource of transcriptional regulation inE. coliK-12",
+        "year": 2023
+      },
+      {
+        "doi": "10.1093/nar/gkm994",
+        "title": "RegulonDB (version 6.0): gene regulation model of Escherichia coli K-12 beyond transcription, active (experimental) annotated promoters and Textpresso navigation",
+        "year": 2007
+      },
+      {
+        "doi": "10.1093/nar/gky1077",
+        "title": "RegulonDB v 10.5: tackling challenges to unify classic and high throughput knowledge of gene regulation inE. coliK-12",
+        "year": 2018
+      },
+      {
+        "doi": "10.1186/s12915-018-0555-y",
+        "title": "A unified resource for transcriptional regulation in Escherichia coli K-12 incorporating high-throughput-generated binding data into RegulonDB version 10.0",
+        "year": 2018
+      },
+      {
+        "doi": "10.1093/nar/26.1.55",
+        "title": "RegulonDB: a database on transcriptional regulation in Escherichia coli",
+        "year": 1998
+      },
+      {
+        "doi": "10.1186/1471-2105-7-5",
+        "title": "The comprehensive updated regulatory network of Escherichia coli K-12",
+        "year": 2006
+      },
+      {
+        "doi": "10.1002/cpbi.43",
+        "title": "Using RegulonDB, the Escherichia coli K‐12 Gene Regulatory Transcriptional Network Database",
+        "year": 2018
+      },
+      {
+        "doi": "10.1093/nar/28.8.1838",
+        "title": "The repertoire of DNA-binding transcriptional regulators in Escherichia coli K-12",
+        "year": 2000
+      },
+      {
+        "doi": "10.1093/database/baw003",
+        "title": "Effect of database drift on network topology and enrichment analyses: a case study for RegulonDB",
+        "year": 2016
+      },
+      {
+        "doi": "10.1093/nar/gkv1156",
+        "title": "RegulonDB version 9.0: high-level integration of gene regulation, coexpression, motif clustering and beyond",
+        "year": 2016
+      },
+      {
+        "doi": "10.1038/s41576-020-0254-8",
+        "title": "Redefining fundamental concepts of transcription initiation in bacteria",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "RegulonDB database of transcriptional regulation in Escherichia coli K-12",
+      "RegulonDB version 6.0 gene regulation model beyond transcription active annotated promoters Textpresso",
+      "Gama-Castro 2008 RegulonDB 6.0 Nucleic Acids Research curation of regulatory interactions growth conditions",
+      "Textpresso text mining system for searching full-text biological literature",
+      "evidence classification of high-throughput protocols and confidence integration in RegulonDB",
+      "redefining the fundamental concepts of transcriptional regulation initiation in bacteria promoters transcription factors definitions"
+    ],
+    "question": "RegulonDB (version 6.0): gene regulation model of Escherichia coli K-12 beyond transcription, active (experimental) annotated promoters and Textpresso navigation",
+    "topics": [
+      "Biomedicine",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/regulondb-version-60-gene-regulation-1d570a6d"
+  },
   "/sance-3-5-h-procdures-d8e87819": {
     "answered_at_utc": "2026-12-08T00:04:22.120Z",
     "first_seen_utc": "2026-12-08T00:10:03Z",
