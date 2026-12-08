@@ -306,6 +306,93 @@
     ],
     "url": "https://sci-bot.ru/give-me-a-timeline-of-62e3b19e"
   },
+  "/hull-mounted-sonar-paper-e19bff3d": {
+    "answered_at_utc": "2026-12-08T02:02:49.695Z",
+    "first_seen_utc": "2026-12-08T02:10:28Z",
+    "lang": "vi",
+    "papers": [
+      {
+        "doi": "10.1080/02564602.1993.11437303",
+        "title": "Issues in the Design of Towed Array Sonar Systems",
+        "year": 1993
+      },
+      {
+        "doi": "10.2478/ijnaoe-2013-0081",
+        "title": "Acoustical characteristic predictions of a multi-layer system of a submerged vehicle hull mounted sonar simplified to an infinite planar model",
+        "year": 2012
+      },
+      {
+        "doi": "10.1109/oceans-taipei.2014.6964451",
+        "title": "Simulation of the effect of sonar array's location in the dome on beam pattern",
+        "year": 2014
+      },
+      {
+        "doi": "10.1121/1.388045",
+        "title": "Fluid/structure interaction analysis in the consideration of directivity patterns of hull-mounted transducers.",
+        "year": 1982
+      },
+      {
+        "doi": "10.1016/s0003-682x(97)00041-8",
+        "title": "A study of methods of characterising the effects of internal noise sources on submarine flank arrays",
+        "year": 1998
+      },
+      {
+        "doi": "10.1007/s40857-022-00283-4",
+        "title": "Sonar Self-noise and Acoustic Transmission of Acoustic Window Made from Functionally Gradient Materials",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.cap.2009.05.017",
+        "title": "Insertion loss of sound waves through composite acoustic window materials",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.apacoust.2005.02.008",
+        "title": "Adaptive signal processing for reducing nearby generated flow noise",
+        "year": 2005
+      },
+      {
+        "doi": "10.1143/jjap.48.07gl08",
+        "title": "Analysis of the Effect of Reflected Wave from Sonar Dome on Radiation Impedance for Cylindrical Array",
+        "year": 2009
+      },
+      {
+        "doi": "10.1080/17445302.2024.2356469",
+        "title": "A multi-objective optimization design method for underwater composite sandwich structures with high acoustic transmission and low vibration performance",
+        "year": 2024
+      },
+      {
+        "doi": "10.1121/1.410790",
+        "title": "An assessment of the variability of low-frequency active sonar performance in shallow water",
+        "year": 1994
+      },
+      {
+        "doi": "10.1121/1.409528",
+        "title": "The evolution of sonar transducer technology on U. S. surface ship and submarine platforms",
+        "year": 1994
+      },
+      {
+        "doi": "10.1111/j.1559-3584.1981.tb00649.x",
+        "title": "SONAR AND THE SHIP",
+        "year": 1981
+      }
+    ],
+    "queries": [
+      "Hull-mounted sonar system design and performance for underwater target detection",
+      "Design of hull-mounted sonar dome and acoustic window for submarine and surface ship sonar arrays",
+      "Effect of sonar array position inside the acoustic dome on beam pattern of hull mounted sonar",
+      "Conformal flank array sonar on submarine hull with beamforming and self-noise suppression",
+      "Insertion loss and acoustic transmission of composite acoustic window materials for sonar domes",
+      "Adaptive beamforming and own-ship noise cancellation for hull-mounted sonar arrays",
+      "Low frequency active hull-mounted sonar detection performance against submarines in anti-submarine warfare",
+      "Overview of hull-mounted sonar system architecture, transducer array and key technologies"
+    ],
+    "question": "Hull mounted sonar paper",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/hull-mounted-sonar-paper-e19bff3d"
+  },
   "/i-am-taking-a-nursing-24efc803": {
     "answered_at_utc": "2026-12-08T01:29:39.638Z",
     "first_seen_utc": "2026-12-08T01:30:53Z",
