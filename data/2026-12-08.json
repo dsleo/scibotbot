@@ -458,6 +458,75 @@
     ],
     "url": "https://sci-bot.ru/ai-use-in-layoffs-9d1cfb44"
   },
+  "/application-file-managment-and-browsing-c4d249ea": {
+    "answered_at_utc": "2026-12-08T21:32:10.930Z",
+    "first_seen_utc": "2026-12-08T21:38:34Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1145/3290605.3300557",
+        "title": "The Scale and Structure of Personal File Collections",
+        "year": 2019
+      },
+      {
+        "doi": "10.1093/iwc/iwaf054",
+        "title": "Managing personal information: tactics, strategies, and outcomes",
+        "year": 2025
+      },
+      {
+        "doi": "10.1145/2207676.2208707",
+        "title": "How do we find personal files?",
+        "year": 2012
+      },
+      {
+        "doi": "10.1093/iwc/iwad005",
+        "title": "File Search: A Contrast Between Beliefs and Behavior",
+        "year": 2022
+      },
+      {
+        "doi": "10.1002/asi.22906",
+        "title": "Folder versus tag preference in personal information management",
+        "year": 2013
+      },
+      {
+        "doi": "10.1080/0144929x.2025.2560551",
+        "title": "How helpful is it to organize personal information by activity?",
+        "year": 2025
+      },
+      {
+        "doi": "10.1145/2470654.2481323",
+        "title": "Improving navigation-based file retrieval",
+        "year": 2013
+      },
+      {
+        "doi": "10.1145/1124772.1124813",
+        "title": "The project fragmentation problem in personal information management",
+        "year": 2006
+      },
+      {
+        "doi": "10.1002/asi.21415",
+        "title": "The effect of folder structure on personal file navigation",
+        "year": 2010
+      },
+      {
+        "doi": "10.1002/pra2.29",
+        "title": "Search is the future? The young search less for files",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "how do users organize and browse files on their personal computers, personal information management",
+      "navigation versus search when refinding files: does better search change people's preference for browsing folders",
+      "tagging versus folders for organizing personal information, does tagging improve retrieval",
+      "project fragmentation problem: information belonging to one project scattered across folders and applications",
+      "machine learning and intelligent assistants that automatically organize and recommend personal files"
+    ],
+    "question": "application  file managment and browsing",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/application-file-managment-and-browsing-c4d249ea"
+  },
   "/applying-implementation-science-to-evaluate-94d46635": {
     "answered_at_utc": "2026-12-08T11:07:51.004Z",
     "first_seen_utc": "2026-12-08T12:13:39Z",
