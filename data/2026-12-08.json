@@ -559,6 +559,84 @@
     ],
     "url": "https://sci-bot.ru/applying-implementation-science-to-evaluate-94d46635"
   },
+  "/based-on-real-literature-search-7f18897c": {
+    "answered_at_utc": "2026-12-08T12:25:58.028Z",
+    "first_seen_utc": "2026-12-08T12:33:22Z",
+    "lang": "zh",
+    "papers": [
+      {
+        "doi": "10.1097/wnp.0000000000000377",
+        "title": "Structure and Function of the Human Insula",
+        "year": 2017
+      },
+      {
+        "doi": "10.1097/wnr.0b013e328302c873",
+        "title": "Putamen coactivation during motor task execution",
+        "year": 2008
+      },
+      {
+        "doi": "10.1146/annurev-psych-010213-115159",
+        "title": "The Nucleus Accumbens: An Interface Between Cognition, Emotion, and Action",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.pneurobio.2008.09.004",
+        "title": "The cognitive functions of the caudate nucleus",
+        "year": 2008
+      },
+      {
+        "doi": "10.1038/s41467-018-04847-9",
+        "title": "Lateralized hippocampal oscillations underlie distinct aspects of human spatial memory and navigation",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41467-019-09344-1",
+        "title": "The architecture of functional lateralisation and its relationship to callosal connectivity in the human brain",
+        "year": 2019
+      },
+      {
+        "doi": "10.1523/jneurosci.1859-15.2015",
+        "title": "Hemispheric Asymmetries in Striatal Reward Responses Relate to Approach–Avoidance Learning and Encoding of Positive–Negative Prediction Errors in Dopaminergic Midbrain Regions",
+        "year": 2015
+      },
+      {
+        "doi": "10.1002/hipo.23188",
+        "title": "The rodent hippocampus as a bilateral structure: A review of hemispheric lateralization",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.brainres.2025.149606",
+        "title": "Hemispheric asymmetry in language-related brain regions",
+        "year": 2025
+      },
+      {
+        "doi": "10.1523/jneurosci.4394-09.2010",
+        "title": "Nurture versus Nature: Long-Term Impact of Forced Right-Handedness on Structure of Pericentral Cortex and Basal Ganglia",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/s0896-6273(02)00830-9",
+        "title": "The Human Hippocampus and Spatial and Episodic Memory",
+        "year": 2002
+      }
+    ],
+    "queries": [
+      "What are the functions of the insula and how do its left and right hemispheres differ in function?",
+      "What are the functions of the putamen in motor control, learning and cognition, and what left-right asymmetries exist?",
+      "What are the functions of the nucleus accumbens in reward, motivation and addiction, and does it show hemispheric asymmetry?",
+      "What are the functions of the caudate nucleus in cognition, learning and language, and how do left and right caudate differ?",
+      "What are the functions of the hippocampus in memory and spatial navigation, and what functional differences exist between the left and right hippocampus?",
+      "Hemispheric asymmetries of subcortical structures and the role of dopamine in lateralized brain function",
+      "Left versus right nucleus accumbens activity during reward and avoidance learning in humans",
+      "Does the left putamen contribute to speech articulation and language while the right putamen supports other functions?"
+    ],
+    "question": "Based on real literature, search for and summarize the functions of insula, putamen, NAcc, caudate and hippocampus, as well as the differences between their left and right functions, and provide the names of the literature and author information",
+    "topics": [
+      "Neuroscience",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/based-on-real-literature-search-7f18897c"
+  },
   "/calibration-of-forecasts-made-by-74cfbe07": {
     "answered_at_utc": "2026-12-08T11:24:11.843Z",
     "first_seen_utc": "2026-12-08T12:13:39Z",
