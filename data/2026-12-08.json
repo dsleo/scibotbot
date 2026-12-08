@@ -1443,6 +1443,100 @@
     ],
     "url": "https://sci-bot.ru/segmentation-of-a-symbol-stream-a576ecc4"
   },
+  "/what-does-an-overestimation-in-0b9051a9": {
+    "answered_at_utc": "2026-12-08T02:58:29.268Z",
+    "first_seen_utc": "2026-12-08T03:00:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.visres.2004.12.019",
+        "title": "Absolute travel distance from optic flow",
+        "year": 2005
+      },
+      {
+        "doi": "10.1145/1227134.1227137",
+        "title": "Estimation of travel distance from visual motion in virtual environments",
+        "year": 2007
+      },
+      {
+        "doi": "10.1145/1272582.1272623",
+        "title": "The contributions of visual flow and locomotor cues to walked distance estimation in a virtual environment",
+        "year": 2007
+      },
+      {
+        "doi": "10.1068/p7929",
+        "title": "Testing the Mechanisms Underlying Improved Distance Judgments in Virtual Environments",
+        "year": 2015
+      },
+      {
+        "doi": "10.1162/105474604774048234",
+        "title": "Walking with and Without Walking: Perception of Distance in Large-Scale Urban Areas in Reality and in Virtual Reality",
+        "year": 2004
+      },
+      {
+        "doi": "10.1037/1076-898x.14.1.61",
+        "title": "Correcting distance estimates by interacting with immersive virtual environments: Effects of task and available sensory information.",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.visres.2007.11.015",
+        "title": "Traveled distances: New insights into the role of optic flow",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/s0042-6989(00)00243-1",
+        "title": "Humans can use optic flow to estimate distance of travel",
+        "year": 2001
+      },
+      {
+        "doi": "10.1038/s41598-018-30230-1",
+        "title": "Adaptation reveals sensory and decision components in the visual estimation of locomotion speed",
+        "year": 2018
+      },
+      {
+        "doi": "10.1167/11.13.2",
+        "title": "Estimating distance during self-motion: A role for visual-vestibular interactions",
+        "year": 2011
+      },
+      {
+        "doi": "10.1068/p5145",
+        "title": "The Contributions of Static Visual Cues, Nonvisual Cues, and Optic Flow in Distance Estimation",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/s0042-6989(03)00337-7",
+        "title": "Discrimination of travel distances from ‘situated’ optic flow",
+        "year": 2003
+      },
+      {
+        "doi": "10.1145/1620993.1621026",
+        "title": "Optic flow and physical effort as cues for the perception of the rate of self-produced motion in VE",
+        "year": 2009
+      },
+      {
+        "doi": "10.1109/access.2023.3311263",
+        "title": "Perception of Self-Moving Speed in Different Visual Cue and Viewpoint Conditions in Virtual Reality Environment",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/vr.2019.8797756",
+        "title": "Field of View and Forward Motion Discrimination in Virtual Reality",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "What does overestimation of traveled distance in virtual reality indicate about the mechanisms of self-motion perception?",
+      "How does a mismatch between visual optic flow speed and actual walking speed recalibrate perceived distance travelled?",
+      "Why do observers overestimate self-motion distance when only optic flow is available without vestibular and proprioceptive cues?",
+      "How does the strength of vection relate to the perceived speed and distance of self-motion in virtual reality?"
+    ],
+    "question": "What does an overestimation in travel distance in virtual reality indicate mechanistically?",
+    "topics": [
+      "Neuroscience",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/what-does-an-overestimation-in-0b9051a9"
+  },
   "/what-is-the-current-research-06ef0477": {
     "answered_at_utc": "2026-12-08T00:43:43.369Z",
     "first_seen_utc": "2026-12-08T00:50:03Z",
