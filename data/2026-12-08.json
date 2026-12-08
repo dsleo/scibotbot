@@ -1227,6 +1227,110 @@
     ],
     "url": "https://sci-bot.ru/cnn-for-radio-signal-recognition-3c8d4b6d"
   },
+  "/compare-the-following-for-a-599e37ac": {
+    "answered_at_utc": "2026-12-08T13:06:35.724Z",
+    "first_seen_utc": "2026-12-08T13:14:03Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s11277-023-10531-z",
+        "title": "Autonomous Localization and Navigation for Agricultural Robots in Greenhouse",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/cros66186.2025.11066079",
+        "title": "Row Navigation using LiDAR in Autonomous Agricultural Vehicles",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.agrcom.2025.100087",
+        "title": "A novel fusion positioning navigation system for greenhouse strawberry spraying robot using LiDAR and ultrasonic tags",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.compag.2025.110001",
+        "title": "Autonomous navigation method for agricultural robots in high-bed cultivation environments",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icssas64001.2024.10760682",
+        "title": "Autonomous Line Follower Robot with Obstacle Avoidance Design",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.aej.2024.05.032",
+        "title": "Autonomous navigation system for greenhouse tomato picking robots based on laser SLAM",
+        "year": 2024
+      },
+      {
+        "doi": "10.55417/fr.2022043",
+        "title": "Multi-Sensor Fusion based Robust Row Following for Compact Agricultural Robots",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/icasi57738.2023.10179566",
+        "title": "Straight-line Generation Approach using Deep Learning for Mobile Robot Guidance in Lettuce Fields",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/qpain66474.2025.11171837",
+        "title": "Development of an Automated Line-Following Robot for Intelligent Plant Irrigation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/ecmr65884.2025.11162957",
+        "title": "Balancing Cost and Reliability in Autonomous Agricultural Robotics: A Case Study in Horticulture",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/indin58382.2024.10774352",
+        "title": "Obstacle Avoidance Control for Static and Dynamic Obstacles on Intelligent Mobile Platforms in Greenhouses",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.compag.2022.107085",
+        "title": "Applications of machine vision in agricultural robot navigation: A review",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.compag.2024.108750",
+        "title": "Robotics in greenhouses. Scoping review",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "line following navigation mobile robot in greenhouse rows using tape or painted guidance line",
+      "LiDAR-based localization and row tracking navigation for autonomous robot in greenhouse",
+      "magnetic tape guided automated guided vehicle transport robot in greenhouse following a guide line",
+      "tape line following autonomous greenhouse robot for spraying or transport with low-cost sensors",
+      "automatic guided vehicle for greenhouse logistics following magnetic guide tape with RFID stops",
+      "robot follows a white painted guide line on the floor of a greenhouse using a camera for autonomous guidance",
+      "line tracking agricultural robot between crop rows in greenhouse using infrared sensors and PID control",
+      "design of an autonomous transport robot for greenhouse internal logistics following a guide path with QR code landmarks",
+      "crop row following robot in a tomato greenhouse using laser scanner to detect rows and keep centred in the aisle",
+      "rail-mounted or guide-rail robot travelling along greenhouse benches for spraying and monitoring",
+      "Hough transform detection of guidance line for autonomous vehicle in a greenhouse using a webcam",
+      "black tape path on the ground detected by infrared sensors guides a greenhouse robot trolley for harvesting assistance",
+      "visual navigation of a greenhouse robot following the centerline between plant rows using image processing and fuzzy logic control",
+      "guidance line recognition with deep learning or image processing for a greenhouse transport robot travelling along aisles",
+      "comparison of tape guidance and laser navigation for automated guided vehicles in horticulture",
+      "induction or magnetic guide line buried in the floor used to steer an unmanned greenhouse vehicle",
+      "robot trolley that automatically follows a white guiding line in a Chinese solar greenhouse for spray application",
+      "greenhouse harvesting platform that automatically travels along the aisle guided by a line sensor and stops at RFID tags",
+      "vision-guided path tracking of a four-wheel greenhouse robot following a marked line with lateral deviation correction",
+      "self-propelled cart running on a pipe rail along greenhouse beds to assist harvesting work automatically",
+      "low-cost line following agricultural robot evaluation in a greenhouse aisle with lateral error measurement",
+      "plant factory or greenhouse robot tracking a guidance line painted on the floor with a camera to transport plants",
+      "deep learning lane detection of a coloured stripe for steering an autonomous machine inside a greenhouse",
+      "review of robotics technology applied in intensive greenhouse agriculture since the 1980s"
+    ],
+    "question": "Compare the following for a greenhouse mobile robot, grounding every claim strictly in two recent peer-reviewed papers (2022–2026) per part (4 papers total). Do not assume robot dimensions or prescribe specific algorithms unless reported directly in the cited studies.\n\n1. Navigation Comparison (Line Following vs. LiDAR): Compare how one line-following study and one LiDAR-based study handle greenhouse row tracking, foliage/terrain interference, infrastructure needs, and hardware/compute trade-offs.\n2. Chassis Architecture Comparison: Compare the physical chassis designs, locomotion/drivetrain mechanisms, and payload/sensor mounting structures of two recent greenhouse mobile robot papers.",
+    "topics": [
+      "robotics",
+      "agriculture"
+    ],
+    "url": "https://sci-bot.ru/compare-the-following-for-a-599e37ac"
+  },
   "/conduct-in-depth-critical-analysis-3e580120": {
     "answered_at_utc": "2026-12-08T10:31:11.995Z",
     "first_seen_utc": "2026-12-08T10:35:40Z",
@@ -6802,6 +6906,82 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/social-media-engagement-bait-ed8739bf"
+  },
+  "/tracking-and-stabilization-on-gimbal-aeef1569": {
+    "answered_at_utc": "2026-12-08T13:09:47.934Z",
+    "first_seen_utc": "2026-12-08T13:14:03Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1117/12.149241",
+        "title": "Simplified gimbal design for LEO satellites tracking to a GEO satellite",
+        "year": 1993
+      },
+      {
+        "doi": "10.1007/s11044-025-10110-z",
+        "title": "Stabilization of two-axis line-of-sight system using active disturbance rejection control",
+        "year": 2025
+      },
+      {
+        "doi": "10.1177/1077546320974545",
+        "title": "H∞ Control law for line of sight stabilization in two-axis gimbal system",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.ymssp.2024.111206",
+        "title": "System modeling and sliding mode control of fast steering mirror for space laser communication",
+        "year": 2024
+      },
+      {
+        "doi": "10.1117/12.2191813",
+        "title": "Control design for momentum-compensated fast steering mirror for WFIRST-AFTA coronagraph instrument",
+        "year": 2015
+      },
+      {
+        "doi": "10.1117/12.352886",
+        "title": "Acquisition, tracking, and pointing systems of OICETS for free space laser communications",
+        "year": 1999
+      },
+      {
+        "doi": "10.1109/icsos.2011.5783656",
+        "title": "Development of acquisition and tracking sensor for next-generation optical inter-satellite communication",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.actaastro.2017.11.038",
+        "title": "Vibration isolation and dual-stage actuation pointing system for space precision payloads",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.jsv.2018.09.038",
+        "title": "The pointing and vibration isolation integrated control method for optical payload",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s12555-023-0916-3",
+        "title": "Study on the Development of Yaw Stabilization Control Technique for Heavy Weight 2-axis Gimbal",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/metroaerospace.2019.8869640",
+        "title": "Characterization of commercial Fast Steering Mirrors for space application",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "Gimbal system for tracking and stabilization in space optical missions",
+      "Line-of-sight stabilization control of a two-axis gimbal for an optical payload",
+      "Fast steering mirror for fine pointing and jitter suppression in space telescopes",
+      "Acquisition pointing and tracking system for inter-satellite laser communication terminal with coarse and fine pointing stages",
+      "Vibration isolation and pointing stability of a spaceborne optical payload mounted on a satellite bus",
+      "Air-bearing testbed for ground verification of spacecraft attitude and gimbal pointing control"
+    ],
+    "question": "Tracking and stabilization on gimbal system for space optical missions",
+    "topics": [
+      "Physics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/tracking-and-stabilization-on-gimbal-aeef1569"
   },
   "/transient-recovery-voltage-67987ccb": {
     "answered_at_utc": "2026-12-08T11:27:47.808Z",
