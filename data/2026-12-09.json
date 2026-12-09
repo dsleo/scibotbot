@@ -1291,6 +1291,90 @@
     ],
     "url": "https://sci-bot.ru/are-there-studies-in-species-d40006df"
   },
+  "/artificial-gravity-on-space-stations-6ca2742f": {
+    "answered_at_utc": "2026-12-09T20:36:40.422Z",
+    "first_seen_utc": "2026-12-09T20:42:27Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41526-017-0034-8",
+        "title": "International roadmap for artificial gravity research",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/s41526-020-00112-w",
+        "title": "Improved feasibility of astronaut short-radius artificial gravity through a 50-day incremental, personalized, vestibular acclimation protocol",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.actaastro.2009.10.022",
+        "title": "Homopolar artificial gravity generator based on frame-dragging",
+        "year": 2010
+      },
+      {
+        "doi": "10.1088/0264-9381/32/22/224001",
+        "title": "The Gravity Probe B test of general relativity",
+        "year": 2015
+      },
+      {
+        "doi": "10.1038/s41433-024-03178-y",
+        "title": "Artificial gravity as a potential countermeasure for Spaceflight Associated Neuro-Ocular Syndrome",
+        "year": 2024
+      },
+      {
+        "doi": "10.1152/japplphysiol.91134.2008",
+        "title": "Effects of artificial gravity during bed rest on bone metabolism in humans",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.reach.2016.01.001",
+        "title": "Revisiting the needs for artificial gravity during deep space missions",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.actaastro.2015.11.030",
+        "title": "Method to maintain artificial gravity during transfer maneuvers for tethered spacecraft",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.actaastro.2007.11.008",
+        "title": "Research recommendations of the ESA Topical Team on Artificial Gravity",
+        "year": 2008
+      },
+      {
+        "doi": "10.1007/s10286-023-00959-5",
+        "title": "Effects of daily artificial gravity training on orthostatic tolerance following 60-day strict head-down tilt bedrest",
+        "year": 2023
+      },
+      {
+        "doi": "10.1152/japplphysiol.00180.2021",
+        "title": "Intermittent short-arm centrifugation is a partially effective countermeasure against upright balance deterioration following 60-day head-down tilt bed rest",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.actaastro.2010.06.032",
+        "title": "A critical benefit analysis of artificial gravity as a microgravity countermeasure",
+        "year": 2010
+      }
+    ],
+    "queries": [
+      "rotational artificial gravity for long-duration spaceflight: physiological requirements, human factors, and spacecraft design",
+      "slow rotating room human adaptation to Coriolis cross-coupled acceleration and rotation rate limits artificial gravity",
+      "gravitomagnetic field generation by rotating mass and its possible use to create artificial gravity in a spacecraft",
+      "gravitomagnetism and frame dragging in general relativity: measurement by Gravity Probe B and LAGEOS and orders of magnitude",
+      "artificial gravity by rotating spacecraft: engineering design, radius and rotation rate trade-offs, and physiological effectiveness",
+      "does artificial gravity prevent bone loss and muscle atrophy during bed rest and spaceflight: evidence from centrifugation studies",
+      "tethered rotating spacecraft artificial gravity dynamics and control for future Mars transit habitats",
+      "artificial gravity feasibility study for human missions: acceptable rotation rates, centrifuge radius, and crew performance",
+      "artificial gravity countermeasures for deep space exploration: recent advances and remaining knowledge gaps",
+      "short-radius centrifugation as a countermeasure for cardiovascular and orthostatic deconditioning after bed rest"
+    ],
+    "question": "artificial gravity on space stations and ships (via gravitomagnetism or rotation)",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/artificial-gravity-on-space-stations-6ca2742f"
+  },
   "/carry-out-an-in-depth-93313005": {
     "answered_at_utc": "2026-12-09T06:22:32.639Z",
     "first_seen_utc": "2026-12-09T06:30:02Z",
