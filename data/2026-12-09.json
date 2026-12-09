@@ -4527,6 +4527,103 @@
     ],
     "url": "https://sci-bot.ru/i-am-researching-the-use-8ac65a80"
   },
+  "/i-needto-get-good-quality-1d6f50a0": {
+    "answered_at_utc": "2026-12-09T16:19:43.194Z",
+    "first_seen_utc": "2026-12-09T16:21:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.comnet.2006.04.010",
+        "title": "Topological dynamics characterization for LEO satellite networks",
+        "year": 2007
+      },
+      {
+        "doi": "10.1109/infocom55648.2025.11044725",
+        "title": "Time- Dependent Network Topology Optimization for LEO Satellite Constellations",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/pimrc56721.2023.10294034",
+        "title": "Measuring a Low-Earth-Orbit Satellite Network",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/infocom53939.2023.10228912",
+        "title": "Network Characteristics of LEO Satellite Constellations: A Starlink-Based Measurement from End Users",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/icnp49622.2020.9259357",
+        "title": "StarPerf: Characterizing Network Performance for Emerging Mega-Constellations",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/jas.2023.123084",
+        "title": "UltraStar: A Lightweight Simulator of Ultra-Dense LEO Satellite Constellation Networking for 6G",
+        "year": 2023
+      },
+      {
+        "doi": "10.1155/2017/2830542",
+        "title": "Assessing Contact Graph Routing Performance and Reliability in Distributed Satellite Constellations",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/lcomm.2016.2608899",
+        "title": "Dynamic Contact Plan Design in Broadband Satellite Networks With Varying Contact Capacity",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/mnet.2024.3439360",
+        "title": "Scalable Contact Graph Modeling for Low Earth Orbit Satellite Mega-Constellations",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s44287-024-00088-9",
+        "title": "Low-Earth orbit satellite constellations for global communication network connectivity",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/jiot.2024.3452787",
+        "title": "Analysis of Laser Intersatellite Links and Topology Design for Mega-Constellation Networks",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/jiot.2025.3610712",
+        "title": "A Hybrid Routing Strategy for Congestion Mitigation in LEO Mega-Constellation Networks With Constrained Gateway Placement",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/asms-spsc.2012.6333062",
+        "title": "Rain attenuation time series synthesizer for LEO satellite systems operating at Ka band",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.chinastron.2019.11.007",
+        "title": "Study on the Orbit Prediction Errors of Space Objects Based on Historical TLE Data",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "Time-varying network topology dataset of LEO satellite constellations with ground stations and inter-satellite links",
+      "Open dataset of satellite ephemerides and ground station visibility contacts for networking research",
+      "Hypatia simulation platform for evaluating routing and topology in large LEO satellite mega-constellations",
+      "Graph neural network routing for LEO satellite networks using time-varying topology and link state data",
+      "Measurement study of Starlink broadband performance latency and throughput using distributed measurement platforms",
+      "StarPerf characterizing network performance for emerging mega-constellations simulation platform",
+      "SatNOGS crowdsourced global ground station network observations open data satellite tracking",
+      "Contact graph routing and contact plan scheduling for delay tolerant satellite networks with time-dependent link contacts",
+      "Publicly released dataset of satellite constellation network snapshots for machine learning and temporal graph analysis",
+      "Gateway and ground station placement of LEO constellations based on FCC filings and real coordinates analysis",
+      "Time series modelling of rain attenuation and atmospheric fading on Ka-band satellite feeder links for link budget",
+      "Accuracy of publicly available two-line element sets for propagating satellite orbits and operational catalogues"
+    ],
+    "question": "i needto get good quality data. that means data on nodes (satallites and ground stations, historical and time dependant) and the matching edge data between those nodes which is also time dependant. the edges (communications data) must match the nodes to build the graph. search incredible deeply on the web to find appropriate datasets",
+    "topics": [
+      "Computer science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/i-needto-get-good-quality-1d6f50a0"
+  },
   "/in-the-text-its-stated-c32d8c02": {
     "answered_at_utc": "2026-12-09T10:07:31.711Z",
     "first_seen_utc": "2026-12-09T10:09:31Z",
