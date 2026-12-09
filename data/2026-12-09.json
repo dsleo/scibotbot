@@ -3622,6 +3622,96 @@
     ],
     "url": "https://sci-bot.ru/find-peer-reviewed-scientific-articles-994d82f7"
   },
+  "/find-recent-experimental-studies-published-dccdb039": {
+    "answered_at_utc": "2026-12-09T22:47:43.169Z",
+    "first_seen_utc": "2026-12-09T22:54:48Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1007/s11356-025-36297-4",
+        "title": "Comprehensive assessment of leaching characteristics in electric arc furnace slag-based alkali-activated mortar",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11356-023-27895-1",
+        "title": "Upcycling sulphidic copper tailings into alkali-activated slag materials: effect of the sulfur content",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11356-023-29297-9",
+        "title": "5-year leaching experiments to evaluate a modified bauxite residue: remediation of sulfidic mine tailings",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jenvman.2022.116572",
+        "title": "Leaching of heavy metal(loid)s from historical Pb–Zn mining tailing in abandoned tailing deposit: Up-flow column and batch tests",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11356-024-34234-5",
+        "title": "Long-term performance: strength and metal encapsulation in alkali-activated iron ore tailings",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jenvman.2022.114473",
+        "title": "Sustainable and efficient stabilization/solidification of Pb, Cr, and Cd in lead-zinc tailings by using highly reactive pozzolanic solid waste",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s11368-023-03475-1",
+        "title": "Valorization of waste mill tailings from small-scale mining through geopolymerization: strength, durability, and heavy metal leaching potential",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.trgeo.2021.100704",
+        "title": "Stabilization of gold mining tailings with alkali-activated carbide lime and sugarcane bagasse ash",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s42461-023-00759-5",
+        "title": "Effect of Alkali-Activated Slag and Phosphogypsum Binder on the Strength and Workability of Cemented Paste Backfill and Its Environmental Impact",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.conbuildmat.2023.131641",
+        "title": "Mechanical properties and leaching behavior of modified magnesium slag cemented aeolian sand paste backfill materials",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.conbuildmat.2024.137088",
+        "title": "Preparation of self-consolidating cemented backfill with tailings and alkali activated slurry: Performance evaluation and environmental impact",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11356-022-20031-5",
+        "title": "Leaching assessment of cemented bauxite tailings through wetting and drying cycles of durability test",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.eti.2025.104092",
+        "title": "An accelerated kinetic leach test for geochemical and environmental characterisation of acid and metalliferous drainage",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.scitotenv.2024.173136",
+        "title": "Temporal and spatial evolution of different heavy metal fractions and correlation with environmental factors after prolonged acid mine drainage irrigation: A column experiment",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Leaching behavior of mine tailings stabilized with alkali-activated metallurgical slag evaluated by TCLP and column leaching tests",
+      "Solidification and stabilization of heavy metal contaminated mine tailings using alkali-activated ground granulated blast furnace slag: long-term leaching and column tests",
+      "Geopolymer and alkali-activated slag stabilization of gold and sulfidic mine tailings: heavy metal immobilization assessed by TCLP and synthetic precipitation leaching procedure",
+      "Long-term leaching of cemented paste backfill with alkali-activated slag binder under semi-dynamic and column leaching conditions",
+      "Percolation column leaching test of alkali-activated slag solidified mine tailings exposed to acid mine drainage for long-term performance assessment"
+    ],
+    "question": "Find recent experimental studies published between 2020 and 2026 evaluating the leaching\nbehavior and environmental performance of mine tailings stabilized with alkali-activated\nmetallurgical slags, including TCLP, SPLP, and column leaching tests. Emphasize long-term\nenvironmental performance.",
+    "topics": [
+      "Earth science",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/find-recent-experimental-studies-published-dccdb039"
+  },
   "/find-scientific-articles-conference-papers-09f48f61": {
     "answered_at_utc": "2026-12-09T02:10:02.151Z",
     "first_seen_utc": "2026-12-09T02:19:15Z",
