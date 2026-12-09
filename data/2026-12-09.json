@@ -3039,6 +3039,103 @@
     ],
     "url": "https://sci-bot.ru/genetic-population-structures-in-coastal-d6486d36"
   },
+  "/give-me-documented-true-government-f9b9a7fe": {
+    "answered_at_utc": "2026-12-09T14:59:47.206Z",
+    "first_seen_utc": "2026-12-09T15:01:13Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1145/251880.251992",
+        "title": "The Ariane 5 software failure",
+        "year": 1997
+      },
+      {
+        "doi": "10.1109/jrproc.1958.286704",
+        "title": "The Discovery and Identification by Karl Guthe Jansky of Electromagnetic Radiation of Extraterrestrial Origin in the Radio Spectrum",
+        "year": 1958
+      },
+      {
+        "doi": "10.1088/0031-8949/21/5/001",
+        "title": "History of the Discovery of the Cosmic Microwave Background Radiation",
+        "year": 1980
+      },
+      {
+        "doi": "10.1109/6.825657",
+        "title": "False alarm, nuclear danger",
+        "year": 2000
+      },
+      {
+        "doi": "10.1162/jcws_a_00826",
+        "title": "The Hazards of Operations Involving Nuclear Weapons during the Cold War",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/icc.1993.397354",
+        "title": "Common channel signaling network integrity experiences from the US",
+        "year": null
+      },
+      {
+        "doi": "10.1109/cmpass.1990.175414",
+        "title": "The computer-related risk of the year: distributed control",
+        "year": 1990
+      },
+      {
+        "doi": "10.1088/2058-7058/9/2/26",
+        "title": "Secrets of network success",
+        "year": 1996
+      },
+      {
+        "doi": "10.1109/mmm.2020.2971182",
+        "title": "A Bit of Scruff? [Microwave Surfing]",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/99.372929",
+        "title": "Computational aspects of the Pentium affair",
+        "year": 1995
+      },
+      {
+        "doi": "10.1109/6.809121",
+        "title": "Why the Mars probe went off course [accident investigation]",
+        "year": 1999
+      },
+      {
+        "doi": "10.1080/13619460600785879",
+        "title": "Golfballs on the Moor: Building the Fylingdales Ballistic Missile Early Warning System",
+        "year": 2007
+      },
+      {
+        "doi": "10.1049/ir:19970201",
+        "title": "Software failures: follies and fallacies",
+        "year": 1997
+      }
+    ],
+    "queries": [
+      "government investigation of the Patriot missile software failure at Dhahran caused by floating point rounding error",
+      "Patriot missile system failure Dhahran 1991 caused by computer clock drift and rounding error, GAO investigation",
+      "case study of the Patriot missile failure caused by truncation error in real-time clock software",
+      "software engineering ethics case studies Ariane 5 Patriot missile Therac-25 failures",
+      "Karl Jansky accidental discovery of cosmic radio waves while investigating telephone interference",
+      "Penzias and Wilson accidental discovery of cosmic microwave background from excess antenna noise at Holmdel",
+      "BMEWS radar moonrise false alarm 1960 ballistic missile early warning system",
+      "radar false alarm caused by the rising moon detected as missile launch at early warning radar site",
+      "1983 Soviet early warning satellite false alarm caused by sunlight reflecting off high altitude clouds",
+      "Stanislav Petrov 1983 nuclear false alarm satellite warning system incident analysis",
+      "AT&T long distance telephone network outage 1990 caused by a software bug in common channel signaling",
+      "January 1990 AT&T 4ESS network collapse caused by a single faulty line of code and common channel signaling",
+      "Jocelyn Bell accidental discovery of pulsars from unexplained scruff on radio telescope charts",
+      "Pentium FDIV floating point division bug 1994 numerical computing hardware flaw consequences",
+      "Mars Climate Orbiter failure metric unit conversion software error NASA investigation",
+      "NORAD 1979 training tape mistakenly played on live missile warning system false alarm",
+      "Hawaii false ballistic missile alert 2018 caused by wrong menu selection and lack of confirmation, FCC investigation"
+    ],
+    "question": "Give me documented, true, government-archived incidents in Telecommunications, Microwave/RF Engineering, Radar, or Numerical Computing where a tiny overlooked flaw, strange interference source, or accidental discovery caused a huge real-world surprise",
+    "topics": [
+      "Physics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/give-me-documented-true-government-f9b9a7fe"
+  },
   "/glp1-injectables-evidence-and-which-4b40ae07": {
     "answered_at_utc": "2026-12-09T05:54:40.415Z",
     "first_seen_utc": "2026-12-09T05:59:51Z",
