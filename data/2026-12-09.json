@@ -1,4 +1,85 @@
 {
+  "/after-introducing-a-second-phase-f50b89a1": {
+    "answered_at_utc": "2026-12-09T07:00:05.411Z",
+    "first_seen_utc": "2026-12-09T07:00:09Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jmat.2024.100963",
+        "title": "Optimization of electro-strain and ferroelectric properties of P(VDF-TrFE) films under the synergistic effect of PTO nanosheets and in-situ electrostatic field",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/20550324.2025.2479392",
+        "title": "P(VDF-TrFE) nanocomposite thin films with cellulose nanofibers and dopamine-modified BaTiO\n                    3\n                    nanoparticles for enhanced energy storage",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10965-022-03302-0",
+        "title": "Phase transitions in flexible solution-processed ferroelectric P(VDF-TrFE) copolymer thin films",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.colsurfa.2013.02.068",
+        "title": "Tetradecylphosphonic acid modified BaTiO3 nanoparticles and its nanocomposite",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/s10854-024-12783-2",
+        "title": "The effects of ceramic fillers’ performance and preparation process on PZT-based/P(VDF-TrFE) flexible composite films",
+        "year": 2024
+      },
+      {
+        "doi": "10.1021/am200492q",
+        "title": "Improving Dielectric Properties of BaTiO3/Ferroelectric Polymer Composites by Employing Surface Hydroxylated BaTiO3 Nanoparticles",
+        "year": 2011
+      },
+      {
+        "doi": "10.1039/c9cp01556f",
+        "title": "Structural control of the dielectric, pyroelectric and ferroelectric properties of poly(vinylidene fluoride-co-trifluoroethylene) thin films",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.nanoen.2022.107507",
+        "title": "In-situ electrostatic field regulating the recrystallization behavior of P(VDF-TrFE) films with high β-phase content and enhanced piezoelectric properties towards flexible wireless biosensing device applications",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s13726-023-01227-z",
+        "title": "Structure transformations and dielectric properties of extruded and annealed polyvinylidene fluoride films",
+        "year": 2023
+      },
+      {
+        "doi": "10.1039/c8dt02626b",
+        "title": "Interfacial engineering tailoring the dielectric behavior and energy density of BaTiO3/P(VDF-TrFE-CTFE) nanocomposites by regulating a liquid-crystalline polymer modifier structure",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.matlet.2018.11.156",
+        "title": "Structural and ferroelectric properties of P(VDF-TrFE) thin films depending on the annealing temperature",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "How can surface chemical modification and annealing reduce defects at phase boundaries in P(VDF-TrFE) composite thin films containing inorganic nanoparticles?",
+      "Surface functionalization of barium titanate or ceramic nanoparticles improves dispersion and interfacial compatibility in P(VDF-TrFE) nanocomposite films",
+      "Vacuum annealing improves crystallinity and reduces defects in solution-processed P(VDF-TrFE) thin films",
+      "Vacuum thermal annealing eliminates voids and improves dielectric breakdown strength of polymer nanocomposite films",
+      "Post-deposition vacuum annealing of ferroelectric polymer thin films removes residual solvent and oxygen defects",
+      "Phosphonic acid surface modification of BaTiO3 nanoparticles enhances compatibility and reduces interfacial defects in PVDF-based nanocomposites",
+      "Silane coupling agent treatment of ceramic fillers reduces interfacial voids and improves ferroelectric properties of P(VDF-TrFE) composite films",
+      "Heat treatment under vacuum improves the interface and ferroelectric performance of P(VDF-TrFE) composite films with ceramic fillers",
+      "Vacuum reannealing as a post-treatment to heal defects and improve crystallinity in ferroelectric polymer films",
+      "Post-annealing under vacuum of spin-coated P(VDF-TrFE) films to remove residual solvent and pinholes",
+      "Vacuum heat treatment of poly(vinylidene fluoride-trifluoroethylene) films for improved crystal structure and electrical properties",
+      "How does vacuum annealing affect the structure and dielectric properties of PVDF-based composite films?",
+      "Re-annealing in vacuum after film deposition to heal grain boundaries and interfacial defects in ferroelectric films",
+      "Vacuum annealing P(VDF-TrFE) piezoelectric composite films interface defects"
+    ],
+    "question": "After introducing a second phase of solid particles into P(VDF-TrFE) to construct thin films, defects might occur in the phase boundaries. To resolve these problems, some optimization strategies might be adopted, such as surface chemical modification, or vacuum reannealing, etc. Find some journal articles describing such strategies.",
+    "topics": [],
+    "url": "https://sci-bot.ru/after-introducing-a-second-phase-f50b89a1"
+  },
   "/anti-carceral-feminism-10a15d60": {
     "answered_at_utc": "2026-12-09T04:10:07.211Z",
     "first_seen_utc": "2026-12-09T04:19:22Z",
@@ -2754,6 +2835,148 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/write-a-concise-quantitative-technical-96cb5a1a"
+  },
+  "/write-the-theoretical-section-of-4853f5f2": {
+    "answered_at_utc": "2026-12-09T06:56:04.753Z",
+    "first_seen_utc": "2026-12-09T07:00:09Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/upec.2017.8231910",
+        "title": "Investigation of electrical defects arising from excessive sidewall force and excessive tensile strain on power cables",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/upec57427.2023.10294353",
+        "title": "Comparison of Power Cables Current Rating Calculation Methods",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/tpwrd.2010.2060369",
+        "title": "Effect of the Formation of the Dry Zone Around Underground Power Cables on Their Ratings",
+        "year": 2011
+      },
+      {
+        "doi": "10.1109/tdei.2009.4784562",
+        "title": "Skin effect and dielectric loss models of power cables",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.polymdegradstab.2007.01.020",
+        "title": "Investigation on water treeing behaviors of thermally aged XLPE cable insulation",
+        "year": 2007
+      },
+      {
+        "doi": "10.1109/elconrus51938.2021.9396449",
+        "title": "Very Low Frequency HV Test of Cable Lines: an Affordable Non-Destructive Assessment of XPLE Insulation",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/ciced.2014.6991829",
+        "title": "Analysis and calculation the thermal stress and short circuit force of the power cable line",
+        "year": 2014
+      },
+      {
+        "doi": "10.3390/en13205319",
+        "title": "Thermal Assessment of Power Cables and Impacts on Cable Current Rating: An Overview",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/tdc.2014.6863514",
+        "title": "Power cable failure modes and fault location methods, practices and strategies",
+        "year": 2014
+      },
+      {
+        "doi": "10.1109/icps.2006.1677307",
+        "title": "Various Considerations for Estimating Steady-State Voltage Drop in Low Voltage AC Power Distribution Systems",
+        "year": null
+      },
+      {
+        "doi": "10.1109/elinsl.2012.6251466",
+        "title": "Experiences with commissioning testing of HV &amp; EHV cable systems: The influence of voltage level and duration for identifying life limiting defects",
+        "year": 2012
+      },
+      {
+        "doi": "10.3390/en13102650",
+        "title": "Design of Power Cable Lines Partially Exposed to Direct Solar Radiation—Special Aspects",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/tdei.2024.3382642",
+        "title": "Effects of Mechanical Transversal Bending of Power Cable on Partial Discharges and Dielectric-Loss Evolution",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.engfailanal.2022.106473",
+        "title": "AC corrosion analysis of the buffer layer in HV corrugated-aluminum sheathed power cables",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/61.974183",
+        "title": "Condition assessment and failure modes of solid dielectric cables in perspective",
+        "year": 2002
+      },
+      {
+        "doi": "10.1016/j.epsr.2023.109452",
+        "title": "Investigating the progression of insulation degradation in power cable based on partial discharge measurements",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/0964-8305(92)90052-p",
+        "title": "Underground biodeterioration of medium tension electric cables",
+        "year": 1992
+      },
+      {
+        "doi": "10.1109/repcon.2014.6842210",
+        "title": "The measurement of soil thermal stability, thermal resistivity, and underground cable ampacity",
+        "year": 2014
+      },
+      {
+        "doi": "10.1109/ias.2001.955648",
+        "title": "A simple methodology for estimating the effect of voltage sags produced by induction motor starting cycles on sensitive equipment",
+        "year": null
+      },
+      {
+        "doi": "10.1109/61.483996",
+        "title": "Rating of cables on riser poles, in trays, in tunnels and shafts-a review",
+        "year": 1996
+      },
+      {
+        "doi": "10.1109/tpwrd.2021.3051316",
+        "title": "Transient Thermal Response of Multiple Power Cables With Temperature Dependent Losses",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/tia.2016.2586738",
+        "title": "Including Soil Drying Time in Cable Ampacity Calculations",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/tpas.1982.317479",
+        "title": "Thermo-Mechanical Failure of Distribution Cables Subjected to Emergency Loading",
+        "year": 1982
+      }
+    ],
+    "queries": [
+      "Mechanical stresses during power cable installation: minimum bending radius, pulling tension and sidewall pressure",
+      "Ampacity calculation of buried power cables using IEC 60287 thermal resistance network and soil thermal resistivity",
+      "Soil drying out and thermal instability around buried power cables reducing ampacity",
+      "AC resistance skin effect and proximity effect in large conductor power cables and inductance capacitance calculation",
+      "Water treeing degradation and ageing mechanisms of XLPE insulated medium voltage cables",
+      "Very low frequency (VLF) testing and diagnostic methods for condition assessment of MV XLPE cable insulation",
+      "Short-circuit withstand capability of power cables: adiabatic conductor heating and electrodynamic forces between parallel cables",
+      "Cyclic daily load factor and emergency overload ratings of power cables transient thermal response",
+      "Time domain reflectometry fault location and sheath integrity testing of power cable lines",
+      "Voltage drop calculation in low voltage cable feeders during motor starting and transient conditions",
+      "Partial discharge defects in cable joints and terminations and their identification during commissioning tests",
+      "Solar radiation, ambient temperature and grouping derating factors for cables installed in air and on trays",
+      "Corrosion of metallic cable sheaths and outer jacket integrity testing of power cables in soil"
+    ],
+    "question": "Write the theoretical section of a master's dissertation on electric power cables (following cable construction, identification, and QC testing), structured around the following sections and subsections, in a clear, technical style:\n1. Laying Conditions and Environmental Influences\n• 1.1 Laying methods and arrangement: underground (direct burial, ducts, trenches/galleries), overhead/indoor, special routes; trefoil vs. flat formation.\n• 1.2 Mechanical stresses: minimum bending radius, pulling tension, sidewall pressure, minimum installation temperature.\n• 1.3 Environmental factors: soil thermal resistivity, soil drying-out, solar/UV radiation, corrosion, rodents.\n2. Thermal Regime and Ampacity\n• 2.1 Heat sources and losses: conductor losses, dielectric losses, screen and armor losses.\n• 2.2 Thermal resistances: \n𝑇\n1\nT\n1\n\t​\n\n–\n𝑇\n4\n𝑎\n𝑛\n𝑑\n𝑡\nℎ\n𝑒\n𝐼\n𝐸\n𝐶\n60287\n𝑚\n𝑜\n𝑑\n𝑒\n𝑙\nT\n4\n\t​\n\nandtheIEC60287model.\n• 2.3 Derating factors and operating regimes: ambient temperature, soil, grouping; continuous, cyclic, and emergency/overload regimes.\n3. Electrical Parameters and Short-Circuit Behavior\n• 3.1 Line parameters: DC resistance at operating temperature, AC resistance (skin effect and proximity effect), inductance/reactance, capacitance.\n• 3.2 Voltage drop: steady-state and transient (e.g., motor starting).\n• 3.3 Short-circuit withstand: thermal and electrodynamic stresses.\n4. Aging and Diagnostics vs. QC Testing\n• 4.1 Degradation mechanisms and accessories: thermal, electrical, and environmental aging (water/electrical treeing, partial discharges, joints and terminations).\n• 4.2 Commissioning and in-service tests vs. QC: \n𝑠\nℎ\n𝑒\n𝑎\n𝑡\nℎ\n𝑡\n𝑒\n𝑠\n𝑡\n,\n𝐼\n𝑅\n/\n𝑃\n𝐼\n,\n𝑉\n𝐿\n𝐹\n,\ntan\n⁡\n𝛿\n,\n𝑃\n𝐷\n,\n𝑇\n𝐷\n𝑅\nsheathtest,IR/PI,VLF,tanδ,PD,TDR.\nAt the end, provide at most 30–40 real bibliographic references (IEC standards, codes/regulations, textbooks, and technical papers).",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/write-the-theoretical-section-of-4853f5f2"
   },
   "/you-are-writing-a-business-e0a5953a": {
     "answered_at_utc": "2026-12-09T04:18:03.176Z",
