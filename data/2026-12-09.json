@@ -5282,6 +5282,83 @@
     ],
     "url": "https://sci-bot.ru/i-needto-get-good-quality-1d6f50a0"
   },
+  "/imbalanced-regression-averaging-under-timing-863b5caf": {
+    "answered_at_utc": "2026-12-09T20:30:40.062Z",
+    "first_seen_utc": "2026-12-09T20:32:18Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.newast.2022.101959",
+        "title": "Dealing with imbalanced regression problem for large dataset using scalable Artificial Neural Network",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.ijforecast.2024.02.002",
+        "title": "Improving forecasts for heterogeneous time series by “averaging”, with application to food demand forecasts",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10489-024-05686-6",
+        "title": "Semi-supervised regression via embedding space mapping and pseudo-label smearing",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/icassp.2019.8683791",
+        "title": "STFT Spectral Loss for Training a Neural Speech Waveform Model",
+        "year": 2019
+      },
+      {
+        "doi": "10.1111/jmcb.12822",
+        "title": "Structural Breaks in U.S. Macroeconomic Time Series: A Bayesian Model Averaging Approach",
+        "year": 2021
+      },
+      {
+        "doi": "10.1111/exsy.12081",
+        "title": "Resampling strategies for regression",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.quascirev.2025.109632",
+        "title": "Quantifying uncertainty in stratigraphic alignment of geological signals using probabilistic dynamic time warping",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/01621459.2024.2412364",
+        "title": "Deep Regression Learning with Optimal Loss Function",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s41060-023-00443-3",
+        "title": "Bayesian neural hawkes process for event uncertainty prediction",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/slt.2018.8639609",
+        "title": "A Spectrally Weighted Mixture of Least Square Error and Wasserstein Discriminator Loss for Generative SPSS",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "deep imbalanced regression with label distribution smoothing and balanced mean squared error",
+      "frequency domain loss function for time series forecasting and signal reconstruction",
+      "averaging predictions when the timing of an event is uncertain in forecasting models",
+      "label distribution smoothing for deep imbalanced regression with continuous targets in long-tailed distributions",
+      "spectral loss computed on Fourier magnitude spectra improves deep neural network waveform generation",
+      "model averaging when the date of a structural break is uncertain in forecasting",
+      "oversampling and relevance weighting approaches for imbalanced regression with rare extreme target values",
+      "deep learning with uncertain labels when the exact onset time of an event is unknown",
+      "temporal misalignment uncertainty when averaging repeated trials of signals and dynamic time warping alignment",
+      "Fourier transform based loss improves long-term time series forecasting accuracy by matching frequency components",
+      "remaining useful life prediction using frequency domain features and losses for machinery degradation with rare failure data",
+      "adaptive loss weighting for deep imbalanced regression to improve prediction of rare extreme values"
+    ],
+    "question": "imbalanced regression, averaging under timing doubt, frequency-domain losses",
+    "topics": [
+      "Mathematics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/imbalanced-regression-averaging-under-timing-863b5caf"
+  },
   "/in-the-text-its-stated-c32d8c02": {
     "answered_at_utc": "2026-12-09T10:07:31.711Z",
     "first_seen_utc": "2026-12-09T10:09:31Z",
@@ -9771,6 +9848,97 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/write-a-concise-quantitative-technical-1f772650"
+  },
+  "/write-a-concise-quantitative-technical-9101e4f4": {
+    "answered_at_utc": "2026-12-09T20:26:04.664Z",
+    "first_seen_utc": "2026-12-09T20:32:18Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.7554/elife.55607",
+        "title": "Multi-state recognition pathway of the intrinsically disordered protein kinase inhibitor by protein kinase A",
+        "year": 2020
+      },
+      {
+        "doi": "10.7554/elife.55607",
+        "title": "Multi-state recognition pathway of the intrinsically disordered protein kinase inhibitor by protein kinase A",
+        "year": 2020
+      },
+      {
+        "doi": "10.1021/bi3006913",
+        "title": "Conformational Selection or Induced Fit? A Critical Appraisal of the Kinetic Mechanism",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.bpc.2014.03.003",
+        "title": "Distinguishing induced fit from conformational selection",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.ab.2008.12.025",
+        "title": "FitSpace Explorer: An algorithm to evaluate multidimensional parameter space in fitting kinetic data",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.ab.2008.12.024",
+        "title": "Global Kinetic Explorer: A new computer program for dynamic simulation and fitting of kinetic data",
+        "year": 2009
+      },
+      {
+        "doi": "10.1038/nchembio.452",
+        "title": "Dynamics connect substrate recognition to catalysis in protein kinase A",
+        "year": 2010
+      },
+      {
+        "doi": "10.1073/pnas.1102701108",
+        "title": "Dynamically committed, uncommitted, and quenched states encoded in protein kinase A revealed by NMR spectroscopy",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/s0006-3495(98)77977-9",
+        "title": "A Continuous-Flow Capillary Mixing Method to Monitor Reactions on the Microsecond Time Scale",
+        "year": 1998
+      },
+      {
+        "doi": "10.1016/j.coisb.2021.03.005",
+        "title": "On structural and practical identifiability",
+        "year": 2021
+      },
+      {
+        "doi": "10.1110/ps.03517304",
+        "title": "Realistic protein–protein association rates from a simple diffusional model neglecting long‐range interactions, free energy barriers, and landscape ruggedness",
+        "year": 2004
+      },
+      {
+        "doi": "10.1021/bi982064g",
+        "title": "Determinants of Ligand Binding to cAMP-Dependent Protein Kinase",
+        "year": 1999
+      },
+      {
+        "doi": "10.1021/jp004023b",
+        "title": "Rate Constants for Slow Conformational Transitions and Their Sampling Errors Using Single-Molecule Fluorescence Spectroscopy",
+        "year": 2001
+      }
+    ],
+    "queries": [
+      "Olivieri stopped-flow FRET kinetics PKA regulatory subunit PKI alpha conformational selection fluorescence",
+      "direct observation of the allosteric activation mechanism of protein kinase A by cAMP using single-molecule FRET",
+      "kinetics of PKI inhibitor peptide binding to the catalytic subunit of protein kinase A measured by stopped-flow fluorescence reveals conformational selection",
+      "conformational selection or induced fit critical appraisal of the kinetic mechanism Vogt Di Cera",
+      "global kinetic modeling and simulation software confidence contour analysis for fitting enzyme kinetic data Johnson",
+      "NMR relaxation dispersion reveals microsecond to millisecond conformational exchange and substrate recognition in the catalytic subunit of protein kinase A",
+      "stopped-flow instrument dead time limits resolution of sub-millisecond reaction kinetics and continuous-flow rapid mixing methods",
+      "structural identifiability analysis of ordinary differential equation models in biochemical kinetics practical identifiability parameters not uniquely determined",
+      "diffusion-controlled association rate constants for protein-protein complex formation typical values 10^5 to 10^7 per molar per second",
+      "surface plasmon resonance kinetic analysis of PKI inhibitor peptide binding to cAMP-dependent protein kinase catalytic subunit nanomolar affinity association and dissociation rate constants",
+      "sampling interval and aliasing limit the reliable determination of fast exponential rate constants in time-resolved fluorescence decay measurements"
+    ],
+    "question": "Write a concise, quantitative technical critique of the stopped-flow FRET kinetics and ODE modeling in Olivieri et al. (2020), eLife 9:e55607 (DOI 10.7554/eLife.55607), backed by exact equations and primary literature:\n\n1. 100-fold kinetic contradiction and dead-time/Nyquist unresolvability: \n𝐼\n𝑛\n𝑅\n𝑒\n𝑠\n𝑢\n𝑙\n𝑡\n𝑠\n(\n𝐹\n𝑖\n𝑔\n.\n6\n𝐷\n−\n𝐻\n)\n,\n𝑏\n𝑖\n−\n𝑒\n𝑥\n𝑝\n𝑜\n𝑛\n𝑒\n𝑛\n𝑡\n𝑖\n𝑎\n𝑙\n𝑠\n𝑡\n𝑜\n𝑝\n𝑝\n𝑒\n𝑑\n−\n𝑓\n𝑙\n𝑜\n𝑤\n𝐹\n𝑅\n𝐸\n𝑇\n𝑓\n𝑖\n𝑡\n𝑠\n𝑜\n𝑓\n100\n𝑛\n𝑀\n𝐴\n𝑙\n𝑒\n𝑥\n𝑎\n−\n𝑃\n𝐾\n𝐴\n−\n𝐶\n+\n𝑇\n𝑀\n𝑅\n−\n𝑃\n𝐾\n𝐼\n𝑎\n𝑙\n𝑝\nℎ\n𝑎\n(\n0\n−\n5\n𝑢\n𝑀\n)\n𝑔\n𝑖\n𝑣\n𝑒\n𝑎\n𝑓\n𝑎\n𝑠\n𝑡\n𝑝\nℎ\n𝑎\n𝑠\n𝑒\n(\n𝑘\n𝑜\n𝑛\n=\n1.63\n𝑥\n1\n0\n7\n𝑀\n−\n1\n𝑠\n−\n1\n,\n𝑒\n𝑥\n𝑡\n𝑟\n𝑎\n𝑝\n𝑜\n𝑙\n𝑎\n𝑡\n𝑒\n𝑑\n𝑘\n𝑜\n𝑓\n𝑓\n=\n7.0\n𝑠\n−\n1\n)\n𝑎\n𝑛\n𝑑\n𝑎\n𝑠\n𝑙\n𝑜\n𝑤\n𝑝\nℎ\n𝑎\n𝑠\n𝑒\n𝑠\n𝑎\n𝑡\n𝑢\n𝑟\n𝑎\n𝑡\n𝑖\n𝑛\n𝑔\nℎ\n𝑦\n𝑝\n𝑒\n𝑟\n𝑏\n𝑜\n𝑙\n𝑖\n𝑐\n𝑎\n𝑙\n𝑙\n𝑦\n𝑎\n𝑡\n𝑘\n𝑠\n𝑙\n𝑜\n𝑤\n,\n𝑚\n𝑎\n𝑥\n=\n24\n+\n/\n−\n1.8\n𝑠\n−\n1\n(\n𝐾\n0.5\n=\n3.1\n𝑢\n𝑀\n)\n.\n𝑌\n𝑒\n𝑡\n𝑀\n𝑒\n𝑡\nℎ\n𝑜\n𝑑\n𝑠\n(\n𝑝\n.\n20\n)\n𝑎\n𝑛\n𝑑\n𝐷\n𝑖\n𝑠\n𝑐\n𝑢\n𝑠\n𝑠\n𝑖\n𝑜\n𝑛\n𝑟\n𝑒\n𝑝\n𝑜\n𝑟\n𝑡\n𝑎\n𝑔\n𝑙\n𝑜\n𝑏\n𝑎\n𝑙\n𝑂\n𝐷\n𝐸\n𝑓\n𝑖\n𝑡\n𝑤\n𝑖\n𝑡\nℎ\n𝑘\n𝑏\n=\n1.5\n𝑥\n1\n0\n7\n𝑀\n−\n1\n𝑠\n−\n1\n,\n𝑘\n−\n𝑏\n=\n0.5\n𝑠\n−\n1\n,\n𝑠\n𝑙\n𝑜\n𝑤\n−\n𝑝\nℎ\n𝑎\n𝑠\n𝑒\n𝑓\n𝑜\n𝑟\n𝑤\n𝑎\n𝑟\n𝑑\n𝑘\n𝑟\n=\n2400\n𝑠\n−\n1\n,\n𝑟\n𝑒\n𝑣\n𝑒\n𝑟\n𝑠\n𝑒\n𝑘\n−\n𝑟\n=\n720\n𝑠\n−\n1\n,\n𝑎\n𝑛\n𝑑\n𝑓\n𝑟\n𝑒\n𝑒\n−\n𝑃\n𝐾\n𝐼\n𝑎\n𝑙\n𝑝\nℎ\n𝑎\n𝑐\n𝑜\n𝑛\n𝑓\n𝑜\n𝑟\n𝑚\n𝑎\n𝑡\n𝑖\n𝑜\n𝑛\n𝑎\n𝑙\n𝑒\n𝑥\n𝑐\nℎ\n𝑎\n𝑛\n𝑔\n𝑒\n𝑘\n1\n=\n1.9\n𝑥\n1\n0\n4\n𝑠\n−\n1\n,\n𝑘\n−\n1\n=\n1.5\n𝑥\n1\n0\n4\n𝑠\n−\n1.\n𝑄\n𝑢\n𝑎\n𝑛\n𝑡\n𝑖\n𝑓\n𝑦\nInResults(Fig.6D−H),bi−exponentialstopped−flowFRETfitsof100nMAlexa−PKA−C+TMR−PKIalpha(0−5uM)giveafastphase(kon=1.63x10\n7\nM\n−\n1s\n−\n1,extrapolatedkoff=7.0s\n−\n1)andaslowphasesaturatinghyperbolicallyatkslow,max=24+/−1.8s\n−\n1(K0.5=3.1uM).YetMethods(p.20)andDiscussionreportaglobalODEfitwithkb=1.5x10\n7\nM\n−\n1s\n−\n1,k−b=0.5s\n−\n1,slow−phaseforwardkr=2400s\n−\n1,reversek−r=720s\n−\n1,andfree−PKIalphaconformationalexchangek1=1.9x10\n4\ns\n−\n1,k−1=1.5x10\n4\ns\n−\n1.Quantify: (a) relaxation time constants tau = 1/(kr + k-r) = 0.32 ms and 1/(k1 + k-1) = 29 us, (b) surviving amplitude fraction exp(-tdead/tau) after a 1.0-2.0 ms stopped-flow dead time, and (c) Nyquist frequency limits for 1 ms bins vs. 3120 s^-1 and 34000 s^-1.\n\n2. Identifiability and thermodynamic consistency: \n𝐹\n𝑟\n𝑜\n𝑚\n𝑡\nℎ\n𝑒\n𝑂\n𝐷\n𝐸\n𝑟\n𝑎\n𝑡\n𝑒\n𝑠\n(\n𝑘\n𝑏\n=\n1.5\n𝑥\n1\n0\n7\n𝑀\n−\n1\n𝑠\n−\n1\n,\n𝑘\n−\n𝑏\n=\n0.5\n𝑠\n−\n1\n,\n𝑘\n𝑟\n=\n2400\n𝑠\n−\n1\n,\n𝑘\n−\n𝑟\n=\n720\n𝑠\n−\n1\n,\n𝑘\n1\n=\n1.9\n𝑥\n1\n0\n4\n𝑠\n−\n1\n,\n𝑘\n−\n1\n=\n1.5\n𝑥\n1\n0\n4\n𝑠\n−\n1\n)\n,\n𝑐\n𝑜\n𝑚\n𝑝\n𝑢\n𝑡\n𝑒\n𝑝\n𝑟\n𝑒\n𝑑\n𝑖\n𝑐\n𝑡\n𝑒\n𝑑\n𝑎\n𝑝\n𝑝\n𝑎\n𝑟\n𝑒\n𝑛\n𝑡\n𝐾\n𝑑\n=\n(\n𝑘\n−\n𝑏\n/\n𝑘\n𝑏\n)\n∗\n(\n1\n+\n𝑘\n−\n1\n/\n𝑘\n1\n)\n/\n(\n1\n+\n𝑘\n𝑟\n/\n𝑘\n−\n𝑟\n)\n,\n𝑐\n𝑜\n𝑚\n𝑝\n𝑎\n𝑟\n𝑒\n𝑎\n𝑔\n𝑎\n𝑖\n𝑛\n𝑠\n𝑡\n𝑟\n𝑒\n𝑝\n𝑜\n𝑟\n𝑡\n𝑒\n𝑑\n𝐾\n𝑖\nFromtheODErates(kb=1.5x10\n7\nM\n−\n1s\n−\n1,k−b=0.5s\n−\n1,kr=2400s\n−\n1,k−r=720s\n−\n1,k1=1.9x10\n4\ns\n−\n1,k−1=1.5x10\n4\ns\n−\n1),computepredictedapparentKd=(k−b/kb)∗(1+k−1/k1)/(1+kr/k−r),compareagainstreportedKi ~ 0.22 nM and K0.5 = 3.1 uM, and assess whether conformational selection vs. induced fit is identifiable when conformational exchange exceeds the mixing dead time by 100-1000x (cite kinetic-modeling literature, e.g. Vogt & Di Cera 2012; Gianni et al. 2014; Johnson 2009).\n\nIf any detail is missing from available sources, state so explicitly rather than guessing.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/write-a-concise-quantitative-technical-9101e4f4"
   },
   "/write-a-concise-quantitative-technical-96cb5a1a": {
     "answered_at_utc": "2026-12-09T04:52:09.729Z",
