@@ -116,5 +116,67 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/piezoelectric-pvdf-trfe-membranes-has-4d211f6f"
+  },
+  "/verify-4-citing-claims-from-726dab15": {
+    "answered_at_utc": "2026-12-09T00:15:35.837Z",
+    "first_seen_utc": "2026-12-09T00:18:13Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.bbamem.2019.183034",
+        "title": "Intrinsically disordered HAX-1 regulates Ca2+ cycling by interacting with lipid membranes and the phospholamban cytoplasmic region",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s00232-010-9321-y",
+        "title": "Membrane Partitioning: “Classical” and “Nonclassical” Hydrophobic Effects",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/s0076-6879(98)95035-2",
+        "title": "[4] Protein folding in membranes: Determining energetics of peptide-bilayer interactions",
+        "year": 1998
+      },
+      {
+        "doi": "10.1073/pnas.1013987108",
+        "title": "Lethal Arg9Cys phospholamban mutation hinders Ca\n            2+\n            -ATPase regulation and phosphorylation by protein kinase A",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.bbrc.2016.02.075",
+        "title": "UCP3 is associated with Hax-1 in mitochondria in the presence of calcium ion",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.jmb.2006.10.057",
+        "title": "Phospholamban Interacts with HAX-1, a Mitochondrial Protein with Anti-apoptotic Function",
+        "year": 2007
+      },
+      {
+        "doi": "10.1529/biophysj.106.088773",
+        "title": "Measurement of FRET Efficiency and Ratio of Donor to Acceptor Concentration in Living Cells",
+        "year": 2006
+      },
+      {
+        "doi": "10.18388/abp.2017_1529",
+        "title": "The calcium binding properties and structure prediction of the Hax-1 protein",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.bbamcr.2023.119538",
+        "title": "HAX1: A versatile, intrinsically disordered regulatory protein",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "How is FRET efficiency quantified with the three-cube method including bleed-through coefficients and the G factor in living cells?",
+      "Biophysical characterization of HAX-1 shows it is an intrinsically disordered protein that binds calcium ions"
+    ],
+    "question": "Verify 4 citing claims from Larsen et al. (2020), BBA Biomembranes 1862:183034 (10.1016/j.bbamem.2019.183034). State Supported, Partially Supported, Unsupported, Contradicted, or Unverifiable, quote verbatim evidence with section/page/table, and check equations or scope. If a source or table is unreadable, state Unverifiable rather than guessing.\n\n1. Methods 2.5 cites Fernandez-Vidal et al. (2011, 10.1007/s00232-010-9321-y) and White et al. (1998, 10.1016/s0076-6879(98)95035-2): \"The partition constant, Kx, determining by fitting the decrease of the dichroic profile at 208 nm to a Langmuir isotherm using: I208 = a / (1 + Kx/[DMPC] + c) where c is the y-intercept and the sum of a and c is the asymptote at saturation [43-45].\" Check if Refs 43-44 define Kx as molar Kd (mM) vs. dimensionless mole-fraction Kx or put \"+ c\" in the denominator.\n\n2. Methods 2.8 cites Ha et al. (2011, 10.1073/pnas.1013987108): \"Intrapentameric FRET was quantified as previously described [49].\" Check exact FRET efficiency formula, bleed-through definitions (a, d), and G-factor in Ref 49.\n\n3. Discussion cites Hirasaka et al. (2016, 10.1016/j.bbrc.2016.02.075): \"Hirosaka et al. [55] expressed and labeled truncated HAX-1 for NMR studies. The amide signature of their construct as analyzed by [1H,15N]-HSQC experiments displays a poor chemical shift dispersion in the 1H dimension, suggesting a relatively uniform chemical environment for each residue and supporting the unfolded nature of HAX-1. Furthermore, these authors showed that addition of Ca2+ slightly changes the amide chemical shifts, suggesting that HAX-1 can bind Ca2+ ions.\" Check construct, HSQC data, and Ca2+ conclusions in Ref 55.\n\n4. Intro cites Vafiadaki et al. (2007, 10.1016/j.jmb.2006.10.057): \"Specifically, it was found that HAX-1 interacts with phospholamban (PLN), an endogenous inhibitor of the sarcoplasmic reticulum (SR) Ca2+-ATPase (SERCA) [26].\" Check mapped PLN/HAX-1 binding regions and SERCA dependence.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/verify-4-citing-claims-from-726dab15"
   }
 }
