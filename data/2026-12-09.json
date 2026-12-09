@@ -1443,6 +1443,84 @@
     ],
     "url": "https://sci-bot.ru/sebaceous-cyst-in-dogs-bd67e214"
   },
+  "/switching-state-models-hidden-markov-8b3eae6d": {
+    "answered_at_utc": "2026-12-09T05:24:03.313Z",
+    "first_seen_utc": "2026-12-09T05:29:41Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/access.2020.3015895",
+        "title": "Novel Modeling and Filtering for Stochastic Switched Systems With Heterogeneous Behaviors",
+        "year": 2020
+      },
+      {
+        "doi": "10.1049/ip-rsn:20045075",
+        "title": "Efficient particle filter for jump Markov nonlinear systems",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.cnsns.2024.108500",
+        "title": "Bayesian autoregressive online change-point detection with time-varying parameters",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/taes.2023.3242944",
+        "title": "Switch-Constrained Multiple-Model Algorithm for Maneuvering Target Tracking",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10479-024-06035-z",
+        "title": "Identifying patterns in financial markets: extending the statistical jump model for regime identification",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/10618600.2016.1190281",
+        "title": "Adaptive Sequential Monte Carlo for Multiple Changepoint Analysis",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.cam.2026.117471",
+        "title": "Parameter estimation of hidden Markov models: comparison of EM and quasi-Newton methods with a new hybrid algorithm",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s11831-022-09815-7",
+        "title": "A Review on Kalman Filter Models",
+        "year": 2022
+      },
+      {
+        "doi": "10.1214/14-sts511",
+        "title": "On Particle Methods for Parameter Estimation in State-Space Models",
+        "year": 2015
+      },
+      {
+        "doi": "10.1162/neco_a_00007",
+        "title": "Bayesian Online Learning of the Hazard Rate in Change-Point Problems",
+        "year": 2010
+      },
+      {
+        "doi": "10.1080/07474941003740997",
+        "title": "State-of-the-Art in Bayesian Changepoint Detection",
+        "year": 2010
+      }
+    ],
+    "queries": [
+      "switching state-space models with hidden Markov models and particle filters for regime switching dynamics",
+      "particle filter for jump Markov nonlinear systems with regime switching state estimation",
+      "Bayesian online change point detection with run length and hazard rate",
+      "interacting multiple model filter for maneuvering target tracking with Markov switching",
+      "statistical jump model for regime identification with jump penalty compared to hidden Markov model",
+      "sequential Monte Carlo methods for Bayesian change point detection in state space models with unknown number of change points",
+      "review of hidden Markov models forward-backward algorithm Viterbi decoding and Baum-Welch parameter estimation",
+      "overview of sequential Monte Carlo methods for parameter estimation and filtering in general state space models"
+    ],
+    "question": "Switching state models: hidden Markov models, Kalman and particle filters, Bayesian change-point detection",
+    "topics": [
+      "Mathematics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/switching-state-models-hidden-markov-8b3eae6d"
+  },
   "/verify-4-citing-claims-from-14957a4b": {
     "answered_at_utc": "2026-12-09T03:49:21.254Z",
     "first_seen_utc": "2026-12-09T03:49:30Z",
