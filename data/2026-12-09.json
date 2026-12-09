@@ -4053,6 +4053,74 @@
     ],
     "url": "https://sci-bot.ru/give-me-documented-true-government-f9b9a7fe"
   },
+  "/give-me-studies-that-study-4f4bdfd2": {
+    "answered_at_utc": "2026-12-09T22:01:29.171Z",
+    "first_seen_utc": "2026-12-09T22:04:45Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41467-020-17794-1",
+        "title": "Elevated rates of autism, other neurodevelopmental and psychiatric diagnoses, and autistic traits in transgender and gender-diverse individuals",
+        "year": 2020
+      },
+      {
+        "doi": "10.1177/1362361317714587",
+        "title": "Gender identity and sexual orientation in autism spectrum disorder",
+        "year": 2017
+      },
+      {
+        "doi": "10.1089/aut.2021.0088",
+        "title": "Sexual Minority Identities in Autistic Adults: Diversity and Associations with Mental Health Symptoms and Subjective Quality of Life",
+        "year": 2023
+      },
+      {
+        "doi": "10.1186/s13229-020-00363-0",
+        "title": "Gender identity, sexual orientation and adverse sexual experiences in autistic females",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/19359705.2024.2446183",
+        "title": "Self-reported lifetime ADHD diagnosis and sexual and gender minority identities in college students",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.lanwpc.2024.101084",
+        "title": "A comparison of gender diversity in transgender young people with and without autistic traits from the Trans 20 cohort study",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10803-024-06650-6",
+        "title": "Gender Diversity, Gender Dysphoria/Incongruence, and the Intersection with Autism Spectrum Disorders: An Updated Scoping Review",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.rasd.2019.101466",
+        "title": "Autism and transgender identity: Implications for depression and anxiety",
+        "year": 2020
+      },
+      {
+        "doi": "10.1111/bjdp.12486",
+        "title": "Autistic and non‐autistic transgender youth are similar in gender development and sexuality phenotypes",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/19419899.2025.2596049",
+        "title": "Is it easier to explore one’s identity as a minority? Determinants of neurodivergence and queerness acceptance",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "autism and gender diversity overlap in autistic individuals",
+      "ADHD symptoms and sexual minority identity in young adults",
+      "prevalence of autism spectrum disorder in transgender and gender dysphoric individuals meta-analysis",
+      "autistic LGBTQIA adults experiences of multiple minority identities and community participation"
+    ],
+    "question": "give me studies that study an overlap between neurodivergence and LGBTQ",
+    "topics": [
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/give-me-studies-that-study-4f4bdfd2"
+  },
   "/glp1-injectables-evidence-and-which-4b40ae07": {
     "answered_at_utc": "2026-12-09T05:54:40.415Z",
     "first_seen_utc": "2026-12-09T05:59:51Z",
@@ -8034,6 +8102,75 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/quelles-sont-les-meilleures-methodes-83cd1956"
+  },
+  "/romefuzz-23e32c7a": {
+    "answered_at_utc": "2026-12-09T21:56:20.331Z",
+    "first_seen_utc": "2026-12-09T22:04:45Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/host55118.2023.10133714",
+        "title": "ProcessorFuzz: Processor Fuzzing with Control and Status Registers Guidance",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/isqed65160.2025.11014308",
+        "title": "State of Hardware Fuzzing: Current Methods and the Potential of Machine Learning and Large Language Models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icassp49660.2025.10889404",
+        "title": "FeedbackFuzz: Fuzzing Processors via Intricate Program Generation with Feedback Engine",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/mdat.2024.3377164",
+        "title": "Fuzzing for Automated SoC Security Verification: Challenges and Solution",
+        "year": 2024
+      },
+      {
+        "doi": "10.1145/3400302.3415709",
+        "title": "Hyperfuzzing for SoC security validation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s10836-025-06169-3",
+        "title": "Survey of Verification of RISC-V Processors",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/acsac67867.2025.00065",
+        "title": "Into the Unknown: Fuzzing CPU Non-standard Instructions with MystFuzz",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/dac63849.2025.11133085",
+        "title": "BPUFuzzer: Effective Fuzz Testing for Branching Transient Execution Vulnerabilities of RISC-V CPU",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/ase63991.2025.00364",
+        "title": "ReFuzzer: Feedback-Driven Approach to Enhance Validity of LLM-Generated Test Programs",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/iccad66269.2025.11240887",
+        "title": "BMCFuzz: Hybrid Verification of Processors by Synergistic Integration of Bound Model Checking and Fuzzing",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "RomeFuzz fuzzing approach for processor fuzzing",
+      "RomeFuzz generates harnesses and specifications for fuzzing RISC-V processors using large language models",
+      "MorFuzz fuzzing RISC-V processors with novel ISA extension support and modular open-source infrastructure",
+      "fuzzing system-on-chip designs with peripherals to detect security vulnerabilities such as privilege escalation and key leakage",
+      "survey comparing recent processor and SoC fuzzing tools such as DifuzzRTL, TheHuzz, Cascade and LLM-based hardware fuzzers"
+    ],
+    "question": "RomeFuzz",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/romefuzz-23e32c7a"
   },
   "/sance-4-5-h-conciliation-7fcbfc8d": {
     "answered_at_utc": "2026-12-09T12:08:27.928Z",
