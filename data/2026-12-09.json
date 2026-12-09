@@ -75,6 +75,127 @@
     ],
     "url": "https://sci-bot.ru/anti-carceral-feminism-10a15d60"
   },
+  "/are-there-studies-in-species-d40006df": {
+    "answered_at_utc": "2026-12-09T06:38:20.284Z",
+    "first_seen_utc": "2026-12-09T06:40:03Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.ecolmodel.2023.110604",
+        "title": "The influence of the number and distribution of background points in presence-background species distribution models",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10530-024-03480-6",
+        "title": "Screening potential habitats of non-indigenous freshwater fish using a climate zone habitat suitability assessment",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ecolmodel.2011.02.011",
+        "title": "The crucial role of the accessible area in ecological niche modeling and species distribution modeling",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.ecolmodel.2025.111177",
+        "title": "Improving species distribution models by optimising background points: Impacts on current and future climate projections",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/jbi.13555",
+        "title": "Improving species distribution models for invasive non‐native species with biologically informed pseudo‐absence selection",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.ecolmodel.2008.11.010",
+        "title": "Selecting pseudo-absence data for presence-only distribution modeling: How far should you stray from what you know?",
+        "year": 2009
+      },
+      {
+        "doi": "10.1007/s10531-024-02953-3",
+        "title": "Study extent influences the predictions and performance of species distribution models: a case study of six amphibian species at the edge of their geographic distributions in western Canada",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ecolmodel.2024.110754",
+        "title": "How sensitive are species distribution models to different background point selection strategies? A test with species at various equilibrium levels",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10342-023-01543-2",
+        "title": "Predicting the distribution of European Hop Hornbeam: application of MaxEnt algorithm and climatic suitability models",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.ecolmodel.2024.110865",
+        "title": "Generating pseudo-absences in the ecological space improves the biological relevance of response curves in species distribution models",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.gloplacha.2018.03.008",
+        "title": "Background sampling and transferability of species distribution model ensembles under climate change",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41477-023-01369-1",
+        "title": "A biome-dependent distribution gradient of tree species range edges is strongly dictated by climate spatial heterogeneity",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.gecco.2025.e03862",
+        "title": "Simulation of the geographical distribution of global potential wetlands under climate change using an ensemble species distribution model",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/ecog.06852",
+        "title": "Top ten hazards to avoid when modeling species distributions: a didactic guide of assumptions, problems, and recommendations",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/13658816.2020.1798968",
+        "title": "Common mistakes in ecological niche models",
+        "year": 2020
+      },
+      {
+        "doi": "10.1111/j.1600-0587.2012.07683.x",
+        "title": "Do ecological differences between taxonomic groups influence the relationship between species’ distributions and climate? A global meta‐analysis using species distribution models",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.ecoinf.2022.101914",
+        "title": "Background sampling for multi-scale ensemble habitat selection modeling: Does the number of points matter?",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "Species distribution models using background points restricted to Köppen-Geiger climate zones similar to species occurrence",
+      " Using Köppen-Geiger climate classification to define accessible area or background for ecological niche modelling",
+      "MaxEnt pseudo-absence selection within Köppen-Geiger climate zones to reduce niche truncation",
+      "Köppen-Geiger climate classification used to select background points for species distribution modelling",
+      "Restricting pseudo-absences to the same biome or ecoregion as species occurrences improves species distribution model transferability",
+      "Using climate zones to delimit the study area for species distribution modeling and reduce extrapolation",
+      "Köppen-Geiger climate classification ecological niche model species distribution",
+      "background points sampled within the same climate zone as occurrences species distribution model",
+      "Köppen-Geiger zones pseudo-absence selection species distribution model invasive",
+      "MaxEnt models stratified by Köppen-Geiger climate zones to predict potential distribution",
+      "Selecting background locations from the same Köppen climate class as the species occurrences",
+      "Using climate classification to define the accessible area for ecological niche models",
+      "Climate matching to select pseudo-absences for species distribution models",
+      "Restricting the calibration area to the climatic domain where the species occurs reduces extrapolation in MaxEnt",
+      "Stratified background sampling by Köppen climate zones in species distribution models",
+      "Köppen-Geiger climate zones used to constrain species distribution model for weeds or crops",
+      "Köppen climate zones and background points in mosquito species distribution modelling",
+      "Köppen-Trewartha climate classification species distribution modelling calibration area",
+      "Common mistakes in ecological niche models background extent and climate stratification",
+      "Species distribution models calibrated separately within Köppen-Geiger climate zones",
+      "Background points sampled only from ecoregions where the species occurs"
+    ],
+    "question": "are there studies in species distribution models that have used background points/ points sampled from regions restricted to regions with climatic condutions similar to those of species global occurance using Köppen-Geiger zones",
+    "topics": [
+      "Earth science",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/are-there-studies-in-species-d40006df"
+  },
   "/carry-out-an-in-depth-93313005": {
     "answered_at_utc": "2026-12-09T06:22:32.639Z",
     "first_seen_utc": "2026-12-09T06:30:02Z",
