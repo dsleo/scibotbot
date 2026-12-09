@@ -2769,6 +2769,91 @@
     ],
     "url": "https://sci-bot.ru/verify-4-citing-claims-from-726dab15"
   },
+  "/verify-these-4-citing-claims-266f9251": {
+    "answered_at_utc": "2026-12-09T08:08:00.079Z",
+    "first_seen_utc": "2026-12-09T08:11:03Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.7554/elife.55607",
+        "title": "Multi-state recognition pathway of the intrinsically disordered protein kinase inhibitor by protein kinase A",
+        "year": 2020
+      },
+      {
+        "doi": "10.7554/elife.55607",
+        "title": "Multi-state recognition pathway of the intrinsically disordered protein kinase inhibitor by protein kinase A",
+        "year": 2020
+      },
+      {
+        "doi": "10.1126/science.1862342",
+        "title": "Crystal Structure of the Catalytic Subunit of Cyclic Adenosine Monophosphate-Dependent Protein Kinase",
+        "year": 1991
+      },
+      {
+        "doi": "10.1074/jbc.272.29.18169",
+        "title": "Characterization of PKIγ, a Novel Isoform of the Protein Kinase Inhibitor of cAMP-dependent Protein Kinase",
+        "year": 1997
+      },
+      {
+        "doi": "10.1074/jbc.270.13.7227",
+        "title": "Isoform-specific Differences in the Potencies of Murine Protein Kinase Inhibitors Are Due to Nonconserved Amino-terminal Residues",
+        "year": 1995
+      },
+      {
+        "doi": "10.1110/ps.8.3.545",
+        "title": "Two well‐defined motifs in the cAMP‐dependent protein kinase inhibitor (PKIα) correlate with inhibitory and nuclear export function",
+        "year": 1999
+      },
+      {
+        "doi": "10.1073/pnas.1514859112",
+        "title": "Direct real-time detection of the structural and biochemical events in the myosin power stroke",
+        "year": 2015
+      },
+      {
+        "doi": "10.1074/jbc.270.13.7227",
+        "title": "Isoform-specific Differences in the Potencies of Murine Protein Kinase Inhibitors Are Due to Nonconserved Amino-terminal Residues",
+        "year": 1995
+      },
+      {
+        "doi": "10.1107/s0907444993000423",
+        "title": "2.2 Å refined crystal structure of the catalytic subunit of cAMP-dependent protein kinase complexed with MnATP and a peptide inhibitor",
+        "year": 1993
+      },
+      {
+        "doi": "10.1126/science.1862343",
+        "title": "Structure of a Peptide Inhibitor Bound to the Catalytic Subunit of Cyclic Adenosine Monophosphate-Dependent Protein Kinase",
+        "year": 1991
+      },
+      {
+        "doi": "10.1021/bi963164u",
+        "title": "Identification of a Partially Rate-Determining Step in the Catalytic Mechanism of cAMP-Dependent Protein Kinase:  A Transient Kinetic Study Using Stopped-Flow Fluorescence Spectroscopy",
+        "year": 1997
+      },
+      {
+        "doi": "10.1042/bj3490403",
+        "title": "Cloning and mapping of human PKIB and PKIG, and comparison of tissue expression patterns of three members of the protein kinase inhibitor family, including PKIA",
+        "year": 2000
+      },
+      {
+        "doi": "10.1210/mend.6.12.1491692",
+        "title": "The alpha- and beta-isoforms of the inhibitor protein of the 3',5'-cyclic adenosine monophosphate-dependent protein kinase: characteristics and tissue- and developmental-specific expression.",
+        "year": 1992
+      }
+    ],
+    "queries": [
+      "Gamm and Uhler isoform-specific differences in the potencies of murine protein kinase inhibitor isoforms are due to residue substitutions in the inhibitory domain",
+      "2.2 Å refined crystal structure of the catalytic subunit of cAMP-dependent protein kinase complexed with MnATP and a peptide inhibitor",
+      "Circular dichroism and Fourier transform infrared spectroscopic studies of the heat-stable protein kinase inhibitor PKI secondary structure in solution Thomas 1991",
+      "Stopped-flow fluorescence kinetics of ATP and protein kinase inhibitor peptide binding to the catalytic subunit of cAMP-dependent protein kinase reveals conformational changes",
+      "Differential tissue expression of protein kinase inhibitor isoforms PKI alpha, PKI beta and PKI gamma messenger RNA in mouse tissues",
+      "Olivieri Taylor structural characterization of the intrinsically disordered protein kinase inhibitor PKI alpha binding to the catalytic subunit of PKA eLife 2020"
+    ],
+    "question": "Verify these 4 citing claims from Olivieri et al. (2020), eLife 9:e55607 (DOI 10.7554/eLife.55607). For each, state Supported, Partially Supported, Unsupported, Contradicted, or Unverifiable, quote verbatim evidence with section/page/table, and check exact numbers, PDB IDs, or methods. If a cited source or table is unreadable, state Unverifiable rather than guessing.\n\n1. Fig. 1B caption cites Knighton et al. (1991a, 10.1126/science.1862342): \"(B) X-ray structure of the PKA-C/ATP/PKI5-24 ternary complex featuring only part of the HAR sequence and the PSS motif (PDB ID: 1ATP; Knighton et al., 1991a).\" Check whether Knighton et al. (1991a) solved the ternary ATP complex or PDB ID 1ATP (versus binary 2CPK without ATP/Mg2+).\n\n2. Intro cites Collins & Uhler (1997, 10.1074/jbc.272.29.18169) and Gamm & Uhler (1995, 10.1074/jbc.270.13.7227): \"Among those, the alpha isoform (PKIalpha) has the highest level of expression in various tissues and the highest inhibitory potency [Ki ~0.22 nM, (Collins and Uhler, 1997; Gamm and Uhler, 1995).\" Check exact Ki values and tissue expression rankings for PKIalpha, PKIbeta, and PKIgamma in both papers.\n\n3. Results cites Hauer et al. (1999a, 10.1110/ps.8.3.545): \"In agreement with Hauer et al. (Hauer et al., 1999a; Thomas et al., 1991), we found that the dichroic profile, the NMR fingerprint, and the dynamic NMR parameters display the typical signature of mixed alpha-helix and random-coil structure for PKIalpha.\" Check whether Hauer et al. (1999a) acquired any NMR spectra or dynamic NMR data on PKIalpha, or only CD/fluorescence/proteolysis.\n\n4. Methods cites Muretta et al. (2015, 10.1073/pnas.1514859112): \"The kinetics of binding between PKA-C and PKIalpha were measured using home-built stopped-flow spectrofluorometer (Muretta et al., 2015).\" Check the exact dead time, sampling rate, and maximum resolvable rate constant reported in Muretta et al. (2015).",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-these-4-citing-claims-266f9251"
+  },
   "/wanting-to-understand-the-effect-1f2b3205": {
     "answered_at_utc": "2026-12-09T03:14:41.249Z",
     "first_seen_utc": "2026-12-09T03:19:46Z",
