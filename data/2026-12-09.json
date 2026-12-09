@@ -1,4 +1,296 @@
 {
+  "/3d-printing-polydicyclopentadiene-9f15c329": {
+    "answered_at_utc": "2026-12-09T11:57:04.130Z",
+    "first_seen_utc": "2026-12-09T13:06:05Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1007/s10118-026-3577-x",
+        "title": "Synthesis of Polydicyclopentadiene Thermosets with High Stretchability and Self-healing Properties via Ring-opening Metathesis Polymerization",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.mtcomm.2024.109494",
+        "title": "Energy-efficient frontal polymerization of poly(DCPD-co-TCPD) with improving thermomechanical properties and chemical resistance",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.carbon.2022.08.063",
+        "title": "Additive manufacturing of nanotube-loaded thermosets via direct ink writing and radio-frequency heating and curing",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s00706-022-03016-5",
+        "title": "Vat photopolymerization 3D printing with light-responsive thiol-norbornene photopolymers",
+        "year": 2022
+      },
+      {
+        "doi": "10.1038/s43586-025-00448-1",
+        "title": "Frontal polymerization for rapid low-energy synthesis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1021/acs.chemrev.2c00686",
+        "title": "Frontal Polymerizations: From Chemical Perspectives to Macroscopic Properties and Applications",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/17452759.2025.2553180",
+        "title": "Rapid in-situ thermal curing 3D printing of engineering thermosetting resins",
+        "year": 2025
+      },
+      {
+        "doi": "10.1021/acsmacrolett.6b00227",
+        "title": "Frontal Ring-Opening Metathesis Polymerization of Exo-Dicyclopentadiene for Low Catalyst Loadings",
+        "year": 2016
+      },
+      {
+        "doi": "10.1021/acsmacrolett.0c00486",
+        "title": "Photoexcitation of Grubbs’ Second-Generation Catalyst Initiates Frontal Ring-Opening Metathesis Polymerization",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41586-018-0054-x",
+        "title": "Rapid energy-efficient manufacturing of polymers and composites via frontal polymerization",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s44334-025-00032-1",
+        "title": "Real-time process monitoring and automated control for direct ink write 3D printing of frontally polymerizing thermosets",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s44334-025-00062-9",
+        "title": "Non-contact photothermal initiation of frontal polymerization during 3D printing of polymer composites",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jmapro.2023.01.048",
+        "title": "Collaborative printing and in-situ frontal curing of highly-viscous thermosetting composites",
+        "year": 2023
+      },
+      {
+        "doi": "10.1021/acsomega.4c03017",
+        "title": "Frontal Polymerization for the Rapid Obtainment of Polymer Composites",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.compositesb.2023.110671",
+        "title": "Additive manufacturing of continuously reinforced thermally curable thermoset composites with rapid interlayer curing",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/pj.2010.94",
+        "title": "Recent advances in ring-opening metathesis polymerization, and application to synthesis of functional materials",
+        "year": 2010
+      },
+      {
+        "doi": "10.1021/acs.macromol.0c01530",
+        "title": "Cross-Linking Agents for Enhanced Performance of Thermosets Prepared via Frontal Ring-Opening Metathesis Polymerization",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41467-025-61484-9",
+        "title": "Active light-controlled frontal ring-opening metathesis polymerization",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.amf.2025.200218",
+        "title": "Developments and Challenges in Direct Ink Writing for High-Performance Polymers",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41586-024-07951-7",
+        "title": "Controlled patterning of crystalline domains by frontal polymerization",
+        "year": 2024
+      },
+      {
+        "doi": "10.1039/d5ma01316j",
+        "title": "Properties of cyclic olefin-based photo-ROMP resins suitable for DLP 3D printing applications",
+        "year": 2026
+      },
+      {
+        "doi": "10.1039/d4py00882k",
+        "title": "Photoinitiated thermoset polymerization through controlled release of metathesis catalysts encapsulated in poly(phthalaldehyde)",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41557-022-01124-7",
+        "title": "Plasmonic visible–near infrared photothermal activation of olefin metathesis enabling photoresponsive materials",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s44160-022-00163-9",
+        "title": "Cyclic–acyclic monomers metathesis polymerization for the synthesis of degradable thermosets, thermoplastics and elastomers",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.apcato.2024.206949",
+        "title": "A high-performance liquid Ru-based metathesis catalyst for the ring-opening metathesis polymerization of dicyclopentadiene",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41467-021-23054-7",
+        "title": "Rapid synchronized fabrication of vascularized thermosets and composites",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.compositesa.2024.108609",
+        "title": "Reactive extrusion of frontally polymerizing continuous carbon fiber reinforced polymer composites",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "3D printing of polydicyclopentadiene by ring-opening metathesis polymerization",
+      "frontal ring-opening metathesis polymerization for additive manufacturing of dicyclopentadiene thermosets",
+      "additive manufacturing of polydicyclopentadiene using direct ink writing",
+      "vat photopolymerization 3D printing of polydicyclopentadiene with a latent ruthenium catalyst",
+      "3D printing dicyclopentadiene thermoset in a support bath by ring-opening metathesis polymerization",
+      "rapid energy-efficient manufacturing of polymers and composites via frontal polymerization",
+      "3D printing of high-performance thermosets by frontal ring-opening metathesis polymerization of dicyclopentadiene",
+      "frontal ring-opening metathesis polymerization of dicyclopentadiene with Grubbs catalyst for rapid manufacturing",
+      "3D printing short fiber reinforced polydicyclopentadiene by frontal polymerization",
+      "Ziaee additive manufacturing of short fiber reinforced dicyclopentadiene composites",
+      "polydicyclopentadiene additive manufacturing",
+      "recent advances in 3D printing of polydicyclopentadiene thermosets and composites",
+      "Rapid energy-efficient manufacturing of polymers and composites via frontal polymerization Nature 2018",
+      "direct ink writing of frontal polymerizing dicyclopentadiene resin for freeform additive manufacturing",
+      "synchronized and unsynchronized frontal polymerization 3D printing of freeform and layered thermoset composites",
+      "freeform 3D printing of continuous carbon fiber reinforced polydicyclopentadiene composites",
+      "additive manufacturing of thermosetting polymers via frontal polymerization review",
+      "photochemical ring-opening metathesis polymerization of dicyclopentadiene for light-based 3D printing",
+      "dual-wavelength photopolymerization 3D printing of dicyclopentadiene using two orthogonal photoreactions",
+      "reactive extrusion additive manufacturing of dicyclopentadiene thermoset resin",
+      "3D printed polydicyclopentadiene lattice structures and mechanical metamaterials",
+      "norbornene-grafted discontinuous carbon fiber reinforced dicyclopentadiene 3D printed composites",
+      "mechanical properties and fracture toughness of polydicyclopentadiene thermoset",
+      "polydicyclopentadiene chemistry properties and applications review",
+      "ring-opening metathesis polymerization mechanism catalysts and polymer properties",
+      "3D printed shape memory polydicyclopentadiene structures by frontal polymerization",
+      "four-dimensional printing of dicyclopentadiene shape memory thermoset",
+      "additive manufacturing of tough thermoset polydicyclopentadiene with controlled frontal polymerization",
+      "two-photon polymerization of dicyclopentadiene metathesis for microscale 3D printing",
+      "rheology and printability of frontally polymerizable dicyclopentadiene inks for direct ink writing",
+      "Aw 3D printing of complex structures using frontal polymerization of dicyclopentadiene",
+      "self-regulating frontal polymerization for direct ink writing of thermosets",
+      "stereolithography of dicyclopentadiene resin using photoactivated metathesis catalyst",
+      "chemical recycling and degradation of polydicyclopentadiene thermosets",
+      "rapid fabrication of vascular thermosets and carbon fiber composites by frontal polymerization of dicyclopentadiene",
+      "3D printed discontinuous carbon fiber reinforced dicyclopentadiene with norbornene grafted fibers"
+    ],
+    "question": "3D printing polydicyclopentadiene",
+    "topics": [
+      "Chemistry",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/3d-printing-polydicyclopentadiene-9f15c329"
+  },
+  "/56-years-old-woman-caucasian-76259849": {
+    "answered_at_utc": "2026-12-09T11:50:50.664Z",
+    "first_seen_utc": "2026-12-09T13:06:05Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.autneu.2025.103356",
+        "title": "Autonomic symptom burden, comorbidities and quality of life in women with Hypermobility Spectrum Disorders and hypermobile Ehlers-Danlos syndrome",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.tcm.2025.07.001",
+        "title": "The evidence for treatments for postural orthostatic tachycardia syndrome: a systematic review of randomized trials",
+        "year": 2025
+      },
+      {
+        "doi": "10.1056/nejmcp2310224",
+        "title": "Nonsurgical Management of Chronic Venous Insufficiency",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jvs.2024.04.028",
+        "title": "Diagnosis of chronic iliac venous obstruction",
+        "year": 2024
+      },
+      {
+        "doi": "10.1177/02683555231219726",
+        "title": "Management of the patient with the swollen lower limb",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.eururo.2024.12.017",
+        "title": "Prevalence, Diagnosis, and Management of Stress Urinary Incontinence in Women: A Collaborative Review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/cge.13624",
+        "title": "Urogenital and pelvic complications in the Ehlers‐Danlos syndromes and associated hypermobility spectrum disorders: A scoping review",
+        "year": 2019
+      },
+      {
+        "doi": "10.1210/jc.2019-00221",
+        "title": "Pharmacological Management of Osteoporosis in Postmenopausal Women: An Endocrine Society Clinical Practice Guideline",
+        "year": 2019
+      },
+      {
+        "doi": "10.1002/ajmg.c.31539",
+        "title": "A framework for the classification of joint hypermobility and related conditions",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.mayocpiqo.2025.100672",
+        "title": "Treatment Modalities, Pain Response, and Referrals for Hypermobile Ehlers-Danlos Syndrome and Hypermobility Spectrum Disorders: A Retrospective Study",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41569-023-00842-w",
+        "title": "Autonomic dysfunction and postural orthostatic tachycardia syndrome in post-acute COVID-19 syndrome",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/nmo.13013",
+        "title": "Gastrointestinal disorders in joint hypermobility syndrome/Ehlers‐Danlos syndrome hypermobility type: A review for the gastroenterologist",
+        "year": 2017
+      },
+      {
+        "doi": "10.1136/heartjnl-2020-316907",
+        "title": "Menopause and hormone therapy in the 21st century: why promote transdermal estradiol and progesterone?",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jacl.2020.12.005",
+        "title": "The National Lipid Association scientific statement on coronary artery calcium scoring to guide preventive strategies for ASCVD risk reduction",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41436-020-0856-8",
+        "title": "Cardiac involvement in classical or hypermobile Ehlers–Danlos syndrome is uncommon",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "How should hypermobility spectrum disorders be diagnosed and managed in adults with joint instability and autonomic symptoms?",
+      "How is postural orthostatic tachycardia syndrome diagnosed and treated in adults with orthostatic intolerance and tachycardia?",
+      "How should chronic venous insufficiency and persistent leg swelling be evaluated and treated in adults?",
+      "What causes chronic right leg pain and swelling that worsens with standing, and how is iliac vein compression or pelvic venous disorder assessed?",
+      "How should stress urinary incontinence in women be evaluated and treated according to current guidelines?",
+      "Is hypermobility spectrum disorder associated with pelvic floor dysfunction, pelvic organ prolapse and urinary incontinence in women?",
+      "How should osteopenia in postmenopausal women be evaluated and treated, including when to use bisphosphonates?",
+      "What are current recommendations for fracture risk assessment and pharmacologic treatment of osteopenia in postmenopausal women?",
+      "What is the prognostic value of a coronary artery calcium score of zero in adults with elevated LDL cholesterol?",
+      "What are the 2017 diagnostic criteria for hypermobile Ehlers-Danlos syndrome and hypermobility spectrum disorder?",
+      "What is the multidisciplinary management of pain, fatigue and deconditioning in adults with hypermobile Ehlers-Danlos syndrome and hypermobility spectrum disorders?",
+      "What is the evidence for postural orthostatic tachycardia and autonomic dysfunction after COVID-19 infection?",
+      "What is the association between joint hypermobility and functional gastrointestinal disorders and how should they be assessed?",
+      "How does transdermal estradiol with oral micronized progesterone affect lipid profile and cardiovascular risk in postmenopausal women?",
+      "How should coronary artery calcium scoring be used to guide statin decisions in intermediate cardiovascular risk adults?",
+      "What sleep disturbances occur in adults with hypermobility spectrum disorders and chronic pain?",
+      "Should adults with hypermobile Ehlers-Danlos syndrome or hypermobility spectrum disorder undergo echocardiography for aortic root dilation?"
+    ],
+    "question": "56 years old woman, caucasian, 1m77 height, BMI 22, on hormonal therapy (transdermal estradiol and oral micronized progesterone) and topical use of oestrogen cream and hyaluronic acid gel. Menopaused in 2018.\nTotal colesterol 240, LDL colesterol 147, HDL colesterol 75, Triglycerides 98,  Leukocytes: 3.770 /mm3. \nCoronary Calcium Scan score 0. \nOsteopenia.\n\nSuspecting Hypermobility spectrum disorders (HSD).\n\nSymptoms:\nRandom feeling of tiredness without apparent motive.\nHeart race increases rapidly and stay fast during sustained effort.\nPerforms well in endurance sports (hiking).\nSome GI problems, mild autonomic dysfunction and dizziness when standing up.\nSome degree of joint instability, idiopathic scoliosis (teenage).\n\nContracted Covid in late 2022, weak during the six following months.\n\nSleep disturbances started with the Covid episode and worsened until early 2025. Improved after diagnosis and treatment for depression (desvenlafaxin and circadin) started in February 2025 and ended in august 2026.\nCurrently quality of sleep is regular, with some occasional episodes of insomnia.\n\nSince 2022 chronic pain lateral right tight, right buttock and right ilium. The pain is worse when standing still.\n\nThis year had a persistent lower legs swelling after a long flight, accompanied by intense tiredness in particular when standing still. Took 10 days to come back to normal.\nUse of compression stocking for about 2 hours per day since.\nThe pain in the right leg almost disappears when using compression stocking while standing.\n\nNo hemorrhoids nor varicose veins.\n\nOccasional feeling of heaviness in lower belly and, rarely, sharp localised pain either right or left of lower belly.\n\nStress urinary incontinence since 2017. Improved with physiotherapy but still appears randomly: some days without incontinence even during efforts while some others days the subject is leaking while standing. \n\n\n\nQuestion:  What should be investigated, what exames should be performed, and what is the recommended treatment?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/56-years-old-woman-caucasian-76259849"
+  },
   "/acid-mantle-in-feminine-care-ec301da9": {
     "answered_at_utc": "2026-12-09T08:12:48.867Z",
     "first_seen_utc": "2026-12-09T08:31:49Z",
@@ -111,6 +403,105 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/acid-mantle-in-feminine-care-ec301da9"
+  },
+  "/act-as-an-empirical-industrial-272f33b8": {
+    "answered_at_utc": "2026-12-09T12:11:10.383Z",
+    "first_seen_utc": "2026-12-09T13:06:05Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1287/mksc.2.3.203",
+        "title": "A Logit Model of Brand Choice Calibrated on Scanner Data",
+        "year": 1983
+      },
+      {
+        "doi": "10.2307/2171802",
+        "title": "Automobile Prices in Market Equilibrium",
+        "year": 1995
+      },
+      {
+        "doi": "10.1111/j.1430-9134.2000.00513.x",
+        "title": "A Practitioner's Guide to Estimation of Random‐Coefficients Logit Models of Demand",
+        "year": 2000
+      },
+      {
+        "doi": "10.2307/2555829",
+        "title": "Estimating Discrete-Choice Models of Product Differentiation",
+        "year": 1994
+      },
+      {
+        "doi": "10.1007/s11129-023-09269-6",
+        "title": "Counter-cyclical price promotion: Capturing seasonal changes in stockpiling and endogenous consumption",
+        "year": 2023
+      },
+      {
+        "doi": "10.1017/s0266466600005727",
+        "title": "Variance Components Structures for the Extreme-Value and Logistic Distributions with Application to Models of Heterogeneity",
+        "year": 1997
+      },
+      {
+        "doi": "10.1016/j.jeconom.2025.105953",
+        "title": "Simulation error and numerical instability in estimating random coefficient logit demand models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ijindorg.2023.102950",
+        "title": "Comparing procedures for estimating random coefficient logit demand models with a special focus on obtaining global optima",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/ajae.12461",
+        "title": "The role of geographic market definition in analysis of grocery retailing",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Guadagni and Little A logit model of brand choice calibrated on scanner data",
+      "Automobile prices in market equilibrium Berry Levinsohn Pakes estimating discrete choice models of product differentiation",
+      "Estimating demand for consumer packaged goods with random coefficients logit using store scanner data for pricing and promotion analysis",
+      "Discrete Choice Methods with Simulation Train book mixed logit estimation",
+      "How do temporary price promotions and retailer pricing affect consumer brand choice demand in a supermarket category estimated with a structural discrete choice model",
+      "Structural demand estimation and merger simulation in consumer packaged goods retail industry with mixed logit and household scanner data",
+      "Retail media advertising and in-store promotions: estimating their joint effect on consumer demand using a structural choice model",
+      "Recent methodological advances in estimating random coefficients discrete choice demand models identification and computation",
+      "Dynamic structural model of household stockpiling and brand choice under price promotions estimated on scanner panel data",
+      "Consideration sets and search in retail demand estimation with disaggregate choice models recent Marketing Science",
+      "Quantitative Marketing and Economics recent paper estimating demand and retailer pricing in a grocery category with logit models",
+      "Personalized pricing and targeted price promotions evaluated with demand models using household-level purchase data",
+      "Estimating demand and pass-through for a sugar-sweetened beverage tax using store scanner data and discrete choice models",
+      "Estimating a structural model of retail competition and store pricing using store-level scanner data in grocery markets",
+      "Combining machine learning with structural discrete choice demand models to estimate price elasticities from retail scanner data",
+      "Package size changes and unit pricing: consumer demand estimation in retail categories",
+      "Grocery loyalty programs and targeted rewards: estimating their effect on household purchase behavior and retailer pricing",
+      "Structural estimation of competition between national brands and private labels and the retailer's category pricing incentives",
+      "A recent 2024 Marketing Science study estimating a discrete choice demand model to quantify the effects of retail promotions on sales",
+      "Do retailers price discriminate across consumer groups? Evidence from household scanner data and demand estimation",
+      "How did grocery price inflation change consumer demand and substitution across brands and stores?",
+      "Assortment choice and product variety demand estimation using retail store sales data: recent structural approaches",
+      "Quantitative Marketing and Economics 2025 article on estimating consumer demand and pricing with scanner data",
+      "Recent RAND Journal of Economics study estimating demand elasticities and markups for consumer products using scanner data",
+      "Trade deals and retail pass-through of manufacturer promotions: measuring how retailers transmit discounts to consumers",
+      "Handling zero market shares and truncated choice sets when estimating demand for retail products",
+      "Estimating a random coefficients demand model for carbonated soft drinks and evaluating retail pricing conduct with store data",
+      "Nonlinear pricing in consumer packaged goods: quantity discounts, multipack pricing and demand estimation",
+      "Nonparametric identification and estimation of differentiated product demand in recent econometric theory",
+      "McFadden and Train Mixed MNL models for discrete response",
+      "Cardell variance components structures for the extreme value and logistic distributions nested logit",
+      "Algorithmic pricing by online retailers and its effect on prices and consumer demand: structural empirical analysis",
+      "Choice modeling with household scanner panel data in the International Journal of Research in Marketing: heterogeneity and promotion response",
+      "We estimate a structural demand model using household-level purchase data from a grocery retailer to evaluate a pricing policy counterfactual",
+      "Structural estimation of consumer search costs and price sensitivity using observed purchase and price data in retail categories",
+      "Large-scale field experiments with a retailer testing price discounts and measuring demand response",
+      "Member-only loyalty pricing and personalized discounts in grocery retail: measuring consumer response and welfare",
+      "Estimating reference price and loss aversion effects in brand choice models with scanner panel data",
+      "Cross-category promotion spillovers and basket-level demand estimation in grocery retailing",
+      "Estimating a store choice model with household panel data to study competition among grocery retailers"
+    ],
+    "question": "Act as an empirical industrial organization and quantitative marketing researcher. Provide a curated reading list on discrete choice demand estimation (Multinomial Logit, Nested Logit, Mixed Logit / Random Coefficients Logit, BLP) applied to retail and consumer packaged goods (CPG).\n\nSplit the list into two parts:\n1. Foundational & methodological classics (no year restriction — e.g., McFadden, Guadagni & Little, Berry-Levinsohn-Pakes, Train): 4–5 must-read papers/textbooks to understand the math from basics to advanced structural models.\n2. Recent peer-reviewed articles (published between 2023 and 2026) in top journals (Marketing Science, Quantitative Marketing and Economics, Journal of Marketing Research, Management Science, RAND Journal of Economics, Econometrica, International Journal of Research in Marketing) that apply or extend discrete choice models to retail pricing and promotions.\n\nFor each source provide: Authors, Year, Title, Journal, DOI/URL, key methodological contribution, and what data granularity (household panel vs. store-level scanner data) it requires.\nStrict rule: Do NOT fabricate citations, DOIs, or journal names. If you cannot verify a reference or its exact publication year, explicitly mark it as [UNVERIFIED].",
+    "topics": [
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/act-as-an-empirical-industrial-272f33b8"
   },
   "/after-introducing-a-second-phase-d1366f37": {
     "answered_at_utc": "2026-12-09T09:12:02.552Z",
@@ -303,6 +694,124 @@
     "topics": [],
     "url": "https://sci-bot.ru/after-introducing-a-second-phase-f50b89a1"
   },
+  "/analyse-de-la-distance-capsulaire-5520e473": {
+    "answered_at_utc": "2026-12-09T12:19:15.175Z",
+    "first_seen_utc": "2026-12-09T13:06:05Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1117/12.2001895",
+        "title": "Ocular safety limits for 1030nm femtosecond laser cataract surgery",
+        "year": 2013
+      },
+      {
+        "doi": "10.3390/s17061429",
+        "title": "Cataract Surgery Performed by High Frequency LDV Z8 Femtosecond Laser: Safety, Efficacy, and Its Physical Properties",
+        "year": 2017
+      },
+      {
+        "doi": "10.1371/journal.pone.0190858",
+        "title": "Ideal parameters for femto-second laser-assisted anterior capsulotomy: Animal studies",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.jcrs.2016.12.028",
+        "title": "Greater vertical spot spacing to improve femtosecond laser capsulotomy quality",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s10792-023-02739-6",
+        "title": "Posterior capsule dynamics during femtosecond laser lens fragmentation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1167/iovs.13-13343",
+        "title": "Cell Death and Ultrastructural Morphology of Femtosecond Laser–Assisted Anterior Capsulotomy",
+        "year": 2014
+      },
+      {
+        "doi": "10.1063/1.5025006",
+        "title": "Dynamics of focused femtosecond laser pulse during photodisruption of crystalline lens",
+        "year": 2018
+      },
+      {
+        "doi": "10.1364/ol.41.001423",
+        "title": "Nonlinear laser pulse response in a crystalline lens",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s00339-016-9648-z",
+        "title": "Photodisruption of a thin membrane near a solid boundary: an in vitro study of laser capsulotomy",
+        "year": 2016
+      },
+      {
+        "doi": "10.5301/ejo.2010.1445",
+        "title": "Experimental Femtosecond Laser-Assisted Nanosurgery of Anterior Lens Capsule",
+        "year": 2010
+      },
+      {
+        "doi": "10.2147/opth.s453040",
+        "title": "Update on Femtosecond Laser-Assisted Cataract Surgery: A Review",
+        "year": 2024
+      },
+      {
+        "doi": "10.1002/lsm.22509",
+        "title": "Comparison of the efficacy and safety of femtosecond laser capsulotomy between mature and non‐mature cataracts",
+        "year": 2016
+      },
+      {
+        "doi": "10.3390/mi12020122",
+        "title": "Femtosecond-Laser Assisted Surgery of the Eye: Overview and Impact of the Low-Energy Concept",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jfo.2010.06.008",
+        "title": "Photodisruption cristallinienne par laser femtoseconde : étude expérimentale",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.jcrs.2013.08.044",
+        "title": "Femtosecond laser–assisted cataract surgery in intumescent white cataracts",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.jcrs.2019.05.047",
+        "title": "Lens capsule-related complications of femtosecond laser–assisted capsulotomy versus manual capsulorhexis for white cataracts",
+        "year": 2019
+      },
+      {
+        "doi": "10.1117/12.2268800",
+        "title": "In vitro destruction of anterior human lens capsule by submicrosecond pulses of Yb,Er:Glass laser",
+        "year": 2017
+      },
+      {
+        "doi": "10.1117/1.jbo.19.4.048001",
+        "title": "Effects of cavitation bubble interaction with temporally separated fs-laser pulses",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "Quelle est la distance capsulaire de sécurité du laser femtoseconde en chirurgie de la cataracte selon la fluence laser ?",
+      "Marge de sécurité de la capsulotomie antérieure par laser femtoseconde et risque de déchirure capsulaire",
+      "Effet de l'énergie des impulsions et de l'espacement des spots laser sur la qualité de la capsulotomie au laser femtoseconde",
+      "Zone de sécurité pour éviter la rupture de la capsule postérieure lors de la fragmentation du cristallin par laser femtoseconde",
+      "Profondeur de coupe et énergie du laser femtoseconde influençant la mort des cellules épithéliales de la capsule antérieure du cristallin",
+      "Volume des bulles de gaz et cavitation produits par le laser femtoseconde dans le cristallin selon l'énergie de l'impulsion et l'ouverture numérique",
+      "Effet de l'énergie des impulsions laser femtoseconde sur la résistance mécanique de la capsule antérieure et le risque de déchirure",
+      "Seuil de photodisruption et énergie seuil du laser femtoseconde pour couper la capsule du cristallin",
+      "Incidence des déchirures de la capsule antérieure et postérieure pendant la chirurgie de la cataracte assistée par laser femtoseconde et facteurs de risque",
+      "Utilisation de l'OCT peropératoire pour régler la profondeur de la capsulotomie et la marge de sécurité par rapport à la capsule antérieure du cristallin",
+      "Influence de l'ouverture numérique et de l'énergie de l'impulsion sur la taille de la zone de photodisruption et les dommages collatéraux dans la chirurgie du cristallin au laser femtoseconde",
+      "Capsulotomie au laser femtoseconde dans la cataracte blanche intumescente avec augmentation de la profondeur de coupe",
+      "Distance de sécurité entre la zone de fragmentation laser et la capsule du cristallin pour éviter les dommages capsulaires selon l'énergie appliquée"
+    ],
+    "question": "Analyse de la distance capsulaire de sécurité du laser femtoseconde pour la chirurgie de la cataracte selon la fluence laser",
+    "topics": [
+      "Biomedicine",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/analyse-de-la-distance-capsulaire-5520e473"
+  },
   "/anti-carceral-feminism-10a15d60": {
     "answered_at_utc": "2026-12-09T04:10:07.211Z",
     "first_seen_utc": "2026-12-09T04:19:22Z",
@@ -378,6 +887,97 @@
       "Humanities"
     ],
     "url": "https://sci-bot.ru/anti-carceral-feminism-10a15d60"
+  },
+  "/application-of-casework-methods-in-4ed47b02": {
+    "answered_at_utc": "2026-12-09T12:34:38.888Z",
+    "first_seen_utc": "2026-12-09T13:06:05Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1046/j.1365-2206.2003.00279.x",
+        "title": "The continuing relevance of casework ideas to long‐term child protection work",
+        "year": 2003
+      },
+      {
+        "doi": "10.1080/15548730802312891",
+        "title": "Solution-Based Casework in Child Welfare: Preliminary Evaluation Research",
+        "year": 2008
+      },
+      {
+        "doi": "10.1177/1049731512453344",
+        "title": "Child Welfare Worker Perception of the Implementation of Family-Centered Practice",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.childyouth.2012.11.001",
+        "title": "Family group decision making: Measuring fidelity to practice principles in public child welfare",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.childyouth.2012.04.002",
+        "title": "A meta-analysis of intensive family preservation programs: Placement prevention and improvement of family functioning",
+        "year": 2012
+      },
+      {
+        "doi": "10.1046/j.1365-2206.2000.00164.x",
+        "title": "Intensive family preservation services: an examination of critical service components",
+        "year": 2000
+      },
+      {
+        "doi": "10.1016/j.childyouth.2014.06.002",
+        "title": "Understanding worker–parent engagement in child protection casework",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.childyouth.2016.10.028",
+        "title": "Linking worker-parent working alliance to parent progress in child welfare: A longitudinal analysis",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.childyouth.2018.02.014",
+        "title": "A randomized controlled trial of training in Motivational Interviewing for child protection",
+        "year": 2018
+      },
+      {
+        "doi": "10.1177/1077559519893471",
+        "title": "Motivational Interviewing in Child Welfare Services: A Systematic Review",
+        "year": 2019
+      },
+      {
+        "doi": "10.1111/cfs.12673",
+        "title": "Working with Signs of Safety: Parents' perception of change",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.chiabu.2020.104632",
+        "title": "Effectiveness of child protection practice models: a systematic review",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.chiabu.2024.106964",
+        "title": "Examining associations between child welfare workforce well-being and utilization of casework skills with children and families",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/10522158.2017.1348106",
+        "title": "Supporting strengths-based child welfare practice through a dual professional family assessment program",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "Application of social casework methods in family and child welfare settings",
+      "Task-centred casework and family group decision making in child welfare practice",
+      "Intensive family preservation services and home-based family casework preventing out-of-home placement",
+      "Working alliance between caseworkers and parents and its relationship to child welfare outcomes",
+      "Motivational interviewing training for child protection social workers and family engagement",
+      "Signs of Safety strengths-based practice framework evaluation in child protection social work"
+    ],
+    "question": "Application of casework methods in family and child welfare settings",
+    "topics": [
+      "Humanities",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/application-of-casework-methods-in-4ed47b02"
   },
   "/are-there-studies-in-species-d40006df": {
     "answered_at_utc": "2026-12-09T06:38:20.284Z",
@@ -720,6 +1320,75 @@
     ],
     "url": "https://sci-bot.ru/comment-valuer-les-changement-sensorielles-dd0de11a"
   },
+  "/comment-valuer-les-changement-sensorielles-f58a6c7d": {
+    "answered_at_utc": "2026-12-09T11:04:03.510Z",
+    "first_seen_utc": "2026-12-09T13:06:05Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1016/j.foodres.2012.07.008",
+        "title": "Sensory shelf-life estimation: A review of current methodological approaches",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/0950-3293(93)90314-v",
+        "title": "The role of sensory evaluation in the food industry",
+        "year": 1993
+      },
+      {
+        "doi": "10.1016/s0924-2244(01)00020-6",
+        "title": "Dynamic methods of sensory analysis",
+        "year": 2000
+      },
+      {
+        "doi": "10.1111/jtxs.12273",
+        "title": "The dynamics of texture perception of hard solid food: A review of the contribution of the temporal dominance of sensations technique",
+        "year": 2017
+      },
+      {
+        "doi": "10.3390/foods6120103",
+        "title": "Effect of Salt Reduction on Consumer Acceptance and Sensory Quality of Food",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/10408398.2018.1450214",
+        "title": "Sugar reduction without compromising sensory perception. An impossible dream?",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.foodres.2012.06.037",
+        "title": "Sensory profiling, the blurred line between sensory and consumer science. A review of novel methods for product characterization",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.foodqual.2015.05.007",
+        "title": "Comparison of sensory product profiles generated by trained assessors and consumers using CATA questions: Four case studies with complex and/or similar samples",
+        "year": 2015
+      },
+      {
+        "doi": "10.3390/molecules28176308",
+        "title": "Dynamic Instrumental and Sensory Methods Used to Link Aroma Release and Aroma Perception: A Review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1002/jsfa.12473",
+        "title": "Consumer perception of salt‐reduced bread with the addition of brown seaweed evaluated under blinded and informed conditions",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Comment évaluer les changements sensoriels dans les produits alimentaires au cours du stockage et de la reformulation",
+      "Quelles méthodes sensorielles dynamiques permettent de suivre l'évolution de la perception en bouche au cours de la dégustation d'un aliment",
+      "Comment évaluer l'impact sensoriel d'une réduction du sel ou du sucre sur la perception et l'acceptabilité des aliments reformulés",
+      "Les méthodes rapides de caractérisation sensorielle par les consommateurs comme le napping et le CATA sont-elles fiables pour décrire des produits alimentaires"
+    ],
+    "question": "Comment évaluer les changement sensorielles dans les produits alimentaires",
+    "topics": [
+      "nutrition",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/comment-valuer-les-changement-sensorielles-f58a6c7d"
+  },
   "/comparative-analysis-of-microstructure-mechanical-bce5dd30": {
     "answered_at_utc": "2026-12-09T05:02:36.570Z",
     "first_seen_utc": "2026-12-09T05:10:14Z",
@@ -923,6 +1592,100 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/conduct-a-comprehensive-search-of-4b983c01"
+  },
+  "/diet-and-preys-of-the-299449f4": {
+    "answered_at_utc": "2026-12-09T11:21:30.914Z",
+    "first_seen_utc": "2026-12-09T13:06:05Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s10641-024-01642-y",
+        "title": "Northern range extension of the round stingray Taeniurops grabatus (Geoffroy Saint-Hilaire, 1817) (Myliobatiformes: Dasyatidae)",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/09397140.2013.810883",
+        "title": "First records of the Round Fantail Stingray,Taeniura grabata(Chondrichthyes: Dasyatidae), off the Syrian coast (eastern Mediterranean)",
+        "year": 2013
+      },
+      {
+        "doi": "10.1111/j.1439-0426.2008.01075.x",
+        "title": "Age, growth and feeding of the common stingray (Dasyatis pastinaca, L., 1758) in the Cilician coastal basin, northeastern Mediterranean Sea",
+        "year": 2009
+      },
+      {
+        "doi": "10.3390/jmse8040269",
+        "title": "Biological Aspects of Juveniles of the Common Stingray, Dasyatis pastinaca (Linnaeus, 1758) (Elasmobranchii, Dasyatidae), from the Central Mediterranean Sea",
+        "year": 2020
+      },
+      {
+        "doi": "10.1371/journal.pone.0071348",
+        "title": "A Comparative Analysis of Feeding and Trophic Level Ecology in Stingrays (Rajiformes; Myliobatoidei) and Electric Rays (Rajiformes: Torpedinoidei)",
+        "year": 2013
+      },
+      {
+        "doi": "10.1111/jfb.12104",
+        "title": "Dietary partitioning by five sympatric species of stingray (Dasyatidae) on coral reefs",
+        "year": 2013
+      },
+      {
+        "doi": "10.1080/11250003.2012.697925",
+        "title": "Food habits of the rough rayRaja radula(Chondrichthyes: Rajidae) from the Gulf of Gabès (central Mediterranean Sea)",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/s11160-023-09822-2",
+        "title": "An overview of the ecological roles of Mediterranean chondrichthyans through extinction scenarios",
+        "year": 2023
+      },
+      {
+        "doi": "10.1017/s0025315419000912",
+        "title": "Diet of longnose stingrayHypanus guttatus(Myliobatiformes: Dasyatidae) in tropical coastal waters of Brazil",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s10750-024-05494-6",
+        "title": "Dietary and niche analyses of four sympatric batoid species of the subtropical South Atlantic Ocean",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/s0165-7836(02)00058-9",
+        "title": "Age, growth, reproduction and food of common stingray (Dasyatis pastinaca L., 1758) in İskenderun Bay, the eastern Mediterranean",
+        "year": 2003
+      },
+      {
+        "doi": "10.1071/mf03069",
+        "title": "Diet, feeding behaviour and habitat utilisation of the blue stingray\n                    Dasyatis chrysonota\n                    (Smith, 1828) in South African waters",
+        "year": 2003
+      }
+    ],
+    "queries": [
+      "Diet and prey composition of the round stingray Taeniurops grabatus (Taeniura grabata) in the Mediterranean Sea",
+      "Stomach content analysis of the round ray Taeniura grabata from the Gulf of Gabès Tunisia: crustaceans and teleosts as main prey",
+      "Food and feeding habits of the round fantail stingray from the Tunisian coast, with notes on its reproduction",
+      "Trophic ecology and diet of batoid rays in the eastern Mediterranean Sea revealed by stomach content analysis",
+      "Opportunistic benthic predator dasyatid stingray diet composed mainly of teleosts and decapod crustaceans in sandy bottoms",
+      "Taeniurops grabatus round stingray biology ecology review",
+      "Diet of demersal elasmobranchs from trawl surveys in the central Mediterranean, stomach contents of skates and rays",
+      "Stable isotope and stomach content trophic ecology of Mediterranean stingrays including Taeniurops grabatus",
+      "Diet of the common stingray Dasyatis pastinaca in the northeastern Mediterranean: crustaceans and polychaetes",
+      "What do round fantail stingrays eat? Stomach contents of large dasyatid rays landed by artisanal fisheries in West Africa",
+      "New biological data on Taeniurops grabatus from the southern Tunisian coast with comments on its diet",
+      "Diet of the bluespotted ribbontail ray Taeniura lymma on coral reefs feeding on crustaceans and fish",
+      "Isotopic niche and trophic position of elasmobranchs along the Israeli Mediterranean coast",
+      "Dietary partitioning by five sympatric species of stingray on coral reefs prey crustaceans",
+      "Feeding habits of rays captured in the Canary Islands: stomach contents of dasyatid and myliobatid rays",
+      "Trophic role of large stingrays in Mediterranean food webs: predation on benthic fish and crustaceans by Taeniura grabata",
+      "First record of Taeniura grabata from the Turkish Aegean coast with notes on stomach content",
+      "Feeding habits of the blotched fantail ray Taeniurops meyeni and its predation on benthic invertebrates and fishes",
+      "Age growth and reproduction of the round stingray Taeniurops grabatus in Tunisian waters",
+      "Observations on the diet of the round stingray off the coast of Senegal and Mauritania, eastern tropical Atlantic"
+    ],
+    "question": "Diet and preys of the Taeniurops grabatus",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/diet-and-preys-of-the-299449f4"
   },
   "/differences-in-morphology-behaviour-genetic-e15ffa7e": {
     "answered_at_utc": "2026-12-09T09:52:30.981Z",
@@ -1400,6 +2163,97 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/existe-t-il-des-remdes-f1bd19fa"
+  },
+  "/find-peer-reviewed-scientific-articles-994d82f7": {
+    "answered_at_utc": "2026-12-09T12:51:51.150Z",
+    "first_seen_utc": "2026-12-09T13:06:05Z",
+    "lang": "pt",
+    "papers": [
+      {
+        "doi": "10.1016/j.seppur.2025.134782",
+        "title": "Emerging desulfurization technologies and cutting-edge solvents for sulfur compounds removal from liquid fuels – a comprehensive review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.apcata.2004.10.012",
+        "title": "On the hydrodesulfurization of FCC gasoline: a review",
+        "year": 2005
+      },
+      {
+        "doi": "10.3390/molecules24244525",
+        "title": "Metal Organic Frameworks as Desulfurization Adsorbents of DBT and 4,6-DMDBT from Fuels",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.jiec.2022.05.023",
+        "title": "Recent advances in catalytic oxidative desulfurization of fuel oil – A review",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.fuel.2021.122279",
+        "title": "Extraction of sulfur compounds from middle distillate fuels using ionic liquids and deep eutectic solvents: A critical review",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s11356-025-36333-3",
+        "title": "Mechanisms, challenges, and future perspectives of adsorptive desulfurization using zeolite-based adsorbents: a review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1128/aem.72.1.54-58.2006",
+        "title": "Deep Desulfurization of Diesel Oil and Crude Oils by a Newly Isolated\n            Rhodococcus erythropolis\n            Strain",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.fuel.2026.138542",
+        "title": "Hydrodesulfurization catalysts for ultra-clean diesel: Recent progress, modulation strategies, and emerging alternatives",
+        "year": 2026
+      },
+      {
+        "doi": "10.1021/acs.energyfuels.5b01133",
+        "title": "Diesel Fuel Desulfurization via Adsorption with the Aid of Activated Carbon: Laboratory- and Pilot-Scale Studies",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.apcata.2019.02.025",
+        "title": "Optimizing both the CoMo/Al2O3 catalyst and the technology for selectivity enhancement in the hydrodesulfurization of FCC gasoline",
+        "year": 2019
+      },
+      {
+        "doi": "10.1021/acs.energyfuels.1c01476",
+        "title": "Engineering the Electronic Structure of Mo Sites in Mn–Mo–O Mixed-Metal Oxides for Efficient Aerobic Oxidative Desulfurization",
+        "year": 2021
+      },
+      {
+        "doi": "10.1021/ie303514y",
+        "title": "Reactive Mechanism and Regeneration Performance of NiZnO/Al2O3-Diatomite Adsorbent by Reactive Adsorption Desulfurization",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/s11356-025-36112-0",
+        "title": "A comprehensive review on desulfurization adsorbents from light sour naphtha",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Deep desulfurization of liquid fuels: recent advances and future challenges in removing refractory organosulfur compounds",
+      "Selective hydrodesulfurization of FCC gasoline minimizing olefin saturation and octane number loss over CoMo and NiMo catalysts",
+      "Metal-organic frameworks for adsorptive desulfurization of fuels: mechanisms of thiophene and dibenzothiophene adsorption and selectivity",
+      "Aerobic oxidative desulfurization of dibenzothiophene over supported metal oxide catalysts: reaction mechanism, kinetics and activation energy",
+      "Recent advances in catalytic oxidative desulfurization of fuel oil review of catalysts oxidants and reaction mechanisms",
+      "Reactive adsorption desulfurization of fluid catalytic cracking gasoline using nickel zinc oxide sorbents: mechanism and performance",
+      "Biodesulfurization of dibenzothiophene via the 4S pathway using Rhodococcus and Gordonia resting cells in diesel and crude oil",
+      "Activated carbon and carbon-based adsorbents modified with metals for adsorptive desulfurization of diesel and gasoline: capacity and regeneration",
+      "Oxidative desulfurization of naphtha using peracetic acid and acoustic cavitation in a continuous flow reactor",
+      "Superoxide radicals and oxygen vacancies mediated aerobic oxidation of 4,6-dimethyldibenzothiophene over molybdenum oxide catalysts",
+      "Mechanism of reactive adsorption desulfurization over Ni/ZnO adsorbent forming zinc sulfide during gasoline desulfurization",
+      "Removal of mercaptans from light naphtha by extractive sweetening and catalytic oxidation to disulfides"
+    ],
+    "question": "Find peer-reviewed scientific articles and reviews in global journals on the deep desulfurization and organosulfur removal from crude oil, petroleum distillates, light/heavy naphtha, and FCC gasoline. Focus on the selective removal of sulfur species—including thiophenes, benzothiophenes, refractory dibenzothiophenes (such as 4,6-dimethyldibenzothiophene), mercaptans/thiols, sulfides, and disulfides—across hydrodesulfurization (HDS), oxidative desulfurization (ODS), adsorptive desulfurization (ADS), extractive desulfurization, and biodesulfurization. Prioritize studies investigating catalysts, adsorbents (such as MOFs, zeolites, activated carbons, and metal oxides), or ionic liquids, detailing reaction mechanisms, kinetics, operating conditions, removal efficiency, and strategies to minimize olefin saturation and octane number loss in gasoline. Exclude flue gas desulfurization and lithium-sulfur battery studies.",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/find-peer-reviewed-scientific-articles-994d82f7"
   },
   "/find-scientific-articles-conference-papers-09f48f61": {
     "answered_at_utc": "2026-12-09T02:10:02.151Z",
@@ -2712,6 +3566,121 @@
     ],
     "url": "https://sci-bot.ru/is-it-better-to-learn-daa8d0fe"
   },
+  "/is-the-filtek-flowable-from-c6132bde": {
+    "answered_at_utc": "2026-12-09T10:30:36.161Z",
+    "first_seen_utc": "2026-12-09T13:06:05Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1016/j.dental.2021.12.029",
+        "title": "Comparison of physical and biological properties of a flowable fiber reinforced and bulk filling composites",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s40368-023-00812-3",
+        "title": "Investigating the impact of flowable composite liner on the fracture strength and microleakage of large composite resin restorations of primary anterior teeth",
+        "year": 2023
+      },
+      {
+        "doi": "10.4012/dmj.2017-233",
+        "title": "Surface properties and color stability of dental flowable composites influenced by simulated toothbrushing",
+        "year": 2018
+      },
+      {
+        "doi": "10.1590/s1806-83242004000200012",
+        "title": "Evaluation of the roughness and mass loss of the flowable composites after simulated toothbrushing abrasion",
+        "year": 2004
+      },
+      {
+        "doi": "10.2341/13-307-l",
+        "title": "Polymerization Shrinkage and Depth of Cure of Bulk-Fill Resin Composites and Highly Filled Flowable Resin",
+        "year": 2015
+      },
+      {
+        "doi": "10.1590/1807-3107bor-2018.vol32.0017",
+        "title": "A comparative study of bulk-fill composites: degree of conversion, post-gel shrinkage and cytotoxicity",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.dental.2017.09.012",
+        "title": "Flowable composites for restoration of non-carious cervical lesions: Results after five years",
+        "year": 2017
+      },
+      {
+        "doi": "10.2341/06-93",
+        "title": "Clinical Evaluation of Flowable Resins in Non-carious Cervical Lesions: Two-year Results",
+        "year": 2007
+      },
+      {
+        "doi": "10.4012/dmj.2018-063",
+        "title": "Polymerization shrinkage, microhardness and depth of cure of bulk fill resin composites",
+        "year": 2019
+      },
+      {
+        "doi": "10.2341/16-024-l",
+        "title": "Characterization of Inorganic Filler Content, Mechanical Properties, and Light Transmission of Bulk-fill Resin Composites",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s00784-023-04914-6",
+        "title": "Effects of lesion size on the 30-month clinical performance of restorations with bulk fill and a regular nanofilled resin composite in noncarious cervical lesions",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.dental.2011.03.007",
+        "title": "Tailoring of physical properties in highly filled experimental nanohybrid resin composites",
+        "year": 2011
+      },
+      {
+        "doi": "10.1111/jerd.12011",
+        "title": "Bulk‐Fill Flowable Composite Resins",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/s00784-018-2429-7",
+        "title": "Clinical performance of bulk-fill and conventional resin composite restorations in posterior teeth: a systematic review and meta-analysis",
+        "year": 2018
+      },
+      {
+        "doi": "10.4012/dmj.2018-163",
+        "title": "Effects of dental composite resin monomers on dental pulp cells",
+        "year": 2019
+      },
+      {
+        "doi": "10.1590/1678-7757-2018-0529",
+        "title": "Composite-derived monomers affect cell viability and cytokine expression in human leukocytes stimulated with Porphyromonas gingivalis",
+        "year": 2019
+      },
+      {
+        "doi": "10.3109/00016357.2012.734405",
+        "title": "Comparison of the wear and flexural characteristics of flowable resin composites for posterior lesions",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.prosdent.2004.11.006",
+        "title": "Relative wear of flowable and highly filled composite",
+        "year": 2005
+      }
+    ],
+    "queries": [
+      "Filtek flowable composite resin mechanical properties and clinical performance",
+      "Filtek Supreme flowable flowable composite wear resistance and surface roughness after toothbrushing",
+      "Filtek bulk fill flowable composite degree of conversion and polymerization shrinkage compared with other flowable composites",
+      "Filtek Z350 XT flowable composite 3M ESPE properties evaluation",
+      "Clinical performance of flowable resin composite restorations in non-carious cervical lesions after two years",
+      "Depth of cure and microhardness of Filtek Bulk Fill Flowable compared with other bulk-fill flowable composites",
+      "How do nanofilled flowable composites differ from conventional flowables in filler content, elastic modulus and shrinkage stress?",
+      "Clinical trial of posterior restorations using a bulk-fill flowable composite base with a conventional composite occlusal layer",
+      "Release of Bis-GMA and TEGDMA monomers from flowable resin composites and cytotoxicity to dental pulp cells",
+      "Wear and fracture resistance of flowable composites in occlusal stress-bearing posterior restorations"
+    ],
+    "question": "is the filtek flowable from 3m a good composite resin",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/is-the-filtek-flowable-from-c6132bde"
+  },
   "/je-veux-une-revue-de-3c33e43f": {
     "answered_at_utc": "2026-12-09T08:32:03.835Z",
     "first_seen_utc": "2026-12-09T08:41:52Z",
@@ -3231,6 +4200,208 @@
     ],
     "url": "https://sci-bot.ru/preys-of-the-torpedo-marmorata-1c963b10"
   },
+  "/provide-the-best-papers-related-4fdb93a8": {
+    "answered_at_utc": "2026-12-09T11:26:41.437Z",
+    "first_seen_utc": "2026-12-09T13:06:05Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/icmt65201.2025.11061273",
+        "title": "Acoustic Measurements of UAV Propulsion System with Toroidal Propellers",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s42401-025-00375-9",
+        "title": "Enabling quiet urban flight: MIT’s toroidal propeller as a game-changer in reducing drone acoustic signatures",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/iatmsi60426.2024.10503396",
+        "title": "Comparative Analysis of Toroidal Propeller and APC Propeller Performance for UAV using Computational Fluid Dynamics",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/icmt65201.2025.11061317",
+        "title": "Determination of Aerodynamic Characteristics of Propellers by Wind Tunnel Measurements",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00170-023-12529-0",
+        "title": "Aerodynamic behavior and acoustic signature of propellers fabricated by additive manufacturing",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/icmee63700.2024.11025335",
+        "title": "Hydrodynamic Performance Analysis of Toroidal Propeller",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/icus66297.2025.11294020",
+        "title": "Numerical Simulation Study on the Self-propelled Test of Toroidal Propeller Propulsion",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s13369-023-07735-7",
+        "title": "Tri-Rotor Propeller Design Concept, Optimization and Analysis of the Lift Efficiency During Hovering",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.ast.2020.106336",
+        "title": "Aeroacoustic analysis of aerodynamically optimized joined-blade propeller for future electric aircraft at cruise and take-off",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.apacoust.2012.06.011",
+        "title": "Experimental analysis on the noise of propellers for small UAV",
+        "year": 2013
+      },
+      {
+        "doi": "10.2514/1.38814",
+        "title": "Design of Quiet Propeller for an Electric Mini Unmanned Air Vehicle",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.jsv.2026.119646",
+        "title": "Tonal noise produced by a UAV propeller due to unsteady rotational motion",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s40430-024-04854-6",
+        "title": "Evaluation of the helicoidal surface theory for the noise prediction of small UAS propellers",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "toroidal propellers for unmanned aerial vehicles aerodynamic performance and noise reduction",
+      "experimental aerodynamic performance and thrust efficiency of toroidal versus conventional drone propellers",
+      "design optimization and numerical simulation of toroidal propellers for low noise multirotor drones",
+      "\"toroidal propeller\" UAV experimental study",
+      "closed-loop toroidal blade propeller aerodynamics and aeroacoustics",
+      "characterization of 3D printed toroidal propellers thrust and sound pressure level measurements",
+      "computational fluid dynamics analysis of toroidal propellers for drone applications",
+      "MIT Lincoln Laboratory toroidal propeller drone noise reduction review",
+      "hydrodynamic performance and flow field of toroidal propellers",
+      "toroidal propeller hover thrust power efficiency compared with conventional propeller",
+      "low-noise toroidal propeller shape parameterization and aerodynamic noise characteristics",
+      "design of a toroidal propeller for noise reduction and aerodynamic performance enhancement using large eddy simulation",
+      "ring-wing propeller with closed loop blades for UAV propulsion",
+      "aeroacoustic characteristics of toroidal propeller with different blade numbers",
+      "toroidal propeller design for unmanned aerial vehicle acoustic signature experimental measurements",
+      "toroidal rotor blade concept for multirotor aerial vehicle performance",
+      "review of toroidal propeller technology and future directions for drones",
+      "unmanned aerial vehicle toroidal propeller CFD acoustic performance investigation",
+      "toroidal propellers noise signatures and aerodynamic efficiency for urban air mobility",
+      "structural design and additive manufacturing of toroidal drone propellers",
+      "toroidal propeller",
+      "toroidal propeller for aerial vehicle low noise propulsion",
+      "tri-loop toroidal propeller with three blades optimized for aerodynamic noise and thrust",
+      "open water performance and wake flow of toroidal propeller numerical simulation",
+      "tip vortex formation and noise characteristics of toroidal propellers in hover",
+      "recent experimental study on toroidal propellers for drones published in 2025"
+    ],
+    "question": "Provide the best papers related to UAV toroidal propellers",
+    "topics": [
+      "Physics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/provide-the-best-papers-related-4fdb93a8"
+  },
+  "/que-vaut-le-composite-g-33660217": {
+    "answered_at_utc": "2026-12-09T12:40:46.885Z",
+    "first_seen_utc": "2026-12-09T13:06:05Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1038/sj.bdj.2018.791",
+        "title": "New injectable restorative claims to be strong as a rock",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41598-026-41928-y",
+        "title": "Wear resistance, microhardness and compressive strength of high filled flowable composite resins",
+        "year": 2026
+      },
+      {
+        "doi": "10.12968/denu.2019.46.4.323",
+        "title": "Posterior composites: An update",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.jdent.2022.104362",
+        "title": "Clinical evaluation of bulk-fill and universal nanocomposites in class II cavities: Five-year results of a randomized clinical split-mouth trial",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10266-026-01343-1",
+        "title": "Color and surface properties of conventional, injectable, and 3D-printed resin composites for anterior restorations: influence of a surface sealant",
+        "year": 2026
+      },
+      {
+        "doi": "10.1111/jerd.12650",
+        "title": "The injectable resin composite restorative technique: A case report",
+        "year": 2020
+      },
+      {
+        "doi": "10.2341/18-151-t",
+        "title": "An Improved Direct Injection Technique With Flowable Composites. A Digital Workflow Case Report",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/07853890.2018.1561985",
+        "title": "Depth of cure of bulk-fill light cured composite resins with different initiators",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s41415-023-5621-3",
+        "title": "The use of the monolithic ceramic and direct monolithic composite in the aesthetic rehabilitation of tooth wear",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00784-023-04968-6",
+        "title": "Effects of in vitro erosion on surface texture, microhardness, and color stability of resin composite with S-PRG fillers",
+        "year": 2023
+      },
+      {
+        "doi": "10.3109/00016357.2012.734405",
+        "title": "Comparison of the wear and flexural characteristics of flowable resin composites for posterior lesions",
+        "year": 2013
+      },
+      {
+        "doi": "10.4012/dmj.2017-233",
+        "title": "Surface properties and color stability of dental flowable composites influenced by simulated toothbrushing",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.prosdent.2025.10.024",
+        "title": "A modified additive manufacturing injection molding technique for enhanced soft tissue management and cervical adaptation in anterior composite resin restorations",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/jicd.12227",
+        "title": "Two‐year clinical comparison of a flowable‐type nano‐hybrid composite and a paste‐type composite in posterior restoration",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "Quelles sont les propriétés mécaniques et les indications du composite injectable G-ænial Universal Injectable de GC en dentisterie restauratrice ?",
+      "Évaluation in vitro de la résistance à la flexion, de l'usure et de la profondeur de polymérisation du composite injectable G-ænial Universal Injectable comparé à d'autres composites fluides",
+      "Indications cliniques et mise en œuvre des résines composites injectables à haute teneur en charges pour les restaurations postérieures et la technique de surmodelage par injection",
+      "Adaptation marginale, contrainte de polymérisation et résistance de liaison dentinaire des composites injectables à haute fluidité utilisés pour les cavités de classe II",
+      "Propriétés optiques, translucidité et stabilité de la couleur du composite injectable G-ænial Universal Injectable pour les restaurations antérieures esthétiques",
+      "Réhabilitation du sourire par technique du composite injecté à travers un index transparent en silicone : résultats cliniques et survie des restaurations",
+      "Le composite injectable à haute teneur en charges peut-il être photopolymérisé en une seule épaisseur de 4 mm ? Profondeur de polymérisation et degré de conversion",
+      "Revue systématique des composites fluidifiés à haute teneur en charges : propriétés mécaniques et indications cliniques en restauration directe",
+      "Rugosité de surface, poli et usure de l'émail antagoniste provoquées par les composites injectables à haute teneur en charges",
+      "Module d'élasticité et flexibilité des composites fluides injectables : intérêt pour les lésions cervicales non carieuses et les zones de flexion",
+      "Technique d'injection du composite avec matrices anatomiques transparentes pour restaurer les dents postérieures : avantages, adaptation et limites cliniques"
+    ],
+    "question": "que vaut le composite g-aenial injectable de chez GC, et quel en sont les bonnes utilisations?",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/que-vaut-le-composite-g-33660217"
+  },
   "/quelles-sont-les-meilleures-methodes-83cd1956": {
     "answered_at_utc": "2026-12-09T02:05:19.885Z",
     "first_seen_utc": "2026-12-09T02:08:41Z",
@@ -3329,6 +4500,85 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/quelles-sont-les-meilleures-methodes-83cd1956"
+  },
+  "/sance-4-5-h-conciliation-7fcbfc8d": {
+    "answered_at_utc": "2026-12-09T12:08:27.928Z",
+    "first_seen_utc": "2026-12-09T13:06:05Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.7202/050686ar",
+        "title": "Bureau international du Travail, La conciliation dans les conflits du travail",
+        "year": 1991
+      },
+      {
+        "doi": "10.1108/er-11-2014-0135",
+        "title": "The challenges and future of trade unionism in Algeria: a lost cause?",
+        "year": 2016
+      },
+      {
+        "doi": "10.1111/j.1564-9121.2008.00021.x",
+        "title": "Le renouveau de l'inspection du travail dans le monde latin",
+        "year": 2008
+      },
+      {
+        "doi": "10.1111/j.1571-9979.1999.tb00178.x",
+        "title": "The Strategic Use of Interests, Rights, and Power to Resolve Disputes",
+        "year": 1999
+      },
+      {
+        "doi": "10.1111/1468-2230.12802",
+        "title": "Consent in Contracts of Employment",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/09585192.2012.641078",
+        "title": "Collective and individual alternative dispute resolution in France and Britain",
+        "year": 2012
+      },
+      {
+        "doi": "10.5235/152888712805580354",
+        "title": "The Court of Justice as a Labour Court",
+        "year": 2012
+      },
+      {
+        "doi": "10.1111/j.1564-9121.2008.00031.x",
+        "title": "Vers un respect durable de la législation: résultats des modèles d'inspection du travail au Brésil",
+        "year": 2008
+      },
+      {
+        "doi": "10.1080/09585190902850349",
+        "title": "Knowledge, action and public concern: the logic underlying mediators' actions in French labour conflicts",
+        "year": 2009
+      },
+      {
+        "doi": "10.1111/j.1468-2338.1982.tb00414.x",
+        "title": "The role of ACAS conciliators in unfair dismissal cases",
+        "year": 1982
+      },
+      {
+        "doi": "10.1108/03090550210770489",
+        "title": "The internal grievance process and grievance arbitration in Quebec: an illustration of the North‐American methods of resolving disputes arising from the application of collective agreements",
+        "year": 2002
+      }
+    ],
+    "queries": [
+      "La conciliation devant le bureau de conciliation paritaire des conflits individuels de travail en Algérie selon la loi 90-04",
+      "Le règlement des conflits collectifs du travail en Algérie : conciliation, médiation et arbitrage avant la grève",
+      "Les missions de l'inspection du travail en Algérie : contrôle, conseil et conciliation des litiges du travail",
+      "négociation raisonnée fondée sur les intérêts et gestion des tensions dans la résolution des conflits du travail",
+      "la transaction en droit du travail : conditions de validité, concessions réciproques et autorité de la chose jugée du protocole transactionnel",
+      "conciliation, médiation et arbitrage des conflits collectifs du travail en Europe : rôle de l'État et des tiers",
+      "le traitement du contentieux individuel du travail en droit algérien et le rôle de l'inspecteur du travail",
+      "l'inspection du travail dans les pays en développement : pouvoirs de contrôle, mises en demeure et efficacité du respect du droit du travail",
+      "la médiation comme mode de résolution des conflits collectifs du travail et le rôle du médiateur désigné par l'État"
+    ],
+    "question": "Séance 4 (5 h) – Conciliation, règlement amiable et relations avec l'inspection du travail\nObjectif de la séance : maîtriser les modes de règlement amiable des conflits individuels et collectifs et savoir interagir avec l'inspection du travail.\nThématiques : conciliation et règlement amiable ; relations avec l'inspection du travail.\nContenu détaillé :\n\nNégociation directe (45 min). Techniques de communication, gestion des tensions, identification des intérêts de chaque partie, marges de concession.\nConflits individuels (loi 90-04) (1 h 30). Procédures internes de règlement ; saisine de l'inspection du travail ; bureau de conciliation paritaire (représentant des travailleurs et représentant des employeurs) ; convocation des parties (délai minimum de 8 jours) ; déroulement de la séance ; procès-verbal de conciliation, qui a force exécutoire ; procès-verbal de non-conciliation, indispensable pour saisir la section sociale du tribunal.\nLa transaction (45 min). Conditions de validité, concessions réciproques, rédaction du protocole transactionnel, autorité de la chose jugée (Code civil, art. 459 et suivants – à vérifier).\nConflits collectifs (loi 23-08) (1 h). Persistance du désaccord, saisine de l'inspection du travail territorialement compétente, conciliation, puis médiation et arbitrage avec désignation d'un médiateur d'un commun accord avant tout recours à la grève ; délais encadrés par la loi.\nRelations avec l'inspection du travail (45 min). Missions de contrôle, de conseil et de conciliation (loi 90-03) ; visites et demandes de documents ; procès-verbaux et mises en demeure de l'inspecteur ; attitude et préparation de l'employeur ; enregistrement des requêtes des travailleurs.\nSimulation (30 min, prolongée en TD). Audience devant le bureau de conciliation.\n\nLivrable : procès-verbal de conciliation ou de non-conciliation et projet de protocole transactionnel. merci de préparer un cours détaillé destiné aux étudiants M2MRH avec des ressources du droit social algérien.",
+    "topics": [
+      "Law",
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/sance-4-5-h-conciliation-7fcbfc8d"
   },
   "/search-for-recent-comparative-studies-3687243d": {
     "answered_at_utc": "2026-12-09T01:33:54.927Z",
@@ -3671,6 +4921,109 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/seborrhoea-in-dogs-c134af12"
+  },
+  "/sialic-acid-nhibits-terminal-differentiation-241f8fd6": {
+    "answered_at_utc": "2026-12-09T12:13:03.278Z",
+    "first_seen_utc": "2026-12-09T13:06:05Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1515/bc.2009.058",
+        "title": "Beyond glycosylation: sialic acid precursors act as signaling molecules and are involved in cellular control of differentiation of PC12 cells",
+        "year": 2009
+      },
+      {
+        "doi": "10.1006/bbrc.1998.8078",
+        "title": "Down-Regulation of Human Sialyltransferase Gene Expression during in Vitro Human Keratinocyte Cell Line Differentiation",
+        "year": 1998
+      },
+      {
+        "doi": "10.1002/cbic.201700083",
+        "title": "Sialylation Is Dispensable for Early Murine Embryonic Development in Vitro",
+        "year": 2017
+      },
+      {
+        "doi": "10.1111/imm.13780",
+        "title": "Sialic acid in the regulation of blood cell production, differentiation and turnover",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s13238-018-0597-5",
+        "title": "Sialylation is involved in cell fate decision during development, reprogramming and cancer progression",
+        "year": 2018
+      },
+      {
+        "doi": "10.1093/glycob/cwac032",
+        "title": "Extracellular ST6GAL1 regulates monocyte–macrophage development and survival",
+        "year": 2022
+      },
+      {
+        "doi": "10.1189/jlb.3a1216-538rr",
+        "title": "The blood-borne sialyltransferase ST6Gal-1 is a negative systemic regulator of granulopoiesis",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.bbrc.2011.05.015",
+        "title": "Siglec-15, a member of the sialic acid-binding lectin, is a novel regulator for osteoclast differentiation",
+        "year": 2011
+      },
+      {
+        "doi": "10.1093/glycob/cwu012",
+        "title": "Evidences for the involvement of cell surface glycans in stem cell pluripotency and differentiation",
+        "year": 2014
+      },
+      {
+        "doi": "10.1002/2211-5463.12745",
+        "title": "Involvement of ST6Gal I‐mediated α2,6 sialylation in myoblast proliferation and differentiation",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.pneurobio.2006.08.003",
+        "title": "PSA-NCAM in mammalian structural plasticity and neurogenesis",
+        "year": 2006
+      },
+      {
+        "doi": "10.1111/j.1365-2567.2009.03047.x",
+        "title": "Effect of sialic acid loss on dendritic cell maturation",
+        "year": 2009
+      },
+      {
+        "doi": "10.1093/glycob/cww039",
+        "title": "α2–6 sialylation is a marker of the differentiation potential of human mesenchymal stem cells",
+        "year": 2016
+      },
+      {
+        "doi": "10.1158/0008-5472.can-15-2834",
+        "title": "The Tumor-Associated Glycosyltransferase ST6Gal-I Regulates Stem Cell Transcription Factors and Confers a Cancer Stem Cell Phenotype",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.jbc.2025.110641",
+        "title": "Sialic acids in cancer biology and immunity—recent advancements",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Sialic acid inhibits terminal differentiation of cells",
+      "Sialylation regulates keratinocyte terminal differentiation and epidermal development",
+      "Desialylation triggers differentiation while sialic acid supplementation prevents it",
+      "Sialylation of cell surface glycans maintains progenitor state and blocks terminal differentiation in hematopoietic cells",
+      "Extracellular ST6GAL1 sialylates G-CSF receptor and suppresses granulocyte differentiation",
+      "Siglec-15 sialic acid binding regulates osteoclast differentiation",
+      "Polysialic acid on NCAM maintains neural progenitor state and delays neuronal differentiation",
+      "Sialylation is required for myoblast differentiation and myotube formation",
+      "Loss of sialylation is required for plasma cell differentiation and antibody secretion",
+      "Sialylation blocks retinoic acid induced granulocytic differentiation of acute promyelocytic leukemia cells",
+      "Sialylation regulates osteogenic and adipogenic differentiation of mesenchymal stem cells",
+      "ST6GAL1 promotes cancer stem cell phenotype and suppresses differentiation in carcinoma",
+      "Free sialic acid N-acetylneuraminic acid suppresses RANKL-induced osteoclast differentiation"
+    ],
+    "question": "Sialic acid nhibits terminal differentiation",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/sialic-acid-nhibits-terminal-differentiation-241f8fd6"
   },
   "/switching-state-models-hidden-markov-8b3eae6d": {
     "answered_at_utc": "2026-12-09T05:24:03.313Z",
@@ -4232,6 +5585,98 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/what-are-recent-experimental-evidence-ee959956"
+  },
+  "/what-are-strategies-to-limit-a20a508b": {
+    "answered_at_utc": "2026-12-09T11:15:32.660Z",
+    "first_seen_utc": "2026-12-09T13:06:05Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jfo.2025.104572",
+        "title": "Incidence of epithelial ingrowth following femtosecond laser LASIK flap lifts",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s12325-019-00905-w",
+        "title": "A Critical Overview of the Biological Effects of Mitomycin C Application on the Cornea Following Refractive Surgery",
+        "year": 2019
+      },
+      {
+        "doi": "10.1111/ceo.13315",
+        "title": "Refractive regression after laser in situ keratomileusis",
+        "year": 2018
+      },
+      {
+        "doi": "10.1097/00003226-200003000-00009",
+        "title": "Incidence and Prevention of Epithelial Growth Within the Interface After Laser In Situ Keratomileusis",
+        "year": 2000
+      },
+      {
+        "doi": "10.1016/j.jcrs.2011.10.015",
+        "title": "Flaporhexis: Rapid and effective technique to limit epithelial ingrowth after LASIK enhancement",
+        "year": 2012
+      },
+      {
+        "doi": "10.1007/s40123-023-00782-1",
+        "title": "Management of Corneal Haze After Photorefractive Keratectomy",
+        "year": 2023
+      },
+      {
+        "doi": "10.1097/icu.0000000000000867",
+        "title": "Epithelial thickness mapping for corneal refractive surgery",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.jcrs.2010.11.013",
+        "title": "Surface ablation techniques",
+        "year": 2011
+      },
+      {
+        "doi": "10.3928/1081597x-20240102-01",
+        "title": "Prevention and Treatment of Persistent Epithelial Defects After Common Refractive Surgery Procedures",
+        "year": 2024
+      },
+      {
+        "doi": "10.1136/bmjophth-2017-000133",
+        "title": "Epithelial ingrowth following laser in situ keratomileusis (LASIK): prevalence, risk factors, management and visual outcomes",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.survophthal.2019.07.002",
+        "title": "Phototherapeutic keratectomy",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jcrs.2013.03.029",
+        "title": "Randomized dose-response analysis of mitomycin-C to prevent haze after photorefractive keratectomy for high myopia",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.jcrs.2015.02.006",
+        "title": "Small-incision lenticule extraction",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "strategies to limit corneal epithelial hyperplasia after laser refractive surgery",
+      "Mitomycin C prevents corneal subepithelial haze after photorefractive keratectomy",
+      "corneal epithelial thickness remodeling and epithelial hyperplasia causing regression after hyperopic laser refractive surgery",
+      "management and prevention of epithelial ingrowth after LASIK surgical techniques",
+      "corneal epithelial thickness profile changes after small incision lenticule extraction compared with LASIK",
+      "femtosecond laser flap side cut angle and edge design to reduce epithelial ingrowth after LASIK",
+      "topical corticosteroid treatment after photorefractive keratectomy reduces corneal haze and myofibroblast differentiation",
+      "epithelial thickness mapping with OCT to guide refractive surgery and detect epithelial hyperplasia",
+      "corneal epithelial remodeling after small incision lenticule extraction and its effect on refractive outcomes",
+      "bandage contact lens after surface ablation improves epithelial healing and patient comfort",
+      "epithelial ingrowth after refractive surgery a review of risk factors prevention and treatment outcomes",
+      "apical syndrome epithelial breakdown after hyperopic laser ablation prevention using epithelial thickness",
+      "topography-guided transepithelial phototherapeutic keratectomy with mitomycin C for irregular astigmatism outcomes"
+    ],
+    "question": "What are strategies to limit epithelial hyperplasia in laser cornea surgery",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/what-are-strategies-to-limit-a20a508b"
   },
   "/what-is-the-current-understanding-69daae83": {
     "answered_at_utc": "2026-12-09T02:25:42.289Z",
