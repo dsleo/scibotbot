@@ -4144,6 +4144,118 @@
     ],
     "url": "https://sci-bot.ru/genetic-population-structures-in-coastal-d6486d36"
   },
+  "/give-me-a-list-of-e30eeef0": {
+    "answered_at_utc": "2026-12-09T23:01:05.741Z",
+    "first_seen_utc": "2026-12-09T23:04:48Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1063/1.1146322",
+        "title": "Review of divertor diagnostics (invited) (abstract)a)",
+        "year": 1995
+      },
+      {
+        "doi": "10.1016/s0022-3115(00)00534-1",
+        "title": "Comparison of Langmuir probe and Thomson scattering measurements in DIII-D",
+        "year": 2001
+      },
+      {
+        "doi": "10.13182/fst12-a13522",
+        "title": "Plasma Diagnostics in View of ITER",
+        "year": 2012
+      },
+      {
+        "doi": "10.1088/1748-0221/16/09/c09012",
+        "title": "Design and first measurements of the divertor Thomson scattering system on the ASDEX Upgrade tokamak",
+        "year": 2021
+      },
+      {
+        "doi": "10.1063/1.4961030",
+        "title": "Study on the heat flux reconstruction with the infrared thermography for the divertor target plates in the KSTAR tokamak",
+        "year": 2016
+      },
+      {
+        "doi": "10.1063/1.4891600",
+        "title": "Near-infrared spectroscopy for divertor plasma diagnosis and control in DIII-D tokamak",
+        "year": 2014
+      },
+      {
+        "doi": "10.1063/1.2965002",
+        "title": "The ITER bolometer diagnostic: Status and plans",
+        "year": 2008
+      },
+      {
+        "doi": "10.1063/1.1787584",
+        "title": "Fast neutral pressure gauges in NSTX",
+        "year": 2004
+      },
+      {
+        "doi": "10.13182/fst12-a13526",
+        "title": "Diagnostics for Erosion and Deposition Processes in Fusion Plasmas",
+        "year": 2012
+      },
+      {
+        "doi": "10.1063/1.3661128",
+        "title": "A magnetically driven reciprocating probe for tokamak scrape-off layer measurements",
+        "year": 2011
+      },
+      {
+        "doi": "10.1063/1.2219345",
+        "title": "Divertor interferometer diagnostic for ITER",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/s0022-3115(98)00549-2",
+        "title": "Measurements of flows in the DIII-D divertor by Mach probes",
+        "year": 1999
+      },
+      {
+        "doi": "10.1016/j.nme.2020.100837",
+        "title": "Observations with fast visible cameras in high power Deuterium plasma experiments in the JET ITER-like wall tokamak",
+        "year": 2020
+      },
+      {
+        "doi": "10.1088/1748-0221/14/09/c09013",
+        "title": "New capabilities of the incoherent Thomson scattering diagnostics in the TCV tokamak: divertor and real-time measurements",
+        "year": 2019
+      },
+      {
+        "doi": "10.1063/1.4981873",
+        "title": "Invited Review Article: Gas puff imaging diagnostics of edge plasma\n          turbulence in magnetic fusion devices",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/15361055.2019.1674123",
+        "title": "Preliminary Design of ITER Divertor Langmuir Probe System",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "Scrape-off layer and divertor plasma diagnostics in modern tokamaks review",
+      "Divertor Thomson scattering diagnostic for scrape-off layer electron temperature and density measurements",
+      "Diagnostics for the ITER divertor and scrape-off layer plasma measurements",
+      "Divertor Langmuir probe measurements of scrape-off layer profiles in ASDEX Upgrade",
+      "Infrared thermography measurements of divertor target heat flux in tokamaks",
+      "Visible spectroscopy diagnostics of divertor plasma detachment and impurity radiation in tokamaks",
+      "Bolometric tomography measurements of radiated power in the divertor and scrape-off layer",
+      "Bolometer diagnostic system for ITER divertor radiated power",
+      "Neutral pressure gauge diagnostics in the divertor of tokamaks",
+      "Erosion and deposition diagnostics for plasma-facing components in tokamaks",
+      "Reciprocating Langmuir probe and Mach probe measurements of scrape-off layer flows and turbulence",
+      "Scrape-off layer turbulence measurements with Langmuir probe arrays in tokamak boundary plasmas",
+      "Divertor interferometry for electron density measurements in tokamak divertor plasmas",
+      "Coherence imaging spectroscopy of ion flows in the divertor and scrape-off layer",
+      "Measurements of plasma flow in the tokamak divertor using Mach probes and spectroscopy",
+      "Fast visible camera imaging of divertor plasma filaments and plasma-wall interaction in tokamaks",
+      "Divertor Thomson scattering system on the TCV tokamak",
+      "Gas puff imaging diagnostic for scrape-off layer turbulence in tokamaks"
+    ],
+    "question": "Give me a list of Scrape-Off Layer Plasma and first wall/divertor major diagnostics operated in modern tokamaks. Cite articles and/or literature which describes those methods",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/give-me-a-list-of-e30eeef0"
+  },
   "/give-me-documented-true-government-f9b9a7fe": {
     "answered_at_utc": "2026-12-09T14:59:47.206Z",
     "first_seen_utc": "2026-12-09T15:01:13Z",
