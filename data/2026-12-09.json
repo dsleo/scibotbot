@@ -2142,6 +2142,66 @@
     ],
     "url": "https://sci-bot.ru/do-literature-review-on-designing-c5d74ec3"
   },
+  "/do-you-have-access-to-9fc311c4": {
+    "answered_at_utc": "2026-12-09T15:13:12.229Z",
+    "first_seen_utc": "2026-12-09T15:21:27Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/ihtc61819.2024.10855085",
+        "title": "Some considerations about the provision of residential electrical installations with reference to human needs",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/paee63906.2024.10701440",
+        "title": "Photovoltaic Systems Installation Issues Affecting the Operational Safety of Public Buildings",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/esw52258.2024.10752779",
+        "title": "Electric Vehicle Charging Safety – The State of Art, Best Practices, and Regulatory Aspects",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/meps46793.2019.9395051",
+        "title": "Managing the operation of a prosumer installation by using an energy storage system",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/eeeic.2018.8493856",
+        "title": "Safety Analysis of TN-S and TN-C-S Earthing System",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/acpee56931.2023.10135142",
+        "title": "Analysis on Selection and Installation of Residual Current Operated Protective Device",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/tia.2019.2936474",
+        "title": "Electrical Safety Considerations in Large-Scale Electric Vehicle Charging Stations",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/itec.2019.8790625",
+        "title": "A Contribution to Protective Measures Against Electric Shock at DC Charging Stations",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "BS 7671 wiring regulations Amendment 4 prosumer electrical installations requirements",
+      "prosumer electrical installation IEC 60364-8-82 design requirements for local energy production and storage",
+      "residual current device type A and DC residual currents in electric vehicle charging installations protection requirements",
+      "arc fault detection devices AFDD series and parallel arc detection low voltage installation protection effectiveness",
+      "open circuit PEN conductor hazard in TN-C-S earthing systems and protective multiple earthing requirements",
+      "bidirectional electric vehicle charging vehicle-to-grid protection and installation safety requirements"
+    ],
+    "question": "do you have access to BS 7671:2018+A4:2026",
+    "topics": [
+      "Law"
+    ],
+    "url": "https://sci-bot.ru/do-you-have-access-to-9fc311c4"
+  },
   "/ecg-baseline-wander-removal-irregular-561a8420": {
     "answered_at_utc": "2026-12-09T08:29:57.587Z",
     "first_seen_utc": "2026-12-09T08:31:49Z",
@@ -5531,6 +5591,138 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/preys-of-the-torpedo-marmorata-1c963b10"
+  },
+  "/provide-papers-on-quartz-aom-9e39b584": {
+    "answered_at_utc": "2026-12-09T15:12:04.107Z",
+    "first_seen_utc": "2026-12-09T15:21:27Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1063/1.1135053",
+        "title": "Design of an acousto-optic modulator and driver",
+        "year": 1977
+      },
+      {
+        "doi": "10.1109/lo.2018.8435752",
+        "title": "Two-axis acousto-optic deflector for high-power laser radiation on KGW crystal",
+        "year": 2018
+      },
+      {
+        "doi": "10.1063/1.1655491",
+        "title": "Tunable acousto-optic filter utilizing acoustic beam walkoff in crystal quartz",
+        "year": 1974
+      },
+      {
+        "doi": "10.1142/s012915640700503x",
+        "title": "DEEP-UV BASED ACOUSTO-OPTIC TUNABLE FILTER FOR SPECTRAL SENSING APPLICATIONS",
+        "year": 2007
+      },
+      {
+        "doi": "10.1117/12.949846",
+        "title": "Material Tradeoff for Wideband Bragg Cells",
+        "year": 1986
+      },
+      {
+        "doi": "10.1364/ao.43.003901",
+        "title": "Ultraviolet-visible imaging acousto-optic tunable filters in KDP",
+        "year": 2004
+      },
+      {
+        "doi": "10.1109/cleo.2007.4453264",
+        "title": "Improved Acousto-Optic Modulator for Ultrafast Laser Pulse Shaping",
+        "year": 2007
+      },
+      {
+        "doi": "10.1117/12.682139",
+        "title": "Acousto-optic crystal devices for beam control of powerful lasers",
+        "year": 2006
+      },
+      {
+        "doi": "10.1364/ao.23.004601",
+        "title": "High resolution noncollinear acoustooptic filters with variable passband characteristics: design",
+        "year": 1984
+      },
+      {
+        "doi": "10.1117/12.659746",
+        "title": "Space qualification issues in acousto-optic tunable filter (AOTF)-based spectrometers",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/0030-4018(75)90039-5",
+        "title": "An improved acousto-optical light modulator",
+        "year": 1975
+      },
+      {
+        "doi": "10.1109/weconf57201.2023.10147922",
+        "title": "Transforming Acoustic Waves to Create Acousto-optic Devices",
+        "year": 2023
+      },
+      {
+        "doi": "10.1364/ao.49.000006",
+        "title": "Theoretical and experimental analyses of the acoustic-to-optic phase transfer in specific acousto-optic devices",
+        "year": 2009
+      },
+      {
+        "doi": "10.1070/qe2006v036n05abeh013245",
+        "title": "Effect of the parameters of a wide-aperture acousto-optic filter on the image processing quality",
+        "year": 2006
+      },
+      {
+        "doi": "10.1109/proc.1981.11920",
+        "title": "Design considerations for acousto-optic devices",
+        "year": 1981
+      },
+      {
+        "doi": "10.1117/12.455155",
+        "title": "<title>Tunable acousto-optic filters for monitoring of atmospheric ozone</title>",
+        "year": 2002
+      },
+      {
+        "doi": "10.1063/1.1139016",
+        "title": "Integrated acousto-optic mode locker",
+        "year": 1986
+      },
+      {
+        "doi": "10.1109/iclo54117.2022.9840124",
+        "title": "Performance study of acousto-optic deflectors for femtosecond laser pulses",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "crystalline quartz acousto-optic modulator design for high power laser",
+      "acousto-optic deflector made of crystalline quartz for ultraviolet laser beam steering",
+      "acousto-optic tunable filter based on crystalline quartz for ultraviolet spectral imaging",
+      "acousto-optic modulators for deep ultraviolet light at 193 nm using quartz and fused silica",
+      "quartz acousto-optic Q-switch inside laser cavity high average power thermal effects",
+      "comparison of acousto-optic materials figure of merit and acoustic attenuation for Bragg cell design",
+      "ultraviolet imaging acousto-optic tunable filter in KDP crystal design and performance",
+      "photoelastic properties and acousto-optic figure of merit of crystalline quartz for modulators",
+      "acousto-optic pulse picker and modulator for ultrafast laser amplifier using quartz crystal",
+      "effect of optical activity on acousto-optic diffraction in quartz and other crystals",
+      "acousto-optic modulators and deflectors based on crystalline quartz: design, fabrication and applications",
+      "review of acousto-optic materials and device design principles for laser control",
+      "acousto-optic modulator and deflector for CO2 laser radiation at 10.6 micrometers",
+      "collinear acousto-optic filter on quartz crystal for high resolution spectroscopy in ultraviolet",
+      "quartz acousto-optic tunable filter for spaceborne and astronomical applications in ultraviolet",
+      "high optical damage threshold acousto-optic material for Q-switching high power lasers quartz versus tellurium dioxide",
+      "acousto-optic modulator for gravitational wave detectors using fused silica at 1064 nm high optical power",
+      "quartz acousto-optic Q-switch for Nd:YAG laser at 1064 nm design and performance",
+      "selection of crystal cuts and acoustic modes in trigonal crystals for acousto-optic device design",
+      "experimental study of Bragg diffraction efficiency in a crystalline quartz acousto-optic cell",
+      "fused silica acousto-optic modulator with broadband transducer for high power near-infrared laser",
+      "large angular aperture acousto-optic tunable filter with quartz crystal in the visible and near infrared",
+      "design and fabrication of acousto-optic modulators including transducer and impedance matching network and thermal management",
+      "crystalline quartz transparency and acousto-optic applicability in the infrared spectral range",
+      "RF heating and thermal effects in acousto-optic modulators used with high power lasers",
+      "acousto-optic modulator for ArF excimer laser at 193 nm for pulse energy control",
+      "quartz acousto-optic deflector for laser beam scanning with high damage threshold crystal"
+    ],
+    "question": "Provide papers on quartz AOM design",
+    "topics": [
+      "Physics",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/provide-papers-on-quartz-aom-9e39b584"
   },
   "/provide-the-best-papers-related-4fdb93a8": {
     "answered_at_utc": "2026-12-09T11:26:41.437Z",
