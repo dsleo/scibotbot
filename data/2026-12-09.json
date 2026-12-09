@@ -1,4 +1,117 @@
 {
+  "/acid-mantle-in-feminine-care-ec301da9": {
+    "answered_at_utc": "2026-12-09T08:12:48.867Z",
+    "first_seen_utc": "2026-12-09T08:31:49Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.4103/0253-7184.62778",
+        "title": "Vulvovaginal hygiene and care",
+        "year": 2009
+      },
+      {
+        "doi": "10.1080/09513590.2017.1407753",
+        "title": "Human vaginal pH and microbiota: an update",
+        "year": 2017
+      },
+      {
+        "doi": "10.1177/1745505717731011",
+        "title": "Role of female intimate hygiene in vulvovaginal health: Global hygiene practices and product usage",
+        "year": 2017
+      },
+      {
+        "doi": "10.3390/antibiotics9020055",
+        "title": "A 28 Day Clinical Assessment of a Lactic Acid-containing Antimicrobial Intimate Gel Wash Formulation on Skin Tolerance and Impact on the Vulvar Microbiome",
+        "year": 2020
+      },
+      {
+        "doi": "10.2340/00015555-1531",
+        "title": "Skin pH: From Basic SciencE to Basic Skin Care",
+        "year": 2013
+      },
+      {
+        "doi": "10.3390/cosmetics8030069",
+        "title": "Towards Optimal pH of the Skin and Topical Formulations: From the Current State of the Art to Tailored Products",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.ajog.2017.08.092",
+        "title": "Impact of vaginal washing on the vaginal microbiota",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/14787210.2020.1822166",
+        "title": "Is the vaginal cleansing product industry causing harm to women?",
+        "year": 2020
+      },
+      {
+        "doi": "10.1186/s12866-019-1388-8",
+        "title": "Vaginal pH measured in vivo: lactobacilli determine pH and lactic acid concentration",
+        "year": 2019
+      },
+      {
+        "doi": "10.3389/fphys.2015.00164",
+        "title": "Antimicrobial and immune modulatory effects of lactic acid and short chain fatty acids produced by vaginal microbiota associated with eubiosis and bacterial vaginosis",
+        "year": 2015
+      },
+      {
+        "doi": "10.2340/00015555-1534",
+        "title": "Characterization of Vulvar Skin of Healthy Thai Women: Influence of Sites, Age and Menopause",
+        "year": 2013
+      },
+      {
+        "doi": "10.1097/gme.0000000000001081",
+        "title": "Vaginal pH: a simple assessment highly correlated with vaginal morphology and symptoms in postmenopausal women",
+        "year": 2018
+      },
+      {
+        "doi": "10.1590/s0104-42302011000400015",
+        "title": "Use of a lactic acid plus lactoserum intimate liquid soap for external hygiene in the prevention of bacterial vaginosis recurrence after metronidazole oral treatment",
+        "year": 2011
+      },
+      {
+        "doi": "10.1038/s41564-022-01083-2",
+        "title": "Towards a deeper understanding of the vaginal microbiota",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.chom.2024.09.007",
+        "title": "From dysbiosis to homeostasis: Oleic acid matters in the vagina",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41587-024-02390-1",
+        "title": "Targeting fatty acid metabolism promotes a healthy vaginal microbiome",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ajpath.2024.08.009",
+        "title": "Lipopolysaccharide Triggers Luminal Acidification to Promote Defense Against Bacterial Infection in Vaginal Epithelium",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s00404-023-07200-8",
+        "title": "Influence of connatural factors in shaping vaginal microflora and ensuring its health",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "The acid mantle of the vulva and vagina and its role in maintaining a healthy microbiome",
+      "Effect of intimate hygiene washes and soaps on vulvar skin pH and the vaginal microbiome",
+      "Acid mantle of the skin: physiology of the skin surface pH and its role in barrier function and antimicrobial defense",
+      "Vaginal washing practices alter vaginal microbiota and increase risk of bacterial vaginosis and sexually transmitted infections",
+      "Lactic acid in vaginal secretions as an antimicrobial and immunomodulatory factor produced by lactobacilli",
+      "Measurement of vulvar skin surface pH in healthy women compared with other body sites",
+      "Clinical trial of a lactic acid and lactoserum intimate wash for preventing recurrence of bacterial vaginosis",
+      "In vitro effects of feminine hygiene and vaginal products on Lactobacillus viability and vaginal epithelial irritation"
+    ],
+    "question": "acid mantle in feminine care",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/acid-mantle-in-feminine-care-ec301da9"
+  },
   "/after-introducing-a-second-phase-f50b89a1": {
     "answered_at_utc": "2026-12-09T07:00:05.411Z",
     "first_seen_utc": "2026-12-09T07:00:09Z",
@@ -719,6 +832,93 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/do-literature-review-on-designing-c5d74ec3"
+  },
+  "/ecg-baseline-wander-removal-irregular-561a8420": {
+    "answered_at_utc": "2026-12-09T08:29:57.587Z",
+    "first_seen_utc": "2026-12-09T08:31:49Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1155/2017/9295029",
+        "title": "Comparison of Baseline Wander Removal Techniques considering the Preservation of ST Changes in the Ischemic ECG: A Simulation Study",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s13755-023-00235-w",
+        "title": "An error-bounded median filter for correcting ECG baseline wander",
+        "year": 2023
+      },
+      {
+        "doi": "10.1088/1361-6579/aa670e",
+        "title": "Extraction of respiratory signals from the electrocardiogram and photoplethysmogram: technical and physiological determinants",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.bspc.2022.104531",
+        "title": "Atrial fibrillation classification and detection from ECG recordings",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/03772063.2024.2410428",
+        "title": "A Deep-learning-based Auto Encoder-Decoder Model for Denoising Electrocardiogram Signals",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11760-025-04587-6",
+        "title": "A novel improved Pan-Tompkins method for QRS complex detection of the ECG signal",
+        "year": 2025
+      },
+      {
+        "doi": "10.1088/1742-6596/1532/1/012022",
+        "title": "Analysis of Pan-Tompkins Algorithm Performance with Noisy ECG Signals",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.bspc.2015.01.008",
+        "title": "Ectopic beats detection and correction methods: A review",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/icses.2018.8507332",
+        "title": "ECG-Derived Respiration - Complete Implementation and its Evaluation with Use of Clinical Data",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/esgco49734.2020.9158185",
+        "title": "Evaluation of the ECG Derived Respiration in the Presence of Irregular Heart Beats",
+        "year": 2020
+      },
+      {
+        "doi": "10.3390/s21041184",
+        "title": "Estimating Heart Rate and Respiratory Rate from a Single Lead Electrocardiogram Using Ensemble Empirical Mode Decomposition and Spectral Data Fusion",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/tim.2025.3546413",
+        "title": "An Atrial Fibrillation Detection Strategy Based on Self-Supervised Pretraining in Wearable ECG Monitoring",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.compbiomed.2024.109288",
+        "title": "Automatic noise detection for ambulatory electrocardiogram in presence of ventricular arrhythmias through a machine learning approach",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "ECG baseline wander removal filtering method evaluation",
+      "ECG-derived respiration separating cardiac and respiratory components",
+      "detection of irregular heartbeats and atrial fibrillation from RR interval variability",
+      "deep learning residual network for removing baseline wander and noise from ECG signals",
+      "Pan-Tompkins QRS detection algorithm noise sensitivity and improvements",
+      "ectopic beat detection and correction of RR interval series for heart rate variability analysis",
+      "respiratory rate estimation from ECG using principal component analysis of beats and respiratory sinus arrhythmia",
+      "detecting irregular heart rhythm in wearable ECG using RR interval features and machine learning"
+    ],
+    "question": "ECG baseline-wander removal, irregular-beat detection, separating heartbeat from breathing",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/ecg-baseline-wander-removal-irregular-561a8420"
   },
   "/existe-t-il-des-remdes-f1bd19fa": {
     "answered_at_utc": "2026-12-09T00:38:50.858Z",
@@ -3347,6 +3547,148 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/write-the-theoretical-section-of-4853f5f2"
+  },
+  "/write-the-theoretical-section-of-a49caf8e": {
+    "answered_at_utc": "2026-12-09T08:25:09.290Z",
+    "first_seen_utc": "2026-12-09T08:31:49Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.applthermaleng.2019.04.083",
+        "title": "Thermal behaviour of medium-voltage underground cables under high-load operating conditions",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/15325000590964425",
+        "title": "An Assessment of the Methods for Calculating Ampacity of Underground Power Cables",
+        "year": 2005
+      },
+      {
+        "doi": "10.1007/s10854-023-10742-x",
+        "title": "Research on the degradation in micro-structure and dielectric performance of XLPE cable insulation in service",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.polymdegradstab.2007.01.020",
+        "title": "Investigation on water treeing behaviors of thermally aged XLPE cable insulation",
+        "year": 2007
+      },
+      {
+        "doi": "10.1109/mei.2013.6410538",
+        "title": "Using very-low-frequency and oscillating-wave tests to improve the reliability of distribution cables",
+        "year": 2013
+      },
+      {
+        "doi": "10.1109/ciced.2018.8592431",
+        "title": "The Application Research of Very Low Frequency Diagnostic Methods in Acceptance Tests on New Cable Systems of Medium Voltage",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/upec.2017.8231910",
+        "title": "Investigation of electrical defects arising from excessive sidewall force and excessive tensile strain on power cables",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/tdc.1999.755324",
+        "title": "A study of tension and jamming when pulling cable around bends",
+        "year": 1999
+      },
+      {
+        "doi": "10.1016/j.epsr.2011.06.010",
+        "title": "Magnetic field analysis of three-conductor bundles in flat and triangular configurations with the inclusion of proximity and skin effects",
+        "year": 2011
+      },
+      {
+        "doi": "10.1109/ciced.2014.6991829",
+        "title": "Analysis and calculation the thermal stress and short circuit force of the power cable line",
+        "year": 2014
+      },
+      {
+        "doi": "10.1109/ceidp.2018.8544740",
+        "title": "Effect of Short Circuit Currents on Thermo-mechanical Properties of Insulated Cables",
+        "year": 2018
+      },
+      {
+        "doi": "10.1049/iet-spr.2009.0137",
+        "title": "Application of joint time–frequency domain reflectometry for electric power cable diagnostics",
+        "year": 2010
+      },
+      {
+        "doi": "10.1109/tpas.1982.317481",
+        "title": "The Detection of Incipient Faults in Transmission Cables Using Time Domain Reflectometry Techniques: Technical Challenges",
+        "year": 1982
+      },
+      {
+        "doi": "10.1016/j.engfailanal.2022.106473",
+        "title": "AC corrosion analysis of the buffer layer in HV corrugated-aluminum sheathed power cables",
+        "year": 2022
+      },
+      {
+        "doi": "10.1108/acmm-02-2014-1352",
+        "title": "Failure investigation of an underground low voltage XLPE insulated cable",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/tia.2016.2600656",
+        "title": "Ampacity Application Considerations for Underground Cables",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/bulef66320.2025.11298935",
+        "title": "Electrical dimensioning of cable power lines – a subject review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1049/iet-smt:20070036",
+        "title": "Condition assessment of XLPE cable insulation using short-time polarisation and depolarisation current measurements",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.epsr.2023.109452",
+        "title": "Investigating the progression of insulation degradation in power cable based on partial discharge measurements",
+        "year": 2023
+      },
+      {
+        "doi": "10.3390/en13205319",
+        "title": "Thermal Assessment of Power Cables and Impacts on Cable Current Rating: An Overview",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/tpwrd.2018.2849017",
+        "title": "Cyclic Loading of Underground Cables Including the Variations of Backfill Soil Thermal Resistivity and Specific Heat With Temperature Variation",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/mei.2013.6457596",
+        "title": "Critical review of voltages applied for quality-acceptance and diagnostic field tests on high-voltage and extra-high-voltage cable systems",
+        "year": 2013
+      },
+      {
+        "doi": "10.1109/tdei.2008.4712673",
+        "title": "On-site testing and PD diagnosis of high voltage power cables",
+        "year": 2008
+      }
+    ],
+    "queries": [
+      "Ampacity of buried power cables: thermal resistance, soil thermal resistivity and IEC 60287 modelling",
+      "Water treeing and electrical degradation mechanisms limiting the lifetime of XLPE power cable insulation",
+      "Very low frequency (VLF) sinusoidal testing and diagnostic methods for after-laying commissioning tests of XLPE cable insulation",
+      "Cable pulling tension, sidewall pressure and minimum bending radius during installation of power cables",
+      "Trefoil versus flat formation of three single-core cables: magnetic field, sheath circulating currents and losses",
+      "Short-circuit thermal and electrodynamic withstand of power cables and screening of initial symmetrical short-circuit current",
+      "Time domain reflectometry for fault location and diagnostics in power cable lines",
+      "Corrosion of cable metallic sheaths and rodent damage of buried power cables in soil environment",
+      "Voltage drop calculation in low voltage cable systems during motor starting transient",
+      "Cable sizing methodology considering voltage drop, ampacity and short-circuit withstand in industrial power systems",
+      "Insulation resistance and polarization index measurements for condition assessment of power cable insulation",
+      "Dynamic thermal rating of power cables for cyclic and emergency overload operation based on IEC 60853",
+      "Outer sheath integrity testing of high voltage power cables after installation and jacket defects detection"
+    ],
+    "question": "Write the theoretical section of a master's dissertation on electric power cables (following cable construction, identification, and QC testing), structured around the following sections and subsections, in a clear, technical style:\n1. Laying Conditions and Environmental Influences\n* 1.1 Laying methods and arrangement: underground (direct burial, ducts, trenches/galleries), overhead/indoor, special routes; trefoil vs. flat formation.\n* 1.2 Mechanical stresses: minimum bending radius, pulling tension, sidewall pressure, minimum installation temperature.\n* 1.3 Environmental factors: soil thermal resistivity, soil drying-out, solar/UV radiation, corrosion, rodents.\n2. Thermal Regime and Ampacity\n* 2.1 Heat sources and losses: conductor losses, dielectric losses, screen and armor losses.\n* 2.2 Thermal resistances: \n𝑇\n1\nT\n1\n\t​\n\n–\n𝑇\n4\n𝑎\n𝑛\n𝑑\n𝑡\nℎ\n𝑒\n𝐼\n𝐸\n𝐶\n60287\n𝑚\n𝑜\n𝑑\n𝑒\n𝑙\nT\n4\n\t​\n\nandtheIEC60287model.\n* 2.3 Derating factors and operating regimes: ambient temperature, soil, grouping; continuous, cyclic, and emergency/overload regimes.\n3. Electrical Parameters and Short-Circuit Behavior\n* 3.1 Line parameters: DC resistance at operating temperature, AC resistance (skin effect and proximity effect), inductance/reactance, capacitance.\n* 3.2 Voltage drop: steady-state and transient (e.g., motor starting).\n* 3.3 Short-circuit withstand: thermal and electrodynamic stresses.\n4. Aging and Diagnostics vs. QC Testing\n* 4.1 Degradation mechanisms and accessories: thermal, electrical, and environmental aging (water/electrical treeing, partial discharges, joints and terminations).\n* 4.2 Commissioning and in-service tests vs. QC: \n𝑠\nℎ\n𝑒\n𝑎\n𝑡\nℎ\n𝑡\n𝑒\n𝑠\n𝑡\n,\n𝐼\n𝑅\n/\n𝑃\n𝐼\n,\n𝑉\n𝐿\n𝐹\n,\ntan\n⁡\n𝛿\n,\n𝑃\n𝐷\n,\n𝑇\n𝐷\n𝑅\nsheathtest,IR/PI,VLF,tanδ,PD,TDR.\nAt the end, provide at most 30–40 real bibliographic references (IEC standards, codes/regulations, textbooks, and technical papers).",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/write-the-theoretical-section-of-a49caf8e"
   },
   "/you-are-writing-a-business-e0a5953a": {
     "answered_at_utc": "2026-12-09T04:18:03.176Z",
