@@ -6703,6 +6703,73 @@
     ],
     "url": "https://sci-bot.ru/switching-state-models-hidden-markov-8b3eae6d"
   },
+  "/tell-me-the-science-behind-099f1274": {
+    "answered_at_utc": "2026-12-09T15:47:44.772Z",
+    "first_seen_utc": "2026-12-09T15:53:03Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.biortech.2017.09.193",
+        "title": "Role of biochar as an additive in organic waste composting",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s11356-024-35808-z",
+        "title": "Elucidation of ammonium and nitrate adsorption mechanisms by water hyacinth biochar: effects of pyrolysis temperature",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.biortech.2017.01.044",
+        "title": "Evaluation of biochar amended biosolids co-composting to improve the nutrient transformation and its correlation as a function for the production of nutrient-rich compost",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s13593-016-0372-z",
+        "title": "Biochar to improve soil fertility. A review",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.apsoil.2020.103706",
+        "title": "Has compost with biochar applied during the process added value over biochar or compost for increasing soil quality in an arable cropping system?",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s11104-025-07490-8",
+        "title": "Biochar's dual impact on soil acidity management and crop yield enhancement in acidic soils: a meta-analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/03650340.2017.1384545",
+        "title": "Influence of biochar produced from different pyrolysis temperature on nutrient retention and leaching",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s10705-023-10320-x",
+        "title": "Mixing ratio and Nitrogen fertilization drive synergistic effects between biochar and compost",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jclepro.2022.130685",
+        "title": "Biochar and engineered biochar as slow- and controlled-release fertilizers",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "How does biochar adsorb and retain nutrients during composting and how is biochar-amended compost applied to soil?",
+      "What are the adsorption kinetics and equilibrium times for ammonium and phosphate retention by biochar?",
+      "How much biochar should be added to compost and how long does co-composting take to produce nutrient-enriched compost?",
+      "What biochar application rate to agricultural soil is recommended for improving soil fertility and crop yield?",
+      "What is the optimal field application rate of biochar-compost mixtures and how long do their nutrient benefits last?",
+      "Meta-analysis of biochar application rates and effects on crop productivity and soil nutrients across field trials",
+      "How does nutrient-loaded biochar release nitrogen and phosphorus as a slow-release fertilizer in soil?"
+    ],
+    "question": "tell me the science behind biochar and how it absorbs and store nutrients from compost and how long it taskes to do that and how much to then incorporate into the soil",
+    "topics": [
+      "Earth science",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/tell-me-the-science-behind-099f1274"
+  },
   "/the-two-vaccines-in-romanias-6e75c013": {
     "answered_at_utc": "2026-12-09T09:39:56.662Z",
     "first_seen_utc": "2026-12-09T09:59:26Z",
