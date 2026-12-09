@@ -178,5 +178,97 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/verify-4-citing-claims-from-726dab15"
+  },
+  "/write-a-concise-quantitative-technical-1f772650": {
+    "answered_at_utc": "2026-12-09T00:23:33.886Z",
+    "first_seen_utc": "2026-12-09T00:28:43Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.bbamem.2019.183034",
+        "title": "Intrinsically disordered HAX-1 regulates Ca2+ cycling by interacting with lipid membranes and the phospholamban cytoplasmic region",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/nmeth723",
+        "title": "In situ genotyping individual DNA molecules by target-primed rolling-circle amplification of padlock probes",
+        "year": 2004
+      },
+      {
+        "doi": "10.1038/nmeth708",
+        "title": "A rapid method for determining protein kinase phosphorylation specificity",
+        "year": 2004
+      },
+      {
+        "doi": "10.1529/biophysj.103.022087",
+        "title": "Photobleaching-Corrected FRET Efficiency Imaging of Live Cells",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/s0006-3495(98)77976-7",
+        "title": "Quantitative Fluorescence Resonance Energy Transfer Measurements Using Fluorescence Microscopy",
+        "year": 1998
+      },
+      {
+        "doi": "10.1146/annurev.biophys.28.1.319",
+        "title": "MEMBRANE PROTEIN FOLDING AND STABILITY: Physical Principles",
+        "year": 1999
+      },
+      {
+        "doi": "10.1016/j.sbi.2019.12.021",
+        "title": "Understanding and modelling the interactions of peptides with membranes: from partitioning to self-assembly",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/s0959-440x(94)90063-9",
+        "title": "Peptides in lipid bilayers: structural and thermodynamic basis for partitioning and folding",
+        "year": 1994
+      },
+      {
+        "doi": "10.1016/j.bpj.2024.02.031",
+        "title": "Binding equations for the lipid composition dependence of peripheral membrane-binding proteins",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41598-020-62924-w",
+        "title": "QuanTI-FRET: a framework for quantitative FRET measurements in living cells",
+        "year": 2020
+      },
+      {
+        "doi": "10.1006/abio.2000.4564",
+        "title": "Development and Application of Surface Plasmon Resonance-Based Biosensors for the Detection of Cell–Ligand Interactions",
+        "year": 2000
+      },
+      {
+        "doi": "10.1006/abio.2000.4773",
+        "title": "How to Measure and Analyze Tryptophan Fluorescence in Membranes Properly, and Why Bother?",
+        "year": 2000
+      }
+    ],
+    "queries": [
+      "Larsen 2020 BBA Biomembranes 1862 183034 SERCA FRET lipid partitioning",
+      "Zal Gascoigne 2004 photobleaching FRET corrected FRET efficiency G factor bleed-through",
+      "Photobleaching-corrected FRET efficiency imaging of live cells Zal Gascoigne Nature Methods 2004",
+      "Photobleaching-corrected FRET efficiency imaging of live cells",
+      "Youvan Silva Bylina Coleman Dilworth Yang 1997 calibration fluorescence resonance energy transfer microscopy genetically engineered GFP nickel chelating beads MicroFRET",
+      "White Wimley membrane protein folding stability physical principles lipid bilayer partition coefficient mole fraction",
+      "Ladokhin membrane partitioning mole fraction partition coefficient molar volume water 55.3 M free energy conversion",
+      "Ladokhin 2006 membrane binding and translocation of cell-penetrating peptides partition coefficient mole fraction",
+      "Protein folding in membranes determining energetics of peptide-bilayer interactions White Wimley Ladokhin Methods in Enzymology 1998",
+      "Ladokhin \"membrane partitioning\" \"mole fraction\" peptide bilayer free energy",
+      "mole-fraction partition coefficient membrane binding standard free energy 55.3 M water conversion peptide",
+      "Ladokhin 2006 \"Membrane binding and translocation of cell-penetrating peptides\"",
+      "Calibration of fluorescence resonance energy transfer in microscopy using genetically engineered GFP derivatives on nickel chelating beads Biotechnology et alia",
+      "circular dichroism lipid titration Langmuir isotherm membrane partition coefficient Kd peptide binding",
+      "quantitative sensitized emission FRET bleed-through correction acceptor-only donor-only coefficients a d formula E = Fc/(Fc + G IDD)",
+      "FRET microscopy quantification methods review sensitized emission spectral crosstalk calibration live cells",
+      "How to measure and analyze tryptophan fluorescence in membranes properly Ladokhin Jayasinghe White Analytical Biochemistry",
+      "circular dichroism membrane binding isotherm equation fraction bound Kd lipid concentration peptide helix"
+    ],
+    "question": "Write a concise, quantitative technical critique of two methodological sections in Larsen et al. (2020), BBA Biomembranes 1862:183034 (DOI 10.1016/j.bbamem.2019.183034), backed by exact algebra and primary literature:\n\n1. Swapped FRET bleed-through formulas and variable collisions (Methods 2.8, p. 4): The paper defines E = G / (G + 3.2 * FCer), where G = FFRET - a * FYFP - d * FCer (corrected FRET intensity), then writes \"a = FFRET/FCer for a control sample transfected with only YFP-SERCA and d = FFRET/FYFP for a control sample transfected with only Cer-SERCA\" and \"These values were determined to be G = 4.74 a = 0.075 and b = 0.88.\" Quantify: (a) why the denominators of a and d are swapped (dividing by background of the absent fluorophore), (b) the contradiction between calibration factor G = 4.74 vs. 3.2 in E = G/(G + 3.2*FCer) and symbol collision with corrected FRET intensity G (Zal & Gascoigne 2004; Gordon et al. 1998; Youvan et al. 1997), and (c) the quantitative bias in reported FRETmax from switching G = 3.2 vs. 4.74.\n\n2. Broken CD Langmuir equation and mislabeled partition constant (Methods 2.5, p. 3): The printed equation puts \"+ c\" inside the denominator: I208 = a / (1 + Kx/[DMPC] + c), while the text states \"where c is the y-intercept and the sum of a and c is the asymptote at saturation\" and reports Kx = 1.1 +/- 0.2 mM. Derive exact [DMPC] -> 0 and [DMPC] -> infinity limits for the printed formula vs. I208 = c + a / (1 + Kd/[DMPC]), and convert apparent Kd = 1.1 mM in water ([W] = 55.3 M) to true dimensionless mole-fraction Kx and DeltaG0 via White & Wimley / Ladokhin partitioning thermodynamics.\n\nIf any detail is missing from available sources, state so explicitly rather than guessing.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/write-a-concise-quantitative-technical-1f772650"
   }
 }
