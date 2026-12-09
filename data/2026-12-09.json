@@ -1,4 +1,80 @@
 {
+  "/anti-carceral-feminism-10a15d60": {
+    "answered_at_utc": "2026-12-09T04:10:07.211Z",
+    "first_seen_utc": "2026-12-09T04:19:22Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1177/0886109919878276",
+        "title": "Anti-Carceral Feminism: The Contradictions of Progress and the Possibilities of Counter-Hegemonic Struggle",
+        "year": 2019
+      },
+      {
+        "doi": "10.1177/0090591719889946",
+        "title": "What Is Carceral Feminism?",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/10282580.2017.1383762",
+        "title": "Carceral feminisms: the abolitionist project and undoing dominant feminisms",
+        "year": 2017
+      },
+      {
+        "doi": "10.1093/lril/lraa022",
+        "title": "Of sex and war: carceral feminism and its anti-carceral critique",
+        "year": 2020
+      },
+      {
+        "doi": "10.1093/bjsw/bcac104",
+        "title": "Beyond the Carceral/Anti-carceral Binary: Considerations for Addressing Gender-based and Sexual Violence",
+        "year": 2022
+      },
+      {
+        "doi": "10.1177/1077801220949686",
+        "title": "Reimagining VAWA: Why Criminalization Is a Failed Policy and What a Non-Carceral VAWA Could Look Like",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/15313204.2018.1474827",
+        "title": "From carceral feminism to transformative justice: Women-of-color feminism and alternatives to incarceration",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s10691-024-09546-z",
+        "title": "Gender-Based Violence and Carceral Feminism in Australia: Towards Decarceral Approaches",
+        "year": 2024
+      },
+      {
+        "doi": "10.1163/1569206x-00001649",
+        "title": "Feminism Against Crime Control: On Sexual Subordination and State Apologism",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/07491409.2024.2343240",
+        "title": "Against Carceral Feminisms, Toward Abolitionist Futures",
+        "year": 2024
+      },
+      {
+        "doi": "10.1093/cdj/bsae029",
+        "title": "Abolition and the renewal of community: from carceral feminism to collective self-determination",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/14616742.2025.2572404",
+        "title": "Asking to be saved: a critique of carceral feminism in Croatia",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "What is anti-carceral feminism and how does it critique carceral feminism and the reliance on the criminal legal system to address violence against women?"
+    ],
+    "question": "anti-carceral feminism",
+    "topics": [
+      "Law",
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/anti-carceral-feminism-10a15d60"
+  },
   "/conduct-a-comprehensive-search-of-4b983c01": {
     "answered_at_utc": "2026-12-09T01:29:14.329Z",
     "first_seen_utc": "2026-12-09T01:38:42Z",
@@ -1505,5 +1581,73 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/write-a-concise-quantitative-technical-1f772650"
+  },
+  "/you-are-writing-a-business-e0a5953a": {
+    "answered_at_utc": "2026-12-09T04:18:03.176Z",
+    "first_seen_utc": "2026-12-09T04:19:22Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1145/3366423.3380292",
+        "title": "Understanding the Performance Costs and Benefits of Privacy-focused Browser Extensions",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.chb.2010.03.008",
+        "title": "When more is too much: Operationalizing technology overload and exploring its impact on knowledge worker productivity",
+        "year": 2010
+      },
+      {
+        "doi": "10.1111/ecoj.12377",
+        "title": "Knowing When to Quit: Default Choices, Demographics and Fraud",
+        "year": 2017
+      },
+      {
+        "doi": "10.1093/geronb/gbaa228",
+        "title": "Is This Phishing? Older Age Is Associated With Greater Difficulty Discriminating Between Safe and Malicious Emails",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.ijresmar.2025.03.005",
+        "title": "The effects of churn on the growth of subscription services: Adopters, users, money",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s40812-022-00221-5",
+        "title": "A market for digital privacy: consumers’ willingness to trade personal data and money",
+        "year": 2022
+      },
+      {
+        "doi": "10.1002/meet.1450410115",
+        "title": "Keeping and re‐finding information on the web: What do people do and what do they need?",
+        "year": 2004
+      },
+      {
+        "doi": "10.1145/1180875.1180941",
+        "title": "Email overload at work",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.jisa.2024.103960",
+        "title": "Workplace security and privacy implications in the GenAI age: A survey",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "What factors drive users to adopt browser extensions and what privacy and security concerns affect trust?",
+      "How does browser tab overload and digital clutter affect knowledge worker productivity and attention?",
+      "How do subscription traps, free trials, and dark patterns affect consumers and what interventions help them cancel?",
+      "How effective are browser warnings and scam detection tools at protecting older adults from phishing and online fraud?",
+      "Are consumers willing to pay for privacy-protecting digital services and what drives adoption of privacy tools?",
+      "How do knowledge workers re-find information across browser tabs, bookmarks, and web history, and what tools support this?",
+      "How does email overload affect workers and what do intelligent email assistants need to do to reduce it?",
+      "What are the privacy and data leakage risks when employees paste sensitive information into generative AI chatbots?"
+    ],
+    "question": "you are writing a business research for a company that specializes in creating google chrome extensions. you have been paid handomely to come up with ideas for their next google extension product for the company. the end result must be profitable, have a huge likelihood of daily use (and amassing users at scale - must be something people actively are in need of a google extension for, not something that is already solved (or solved well) in the market. create at least 5 ideas, with details, suggested name, defense of why it will work, and how to successfully build it, how much to charge, and any other relevant info for the report. no hand-waving.",
+    "topics": [
+      "Computer science",
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/you-are-writing-a-business-e0a5953a"
   }
 }
