@@ -928,6 +928,87 @@
     ],
     "url": "https://sci-bot.ru/search-for-recent-comparative-studies-3687243d"
   },
+  "/search-for-recent-research-published-555ae4f4": {
+    "answered_at_utc": "2026-12-09T03:37:19.241Z",
+    "first_seen_utc": "2026-12-09T03:39:13Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/j.scitotenv.2025.180936",
+        "title": "Adsorption of heavy metals onto alkali-activated pervious concrete: Mechanism, long-term performance, and leaching behaviour",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11356-023-27409-z",
+        "title": "Immobilization of chromium ore processing residue by alkali-activated composite binders and leaching characteristics",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.saa.2024.124681",
+        "title": "Structural studies of calcium silicate hydrate modified with heavy metal cations",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.scitotenv.2023.164730",
+        "title": "Simultaneous immobilization of multiple heavy metals in polluted soils amended with mechanical activation waste slag",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jclepro.2023.140505",
+        "title": "Study on the solidification/stabilization of cadmium-contaminated soil by red mud-assisted blast furnace slag under excitation conditions",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s12665-024-11821-w",
+        "title": "Solidification/stabilization of composite heavy metals using red mud-blast furnace slag based geopolymer",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11595-024-2942-2",
+        "title": "Solidification/Stabilization of Chromium in Red Mud-based Geopolymer",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11270-022-05845-w",
+        "title": "Stabilization/Solidification of Wastes Containing Oxyanionic Metals: Reactions of Alkali-Activated Aluminosilicate Binders with Chromium, Arsenic, and Antimony in Comparison with Zinc",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.ceramint.2022.09.219",
+        "title": "Optimizing the preparation of steel slag-metakaolin based geopolymers by response surface methodology and in-depth investigation of Pb immobilization mechanism",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jece.2025.119204",
+        "title": "All-solid-waste alkali-activated materials: A critical review of multi-waste synergy, heavy metal stabilization, and sustainable engineering applications",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jclepro.2023.136053",
+        "title": "Application of geopolymers for treatment of industrial solid waste containing heavy metals: State-of-the-art review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jenvman.2022.114473",
+        "title": "Sustainable and efficient stabilization/solidification of Pb, Cr, and Cd in lead-zinc tailings by using highly reactive pozzolanic solid waste",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "Mechanisms of heavy metal immobilization in alkali-activated slag binders: adsorption, precipitation and chemical incorporation",
+      "Chemical incorporation of heavy metals into calcium aluminosilicate hydrate gel in alkali-activated slag studied by XAS and NMR",
+      "Solidification and stabilization of heavy metal contaminated soil using ground granulated blast furnace slag based alkali-activated binder: leaching and microstructure evidence",
+      "Reduction of hexavalent chromium to trivalent chromium and its structural incorporation during alkali-activated slag geopolymerization",
+      "Immobilization of Pb and Zn in alkali-activated slag binder through formation of insoluble silicate and hydroxide precipitates",
+      "A review of the immobilization of heavy metals in alkali-activated materials and geopolymers: mechanisms, influencing factors and durability"
+    ],
+    "question": "Search for recent research published between 2020 and 2026 investigating the mechanisms \nresponsible for heavy metal immobilization in slag-based binders, including adsorption, \nprecipitation, chemical incorporation, encapsulation, and physical confinement. Prioritize \nexperimental evidence from 2022–2026.",
+    "topics": [
+      "Chemistry",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/search-for-recent-research-published-555ae4f4"
+  },
   "/verify-4-citing-claims-from-726dab15": {
     "answered_at_utc": "2026-12-09T00:15:35.837Z",
     "first_seen_utc": "2026-12-09T00:18:13Z",
