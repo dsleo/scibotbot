@@ -620,6 +620,106 @@
     ],
     "url": "https://sci-bot.ru/conduct-a-comprehensive-search-of-4b983c01"
   },
+  "/do-literature-review-on-designing-c5d74ec3": {
+    "answered_at_utc": "2026-12-09T07:56:22.060Z",
+    "first_seen_utc": "2026-12-09T08:00:30Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s43588-022-00374-2",
+        "title": "Quantum algorithms for quantum dynamics",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/ecoc66593.2025.11263362",
+        "title": "Programmable Continuous-Variable Photonic Quantum Computing in the Time Domain",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41567-024-02535-8",
+        "title": "Classical algorithm for simulating experimental Gaussian boson sampling",
+        "year": 2024
+      },
+      {
+        "doi": "10.1103/physreva.99.012323",
+        "title": "Quantum algorithm for simulating the wave equation",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/srep43768",
+        "title": "Digital-analog quantum simulation of generalized Dicke models with superconducting circuits",
+        "year": 2017
+      },
+      {
+        "doi": "10.1039/d0sc01908a",
+        "title": "Hardware efficient quantum algorithms for vibrational structure calculations",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s42254-024-00799-w",
+        "title": "Quantum computing for nonlinear differential equations and turbulence",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00220-023-04638-4",
+        "title": "Succinct Description and Efficient Simulation of Non-Markovian Open Quantum Systems",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/nphoton.2015.153",
+        "title": "Boson sampling for molecular vibronic spectra",
+        "year": 2015
+      },
+      {
+        "doi": "10.1038/s41567-023-02075-7",
+        "title": "Programmable large-scale simulation of bosonic transport in optical synthetic frequency lattices",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41567-025-02821-z",
+        "title": "A qudit quantum computer for simulation of two-dimensional quantum electrodynamics",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41467-024-46402-9",
+        "title": "Quantum many-body simulations on digital quantum computers: State-of-the-art and future challenges",
+        "year": 2024
+      },
+      {
+        "doi": "10.1103/physreva.111.052448",
+        "title": "Efficient classical algorithm for simulating boson sampling with heterogeneous partial distinguishability",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.fmre.2020.12.006",
+        "title": "Bosonic quantum error correction codes in superconducting quantum circuits",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41598-025-05660-3",
+        "title": "Numerical solution of nonlinear Schrödinger equation by a hybrid pseudospectral-variational quantum algorithm",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "quantum algorithms for simulating quantum optics and bosonic systems",
+      "continuous-variable quantum computing algorithms for photonic and bosonic systems",
+      "Gaussian boson sampling applications and classical simulation hardness",
+      "quantum algorithms for computational electromagnetics and solving wave equations",
+      "digital quantum simulation of cavity quantum electrodynamics Jaynes-Cummings Dicke model on qubit processors",
+      "efficient encoding of bosonic modes into qubits for quantum simulation of vibrational and photonic Hamiltonians",
+      "quantum algorithm for nonlinear Schrödinger equation and nonlinear optical dynamics simulation",
+      "quantum algorithms for simulating non-Markovian open quantum systems and light-matter interaction",
+      "simulating multi-photon interference and photon counting statistics of linear optical networks with partial distinguishability",
+      "bosonic error correction codes and cat qubits engineering with nonlinear optics simulations"
+    ],
+    "question": "Do literature review on designing quantum algorithms for quantum optics and related fields. Look for research gaps and novel ideas publishable annd simulable using classical computers.",
+    "topics": [
+      "Physics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/do-literature-review-on-designing-c5d74ec3"
+  },
   "/existe-t-il-des-remdes-f1bd19fa": {
     "answered_at_utc": "2026-12-09T00:38:50.858Z",
     "first_seen_utc": "2026-12-09T00:48:31Z",
