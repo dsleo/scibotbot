@@ -1,4 +1,114 @@
 {
+  "/conduct-a-comprehensive-search-of-4b983c01": {
+    "answered_at_utc": "2026-12-09T01:29:14.329Z",
+    "first_seen_utc": "2026-12-09T01:38:42Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1007/s42965-024-00365-6",
+        "title": "Predicting the current and future potential habitat of Taxus species over Indian Himalayan Region using MaxEnt model",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10531-024-02997-5",
+        "title": "MaxEnt modeling for habitat suitability assessment of threatened Dipterocarpus species in the Indian East Himalayas",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11258-025-01523-z",
+        "title": "Predicting habitat destruction of Rangeland plant species using the maximum entropy algorithm (MaxEnt) and geographic information system (GIS)",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10342-023-01543-2",
+        "title": "Predicting the distribution of European Hop Hornbeam: application of MaxEnt algorithm and climatic suitability models",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jclepro.2024.143552",
+        "title": "Predicting the potential habitat suitability of Saussurea species in China under future climate scenarios using the optimized Maximum Entropy (MaxEnt) model",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10661-025-14762-4",
+        "title": "Prediction of the potentially suitable areas of Osmanthus cooperi in China under climate change using MaxEnt modeling",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/jbi.12058",
+        "title": "Selecting thresholds for the prediction of species occurrence with presence‐only data",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.gecco.2025.e03626",
+        "title": "Integrating MaxEnt and InVEST modeling methods to identify priority areas for the conservation of emblematic and endemic wildlife in the Peruvian Tropical Andes",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ocecoaman.2025.107892",
+        "title": "Habitat suitability models as a prioritization tool for enhancing the restoration success of Ericaria amentacea",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11356-023-27467-3",
+        "title": "Predicting present spatial distribution and habitat preferences of commercial fishes using a maximum entropy approach",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.chnaes.2022.08.004",
+        "title": "MaxEnt-based prediction of the potential invasion of Lantana camara L. under climate change scenarios in Arunachal Pradesh, India",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.indic.2025.100865",
+        "title": "From data to action: MaxEnt-Based conservation planning for Buxus hyrcana pojark in the Hyrcanian forest",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.indcrop.2025.120960",
+        "title": "Prediction and quality zoning of potentially suitable areas for Panax notoginseng cultivation using MaxEnt and random forest algorithms in Yunnan Province, China",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ecolmodel.2013.03.012",
+        "title": "Using Maxent to model the historic distributions of stonefly species in Illinois streams: The effects of regularization and threshold selections",
+        "year": 2013
+      },
+      {
+        "doi": "10.2989/10220119.2020.1740892",
+        "title": "Mapping key browse resources in a heterogeneous agricultural landscape",
+        "year": 2020
+      },
+      {
+        "doi": "10.1890/09-1190.1",
+        "title": "Predicting habitat suitability for rare plants at local spatial scales using a species distribution model",
+        "year": 2011
+      },
+      {
+        "doi": "10.1007/s10530-023-03118-z",
+        "title": "Modeling habitat suitability across different levels of invasive plant abundance",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "MaxEnt habitat suitability model continuous output reclassified into binary presence absence map using 10th percentile training presence threshold",
+      "MaxEnt species distribution model binary map produced with maximum training sensitivity plus specificity threshold in ArcGIS",
+      "MaxEnt habitat suitability reclassified with natural breaks Jenks into unsuitable low moderate high suitability classes",
+      "MaxEnt logistic output converted to presence-absence binary map using the 10th percentile training presence logistic threshold for suitable habitat area calculation",
+      "Using the Wallace ecological modeling platform to build MaxEnt models and map suitable habitat for species conservation",
+      "MaxEnt predicted suitable habitat for a threatened mammal binarized using minimum training presence threshold to estimate area of occupancy",
+      "habitat suitability index from MaxEnt classified with Jenks natural breaks optimization into core, buffer and marginal zones",
+      "MaxEnt suitability map divided into suitability levels using quantile classification method in ArcGIS for wildlife habitat",
+      "Wallace ecoinformatics application MaxEnt model for rare plant species restoration site selection with model tuning and thresholding",
+      "splitting MaxEnt habitat suitability into equal-area quantile classes to define core and marginal habitat for conservation prioritization"
+    ],
+    "question": "\"Conduct a comprehensive search of peer-reviewed scientific studies that generated continuous habitat suitability maps using MaxEnt (or Wallace) and subsequently reclassified them in GIS or R. Group the findings into two categories: (1) studies that reclassified the continuous output into binary presence/absence maps, and (2) studies that reclassified it into multiple discrete suitability classes (e.g., unsuitable, low, moderate, high, core). For each study found, report the taxon, the exact thresholding or reclassification rule used (such as 10th percentile training presence, maxSSS/MTSS, equal intervals, natural breaks/Jenks, quantiles, or fixed cutoffs), the numerical values applied if reported, and the full citation with DOI. Respond in Spanish.\"",
+    "topics": [
+      "Earth science",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/conduct-a-comprehensive-search-of-4b983c01"
+  },
   "/existe-t-il-des-remdes-f1bd19fa": {
     "answered_at_utc": "2026-12-09T00:38:50.858Z",
     "first_seen_utc": "2026-12-09T00:48:31Z",
@@ -293,6 +403,93 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/piezoelectric-pvdf-trfe-membranes-has-4d211f6f"
+  },
+  "/search-for-recent-comparative-studies-3687243d": {
+    "answered_at_utc": "2026-12-09T01:33:54.927Z",
+    "first_seen_utc": "2026-12-09T01:38:42Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/j.jclepro.2023.136053",
+        "title": "Application of geopolymers for treatment of industrial solid waste containing heavy metals: State-of-the-art review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11368-023-03475-1",
+        "title": "Valorization of waste mill tailings from small-scale mining through geopolymerization: strength, durability, and heavy metal leaching potential",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10653-024-02119-8",
+        "title": "Combined use of chemical dust suppressant and herbaceous plants for tailings dust control",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.mineng.2022.107709",
+        "title": "An integrated management strategy for acid mine drainage control of sulfidic tailings",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s11356-024-34234-5",
+        "title": "Long-term performance: strength and metal encapsulation in alkali-activated iron ore tailings",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11270-025-08735-z",
+        "title": "Performance Improvement of a Cover with Capillary Barrier Effects Installed on Highly Reactive Mine Tailings by the use of Calcareous Amendments and Geosynthetic Clay Liner",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jclepro.2025.145893",
+        "title": "A decision-making flowchart for tailings Stabilization: Assessing environmental and economic impacts",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.mineng.2022.107855",
+        "title": "Improving the sustainable management of mining tailings through microbially induced calcite precipitation: A review",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s10661-023-11306-6",
+        "title": "Use of limekiln dust in the stabilization of heavy metals in Ghanaian gold oxide ore mine tailings",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.trgeo.2021.100704",
+        "title": "Stabilization of gold mining tailings with alkali-activated carbide lime and sugarcane bagasse ash",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s00128-022-03679-0",
+        "title": "Study on Tailings Covering System Constructed by Geological Polymerization of Mine Waste. Part 2: Simulation of Oxidation Inhibition of Overburden on Acid-producing Tailings",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.watres.2024.121221",
+        "title": "Inhibition of pyrite oxidation through forming biogenic K-jarosite coatings to prevent acid mine drainage production",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.conbuildmat.2024.137088",
+        "title": "Preparation of self-consolidating cemented backfill with tailings and alkali activated slurry: Performance evaluation and environmental impact",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Comparative study of cement-based stabilization, lime treatment and geopolymer solidification of mine tailings for heavy metal immobilization",
+      "Dust suppressants and chemical stabilizers for mine tailings wind erosion control: comparative performance and cost",
+      "Engineered soil covers and surface encapsulation of reactive mine tailings to prevent oxidation and dust emissions: performance and long-term durability",
+      "Review of solidification and stabilization technologies for mine tailings: binder efficiency, cost and environmental impact assessment",
+      "Lime and alkaline amendment treatment of sulfidic mine tailings to neutralize acidity and immobilize metals",
+      "Polymer emulsion surface coating and encapsulation of mine tailings to suppress dust and prevent heavy metal release",
+      "Techno-economic assessment of alternative tailings management options such as dry stacking, paste backfill and reactive covers"
+    ],
+    "question": "Search for recent comparative studies and review articles published between 2020 and 2026\nevaluating different mine tailings stabilization technologies, including cement-based\nstabilization, lime treatment, geopolymers, alkali-activated materials, polymeric coatings,\nchemical suppressants, and surface encapsulation. Compare their environmental\nperformance, cost, durability, limitations, and scalability.",
+    "topics": [
+      "Earth science",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/search-for-recent-comparative-studies-3687243d"
   },
   "/verify-4-citing-claims-from-726dab15": {
     "answered_at_utc": "2026-12-09T00:15:35.837Z",
