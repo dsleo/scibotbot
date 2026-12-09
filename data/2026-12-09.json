@@ -587,6 +587,105 @@
     ],
     "url": "https://sci-bot.ru/piezoelectric-pvdf-trfe-membranes-has-4d211f6f"
   },
+  "/quelles-sont-les-meilleures-methodes-83cd1956": {
+    "answered_at_utc": "2026-12-09T02:05:19.885Z",
+    "first_seen_utc": "2026-12-09T02:08:41Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1016/0305-0548(89)90005-1",
+        "title": "The two-machine flowshop scheduling problem with total tardiness",
+        "year": 1989
+      },
+      {
+        "doi": "10.1016/j.omega.2009.04.002",
+        "title": "Genetic algorithms with path relinking for the minimum tardiness permutation flowshop problem☆",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/0305-0548(93)90083-u",
+        "title": "A new branch and bound algorithm for minimizing mean tardiness in two-machine flowshops",
+        "year": 1993
+      },
+      {
+        "doi": "10.1016/s0377-2217(98)00323-3",
+        "title": "On the complexity of two-machine flowshop problems with due date related objectives",
+        "year": 1998
+      },
+      {
+        "doi": "10.1016/j.cor.2006.08.016",
+        "title": "Minimising total tardiness in the m-machine flowshop problem: A review and evaluation of heuristics and metaheuristics",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.cor.2004.05.012",
+        "title": "Note on minimizing total tardiness in a two-machine flowshop",
+        "year": 2005
+      },
+      {
+        "doi": "10.1007/s00170-024-14509-4",
+        "title": "Developing algorithm and dispatching rules for scheduling a realistic flexible flow shop with setups to minimize total weighted tardiness",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.cie.2005.09.001",
+        "title": "A comparison of solution procedures for two-machine flow shop scheduling with late work criterion",
+        "year": 2005
+      },
+      {
+        "doi": "10.1080/0305215x.2022.2144274",
+        "title": "A novel iterated greedy algorithm for no-wait permutation flowshop scheduling to minimize weighted quadratic tardiness",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s10951-025-00834-3",
+        "title": "Two-machine permutation flow shop scheduling with generalized due dates to minimize total late work",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.cor.2005.11.014",
+        "title": "Impact of permutation enforcement when minimizing total weighted tardiness in dynamic flowshops with uncertain processing times",
+        "year": 2007
+      },
+      {
+        "doi": "10.1080/0305215x.2018.1519073",
+        "title": "Two-machine flow-shop scheduling to minimize total late work: revisited",
+        "year": 2018
+      },
+      {
+        "doi": "10.1287/mnsc.33.8.1035",
+        "title": "Priority Rules for Job Shops with Weighted Tardiness Costs",
+        "year": 1987
+      },
+      {
+        "doi": "10.1016/j.cor.2019.04.017",
+        "title": "Branch-and-bound algorithms for minimizing total earliness and tardiness in a two-machine permutation flow shop with unforced idle allowed",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "Quelles sont les méthodes de résolution du problème de flowshop à deux machines avec minimisation du retard pondéré total ?",
+      "Minimisation du retard pondéré total dans un flowshop de permutation : algorithmes génétiques et recherche locale",
+      "Algorithme de séparation et évaluation avec règles de dominance pour le flowshop à deux machines minimisant le retard pondéré",
+      "Flowshop proportionné à deux machines avec poids sur les retards : cas polynomialement résoluble",
+      "Heuristiques de construction et de recherche locale pour minimiser le retard pondéré total dans un atelier de type flowshop",
+      "Bornes inférieures et relaxation lagrangienne pour le flowshop de permutation avec minimisation de la somme des retards pondérés",
+      "Métaheuristiques performantes pour le flowshop de permutation avec critère de retard pondéré total",
+      "Deux machines, flowshop, total weighted tardiness, branch and bound, dominance rules",
+      "Règles de priorité de type coût apparent de retard et algorithmes pour minimiser le retard pondéré dans un flowshop",
+      "Propriétés d'échange de jobs adjacents et conditions de dominance pour les problèmes d'ordonnancement avec retards pondérés",
+      "Approches exactes récentes pour le flowshop à deux machines avec objectifs liés aux dates d'échéance : programmation dynamique et séparation-évaluation",
+      "Algorithme glouton itéré pour un flowshop avec pénalités d'avance et de retard pondérées",
+      "Recuit simulé et recherche tabou appliqués au flowshop de permutation avec retard pondéré total",
+      "Flowshop à deux machines avec retards pondérés et temps de traitement dépendant de la position : algorithmes d'optimisation"
+    ],
+    "question": "quelles sont les meilleures methodes de resolution du problemes flowshop à deux machines avec minimisation du poid total de retards",
+    "topics": [
+      "Mathematics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/quelles-sont-les-meilleures-methodes-83cd1956"
+  },
   "/search-for-recent-comparative-studies-3687243d": {
     "answered_at_utc": "2026-12-09T01:33:54.927Z",
     "first_seen_utc": "2026-12-09T01:38:42Z",
