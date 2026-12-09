@@ -196,6 +196,161 @@
     ],
     "url": "https://sci-bot.ru/existe-t-il-des-remdes-f1bd19fa"
   },
+  "/find-scientific-articles-conference-papers-09f48f61": {
+    "answered_at_utc": "2026-12-09T02:10:02.151Z",
+    "first_seen_utc": "2026-12-09T02:19:15Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.13031/2013.35323",
+        "title": "A Microcomputer-Controlled Weighing and Printout System for Fruit and Vegetable Grading",
+        "year": 1978
+      },
+      {
+        "doi": "10.1007/s42979-023-02085-5",
+        "title": "A Sensor Data Acquisition System for Smart Agriculture",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/picmet.2001.952129",
+        "title": "Industrial engineering in banana packaging in Australia",
+        "year": null
+      },
+      {
+        "doi": "10.1109/rise.2017.8378209",
+        "title": "Embedded system for automatic real time weight based grading of fruits",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/icosica49951.2020.9243205",
+        "title": "Design of Smart System For Fruit Packinghouse Management in Supply Chain",
+        "year": 2020
+      },
+      {
+        "doi": "10.3390/agronomy10030374",
+        "title": "Mechanized Technology Research and Equipment Application of Banana Post-Harvesting: A Review",
+        "year": 2020
+      },
+      {
+        "doi": "10.4028/www.scientific.net/amr.503-504.1385",
+        "title": "The Design of the Network Weighing Monitoring System Based on Embedded Controller",
+        "year": 2012
+      },
+      {
+        "doi": "10.1088/1742-6596/1187/3/032013",
+        "title": "Dynamic weighing system based on Internet of Things technologies",
+        "year": 2019
+      },
+      {
+        "doi": "10.4028/www.scientific.net/amr.433-440.3792",
+        "title": "Monitoring System of Weighing Fruit Grader Based on Labwindows/CVI",
+        "year": 2012
+      },
+      {
+        "doi": "10.13031/aea.30.9986",
+        "title": "An Integrated Wireless Terminal for Data Acquisition in Agricultural ProductTraceability System",
+        "year": 2014
+      },
+      {
+        "doi": "10.1109/icce.2011.5722684",
+        "title": "LR-WPAN based weighing scales and smartphones",
+        "year": 2011
+      },
+      {
+        "doi": "10.1109/comcas44984.2019.8958013",
+        "title": "Case Study: Implementing an Industrial IoT solution for a Multihead Weighing Machine (MWM)",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/imccc.2015.32",
+        "title": "The Design of Intelligent Weighing Apparatus Monitoring Based on Internet of Things",
+        "year": 2015
+      },
+      {
+        "doi": "10.13031/2013.34771",
+        "title": "An Electronic Weighing and Recording System for Tomato Grading",
+        "year": 1980
+      },
+      {
+        "doi": "10.13031/2013.35286",
+        "title": "Development of a Microprocessor Based Data Logging System for Fruit Grading",
+        "year": 1978
+      },
+      {
+        "doi": "10.1109/ewdts.2018.8524689",
+        "title": "Automated Data Acquisition System from Industrial Machines",
+        "year": 2018
+      },
+      {
+        "doi": "10.1088/1742-6596/1965/1/012034",
+        "title": "Design of Data Acquisition System in Tobacco Industry Based on Industrial Internet of Things",
+        "year": 2021
+      },
+      {
+        "doi": "10.3182/20140824-6-za-1003.00395",
+        "title": "Adaptive filtering approach to dynamic weighing: a checkweigher case study",
+        "year": 2014
+      },
+      {
+        "doi": "10.3390/agriculture11040362",
+        "title": "Research on the Physical Characteristic Parameters of Banana Bunches for the Design and Development of Postharvesting Machinery and Equipment",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.biosystemseng.2010.12.002",
+        "title": "Count-to-weight transform of pre-packed packages, a case study: An efficient implementation of the NIST Handbook 133 requirements",
+        "year": 2011
+      },
+      {
+        "doi": "10.17485/ijst/2016/v9i30/98994",
+        "title": "Microcontroller Based Multihead Weigher",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.biosystemseng.2007.07.011",
+        "title": "Agricultural supply system traceability, Part I: Role of packing procedures and effects of fruit mixing",
+        "year": 2007
+      },
+      {
+        "doi": "10.1108/mscra-05-2019-0012",
+        "title": "Quality deterioration of bananas in the post-harvest supply chain- an empirical study",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/0304-4238(88)90099-4",
+        "title": "Fruit numbers on bunches of bananas can be estimated rapidly",
+        "year": 1988
+      }
+    ],
+    "queries": [
+      "Automated weighing and data acquisition system for banana packing line with multiple weighing stations connected to a central database",
+      "Distributed IoT weighing stations in banana packing plant with MQTT communication and central database",
+      "Banana packing line operations dehanding delatexing tanks cluster weighing trays boxes 18 kg quality sampling of bunches",
+      "Automatic weight-based grading and packing machine for banana hands using load cells and microcontroller",
+      "Traceability information system recording weights in banana packing house from bunch reception to box dispatch",
+      "Mechanization of banana packing shed weighing scales and box filling operations in tropical export plantations",
+      "Multi-station weighing data acquisition network in fruit packinghouse connected to central computer via wireless modules",
+      "IoT enabled fruit grading and sorting machine recording weight data to cloud database with Wi-Fi module",
+      "Banana postharvest operations manual: packing station latex removal washing, cluster separation, weight grading and box packing of 18 kg",
+      "Smart weighing terminal with local data storage and wireless synchronization to server for agricultural product traceability",
+      "Industrial IoT solution for multihead weighing machine data collection and remote monitoring in food packaging",
+      "Electronic data collection system for fruit packinghouse box weight and grade records management",
+      "Dynamic checkweigher for weight control of packed cartons in food packaging lines",
+      "Recording banana bunch weight at harvest with load cell and digital data logger for yield assessment",
+      "Delatexing of banana clusters in packing plant tanks and handling of latex to avoid crown staining",
+      "MQTT based data acquisition system for industrial equipment with local buffering during network outages and synchronization with cloud database",
+      "Net weight compliance and checkweighing of packed fresh produce boxes in export packing operations",
+      "IoT based traceability and automation of banana postharvest handling and packing house in Ecuador or Colombia",
+      "Data logger with SD card memory recording weighing scale measurements offline for later upload in remote agricultural sites",
+      "Quality control sampling in banana packhouse measuring number of hands and finger length and diameter of bunches"
+    ],
+    "question": "Find scientific articles, conference papers, technical reports and academic theses publicly available before February 16, 2023, describing automated weighing, monitoring and data acquisition systems in banana or other fresh fruit postharvest processing and packing lines.\n\nPrioritize systems comprising multiple physically separate weighing stations performing the following operations:\n\nInitial weighing of harvested fruit bunches.\n\nIndependent weighing of rejected or defective fruit after physical separation from the accepted product flow.\n\nIndividual weighing of banana hands, clusters, portions or fruit units after cutting or dehanding.\n\nGrouping previously weighed individual units into trays, followed by physical reweighing of the entire group using a separate scale, rather than calculating its cumulative weight.\n\nFinal checkweighing of packed boxes or cartons.\n\nSeek distributed IoT architectures connecting multiple weighing stations to a central server through Internet, wireless networks, WiFi, Bluetooth or MQTT. Particularly relevant are bidirectional communications, embedded memory in each weighing module, local storage of weight measurements, offline operation and subsequent synchronization with a central database.\n\nAlso consider banana packing processes involving two washing or delatexing tanks, individual cluster weighing between tanks, tray weighing after the second tank, rejection weighing and boxes weighing 18–20 kg.\n\nRelevant quality sampling procedures include sampling two out of every twenty bunches and recording the number of hands, length and diameter of fingers from the second and last hands.\n\nPrioritize publications combining several of these features within the same production system. Distinguish actual physical weighing from estimated or calculated weights, and implemented systems from proposed future developments. Provide publication dates, DOI, full-text links and exact supporting passages.",
+    "topics": [
+      "agriculture",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/find-scientific-articles-conference-papers-09f48f61"
+  },
   "/how-does-emdr-therapy-work-411f71bd": {
     "answered_at_utc": "2026-12-09T00:54:58.612Z",
     "first_seen_utc": "2026-12-09T00:58:39Z",
