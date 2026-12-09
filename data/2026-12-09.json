@@ -1,4 +1,102 @@
 {
+  "/31-analyse-de-variance-multivarie-94bf224f": {
+    "answered_at_utc": "2026-12-09T14:37:30.259Z",
+    "first_seen_utc": "2026-12-09T14:53:01Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1007/s42535-022-00456-6",
+        "title": "Genotype × environment interaction for fruit yield in Okra (Abelmoschus esculentus L.)",
+        "year": 2022
+      },
+      {
+        "doi": "10.3390/plants9101304",
+        "title": "The Influence of Environmental Features on the Morphometric Variation in Mauritia flexuosa L.f. Fruits and Seeds",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s10722-021-01263-9",
+        "title": "Population structure, gene flow and genetic diversity analyses based on agro-morphological traits and microsatellite markers within cultivated and wild germplasms of okra [Abelmoschus esculentus (L.) Moench.]",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/19315260.2019.1610926",
+        "title": "Genetic variability and diversity in okra landraces using agromorphological traits and seed elemental minerals",
+        "year": 2019
+      },
+      {
+        "doi": "10.3389/fgene.2018.00478",
+        "title": "Mechanisms Underlying the Environmentally Induced Plasticity of Leaf Morphology",
+        "year": 2018
+      },
+      {
+        "doi": "10.1111/ele.13827",
+        "title": "Global trends in phenotypic plasticity of plants",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s12892-023-00213-4",
+        "title": "Genotype by environment interaction and stability analysis using AMMI and GGE-biplot models for yield of Arabica coffee genotypes in south Ethiopia",
+        "year": 2023
+      },
+      {
+        "doi": "10.2135/cropsci2006.06.0374",
+        "title": "GGE Biplot vs. AMMI Analysis of Genotype‐by‐Environment Data",
+        "year": 2007
+      },
+      {
+        "doi": "10.4314/jab.v106i1.2",
+        "title": "Nomenclature vernaculaire et diversité des variétés locales des gombos (Abelmoschus spp.) cultivées au Bénin",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s10722-024-02310-x",
+        "title": "Morphological variability of Pterocarpus erinaceus Poir. along a climate gradient in Burkina Faso, West Africa: implications for conservation and domestication",
+        "year": 2025
+      },
+      {
+        "doi": "10.1371/journal.pone.0004010",
+        "title": "A Meta-Analysis of Local Adaptation in Plants",
+        "year": 2008
+      },
+      {
+        "doi": "10.1111/eva.12379",
+        "title": "Can local adaptation research in plants inform selection of native plant materials? An analysis of experimental methodologies",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s10722-023-01778-3",
+        "title": "Performance, genetic diversity and inheritance of fruit colour and shape in eggplant (Solanum melongena L.)",
+        "year": 2023
+      },
+      {
+        "doi": "10.1093/aob/mcl260",
+        "title": "Plant Architecture: A Dynamic, Multilevel and Comprehensive Approach to Plant Form, Structure and Ontogeny",
+        "year": 2007
+      },
+      {
+        "doi": "10.3389/fpls.2014.00275",
+        "title": "The dynamic relationship between plant architecture and competition",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "Variabilité phénotypique des accessions et effet de l'interaction génotype environnement sur les caractères morphologiques des fruits",
+      "interaction génotype environnement et stabilité de performance des accessions de gombo évaluées dans plusieurs localités",
+      "analyse multivariée de variance et diversité phénotypique des caractères agro-morphologiques chez l'okra gombo",
+      "plasticité phénotypique des caractères morphologiques foliaires et des fruits en réponse aux conditions environnementales locales chez les plantes cultivées",
+      "les essais multilocaux montrent que l'environnement explique la plus grande part de la variance phénotypique des caractères de rendement et de morphologie",
+      "analyse AMMI et GGE biplot pour évaluer la stabilité des génotypes de légumes à travers plusieurs environnements",
+      "caractérisation agro-morphologique des accessions locales de gombo évaluées dans plusieurs localités en Afrique de l'Ouest",
+      "adaptation locale des populations végétales à leur environnement d'origine et avantage des transplants réciproques",
+      "le nombre de ramifications et l'architecture de la plante sont fortement modulés par la densité de plantation et la compétition pour la lumière"
+    ],
+    "question": "3.1. Analyse de variance multivariée et univariée des effets de la localité, de l’accession et de leur interaction\nL’analyse multivariée (MANOVA) à deux facteurs, basée sur le critère de la trace de pillai a mis en évidence des effets hautement significatifs (p < 0,001) pour les facteurs et leur interaction en considérant l’ensemble des caractères phénotypiques évalués (Tableau III). Le facteur \"Localité\" a exercé l’influence la plus marquée sur la variance phénotypique globale expliquant 83 % de la variance. Il est suivi de l’interaction \"Localité × Accession\" avec 37,83 %, et de l’effet du facteur \"Accession\" qui a influencé la variance phénotypique globale à hauteur de 16,66 % (Tableau III). \n\nL’effet de la localité s’est révélé statistiquement significatif (p < 0,005) à hautement significatif (p< 0,001) pour sept des dix paramètres mesurés. En revanche l’environnement d’expérimentation n’a eu aucun effet sur le taux de variation du nombre de ramification (F = 0,74 ; p = 0,391), le taux de variation de la largeur du limbe (F = 1,38 ; p = 0,241) et le rapport longueur/largeur du fruit (F = 2,66 ; p = 0,104). Concernant le facteur accession, un effet hautement significatif (p < 0,001) a été enregistré pour la totalité des dix caractères évalués. Enfin, l’interaction Localité × Accession a été significative a hautement significative pour l’ensemble des caractères a l’exception du rapport longueur/largeur du fruit (F = 1,747 ; p = 0,110).\n\n\nPeux-tu me proposer une section discussion avec auteurs recents, pour un article repondant aux exigences de revues internationales pour ces resultats",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/31-analyse-de-variance-multivarie-94bf224f"
+  },
   "/3d-printing-polydicyclopentadiene-9f15c329": {
     "answered_at_utc": "2026-12-09T11:57:04.130Z",
     "first_seen_utc": "2026-12-09T13:06:05Z",
@@ -1593,6 +1691,164 @@
     ],
     "url": "https://sci-bot.ru/conduct-a-comprehensive-search-of-4b983c01"
   },
+  "/depression-among-diabetics-patients-116e7660": {
+    "answered_at_utc": "2026-12-09T13:41:47.486Z",
+    "first_seen_utc": "2026-12-09T14:53:01Z",
+    "lang": "ar",
+    "papers": [
+      {
+        "doi": "10.1007/s13410-023-01177-5",
+        "title": "Identifying depressive symptoms in patients with type 2 diabetes mellitus: the role of glucose variability and concomitant hypothyroidism",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.pcd.2018.11.006",
+        "title": "Assessing screening instruments and thresholds to detect risk of depression in diabetes patients, a brief report",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.jdiacomp.2025.109004",
+        "title": "The burden of depression among patients with type 2 diabetes: An umbrella review of systematic reviews",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.psyneuen.2021.105448",
+        "title": "Depression in type 2 diabetes: A systematic review and meta-analysis of blood inflammatory markers",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/s2666-7568(22)00291-4",
+        "title": "Association of type 2 diabetes according to the number of risk factors within the recommended range with incidence of major depression and clinically relevant depressive symptoms: a prospective analysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11892-023-01517-z",
+        "title": "The Effectiveness of Cognitive Behavioral Therapy for Depression Among Individuals with Diabetes: a Systematic Review and Meta-Analysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1136/bmjopen-2013-004706",
+        "title": "Collaborative care for comorbid depression and diabetes: a systematic review and meta-analysis",
+        "year": 2014
+      },
+      {
+        "doi": "10.1111/dme.14227",
+        "title": "How 25 years of psychosocial research has contributed to a better understanding of the links between depression and diabetes",
+        "year": 2020
+      },
+      {
+        "doi": "10.2337/dc13-1867",
+        "title": "Depression in Adults in the T1D Exchange Clinic Registry",
+        "year": 2014
+      },
+      {
+        "doi": "10.1177/1359105319845134",
+        "title": "Glycemic outcomes related to depression in adults with type 1 diabetes",
+        "year": 2021
+      },
+      {
+        "doi": "10.1111/dme.14054",
+        "title": "Longitudinal associations between depression and diabetes complications: a systematic review and meta‐analysis",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.diabres.2023.110854",
+        "title": "E-Health technologies for treatment of depression, anxiety and emotional distress in person with diabetes mellitus: A systematic review and meta-analysis",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Depression among patients with diabetes: prevalence, mechanisms, screening, and treatment",
+      "Global prevalence of depression in type 2 diabetes mellitus: systematic review and meta-analysis",
+      "Treatment of depression in people with diabetes: collaborative care, psychotherapy, and antidepressant effectiveness",
+      "Depression in type 1 diabetes: prevalence, glycemic outcomes, and clinical management",
+      "Depression as a risk factor for diabetes complications and mortality: systematic review and meta-analysis"
+    ],
+    "question": "Depression among diabetics patients",
+    "topics": [
+      "Biomedicine",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/depression-among-diabetics-patients-116e7660"
+  },
+  "/deseq2-plants-88955f9e": {
+    "answered_at_utc": "2026-12-09T14:29:56.441Z",
+    "first_seen_utc": "2026-12-09T14:53:01Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/978-1-0716-1822-6_5",
+        "title": "RNA-Seq Data Analysis Pipeline for Plants: Transcriptome Assembly, Alignment, and Differential Expression Analysis",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/nprot.2013.099",
+        "title": "Count-based differential expression analysis of RNA sequencing data using R and Bioconductor",
+        "year": 2013
+      },
+      {
+        "doi": "10.1186/gb-2010-11-10-r106",
+        "title": "Differential expression analysis for sequence count data",
+        "year": 2010
+      },
+      {
+        "doi": "10.1371/journal.pone.0232271",
+        "title": "Benchmarking RNA-seq differential expression analysis methods using spike-in and simulation data",
+        "year": 2020
+      },
+      {
+        "doi": "10.1186/s12859-018-2261-8",
+        "title": "Benchmarking differential expression analysis tools for RNA-Seq: normalization-based vs. log-ratio transformation-based methods",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.crmeth.2024.100963",
+        "title": "A network-enabled pipeline for gene discovery and validation in non-model plant species",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/nargab/lqad067",
+        "title": "A low-coverage 3′ RNA-seq to detect homeolog expression in polyploid wheat",
+        "year": 2023
+      },
+      {
+        "doi": "10.3390/ijms21051720",
+        "title": "Evaluation of Seven Different RNA-Seq Alignment Tools Based on Experimental Data from the Model Plant Arabidopsis thaliana",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/978-1-0716-3354-0_4",
+        "title": "Single Cell RNA-Sequencing in Arabidopsis Root Tissues",
+        "year": 2023
+      },
+      {
+        "doi": "10.1002/aps3.11398",
+        "title": "TagSeq for gene expression in non‐model plants: A pilot study at the Santa Rita Experimental Range NEON core site",
+        "year": 2020
+      },
+      {
+        "doi": "10.1261/rna.053959.115",
+        "title": "How many biological replicates are needed in an RNA-seq experiment and which differential expression tool should you use?",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "Differential expression analysis of plant RNA-seq data using DESeq2",
+      "Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2",
+      "Shrinkage estimation of log fold changes in DESeq2 with apeglm improves ranking of differentially expressed genes",
+      "RNA-seq analysis of non-model plant species without a reference genome de novo transcriptome assembly and differential expression",
+      "differential expression of homeologous genes in polyploid wheat and cotton using RNA-seq",
+      "single-cell RNA sequencing of plant tissues differential expression analysis between cell clusters",
+      "allele-specific expression analysis in plant hybrids using RNA-seq reads assigned to parental alleles",
+      "how many biological replicates are needed for reliable differential gene expression in RNA-seq experiments"
+    ],
+    "question": "DESEQ2 plants",
+    "topics": [
+      "Biomedicine",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/deseq2-plants-88955f9e"
+  },
   "/diet-and-preys-of-the-299449f4": {
     "answered_at_utc": "2026-12-09T11:21:30.914Z",
     "first_seen_utc": "2026-12-09T13:06:05Z",
@@ -2077,6 +2333,102 @@
     ],
     "url": "https://sci-bot.ru/est-ce-que-ladn-environemental-21ebe225"
   },
+  "/est-ce-que-les-platelages-f3dd9f52": {
+    "answered_at_utc": "2026-12-09T14:20:28.309Z",
+    "first_seen_utc": "2026-12-09T14:53:01Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1016/j.isci.2022.105277",
+        "title": "Effects of revetments on soil ecosystems in the urban river-riparian interface",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.jenvman.2007.03.034",
+        "title": "The impact of human frequentation on coastal vegetation in a biosphere reserve",
+        "year": 2008
+      },
+      {
+        "doi": "10.4028/www.scientific.net/amr.1065-1069.3059",
+        "title": "Impacts on Herbaceous Plant Communities of the Tourism Exploitation in the Yellow River Wetland of Zhengzhou City, China",
+        "year": 2014
+      },
+      {
+        "doi": "10.3390/f12040423",
+        "title": "The Effect of Informal Tourist Trails on the Abiotic Conditions and Floristic Composition of Deciduous Forest Undergrowth in an Urban Area",
+        "year": 2021
+      },
+      {
+        "doi": "10.2193/2007-571",
+        "title": "Effects of Long Piers on Birds in Tidal Wetlands",
+        "year": 2009
+      },
+      {
+        "doi": "10.1093/njaf/14.3.109",
+        "title": "Long-Term Impacts of Forest Road Crossings of Wetlands in Pennsylvania",
+        "year": 1997
+      },
+      {
+        "doi": "10.3390/environments6090104",
+        "title": "Nature Conservation and Nature-Based Tourism: A Paradox?",
+        "year": 2019
+      },
+      {
+        "doi": "10.3390/environments6070083",
+        "title": "Walking in Each Other’s Footsteps: Do Animal Trail Makers Confer Resilience against Trampling Tourists?",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.jenvman.2015.08.032",
+        "title": "The impacts of trail infrastructure on vegetation and soils: Current literature and future directions",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.biocon.2004.01.003",
+        "title": "The impact of forest paths upon adjacent vegetation: effects of the path surfacing material on the species composition and soil compaction",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/j.jenvman.2020.111554",
+        "title": "Effects of mountain biking versus hiking on trails under different environmental conditions",
+        "year": 2021
+      },
+      {
+        "doi": "10.7202/1024880ar",
+        "title": "Combiner tourisme et conservation patrimoniale",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.catena.2025.109149",
+        "title": "Unveiling water table tipping points in peatland ecosystems: Implications for ecological restoration",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jnc.2017.09.004",
+        "title": "Waterbird responses to regular passage of a birdwatching tour boat: Implications for wetland management",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/09640568.2018.1495066",
+        "title": "Does zonation and accessibility of wetlands influence human presence and mediate wildlife disturbance?",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "Quels sont les impacts écologiques des platelages et passerelles en bois sur pilotis sur la végétation et les sols des zones humides ?",
+      "Comment la fréquentation touristique et les sentiers aménagés affectent-ils la végétation et le sol des tourbières et zones humides ?",
+      "Quel est l'impact de la construction de passerelles en bois sur pilotis sur l'hydrologie, le sol et la végétation des tourbières et marais ?",
+      "Comment concilier l'accueil du public et la protection des tourbières en canalisant les visiteurs sur des sentiers surélevés ?",
+      "Quels aménagements de sentiers, comme les caillebotis et passerelles surélevées, réduisent l'érosion, la compaction du sol et le piétinement de la végétation dans les milieux sensibles ?",
+      "Quels sont les impacts des chemins et des infrastructures sur l'hydrologie, la tourbe et le carbone des tourbières exploitées pour le tourisme ?",
+      "Les observatoires et passerelles en bois destinés aux visiteurs perturbent-ils la faune et les oiseaux des zones humides ?"
+    ],
+    "question": "Est ce que les platelages sur pilotis portent des dommages aux zones humides ? Quelles sont les recommandations pour les minimiser ?",
+    "topics": [
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/est-ce-que-les-platelages-f3dd9f52"
+  },
   "/existe-t-il-des-remdes-f1bd19fa": {
     "answered_at_utc": "2026-12-09T00:38:50.858Z",
     "first_seen_utc": "2026-12-09T00:48:31Z",
@@ -2410,6 +2762,119 @@
     ],
     "url": "https://sci-bot.ru/find-scientific-articles-conference-papers-09f48f61"
   },
+  "/fundational-papers-discovering-and-explaining-b5da7f81": {
+    "answered_at_utc": "2026-12-09T13:48:31.552Z",
+    "first_seen_utc": "2026-12-09T14:53:01Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/0273-1177(90)90013-p",
+        "title": "Sporadic E layers; history and recent observations",
+        "year": 1990
+      },
+      {
+        "doi": "10.1016/0021-9169(61)90097-6",
+        "title": "The formation of the sporadic-E layer in the temperate zones",
+        "year": 1961
+      },
+      {
+        "doi": "10.1175/1520-0469(1966)023<0096:seticg>2.0.co;2",
+        "title": "Sporadic E Theory. I. Collision-Geomagnetic Equilibrium",
+        "year": 1966
+      },
+      {
+        "doi": "10.1029/jz069i009p01853",
+        "title": "Generalization and critique of the wind-shear theory of sporadicE",
+        "year": 1964
+      },
+      {
+        "doi": "10.1002/rds196612191",
+        "title": "The Wind‐Shear Theory of Temperate Zone Sporadic E",
+        "year": 1966
+      },
+      {
+        "doi": "10.1002/rds196612226",
+        "title": "Theoretical Basis of the Formation of Sporadic E Due to Wind Motion in the Ionosphere",
+        "year": 1966
+      },
+      {
+        "doi": "10.1016/0021-9169(54)90011-2",
+        "title": "A subsidiary layer in the E region of the ionosphere",
+        "year": 1954
+      },
+      {
+        "doi": "10.1016/0021-9169(89)90086-x",
+        "title": "Mechanisms for vertical separation of ions in sporadic-E layers",
+        "year": 1989
+      },
+      {
+        "doi": "10.1002/rds196612129",
+        "title": "Some Introductory and Background Comments on Our State of Knowledge of Sporadic E",
+        "year": 1966
+      },
+      {
+        "doi": "10.1029/2007ja012322",
+        "title": "An explanation for the seasonal dependence of midlatitude sporadic E layers",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/0032-0633(83)90060-0",
+        "title": "Midlatitude sporadic-E layers and vertical metallic ion drift profiles",
+        "year": 1983
+      },
+      {
+        "doi": "10.1029/jz072i019p04821",
+        "title": "SporadicEas an indicator of wind structure in the lower ionosphere and the influx of meteors",
+        "year": 1967
+      },
+      {
+        "doi": "10.1088/0959-5309/59/3/313",
+        "title": "The radio detection of meteor trails and allied phenomena",
+        "year": 1947
+      },
+      {
+        "doi": "10.5194/angeo-27-1509-2009",
+        "title": "The equatorial E-region and its plasma instabilities: a tutorial",
+        "year": 2009
+      },
+      {
+        "doi": "10.1029/jz068i003p00769",
+        "title": "The formation and vertical movement of dense ionized layers in the ionosphere due to neutral wind shears",
+        "year": 1963
+      },
+      {
+        "doi": "10.1029/ja084ia06p02743",
+        "title": "Upper atmosphere tides and the vertical motion of ionospheric sporadic layers at Arecibo",
+        "year": 1979
+      },
+      {
+        "doi": "10.1016/j.geog.2025.12.002",
+        "title": "Global morphology and dynamic characteristics of ionospheric sporadic E layers based on COSMIC-2 observations",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.asr.2024.02.046",
+        "title": "The possible effect of turbopause on formation of mid-latitude sporadic E layers",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "What are the historical foundational papers that discovered the sporadic E layer of the ionosphere?",
+      "How does wind shear theory explain the formation of sporadic E layers through ion convergence?",
+      "Appleton Naismith 1935 first identification of sporadic E ionization separate from normal E layer",
+      "long-lived metallic ions of meteoric origin control the formation and occurrence of sporadic E layers",
+      "tutorial review of sporadic E layer physics, long-lived metallic ions, tides and plasma instabilities",
+      "early radio sounding observations of abnormal E region ionization by Appleton and Eckersley",
+      "Axford formation and vertical movement of dense ionized layers in the ionosphere due to neutral wind shears",
+      "Sporadic E current views and recent progress Mathews review of radio and radar observations"
+    ],
+    "question": "fundational papers discovering and explaining sporadic E layer in the ionosphere",
+    "topics": [
+      "Physics",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/fundational-papers-discovering-and-explaining-b5da7f81"
+  },
   "/gastronomy-and-literature-5bf8db9a": {
     "answered_at_utc": "2026-12-09T08:37:02.936Z",
     "first_seen_utc": "2026-12-09T08:41:52Z",
@@ -2493,6 +2958,86 @@
       "Humanities"
     ],
     "url": "https://sci-bot.ru/gastronomy-and-literature-5bf8db9a"
+  },
+  "/genetic-population-structures-in-coastal-d6486d36": {
+    "answered_at_utc": "2026-12-09T13:19:32.495Z",
+    "first_seen_utc": "2026-12-09T14:53:01Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1093/icesjms/fsw249",
+        "title": "Large and fine scale population structure in European hake (Merluccius merluccius) in the Northeast Atlantic",
+        "year": 2017
+      },
+      {
+        "doi": "10.1186/s12863-018-0625-8",
+        "title": "Analysis of coastal cod (Gadus morhua L.) sampled on spawning sites reveals a genetic gradient throughout Norway’s coastline",
+        "year": 2018
+      },
+      {
+        "doi": "10.1111/j.1558-5646.2009.00779.x",
+        "title": "DISENTANGLING THE EFFECTS OF EVOLUTIONARY, DEMOGRAPHIC, AND ENVIRONMENTAL FACTORS INFLUENCING GENETIC STRUCTURE OF NATURAL POPULATIONS: ATLANTIC HERRING AS A CASE STUDY",
+        "year": 2009
+      },
+      {
+        "doi": "10.1046/j.1365-294x.2002.01515.x",
+        "title": "Population structure of plaice (Pleuronectes platessa L.) in northern Europe: microsatellites revealed large‐scale spatial and temporal homogeneity",
+        "year": 2002
+      },
+      {
+        "doi": "10.1111/bij.12572",
+        "title": "Range-wide population structure of European sea bassDicentrarchus labrax",
+        "year": 2015
+      },
+      {
+        "doi": "10.1093/icesjms/fsaa204",
+        "title": "Genetic structuring in Atlantic haddock contrasts with current management regimes",
+        "year": 2020
+      },
+      {
+        "doi": "10.1111/j.1467-2979.2008.00324.x",
+        "title": "Genetic population structure of marine fish: mismatch between biological and fisheries management units",
+        "year": 2009
+      },
+      {
+        "doi": "10.1093/icesjms/fsv139",
+        "title": "Seascape genetics of saithe (Pollachius virens) across the North Atlantic using single nucleotide polymorphisms",
+        "year": 2015
+      },
+      {
+        "doi": "10.1111/j.1365-294x.2007.03367.x",
+        "title": "Evolutionary mechanisms shaping the genetic population structure of marine fishes; lessons from the European flounder (Platichthys flesus L.)",
+        "year": 2007
+      },
+      {
+        "doi": "10.1038/s41576-023-00606-9",
+        "title": "Disentangling population structure in marine species",
+        "year": 2023
+      },
+      {
+        "doi": "10.1093/icesjms/fsz161",
+        "title": "Genome-wide SNP based population structure in European hake reveals the need for harmonizing biological and management units",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "Genetic population structure of coastal fishes in the northeastern Atlantic Ocean",
+      "Population genomics reveals fine-scale genetic structure and connectivity in Atlantic cod along the Norwegian coast",
+      "Genetic population structure and stock identification of Atlantic herring in the Northeast Atlantic",
+      "Genetic population structure of European plaice Pleuronectes platessa in the Northeast Atlantic and North Sea",
+      "Genomic population structure and connectivity of European sea bass Dicentrarchus labrax in the Northeast Atlantic",
+      "Population genomic structure of haddock Melanogrammus aeglefinus in the Northeast Atlantic and North Sea",
+      "Genetic population structure of marine fish mismatch between biological and fisheries management units",
+      "Fine-scale genetic structure of saithe Pollachius virens along the Norwegian coast and Northeast Atlantic",
+      "Evolutionary mechanisms shaping genetic population structure of European flounder Platichthys flesus",
+      "Disentangling population structure in marine species genomic approaches review"
+    ],
+    "question": "genetic population structures in coastal fishes and norteasthern Atlantic",
+    "topics": [
+      "Biomedicine",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/genetic-population-structures-in-coastal-d6486d36"
   },
   "/glp1-injectables-evidence-and-which-4b40ae07": {
     "answered_at_utc": "2026-12-09T05:54:40.415Z",
@@ -2583,6 +3128,99 @@
     ],
     "url": "https://sci-bot.ru/glp1-injectables-evidence-and-which-4b40ae07"
   },
+  "/good-find-a-relation-for-27e5713d": {
+    "answered_at_utc": "2026-12-09T13:14:17.541Z",
+    "first_seen_utc": "2026-12-09T14:53:01Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.tsf.2009.03.168",
+        "title": "Determination of optical constants of thin films from transmittance trace",
+        "year": 2009
+      },
+      {
+        "doi": "10.1088/0022-3735/9/11/032",
+        "title": "A simple method for the determination of the optical constants n, k and the thickness of a weakly absorbing thin film",
+        "year": 1976
+      },
+      {
+        "doi": "10.1051/epjap:2008067",
+        "title": "Phase thickness approach for determination of thin film refractive index dispersion from transmittance spectra",
+        "year": 2008
+      },
+      {
+        "doi": "10.2478/s11534-008-0035-z",
+        "title": "Determination of thin film refractive index and thickness by means of film phase thickness",
+        "year": 2008
+      },
+      {
+        "doi": "10.1088/0022-3735/16/12/023",
+        "title": "Determination of the thickness and optical constants of amorphous silicon",
+        "year": 1983
+      },
+      {
+        "doi": "10.1063/1.1314299",
+        "title": "Determination of thickness and optical constants of amorphous silicon films from transmittance data",
+        "year": 2000
+      },
+      {
+        "doi": "10.1364/ao.41.003861",
+        "title": "Simultaneous determination of thickness and optical constants of polymer thin film by analyzing transmittance",
+        "year": 2002
+      },
+      {
+        "doi": "10.1119/1.3533710",
+        "title": "A simple transmission-based approach for determining the thickness of transparent films",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.tsf.2004.01.014",
+        "title": "Envelope analysis in spectroscopic ellipsometry of thin films. Application to a weakly-absorbing polymer film",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/0040-6090(83)90129-3",
+        "title": "Refractive index and thickness determination of transparent films: An interference method",
+        "year": 1983
+      },
+      {
+        "doi": "10.1016/j.physb.2004.05.010",
+        "title": "Determination and analysis of the dispersive optical constants of some organic thin films",
+        "year": 2004
+      },
+      {
+        "doi": "10.1117/1.2208560",
+        "title": "Refractive index dispersion measurement of absorbing layers from transmittance spectra",
+        "year": 2006
+      },
+      {
+        "doi": "10.1007/s10965-022-03332-8",
+        "title": "Preparation and optical characterization of poly (vinyl alcohol) and starch (native and modified) blend films",
+        "year": 2022
+      },
+      {
+        "doi": "10.1088/0957-0233/11/8/307",
+        "title": "A robust photo-interferometric technique to obtain the refractive index and thickness of non-absorbing stand-alone films",
+        "year": 2000
+      }
+    ],
+    "queries": [
+      "Method for determining the refractive index and thickness of a thin film from its optical transmittance spectrum only",
+      "Swanepoel envelope method applied to polymer thin films to calculate refractive index dispersion from optical transmittance",
+      "Swanepoel determination of the thickness and optical constants of amorphous silicon from transmittance spectra using envelopes",
+      "Refractive index dispersion and thickness of spin-coated polymer thin films determined from optical transmittance interference fringes",
+      "Refractive index and thickness of poly(vinyl alcohol) or chitosan polymer thin films determined from transmittance spectra using envelope method",
+      "Optical constants and dispersion of polyimide or PDMS polymer thin films evaluated from UV-visible transmittance using the Swanepoel envelope method",
+      "PVA polymer thin film optical constants refractive index dispersion obtained from the transmission spectrum without reflectance data",
+      "Optical properties of polymer blend films refractive index calculated by Swanepoel method from transmittance spectra of the film"
+    ],
+    "question": "good, find a relation for the refractive index of polymer layer from the transmittance only, cited from high quality journal",
+    "topics": [
+      "Physics",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/good-find-a-relation-for-27e5713d"
+  },
   "/grain-angle-of-wood-20975bf5": {
     "answered_at_utc": "2026-12-09T08:48:46.254Z",
     "first_seen_utc": "2026-12-09T08:51:43Z",
@@ -2661,6 +3299,327 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/grain-angle-of-wood-20975bf5"
+  },
+  "/hardness-microhardness-tensile-strength-elongation-0e1137b7": {
+    "answered_at_utc": "2026-12-09T13:29:44.909Z",
+    "first_seen_utc": "2026-12-09T14:53:01Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1103/physrevb.3.3023",
+        "title": "Low-Temperature Thermal Expansion and Longitudinal Magnetostriction of Palladium-Rhodium Alloys",
+        "year": 1971
+      },
+      {
+        "doi": "10.1595/147106706x129079",
+        "title": "Thermophysical Properties of Palladium",
+        "year": 2006
+      },
+      {
+        "doi": "10.1080/09603409.2025.2538347",
+        "title": "Study on the mechanical properties and high-temperature oxidation behaviour of Pt-Ir-10Rh alloys",
+        "year": 2025
+      },
+      {
+        "doi": "10.4028/www.scientific.net/amm.117-119.1156",
+        "title": "Property Investigation on a Precious Ceramic Alloy",
+        "year": 2011
+      },
+      {
+        "doi": "10.1595/147106709x472192",
+        "title": "Precious Palladium-Aluminium-Based Alloys with High Hardness and Workability",
+        "year": 2009
+      },
+      {
+        "doi": "10.3139/120.110406",
+        "title": "Pt-Rh Alloys: Investigation of Creep Rate and Rupture Time at High Temperatures",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/s0925-8388(03)00757-6",
+        "title": "Bond energy in palladium and platinum-rich alloys with the A4 transition metals",
+        "year": 2004
+      },
+      {
+        "doi": "10.1109/holm.1988.16127",
+        "title": "Powder metallurgy fabrication of palladium contact alloys",
+        "year": 1988
+      },
+      {
+        "doi": "10.1109/tchmt.1978.1135247",
+        "title": "Spring-Hard Precious Metal Alloys with Good Tarnishing Behavior for Electrical Contacts",
+        "year": 1978
+      },
+      {
+        "doi": "10.1515/amm-2015-0186",
+        "title": "Pt-Rh Alloys: Investigation Of Tensile Strength And Elongation At High Temperatures",
+        "year": 2015
+      },
+      {
+        "doi": "10.1103/physrevb.3.3023",
+        "title": "Low-Temperature Thermal Expansion and Longitudinal Magnetostriction of Palladium-Rhodium Alloys",
+        "year": 1971
+      },
+      {
+        "doi": "10.1080/15422119.2016.1212379",
+        "title": "Pd-Based Membranes for Hydrogen Separation: Review of Alloying Elements and Their Influence on Membrane Properties",
+        "year": 2016
+      },
+      {
+        "doi": "10.1179/imr.1982.27.1.260",
+        "title": "Precious-metal dental casting alloys",
+        "year": 1982
+      },
+      {
+        "doi": "10.1088/0370-1328/80/5/314",
+        "title": "Magnetic and other Properties of some Binary Palladium Alloys",
+        "year": 1962
+      },
+      {
+        "doi": "10.1038/180334a0",
+        "title": "Properties of Palladium–Rhodium Alloys",
+        "year": 1957
+      },
+      {
+        "doi": "10.1016/j.matlet.2024.137204",
+        "title": "Influence of lead concentration on Debye temperature in palladium alloys and microstructure",
+        "year": 2024
+      },
+      {
+        "doi": "10.1002/3527607951",
+        "title": "High Temperature Strain of Metals and Alloys",
+        "year": 2005
+      },
+      {
+        "doi": "10.1061/(asce)ey.1943-7897.0000209",
+        "title": "Tensile Properties of a Series of Palladium-Silver Alloys Exposed to Hydrogen",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/0375-9601(70)90949-7",
+        "title": "Elastic constants of monocrystalline alloys of Pd-Rh and Pd-Ag between 4.2°K and 300°K",
+        "year": 1970
+      },
+      {
+        "doi": "10.3139/146.111074",
+        "title": "Thermophysical properties of solid phase rhodium measured by the pulse calorimetry technique over a wide temperature range",
+        "year": 2014
+      },
+      {
+        "doi": "10.6028/jres.091.037",
+        "title": "Thermal Expansion of Platinum and Platinum-Rhodium Alloys",
+        "year": 1986
+      },
+      {
+        "doi": "10.1016/j.msea.2009.07.036",
+        "title": "Factors influencing the tensile strength, hardness, and ductility of hydrogen-cycled palladium",
+        "year": 2009
+      },
+      {
+        "doi": "10.1590/1980-5373-mr-2016-0240",
+        "title": "Platinum-Based Alloys: Investigation of the Effect of Impurities Content on Creep Rate, Rupture Time and Relative Elongation at High Temperatures",
+        "year": 2017
+      },
+      {
+        "doi": "10.1143/jpsj.54.168",
+        "title": "Elastic Constants and Thermal Expansion Coefficient of Hydrogenated Pd Alloys",
+        "year": 1985
+      },
+      {
+        "doi": "10.1016/j.ijhydene.2016.11.133",
+        "title": "Dihydride formation in the palladium–rhodium alloys under high hydrogen pressure",
+        "year": 2017
+      },
+      {
+        "doi": "10.1103/physrevlett.70.3287",
+        "title": "Structure of palladium-rhodium alloys below their melting points",
+        "year": 1993
+      }
+    ],
+    "queries": [
+      "What are the mechanical and physical properties of palladium-rhodium alloys, including hardness, tensile strength, electrical resistivity, thermal expansion and creep?",
+      "How does rhodium content affect the mechanical properties and creep resistance of palladium-rhodium alloys?",
+      "Palladium-rhodium alloy properties for high temperature applications and jewelry",
+      "Palladium rhodium solid solution alloy hardness electrical resistivity and thermal expansion measurements",
+      "Mechanical properties and hydrogen permeability of palladium-rhodium alloy membranes",
+      "Pd-Rh dental alloys mechanical properties hardness tensile strength elongation thermal expansion",
+      "Constitution and properties of palladium-rhodium alloys",
+      "Palladium jewellery alloys with rhodium and ruthenium hardness and mechanical properties",
+      "Stress rupture and creep behavior of palladium-rhodium alloys at high temperature",
+      "Hardness and tensile properties of palladium-rich binary alloys with rhodium",
+      "Palladium-rhodium electrical contact alloy properties and microstructure",
+      "Rhodium alloying addition increases hardness and strength of palladium solid solution",
+      "Physical and mechanical properties of Pd-Rh binary alloys across the composition range",
+      "Palladium-rhodium alloy tensile strength elongation hardness and resistivity",
+      "Specific electrical resistance and coefficient of linear thermal expansion of palladium-rhodium alloys",
+      "Mechanical behavior of palladium-rhodium alloys used as hydrogen separation membranes",
+      "PdRh alloy mechanical properties hardness Young's modulus strength",
+      "First-principles study of phase stability and elastic properties of Pd-Rh alloys",
+      "Creep of palladium and palladium-rhodium alloys",
+      "Palladium-rhodium alloys in dentistry properties and applications",
+      "Pd-Rh binary alloy properties phase diagram mechanical",
+      "Palladium alloys for electrical and electronic applications properties hardness resistivity",
+      "Electrical resistivity of palladium-rhodium alloys as a function of temperature and composition",
+      "The effect of rhodium content on the hardness of palladium alloys",
+      "Microhardness of palladium-rhodium alloys",
+      "Palladium with 10 percent rhodium alloy properties",
+      "Properties of palladium-rhodium alloys Nature 1957 hardness electrical resistance thermal expansion",
+      "Darling York properties of palladium rhodium alloys",
+      "Coefficient of thermal expansion of palladium-rhodium alloys at elevated temperatures",
+      "Lattice parameters and thermal expansion of palladium-rhodium solid solutions",
+      "950 palladium rhodium alloy hardness and mechanical properties jewellery",
+      "Properties of Palladium–Rhodium Alloys by Darling and York",
+      "Palladium rhodium 40 alloy hardness tensile strength creep rupture",
+      "High temperature strength and creep resistance of palladium-rhodium alloys",
+      "Properties of palladium-rhodium alloys 1957 Nature abstract hardness tensile electrical resistance thermal expansion creep",
+      "Palladium-rhodium alloy foil tensile strength and elongation",
+      "Palladium-rhodium alloy wire hardness and strength",
+      "Palladium rhodium alloys Darling 1957 hardness tensile strength elongation resistance thermal expansion",
+      "Elastic constants and Debye temperature of palladium-rhodium alloys",
+      "Residual electrical resistivity of Pd-Rh alloys and its concentration dependence",
+      "Electrical resistance of palladium alloys with rhodium at high temperatures",
+      "A review of palladium alloy properties for high temperature and structural applications",
+      "Mechanical properties of rhodium metal hardness tensile strength elongation thermal expansion resistivity",
+      "Thermal expansion coefficient of rhodium metal over a wide temperature range",
+      "Thermal expansion of palladium and palladium-rhodium alloys between room temperature and 500 degrees Celsius",
+      "Annealed pure palladium tensile strength hardness elongation typical values",
+      "Pure rhodium tensile strength elongation Vickers hardness at room temperature",
+      "Creep rate and rupture time of palladium alloys with rhodium at high temperature",
+      "Relative thermal expansion of palladium-rhodium alloys",
+      "Palladium-rhodium phase diagram continuous solid solution and melting point",
+      "Vickers hardness values of palladium-rhodium alloys at different rhodium concentrations",
+      "Solid solution strengthening in palladium-rhodium alloys",
+      "Hoare Preston 1957 Properties of Palladium-Rhodium Alloys Nature data",
+      "Palladium rhodium alloys hardness microhardness tensile strength elongation specific electrical resistance relative thermal expansion rupture time creep rate"
+    ],
+    "question": "hardness, microhardness, tensile strength, elongation, specific electrical resistance and relative thermal expansion, rupture time and creep rate of Pd-Rh alloys",
+    "topics": [
+      "Chemistry",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/hardness-microhardness-tensile-strength-elongation-0e1137b7"
+  },
+  "/have-sulfite-levels-or-s-93ed79a4": {
+    "answered_at_utc": "2026-12-09T13:09:55.928Z",
+    "first_seen_utc": "2026-12-09T14:53:01Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/13590840050000861",
+        "title": "Sulphur Metabolism in Autism",
+        "year": 2000
+      },
+      {
+        "doi": "10.1016/j.ijdevneu.2015.06.006",
+        "title": "Abnormal transsulfuration metabolism and reduced antioxidant capacity in Chinese children with autism spectrum disorders",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/s2215-0366(22)00436-9",
+        "title": "Catatonia in neurodevelopmental disorders: assessing catatonic deterioration from baseline",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.chc.2018.07.006",
+        "title": "Electroconvulsive Treatment for Catatonia in Autism Spectrum Disorders",
+        "year": 2019
+      },
+      {
+        "doi": "10.1177/1362361304042722",
+        "title": "Catatonia and Autistic Spectrum Disorders",
+        "year": 2004
+      },
+      {
+        "doi": "10.1212/nxg.0000000000000486",
+        "title": "Delineating the phenotypic spectrum of sulfite oxidase and molybdenum cofactor deficiency",
+        "year": 2020
+      },
+      {
+        "doi": "10.1258/000456304322880078",
+        "title": "New approaches towards laboratory diagnosis of isolated sulphite oxidase                deficiency",
+        "year": 2004
+      },
+      {
+        "doi": "10.4155/bio-2017-0278",
+        "title": "Development of a Rapid UPLC–MS/MS Determination of Urine Sulfocysteine for Diagnosis of Sulfocysteinuria and Molybdenum Co-Factor Deficiencies",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s10803-019-04240-5",
+        "title": "Sulfate Deficiency as a Risk Factor for Autism",
+        "year": 2019
+      },
+      {
+        "doi": "10.3390/molecules25040973",
+        "title": "Higher Levels of Low Molecular Weight Sulfur Compounds and Homocysteine Thiolactone in the Urine of Autistic Children",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.ridd.2014.07.010",
+        "title": "Comparison of urinary oxidative biomarkers in Iranian children with autism",
+        "year": 2014
+      },
+      {
+        "doi": "10.1111/j.1365-2788.2005.00666.x",
+        "title": "Catatonia in autism: a distinct subtype?",
+        "year": 2004
+      },
+      {
+        "doi": "10.3389/fpsyt.2021.644727",
+        "title": "Diagnostic and Therapeutic Challenges of Catatonia in an Adolescent With High Functioning Autism Spectrum Disorder: A Case Report",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.nsa.2024.105066",
+        "title": "Diverse etiologies and targeted therapeutic approaches in catatonia: a retrospective cohort study",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.psym.2018.05.012",
+        "title": "Pediatric Catatonia: A Case Series-Based Review of Presentation, Evaluation, and Management",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.schres.2012.02.012",
+        "title": "Medical and developmental risk factors of catatonia in children and adolescents: A prospective case–control study",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.pediatrneurol.2010.07.001",
+        "title": "Catatonia is Hidden in Plain Sight Among Different Pediatric Disorders: A Review Article",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.clineuro.2025.109220",
+        "title": "Clinical and etiological characteristics of catatonic disorder due to another medical condition: A retrospective study from a tertiary care center",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.schres.2023.10.016",
+        "title": "Sulfur-containing amino acids and risk of schizophrenia",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Have sulfite levels or S-sulfocysteine ever been measured in autistic catatonia?",
+      "S-sulfocysteine and sulfite oxidase deficiency in autism spectrum disorder and catatonia",
+      "Catatonia in autism spectrum disorder clinical features assessment and treatment review",
+      "Sulfite oxidase deficiency catatonia psychiatric symptoms case report",
+      "Urinary sulfite excretion and sulfite oxidase activity in patients with catatonia or psychosis",
+      "S-sulfocysteine as a diagnostic biomarker for molybdenum cofactor deficiency and sulfite oxidase deficiency",
+      "Metabolic and biochemical abnormalities associated with catatonia in autism spectrum disorder",
+      "Autism-like behavioral phenotype in sulfite oxidase deficiency or molybdenum cofactor deficiency",
+      "A case of catatonia caused by sulfite oxidase deficiency or hyperammonemia in autism",
+      "Medical workup and causes of catatonia in children and adolescents",
+      "Is there any reported association between sulfite oxidase deficiency and catatonia?",
+      "Sulfite oxidase deficiency presenting with autistic features and developmental regression"
+    ],
+    "question": "have sulfite levels or s-sulfocysteine ever been tested in autistic cataonia?",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/have-sulfite-levels-or-s-93ed79a4"
   },
   "/help-me-back-the-statements-a33413b2": {
     "answered_at_utc": "2026-12-09T04:27:35.992Z",
@@ -3865,6 +4824,87 @@
     ],
     "url": "https://sci-bot.ru/literature-review-on-global-progress-4dbae904"
   },
+  "/literature-review-section-on-market-2353e001": {
+    "answered_at_utc": "2026-12-09T13:25:05.678Z",
+    "first_seen_utc": "2026-12-09T14:53:01Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.3389/fsufs.2024.1239433",
+        "title": "Trait preferences of sorghum and pearl millet value chain actors in Mali and Burkina Faso: a case for gender- responsive and demand-driven breeding",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.sciaf.2021.e00859",
+        "title": "Market participation and technology adoption: An application of a triple-hurdle model approach to improved sorghum varieties in Mali",
+        "year": 2021
+      },
+      {
+        "doi": "10.1186/2048-7010-3-9",
+        "title": "The role of varietal attributes on adoption of improved seed varieties: the case of sorghum in Kenya",
+        "year": 2014
+      },
+      {
+        "doi": "10.21475/ajcs.17.11.02.p127",
+        "title": "Breeding strategies to improve sorghum quality",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.fcr.2010.07.005",
+        "title": "Participatory variety development for sorghum in Burkina Faso: Farmers’ selection and farmers’ criteria",
+        "year": 2010
+      },
+      {
+        "doi": "10.1007/978-981-99-2427-1_12",
+        "title": "Knowledge and Innovation Approaches to Out Scale Sorghum Adoption in Africa",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/09064710.2021.1944297",
+        "title": "Assessment of sorghum production constraints and farmer preferences for sorghum variety in Uganda: implications for nutritional quality breeding",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/15228860802303868",
+        "title": "Farmers' Breeding of Sorghum [Sorghum bicolor (L.) Moench] in the Center of Diversity, Ethiopia: II. Selection Process, Criteria and Methods",
+        "year": 2008
+      },
+      {
+        "doi": "10.1080/23311932.2020.1722352",
+        "title": "Value creation and sorghum-based products: what synergetic actions are needed?",
+        "year": 2020
+      },
+      {
+        "doi": "10.1177/0030727020948967",
+        "title": "Confronting genetic gains with markets: Retrospective lessons from New Rice for Africa (NERICA) in Uganda",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jcs.2020.102955",
+        "title": "Identification of sorghum genotypes suitable for specific end uses: Semolina recovery and popping",
+        "year": 2020
+      },
+      {
+        "doi": "10.1111/j.1757-837x.2012.00145.x",
+        "title": "Development of a database on the quality attributes of released improved sorghum varieties and cultivars in southern Africa",
+        "year": 2012
+      }
+    ],
+    "queries": [
+      "Market-led breeding approaches for sorghum improvement addressing farmer and consumer preferences",
+      "Demand-led plant breeding and product profiles to align crop varieties with value chain actor preferences",
+      "Participatory variety selection and client-oriented sorghum breeding in West Africa value chains",
+      "Sorghum value chain market segmentation and product profiles for processing and brewing industries in Africa",
+      "Integrating market intelligence and consumer demand into crop breeding program design for smallholder crops",
+      "Sorghum grain quality and end-use traits important for processing, malting and food products in breeding"
+    ],
+    "question": "LITERATURE REVIEW SECTION  ON: Market-led sorghum breeding",
+    "topics": [
+      "agriculture",
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/literature-review-section-on-market-2353e001"
+  },
   "/lumping-of-markov-chains-as-c64d82c5": {
     "answered_at_utc": "2026-12-09T05:46:04.162Z",
     "first_seen_utc": "2026-12-09T05:49:56Z",
@@ -3997,6 +5037,114 @@
     ],
     "url": "https://sci-bot.ru/lumping-of-markov-chains-as-c64d82c5"
   },
+  "/neuroscience-of-music-therapy-for-ec4f9fd2": {
+    "answered_at_utc": "2026-12-09T13:08:30.065Z",
+    "first_seen_utc": "2026-12-09T14:53:01Z",
+    "lang": "he",
+    "papers": [
+      {
+        "doi": "10.1080/08098131.2023.2276584",
+        "title": "Trauma-informed music therapy: Theory and practice",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.aip.2025.102369",
+        "title": "Music therapy for psychological trauma: A theoretical integrative review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41582-022-00635-8",
+        "title": "Post-traumatic stress disorder: clinical and translational neuroscience from cells to circuits",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.xjmad.2024.100053",
+        "title": "Music interventions for posttraumatic stress disorder: A systematic review",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/14737175.2024.2359429",
+        "title": "The challenges and opportunities related to the therapeutic use of music in psychiatry",
+        "year": 2024
+      },
+      {
+        "doi": "10.1073/pnas.1301228110",
+        "title": "From perception to pleasure: Music and its neural substrates",
+        "year": 2013
+      },
+      {
+        "doi": "10.1073/pnas.1811878116",
+        "title": "Dopamine modulates the reward experiences elicited by music",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.aip.2018.06.002",
+        "title": "Affective and autonomic response to dynamic rhythmic entrainment: Mechanisms of a specific music therapy factor",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.ijpsycho.2025.113288",
+        "title": "Music therapy and vagally mediated heart rate variability: A systematic review and narrative synthesis",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.aip.2017.05.003",
+        "title": "Guided Imagery and Music with female military veterans: An intervention development study",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.aip.2024.102120",
+        "title": "Trauma-informed music therapy with adult survivors of intimate partner violence and sexual assault: A scoping review",
+        "year": 2024
+      },
+      {
+        "doi": "10.3389/fnhum.2015.00518",
+        "title": "The neurochemistry and social flow of singing: bonding and oxytocin",
+        "year": 2015
+      },
+      {
+        "doi": "10.3389/fnhum.2017.00430",
+        "title": "Choir versus Solo Singing: Effects on Mood, and Salivary Oxytocin and Cortisol Concentrations",
+        "year": 2017
+      },
+      {
+        "doi": "10.1093/mtp/miaf001",
+        "title": "Polyvagal Theory in Trauma-Informed Music Therapy Practice",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.neubiorev.2026.106585",
+        "title": "A multi-level meta-analysis of vagally-mediated heart rate variability and post-traumatic stress disorder",
+        "year": 2026
+      },
+      {
+        "doi": "10.1080/08098131.2019.1587785",
+        "title": "How is music processed? Tentative answers from cognitive neuroscience",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.aip.2007.09.002",
+        "title": "Drumming through trauma: Music therapy with post-traumatic soldiers",
+        "year": 2008
+      }
+    ],
+    "queries": [
+      "Neuroscience of music therapy for trauma: mechanisms, theory and interventions",
+      "Neural mechanisms of music intervention in post-traumatic stress disorder: amygdala, hippocampus and autonomic regulation",
+      "Music therapy interventions for post-traumatic stress disorder: randomized controlled trials of singing, drumming and music listening",
+      "Music-evoked emotion and reward: dopamine, amygdala and default mode network mechanisms of music-induced neuroplasticity",
+      "Rhythmic entrainment and autonomic nervous system regulation: music, heart rate variability and vagal tone in stress-related disorders",
+      "Guided Imagery and Music therapy for women with posttraumatic stress disorder: trauma script, physiological reactivity and heart rate variability",
+      "Group singing increases oxytocin and social bonding while reducing cortisol and stress",
+      "Polyvagal theory and neuroception of safety in trauma therapy: co-regulation, vagal pathways and music-based interventions"
+    ],
+    "question": "Neuroscience of music therapy for trauma. theory, practice and interventions.",
+    "topics": [
+      "Neuroscience",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/neuroscience-of-music-therapy-for-ec4f9fd2"
+  },
   "/piezoelectric-pvdf-trfe-membranes-has-4d211f6f": {
     "answered_at_utc": "2026-12-08T23:59:19.033Z",
     "first_seen_utc": "2026-12-09T00:08:39Z",
@@ -4114,6 +5262,93 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/piezoelectric-pvdf-trfe-membranes-has-4d211f6f"
+  },
+  "/point-me-towards-recent-advances-76632930": {
+    "answered_at_utc": "2026-12-09T14:14:22.923Z",
+    "first_seen_utc": "2026-12-09T14:53:01Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1613/jair.1523",
+        "title": "LexRank: Graph-based Lexical Centrality as Salience in Text Summarization",
+        "year": 2004
+      },
+      {
+        "doi": "10.1109/mlcss57186.2022.00057",
+        "title": "An Empirical and Comparative Study of Graph based Summarization Algorithms",
+        "year": 2022
+      },
+      {
+        "doi": "10.1145/3404835.3463111",
+        "title": "Unsupervised Extractive Text Summarization with Distance-Augmented Sentence Graphs",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.eswa.2020.114152",
+        "title": "An unsupervised method for extractive multi-document summarization based on centroid approach and sentence embeddings",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s11192-024-05055-7",
+        "title": "Using word embedding to detect keywords in texts modeled as complex networks",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10489-025-06579-y",
+        "title": "Enhancing keyphrase extraction from long scientific documents using graph embeddings",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/tcds.2024.3519181",
+        "title": "Adaptive Multidocument Summarization Via Graph Representation Learning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jestch.2025.102127",
+        "title": "Enhancing extractive multi-documents summarization with a novel dominating set model for semantic relationship detection",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s41060-025-01001-9",
+        "title": "Methods and evaluation in unsupervised keyphrase prediction: a survey",
+        "year": 2026
+      },
+      {
+        "doi": "10.1109/iri66576.2025.00021",
+        "title": "LLM-Rank: An Unsupervised Keyword Extraction Method Using Local Large Language Models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10462-024-10828-w",
+        "title": "Graphs in clusters: a hybrid approach to unsupervised extractive long document summarization using language models",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/ijcnn54540.2023.10191124",
+        "title": "Topic-Aware Modeling for Unsupervised Extractive Summarization",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11042-023-16199-8",
+        "title": "Graph-based extractive text summarization based on single document",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Recent advances in TextRank and LexRank graph-based text summarization algorithms",
+      "Replacing bag-of-words similarity with sentence embeddings in TextRank for unsupervised extractive summarization",
+      "Improving graph-based keyword extraction with contextualized word embeddings and graph neural networks",
+      "Combining large language models with graph-based sentence centrality for multi-document summarization",
+      "Comparing large language models with unsupervised graph-based ranking for keyword and keyphrase extraction",
+      "Positional sentence centrality with BERT directed sentence graph for unsupervised extractive summarization PACSUM",
+      "Graph-based sentence ranking to compress documents for retrieval-augmented generation contexts",
+      "Survey of graph-based extractive text summarization methods and future research directions"
+    ],
+    "question": "point me towards  recent advances related to the algorithms lexrank and textrank",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/point-me-towards-recent-advances-76632930"
   },
   "/preys-of-the-torpedo-marmorata-1c963b10": {
     "answered_at_utc": "2026-12-09T09:23:09.723Z",
@@ -4305,6 +5540,82 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/provide-the-best-papers-related-4fdb93a8"
+  },
+  "/psychological-stress-and-chronic-illness-11bc4ba2": {
+    "answered_at_utc": "2026-12-09T14:07:53.082Z",
+    "first_seen_utc": "2026-12-09T14:53:01Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1177/1559827610395467",
+        "title": "Chronic Stress, Immune Dysregulation, and Health",
+        "year": 2011
+      },
+      {
+        "doi": "10.1093/eurpub/ckt007",
+        "title": "Stressful life events and the onset of chronic diseases among Australian adults: findings from a longitudinal survey",
+        "year": 2013
+      },
+      {
+        "doi": "10.1080/10410231003773334",
+        "title": "Functions of Loneliness, Social Support, Health Behaviors, and Stress in Association With Poor Health",
+        "year": 2010
+      },
+      {
+        "doi": "10.1093/eurpub/ckw120",
+        "title": "Associations between social support and depressive symptoms: social causation or social selection—or both?",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/08870446.2019.1675659",
+        "title": "Conceptualizing and intervening on affective determinants of health behaviour",
+        "year": 2019
+      },
+      {
+        "doi": "10.1111/aphw.12299",
+        "title": "Associations between positively valenced affect and health behaviors vary by arousal",
+        "year": 2021
+      },
+      {
+        "doi": "10.1111/spc3.12378",
+        "title": "Stress and eating: Definitions, findings, explanations, and implications",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.ygcen.2023.114246",
+        "title": "Do categorically distinct stressors alter the attention to visual food cues?",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41562-023-01617-6",
+        "title": "A systematic review and meta-analysis of 90 cohort studies of social isolation, loneliness and mortality",
+        "year": 2023
+      },
+      {
+        "doi": "10.1177/1745691614568352",
+        "title": "Loneliness and Social Isolation as Risk Factors for Mortality",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.cpr.2008.09.002",
+        "title": "Integrating co-morbid depression and chronic physical disease management: Identifying and resolving failures in self-regulation",
+        "year": 2008
+      }
+    ],
+    "queries": [
+      "How does psychological stress contribute to the development and progression of chronic illness?",
+      "How do social relationships, loneliness and social support influence mental health outcomes?",
+      "How do positive and negative affective states shape health-related behaviors such as physical activity, diet and sleep?",
+      "Does psychological stress change eating behavior and food choice through cortisol and reward pathways?",
+      "Loneliness and social isolation as risk factors for mortality: meta-analytic evidence",
+      "How does comorbid depression affect self-management and treatment adherence in chronic physical illness?"
+    ],
+    "question": "psychological stress and chronic illness, social and relational determinants of mental health, and the mechanisms linking affective experiences with health-related behavior",
+    "topics": [
+      "Psychology",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/psychological-stress-and-chronic-illness-11bc4ba2"
   },
   "/que-vaut-le-composite-g-33660217": {
     "answered_at_utc": "2026-12-09T12:40:46.885Z",
@@ -5774,6 +7085,18 @@
       "Humanities"
     ],
     "url": "https://sci-bot.ru/what-is-the-current-understanding-69daae83"
+  },
+  "/what-you-can-do-d46887c7": {
+    "answered_at_utc": "2026-12-09T13:34:46.770Z",
+    "first_seen_utc": "2026-12-09T14:53:01Z",
+    "lang": "en",
+    "papers": [],
+    "queries": [],
+    "question": "what you can do",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/what-you-can-do-d46887c7"
   },
   "/write-a-concise-quantitative-technical-1f772650": {
     "answered_at_utc": "2026-12-09T00:23:33.886Z",
