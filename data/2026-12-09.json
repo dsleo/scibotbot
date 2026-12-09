@@ -1078,6 +1078,138 @@
     ],
     "url": "https://sci-bot.ru/is-it-better-to-learn-daa8d0fe"
   },
+  "/lumping-of-markov-chains-as-c64d82c5": {
+    "answered_at_utc": "2026-12-09T05:46:04.162Z",
+    "first_seen_utc": "2026-12-09T05:49:56Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1017/s0021900200107338",
+        "title": "Exact and ordinary lumpability in finite Markov chains",
+        "year": 1994
+      },
+      {
+        "doi": "10.1109/acc.2009.5160607",
+        "title": "An information-theoretic framework to aggregate a Markov chain",
+        "year": 2009
+      },
+      {
+        "doi": "10.1109/isit.2014.6875280",
+        "title": "The Blackwell relation defines no lattice",
+        "year": 2014
+      },
+      {
+        "doi": "10.1109/allerton.2012.6483389",
+        "title": "A fundamental limitation to the reduction of Markov chains via aggregation",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.peva.2024.102464",
+        "title": "Formal error bounds for the state space reduction of Markov chains",
+        "year": 2025
+      },
+      {
+        "doi": "10.1214/aos/1028674836",
+        "title": "The statistical work of Lucien Le Cam",
+        "year": 2002
+      },
+      {
+        "doi": "10.1017/s0021900200004459",
+        "title": "Two Remarks on Blackwell's Theorem",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/0165-4896(94)00767-3",
+        "title": "On the structure of Blackwell's equivalence classes of information systems",
+        "year": 1995
+      },
+      {
+        "doi": "10.1007/s11203-015-9117-x",
+        "title": "Asymptotic equivalence of discretely observed diffusion processes and their Euler scheme: small variance case",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/tac.1986.1104103",
+        "title": "Sufficient sequences and state-space models for random processes",
+        "year": 1986
+      },
+      {
+        "doi": "10.1017/s0021900200012018",
+        "title": "Lumpings of Markov Chains, Entropy Rate Preservation, and Higher-Order Lumpability",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.geb.2017.12.008",
+        "title": "Blackwell's informativeness theorem using diagrams",
+        "year": 2018
+      },
+      {
+        "doi": "10.3982/ecta11127",
+        "title": "Comment on \"The Law of Large Demand for Information\"",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/s0165-4896(03)00004-0",
+        "title": "Sufficiency in Blackwell’s theorem",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/j.physa.2019.123661",
+        "title": "A coarse-grained Markov chain is a hidden Markov model",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/s0165-4896(03)00083-0",
+        "title": "Information is not about measurability",
+        "year": 2004
+      },
+      {
+        "doi": "10.1524/stnd.2011.1068",
+        "title": "Comparison of Markov processes via infinitesimal generators",
+        "year": 2011
+      },
+      {
+        "doi": "10.3150/12-bej500",
+        "title": "Statistical convergence of Markov experiments to diffusion limits",
+        "year": 2014
+      },
+      {
+        "doi": "10.1109/itw.2013.6691265",
+        "title": "Information-preserving Markov aggregation",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "Is lumpability of a Markov chain equivalent to the partition of states being a sufficient statistic for the future?",
+      "Lumpable partition as a sufficient statistic for the future of a Markov chain, aggregation and information loss in stochastic processes",
+      "Blackwell's order of experiments as garbling by a Markov kernel and the lattice of partitions under refinement",
+      "Le Cam deficiency distance used to bound the error of approximate aggregation of Markov chains and model reduction",
+      "Le Cam deficiency between Markov kernels and approximate sufficiency for stochastic processes",
+      "Survey of Le Cam deficiency and comparison of statistical experiments with applications to stochastic processes",
+      "Comparing information structures in Markov decision processes using Blackwell's order of experiments",
+      "Refinement order on partitions coincides with Blackwell informativeness and partitions form a lattice",
+      "Asymptotic equivalence in Le Cam's sense between a stochastic process and a simplified approximating model",
+      "Causal states are the minimal sufficient statistic of a stochastic process and predictive equivalence relates to lumpability",
+      "Lumping a Markov chain means the coarse-grained process is a sufficient statistic for the fine-grained state's future",
+      "Statistical sufficiency interpretation of strong lumpability in the sense of Kemeny and Snell",
+      "For deterministic information structures Blackwell dominance is equivalent to refinement of the partitions",
+      "Gurvits and Ledoux lumping of Markov chains nowhere dense invariant subspaces higher order lumpability",
+      "Sufficiency in Blackwell's theorem and the relation between garbling and sufficient statistics",
+      "Blackwell order restricted to deterministic statistics equals refinement and the partitions form a lattice under join and meet",
+      "Are finer partitions of the state space always more informative in Blackwell's sense for a decision maker?",
+      "Comparing a Markov chain experiment with the experiment induced by an aggregation using Blackwell order or deficiency",
+      "Quantifying the error of a Markov chain approximation with the Le Cam distance between transition kernels",
+      "An order between Markov processes and Markov kernels analogous to Blackwell's order of experiments for comparing dynamics",
+      "Does state aggregation of a Markov decision process preserve the value of information in Blackwell's order?",
+      "Bounding the error of a reduced Markov chain model in the sense of Blackwell informativeness for optimal control"
+    ],
+    "question": "Lumping of Markov chains as statistical sufficiency; Blackwell's order and Le Cam's deficiency for approximate aggregation\nKnown but not held (do not re-report): Blackwell 1953, Equivalent comparisons of experiments; Le Cam 1964, Sufficiency and approximate sufficiency; Mariucci 2016, Le Cam theory on the comparison of statistical models.\n(1) Where is lumpability or exact aggregation of a Markov chain treated as sufficiency of a statistic (the block process carries all the information the state has about the coarse future)?\n(2) Is Le Cam's deficiency distance, or Blackwell's order of experiments (garbling by a Markov kernel), used to measure or bound the error of approximate aggregation of Markov chains or of reduced models of dynamical systems?\n(3) Any result relating the lattice of partitions under refinement to Blackwell's order.\nCounts as an answer: the theorem or section with a short quote, per sub-question, or NOT FOUND.\nOutput rules: (A) answer each sub-question FOUND (citation + theorem / section number + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 30 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English.",
+    "topics": [
+      "Mathematics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/lumping-of-markov-chains-as-c64d82c5"
+  },
   "/piezoelectric-pvdf-trfe-membranes-has-4d211f6f": {
     "answered_at_utc": "2026-12-08T23:59:19.033Z",
     "first_seen_utc": "2026-12-09T00:08:39Z",
