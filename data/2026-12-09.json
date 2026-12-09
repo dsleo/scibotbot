@@ -5269,6 +5269,110 @@
     ],
     "url": "https://sci-bot.ru/i-am-researching-the-use-8ac65a80"
   },
+  "/i-am-writing-a-masters-9f122379": {
+    "answered_at_utc": "2026-12-09T21:16:50.576Z",
+    "first_seen_utc": "2026-12-09T21:23:04Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s11263-023-01942-3",
+        "title": "Image and Object Geo-Localization",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/13658816.2026.2613291",
+        "title": "Georeferencing complex relative locality descriptions with large language models",
+        "year": 2026
+      },
+      {
+        "doi": "10.1080/17538947.2025.2480268",
+        "title": "Evaluating large language models on geospatial tasks: a multiple geospatial task benchmarking study",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/13658816.2026.2623524",
+        "title": "Beyond the geotag: assessing implicit geoprivacy risks in visual user-generated content",
+        "year": 2026
+      },
+      {
+        "doi": "10.1109/wacv57701.2024.00069",
+        "title": "Can Vision-Language Models be a Good Guesser? Exploring VLMs for Times and Location Reasoning",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s00146-025-02422-7",
+        "title": "Exploring automation bias in human–AI collaboration: a review and implications for explainable AI",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.chbah.2024.100099",
+        "title": "The efficiency-accountability tradeoff in AI integration: Effects on human performance and over-reliance",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/cvpr52733.2024.01367",
+        "title": "Compositional Chain-of-Thought Prompting for Large Multimodal Models",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s42256-024-00963-y",
+        "title": "Visual cognition in multimodal large language models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/edm65517.2025.11096692",
+        "title": "Osint Analysis Through Geolocation and Imagery: Practical Approaches",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/tgrs.2025.3606214",
+        "title": "Benchmarking and Enhancing Geospatial Visual Reasoning Over Street Maps",
+        "year": 2025
+      },
+      {
+        "doi": "10.1609/aaai.v34i01.5390",
+        "title": "Protecting Geolocation Privacy of Photo Collections",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/bigdata55660.2022.10020932",
+        "title": "Image Geolocation by Non-Expert Crowd Workers with an Expert Strategy",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/cvpr52729.2023.01475",
+        "title": "GeoNet: Benchmarking Unsupervised Adaptation across Geographies",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10707-026-00582-2",
+        "title": "Geo-localization under viewpoint rotation: addressing direction inconsistencies with contrastive learning",
+        "year": 2026
+      }
+    ],
+    "queries": [
+      "Image geolocation prediction using deep learning and large language models",
+      "Evaluating multimodal large language models on worldwide image geolocation benchmarks",
+      "Open-source intelligence verification of user-generated photographs geolocation for human rights investigations",
+      "Can large vision-language models guess the country and city where a photograph was taken",
+      "Overreliance and automation bias when humans make decisions with AI assistance",
+      "Chain-of-thought prompting improves reasoning performance of multimodal large language models on visual tasks",
+      "verification of open source evidence in armed conflict investigations using geolocation of videos and satellite imagery",
+      "retrieval augmented generation combining visual retrieval with multimodal reasoning for street-level image geolocation",
+      "predicting GPS coordinates of photographs with neural networks trained on geotagged image databases",
+      "how accurately can automated systems localize an image at country city and street level accuracy metrics",
+      "comparison of general-purpose multimodal assistant and specialized geo-localization model for locating photos",
+      "location privacy leakage from social media photographs and countermeasures such as image obfuscation",
+      "GeoGuessr-style image geolocation game performance of artificial intelligence versus human experts",
+      "geographic bias and uneven performance of computer vision models across regions of the world"
+    ],
+    "question": "I am writing a master's thesis on multimodal large language models (MLLMs) as decision support for photo geolocation in OSINT. \n\nFind the most relevant peer-reviewed papers (preferably 2019–2026, plus key classic works) on: (1) geolocation as a verification step in OSINT, (2) image geolocation accuracy of MLLMs and specialised models, (3) chain-of-thought or structured prompting in visual tasks, (4) overreliance and automation bias in human-AI decision making, (5) privacy risks of location inference from photos.",
+    "topics": [
+      "Computer science",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/i-am-writing-a-masters-9f122379"
+  },
   "/i-needto-get-good-quality-1d6f50a0": {
     "answered_at_utc": "2026-12-09T16:19:43.194Z",
     "first_seen_utc": "2026-12-09T16:21:44Z",
