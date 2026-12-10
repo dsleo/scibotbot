@@ -3697,5 +3697,94 @@
       "History"
     ],
     "url": "https://sci-bot.ru/write-about-the-booklet-that-af5d7503"
+  },
+  "/zebrafish-xenograft-of-human-cells-979f7675": {
+    "answered_at_utc": "2026-12-10T09:50:00.654Z",
+    "first_seen_utc": "2026-12-10T09:58:02Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.12688/f1000research.16659.1",
+        "title": "Embryonic zebrafish xenograft assay of human cancer metastasis",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.xpro.2022.101380",
+        "title": "Injection of human neuroblastoma cells into neural crest streams in live zebrafish embryos",
+        "year": 2022
+      },
+      {
+        "doi": "10.1038/s44385-025-00016-y",
+        "title": "Automated microinjection for zebrafish xenograft models",
+        "year": 2025
+      },
+      {
+        "doi": "10.3390/cells9091978",
+        "title": "Modeling Cancer Using Zebrafish Xenografts: Drawbacks for Mimicking the Human Microenvironment",
+        "year": 2020
+      },
+      {
+        "doi": "10.3791/55007",
+        "title": "Testing the Vascular Invasive Ability of Cancer Cells in Zebrafish (Danio Rerio)",
+        "year": 2016
+      },
+      {
+        "doi": "10.1186/s13046-021-02173-5",
+        "title": "Zebrafish xenograft model for studying mechanism and treatment of non-small cell lung cancer brain metastasis",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.mex.2023.102107",
+        "title": "The influence of microinjection parameters on cell survival and procedure efficiency",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.mex.2021.101418",
+        "title": "Microinjection quality control in zebrafish model for genetic manipulations",
+        "year": 2021
+      },
+      {
+        "doi": "10.1089/zeb.2017.1425",
+        "title": "A Simple and Inexpensive Microinjection System for Zebrafish Embryos and Larvae",
+        "year": 2017
+      },
+      {
+        "doi": "10.1111/j.1749-6632.2012.06575.x",
+        "title": "Zebrafish xenografts as a tool for in vivo studies on human cancer",
+        "year": 2012
+      },
+      {
+        "doi": "10.3390/biology10040252",
+        "title": "The Zebrafish Xenograft Models for Investigating Cancer and Cancer Therapeutics",
+        "year": 2021
+      },
+      {
+        "doi": "10.3390/mi10010007",
+        "title": "A Review of Automated Microinjection of Zebrafish Embryos",
+        "year": 2018
+      },
+      {
+        "doi": "10.3791/60996",
+        "title": "Drug Screening of Primary Patient Derived Tumor Xenografts in Zebrafish",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41698-023-00386-9",
+        "title": "Refined high-content imaging-based phenotypic drug screening in zebrafish xenografts",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "zebrafish xenograft microinjection of human cancer cells into embryo yolk sac methodology",
+      "preparation and calibration of glass capillary microinjection needles for zebrafish embryo cell transplantation",
+      "micropipette puller settings needle tip diameter for injecting human tumor cells into zebrafish yolk sac pressure injection volume nanoliters",
+      "general protocol for microinjection in zebrafish embryos and larvae: equipment, needle holder, injection pressure, troubleshooting",
+      "zebrafish patient-derived xenograft protocol for personalized drug screening: dissociation of tumor biopsies and injection into larvae"
+    ],
+    "question": "Zebrafish Xenograft of human cells, micro injection needles preparation.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/zebrafish-xenograft-of-human-cells-979f7675"
   }
 }
