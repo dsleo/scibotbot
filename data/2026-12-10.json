@@ -1,0 +1,174 @@
+{
+  "/multi-pitch-estimation-music-transcription-9b64eaa1": {
+    "answered_at_utc": "2026-12-10T00:14:24.966Z",
+    "first_seen_utc": "2026-12-10T00:15:04Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/icassp.1998.679645",
+        "title": "Multi-pitch estimation for polyphonic musical signals",
+        "year": null
+      },
+      {
+        "doi": "10.1016/j.asoc.2026.114643",
+        "title": "Multimodal transformers for image and audio polyphonic music transcription",
+        "year": 2026
+      },
+      {
+        "doi": "10.1186/s13636-018-0132-x",
+        "title": "Piano multipitch estimation using sparse coding embedded deep learning",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/ssci44817.2019.9003037",
+        "title": "Robust Multipitch Estimation of Piano Sounds Using Deep Spiking Neural Networks",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/taslp.2014.2387388",
+        "title": "Multiple F0 Estimation and Source Clustering of Polyphonic Music Audio Using PLCA and HMRFs",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/aspaa.1999.810864",
+        "title": "Polyphonic pitch tracking using joint Bayesian estimation of multiple frame parameters",
+        "year": null
+      },
+      {
+        "doi": "10.1109/taslpro.2025.3544090",
+        "title": "Multitask Frequency-Time Feature-Wise Linear Modulation for Piano Transcription With Pedal",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icassp.2012.6287832",
+        "title": "Polyphonic piano note transcription with recurrent neural networks",
+        "year": 2012
+      },
+      {
+        "doi": "10.1109/taslp.2020.3030482",
+        "title": "Multi-Instrument Automatic Music Transcription With Self-Attention-Based Instance Segmentation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/mmsp.2010.5661985",
+        "title": "Improving multiple-F0 estimation by onset detection for polyphonic music transcription",
+        "year": 2010
+      },
+      {
+        "doi": "10.1109/msp.2018.2869928",
+        "title": "Automatic Music Transcription: An Overview",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/ism.2010.54",
+        "title": "Automatic Transcription for Music with Two Timbres from Monaural Sound Source",
+        "year": 2010
+      },
+      {
+        "doi": "10.1109/apsipaasc63619.2025.10848971",
+        "title": "Real-Time Monophonic Dual-Pitch Extraction Model",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "multi-pitch estimation for automatic music transcription of polyphonic signals",
+      "deep neural network multi-pitch estimation of piano music using spectrogram",
+      "probabilistic latent component analysis for multiple pitch estimation of polyphonic music using spectral templates",
+      "high-resolution piano transcription with pedal using regression-based neural network and semi-supervised learning",
+      "instrument-agnostic automatic music transcription for multiple instruments with transformer and synthetic data",
+      "automatic music transcription overview of challenges progress and perspectives for polyphonic signals",
+      "transcribing two simultaneous melodic voices in a duet by streaming pitches with harmonic and timbre cues"
+    ],
+    "question": "Multi-pitch estimation (music transcription with two voices at once)",
+    "topics": [
+      "Computer science",
+      "Arts"
+    ],
+    "url": "https://sci-bot.ru/multi-pitch-estimation-music-transcription-9b64eaa1"
+  },
+  "/what-are-the-known-thinking-f6c565e8": {
+    "answered_at_utc": "2026-12-10T00:08:05.317Z",
+    "first_seen_utc": "2026-12-10T00:15:04Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1056/aics2400639",
+        "title": "Cognitive Biases and Artificial Intelligence",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/17470919.2019.1696225",
+        "title": "The negativity bias, revisited: Evidence from neuroscience measures and an individual differences approach",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s41562-024-01823-w",
+        "title": "Bayes versus bias in human reasoning",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/j.1467-9280.2006.01704.x",
+        "title": "The Anchoring-and-Adjustment Heuristic",
+        "year": 2006
+      },
+      {
+        "doi": "10.1177/1745691612454303",
+        "title": "Hindsight Bias",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.paid.2018.07.033",
+        "title": "Dimensions of decision-making: An evidence-based classification of heuristics and biases",
+        "year": 2019
+      },
+      {
+        "doi": "10.1177/0963721413480174",
+        "title": "Myside Bias, Rational Thinking, and Intelligence",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.cub.2011.10.030",
+        "title": "The optimism bias",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/0010-0285(73)90033-9",
+        "title": "Availability: A heuristic for judging frequency and probability",
+        "year": 1973
+      },
+      {
+        "doi": "10.1037/0033-2909.117.1.21",
+        "title": "The correspondence bias.",
+        "year": 1995
+      },
+      {
+        "doi": "10.1038/s41562-025-02253-y",
+        "title": "Systematic review and meta-analysis of educational approaches to reduce cognitive biases among students",
+        "year": 2025
+      },
+      {
+        "doi": "10.1509/jmkr.42.2.119.62292",
+        "title": "The Boundaries of Loss Aversion",
+        "year": 2005
+      }
+    ],
+    "queries": [
+      "What are the main cognitive biases that affect human judgment and decision making?",
+      "Negativity bias in attention, memory and decision making: evidence and mechanisms",
+      "Confirmation bias and motivated reasoning in belief formation and information seeking",
+      "The anchoring effect and insufficient adjustment in numerical judgment",
+      "Hindsight bias knowing what happened makes people overconfident about predictability of outcomes",
+      "A review and taxonomy of cognitive biases in judgment and decision making",
+      "Myside bias and confirmation bias in thinking and reasoning review",
+      "Optimism bias: people underestimate their own risk of negative events compared with others",
+      "Availability heuristic and ease of retrieval influencing judgments of frequency and risk",
+      "The fundamental attribution error and the correspondence bias in social judgment",
+      "Framing effects and loss aversion in prospect theory: gains versus losses in risky choice"
+    ],
+    "question": "what are the known thinking biases that people can have, such as the negativity bias, etc.",
+    "topics": [
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/what-are-the-known-thinking-f6c565e8"
+  }
+}
