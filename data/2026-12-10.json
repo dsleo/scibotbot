@@ -2211,6 +2211,80 @@
     ],
     "url": "https://sci-bot.ru/lactic-acid-vs-citric-acid-d2fa440b"
   },
+  "/mirna-and-sirna-80bc287e": {
+    "answered_at_utc": "2026-12-10T09:44:58.781Z",
+    "first_seen_utc": "2026-12-10T09:48:13Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.cell.2009.01.035",
+        "title": "Origins and Mechanisms of miRNAs and siRNAs",
+        "year": 2009
+      },
+      {
+        "doi": "10.1038/mtna.2015.23",
+        "title": "siRNA Versus miRNA as Therapeutics for Gene Silencing",
+        "year": 2015
+      },
+      {
+        "doi": "10.1093/nar/gkab1256",
+        "title": "Reexamining assumptions about miRNA-guided gene silencing",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jmb.2017.07.018",
+        "title": "Structural Foundations of RNA Silencing by Argonaute",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/nsmb.1673",
+        "title": "Structural insights into RNA processing by the human RISC-loading complex",
+        "year": 2009
+      },
+      {
+        "doi": "10.1080/17425247.2023.2251890",
+        "title": "siRNA therapeutics: insights, challenges, remedies and future prospects",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11033-023-08749-y",
+        "title": "Advances in siRNA delivery approaches in cancer therapy: challenges and opportunities",
+        "year": 2023
+      },
+      {
+        "doi": "10.1186/gb-2011-12-4-221",
+        "title": "Vive la différence: biogenesis and evolution of microRNAs in plants and animals",
+        "year": 2011
+      },
+      {
+        "doi": "10.1126/science.1159151",
+        "title": "Widespread Translational Inhibition by Plant miRNAs and siRNAs",
+        "year": 2008
+      },
+      {
+        "doi": "10.1038/s41587-024-02480-0",
+        "title": "What will it take to get miRNA therapies to market?",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.xcrm.2025.102057",
+        "title": "Challenges and opportunities in microRNA-based cancer therapeutics",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "What are the differences between miRNA and siRNA in biogenesis and mechanism of gene silencing?",
+      "How does the structure of Argonaute and Dicer enable guide strand selection and target cleavage?",
+      "What is the clinical status of siRNA therapeutics and how are they delivered and chemically modified?",
+      "How do plant miRNA and trans-acting siRNA pathways differ from animal RNA silencing?",
+      "What are the therapeutic strategies based on miRNA mimics and inhibitors and their clinical challenges?"
+    ],
+    "question": "miRNA and siRNA",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/mirna-and-sirna-80bc287e"
+  },
   "/multi-pitch-estimation-music-transcription-9b64eaa1": {
     "answered_at_utc": "2026-12-10T00:14:24.966Z",
     "first_seen_utc": "2026-12-10T00:15:04Z",
