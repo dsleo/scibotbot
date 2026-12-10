@@ -551,6 +551,84 @@
     ],
     "url": "https://sci-bot.ru/averything-i-have-to-know-ac02ac0a"
   },
+  "/body-measurement-for-children-aged-e3a116ec": {
+    "answered_at_utc": "2026-12-10T19:22:00.769Z",
+    "first_seen_utc": "2026-12-10T19:32:23Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.ergon.2017.05.008",
+        "title": "Anthropometry of Indonesian Sundanese children and the development of clothing size system for Indonesian Sundanese children aged 6–10 year",
+        "year": 2017
+      },
+      {
+        "doi": "10.1088/1757-899x/459/1/012073",
+        "title": "Analysis of body differences for the design of children’s clothing",
+        "year": 2018
+      },
+      {
+        "doi": "10.2471/blt.07.043497",
+        "title": "Development of a WHO growth reference for school-aged children and adolescents",
+        "year": 2007
+      },
+      {
+        "doi": "10.1155/2018/9203039",
+        "title": "First Ukrainian Growth References for Height, Weight, and Body Mass Index for Children and Adolescents Aged 7 to 18 Years",
+        "year": 2018
+      },
+      {
+        "doi": "10.1111/j.1651-2227.2006.tb02374.x",
+        "title": "Reliability of anthropometric measurements in the WHO Multicentre Growth Reference Study",
+        "year": 2006
+      },
+      {
+        "doi": "10.1001/jamapediatrics.2019.1545",
+        "title": "Accuracy of Parent-Measured and Parent-Estimated Heights and Weights in Determining Child Weight Status",
+        "year": 2019
+      },
+      {
+        "doi": "10.1210/clinem/dgz195",
+        "title": "International Waist Circumference Percentile Cutoffs for Central Obesity in Children and Adolescents Aged 6 to 18 Years",
+        "year": 2019
+      },
+      {
+        "doi": "10.1371/journal.pone.0132891",
+        "title": "Percentile Curves for Anthropometric Measures for Canadian Children and Youth",
+        "year": 2015
+      },
+      {
+        "doi": "10.1038/s41430-021-00938-x",
+        "title": "Digital anthropometric evaluation of young children: comparison to results acquired with conventional anthropometry",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/03014460210162019",
+        "title": "Influence of knowledge, training and experience of observers on the reliability of anthropometric measurements in children",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/s0022-3476(50)80021-5",
+        "title": "Body size norms for children four to eight years of age",
+        "year": 1950
+      },
+      {
+        "doi": "10.1080/09718923.2009.11892690",
+        "title": "An Anthropometric Study on Sri Lankan School Children for Developing Clothing Sizes",
+        "year": 2009
+      }
+    ],
+    "queries": [
+      "anthropometric body measurements of children aged 4 to 8 years old for clothing sizing",
+      "growth reference charts for height, weight and body mass index in school-aged children aged five to nineteen years",
+      "reliability and measurement error of anthropometric measurements such as height, waist circumference and skinfolds in children",
+      "waist circumference percentile reference values and central obesity in children aged five to eighteen years"
+    ],
+    "question": "body measurement for children aged 4-8 year old",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/body-measurement-for-children-aged-e3a116ec"
+  },
   "/can-you-find-all-papers-514d76b1": {
     "answered_at_utc": "2026-12-10T17:49:13.077Z",
     "first_seen_utc": "2026-12-10T17:50:23Z",
@@ -2577,6 +2655,92 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/flight-computer-and-navigation-software-4bcaefb4"
+  },
+  "/floor-plan-or-architectural-drawing-7bd70dc6": {
+    "answered_at_utc": "2026-12-10T19:25:59.642Z",
+    "first_seen_utc": "2026-12-10T19:32:23Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1145/3386569.3392391",
+        "title": "Graph2Plan",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.autcon.2021.104039",
+        "title": "Exploring graph neural networks for semantic enrichment: Room type classification",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.eswa.2025.127018",
+        "title": "Framework for the automated generation of 2-dimensional architectural drawings from building information models using deep learning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/yac57282.2022.10023917",
+        "title": "A Mechanical CAD Drawings Retrieval Method Based on Text and Image Information",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/iccv.2017.241",
+        "title": "Raster-to-Vector: Revisiting Floorplan Transformation",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/cvpr52729.2023.00137",
+        "title": "VectorFloorSeg: Two-Stream Graph Attention Network for Vectorized Roughcast Floorplan Segmentation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jobe.2023.106378",
+        "title": "Floor plan recommendation system using graph neural network with spatial relationship dataset",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.autcon.2024.105374",
+        "title": "Residential floor plans: Multi-conditional automatic generation using diffusion models",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/tvcg.2021.3126478",
+        "title": "ActFloor-GAN: Activity-Guided Adversarial Networks for Human-Centric Floorplan Design",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s13369-023-07672-5",
+        "title": "An Interactive Floor Plan Image Retrieval Framework Based on Structural Features",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/gcon58516.2023.10183597",
+        "title": "FLEXNet: Learning Deep Features Using Autoencoders for Floor Plan Image Retrieval",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.autcon.2024.105649",
+        "title": "Semantic floorplan segmentation using self-constructing graph networks",
+        "year": 2024
+      },
+      {
+        "doi": "10.3390/ijgi10020097",
+        "title": "Framework for Indoor Elements Classification via Inductive Learning on Floor Plan Graphs",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "How are floor plans represented for machine learning, using graph neural networks and embeddings?",
+      "Learning embeddings of CAD models and engineering drawings for retrieval and similarity assessment",
+      "Raster-to-vector floor plan recognition converting images into graphs of rooms and walls with deep learning",
+      "House-GAN relational generative adversarial network for graph-constrained floor plan layout generation",
+      "Graph representation learning of building information models for downstream machine learning tasks such as classification and retrieval",
+      "Deep feature embedding based retrieval of similar floor plan images by structural and topological similarity",
+      "Symbol spotting and semantic understanding of vector CAD floor plan drawings with graph neural networks"
+    ],
+    "question": "(\"floor plan\" OR \"architectural drawing\" OR \"CAD drawing\") AND (\"representation learning\" OR embedding OR \"graph neural network\")",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/floor-plan-or-architectural-drawing-7bd70dc6"
   },
   "/fouille-la-littrature-scientifique-les-7bcfbee8": {
     "answered_at_utc": "2026-12-10T14:41:17.130Z",
@@ -7262,6 +7426,98 @@
       "Economics"
     ],
     "url": "https://sci-bot.ru/revue-de-littrature-sur-les-24188512"
+  },
+  "/self-reported-vs-diagnosed-neurodivergence-893630d0": {
+    "answered_at_utc": "2026-12-10T19:26:44.798Z",
+    "first_seen_utc": "2026-12-10T19:32:23Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/19359705.2024.2446183",
+        "title": "Self-reported lifetime ADHD diagnosis and sexual and gender minority identities in college students",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10803-022-05822-6",
+        "title": "Contrasting Views of Autism Spectrum Traits in Adults, Especially in Self-Reports vs. Informant-Reports for Women High in Autism Spectrum Traits",
+        "year": 2022
+      },
+      {
+        "doi": "10.1177/13623613241297222",
+        "title": "Self-identification of autism: Why some autistic adults lack a clinical diagnosis and why this matters for inclusion",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s44220-025-00385-8",
+        "title": "Phenotypic divergence between individuals with self-reported autistic traits and clinically ascertained autism",
+        "year": 2025
+      },
+      {
+        "doi": "10.1089/aut.2019.0069",
+        "title": "Autism Identity and the “Lost Generation”: Structural Validation of the Autism Spectrum Identity Scale and Comparison of Diagnosed and Self-Diagnosed Adults on the Autism Spectrum",
+        "year": 2020
+      },
+      {
+        "doi": "10.1097/nmd.0000000000000870",
+        "title": "Are Adult ADHD Patients Good Informants of Their Symptoms? A Qualitative Literature Review of Concordance Between Clinician and Self-Report ADHD Symptoms",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s10862-024-10152-1",
+        "title": "Examining Concordance Between the Clinical Assessment of Attention Deficit-Adult and the Barkley Adult ADHD Rating Scale-IV in a Sample of Adults Referred for ADHD",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11013-024-09888-y",
+        "title": "Negotiating Normalcy: Epistemic Errors in Self-Diagnosing Late-ADHD",
+        "year": 2025
+      },
+      {
+        "doi": "10.1177/07067437221082854",
+        "title": "TikTok and Attention-Deficit/Hyperactivity Disorder: A Cross-Sectional Study of Social Media Content Quality",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.rasd.2024.102394",
+        "title": "An exploration of diagnostic identity for autistic individuals: A systematic review of existing literature",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s40489-023-00361-x",
+        "title": "Understanding the Self-identification of Autism in Adults: a Scoping Review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/09515089.2024.2327823",
+        "title": "Establishing the accuracy of self-diagnosis in psychiatry",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10803-020-04474-8",
+        "title": "An Exploratory Study of a Dimensional Assessment of the Diagnostic Criteria for Autism",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s10803-021-05323-y",
+        "title": "Evaluating the Use of Self-reported Measures in Autistic Individuals in the Context of Psychiatric Assessment: A Systematic Review",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "How do self-reported versus clinically diagnosed ADHD and autism differ in research studies of neurodivergent adults?",
+      "Are self-diagnosed autistic people different from formally diagnosed autistic people in research samples?",
+      "How accurate is self-reported ADHD diagnosis in adults compared with clinical assessment in research?",
+      "How valid is self-reported ADHD diagnosis verified against medical records or diagnostic interview in survey research?",
+      "Agreement between self-reported neurodevelopmental diagnosis and registry or medical record diagnosis in large cohort studies",
+      "Self-diagnosis of ADHD in young adults influenced by social media TikTok and implications for clinicians",
+      "Should autism researchers include self-identified participants without a formal diagnosis in their samples and how is diagnostic status verified?"
+    ],
+    "question": "self-reported vs diagnosed neurodivergence (ADHD/autism) in studies",
+    "topics": [
+      "Neuroscience",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/self-reported-vs-diagnosed-neurodivergence-893630d0"
   },
   "/sources-and-proportions-of-amyloid-c74e8d48": {
     "answered_at_utc": "2026-12-10T08:50:11.629Z",
