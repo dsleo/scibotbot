@@ -5316,6 +5316,92 @@
     ],
     "url": "https://sci-bot.ru/sources-and-proportions-of-amyloid-c74e8d48"
   },
+  "/stingtie-plants-transcript-cf628171": {
+    "answered_at_utc": "2026-12-10T14:26:08.381Z",
+    "first_seen_utc": "2026-12-10T14:29:23Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/nbt.3122",
+        "title": "StringTie enables improved reconstruction of a transcriptome from RNA-seq reads",
+        "year": 2015
+      },
+      {
+        "doi": "10.1186/s13059-019-1910-1",
+        "title": "Transcriptome assembly from long-read RNA-seq alignments with StringTie2",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/978-1-0716-1822-6_5",
+        "title": "RNA-Seq Data Analysis Pipeline for Plants: Transcriptome Assembly, Alignment, and Differential Expression Analysis",
+        "year": 2021
+      },
+      {
+        "doi": "10.1093/nar/gkx267",
+        "title": "A high quality Arabidopsis transcriptome for accurate transcript-level analysis of alternative splicing",
+        "year": 2017
+      },
+      {
+        "doi": "10.1111/nph.14208",
+        "title": "High‐quality reference transcript datasets hold the key to transcript‐specific RNA‐sequencing analysis in plants",
+        "year": 2016
+      },
+      {
+        "doi": "10.1093/plcell/koac183",
+        "title": "From junk to treasure: Identification of Brassicaceae lincRNAs from publicly available RNA-seq data",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s13258-023-01458-7",
+        "title": "StringFix: an annotation-guided transcriptome assembler improves the recovery of amino acid sequences from RNA-Seq reads",
+        "year": 2023
+      },
+      {
+        "doi": "10.1093/plcell/koac166",
+        "title": "Identification and functional annotation of long intergenic non-coding RNAs in Brassicaceae",
+        "year": 2022
+      },
+      {
+        "doi": "10.1038/s41598-017-11206-z",
+        "title": "Long noncoding RNAs in the model species Brachypodium distachyon",
+        "year": 2017
+      },
+      {
+        "doi": "10.1093/gigascience/giy045",
+        "title": "Necklace: combining reference and assembled transcriptomes for more comprehensive RNA-Seq analysis",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41467-019-12990-0",
+        "title": "A multi-sample approach increases the accuracy of transcript assembly",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/978-1-0716-2429-6_9",
+        "title": "Pangenome Analysis of Plant Transcripts and Coding Sequences",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.ijbiomac.2023.123940",
+        "title": "Transcriptome analysis identifies differentially expressed genes involved in lignin biosynthesis in barley",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "StringTie transcript assembly and quantification of RNA-seq data in plants",
+      "reference-based transcriptome assembly with StringTie in plant species without well-annotated genome",
+      "comprehensive reference transcript dataset for accurate transcript quantification in a crop species using RNA-seq assembly",
+      "unified annotation of long intergenic noncoding RNAs across Brassicaceae species using publicly available RNA-seq data",
+      "transcriptome assembly with StringTie --merge across multiple samples to build a non-redundant transcript catalog in a crop",
+      "identifying differentially expressed genes and novel alternatively spliced transcripts in a non-model plant using a HISAT2 and StringTie pipeline"
+    ],
+    "question": "StingTie Plants Transcript",
+    "topics": [
+      "Biomedicine",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/stingtie-plants-transcript-cf628171"
+  },
   "/tell-me-all-about-chinas-2e1d4fae": {
     "answered_at_utc": "2026-12-10T14:15:07.645Z",
     "first_seen_utc": "2026-12-10T14:19:36Z",
