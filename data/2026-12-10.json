@@ -3054,6 +3054,90 @@
     ],
     "url": "https://sci-bot.ru/patch-diffing-minified-javascript-36a6cfba"
   },
+  "/please-summarize-reasearch-on-how-ac53729d": {
+    "answered_at_utc": "2026-12-10T12:13:23.407Z",
+    "first_seen_utc": "2026-12-10T12:18:55Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.neuroimage.2025.121255",
+        "title": "Time-dependent scale-free brain dynamics during naturalistic inputs",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.neuroimage.2018.02.016",
+        "title": "Functional brain connectivity is predictable from anatomic network's Laplacian eigen-structure",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.physd.2025.134733",
+        "title": "Analysis of power law behavior of local cortical neurodynamics",
+        "year": 2025
+      },
+      {
+        "doi": "10.1126/science.287.5456.1273",
+        "title": "Sparse Coding and Decorrelation in Primary Visual Cortex During Natural Vision",
+        "year": 2000
+      },
+      {
+        "doi": "10.1038/nrn3731",
+        "title": "Neural processing of natural sounds",
+        "year": 2014
+      },
+      {
+        "doi": "10.1038/s42003-025-09315-x",
+        "title": "Can we infer excitation-inhibition balance from the spectrum of population activity?",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.neuroimage.2018.10.079",
+        "title": "How do spatially distinct frequency specific MEG networks emerge from one underlying structural connectome? The role of the structural eigenmodes",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.neuron.2023.03.033",
+        "title": "Wave-like properties of functional dynamics across the cortical sheet",
+        "year": 2023
+      },
+      {
+        "doi": "10.1002/hbm.24991",
+        "title": "Spectral graph theory of brain oscillations",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41467-025-62086-1",
+        "title": "Relating natural image statistics to patterns of response covariability in macaque primary visual cortex",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.neuroimage.2025.121477",
+        "title": "Cortical aperiodic dynamics in hearing impairments predicts neural tracking of speech",
+        "year": 2025
+      },
+      {
+        "doi": "10.1103/physrevlett.73.814",
+        "title": "Statistics of natural images: Scaling in the woods",
+        "year": 1994
+      }
+    ],
+    "queries": [
+      "How do statistical properties of natural visual and auditory stimuli shape scale-free cortical dynamics and power-law power spectra?",
+      "How does the eigenspectrum of the cortical structural connectome shape scale-free neural dynamics and functional connectivity?",
+      "How do the eigenvalues of cortical network connectivity determine the timescales and power spectrum of spontaneous neural activity?",
+      "How do natural image statistics and efficient coding shape visual cortical receptive fields and responses?",
+      "How does the auditory cortex process the statistical structure and scale-free temporal properties of natural sounds and speech?",
+      "What mechanisms generate scale-free power spectra in large-scale cortical network models with excitation-inhibition balance?",
+      "How are cortical functional dynamics organized by connectome eigenmodes with distinct temporal frequencies and timescales?",
+      "Can a spectral graph model of the brain connectome explain power-law spectra and frequency-dependent functional connectivity?",
+      "How does auditory cortex track the temporal envelope and statistical regularities of speech across multiple timescales?"
+    ],
+    "question": "Please summarize reasearch on how the statistical properties of visual and auditory stimuli are processed by cortical networks and how they shape features of cortical dynamics such as scale-free power-spectra and eigenspectra.",
+    "topics": [
+      "Neuroscience",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/please-summarize-reasearch-on-how-ac53729d"
+  },
   "/provide-key-references-on-the-18ada77f": {
     "answered_at_utc": "2026-12-10T00:37:27.750Z",
     "first_seen_utc": "2026-12-10T00:45:23Z",
