@@ -3344,6 +3344,112 @@
     ],
     "url": "https://sci-bot.ru/i-want-a-summary-on-61d0e603"
   },
+  "/im-writing-a-masters-thesis-44ad9db9": {
+    "answered_at_utc": "2026-12-10T14:56:15.619Z",
+    "first_seen_utc": "2026-12-10T14:59:22Z",
+    "lang": "pt",
+    "papers": [
+      {
+        "doi": "10.1016/j.compind.2015.02.009",
+        "title": "Using logical decision trees to discover the cause of process delays from event logs",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/icpm49681.2020.00028",
+        "title": "Process Mining Meets Causal Machine Learning: Discovering Causal Rules from Event Logs",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/icpm66919.2025.11220677",
+        "title": "Hypothesis Testing for Processes",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/cidm.2013.6597227",
+        "title": "Wanna improve process mining results?",
+        "year": 2013
+      },
+      {
+        "doi": "10.1145/2480362.2480633",
+        "title": "Data-aware process mining",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.is.2017.12.006",
+        "title": "Process variant comparison: Using event logs to detect differences in behavior and business rules",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.is.2016.10.005",
+        "title": "Change visualisation: Analysing the resource and timing differences between two event logs",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/icpm49681.2020.00034",
+        "title": "A Generic Framework for Trace Clustering in Process Mining",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/tkde.2013.64",
+        "title": "Active Trace Clustering for Improved Process Discovery",
+        "year": 2013
+      },
+      {
+        "doi": "10.1109/tkde.2017.2720601",
+        "title": "Detecting Sudden and Gradual Drifts in Business Processes from Execution Traces",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s11704-025-41325-0",
+        "title": "Pairwise statistical comparisons of multiple algorithms",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ejor.2023.09.010",
+        "title": "Explainability in process outcome prediction: Guidelines to obtain interpretable and faithful models",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.is.2023.102198",
+        "title": "Prescriptive process monitoring based on causal effect estimation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1142/s0218843018500028",
+        "title": "Statistical Verification of Process Model Conformance to Execution Log Considering Model Abstraction",
+        "year": 2018
+      },
+      {
+        "doi": "10.1002/sam.11394",
+        "title": "Standardizing interestingness measures for association rules",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.knosys.2020.106557",
+        "title": "Business process variant analysis: Survey and classification",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "Decision mining and data-aware process mining to identify root causes of process outcomes using decision trees on event logs",
+      "Statistical hypothesis testing with effect sizes to compare process variants and durations in process mining event logs",
+      "Data-aware decision mining discovering branching conditions and decision rules from business process event logs",
+      "A visual approach to spot statistically significant differences between event logs based on process metrics",
+      "Trace clustering in process mining to partition event logs into homogeneous subsets of cases",
+      "Root cause analysis of process problems using enriched process logs and classification on event attributes",
+      "Detecting concept drift in business process event logs using statistical hypothesis tests",
+      "Comparing process discovery algorithms with statistical significance tests effect sizes and multiple comparison correction",
+      "Association rule interestingness measures such as Cramér's V applied to business process event logs and conformance",
+      "Root cause analysis with enriched process logs to explain deviations in incident management processes",
+      "Explainable outcome-oriented predictive process monitoring using decision trees and feature importance to explain process outcomes",
+      "Process variant analysis identifying statistically significant differences in patient pathways and performance indicators"
+    ],
+    "question": "I'm writing a Master's thesis at Hasselt University (UHasselt, Belgium) titled\n\"Statistical Methods for Enhancing Process Conformance and Performance Analysis\".\nI need you to find additional peer-reviewed articles to support it. Please read the\nfull context below before searching.\n\n=== THESIS DESCRIPTION ===\nThe thesis investigates the application of statistical tests and association measures\nto real-world business process event logs to improve process conformance checking,\nperformance analysis, and root cause identification. It implements statistical\nhypothesis testing and correlation analysis to detect significant deviations and\nmeaningful associations in process data, and compares its effectiveness with\ntraditional process mining techniques to provide statistically grounded insights\nfor process improvement.\n\n=== PLANNED METHODOLOGY ===\n- Non-parametric hypothesis tests (e.g. Mann-Whitney U, Kolmogorov-Smirnov,\n  chi-square / Fisher's exact) plus association measures (e.g. Cramér's V).\n- Machine learning for root cause analysis: decision trees (decision mining at\n  decision points of the process model) and trace clustering.\n- The analysis follows the control flow: how one event/activity (and its attributes,\n  durations, resources) influences the next event or the final outcome.\n- Comparison against traditional process mining baselines\nFind additional peer-reviewed articles (journals or conferences such as ICPM,\nBPM, CAiSE, Information Systems, TKDE, Decision Support Systems), preferably 2012 or\nlater, that fill the gaps below. Rank them by relevance to my thesis.\nPriority topics:\n1. Decision mining / data-aware process mining and root cause analysis of process\n   problems (decision trees on event logs, e.g. de Leoni, van der Aalst, Suriadi).\n2. Statistical hypothesis testing, effect sizes and multiple-testing correction\n   applied to event logs, durations or process variants (variant analysis,\n   comparing two event logs, process comparison).\n3. Non-parametric tests and association measures in process mining",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/im-writing-a-masters-thesis-44ad9db9"
+  },
   "/in-adults-with-acquired-prosopagnosia-ad361a46": {
     "answered_at_utc": "2026-12-10T11:19:32.830Z",
     "first_seen_utc": "2026-12-10T11:28:30Z",
