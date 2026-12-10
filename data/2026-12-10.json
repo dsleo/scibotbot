@@ -3241,6 +3241,84 @@
     ],
     "url": "https://sci-bot.ru/how-effective-are-low-cost-1bc77452"
   },
+  "/how-many-subject-groups-are-b20a4319": {
+    "answered_at_utc": "2026-12-10T17:17:55.418Z",
+    "first_seen_utc": "2026-12-10T17:20:07Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1162/qss_a_00014",
+        "title": "Practical method to reclassify Web of Science articles into unique                     subject categories and broad disciplines",
+        "year": 2020
+      },
+      {
+        "doi": "10.3233/jifs-179906",
+        "title": "Revisiting subject classification in academic databases: A comparison of the classification accuracy of Web of Science, Scopus & Dimensions",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s11192-022-04576-3",
+        "title": "A logical set theory approach to journal subject classification analysis: intra-system irregularities and inter-system discrepancies in Web of Science and Scopus",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/iiai-aai.2016.117",
+        "title": "Comparative Analysis of Scientific Publications of Research Entities Using Multiple Disciplinary Classifications",
+        "year": 2016
+      },
+      {
+        "doi": "10.3389/fdata.2019.00048",
+        "title": "Application of a Novel Subject Classification Scheme for a Bibliographic Database Using a Data-Driven Correspondence",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.joi.2025.101647",
+        "title": "New paper-by-paper classification for Scopus based on references reclassified by the origin of the papers citing them",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11192-023-04901-4",
+        "title": "The accuracy of field classifications for journals in Scopus",
+        "year": 2024
+      },
+      {
+        "doi": "10.1162/qss_a_00021",
+        "title": "Microsoft Academic Graph: When experts are not enough",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s11192-015-1765-5",
+        "title": "The journal coverage of Web of Science and Scopus: a comparative analysis",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "Description of a full database of research papers classified into subject groups",
+      "How many subject categories are used to classify articles in a bibliographic database of papers",
+      "We built a database of articles and grouped them into subject areas taxonomy description",
+      "Scopus subject areas grouping of bibliographic records into four subject groups",
+      "Large scholarly dataset where the entire collection of papers is labelled with subject groups and their distribution",
+      "Data descriptor of a bibliographic database containing documents assigned to disciplinary groups",
+      "How many disciplines or subject groups does this comprehensive publication database cover",
+      "OpenAlex Dimensions subject classification into domains fields and subfields comparison",
+      "The full database of retrieved papers was divided into subject groups such as medicine, engineering and social sciences",
+      "systematic review reporting the number of subject groups represented in the collected corpus of articles",
+      "Papers assigned to subject groups in a bibliometric database description of the classification scheme and number of groups",
+      "arXiv subject groups categories organization of the preprint repository",
+      "How many subject groups are there in the database of publications",
+      "Four subject groups life sciences physical sciences health sciences social sciences Scopus classification",
+      "Scopus database covers publications from 27 subject areas organized into broad subject groups",
+      "Web of Science 254 subject categories grouped into broad research areas and disciplines",
+      "distribution of publications across subject groups presented in a table for the complete corpus",
+      "Microsoft Academic Graph nineteen top-level fields of study hierarchy and OpenAlex domains",
+      "OpenAlex taxonomy of topics domains fields and subfields for classifying scholarly works"
+    ],
+    "question": "How many subject groups are there in the full database of papers?",
+    "topics": [
+      "Education"
+    ],
+    "url": "https://sci-bot.ru/how-many-subject-groups-are-b20a4319"
+  },
   "/how-quickly-does-eft-tapping-82e61a7c": {
     "answered_at_utc": "2026-12-10T09:11:57.483Z",
     "first_seen_utc": "2026-12-10T09:17:39Z",
