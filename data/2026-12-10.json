@@ -1026,6 +1026,120 @@
     ],
     "url": "https://sci-bot.ru/chercher-de-cas-de-syndrome-b2424ad4"
   },
+  "/civa-ut-immersion-inspection-verification-67c7c205": {
+    "answered_at_utc": "2026-12-10T20:39:27.524Z",
+    "first_seen_utc": "2026-12-10T20:42:28Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1063/1.4865081",
+        "title": "Results of the 2013 UT modeling benchmark obtained with models implemented in CIVA",
+        "year": 2014
+      },
+      {
+        "doi": "10.1063/1.2184742",
+        "title": "Results of the 2005 UT Modelling Benchmark Obtained with the CIVA Software Developed at the CEA",
+        "year": 2006
+      },
+      {
+        "doi": "10.1063/1.1916894",
+        "title": "Results of the 2004 UT Modeling Benchmark Obtained with the CIVA Software Developed at the CEA",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.ultras.2020.106217",
+        "title": "Experimental validation of a phased array probe model in ultrasonic inspection",
+        "year": 2020
+      },
+      {
+        "doi": "10.1063/1.4865073",
+        "title": "POD evaluation using simulation: A phased array UT case on a complex geometry part",
+        "year": 2014
+      },
+      {
+        "doi": "10.1063/1.3114347",
+        "title": "SIMULATION OF ADVANCED UT PHASED ARRAY TECHNIQUES WITH MATRIX PROBES AND DYNAMIC SETTINGS FOR COMPLEX COMPONENT INSPECTIONS",
+        "year": 2009
+      },
+      {
+        "doi": "10.1063/1.1916665",
+        "title": "Models of Standard Ultrasonic Reference Reflectors and Their Experimental Validation",
+        "year": 2005
+      },
+      {
+        "doi": "10.1080/09349840600689459",
+        "title": "Modeling the Response of Ultrasonic Reference Reflectors",
+        "year": 2006
+      },
+      {
+        "doi": "10.1063/1.1711808",
+        "title": "Future Applications of NDE Simulators",
+        "year": 2004
+      },
+      {
+        "doi": "10.3390/met8100787",
+        "title": "Ultrasonic Inspection of a 9% Ni Steel Joint Welded with Ni-based Superalloy 625: Simulation and Experimentation",
+        "year": 2018
+      },
+      {
+        "doi": "10.3390/ma13040961",
+        "title": "The Influence of the Welding Process on the Ultrasonic Inspection of 9%Ni Steel Pipe Circumferential Welded Joints",
+        "year": 2020
+      },
+      {
+        "doi": "10.1063/1.2718184",
+        "title": "Model-Assisted Probability of Detection Validation for Immersion Ultrasonic Application",
+        "year": 2007
+      },
+      {
+        "doi": "10.1063/1.2718178",
+        "title": "Investigation of a Model-Assisted Approach to Probability of Detection Evaluation",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.ultras.2006.05.218",
+        "title": "CIVA: An expertise platform for simulation and processing NDT data",
+        "year": 2006
+      },
+      {
+        "doi": "10.1063/1.1916782",
+        "title": "Simultaneous Calculation of Bulk and Surface Transient Waves Radiated by Water-Coupled Ultrasonic Transducers",
+        "year": 2005
+      },
+      {
+        "doi": "10.1063/1.3362393",
+        "title": "AN OVERVIEW OF ULTRASONIC BEAM PROPAGATION AND FLAW SCATTERING MODELS IN THE CIVA SOFTWARE",
+        "year": 2010
+      },
+      {
+        "doi": "10.1063/1.2902649",
+        "title": "RESULTS OF THE 2007 UT MODELING BENCHMARK USING TWO SEMI-ANALYTICAL BEAM PROPAGATION AND FLAW SCATTERING MODEL",
+        "year": 2008
+      },
+      {
+        "doi": "10.1063/1.4864804",
+        "title": "Multi-mode TFM imaging with artifacts filtering using CIVA UT forwards models",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "CIVA simulation of ultrasonic immersion inspection validated by experiments",
+      "experimental validation of CIVA ultrasonic simulation for immersion phased array inspection of a component",
+      "immersion ultrasonic testing with water coupling: comparison between simulated and measured echo amplitudes for reference reflectors",
+      "recommendations and best practice for the use and validation of NDT simulation models",
+      "comparison between CIVA simulated and experimental immersion ultrasonic inspection of a weld containing artificial defects",
+      "comparison of simulated and measured ultrasonic beam profiles in water for immersed focused transducers",
+      "model assisted probability of detection of ultrasonic immersion inspection validated by experiments on aeroengine parts",
+      "CIVA simulation used to design immersion ultrasonic inspection with water path and focal laws, verified on reference blocks with artificial defects",
+      "verification of ultrasonic simulation models against analytical solutions and cross-code comparison of CIVA results",
+      "experimental validation of total focusing method imaging with CIVA simulation on a component containing machined defects"
+    ],
+    "question": "civa ut immersion inspection verification",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/civa-ut-immersion-inspection-verification-67c7c205"
+  },
   "/clocks-modulo-m-on-finite-19b020d2": {
     "answered_at_utc": "2026-12-10T02:38:54.473Z",
     "first_seen_utc": "2026-12-10T02:45:59Z",
