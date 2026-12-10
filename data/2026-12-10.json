@@ -1,4 +1,114 @@
 {
+  "/clocks-modulo-m-on-finite-19b020d2": {
+    "answered_at_utc": "2026-12-10T02:38:54.473Z",
+    "first_seen_utc": "2026-12-10T02:45:59Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s11047-023-09944-3",
+        "title": "Asynchronous, finite dynamical systems",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/10586458.1993.10504277",
+        "title": "Asymptotic Behavior of Excitable Cellular Automata",
+        "year": 1993
+      },
+      {
+        "doi": "10.1142/s0217984997001572",
+        "title": "Spiral Waves in a Cyclic Cellular Automaton Model for Excitable Media",
+        "year": 1997
+      },
+      {
+        "doi": "10.1007/bf01259549",
+        "title": "Some rigorous results for the Greenberg-Hastings Model",
+        "year": 1991
+      },
+      {
+        "doi": "10.1017/s0021900200017277",
+        "title": "Recurrent ring dynamics in two-dimensional excitable cellular automata",
+        "year": 1999
+      },
+      {
+        "doi": "10.1209/0295-5075/23/1/003",
+        "title": "On Oscillations in Cellular Automata",
+        "year": 1993
+      },
+      {
+        "doi": "10.1063/5.0008717",
+        "title": "Effects of randomization of characteristic times on spiral wave generation in a simple cellular automaton model of excitable media",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/0167-2789(90)90101-t",
+        "title": "A cellular automaton model of excitable media",
+        "year": 1990
+      },
+      {
+        "doi": "10.1126/science.2321017",
+        "title": "A Cellular Automaton Model of Excitable Media Including Curvature and Dispersion",
+        "year": 1990
+      },
+      {
+        "doi": "10.1016/j.chaos.2011.06.014",
+        "title": "Cyclic cellular automata in 3D",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.cag.2009.04.008",
+        "title": "Medley of spirals from cyclic cellular automata",
+        "year": 2010
+      },
+      {
+        "doi": "10.1137/s0895480192239992",
+        "title": "The Existence of Homomorphisms to Oriented Cycles",
+        "year": 1995
+      },
+      {
+        "doi": "10.1002/jgt.3190180805",
+        "title": "Representations of graphs modulo n",
+        "year": 1994
+      },
+      {
+        "doi": "10.1088/0256-307x/24/6/052",
+        "title": "Topological Constraints on Scroll and Spiral Waves in Excitable Media",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.chaos.2022.112105",
+        "title": "Spiral waves and their characterization through spatioperiod and spatioenergy under distinct excitable media",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s11047-018-9696-8",
+        "title": "A survey of cellular automata: types, dynamics, non-uniformity and applications",
+        "year": 2018
+      },
+      {
+        "doi": "10.1017/etds.2020.18",
+        "title": "Dynamics and topological entropy of 1D Greenberg–Hastings cellular automata",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "When does there exist a function from a finite dynamical system to the integers modulo m that increases by exactly one at each iteration step?",
+      "What is the rotation period of spiral wave cores in the Greenberg-Hastings excitable cellular automaton as a function of the number of states and the neighborhood?",
+      "A function from a finite state space to the cyclic group Z_m that increases by one under the dynamics exists if and only if every periodic orbit length is divisible by m",
+      "How is the winding number (topological charge) of a spiral wave core defined from the phase of oscillating elements in excitable media and cellular automata?",
+      "What is a clock in an excitable cellular automaton and how does the existence of a clock determine the period of the resulting periodic wave or spiral?",
+      "Review and survey of cellular automaton models of excitable media, spiral waves and their mathematical analysis",
+      "How does the shape of the neighbourhood (Moore versus von Neumann) and the number of refractory states affect the period of rotation of spirals in excitable cellular automata?",
+      "Graph homomorphism to a directed cycle: a labelling of vertices by residues modulo m increasing by one along every edge exists exactly when all directed cycle lengths are divisible by m",
+      "Phase singularity and topological charge of spiral waves: definition, conservation and computation from the phase field",
+      "Griffeath Gravner survey chapter on cyclic and excitable cellular automata: demons, nucleation and spiral waves"
+    ],
+    "question": "Clocks modulo m on finite dynamical systems, and rotation periods of spirals in excitable cellular automata\nAlready have: Greenberg et al. 1980, excitable media; Durrett et al. 1993, Greenberg–Hastings automata.\n(1) For a finite dynamical system, which results characterise when a function with values mod m exists that advances by one at every step, and are such functions related in print to winding numbers in excitable media?\n(2) Greenberg–Hastings excitable automaton with threshold 1: is the rotation period of spiral cores known as a function of the number of states and of the neighbourhood (von Neumann against Moore)?\nCounts as an answer: the theorem or section with a short quote, per sub-question, or NOT FOUND.\nOutput rules: (A) answer each sub-question FOUND (citation + theorem / section number + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 30 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English.",
+    "topics": [
+      "Mathematics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/clocks-modulo-m-on-finite-19b020d2"
+  },
   "/complication-pri-natales-et-troubles-1eeeb99e": {
     "answered_at_utc": "2026-12-10T00:43:46.502Z",
     "first_seen_utc": "2026-12-10T00:45:23Z",
