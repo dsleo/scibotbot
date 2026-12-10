@@ -467,6 +467,81 @@
     ],
     "url": "https://sci-bot.ru/find-articles-providing-a-state-519272e0"
   },
+  "/given-the-presence-of-fe-3b101842": {
+    "answered_at_utc": "2026-12-10T04:25:04.895Z",
+    "first_seen_utc": "2026-12-10T04:26:04Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1154/s0376030800009873",
+        "title": "Complete Quantitative Analysis Using Both X-Ray Fluorescence and X-Ray Diffraction",
+        "year": 1981
+      },
+      {
+        "doi": "10.1039/c9ja00083f",
+        "title": "Using multiple micro-analytical techniques for evaluating quantitative synchrotron-XRF elemental mapping of hydrothermal pyrite",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.saa.2012.04.093",
+        "title": "Electron paramagnetic resonance, optical absorption and Raman spectral studies on a pyrite/chalcopyrite mineral",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.sedgeo.2018.04.007",
+        "title": "Quantitative mineralogy for facies definition in the Marcellus Shale (Appalachian Basin, USA) using XRD-XRF integration",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/0009-2541(93)90295-t",
+        "title": "A laser Raman microprobe study of some geologically important sulphide minerals",
+        "year": 1993
+      },
+      {
+        "doi": "10.1016/j.chemgeo.2011.09.001",
+        "title": "Application of Raman spectroscopy to identify iron minerals commonly found in mine wastes",
+        "year": 2011
+      },
+      {
+        "doi": "10.3390/min11010033",
+        "title": "Possible Pitfalls in the Analysis of Minerals and Loose Materials by Portable XRF, and How to Overcome Them",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.apgeochem.2016.07.003",
+        "title": "A review of the handheld X-ray fluorescence spectrometer as a tool for field geologic investigations on Earth and in planetary surface exploration",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.minpro.2006.07.018",
+        "title": "Modern SEM-based mineral liberation analysis",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.gexplo.2023.107182",
+        "title": "Moving towards sustainable mine waste rock management through automated mineral and geochemical analysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.mineng.2024.108958",
+        "title": "Flotation of a copper-cobalt sulphide ore: Quantitative insights into the role of mineralogy",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "XRF elemental analysis cannot identify mineral phases, need XRD for phase identification of pyrite and chalcopyrite",
+      "Raman spectroscopy as a complementary technique for identifying copper sulfide minerals such as chalcopyrite and pyrite in ores",
+      "portable XRF provides only elemental concentrations and cannot determine mineralogical speciation in drill core and soil samples",
+      "automated mineralogy using SEM-EDS mineral liberation analysis to quantify chalcopyrite and pyrite in copper ore",
+      "Rietveld quantitative phase analysis by X-ray powder diffraction of copper sulfide ore minerals pyrite chalcopyrite bornite chalcocite in flotation concentrates"
+    ],
+    "question": "Given the presence of Fe, Cu, and S, is it possible to conclude that the sample contains pyrite and chalcopyrite based solely on the XRF results? What complementary technique would you use to verify this?",
+    "topics": [
+      "Chemistry",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/given-the-presence-of-fe-3b101842"
+  },
   "/great-efforts-have-recently-been-63b7f96a": {
     "answered_at_utc": "2026-12-10T01:27:28.263Z",
     "first_seen_utc": "2026-12-10T01:35:23Z",
