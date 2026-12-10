@@ -1578,6 +1578,91 @@
     ],
     "url": "https://sci-bot.ru/the-effect-of-therapeutic-hypothermia-991cc2ca"
   },
+  "/video-frame-interpolation-and-deblurring-b41e18cd": {
+    "answered_at_utc": "2026-12-10T05:40:58.562Z",
+    "first_seen_utc": "2026-12-10T05:46:22Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.sasc.2025.200428",
+        "title": "High-fidelity video frame interpolation through context-aware temporal aggregation and recurrent propagation",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s00138-023-01433-y",
+        "title": "FLAVR: flow-free architecture for fast video frame interpolation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11263-023-01793-y",
+        "title": "Memory Based Temporal Fusion Network for Video Deblurring",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/gcce59613.2023.10315515",
+        "title": "Deblurred Image Quality Improvement in Learning-based Deblurring Datasets Utilizing Frame Interpolation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/cvpr42600.2020.00311",
+        "title": "Cascaded Deep Video Deblurring Using Temporal Sharpness Prior",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s11042-024-20222-x",
+        "title": "Effective video deblurring based on feature-enhanced deep learning network for daytime and nighttime images",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/cvpr52729.2023.01339",
+        "title": "Joint Video Multi-Frame Interpolation and Deblurring under Unknown Exposure Time",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11760-024-03469-7",
+        "title": "Space-time video super-resolution via multi-scale feature interpolation and temporal feature fusion",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/cvpr52729.2023.00946",
+        "title": "Frame Interpolation Transformer and Uncertainty Guidance",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/tmm.2025.3599095",
+        "title": "Dual-Guided Video Frame Interpolation With Spatial-Temporal Global Attention",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/cvpr52733.2024.02359",
+        "title": "Latency Correction for Event-Guided Deblurring and Frame Interpolation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/tcsvt.2020.3034148",
+        "title": "High Frame Rate Video Reconstruction and Deblurring Based on Dynamic and Active Pixel Vision Image Sensor",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/tcsvt.2020.3035722",
+        "title": "Recursive Neural Network for Video Deblurring",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "Deep learning methods for video frame interpolation",
+      "Deep learning for video deblurring of motion-blurred frames",
+      "joint video deblurring and frame interpolation for reconstructing high frame rate sharp videos",
+      "transformer-based video frame interpolation handling large motion and occlusions",
+      "event camera guided motion deblurring and high frame rate video reconstruction",
+      "real-world video deblurring benchmark dataset and recurrent network generalization"
+    ],
+    "question": "Video frame interpolation and deblurring",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/video-frame-interpolation-and-deblurring-b41e18cd"
+  },
   "/what-are-the-known-thinking-f6c565e8": {
     "answered_at_utc": "2026-12-10T00:08:05.317Z",
     "first_seen_utc": "2026-12-10T00:15:04Z",
