@@ -1607,6 +1607,127 @@
     ],
     "url": "https://sci-bot.ru/hisat2-plants-77882c48"
   },
+  "/how-can-phase-incoherence-caused-b0106b2d": {
+    "answered_at_utc": "2026-12-10T11:35:51.708Z",
+    "first_seen_utc": "2026-12-10T11:39:12Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/icmdcs.2017.8211558",
+        "title": "A Comparative study on calibration technique for SFCW ground penetrating radar",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/igarss.2017.8128082",
+        "title": "Software defined radio for stepped-frequency, ground-penetrating radar",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/icr.2001.984784",
+        "title": "The effect of phase noise in a stepped frequency continuous wave ground penetrating radar",
+        "year": null
+      },
+      {
+        "doi": "10.1016/j.jappgeo.2012.04.001",
+        "title": "Performances of a stepped-frequency continuous-wave ground penetrating radar",
+        "year": 2012
+      },
+      {
+        "doi": "10.3390/rs8110926",
+        "title": "Interference Mitigation Achieved with a Reconfigurable Stepped Frequency GPR System",
+        "year": 2016
+      },
+      {
+        "doi": "10.1002/2016rs005986",
+        "title": "Mitigation of narrowband interferences by means of a reconfigurable stepped frequency GPR system",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/apusncursinrsm.2017.8073227",
+        "title": "SVD-Based clutter removal technique for gpr",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/iscas.2013.6572359",
+        "title": "Ground penetrating radar image enhancement using singular value decomposition",
+        "year": 2013
+      },
+      {
+        "doi": "10.1109/icgpr.2012.6254855",
+        "title": "Software defined radar: An open source platform for prototype GPR development",
+        "year": 2012
+      },
+      {
+        "doi": "10.3390/s18051366",
+        "title": "Method for Compensating Signal Attenuation Using Stepped-Frequency Ground Penetrating Radar",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/icgpr.2010.5550168",
+        "title": "Different time gain and amplitude-color arranging for ground penetrating radar data: Applied samples",
+        "year": 2010
+      },
+      {
+        "doi": "10.1109/wamicon47156.2021.9444295",
+        "title": "Phase Measurement and Correction for Software Defined Radio Systems",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/ieeeconf35879.2020.9330112",
+        "title": "Calibration and Synchronization of Software-Defined-Radio Arrays",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s12517-022-10015-7",
+        "title": "Signal processing of range detection for FMCW ground-penetrating radar using software-defined radio",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/tmtt.2024.3360324",
+        "title": "Target Detection With Short-Range FMCW Radar Based on Time–Frequency Characteristic-Based Leakage Cancellation Technique",
+        "year": 2024
+      },
+      {
+        "doi": "10.3997/1873-0604.2016008",
+        "title": "Step‐frequency ground‐penetrating‐radar array calibration requirements to estimate dielectric properties of pavements",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/icgpr.2010.5550169",
+        "title": "Mitigation of RF interference in air-launched 2 GHz GPR antennas",
+        "year": 2010
+      },
+      {
+        "doi": "10.1109/lgrs.2017.2762339",
+        "title": "A Novel Two-Step Approach of Error Estimation for Stepped-Frequency MIMO-SAR",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/radar.2017.7944354",
+        "title": "A coherent compensation method for multiband fusion imaging",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "phase coherence calibration of low-cost software defined radio based stepped frequency continuous wave ground penetrating radar",
+      "direct antenna coupling removal and SVD clutter suppression in ground penetrating radar",
+      "mitigation of radio frequency interference from mobile phone and Wi-Fi signals in ground penetrating radar data",
+      "singular value decomposition based clutter removal for ground penetrating radar imaging real-time implementation",
+      "low-cost USRP software defined radio ground penetrating radar prototype implementation and phase calibration",
+      "time-varying gain and sensitivity time control compensation of attenuation with depth in ground penetrating radar data",
+      "phase drift correction and synchronization in stepped frequency radar measurements using reference channel calibration",
+      "transmit receive leakage cancellation and isolation in continuous wave radar front-end for subsurface sensing",
+      "real-time FPGA implementation of ground penetrating radar signal processing for handheld radar system",
+      "Wi-Fi and LTE wireless network interference effects on ground penetrating radar systems and their suppression",
+      "wideband spectrum stitching with phase error compensation for stepped frequency radar sub-band synthesis"
+    ],
+    "question": "How can phase incoherence caused by PLL retuning ambiguity, direct TX-RX antenna coupling, limited transmit power, and in-band radio frequency interference (RFI from Wi-Fi/LTE) be mitigated in low-cost SDR-based SFCW GPR architectures using hardware loopback calibration, RF front-end amplification, and real-time digital signal processing techniques such as SVD clutter removal and time-varying gain?",
+    "topics": [
+      "Physics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/how-can-phase-incoherence-caused-b0106b2d"
+  },
   "/how-effective-are-low-cost-1bc77452": {
     "answered_at_utc": "2026-12-10T00:32:26.046Z",
     "first_seen_utc": "2026-12-10T00:35:06Z",
@@ -2417,6 +2538,108 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/lactic-acid-vs-citric-acid-d2fa440b"
+  },
+  "/links-between-interface-roughness-and-5c57abcc": {
+    "answered_at_utc": "2026-12-10T11:29:25.877Z",
+    "first_seen_utc": "2026-12-10T11:39:12Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1177/154405910608500603",
+        "title": "Implant Surface Roughness and Bone Healing: a Systematic Review",
+        "year": 2006
+      },
+      {
+        "doi": "10.1007/s12663-020-01437-5",
+        "title": "Surface Roughness of Dental Implant and Osseointegration",
+        "year": 2020
+      },
+      {
+        "doi": "10.3390/app11041791",
+        "title": "Molecular Mechanisms of Topography Sensing by Osteoblasts: An Update",
+        "year": 2021
+      },
+      {
+        "doi": "10.1146/annurev.matsci.31.1.357",
+        "title": "Mechanisms Involved in Osteoblast Response to Implant Surface Morphology",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/j.bioactmat.2024.08.042",
+        "title": "Surface modification strategies to reinforce the soft tissue seal at transmucosal region of dental implants",
+        "year": 2024
+      },
+      {
+        "doi": "10.1034/j.1600-051x.2003.10026.x",
+        "title": "Some soft tissue characteristics at implant abutments with different surface topography",
+        "year": 2003
+      },
+      {
+        "doi": "10.1111/j.1600-051x.2010.01661.x",
+        "title": "How do implant surface characteristics influence peri‐implant disease?",
+        "year": 2011
+      },
+      {
+        "doi": "10.5037/jomr.2019.10101",
+        "title": "Prevalence of Peri-Implantitis in Implants with Turned and Rough Surfaces: a Systematic Review",
+        "year": 2019
+      },
+      {
+        "doi": "10.1126/sciadv.abf6654",
+        "title": "Regulation of macrophage polarization through surface topography design to facilitate implant-to-bone osteointegration",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.biomaterials.2010.01.074",
+        "title": "Characterization of topographical effects on macrophage behavior in a foreign body response model",
+        "year": 2010
+      },
+      {
+        "doi": "10.1111/j.1600-0501.2010.02024.x",
+        "title": "Influence of surface roughness and shape on microdamage of the osseous surface adjacent to titanium dental implants",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.heliyon.2022.e10263",
+        "title": "Comparison of surface aspects of turned and anodized titanium dental implant, or abutment material for an optimal soft tissue integration",
+        "year": 2022
+      },
+      {
+        "doi": "10.1002/jbm.a.37635",
+        "title": "Influence of titanium nanoscale surface roughness on fibrinogen and albumin protein adsorption kinetics and platelet responses",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.biomaterials.2003.08.015",
+        "title": "Roughness induced dynamic changes of wettability of acid etched titanium implant modifications",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/s0021-9290(00)00045-2",
+        "title": "Surface roughness parameters as predictors of anchorage strength in bone: a critical analysis",
+        "year": 2000
+      },
+      {
+        "doi": "10.1016/j.cden.2014.12.003",
+        "title": "Implant Surface Material, Design, and Osseointegration",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "How does implant surface roughness influence tissue healing and osseointegration?",
+      "How do surface topography and roughness regulate osteoblast differentiation and mechanotransduction at the cell-material interface?",
+      "How does surface roughness of the abutment affect soft tissue seal and epithelial and fibroblast attachment around dental implants?",
+      "Does implant surface roughness increase bacterial adhesion and the risk of peri-implantitis?",
+      "How does surface roughness and topography modulate macrophage polarization and the inflammatory foreign body response to implants?",
+      "How does strut surface roughness of additively manufactured porous implants influence bone ingrowth and osseointegration?",
+      "How do surface roughness and wettability affect blood clot formation and early protein adsorption on titanium implants during initial healing?"
+    ],
+    "question": "Links between interface roughness and tissue healing",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/links-between-interface-roughness-and-5c57abcc"
   },
   "/materials-used-for-manufacturing-building-359062f4": {
     "answered_at_utc": "2026-12-10T11:24:46.448Z",
