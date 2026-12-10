@@ -2535,6 +2535,110 @@
     ],
     "url": "https://sci-bot.ru/i-am-planning-to-develop-54300a95"
   },
+  "/i-want-a-detailed-deep-f5eade0b": {
+    "answered_at_utc": "2026-12-10T14:01:45.770Z",
+    "first_seen_utc": "2026-12-10T14:09:18Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41573-025-01164-x",
+        "title": "Computational drug repurposing: approaches, evaluation of in silico resources and case studies",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00210-024-03625-3",
+        "title": "Harnessing network pharmacology in drug discovery: an integrated approach",
+        "year": 2024
+      },
+      {
+        "doi": "10.1146/annurev-biodatasci-110123-025333",
+        "title": "Computational Approaches to Drug Repurposing: Methods, Challenges, and Opportunities",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.drudis.2018.11.022",
+        "title": "The drug repurposing landscape from 2012 to 2017: evolution, challenges, and possible solutions",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.ccell.2021.12.004",
+        "title": "Functional precision oncology: Testing tumors with drugs to identify vulnerabilities and novel combinations",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/17460441.2021.1910673",
+        "title": "Knowledge graphs and their applications in drug discovery",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s42256-020-00276-w",
+        "title": "A deep learning framework for drug repurposing via emulating clinical trials on real-world patient data",
+        "year": 2021
+      },
+      {
+        "doi": "10.1039/c2cs35357a",
+        "title": "Drug repositioning by structure-based virtual screening",
+        "year": 2013
+      },
+      {
+        "doi": "10.3390/pharmaceutics13030302",
+        "title": "Drug Repurposing in the COVID-19 Era: Insights from Case Studies Showing Pharmaceutical Peculiarities",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41591-024-03333-8",
+        "title": "An explainable foundation model for drug repurposing",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41586-023-06388-8",
+        "title": "From target discovery to clinical drug development with human genetics",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.coph.2019.07.006",
+        "title": "Improving therapy of severe infections through drug repurposing of synergistic combinations",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/d41573-023-00129-2",
+        "title": "The potential of innovative trial design for efficiently evaluating repurposed drugs",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.tips.2021.01.003",
+        "title": "Drug Repurposing for Rare Diseases",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.drudis.2016.09.019",
+        "title": "Design of efficient computational workflows for in silico drug repurposing",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "Drug repurposing strategies, methods, examples and clinical translation: a comprehensive review",
+      "Network-based drug repurposing integrating drug-target networks and disease modules",
+      "Connectivity Map transcriptomic signature matching for drug repurposing and its successful applications",
+      "Drug repurposing success stories and failed clinical trials: lessons from sildenafil, thalidomide, metformin and dexamethasone",
+      "Phenotypic screening and ex vivo patient-derived models for drug repurposing in cancer and rare diseases",
+      "Knowledge graph and graph neural network approaches for drug repurposing with case studies",
+      "Real-world electronic health record evidence and target trial emulation for drug repurposing",
+      "Molecular docking and structure-based virtual screening for drug repurposing: methods, limitations and validated examples",
+      "Lessons from COVID-19 drug repurposing: dexamethasone, remdesivir, baricitinib and hydroxychloroquine clinical trials",
+      "Artificial intelligence and machine learning for drug repurposing: foundation models and clinical translation",
+      "Human genetics and genomics evidence for drug target validation and repurposing",
+      "Rational drug combinations and synergy screening for repurposing in cancer and infectious disease",
+      "Innovative clinical trial designs for efficient evaluation of repurposed drugs",
+      "Drug repurposing for rare diseases: opportunities, challenges and successful examples",
+      "Ligand-based cheminformatics and chemical similarity approaches for drug repurposing"
+    ],
+    "question": "I want a detailed deep review on drug repurposing, with examples and reference articles in each approach. Add recommanded learning ressources for Beginners to advanced.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/i-want-a-detailed-deep-f5eade0b"
+  },
   "/i-want-a-summary-on-61d0e603": {
     "answered_at_utc": "2026-12-10T10:18:49.035Z",
     "first_seen_utc": "2026-12-10T10:28:04Z",
