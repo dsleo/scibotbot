@@ -5672,6 +5672,86 @@
     ],
     "url": "https://sci-bot.ru/materials-used-for-manufacturing-building-359062f4"
   },
+  "/mechanoreceptor-channels-sa1-ra-pacinian-f80d56a0": {
+    "answered_at_utc": "2026-12-10T19:53:01.235Z",
+    "first_seen_utc": "2026-12-10T20:02:18Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1073/pnas.1704856114",
+        "title": "Simulating tactile signals from the whole hand with millisecond precision",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/tbme.2020.3007397",
+        "title": "A Simplified Model for Simulating Population Responses of Tactile Afferents and Receptors in the Skin",
+        "year": 2021
+      },
+      {
+        "doi": "10.1097/00004691-200011000-00002",
+        "title": "Tactile Functions of Mechanoreceptive Afferents Innervating the Hand",
+        "year": 2000
+      },
+      {
+        "doi": "10.1113/jphysiol.1979.sp012619",
+        "title": "Tactile sensibility in the human hand: relative and absolute densities of four types of mechanoreceptive units in glabrous skin.",
+        "year": 1979
+      },
+      {
+        "doi": "10.1088/1741-2552/aae398",
+        "title": "Biomimetic encoding model for restoring touch in bionic hands through a nerve interface",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41467-024-45190-6",
+        "title": "Biomimetic computer-to-brain communication enhancing naturalistic touch sensations via peripheral nerve stimulation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1152/jn.00395.2012",
+        "title": "A simple model of mechanotransduction in primate glabrous skin",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.neuropsychologia.2015.06.010",
+        "title": "Biomimetic approaches to bionic touch through a peripheral nerve interface",
+        "year": 2015
+      },
+      {
+        "doi": "10.1523/jneurosci.2161-12.2012",
+        "title": "Millisecond Precision Spike Timing Shapes Tactile Perception",
+        "year": 2012
+      },
+      {
+        "doi": "10.1073/pnas.1305509110",
+        "title": "Spatial and temporal codes mediate the tactile perception of natural textures",
+        "year": 2013
+      },
+      {
+        "doi": "10.1038/s41592-025-02933-7",
+        "title": "Differentiable simulation expands frontiers for biophysical neural models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jneumeth.2021.109215",
+        "title": "Computational approach to understand temporal and spatial tactile transmission processes from mechanical stimuli of the index fingertip to the primary somatosensory cortex",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "TouchSim model of the tactile periphery simulating responses of mechanoreceptive afferents",
+      "response properties of slowly adapting type I, rapidly adapting and Pacinian afferents in glabrous skin of the human hand",
+      "biomimetic encoding of touch using simulated mechanoreceptive afferent responses for peripheral nerve stimulation in prostheses",
+      "FootSim simulation of tactile afferents innervating the human foot sole",
+      "kinematics of tactile perception intensity and frequency dependence of mechanoreceptive afferent responses to vibratory stimuli in macaque"
+    ],
+    "question": "mechanoreceptor channels (SA1, RA, Pacinian); TouchSim (Saal & Bensmaia 2017)",
+    "topics": [
+      "Neuroscience",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/mechanoreceptor-channels-sa1-ra-pacinian-f80d56a0"
+  },
   "/mirna-and-sirna-80bc287e": {
     "answered_at_utc": "2026-12-10T09:44:58.781Z",
     "first_seen_utc": "2026-12-10T09:48:13Z",
@@ -7009,6 +7089,176 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/predators-of-atherina-presbyter-c7fd7bfb"
+  },
+  "/predators-of-boops-boops-091b98e8": {
+    "answered_at_utc": "2026-12-10T19:59:39.117Z",
+    "first_seen_utc": "2026-12-10T20:02:18Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/jfb.12942",
+        "title": "Unravelling the nocturnal appearance of bogue Boops boops shoals in the anthropogenically modified shallow littoral",
+        "year": 2016
+      },
+      {
+        "doi": "10.1371/journal.pone.0094600",
+        "title": "Jellyfish as Prey: Frequency of Predation and Selective Foraging of Boops boops (Vertebrata, Actinopterygii) on the Mauve Stinger Pelagia noctiluca (Cnidaria, Scyphozoa)",
+        "year": 2014
+      },
+      {
+        "doi": "10.1017/s0025315415001538",
+        "title": "Stomach contents of by-caught striped dolphins (Stenella coeruleoalba) in the eastern Mediterranean Sea",
+        "year": 2015
+      },
+      {
+        "doi": "10.1017/s0025315401005057",
+        "title": "Diet of the bottlenose dolphin (Tursiops truncatus) in the western Mediterranean Sea",
+        "year": 2001
+      },
+      {
+        "doi": "10.1017/s0031182007003691",
+        "title": "Halfway up the trophic chain: development of parasite communities in the sparid fish Boops boops",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.rsma.2019.100940",
+        "title": "Prey availability and community composition: Diet analysis of the black angler fish Lophius budegassa Spinola, 1807 in the south-eastern Mediterranean Sea",
+        "year": 2020
+      },
+      {
+        "doi": "10.1111/j.1439-0426.2006.00756.x",
+        "title": "Age and growth, mortality, reproduction and relative yield per recruit of the bogue,Boops boopsLinné, 1758 (Sparidae), from the Algarve (south of Portugal) longline fishery",
+        "year": 2006
+      },
+      {
+        "doi": "10.1080/23308249.2026.2626999",
+        "title": "A Review of the Fishery, Biology, and Life History of the Atlantic Bonito (\n                    Sarda sarda\n                    ) in the Northwest Atlantic and Gulf of Mexico",
+        "year": 2026
+      },
+      {
+        "doi": "10.1111/j.1095-8649.1976.tb04682.x",
+        "title": "The length‐weight relationship, condition factor and gut contents of the dolphin‐fish Coryphaena hippurus (L.) in the Mediterranean",
+        "year": 1976
+      },
+      {
+        "doi": "10.1002/aqc.3081",
+        "title": "Abundance, distribution and diet of the common dolphin,Delphinus delphis, in the northern Aegean Sea (Greece)",
+        "year": 2019
+      },
+      {
+        "doi": "10.1017/s0025315400033117",
+        "title": "Food of striped dolphin, Stenella coeruleoalba, in the Ligurian Sea",
+        "year": 1993
+      },
+      {
+        "doi": "10.1007/s10641-023-01398-x",
+        "title": "Comparison of fish prey contribution in the diet of European hake by visual assessment of stomach contents and DNA metabarcoding",
+        "year": 2023
+      },
+      {
+        "doi": "10.1017/s002531541700011x",
+        "title": "The role of fish in the diet of swordfish (Xiphias gladius) in the Strait of Gibraltar",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.marenvres.2023.106190",
+        "title": "Assessing juvenile swordfish (Xiphias gladius) diet as an indicator of marine ecosystem changes in the northwestern Mediterranean Sea",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/00063657.2011.603290",
+        "title": "Dietary changes of Mediterranean ShagsPhalacrocorax aristotelis desmarestiibetween the breeding and post-breeding seasons in the upper Adriatic Sea",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.rsma.2018.100440",
+        "title": "Prey preferences and ontogenetic diet shift of European hake Merluccius merluccius (Linnaeus, 1758) in the central Mediterranean Sea",
+        "year": 2019
+      },
+      {
+        "doi": "10.2478/vzoo-2014-0009",
+        "title": "New Prey Fishes in Diet of Black Sea Bottlenose Dolphins, Tursiops truncatus (Mammalia, Cetacea)",
+        "year": 2014
+      },
+      {
+        "doi": "10.1017/s0025315417000339",
+        "title": "Cetacean stranding and diet analyses in the North Aegean Sea (Greece)",
+        "year": 2017
+      },
+      {
+        "doi": "10.1006/jmsc.2001.1175",
+        "title": "Demersal trawling waste as a food source for Western Mediterranean seabirds during the summer",
+        "year": 2002
+      },
+      {
+        "doi": "10.1186/s40657-018-0118-5",
+        "title": "The use of demersal trawling discards as a food source for two scavenging seabird species: a case study of an eastern Mediterranean oligotrophic marine ecosystem",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.aquaculture.2008.06.025",
+        "title": "Interactions between bluefish Pomatomus saltatrix (L.) and coastal sea-cage farms in the Mediterranean Sea",
+        "year": 2008
+      },
+      {
+        "doi": "10.1017/s0025315401004519",
+        "title": "Stomach contents of two Mediterranean monk seals (Monachus monachus) from the Aegean Sea, Turkey",
+        "year": 2001
+      },
+      {
+        "doi": "10.1578/am.37.3.2011.284",
+        "title": "Diet of the Monk Seal (Monachus monachus) in Greek Waters",
+        "year": 2011
+      },
+      {
+        "doi": "10.1111/j.1095-8649.2012.03306.x",
+        "title": "Feeding ecology of indigenous and non‐indigenous fish species within the family Sphyraenidae",
+        "year": 2012
+      },
+      {
+        "doi": "10.1111/j.1095-8649.2002.tb01741.x",
+        "title": "Size related dietary shifts of Epinephelus marginatus in a western Mediterranean littoral ecosystem: an isotope and stomach content analysis",
+        "year": 2002
+      },
+      {
+        "doi": "10.1007/s10152-012-0307-2",
+        "title": "Feeding habits of the Atlantic bluefin tuna, Thunnus thynnus (L. 1758), in the central Mediterranean Sea (Strait of Messina)",
+        "year": 2012
+      },
+      {
+        "doi": "10.1111/j.1439-0426.2009.01298.x",
+        "title": "Diet composition of bluefin tuna (Thunnus thynnusL. 1758) in the Eastern Mediterranean Sea, Turkey",
+        "year": 2009
+      }
+    ],
+    "queries": [
+      "Which predators feed on the bogue Boops boops in marine ecosystems?",
+      "Boops boops in the stomach contents of predatory fish, dolphins and seabirds in the Mediterranean",
+      "bogue Boops boops as prey in the diet of large predatory fish such as swordfish, bluefin tuna and amberjack",
+      "Boops boops in the diet of the European shag and yellow-legged gull pellets",
+      "Bogue otoliths identified in stomach contents of marine top predators revealing predation on Boops boops",
+      "What is the trophic position of the bogue Boops boops and which species prey on it in Mediterranean food webs?",
+      "How important is the bogue Boops boops in the diet of Mediterranean cormorants and shags?",
+      "A review of the biology and fishery of the bogue Boops boops in the Mediterranean Sea",
+      "Diet of the common dolphin Delphinus delphis in the eastern Mediterranean and its fish prey",
+      "The bogue is preyed upon by dolphins, tuna, swordfish, sharks and seabirds according to studies of its ecology",
+      "Diet of the dusky grouper Epinephelus marginatus and its fish prey in Mediterranean rocky reefs",
+      "Stomach contents of striped dolphin Stenella coeruleoalba in the western Mediterranean with bogue as prey",
+      "Feeding habits of the swordfish Xiphias gladius in the Mediterranean Sea revealed by stomach content analysis",
+      "Fish prey of the Mediterranean shag Phalacrocorax aristotelis desmarestii in the Adriatic and Aegean Seas",
+      "Diet of bottlenose dolphins in the Adriatic Sea and the importance of bogue among their fish prey",
+      "Diet of the yellow-legged gull Larus michahellis in the Mediterranean and the role of fishery discards and fish prey",
+      "Feeding habits of the bluefish Pomatomus saltatrix in the Mediterranean and Black Sea",
+      "Diet of the Mediterranean monk seal Monachus monachus and the fish species it preys upon",
+      "Which Mediterranean predatory fishes feed on bogue? Diet studies of amberjack, dentex and leerfish",
+      "Bluefin tuna diet in the Mediterranean Sea and the contribution of bogue and other sparids as prey"
+    ],
+    "question": "Predators of Boops boops",
+    "topics": [
+      "Biomedicine",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/predators-of-boops-boops-091b98e8"
   },
   "/problem-based-or-cas-or-89fa3f6d": {
     "answered_at_utc": "2026-12-10T17:38:57.380Z",
