@@ -1,4 +1,104 @@
 {
+  "/how-effective-are-low-cost-1bc77452": {
+    "answered_at_utc": "2026-12-10T00:32:26.046Z",
+    "first_seen_utc": "2026-12-10T00:35:06Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/igarss.2017.8128082",
+        "title": "Software defined radio for stepped-frequency, ground-penetrating radar",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/10589759.2019.1623213",
+        "title": "Peak scatter-based buried object identification using GPR-EMI dual sensor system",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/tgrs.2024.3410530",
+        "title": "Multi-Sensor Fusion for Remote Sensing of Metallic and Non-Metallic Object Classification in Complex Soil Environments and at Different Depths",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/jsen.2021.3050262",
+        "title": "Deep Learning-Based Subsurface Target Detection From GPR Scans",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/access.2025.3619159",
+        "title": "A High-Performance Deep-Learning-Based Ground Penetrating Radar Classification Approach With Special Focus on Multi-Class Robustness",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icgpr.2018.8441558",
+        "title": "A Machine Learning Approach For Simulating Ground Penetrating Radar",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/tsp63128.2024.10605917",
+        "title": "Detection of Hyperbolic Reflections on Real GPR Data Using YOLO Model Trained with Synthetic Data",
+        "year": 2024
+      },
+      {
+        "doi": "10.23919/eusipco.2017.8081259",
+        "title": "Landmine detection from GPR data using convolutional neural networks",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/s41598-018-25507-4",
+        "title": "Magnetic Induction Spectroscopy for Permeability Imaging",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/icii.2019.00066",
+        "title": "Autonomous Cognitive GPR Based on Edge Computing and Reinforcement Learning",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/ciact.2017.7977298",
+        "title": "LSTM recurrent neural networks for high resolution range profile based radar target classification",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/s41598-026-36996-z",
+        "title": "Study on the maximum penetration depth of GPR based on soil electromagnetic properties",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.compag.2025.110104",
+        "title": "Multi-depth soil moisture estimation via 1D convolutional neural networks from drone-mounted ground penetrating Radar data",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icsens.2017.8234219",
+        "title": "Fast classification of non-magnetic metal targets using eddy-current based impedance spectroscopy",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/inscit.2019.8868329",
+        "title": "Single Coil Metal Detector and Classifier Based on Phase Measurement",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "Low-cost software defined radio stepped frequency continuous wave ground penetrating radar system design",
+      "Fusion of ground penetrating radar and electromagnetic induction metal detector data for buried object discrimination",
+      "YOLO object detection of buried targets in ground penetrating radar B-scans using deep learning",
+      "Training deep learning models on gprMax FDTD synthetic ground penetrating radar data and transferring to real measurements",
+      "Synthetic GPR radargrams generated with gprMax used to train convolutional neural networks for landmine detection with real data validation",
+      "Magnetic induction spectroscopy classification of metals by conductivity and permeability ferrous versus non-ferrous discrimination",
+      "Real-time embedded edge computing implementation of deep learning inference for ground penetrating radar on low-power devices",
+      "LSTM recurrent neural network classification of ground penetrating radar A-scan time series signals for target recognition",
+      "Effect of soil moisture and heterogeneous wet soil on ground penetrating radar signal attenuation and target detection performance",
+      "Pulse induction metal detector signal processing classification of ferrous and non-ferrous metal targets"
+    ],
+    "question": "How effective are low-cost, full-duplex Software Defined Radio (SDR)-based Stepped-Frequency Continuous Wave (SFCW) Ground Penetrating Radar (GPR) systems operating in the 0.5–3 GHz band when fused with Pulse Induction (PI) or electromagnetic induction (EMI) sensors for detecting and discriminating buried ferromagnetic versus non-ferromagnetic metallic targets (such as iron versus gold or copper) in heterogeneous, high-moisture soils, and how can deep learning architectures combining object detection (e.g., YOLO) and time-series classification (e.g., 1D-CNN/LSTM) trained on FDTD synthetic data (gprMax) achieve reliable sim-to-real generalization under real-time edge computing constraints?",
+    "topics": [
+      "Computer science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/how-effective-are-low-cost-1bc77452"
+  },
   "/multi-pitch-estimation-music-transcription-9b64eaa1": {
     "answered_at_utc": "2026-12-10T00:14:24.966Z",
     "first_seen_utc": "2026-12-10T00:15:04Z",
