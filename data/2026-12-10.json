@@ -1,4 +1,84 @@
 {
+  "/active-learning-and-calibrated-uncertainty-4e70f0ea": {
+    "answered_at_utc": "2026-12-10T03:27:57.000Z",
+    "first_seen_utc": "2026-12-10T03:35:54Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.patcog.2019.01.035",
+        "title": "Inductive conformal predictor for convolutional neural networks: Applications to active learning for image classification",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.neucom.2020.01.018",
+        "title": "Conformal prediction based active learning by linear regression optimization",
+        "year": 2020
+      },
+      {
+        "doi": "10.1093/jrsssb/qkaf008",
+        "title": "Conformal prediction with conditional guarantees",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41551-022-00988-x",
+        "title": "Tackling prediction uncertainty in machine learning for healthcare",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.cja.2024.08.055",
+        "title": "Surrogate model uncertainty quantification for active learning reliability analysis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ymssp.2022.109502",
+        "title": "On robust risk-based active-learning algorithms for enhanced decision support",
+        "year": 2022
+      },
+      {
+        "doi": "10.1093/imaiai/iaaa017",
+        "title": "The limits of distribution-free conditional predictive inference",
+        "year": 2020
+      },
+      {
+        "doi": "10.13182/fst12-a14626",
+        "title": "Active Learning Using Conformal Predictors: Application to Image Classification",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.media.2023.102861",
+        "title": "Uncertainty aware training to improve deep learning model calibration for classification of cardiac MR images",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/wsc68292.2025.11338975",
+        "title": "Dynamic Calibration Framework for Digital Twins Using Active Learning and Conformal Prediction",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/isbi56570.2024.10635187",
+        "title": "A Conformalized Learning of a Prediction Set with Applications to Medical Imaging Classification",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/01431161.2025.2467294",
+        "title": "An end-to-end active learning framework for limited labelled hyperspectral image classification",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Active learning with conformal prediction for calibrated uncertainty in label acquisition",
+      "Conformal prediction sets to guide batch active learning with coverage guarantees in deep learning",
+      "Using conformal prediction intervals as an acquisition criterion for active learning in regression and surrogate modeling",
+      "Limits of distribution-free conditional coverage in conformal prediction and adaptivity under distribution shift",
+      "Why uncertainty-based deep active learning fails due to miscalibrated neural network confidence estimates",
+      "Conformal prediction guided active learning to reduce annotation effort in medical image classification and segmentation"
+    ],
+    "question": "Active learning and calibrated uncertainty (conformal prediction)",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/active-learning-and-calibrated-uncertainty-4e70f0ea"
+  },
   "/clocks-modulo-m-on-finite-19b020d2": {
     "answered_at_utc": "2026-12-10T02:38:54.473Z",
     "first_seen_utc": "2026-12-10T02:45:59Z",
@@ -575,6 +655,99 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/herpes-fulminant-with-multi-organ-477027bb"
+  },
+  "/hisat2-plants-77882c48": {
+    "answered_at_utc": "2026-12-10T03:34:25.990Z",
+    "first_seen_utc": "2026-12-10T03:35:54Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41587-019-0201-4",
+        "title": "Graph-based genome alignment and genotyping with HISAT2 and HISAT-genotype",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/978-1-0716-1822-6_5",
+        "title": "RNA-Seq Data Analysis Pipeline for Plants: Transcriptome Assembly, Alignment, and Differential Expression Analysis",
+        "year": 2021
+      },
+      {
+        "doi": "10.3390/plants9040439",
+        "title": "Comparison of Read Mapping and Variant Calling Tools for the Analysis of Plant NGS Data",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.gene.2018.10.026",
+        "title": "Computational analysis of alternative splicing in plant genomes",
+        "year": 2019
+      },
+      {
+        "doi": "10.1093/nar/gkx267",
+        "title": "A high quality Arabidopsis transcriptome for accurate transcript-level analysis of alternative splicing",
+        "year": 2017
+      },
+      {
+        "doi": "10.1186/s13059-019-1910-1",
+        "title": "Transcriptome assembly from long-read RNA-seq alignments with StringTie2",
+        "year": 2019
+      },
+      {
+        "doi": "10.3390/ijms21051720",
+        "title": "Evaluation of Seven Different RNA-Seq Alignment Tools Based on Experimental Data from the Model Plant Arabidopsis thaliana",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/nmeth.3317",
+        "title": "HISAT: a fast spliced aligner with low memory requirements",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/978-1-0716-3485-1_1",
+        "title": "Computational Pipeline for the Detection of Plant RNA Viruses Using High-Throughput Sequencing",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s42994-025-00206-7",
+        "title": "Plant graph-based pangenomics: techniques, applications, and challenges",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41467-019-12575-x",
+        "title": "Multi-strategic RNA-seq analysis reveals a high-resolution transcriptional landscape in cotton",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s41596-023-00935-3",
+        "title": "Mapping protein–RNA binding in plants with individual-nucleotide-resolution UV cross-linking and immunoprecipitation (plant iCLIP2)",
+        "year": 2024
+      },
+      {
+        "doi": "10.1105/tpc.15.00572",
+        "title": "Lost in Translation: Pitfalls in Deciphering Plant Alternative Splicing Transcripts",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/s13258-022-01321-1",
+        "title": "Transcriptomic profiling of the cold stress and recovery responsiveness of two contrasting Guizhou HE rice genotypes",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "HISAT2 splice-aware aligner for RNA-seq read mapping in plant genomes",
+      "Comparison of RNA-seq read aligners STAR, HISAT2 and TopHat for splice junction detection accuracy in plant transcriptomes",
+      "Using HISAT2 and StringTie to align RNA-seq reads and assemble transcripts in a crop species with a large complex genome",
+      "Benchmarking RNA-seq mapping and quantification pipelines for plant species reveals differences between aligners",
+      "Graph-based pangenome read alignment in crops compared with linear reference alignment for RNA-seq",
+      "Plant intron length limits and splice site parameters must be adjusted when aligning RNA-seq reads to plant genomes",
+      "Building a HISAT2 index with known splice sites and exons extracted from GFF3 annotation to improve spliced alignment of plant RNA-seq reads",
+      "Transcriptome analysis of rice under abiotic stress using HISAT2 alignment and StringTie assembly with differential expression analysis"
+    ],
+    "question": "HiSAT2 plants",
+    "topics": [
+      "Biomedicine",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/hisat2-plants-77882c48"
   },
   "/how-effective-are-low-cost-1bc77452": {
     "answered_at_utc": "2026-12-10T00:32:26.046Z",
