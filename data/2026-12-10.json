@@ -1218,6 +1218,91 @@
     ],
     "url": "https://sci-bot.ru/what-are-the-known-thinking-f6c565e8"
   },
+  "/what-kind-of-anti-alias-7e92ee27": {
+    "answered_at_utc": "2026-12-10T02:54:29.834Z",
+    "first_seen_utc": "2026-12-10T02:55:41Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/i2mtc.2013.6555457",
+        "title": "Characterization of motorcycle suspension systems: Comfort and handling performance evaluation",
+        "year": 2013
+      },
+      {
+        "doi": "10.1117/12.521897",
+        "title": "The design of anti-aliasing filter for dynamic signal measurement",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/j.jsv.2023.117615",
+        "title": "Analysis of nonlinear vibration transmission through a vehicle suspension damper at low audio frequencies",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/00423114.2024.2317967",
+        "title": "Suspension and tyre loads estimation of an FSAE car: model development and on-track validation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1061/(asce)is.1943-555x.0000225",
+        "title": "Inertial Sensor Sample Rate Selection for Ride Quality Measures",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/carpathiancc.2013.6560572",
+        "title": "Comparising of antialiasing filters in A / D converters",
+        "year": 2013
+      },
+      {
+        "doi": "10.1109/indin.2018.8472039",
+        "title": "Measuring suspension velocity from acceleration integration",
+        "year": 2018
+      },
+      {
+        "doi": "10.4271/2005-01-3994",
+        "title": "Formula SAE Suspension Design",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.proeng.2016.05.081",
+        "title": "Design of Suspension System for Formula Student Race Car",
+        "year": 2016
+      },
+      {
+        "doi": "10.1088/0957-0233/20/5/055106",
+        "title": "A novel method of evaluating dynamic measurement uncertainty utilizing digital filters",
+        "year": 2009
+      },
+      {
+        "doi": "10.1063/1.5024110",
+        "title": "Design analysis of formula student race car suspension system",
+        "year": 2018
+      },
+      {
+        "doi": "10.4271/2009-01-1673",
+        "title": "Data Acquisition Systems: Issues of Use and Interpretation of Data",
+        "year": 2009
+      }
+    ],
+    "queries": [
+      "measurement of suspension displacement and wheel hop frequency in vehicle dynamics testing",
+      "anti-aliasing low-pass filter design for vehicle data acquisition sampling rate",
+      "wheel hop resonance frequency unsprung mass suspension damping vehicle",
+      "Formula SAE race car suspension data acquisition and vehicle dynamics measurement",
+      "sampling frequency and filtering requirements for vehicle ride comfort acceleration measurements",
+      "anti-aliasing filter cutoff frequency selection for vibration measurement and analog-to-digital conversion",
+      "linear potentiometer suspension travel measurement race car telemetry accuracy",
+      "Formula Student race car suspension ride frequency damping ratio design",
+      "Bessel versus Butterworth low-pass filter phase distortion in dynamic signal measurement",
+      "race car telemetry data acquisition sampling rate sensor signal conditioning"
+    ],
+    "question": "What kind of anti-alias filters are appropiate for sampling suspension movement of a FSAE car?",
+    "topics": [
+      "Physics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/what-kind-of-anti-alias-7e92ee27"
+  },
   "/write-about-the-booklet-that-af5d7503": {
     "answered_at_utc": "2026-12-10T01:17:20.939Z",
     "first_seen_utc": "2026-12-10T01:25:43Z",
