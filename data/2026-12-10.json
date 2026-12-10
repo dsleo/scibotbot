@@ -612,6 +612,89 @@
     ],
     "url": "https://sci-bot.ru/multi-pitch-estimation-music-transcription-9b64eaa1"
   },
+  "/patch-diffing-minified-javascript-36a6cfba": {
+    "answered_at_utc": "2026-12-10T01:57:03.059Z",
+    "first_seen_utc": "2026-12-10T02:05:34Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/icse-nier.2019.00012",
+        "title": "Detecting Suspicious Package Updates",
+        "year": 2019
+      },
+      {
+        "doi": "10.1145/3308558.3313752",
+        "title": "Anything to Hide? Studying Minified and Obfuscated Code in the Web",
+        "year": 2019
+      },
+      {
+        "doi": "10.1145/3372297.3423343",
+        "title": "You've Changed: Detecting Malicious Browser Extensions through their Update Deltas",
+        "year": 2020
+      },
+      {
+        "doi": "10.1145/3368089.3417056",
+        "title": "Improving cybersecurity hygiene through JIT patching",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/ase56229.2023.00049",
+        "title": "PTDETECTOR: An Automated JavaScript Front-end Library Detector",
+        "year": 2023
+      },
+      {
+        "doi": "10.1186/s42400-023-00148-x",
+        "title": "Are our clone detectors good enough? An empirical study of code effects by obfuscation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/icsece58870.2023.10263555",
+        "title": "Patch-based vulnerability discovery techniques",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/icse.2019.00119",
+        "title": "Recovering Variable Names for Minified Code with Usage Contexts",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/raid67961.2025.00047",
+        "title": "Evaluating LLM-Based Detection of Malicious Package Updates in npm",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/secdev61143.2024.00017",
+        "title": "GENIE: Guarding the npm Ecosystem with Semantic Malware Detection",
+        "year": 2024
+      },
+      {
+        "doi": "10.1145/3194653.3205288",
+        "title": "Thou Shalt Not Depend on Me",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/scam51674.2020.00029",
+        "title": "Optimizing Away JavaScript Obfuscation",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "patch diffing to identify security patches in JavaScript packages and browser extensions",
+      "deobfuscating minified JavaScript code for security analysis of web applications",
+      "detecting malicious changes in browser extension updates through JavaScript code comparison",
+      "detecting vulnerable versions of third-party JavaScript libraries embedded in minified bundles on websites",
+      "automatically identifying security-relevant code changes by diffing commits to discover vulnerabilities",
+      "token-based code clone and similarity detection for obfuscated or minified JavaScript programs",
+      "recovering readable code from minified JavaScript by renaming identifiers and unminifying",
+      "detecting malicious npm package versions through static analysis of their install-time behavior",
+      "RogueOne detecting malicious npm package updates through suspicious dataflow changes between versions"
+    ],
+    "question": "patch diffing minified javascript",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/patch-diffing-minified-javascript-36a6cfba"
+  },
   "/provide-key-references-on-the-18ada77f": {
     "answered_at_utc": "2026-12-10T00:37:27.750Z",
     "first_seen_utc": "2026-12-10T00:45:23Z",
