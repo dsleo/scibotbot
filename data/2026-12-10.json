@@ -2088,6 +2088,104 @@
     ],
     "url": "https://sci-bot.ru/flight-computer-and-navigation-software-4bcaefb4"
   },
+  "/generate-a-concise-markdown-table-39edbbe8": {
+    "answered_at_utc": "2026-12-10T14:31:21.382Z",
+    "first_seen_utc": "2026-12-10T14:39:22Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/j.proeng.2015.08.073",
+        "title": "Tenacity of Sheet Steel ST37-2 by the Essential Work of Fracture Method",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.engfracmech.2018.09.026",
+        "title": "Fracture toughness evaluation of interstitial free steel sheet using Essential Work of Fracture (EWF) method",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s12046-018-0785-2",
+        "title": "The crack growth resistance of thin steel sheets under eccentric tension",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.msea.2022.144556",
+        "title": "Tuning strength-ductility combination of AISI 1008 steel through large strain single-roll drive rolling and intercritical annealing",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/0013-7944(87)90147-0",
+        "title": "Fracture strains in sheet metalforming and specific essential work of fracture",
+        "year": 1987
+      },
+      {
+        "doi": "10.1016/0013-7944(85)90059-1",
+        "title": "Effect of specimen geometry on the essential work of plane stress ductile fracture",
+        "year": 1985
+      },
+      {
+        "doi": "10.1016/j.engfracmech.2020.107257",
+        "title": "Evaluation of ductile tearing resistance of an interstitial free steel sheet using SENT specimens",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/0020-7403(93)90051-u",
+        "title": "On the plane-stress essential fracture work in plastic failure of ductile materials",
+        "year": 1993
+      },
+      {
+        "doi": "10.1179/mst.1998.14.11.1163",
+        "title": "Comparison of methods for fracture toughness testing of thin low carbon steel plates",
+        "year": 1998
+      },
+      {
+        "doi": "10.1007/s12046-013-0199-0",
+        "title": "The stretch zone of automotive steel sheets",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.engfracmech.2009.12.017",
+        "title": "Experimental and numerical investigation of thickness effect on ductile fracture toughness of steel alloy sheets",
+        "year": 2010
+      },
+      {
+        "doi": "10.1061/(asce)em.1943-7889.0000557",
+        "title": "Dynamic Tensile and Compressive Behaviors of Mild Steel at Wide Range of Strain Rates",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/s40430-023-04066-4",
+        "title": "Evaluation of fracture limits of deep drawing quality steel using stretching, incremental forming and double-notched tensile tests",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.matdes.2010.09.010",
+        "title": "Influence of fusion zone size and failure mode on mechanical performance of dissimilar resistance spot welds of AISI 1008 low carbon steel and DP600 advanced high strength steel",
+        "year": 2011
+      }
+    ],
+    "queries": [
+      "essential work of fracture of mild steel sheet measured by double edge notched tension specimens",
+      "ductile fracture toughness J integral of automotive sheet steel",
+      "tensile properties of ASTM A1008 cold rolled low carbon mild steel sheet for automotive body panels",
+      "J integral critical value and resistance curve of low carbon mild steel thin plate",
+      "specific essential work of fracture of low carbon mild steel sheet thickness dependence we values",
+      "fracture toughness JIc of AISI 1010 1008 low carbon steel measured by J-R curve",
+      "mild steel sheet ASTM A1008 grade 25 mechanical properties yield strength tensile elongation forming",
+      "essential work of fracture versus J integral for ductile steel sheets crack initiation tearing resistance",
+      "essential work of fracture of DC01 deep drawing quality low carbon steel sheet DENT specimens",
+      "ductile tearing resistance and crack tip opening angle of mild steel sheet used in automotive structures",
+      "quasi-static and dynamic tensile behaviour of mild steel sheet A1008 at different strain rates",
+      "fracture toughness of thin mild steel sheet estimated from notched tensile tests and J integral",
+      "ASTM A1008 drawing quality mild steel sheet grade 25 used as baseline material in forming and crash studies",
+      "resistance spot welding of ASTM A1008 mild steel sheets tensile properties base metal"
+    ],
+    "question": "Generate a concise markdown table for automotive Mild steel (like ASTM A1008 SS Grade 25). Columns: [Grade, Yield Strength MPa, Tensile Strength MPa,elongation %, Fracture Toughness (specific essential work of fracture or J integral), DOI references]",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/generate-a-concise-markdown-table-39edbbe8"
+  },
   "/given-the-presence-of-fe-3b101842": {
     "answered_at_utc": "2026-12-10T04:25:04.895Z",
     "first_seen_utc": "2026-12-10T04:26:04Z",
