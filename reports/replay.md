@@ -6,118 +6,121 @@ Each day scored with only the questions archived by its end, and the noise level
 
 - **Medicine › Ophthalmology**: 0 askers in 7d → 4 in 3d
 - **Computer Science › Hardware and Architecture**: 0 askers in 7d → 3 in 3d
-- repeated: Computer Science › Software › Logic, programming, and type systems: 5 asks in 7d → 8 in 3d
-- repeated: Earth and Planetary Sciences › Geochemistry and Petrology › Geological and Geochemical Analysis › ossa-morena zone: 5 asks in 7d → 5 in 3d
 - repeated: Earth and Planetary Sciences › Geochemistry and Petrology › Geological and Geochemical Analysis › south portuguese zone: 0 asks in 7d → 5 in 3d
+- repeated: Earth and Planetary Sciences › Geochemistry and Petrology › Geological and Geochemical Analysis › ossa-morena zone: 5 asks in 7d → 5 in 3d
+- repeated: Computer Science › Software › Logic, programming, and type systems: 5 asks in 7d → 8 in 3d
 
 ## 2026-11-27 (3d vs 7d, 321 askers)
 
-- **Earth and Planetary Sciences**: 19 askers in 7d → 17 in 3d
-- **Biochemistry, Genetics and Molecular Biology › Cell Biology**: 1 askers in 7d → 6 in 3d
-- **Biochemistry, Genetics and Molecular Biology**: 31 askers in 7d → 28 in 3d
 - **Medicine › Ophthalmology**: 0 askers in 7d → 6 in 3d
+- **Biochemistry, Genetics and Molecular Biology**: 31 askers in 7d → 28 in 3d
 - **Physics and Astronomy › Condensed Matter Physics › GaN-based semiconductor devices and materials**: 1 askers in 7d → 4 in 3d
-- **Computer Science › Hardware and Architecture**: 0 askers in 7d → 3 in 3d
+- **Earth and Planetary Sciences**: 19 askers in 7d → 17 in 3d
 - **Physics and Astronomy › Nuclear and High Energy Physics**: 1 askers in 7d → 4 in 3d
-- repeated: Mathematics › Geometry and Topology: 4 asks in 7d → 6 in 3d
+- **Computer Science › Hardware and Architecture**: 0 askers in 7d → 3 in 3d
+- **Biochemistry, Genetics and Molecular Biology › Cell Biology**: 1 askers in 7d → 6 in 3d
+- repeated: Biochemistry, Genetics and Molecular Biology › Molecular Biology › Protein Kinase Regulation and GTPase Signaling: 0 asks in 7d → 5 in 3d
+- repeated: Pharmacology, Toxicology and Pharmaceutics › Toxicology › Forensic Toxicology and Drug Analysis › amanita muscaria: 1 asks in 7d → 6 in 3d
+- repeated: Medicine › Ophthalmology › Glaucoma and retinal disorders: 0 asks in 7d → 5 in 3d
+- repeated: Medicine › Hepatology › Silymarin and Mushroom Poisoning: 1 asks in 7d → 6 in 3d
+- repeated: Medicine › Ophthalmology: 0 asks in 7d → 10 in 3d
+- repeated: Medicine › Hepatology › Silymarin and Mushroom Poisoning › ibotenic acid: 1 asks in 7d → 6 in 3d
+- repeated: Computer Science › Software › Logic, programming, and type systems: 7 asks in 7d → 9 in 3d
 - repeated: Medicine › Hepatology › Silymarin and Mushroom Poisoning › muscimol: 1 asks in 7d → 6 in 3d
 - repeated: Medicine › Hepatology: 4 asks in 7d → 6 in 3d
-- repeated: Biochemistry, Genetics and Molecular Biology › Molecular Biology › Protein Kinase Regulation and GTPase Signaling: 0 asks in 7d → 5 in 3d
-- repeated: Medicine › Hepatology › Silymarin and Mushroom Poisoning: 1 asks in 7d → 6 in 3d
-- repeated: Medicine › Ophthalmology › Glaucoma and retinal disorders: 0 asks in 7d → 5 in 3d
-- repeated: Computer Science › Software › Logic, programming, and type systems: 7 asks in 7d → 9 in 3d
-- repeated: Medicine › Hepatology › Silymarin and Mushroom Poisoning › ibotenic acid: 1 asks in 7d → 6 in 3d
-- repeated: Medicine › Ophthalmology: 0 asks in 7d → 10 in 3d
-- repeated: Pharmacology, Toxicology and Pharmaceutics › Toxicology › Forensic Toxicology and Drug Analysis › amanita muscaria: 1 asks in 7d → 6 in 3d
 - repeated: Agricultural and Biological Sciences › Ecology, Evolution, Behavior and Systematics › Cephalopods and Marine Biology › stomach contents: 2 asks in 7d → 5 in 3d
+- repeated: Mathematics › Geometry and Topology: 4 asks in 7d → 6 in 3d
+- repeated: Chemistry › Organic Chemistry: 12 asks in 7d → 12 in 3d
 
 ## 2026-11-28 (3d vs 7d, 354 askers)
 
 - **Medicine › Rheumatology**: 0 askers in 7d → 3 in 3d
-- **Biochemistry, Genetics and Molecular Biology › Cell Biology**: 1 askers in 7d → 7 in 3d
-- **Economics, Econometrics and Finance › Finance › Financial Markets and Investment Strategies**: 1 askers in 7d → 6 in 3d
-- **Medicine › Ophthalmology**: 1 askers in 7d → 5 in 3d
-- **Physics and Astronomy › Nuclear and High Energy Physics**: 0 askers in 7d → 4 in 3d
 - **Medicine › Nephrology**: 0 askers in 7d → 3 in 3d
-- repeated: Agricultural and Biological Sciences › Aquatic Science › Echinoderm biology and ecology: 2 asks in 7d → 5 in 3d
-- repeated: Medicine › Hepatology › Silymarin and Mushroom Poisoning › muscimol: 2 asks in 7d → 5 in 3d
-- repeated: Medicine › Cardiology and Cardiovascular Medicine › Cardiac electrophysiology and arrhythmias › phospholamban: 0 asks in 7d → 7 in 3d
+- **Medicine › Ophthalmology**: 1 askers in 7d → 5 in 3d
+- **Economics, Econometrics and Finance › Finance › Financial Markets and Investment Strategies**: 1 askers in 7d → 6 in 3d
+- **Physics and Astronomy › Nuclear and High Energy Physics**: 0 askers in 7d → 4 in 3d
+- **Biochemistry, Genetics and Molecular Biology › Cell Biology**: 1 askers in 7d → 7 in 3d
 - repeated: Biochemistry, Genetics and Molecular Biology › Molecular Biology › Protein Kinase Regulation and GTPase Signaling: 0 asks in 7d → 5 in 3d
-- repeated: Biochemistry, Genetics and Molecular Biology › Molecular Biology: 18 asks in 7d → 29 in 3d
-- repeated: Medicine › Hepatology › Silymarin and Mushroom Poisoning: 2 asks in 7d → 5 in 3d
-- repeated: Medicine › Ophthalmology › Glaucoma and retinal disorders: 0 asks in 7d → 5 in 3d
-- repeated: Chemistry › Spectroscopy › Advanced NMR Techniques and Applications: 6 asks in 7d → 8 in 3d
-- repeated: Environmental Science › Environmental Chemistry › Marine Toxins and Detection Methods › sea stars: 1 asks in 7d → 5 in 3d
-- repeated: Mathematics › Modeling and Simulation › Fractional Differential Equations Solutions: 0 asks in 7d → 5 in 3d
-- repeated: Medicine › Hepatology › Silymarin and Mushroom Poisoning › ibotenic acid: 2 asks in 7d → 5 in 3d
-- repeated: Biochemistry, Genetics and Molecular Biology: 35 asks in 7d → 45 in 3d
-- repeated: Mathematics › Modeling and Simulation › Fractional Differential Equations Solutions › phase transitions: 0 asks in 7d → 6 in 3d
-- repeated: Mathematics › Modeling and Simulation › Fractional Differential Equations Solutions › caputo fractional derivative: 0 asks in 7d → 5 in 3d
-- repeated: Medicine › Ophthalmology: 1 asks in 7d → 9 in 3d
-- repeated: Mathematics › Modeling and Simulation: 0 asks in 7d → 5 in 3d
 - repeated: Pharmacology, Toxicology and Pharmaceutics › Toxicology › Forensic Toxicology and Drug Analysis › amanita muscaria: 2 asks in 7d → 5 in 3d
+- repeated: Mathematics › Modeling and Simulation: 0 asks in 7d → 5 in 3d
+- repeated: Biochemistry, Genetics and Molecular Biology › Molecular Biology: 18 asks in 7d → 29 in 3d
+- repeated: Medicine › Ophthalmology › Glaucoma and retinal disorders: 0 asks in 7d → 5 in 3d
+- repeated: Medicine › Cardiology and Cardiovascular Medicine › Cardiac electrophysiology and arrhythmias › phospholamban: 0 asks in 7d → 7 in 3d
+- repeated: Mathematics › Modeling and Simulation › Fractional Differential Equations Solutions: 0 asks in 7d → 5 in 3d
+- repeated: Agricultural and Biological Sciences › Aquatic Science › Echinoderm biology and ecology: 2 asks in 7d → 5 in 3d
+- repeated: Chemistry › Spectroscopy › Advanced NMR Techniques and Applications: 6 asks in 7d → 8 in 3d
+- repeated: Medicine › Hepatology › Silymarin and Mushroom Poisoning: 2 asks in 7d → 5 in 3d
+- repeated: Medicine › Ophthalmology: 1 asks in 7d → 9 in 3d
+- repeated: Biochemistry, Genetics and Molecular Biology: 35 asks in 7d → 45 in 3d
+- repeated: Environmental Science › Environmental Chemistry › Marine Toxins and Detection Methods › sea stars: 1 asks in 7d → 5 in 3d
+- repeated: Medicine › Hepatology › Silymarin and Mushroom Poisoning › ibotenic acid: 2 asks in 7d → 5 in 3d
+- repeated: Medicine › Hepatology › Silymarin and Mushroom Poisoning › muscimol: 2 asks in 7d → 5 in 3d
+- repeated: Mathematics › Modeling and Simulation › Fractional Differential Equations Solutions › caputo fractional derivative: 0 asks in 7d → 5 in 3d
 - repeated: Agricultural and Biological Sciences › Ecology, Evolution, Behavior and Systematics › Cephalopods and Marine Biology › stomach contents: 3 asks in 7d → 5 in 3d
 - repeated: Biochemistry, Genetics and Molecular Biology › Molecular Biology › Protein Structure and Dynamics: 0 asks in 7d → 7 in 3d
+- repeated: Mathematics › Modeling and Simulation › Fractional Differential Equations Solutions › phase transitions: 0 asks in 7d → 6 in 3d
 
 ## 2026-11-29 (3d vs 7d, 291 askers)
 
 - **Economics, Econometrics and Finance › General Economics, Econometrics and Finance**: 0 askers in 7d → 3 in 3d
-- **Economics, Econometrics and Finance › Finance › Financial Markets and Investment Strategies**: 4 askers in 7d → 5 in 3d
 - **Dentistry › Oral Surgery › Temporomandibular Joint Disorders**: 1 askers in 7d → 4 in 3d
-- repeated: Agricultural and Biological Sciences › Aquatic Science › Echinoderm biology and ecology: 2 asks in 7d → 5 in 3d
-- repeated: Medicine › Hepatology › Silymarin and Mushroom Poisoning › muscimol: 2 asks in 7d → 5 in 3d
-- repeated: Medicine › Cardiology and Cardiovascular Medicine › Cardiac electrophysiology and arrhythmias › phospholamban: 0 asks in 7d → 7 in 3d
-- repeated: Environmental Science › Management, Monitoring, Policy and Law › Conservation, Ecology, Wildlife Education: 0 asks in 7d → 6 in 3d
+- **Economics, Econometrics and Finance › Finance › Financial Markets and Investment Strategies**: 4 askers in 7d → 5 in 3d
 - repeated: Biochemistry, Genetics and Molecular Biology › Molecular Biology › Protein Kinase Regulation and GTPase Signaling: 2 asks in 7d → 6 in 3d
-- repeated: Environmental Science › Management, Monitoring, Policy and Law: 4 asks in 7d → 6 in 3d
+- repeated: Pharmacology, Toxicology and Pharmaceutics › Toxicology › Forensic Toxicology and Drug Analysis › amanita muscaria: 2 asks in 7d → 6 in 3d
+- repeated: Mathematics › Modeling and Simulation: 0 asks in 7d → 5 in 3d
 - repeated: Biochemistry, Genetics and Molecular Biology › Molecular Biology: 23 asks in 7d → 27 in 3d
 - repeated: Biochemistry, Genetics and Molecular Biology › Molecular Biology › Protein Kinase Regulation and GTPase Signaling › protein kinase a: 0 asks in 7d → 7 in 3d
-- repeated: Environmental Science › Global and Planetary Change › Conservation, Biodiversity, and Resource Management: 0 asks in 7d → 5 in 3d
-- repeated: Medicine › Hepatology › Silymarin and Mushroom Poisoning: 2 asks in 7d → 5 in 3d
+- repeated: Environmental Science › Management, Monitoring, Policy and Law › Conservation, Ecology, Wildlife Education: 0 asks in 7d → 6 in 3d
 - repeated: Medicine › Ophthalmology › Glaucoma and retinal disorders: 0 asks in 7d → 5 in 3d
-- repeated: Physics and Astronomy › Astronomy and Astrophysics: 2 asks in 7d → 5 in 3d
-- repeated: Chemistry › Spectroscopy › Advanced NMR Techniques and Applications: 7 asks in 7d → 7 in 3d
-- repeated: Environmental Science › Environmental Chemistry › Marine Toxins and Detection Methods › sea stars: 1 asks in 7d → 5 in 3d
+- repeated: Medicine › Cardiology and Cardiovascular Medicine › Cardiac electrophysiology and arrhythmias › phospholamban: 0 asks in 7d → 7 in 3d
 - repeated: Mathematics › Modeling and Simulation › Fractional Differential Equations Solutions: 0 asks in 7d → 5 in 3d
-- repeated: Medicine › Hepatology › Silymarin and Mushroom Poisoning › ibotenic acid: 2 asks in 7d → 5 in 3d
-- repeated: Biochemistry, Genetics and Molecular Biology: 42 asks in 7d → 40 in 3d
-- repeated: Mathematics › Modeling and Simulation › Fractional Differential Equations Solutions › phase transitions: 0 asks in 7d → 6 in 3d
-- repeated: Mathematics › Modeling and Simulation › Fractional Differential Equations Solutions › caputo fractional derivative: 0 asks in 7d → 5 in 3d
+- repeated: Agricultural and Biological Sciences › Aquatic Science › Echinoderm biology and ecology: 2 asks in 7d → 5 in 3d
+- repeated: Chemistry › Spectroscopy › Advanced NMR Techniques and Applications: 7 asks in 7d → 7 in 3d
 - repeated: Dentistry › Oral Surgery › Temporomandibular Joint Disorders: 1 asks in 7d → 6 in 3d
-- repeated: Medicine › Ophthalmology: 4 asks in 7d → 6 in 3d
-- repeated: Mathematics › Modeling and Simulation: 0 asks in 7d → 5 in 3d
-- repeated: Dentistry › Oral Surgery: 5 asks in 7d → 9 in 3d
-- repeated: Pharmacology, Toxicology and Pharmaceutics › Toxicology › Forensic Toxicology and Drug Analysis › amanita muscaria: 2 asks in 7d → 6 in 3d
-- repeated: Biochemistry, Genetics and Molecular Biology › Molecular Biology › Protein Structure and Dynamics: 1 asks in 7d → 6 in 3d
 - repeated: Environmental Science › Nature and Landscape Conservation › Ecology and Vegetation Dynamics Studies › extinction risk: 0 asks in 7d → 5 in 3d
+- repeated: Medicine › Hepatology › Silymarin and Mushroom Poisoning: 2 asks in 7d → 5 in 3d
+- repeated: Medicine › Ophthalmology: 4 asks in 7d → 6 in 3d
+- repeated: Dentistry › Oral Surgery: 5 asks in 7d → 9 in 3d
+- repeated: Biochemistry, Genetics and Molecular Biology: 42 asks in 7d → 40 in 3d
+- repeated: Environmental Science › Environmental Chemistry › Marine Toxins and Detection Methods › sea stars: 1 asks in 7d → 5 in 3d
+- repeated: Physics and Astronomy › Astronomy and Astrophysics: 2 asks in 7d → 5 in 3d
+- repeated: Medicine › Hepatology › Silymarin and Mushroom Poisoning › ibotenic acid: 2 asks in 7d → 5 in 3d
+- repeated: Medicine › Hepatology › Silymarin and Mushroom Poisoning › muscimol: 2 asks in 7d → 5 in 3d
+- repeated: Mathematics › Modeling and Simulation › Fractional Differential Equations Solutions › caputo fractional derivative: 0 asks in 7d → 5 in 3d
+- repeated: Environmental Science › Global and Planetary Change › Conservation, Biodiversity, and Resource Management: 0 asks in 7d → 5 in 3d
+- repeated: Biochemistry, Genetics and Molecular Biology › Molecular Biology › Protein Structure and Dynamics: 1 asks in 7d → 6 in 3d
+- repeated: Mathematics › Modeling and Simulation › Fractional Differential Equations Solutions › phase transitions: 0 asks in 7d → 6 in 3d
+- repeated: Environmental Science › Management, Monitoring, Policy and Law: 4 asks in 7d → 6 in 3d
 
 ## 2026-11-30 (3d vs 7d, 243 askers)
 
 - **Environmental Science › Nature and Landscape Conservation › Ecology and Vegetation Dynamics Studies**: 3 askers in 7d → 4 in 3d
 - **Economics, Econometrics and Finance › Finance › Financial Markets and Investment Strategies**: 5 askers in 7d → 5 in 3d
 - repeated: Medicine › Biochemistry (medical) › Phytochemicals and Antioxidant Activities › quercus ilex: 0 asks in 7d → 5 in 3d
-- repeated: Medicine › Cardiology and Cardiovascular Medicine › Cardiac electrophysiology and arrhythmias › phospholamban: 1 asks in 7d → 9 in 3d
 - repeated: Environmental Science › Management, Monitoring, Policy and Law › Conservation, Ecology, Wildlife Education: 0 asks in 7d → 6 in 3d
 - repeated: Environmental Science › Nature and Landscape Conservation › Ecology and Vegetation Dynamics Studies › biodiversity conservation: 1 asks in 7d → 5 in 3d
-- repeated: Environmental Science › Global and Planetary Change › Conservation, Biodiversity, and Resource Management: 0 asks in 7d → 5 in 3d
-- repeated: Environmental Science › Nature and Landscape Conservation › Ecology and Vegetation Dynamics Studies: 4 asks in 7d → 6 in 3d
-- repeated: Medicine › Biochemistry (medical) › Phytochemicals and Antioxidant Activities › phenolic compounds: 0 asks in 7d → 7 in 3d
-- repeated: Biochemistry, Genetics and Molecular Biology › Molecular Biology › Protein Structure and Dynamics: 1 asks in 7d → 7 in 3d
+- repeated: Medicine › Cardiology and Cardiovascular Medicine › Cardiac electrophysiology and arrhythmias › phospholamban: 1 asks in 7d → 9 in 3d
 - repeated: Medicine › Cardiology and Cardiovascular Medicine › Cardiac electrophysiology and arrhythmias › serca: 1 asks in 7d → 6 in 3d
-- repeated: Medicine › Cardiology and Cardiovascular Medicine › Cardiac electrophysiology and arrhythmias: 5 asks in 7d → 5 in 3d
 - repeated: Environmental Science › Nature and Landscape Conservation › Ecology and Vegetation Dynamics Studies › extinction risk: 0 asks in 7d → 5 in 3d
+- repeated: Environmental Science › Nature and Landscape Conservation › Ecology and Vegetation Dynamics Studies: 4 asks in 7d → 6 in 3d
+- repeated: Biochemistry, Genetics and Molecular Biology: 52 asks in 7d → 34 in 3d
+- repeated: Medicine › Cardiology and Cardiovascular Medicine › Cardiac electrophysiology and arrhythmias: 5 asks in 7d → 5 in 3d
+- repeated: Environmental Science › Global and Planetary Change › Conservation, Biodiversity, and Resource Management: 0 asks in 7d → 5 in 3d
+- repeated: Biochemistry, Genetics and Molecular Biology › Molecular Biology › Protein Structure and Dynamics: 1 asks in 7d → 7 in 3d
+- repeated: Medicine › Biochemistry (medical) › Phytochemicals and Antioxidant Activities › phenolic compounds: 0 asks in 7d → 7 in 3d
+- repeated: Environmental Science › Management, Monitoring, Policy and Law: 3 asks in 7d → 6 in 3d
 
 ## 2026-12-01 (3d vs 7d, 171 askers)
 
-- repeated: Environmental Science › Management, Monitoring, Policy and Law › Conservation, Ecology, Wildlife Education: 0 asks in 7d → 6 in 3d
 - repeated: Biochemistry, Genetics and Molecular Biology › Molecular Biology › Protein Kinase Regulation and GTPase Signaling: 5 asks in 7d → 5 in 3d
-- repeated: Environmental Science › Management, Monitoring, Policy and Law: 3 asks in 7d → 7 in 3d
 - repeated: Biochemistry, Genetics and Molecular Biology › Molecular Biology › Protein Kinase Regulation and GTPase Signaling › protein kinase a: 4 asks in 7d → 6 in 3d
+- repeated: Environmental Science › Management, Monitoring, Policy and Law › Conservation, Ecology, Wildlife Education: 0 asks in 7d → 6 in 3d
 - repeated: Environmental Science › Nature and Landscape Conservation › Ecology and Vegetation Dynamics Studies › biodiversity conservation: 1 asks in 7d → 5 in 3d
-- repeated: Environmental Science › Global and Planetary Change › Conservation, Biodiversity, and Resource Management: 0 asks in 7d → 6 in 3d
 - repeated: Social Sciences › Sociology and Political Science › Nonprofit Sector and Volunteering: 0 asks in 7d → 5 in 3d
-- repeated: Medicine › Biochemistry (medical) › Phytochemicals and Antioxidant Activities › phenolic compounds: 2 asks in 7d → 5 in 3d
 - repeated: Environmental Science › Nature and Landscape Conservation › Ecology and Vegetation Dynamics Studies › extinction risk: 0 asks in 7d → 5 in 3d
+- repeated: Environmental Science › Global and Planetary Change › Conservation, Biodiversity, and Resource Management: 0 asks in 7d → 6 in 3d
+- repeated: Medicine › Biochemistry (medical) › Phytochemicals and Antioxidant Activities › phenolic compounds: 2 asks in 7d → 5 in 3d
+- repeated: Environmental Science › Management, Monitoring, Policy and Law: 3 asks in 7d → 7 in 3d
 
 ## 2026-12-02 (3d vs 7d, 151 askers)
 
@@ -131,74 +134,88 @@ Each day scored with only the questions archived by its end, and the noise level
 
 ## 2026-12-04 (3d vs 7d, 209 askers)
 
-- **Dentistry › Periodontics**: 0 askers in 7d → 3 in 3d
-- **Neuroscience › Cognitive Neuroscience › Sleep and Wakefulness Research**: 1 askers in 7d → 6 in 3d
 - **Medicine › Orthopedics and Sports Medicine › Sports Performance and Training › muscle hypertrophy**: 0 askers in 7d → 5 in 3d
 - **Medicine › Epidemiology**: 1 askers in 7d → 4 in 3d
-- **Biochemistry, Genetics and Molecular Biology › Molecular Biology › Protein Structure and Dynamics**: 2 askers in 7d → 4 in 3d
 - **Medicine › Orthopedics and Sports Medicine › Sports Performance and Training › resistance training**: 3 askers in 7d → 6 in 3d
-- repeated: Engineering › Civil and Structural Engineering › Concrete and Cement Materials Research › compressive strength: 2 asks in 7d → 5 in 3d
-- repeated: Medicine › Epidemiology: 2 asks in 7d → 6 in 3d
+- **Neuroscience › Cognitive Neuroscience › Sleep and Wakefulness Research**: 1 askers in 7d → 6 in 3d
+- **Biochemistry, Genetics and Molecular Biology › Molecular Biology › Protein Structure and Dynamics**: 2 askers in 7d → 4 in 3d
+- **Dentistry › Periodontics**: 0 askers in 7d → 3 in 3d
 - repeated: Medicine › Radiology, Nuclear Medicine and Imaging: 3 asks in 7d → 6 in 3d
+- repeated: Medicine › Epidemiology: 2 asks in 7d → 6 in 3d
+- repeated: Engineering › Civil and Structural Engineering › Concrete and Cement Materials Research › compressive strength: 2 asks in 7d → 5 in 3d
 
 ## 2026-12-05 (3d vs 7d, 253 askers)
 
-- **Dentistry › Periodontics**: 0 askers in 7d → 3 in 3d
-- **Computer Science › Artificial Intelligence › Topic Modeling › large language models**: 5 askers in 7d → 7 in 3d
 - **Medicine › Orthopedics and Sports Medicine › Sports Performance and Training › muscle hypertrophy**: 1 askers in 7d → 4 in 3d
 - **Medicine › Orthopedics and Sports Medicine › Sports Performance and Training › resistance training**: 3 askers in 7d → 6 in 3d
+- **Computer Science › Artificial Intelligence › Topic Modeling › large language models**: 5 askers in 7d → 7 in 3d
+- **Dentistry › Periodontics**: 0 askers in 7d → 3 in 3d
+- repeated: Medicine › Radiology, Nuclear Medicine and Imaging › Effects of Radiation Exposure: 1 asks in 7d → 5 in 3d
+- repeated: Medicine › Radiology, Nuclear Medicine and Imaging: 4 asks in 7d → 8 in 3d
+- repeated: Medicine › Orthopedics and Sports Medicine › Sports Performance and Training › muscle hypertrophy: 1 asks in 7d → 8 in 3d
+- repeated: Medicine › Radiology, Nuclear Medicine and Imaging › Radiation Dose and Imaging › occupational radiation exposure: 3 asks in 7d → 6 in 3d
 - repeated: Medicine › Physiology (medical) › Cardiovascular and exercise physiology: 0 asks in 7d → 5 in 3d
 - repeated: Engineering › Civil and Structural Engineering › Concrete and Cement Materials Research: 1 asks in 7d → 6 in 3d
-- repeated: Medicine › Radiology, Nuclear Medicine and Imaging › Radiation Dose and Imaging › occupational radiation exposure: 3 asks in 7d → 6 in 3d
-- repeated: Medicine › Orthopedics and Sports Medicine › Sports Performance and Training › muscle hypertrophy: 1 asks in 7d → 8 in 3d
 - repeated: Engineering › Civil and Structural Engineering › Concrete and Cement Materials Research › compressive strength: 2 asks in 7d → 7 in 3d
-- repeated: Medicine › Radiology, Nuclear Medicine and Imaging › Effects of Radiation Exposure: 1 asks in 7d → 5 in 3d
-- repeated: Medicine › Orthopedics and Sports Medicine › Sports Performance and Training: 5 asks in 7d → 10 in 3d
 - repeated: Medicine › Orthopedics and Sports Medicine › Sports Performance and Training › resistance training: 5 asks in 7d → 11 in 3d
+- repeated: Medicine › Orthopedics and Sports Medicine › Sports Performance and Training: 5 asks in 7d → 10 in 3d
 - repeated: Social Sciences › Anthropology: 1 asks in 7d → 5 in 3d
 
 ## 2026-12-06 (3d vs 7d, 283 askers)
 
-- **Computer Science › Artificial Intelligence › Topic Modeling › large language models**: 5 askers in 7d → 8 in 3d
-- **Energy › Renewable Energy, Sustainability and the Environment**: 1 askers in 7d → 5 in 3d
-- **Psychology › Developmental and Educational Psychology**: 2 askers in 7d → 6 in 3d
 - **Chemical Engineering › Fluid Flow and Transfer Processes**: 0 askers in 7d → 3 in 3d
 - **Social Sciences › Gender Studies**: 1 askers in 7d → 5 in 3d
+- **Energy › Renewable Energy, Sustainability and the Environment**: 1 askers in 7d → 5 in 3d
+- **Psychology › Developmental and Educational Psychology**: 2 askers in 7d → 6 in 3d
 - **Arts and Humanities › Classics**: 0 askers in 7d → 3 in 3d
+- **Computer Science › Artificial Intelligence › Topic Modeling › large language models**: 5 askers in 7d → 8 in 3d
+- repeated: Medicine › Radiology, Nuclear Medicine and Imaging › Effects of Radiation Exposure: 1 asks in 7d → 10 in 3d
+- repeated: Medicine › Radiology, Nuclear Medicine and Imaging: 4 asks in 7d → 15 in 3d
+- repeated: Medicine › Orthopedics and Sports Medicine › Sports Performance and Training › muscle hypertrophy: 2 asks in 7d → 8 in 3d
+- repeated: Medicine › Radiology, Nuclear Medicine and Imaging › Radiation Dose and Imaging: 1 asks in 7d → 6 in 3d
+- repeated: Medicine › Radiology, Nuclear Medicine and Imaging › Effects of Radiation Exposure › occupational radiation exposure: 3 asks in 7d → 12 in 3d
+- repeated: Chemical Engineering › Fluid Flow and Transfer Processes: 0 asks in 7d → 5 in 3d
+- repeated: Medicine › Radiology, Nuclear Medicine and Imaging › Effects of Radiation Exposure › low-dose radiation: 1 asks in 7d → 9 in 3d
 - repeated: Engineering › Civil and Structural Engineering: 4 asks in 7d → 12 in 3d
 - repeated: Engineering › Civil and Structural Engineering › Concrete and Cement Materials Research › steel slag: 0 asks in 7d → 5 in 3d
 - repeated: Engineering › Civil and Structural Engineering › Concrete and Cement Materials Research: 0 asks in 7d → 8 in 3d
-- repeated: Medicine › Radiology, Nuclear Medicine and Imaging › Effects of Radiation Exposure › occupational radiation exposure: 3 asks in 7d → 12 in 3d
-- repeated: Medicine › Radiology, Nuclear Medicine and Imaging › Effects of Radiation Exposure › low-dose radiation: 1 asks in 7d → 9 in 3d
-- repeated: Medicine › Radiology, Nuclear Medicine and Imaging › Radiation Dose and Imaging: 1 asks in 7d → 6 in 3d
-- repeated: Medicine › Orthopedics and Sports Medicine › Sports Performance and Training › muscle hypertrophy: 2 asks in 7d → 8 in 3d
 - repeated: Engineering › Civil and Structural Engineering › Concrete and Cement Materials Research › compressive strength: 1 asks in 7d → 8 in 3d
-- repeated: Medicine › Radiology, Nuclear Medicine and Imaging: 4 asks in 7d → 15 in 3d
-- repeated: Chemical Engineering › Fluid Flow and Transfer Processes: 0 asks in 7d → 5 in 3d
-- repeated: Medicine › Radiology, Nuclear Medicine and Imaging › Effects of Radiation Exposure: 1 asks in 7d → 10 in 3d
-- repeated: Medicine › Orthopedics and Sports Medicine › Sports Performance and Training: 6 asks in 7d → 9 in 3d
 - repeated: Medicine › Orthopedics and Sports Medicine › Sports Performance and Training › resistance training: 6 asks in 7d → 10 in 3d
+- repeated: Medicine › Orthopedics and Sports Medicine › Sports Performance and Training: 6 asks in 7d → 9 in 3d
 
 ## 2026-12-07 (3d vs 7d, 355 askers)
 
-- **Psychology › Social Psychology › Attachment and Relationship Dynamics**: 1 askers in 7d → 4 in 3d
-- **Energy › Renewable Energy, Sustainability and the Environment**: 1 askers in 7d → 6 in 3d
 - **Social Sciences › Gender Studies**: 1 askers in 7d → 8 in 3d
+- **Energy › Renewable Energy, Sustainability and the Environment**: 1 askers in 7d → 6 in 3d
+- **Psychology › Social Psychology › Attachment and Relationship Dynamics**: 1 askers in 7d → 4 in 3d
+- repeated: Chemical Engineering › Fluid Flow and Transfer Processes: 0 asks in 7d → 5 in 3d
 - repeated: Engineering › Civil and Structural Engineering: 5 asks in 7d → 15 in 3d
 - repeated: Engineering › Civil and Structural Engineering › Concrete and Cement Materials Research: 3 asks in 7d → 9 in 3d
-- repeated: Chemical Engineering › Fluid Flow and Transfer Processes: 0 asks in 7d → 5 in 3d
 
 ## 2026-12-08 (3d vs 7d, 373 askers)
 
+- **Environmental Science › Environmental Engineering**: 0 askers in 7d → 4 in 3d
+- **Earth and Planetary Sciences › Oceanography**: 1 askers in 7d → 5 in 3d
 - **Energy › Renewable Energy, Sustainability and the Environment › Electrocatalysts for Energy Conversion**: 0 askers in 7d → 4 in 3d
+- repeated: Chemical Engineering › Fluid Flow and Transfer Processes: 1 asks in 7d → 6 in 3d
+- repeated: Agricultural and Biological Sciences › Soil Science: 2 asks in 7d → 8 in 3d
+
+## 2026-12-09 (3d vs 7d, 356 askers)
+
 - **Environmental Science › Environmental Engineering**: 0 askers in 7d → 4 in 3d
-- **Earth and Planetary Sciences › Oceanography**: 1 askers in 7d → 5 in 3d
-
-## 2026-12-09 (3d vs 7d, 365 askers)
-
 - **Agricultural and Biological Sciences › Soil Science › Soil Carbon and Nitrogen Dynamics**: 1 askers in 7d → 4 in 3d
-- **Neuroscience › Cellular and Molecular Neuroscience**: 1 askers in 7d → 6 in 3d
-- **Environmental Science › Environmental Engineering**: 0 askers in 7d → 4 in 3d
-- **Earth and Planetary Sciences › Oceanography**: 1 askers in 7d → 5 in 3d
+- **Neuroscience › Cellular and Molecular Neuroscience**: 1 askers in 7d → 7 in 3d
 - repeated: Medicine › Dermatology › Nail Diseases and Treatments: 1 asks in 7d → 5 in 3d
 - repeated: Environmental Science › Nature and Landscape Conservation › Ichthyology and Marine Biology: 0 asks in 7d → 6 in 3d
+- repeated: Mathematics › Statistics and Probability › Probability and Statistical Research: 2 asks in 7d → 5 in 3d
+
+## 2026-12-10 (3d vs 7d, 315 askers)
+
+- **Dentistry › General Dentistry › Dental materials and restorations**: 0 askers in 7d → 4 in 3d
+- **Neuroscience › Cellular and Molecular Neuroscience**: 2 askers in 7d → 8 in 3d
+- **Environmental Science › Nature and Landscape Conservation › Ichthyology and Marine Biology › diet**: 1 askers in 7d → 4 in 3d
+- repeated: Environmental Science › Nature and Landscape Conservation › Ichthyology and Marine Biology: 2 asks in 7d → 5 in 3d
+- repeated: Medicine › Gastroenterology: 1 asks in 7d → 5 in 3d
+- repeated: Mathematics › Statistics and Probability › Probability and Statistical Research: 2 asks in 7d → 5 in 3d
+- repeated: Agricultural and Biological Sciences › Aquatic Science › Marine and fisheries research › stomach contents: 0 asks in 7d → 6 in 3d
+- repeated: Environmental Science › Nature and Landscape Conservation › Ichthyology and Marine Biology › diet: 1 asks in 7d → 7 in 3d
