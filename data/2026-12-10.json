@@ -5134,6 +5134,87 @@
     ],
     "url": "https://sci-bot.ru/multi-pitch-estimation-music-transcription-9b64eaa1"
   },
+  "/pangenome-vs-reference-genome-plants-85c2a0cd": {
+    "answered_at_utc": "2026-12-10T18:04:35.981Z",
+    "first_seen_utc": "2026-12-10T18:11:47Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41477-020-0733-0",
+        "title": "Plant pan-genomes are the new reference",
+        "year": 2020
+      },
+      {
+        "doi": "10.1146/annurev-arplant-090823-015358",
+        "title": "What Are We Learning from Plant Pangenomes?",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41576-024-00691-4",
+        "title": "Plant pangenomes for crop improvement, biodiversity and evolution",
+        "year": 2024
+      },
+      {
+        "doi": "10.1093/jxb/erac412",
+        "title": "Graph-based pan-genomes: increased opportunities in plant genomics",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.pbi.2019.12.005",
+        "title": "Plant pangenomics: approaches, applications and advancements",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.xplc.2024.101230",
+        "title": "The developments and prospects of plant super-pangenomes: Demands, approaches, and applications",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/gbe/evae081",
+        "title": "Technological Development and Advances for Constructing and Analyzing Plant Pangenomes",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.agrcom.2024.100039",
+        "title": "Plant pangenomics, current practice and future direction",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s42994-025-00206-7",
+        "title": "Plant graph-based pangenomics: techniques, applications, and challenges",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/molbev/msag087",
+        "title": "From structural pangenomes to functional panomics in plants",
+        "year": 2026
+      },
+      {
+        "doi": "10.1111/pbi.12499",
+        "title": "Towards plant pangenomics",
+        "year": 2015
+      },
+      {
+        "doi": "10.1038/s41588-023-01340-y",
+        "title": "Super-pangenome analyses highlight genomic diversity and structural variation across wild and cultivated tomato species",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41588-026-02506-0",
+        "title": "Graph-based pangenome reveals structural variation dynamics during cucumber breeding",
+        "year": 2026
+      }
+    ],
+    "queries": [
+      "Plant pangenome compared with single reference genome for capturing structural variation and gene presence-absence",
+      "Graph pangenome of tomato based on 100 long-read genomes reveals structural variants affecting gene expression and fruit flavour that are absent from the reference"
+    ],
+    "question": "Pangenome vs Reference Genome plants",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/pangenome-vs-reference-genome-plants-85c2a0cd"
+  },
   "/patch-diffing-minified-javascript-36a6cfba": {
     "answered_at_utc": "2026-12-10T01:57:03.059Z",
     "first_seen_utc": "2026-12-10T02:05:34Z",
