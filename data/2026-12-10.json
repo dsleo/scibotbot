@@ -1,4 +1,122 @@
 {
+  "/a-sample-of-commercial-polydadmac-ebbc3ed5": {
+    "answered_at_utc": "2026-12-10T06:29:28.477Z",
+    "first_seen_utc": "2026-12-10T06:36:30Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.watres.2018.12.002",
+        "title": "Lower molecular weight fractions of PolyDADMAC coagulants disproportionately contribute to N-nitrosodimethylamine formation during water treatment",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/10601329508020336",
+        "title": "Initiation Mechanism of Radical Polymerization Using Ammonium Persulfate and Polymerizable Amine Redox Initiators",
+        "year": 1995
+      },
+      {
+        "doi": "10.1039/d1ew00091h",
+        "title": "Nuclear magnetic resonance enables understanding of polydiallyldimethylammonium chloride composition and N-nitrosodimethylamine formation during chloramination",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/s0032-3861(01)00289-0",
+        "title": "Synthesis and solution properties of a quaternary ammonium polyelectrolyte and its corresponding polyampholyte",
+        "year": 2001
+      },
+      {
+        "doi": "10.1002/apmc.1992.051980114",
+        "title": "Kinetics of the free radical polymerization of dimethyl diallyl ammonium chloride, 5. Kinetic model with persulfate as initiator",
+        "year": 1992
+      },
+      {
+        "doi": "10.1002/actp.1984.010350503",
+        "title": "Zur Kinetik der radikalischen Polymerisation von Dimethyl‐diallyl‐ammoniumchlorid. IV. Mechanismus von Start‐und Abbruchreaktion mit Persulfat als Initiator",
+        "year": 1984
+      },
+      {
+        "doi": "10.1007/s00397-023-01428-6",
+        "title": "Viscosity scaling and entangled solution rheology in aqueous and salt solutions of polyelectrolytes containing diallyl dimethylammonium groups",
+        "year": 2023
+      },
+      {
+        "doi": "10.1002/polb.1988.090260315",
+        "title": "Counterion selectivity in cationic polyelectrolytes",
+        "year": 1988
+      },
+      {
+        "doi": "10.1080/00222337008081733",
+        "title": "Cationic Quaternary Polyelectrolytes—A Literature Review",
+        "year": 1970
+      },
+      {
+        "doi": "10.1002/pol.1964.100021013",
+        "title": "Endgroup studies in persulfate‐initiated vinyl polymer by dye techniques. Part I. Initiation by persulfate alone",
+        "year": 1964
+      },
+      {
+        "doi": "10.1002/prep.201900271",
+        "title": "Selective Dinitramide Removal from Aqueous Solution by Crosslinked PolyDADMAC Gels",
+        "year": 2020
+      },
+      {
+        "doi": "10.1039/d0ew00392a",
+        "title": "Purification and removal of the low molecular weight fraction of polyDADMAC reduces N-nitrosodimethylamine formation during water treatment",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/10601325.2019.1671771",
+        "title": "Thermal stability of poly(diallyldimethylammonium chloride) with different molecular weight",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s10118-024-3138-0",
+        "title": "Conformation and Counterion Distribution of Polyelectrolyte in Solution as Viewed from Dielectric Approach",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Why does commercial polyDADMAC contain sulfate impurities and low chloride content?",
+      "Residual sulfate in polyDADMAC synthesized using ammonium persulfate initiator",
+      "PolyDADMAC sulfate salt counterion synthesis and characterization",
+      "Ion chromatographic determination of chloride and sulfate counterions in poly(diallyldimethylammonium chloride) coagulant",
+      "Residual impurities and initiator residues in commercial polyDADMAC coagulant",
+      "Anion exchange of chloride for sulfate in quaternary ammonium polyelectrolyte polyDADMAC",
+      "PolyDADMAC sulfate coagulant product",
+      "Manufacturing process of polyDADMAC uses ammonium persulfate and sodium sulfite and generates sodium chloride",
+      "Free radical polymerization of diallyldimethylammonium chloride initiated by persulfate",
+      "Free chloride versus bound chloride in cationic polyelectrolyte polyDADMAC solutions",
+      "Poly(diallyldimethylammonium) sulfate",
+      "Sulfate impurity in polydiallyldimethylammonium chloride commercial product analysis",
+      "Counterion effects on cationic polymer coagulant polyDADMAC sulfate chloride",
+      "Selective binding of sulfate over chloride by quaternary ammonium polymers",
+      "PolyDADMAC used in oilfield as clay stabilizer chloride-free sulfate salt",
+      "PolyDADMAC precipitation with sodium sulfate purification",
+      "Sulfate end groups in polymers prepared with persulfate initiator",
+      "Chain transfer agent in polyDADMAC polymerization sulfate",
+      "Chloride-free polyDADMAC product",
+      "Sulfate salt of polydiallyldimethylammonium chloride as coagulant",
+      "Purification of polyDADMAC by dialysis removes chloride counterions",
+      "Ion exchange of polyDADMAC chloride to sulfate form",
+      "Salt effect sodium sulfate on polymerization of DADMAC",
+      "Ammonium persulfate initiator residue sulfate in commercial water treatment polymers",
+      "Residual ammonium persulfate in polyDADMAC solution",
+      "Thermal degradation of polyDADMAC releases chloride and sulfate",
+      "Conductivity and counterion binding of polyDADMAC chloride sulfate solutions",
+      "Diallyldimethylammonium sulfate monomer",
+      "Interaction of polyDADMAC with sulfate ions in aqueous solution",
+      "Elemental analysis chlorine sulfur content of commercial polyDADMAC",
+      "PolyDADMAC anion exchange chloride with sulfate selectivity",
+      "PDADMAC sulfate counterion",
+      "Persulfate initiator leaves sulfate in cationic polyelectrolyte",
+      "DADMAC monomer stabilizer sodium sulfite sulfate"
+    ],
+    "question": "A sample of commercial polyDADMAC contains a lot of sulfates, but very little chlorides. What could be the reason?",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/a-sample-of-commercial-polydadmac-ebbc3ed5"
+  },
   "/active-learning-and-calibrated-uncertainty-4e70f0ea": {
     "answered_at_utc": "2026-12-10T03:27:57.000Z",
     "first_seen_utc": "2026-12-10T03:35:54Z",
