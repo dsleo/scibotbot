@@ -1132,6 +1132,93 @@
     ],
     "url": "https://sci-bot.ru/can-you-find-all-papers-514d76b1"
   },
+  "/can-you-find-all-papers-c8b4c475": {
+    "answered_at_utc": "2026-12-10T22:19:51.300Z",
+    "first_seen_utc": "2026-12-10T22:22:50Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/let.12259",
+        "title": "The Great Ordovician Biodiversification Event (GOBE): definition, concept and duration",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.gr.2015.03.009",
+        "title": "The Lower Ordovician Fezouata Konservat-Lagerstätte from Morocco: Age, environment and evolutionary perspectives",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.palaeo.2023.111448",
+        "title": "Morphospace trends underlying a global turnover: Ecological dynamics of trilobite assemblages at the onset of the Ordovician Radiation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1093/nsr/nwad319",
+        "title": "Late Ordovician Mass Extinction: Earth, fire and ice",
+        "year": 2023
+      },
+      {
+        "doi": "10.3176/earth.2018.14",
+        "title": "Diversity and biostratigraphic utility of Ordovician brachiopods in the East Baltic; pp. 176–191",
+        "year": 2018
+      },
+      {
+        "doi": "10.2110/palo.2017.017",
+        "title": "THE REENGINEERING OF REEF HABITATS DURING THE GREAT ORDOVICIAN BIODIVERSIFICATION EVENT",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/s41467-023-41685-w",
+        "title": "Impact of global climate cooling on Ordovician marine biodiversity",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/j.1502-3931.2008.00115.x",
+        "title": "The Ordovician Biodiversification: revolution in the oceanic trophic chain",
+        "year": 2008
+      },
+      {
+        "doi": "10.1144/m38.14",
+        "title": "Chapter 14 Palaeobiogeography of Ordovician echinoderms",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.tree.2023.04.009",
+        "title": "Was the Late Ordovician mass extinction truly exceptional?",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.palaeo.2023.111520",
+        "title": "A review of the Late Ordovician (Katian) Richmondian Invasion of eastern Laurentia",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41561-023-01287-z",
+        "title": "Oxygenation of the Baltoscandian shelf linked to Ordovician biodiversification",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Ordovician fauna biodiversity and the Great Ordovician Biodiversification Event",
+      "The Fezouata Shale Lagerstätte and exceptional preservation of Ordovician soft-bodied faunas",
+      "Ordovician trilobite faunas palaeobiogeography and diversification",
+      "Late Ordovician mass extinction and Hirnantian faunal turnover",
+      "Ordovician brachiopod faunal provinces and palaeobiogeography",
+      "Ordovician reef ecosystems and diversification of reef-building organisms",
+      "impact of global climate cooling and oxygen on Ordovician marine biodiversity",
+      "Ordovician plankton revolution graptolite and phytoplankton diversification",
+      "Ordovician echinoderm diversification and palaeoecology",
+      "how severe and exceptional was the Late Ordovician mass extinction compared with other Phanerozoic crises",
+      "Richmondian Invasion biotic immigration event in the Late Ordovician Cincinnati basin",
+      "Oxygenation of the Baltoscandian shelf linked to Ordovician biodiversification"
+    ],
+    "question": "can you find all papers on Ordovician fauna?",
+    "topics": [
+      "Earth science",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/can-you-find-all-papers-c8b4c475"
+  },
   "/chercher-de-cas-de-syndrome-b2424ad4": {
     "answered_at_utc": "2026-12-10T20:19:14.971Z",
     "first_seen_utc": "2026-12-10T20:22:24Z",
@@ -1663,6 +1750,172 @@
       "Psychology"
     ],
     "url": "https://sci-bot.ru/complication-pri-natales-et-troubles-1eeeb99e"
+  },
+  "/conduct-a-comprehensive-academic-literature-bf1b6a28": {
+    "answered_at_utc": "2026-12-10T21:02:58.744Z",
+    "first_seen_utc": "2026-12-10T22:22:50Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1145/2766498.2766519",
+        "title": "Security and system architecture: comparison of Android customizations",
+        "year": 2015
+      },
+      {
+        "doi": "10.1145/3134600.3134638",
+        "title": "Analysis of SEAndroid Policies",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/rtcsa.2016.12",
+        "title": "Design and Implementation of Kernel Binder Cache to Accelerate Android IPC",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/istel.2016.7881801",
+        "title": "Welcome to Binder: A kernel level attack model for the Binder in Android operating system",
+        "year": 2016
+      },
+      {
+        "doi": "10.1145/2436196.2436200",
+        "title": "Performance evaluation of android IPC for continuous sensing applications",
+        "year": 2013
+      },
+      {
+        "doi": "10.1145/3339252.3340340",
+        "title": "Analyzing Android's File-Based Encryption",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.diin.2015.05.008",
+        "title": "New acquisition method based on firmware update protocols for Android smartphones",
+        "year": 2015
+      },
+      {
+        "doi": "10.1145/3019612.3019934",
+        "title": "Analysing the vulnerability exploitation in Android with the device-mapper-verity (dm-verity)",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.diin.2013.06.001",
+        "title": "A study of user data integrity during acquisition of Android devices",
+        "year": 2013
+      },
+      {
+        "doi": "10.1145/2991079.2991120",
+        "title": "Understanding and defending the binder attack surface in Android",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.cose.2018.02.019",
+        "title": "A survey of Android exploits in the wild",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/eurosp.2017.43",
+        "title": "ARTist: The Android Runtime Instrumentation and Security Toolkit",
+        "year": 2017
+      },
+      {
+        "doi": "10.1145/3407023.3407072",
+        "title": "Memory corruption attacks within Android TEEs",
+        "year": 2020
+      },
+      {
+        "doi": "10.1145/2666620.2666627",
+        "title": "Analysis of Secure Key Storage Solutions on Android",
+        "year": 2014
+      },
+      {
+        "doi": "10.1109/acsac67867.2025.00019",
+        "title": "DROIDCCT: Cryptographic Compliance Test via Trillion-Scale Measurement",
+        "year": 2025
+      },
+      {
+        "doi": "10.1145/2928275.2928280",
+        "title": "File System Usage in Android Mobile Phones",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.fsidi.2019.200897",
+        "title": "Study of identifying and managing the potential evidence for effective Android forensics",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.diin.2011.05.003",
+        "title": "Toward a general collection methodology for Android devices",
+        "year": 2011
+      },
+      {
+        "doi": "10.1109/cns.2015.7346897",
+        "title": "A fuzzing test for dynamic vulnerability detection on Android Binder mechanism",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/spw.2016.41",
+        "title": "In Search of Shotgun Parsers in Android Applications",
+        "year": 2016
+      },
+      {
+        "doi": "10.1145/2976749.2978297",
+        "title": "The Misuse of Android Unix Domain Sockets and Security Implications",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/mc.2016.184",
+        "title": "The Perils of Android Security Configuration",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/icicas48597.2019.00023",
+        "title": "Research on Control Flow Integrity Scheme for Android Platform",
+        "year": 2019
+      },
+      {
+        "doi": "10.1088/1742-6596/1646/1/012138",
+        "title": "Enhancing the Security of Mobile Device Management with Seccomp",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/isriti.2018.8864290",
+        "title": "Performance Comparison of Dalvik and ART on Different Android-Based Mobile Devices",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/icced.2017.8019988",
+        "title": "Study of the Dirty Copy on Write, a Linux Kernel memory allocation vulnerability",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s11416-021-00379-x",
+        "title": "Understanding Linux kernel vulnerabilities",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "Android Generic Kernel Image GKI and Binder IPC driver architecture analysis",
+      "Android security architecture SELinux sandboxing seccomp empirical analysis",
+      "Android file-based encryption decryption forensic acquisition of userdata partition under locked screen",
+      "Android Verified Boot dm-verity integrity verification of system partition empirical measurement",
+      "ARM TrustZone Trusty trusted execution environment vulnerability analysis Android keymaster",
+      "Binder driver use-after-free privilege escalation CVE-2019-2215 exploit analysis Android kernel",
+      "Android Runtime ART ahead-of-time compilation profile-guided optimization empirical study performance",
+      "Android memory tagging extension MTE control flow integrity evaluation of exploit mitigation effectiveness",
+      "Android Keystore key attestation certification hardware-backed keymaster security analysis",
+      "Android lock screen gatekeeper throttling brute force passcode recovery attack",
+      "forensic analysis of Android usage statistics and Digital Wellbeing artifacts SQLite protobuf",
+      "commercial spyware Pegasus Android forensic detection indicators of compromise zero-click exploit chain",
+      "Generic Kernel Image Android kernel fragmentation vendor modules update ecosystem measurement",
+      "fuzzing Android media framework stagefright parsers memory corruption vulnerabilities discovered",
+      "Android hardware abstraction layer HIDL AIDL binderized HAL security analysis vendor interface",
+      "ARM Memory Tagging Extension deployment in production mobile operating systems security benefits and adoption",
+      "Dirty Pipe and Dirty COW Linux kernel copy-on-write vulnerability exploitation techniques"
+    ],
+    "question": "Conduct a comprehensive academic literature review of peer-reviewed computer science and systems security papers analyzing Google Android internals. Structure the synthesis into five technical sections with inline citations and DOIs for every referenced study:Kernel & System Architecture: Android's modified Linux kernel (GKI — Generic Kernel Image), Binder IPC driver architecture, Zygote process model, Android Runtime (ART) execution/AOT compilation, and Hardware Abstraction Layer (HAL / HIDL / AIDL) privilege separation.Sandboxing & Mandatory Access Control: UID-based application sandboxing, Security-Enhanced Linux (SELinux) policy enforcement (sepolicy domains, neverallow rules), seccomp-bpf syscall filtering, Android Verified Boot (AVB / dm-verity), and memory safety mitigations (MTE, CFI, Scudo).Hardware Security & Cryptography: ARM TrustZone / Trusty TEE architecture, StrongBox tamper-resistant hardware secure elements, Android Keystore / KeyMint cryptographic key attestation, Weaver/Gatekeeper PIN rate-limiting, and File-Based Encryption (FBE — Direct Boot DE vs. Credential Encrypted CE key hierarchies).Digital Forensics & Artifact Extraction: Peer-reviewed methodologies for Android physical/logical acquisition, EDL/chip-off/ISP extraction, FBE decryption under locked vs. AFU (After First Unlock) states, userdata partition forensics, and SQLite/protobuf artifact parsing (UsageStats, Digital Wellbeing, GMS, and third-party app databases).Vulnerability & Exploit Case Studies: Academic reverse-engineering and security analyses of major Android exploits and privilege-escalation chains, including Binder IPC race conditions and UAFs (e.g., Bad Binder / CVE-2019-2215), media/stagefright parser exploits, Dirty COW/Dirty Pipe kernel primitives, TrustZone/TEE vulnerabilities, and commercial spyware frameworks targeting Android.   Prioritize peer-reviewed conference proceedings (IEEE S&P, USENIX Security, ACM CCS, NDSS, DFRWS) and computer science journals. Focus strictly on empirical findings, architectural mechanisms, and formal security evaluations rather than high-level overviews.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/conduct-a-comprehensive-academic-literature-bf1b6a28"
   },
   "/conduct-a-comprehensive-critical-and-3df95422": {
     "answered_at_utc": "2026-12-10T21:45:18.881Z",
@@ -10185,6 +10438,127 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/what-are-the-physical-and-d95cea70"
+  },
+  "/what-does-the-scientific-and-596cf631": {
+    "answered_at_utc": "2026-12-10T22:14:29.826Z",
+    "first_seen_utc": "2026-12-10T22:22:50Z",
+    "lang": "it",
+    "papers": [
+      {
+        "doi": "10.1016/j.petrol.2014.11.011",
+        "title": "Finite element analysis for adhesive failure of progressive cavity pump with stator of even thickness",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.petrol.2020.108121",
+        "title": "Modeling the performance of progressive cavity pump under downhole conditions",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.engfailanal.2018.07.018",
+        "title": "Failure analysis of general stator and uniform wall thickness stator",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.petlm.2021.04.008",
+        "title": "A study on mechanical properties of equal wall thickness rubber bushing of positive displacement motor based on hydrogenated nitrile butadiene rubber aging test",
+        "year": 2022
+      },
+      {
+        "doi": "10.2118/171375-ms",
+        "title": "Progressing Cavity Pump Sizing: Black Magic or Science?",
+        "year": 2014
+      },
+      {
+        "doi": "10.1051/matecconf/202031801016",
+        "title": "Tribological Characterization of Some Elastomers Used at Progressive Cavity and Piston Pumps",
+        "year": 2020
+      },
+      {
+        "doi": "10.2118/37455-ms",
+        "title": "Progressing Cavity (PC) Pump Design Optimization for Abrasive Applications",
+        "year": 1997
+      },
+      {
+        "doi": "10.1016/j.petsci.2023.10.023",
+        "title": "Wear dependent virtual flow rate sensor for progressing cavity pumps with deformable stator",
+        "year": 2024
+      },
+      {
+        "doi": "10.2118/21960-ms",
+        "title": "Performance Characteristics of Drilling Equipment Elastomers Evaluated in Various Drilling Fluids",
+        "year": 1991
+      },
+      {
+        "doi": "10.24887/0028-2448-2021-3-106-109",
+        "title": "Study of changes in the properties of butadiene-nitrile elastomers for progressing cavity pumps",
+        "year": 2021
+      },
+      {
+        "doi": "10.2523/iptc-19074-ms",
+        "title": "An Innovative Simulated Experimental System for Evaluating PCP Elastomer's Dynamic Fatigue Properties",
+        "year": 2019
+      },
+      {
+        "doi": "10.4028/www.scientific.net/amr.230-232.987",
+        "title": "Study on Physics Properties of ESPCP Stator Rubber with Oil Erosion",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.jlp.2019.06.003",
+        "title": "Thermal failure of 2/3 PCP in high temperature environment and optimization analysis of stator and rotor meshing parameters",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.applthermaleng.2014.03.072",
+        "title": "Thermal failure of rubber bushing of a Positive Displacement Motor: A study based on thermo-mechanical coupling",
+        "year": 2014
+      },
+      {
+        "doi": "10.1109/icmtma.2010.169",
+        "title": "FEA of Stator of the Equal Wall Thickness of the Multi-thread Screw Drilling Tool",
+        "year": 2010
+      },
+      {
+        "doi": "10.2118/165881-ms",
+        "title": "Theoretical Prediction on the Volumetric Efficiency of Progressive Cavity Pumps via Finite Element Simulations with a Fluid-Solid Interaction Model",
+        "year": 2013
+      },
+      {
+        "doi": "10.1088/2053-1591/aaa6ab",
+        "title": "Swelling and tribological properties of melt-mixed fluoroelastomer/nitrile rubber blends under crude oil",
+        "year": 2018
+      },
+      {
+        "doi": "10.5254/1.3547764",
+        "title": "Durability Review of Elastomers for Severe Fluid Duties",
+        "year": 2003
+      },
+      {
+        "doi": "10.1179/1432891715z.0000000001797",
+        "title": "The swelling properties and tribological behaviour of nitrile rubber with different acrylonitrile contents in crude oil medium researching",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "even-wall stator uniform elastomer thickness progressing cavity pump performance compared with conventional thick-wall stator",
+      "elastomer swelling and compatibility of NBR HNBR FKM EPDM stators in crude oil and drilling fluids",
+      "hysteretic heating and fatigue life of elastomer stator in progressing cavity pump and mud motor",
+      "temperature effect on nitrile rubber swelling hardness and rotor-stator interference fit in positive displacement motor",
+      "effect of fluid viscosity on slip and volumetric efficiency of progressing cavity pump experimental study",
+      "ISO 15136 progressing cavity pump systems test standards and elastomer qualification testing",
+      "abrasive sand wear of stator elastomer in progressing cavity pump and erosion resistance",
+      "comparison of equal wall thickness stator and conventional stator positive displacement motor output performance",
+      "even wall thickness stator rubber swelling uniform expansion improved volumetric efficiency and run life of screw pump field application",
+      "experimental performance of progressing cavity pump with viscous oil high viscosity effect on flow rate and torque",
+      "EPDM versus nitrile rubber swelling in water brine and crude oil emulsion for oilfield elastomer selection"
+    ],
+    "question": "What does the scientific and engineering literature report on the performance of even-wall (uniform/constant elastomer thickness, \"evenwall\") stators compared with conventional thick-wall elastomer stators in progressing cavity pumps (PCP, Moineau pumps) and downhole positive displacement motors (PDM)? Specifically summarize experimental and modelling results on: (1) compatibility of stator elastomers (NBR, HNBR, FKM, EPDM) with different fluids: water/brine, light and heavy crude oil, aromatic hydrocarbons, diesel, H2S/CO2-bearing fluids, drilling mud, abrasive slurries with sand; (2) effect of temperature (from ambient up to about 150–200 °C) on swelling, thermal expansion, hardness and rotor-stator interference fit; (3) effect of fluid viscosity (from about 1 cP to more than 10,000 cP) on slip, volumetric efficiency, torque and pressure per stage; (4) hysteretic heat build-up and fatigue failure of the elastomer layer; (5) test methods and standards used (e.g. ISO 1817, ASTM D471, ISO 15136, swell/immersion tests, bench and flow-loop tests). Give quantitative data where available and note gaps in the literature.",
+    "topics": [
+      "Chemistry",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/what-does-the-scientific-and-596cf631"
   },
   "/what-dosage-of-hydrocortisone-for-ae494300": {
     "answered_at_utc": "2026-12-10T13:33:10.191Z",
