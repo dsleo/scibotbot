@@ -2849,6 +2849,98 @@
     ],
     "url": "https://sci-bot.ru/links-between-interface-roughness-and-5c57abcc"
   },
+  "/look-for-papers-that-discusscompare-463156c7": {
+    "answered_at_utc": "2026-12-10T13:18:37.129Z",
+    "first_seen_utc": "2026-12-10T13:18:58Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41597-025-06127-w",
+        "title": "Landscape fire emissions from the 5th version of the Global Fire Emissions Database (GFED5)",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41597-025-06429-z",
+        "title": "Global Ensemble Fire Emission Product Version 1.0 (EnsemFire V1.0)",
+        "year": 2025
+      },
+      {
+        "doi": "10.5194/acp-20-2073-2020",
+        "title": "How emissions uncertainty influences the distribution and  radiative impacts of smoke from fires in North America",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/10962247.2020.1842822",
+        "title": "Global emissions of NH3, NOx, and N2O from biomass burning and the impact of climate change",
+        "year": 2020
+      },
+      {
+        "doi": "10.5194/acp-20-969-2020",
+        "title": "Six global biomass burning emission datasets: intercomparison and application in one global aerosol model",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s43247-024-01424-5",
+        "title": "Accounting for NOx emissions from biomass burning and urbanization doubles existing inventories over South, Southeast and East Asia",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41467-025-56218-w",
+        "title": "Enhanced CH4 emissions from global wildfires likely due to undetected small fires",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.geomat.2025.100069",
+        "title": "Small fires, big gap: High-resolution VIIRS data reveal widespread underestimation of emissions in sub-Saharan Africa",
+        "year": 2025
+      },
+      {
+        "doi": "10.3390/rs13101914",
+        "title": "New Inventories of Global Carbon Dioxide Emissions through Biomass Burning in 2001–2020",
+        "year": 2021
+      },
+      {
+        "doi": "10.1002/met.2177",
+        "title": "Contrasting trends of carbon emission from savanna and boreal forest fires during 1999–2022",
+        "year": 2024
+      },
+      {
+        "doi": "10.1126/sciadv.adw5226",
+        "title": "Reassessing boreal wildfire drivers enables high-resolution mapping of emissions for climate adaptation",
+        "year": 2026
+      }
+    ],
+    "queries": [
+      "Comparison of global fire emissions inventories FINN GFED GFAS",
+      "Fire INventory from NCAR FINN fire emissions evaluation and comparison with other inventories",
+      "FINN v2.5 global fire emissions inventory recent update evaluation",
+      "Evaluating biomass burning emission inventories against satellite carbon monoxide and nitrogen dioxide observations",
+      "How well do global fire emission inventories reproduce satellite observations of carbon monoxide from TROPOMI and MOPITT",
+      "Intercomparison of global biomass burning emission inventories and their spread in aerosol and trace gas emissions",
+      "Global Fire Assimilation System GFAS fire radiative power based emissions evaluation for CAMS",
+      "Impact of different global fire emission inventories on simulated atmospheric composition and air quality",
+      "Using TROPOMI satellite carbon monoxide observations to constrain and evaluate biomass burning emission inventories",
+      "Global top-down estimate of fire carbon monoxide emissions by assimilating satellite observations",
+      "Ammonia emissions from biomass burning compared between satellites and emission inventories",
+      "Methane emissions from global biomass burning estimated from satellite observations and inventories",
+      "Global Methane Budget biomass burning methane source comparison bottom-up top-down",
+      "Six global biomass burning emission datasets intercomparison and application in one global aerosol model",
+      "Updated FINN global fire inventory using VIIRS active fire detections for air quality forecasting",
+      "Evaluation of CAMS global fire emissions based on MODIS fire radiative power against satellite observations of aerosol and trace gases",
+      "Biomass burning nitrogen oxides emissions estimated from satellite nitrogen dioxide observations and comparison with fire emission inventories",
+      "Satellite observations reveal underestimated fire carbon monoxide emissions compared with GFED inventory in boreal and tropical regions",
+      "IASI satellite ammonia observations indicate biomass burning emissions underestimated in Africa",
+      "Review of satellite-based methods and datasets for estimating global biomass burning emissions and their uncertainties",
+      "Global trends in fire emissions decline in savanna and increase in boreal forest revealed by satellite observations",
+      "Global fire carbon dioxide emissions inferred from satellite carbon monoxide observations 2000 to 2019 increasing boreal fires"
+    ],
+    "question": "look for papers that discuss/compare FINN fire emissions, GFAS fire emissions, GFED fire emissions, fire emissions obtained using satellite data. limit your research from 2020 to now. global. focus on general papers for FINN, GFED, GFAS and secondary to CO, NOx, NH3, CH4 satellite data",
+    "topics": [
+      "Earth science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/look-for-papers-that-discusscompare-463156c7"
+  },
   "/massage-gun-work-or-not-d92008ae": {
     "answered_at_utc": "2026-12-10T12:06:36.626Z",
     "first_seen_utc": "2026-12-10T12:08:32Z",
