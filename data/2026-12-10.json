@@ -551,6 +551,80 @@
     ],
     "url": "https://sci-bot.ru/averything-i-have-to-know-ac02ac0a"
   },
+  "/can-you-find-all-papers-514d76b1": {
+    "answered_at_utc": "2026-12-10T17:49:13.077Z",
+    "first_seen_utc": "2026-12-10T17:50:23Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1364/ao.44.002033",
+        "title": "Spectrally programmable light engine for in vitro or in vivo molecular imaging and spectroscopy",
+        "year": 2005
+      },
+      {
+        "doi": "10.1111/j.1365-2818.2006.01581.x",
+        "title": "Filter cubes with built‐in ultrabright light‐emitting diodes as exchangeable excitation light sources in fluorescence microscopy",
+        "year": 2006
+      },
+      {
+        "doi": "10.1117/12.892204",
+        "title": "Design considerations and performance of a compact LED illuminator for microscopes",
+        "year": 2011
+      },
+      {
+        "doi": "10.1117/12.543342",
+        "title": "High-power UV LED array for curing photoadhesives",
+        "year": 2003
+      },
+      {
+        "doi": "10.1117/12.845472",
+        "title": "Development of high-power UV LEDs for epoxy curing applications",
+        "year": 2010
+      },
+      {
+        "doi": "10.3390/s20092484",
+        "title": "Towards Clinical Translation of LED-Based Photoacoustic Imaging: A Review",
+        "year": 2020
+      },
+      {
+        "doi": "10.1117/1.jbo.19.12.126003",
+        "title": "Light-emitting diode-based multiwavelength diffuse optical tomography system guided by ultrasound",
+        "year": 2014
+      },
+      {
+        "doi": "10.1117/12.613989",
+        "title": "Multispectral endoscopy and microscopy imaging system using a spectrally programmable light engine",
+        "year": 2005
+      },
+      {
+        "doi": "10.1007/s10527-024-10420-0",
+        "title": "LED device with a programmable UV radiation spectrum for biomedical applications",
+        "year": 2025
+      },
+      {
+        "doi": "10.1002/jbio.202000348",
+        "title": "In vivo sun protection factor and UVA protection factor determination using (hybrid) diffuse reflectance spectroscopy and a <scp>multi‐lambda‐LED</scp> light source",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "high power UV LED light engine from Innovations in Optics used for fluorescence imaging illumination",
+      "LumiBright light engine from Innovations in Optics used as illumination source in a microscope or imaging system",
+      "LED solar simulator with AAA class spectrum used for testing photovoltaic cells and sunscreen SPF measurement",
+      "light engine manufactured by Innovations in Optics Inc Woburn Massachusetts custom LED illuminator supplier acknowledged in methods",
+      "LumiBlaze high power ultraviolet LED illuminator product line for fluorescence excitation and UV curing applications",
+      "LED light engine coupled to liquid light guide for epi-fluorescence imaging with digital micromirror device patterned illumination",
+      "samples were illuminated with a LumiSun LED solar simulator at one sun AM1.5G spectrum for stability testing of perovskite solar cells",
+      "optogenetic stimulation of channelrhodopsin expressing neurons using a blue LED light engine delivering uniform illumination over a multiwell plate",
+      "commercial LED-based transillumination and illumination device used in dental or medical imaging with fiber optic light guide output",
+      "in vitro sunscreen protection factor measurement with an LED-based UV solar simulator as alternative to xenon arc lamp"
+    ],
+    "question": "Can you find all papers that cite \"innovations in optics\" in boston or woburn, or that cite the use of a lumiblaze, lumisun, lumibright, lumiscope?",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/can-you-find-all-papers-514d76b1"
+  },
   "/clocks-modulo-m-on-finite-19b020d2": {
     "answered_at_utc": "2026-12-10T02:38:54.473Z",
     "first_seen_utc": "2026-12-10T02:45:59Z",
