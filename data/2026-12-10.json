@@ -2712,6 +2712,117 @@
     ],
     "url": "https://sci-bot.ru/what-are-the-known-thinking-f6c565e8"
   },
+  "/what-are-the-physical-and-d95cea70": {
+    "answered_at_utc": "2026-12-10T08:29:11.684Z",
+    "first_seen_utc": "2026-12-10T08:37:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/icmcce51767.2020.00095",
+        "title": "Distinguish Method for Electromagnetic Reflection of Ferromagnetic and Non-ferromagnetic Metal",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/aps.2007.4395869",
+        "title": "Detection of buried metal structures using ground penetration radar techniques: A numerical study",
+        "year": 2007
+      },
+      {
+        "doi": "10.1038/s41598-026-36996-z",
+        "title": "Study on the maximum penetration depth of GPR based on soil electromagnetic properties",
+        "year": 2026
+      },
+      {
+        "doi": "10.1080/09349847.2024.2395513",
+        "title": "Comparison of Skin Effects in Ferromagnetic and Nonferromagnetic Metals in Eddy Current Testing",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/36.934087",
+        "title": "Effects of the ground surface on polarimetric features of broadband radar scattering from subsurface metallic objects",
+        "year": 2001
+      },
+      {
+        "doi": "10.1109/tgrs.2024.3410530",
+        "title": "Multi-Sensor Fusion for Remote Sensing of Metallic and Non-Metallic Object Classification in Complex Soil Environments and at Different Depths",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/s1566-2535(02)00071-4",
+        "title": "Feature and decision level sensor fusion of electromagnetic induction and ground penetrating radar sensors for landmine detection with hand-held units",
+        "year": 2002
+      },
+      {
+        "doi": "10.1109/igarss53475.2024.10640535",
+        "title": "Development of UGV Mounted Multi-Channel Dual Sensor System Including EMI and GPR for Mine/IED Detection",
+        "year": 2024
+      },
+      {
+        "doi": "10.3390/s19153390",
+        "title": "Combining Electromagnetic Spectroscopy and Ground-Penetrating Radar for the Detection of Anti-Personnel Landmines",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/tim.2023.3293556",
+        "title": "Inversion-Based Magnetic Polarizability Tensor Measurement From Time-Domain EMI Data",
+        "year": 2023
+      },
+      {
+        "doi": "10.1117/12.566481",
+        "title": "Subsurface material type determination from ground-penetrating radar signatures",
+        "year": 2004
+      },
+      {
+        "doi": "10.1109/tgrs.2014.2331427",
+        "title": "Discrimination of Buried Objects in Impulse GPR Using Phase Retrieval Technique",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/ecie65947.2025.11086785",
+        "title": "Design and Implementation of a Pulsed Electromagnetic Induction Metal Detector",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jappgeo.2011.02.008",
+        "title": "Soil properties and performance of landmine detection by metal detector and ground-penetrating radar — Soil characterisation and its verification by a field test",
+        "year": 2011
+      },
+      {
+        "doi": "10.2528/pierb12120508",
+        "title": "GPR ESTIMATION OF THE GEOMETRICAL FEATURES OF BURIED METALLIC TARGETS IN TESTING CONDITIONS",
+        "year": 2013
+      },
+      {
+        "doi": "10.1109/iros.2006.282148",
+        "title": "Multi-Stage Sensor Fusion for Landmine Detection",
+        "year": 2006
+      }
+    ],
+    "queries": [
+      "How do ground penetrating radar phase polarity and reflection amplitude distinguish ferromagnetic and non-ferromagnetic buried metal objects?",
+      "What limits ground penetrating radar detection depth and target discrimination in lossy conductive soils because of signal attenuation and dispersion?",
+      "How does the eddy-current decay curve in pulse induction metal detection differ between ferromagnetic and non-ferromagnetic targets?",
+      "How does magnetic permeability of iron and steel change the radar reflection coefficient and phase at microwave frequencies?",
+      "Radar scattering differences between iron and aluminum or copper targets due to conductivity and magnetic permeability at microwave frequencies",
+      "How can ground penetrating radar and electromagnetic induction sensors be fused to detect and classify buried metallic objects?",
+      "How can time-division multiplexing reduce electromagnetic interference between ground penetrating radar and metal detector or pulse induction sensors?",
+      "Electromagnetic compatibility and crosstalk between a ground penetrating radar antenna and an electromagnetic induction coil in a dual sensor head",
+      "Dual-mode synchronized ground penetrating radar and metal detector system with alternating transmit pulses to avoid interference",
+      "Sequential or interleaved operation of ground penetrating radar and electromagnetic induction sensors to prevent mutual interference in hybrid landmine detection",
+      "Time-domain electromagnetic response and decay time constant of ferrous and non-ferrous metal objects for discrimination in metal detectors",
+      "Can ground penetrating radar signal phase and polarity identify the type of buried metal such as iron versus aluminum?",
+      "Time-division sensor scheduling for co-located radar and inductive electromagnetic sensors to avoid mutual coupling",
+      "Design of a pulsed electromagnetic induction metal detector with pulse timing and decay signal sampling gates",
+      "Identification of metallic object in soil by electromagnetic induction and ground penetrating radar for unexploded ordnance detection",
+      "Ground penetrating radar response of buried metal targets is dominated by geometry and conductivity rather than metal type"
+    ],
+    "question": "What are the physical and electromagnetic limitations of using microwave GPR phase polarity reversal and signal attenuation alone to discriminate between buried ferromagnetic (iron/steel) and non-ferromagnetic (gold, copper, aluminum) metallic objects in lossy soils, and what multimodal sensor fusion algorithms and time-division multiplexing strategies effectively combine GPR spatial depth imaging with Pulse Induction (PI) eddy-current decay curves to minimize false positives and cross-sensor electromagnetic interference?",
+    "topics": [
+      "Physics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/what-are-the-physical-and-d95cea70"
+  },
   "/what-is-turning-point-prediction-5c53bc03": {
     "answered_at_utc": "2026-12-10T03:16:47.873Z",
     "first_seen_utc": "2026-12-10T03:25:45Z",
