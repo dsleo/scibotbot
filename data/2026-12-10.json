@@ -1987,6 +1987,99 @@
     ],
     "url": "https://sci-bot.ru/i-am-planning-to-develop-54300a95"
   },
+  "/i-want-a-summary-on-61d0e603": {
+    "answered_at_utc": "2026-12-10T10:18:49.035Z",
+    "first_seen_utc": "2026-12-10T10:28:04Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/978-981-99-6928-9_32",
+        "title": "A Joint Adjustment Method for Precise GNSS/Acoustic Underwater Positioning Based on Single-Differenced Observations",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/auv50043.2020.9267918",
+        "title": "Extended Range AUV Localization and Navigation Aided by Gravity Anomalies and Bathymetry",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/oceans58557.2025.11104544",
+        "title": "Preliminary Experimental Validation of the MARINA ASV for Autonomous Underwater Vehicle Positioning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/oceanse.2017.8084815",
+        "title": "Increasing persistent navigation capabilities for underwater vehicles with augmented terrain-based navigation",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s10846-023-01837-y",
+        "title": "A Probabilistic Underwater Localisation based on Cross-view and Cross-domain Acoustic and Aerial Images",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/oceans51537.2024.10706636",
+        "title": "Feature-Based Global Localization for Underwater Terrain Aided Navigation Using Bag of Words",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/tgrs.2023.3312164",
+        "title": "Geographic True Navigation Based on Real-Time Measurements of Geomagnetic Fields",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/jsen.2024.3478289",
+        "title": "Geomagnetic-Guided Underwater Navigation With Gradient Multiattention Neural Networks",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/tgrs.2023.3317395",
+        "title": "Marine Gravity Anomaly From Satellite Altimetry: Interpolation and Matching Navigation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/lsp.2024.3445709",
+        "title": "Cooperative Localization of Asynchronous AUVs With Compensation for the Acoustic Wave Bends",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/lra.2020.3013852",
+        "title": "Matching Color Aerial Images and Underwater Sonar Images Using Deep Learning for Underwater Localization",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/tim.2024.3353286",
+        "title": "Windowing-Based Factor Graph Optimization With Anomaly Detection Using Mahalanobis Distance for Underwater INS/DVL/USBL Integration",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/lsp.2025.3547981",
+        "title": "Outlier-Robust Underwater Navigation Using a Dual-Robust-Kernel Kalman Filter",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/joe.2024.3408891",
+        "title": "Observability Analysis of a Single-Beacon Underwater Navigation Method With Unknown Effective Sound Velocity",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "absolute global underwater navigation of AUVs with georeferenced positioning in GNSS-denied environments",
+      "bathymetric terrain-aided navigation field experiment autonomous underwater vehicle georeferenced prior map",
+      "underwater robot global localization by matching camera images to georeferenced satellite imagery and place recognition",
+      "geomagnetic and gravity field matching navigation for underwater vehicles using prior anomaly maps",
+      "review of autonomous underwater vehicle navigation technologies and future challenges",
+      "cooperative acoustic localization network of multiple AUVs with long baseline and single beacon field trials",
+      "factor graph optimization for underwater navigation fusing acoustic ranging inertial and geophysical measurements",
+      "observability analysis and Cramer-Rao lower bound for geophysical terrain aided underwater navigation"
+    ],
+    "question": "i want a summary on the 5 years latest research about underwater navigation, I want described in three different levels beginning with confirmed with practical demonstrations and then from theorethical or simulated results and the latest theoretical research. Im most interested in the global navigation like where am i in relation to the worl or a known point, not as what I learnt about 5 years ago called SLAM which is just a local navigation problem",
+    "topics": [
+      "Earth science",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/i-want-a-summary-on-61d0e603"
+  },
   "/is-tmdtmj-truly-incurable-the-e9ded847": {
     "answered_at_utc": "2026-12-10T01:48:51.782Z",
     "first_seen_utc": "2026-12-10T01:55:52Z",
