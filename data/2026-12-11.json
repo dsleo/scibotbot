@@ -61,6 +61,97 @@
     ],
     "url": "https://sci-bot.ru/3x-particle-number-concentration-ratios-38bbfa00"
   },
+  "/3x-particle-number-concentration-ratios-71167d48": {
+    "answered_at_utc": "2026-12-11T12:04:51.376Z",
+    "first_seen_utc": "2026-12-11T12:17:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.buildenv.2008.02.007",
+        "title": "Indoor/outdoor relationships of size-resolved particle concentrations in naturally ventilated school environments",
+        "year": 2009
+      },
+      {
+        "doi": "10.1021/es001477d",
+        "title": "Using Time- and Size-Resolved Particulate Data To Quantify Indoor Penetration and Deposition Behavior",
+        "year": 2001
+      },
+      {
+        "doi": "10.1038/s42004-021-00548-5",
+        "title": "Spatial and temporal scales of variability for indoor air constituents",
+        "year": 2021
+      },
+      {
+        "doi": "10.1111/j.1600-0668.1998.t01-1-00008.x",
+        "title": "The Influence of Human Activity on the Vertical Distribution of Airborne Particle Concentration in Confined Environments: Preliminary Results",
+        "year": 1998
+      },
+      {
+        "doi": "10.1080/02786826.2025.2609928",
+        "title": "The impact of optical measurement techniques on measured aerosol particle size distributions",
+        "year": 2026
+      },
+      {
+        "doi": "10.1080/02786826.2019.1697423",
+        "title": "Evaluation of low-cost optical particle counters for monitoring individual indoor aerosol sources",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.atmosenv.2010.09.048",
+        "title": "Review of relationship between indoor and outdoor particles: I/O ratio, infiltration factor and penetration factor",
+        "year": 2011
+      },
+      {
+        "doi": "10.1021/es303613e",
+        "title": "Indoor Ultrafine Particles of Outdoor Origin: Importance of Window Opening Area and Fan Operation Condition",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/1352-2310(95)00016-r",
+        "title": "Deposition, resuspension, and penetration of particles within a residence",
+        "year": 1995
+      },
+      {
+        "doi": "10.1016/j.atmosenv.2005.03.011",
+        "title": "Indoor and outdoor particle size characterization at a family house in Espoo–Finland",
+        "year": 2005
+      },
+      {
+        "doi": "10.1021/es1001677",
+        "title": "Long-Term Characterization of Indoor and Outdoor Ultrafine Particles at a Commercial Building",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/0360-1323(83)90025-2",
+        "title": "A method to select locations for indoor air quality sampling",
+        "year": 1983
+      },
+      {
+        "doi": "10.1080/02786820902882726",
+        "title": "Size-Resolved Concentrations of Particulate Matter and Bioaerosols Inside versus Outside of Homes",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.scitotenv.2017.04.045",
+        "title": "Indoor-to-outdoor relationship of aerosol particles inside a naturally ventilated apartment – A comparison between single-parameter analysis and indoor aerosol model simulation",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "Size-resolved indoor-to-outdoor particle number concentration ratios and their dependence on particle diameter",
+      "Spatial variability of indoor particle number concentrations measured at different sampling positions within a room",
+      "Performance and limitations of optical particle counters for measuring indoor aerosol number size distributions",
+      "Indoor particle concentrations near windows are elevated due to infiltration through the building envelope and proximity to outdoor air",
+      "Coarse particle resuspension and gravitational settling indoors cause low indoor-to-outdoor ratios for particles larger than 5 micrometres",
+      "The choice of indoor sampling location changes apparent indoor-to-outdoor concentration ratios of particles in a building"
+    ],
+    "question": "3.X. Particle Number Concentration Ratios Based on OPS Measurements\n[Certain] The OPS-derived indoor-to-outdoor PNC ratios exhibited pronounced differences between the window and the three other laboratory locations (Figure Y). Across the window, the ratio was substantially higher than unity for smaller optically detected particles, decreasing from approximately 3.2 at 0.3 µm to approximately 1.4 at 9 µm. In contrast, measurements at the laboratory centre, across the door and at the corner generally showed ratios below unity, with values decreasing progressively as particle optical diameter increased.\n\n[Certain] At the centre, across the door and at the corner, the ratios were approximately 0.7–0.8 at 0.3 µm and declined towards approximately 0.1–0.2 at 9 µm. Although the three locations exhibited broadly similar decreasing trends, some differences were evident across the intermediate particle-size range. The corner and centre measurements generally showed comparatively lower ratios than those observed across the door at several particle sizes.\n\n[Likely] The contrasting behaviour across the window and within the laboratory suggests that particle abundance relative to outdoor conditions varied considerably with sampling location. The elevated ratios across the window indicate a greater relative indoor particle abundance at this measurement location, whereas the lower ratios at the centre, door and corner indicate comparatively reduced particle abundance relative to the outdoor reference. The progressive decrease towards larger particle diameters may be associated with size-dependent particle penetration and deposition processes. However, the ratios do not independently establish the contribution of individual removal mechanisms. [Certain] The substantial error bars, particularly for the window measurements, also indicate considerable variability. Overall, the OPS results demonstrate that indoor-to-outdoor PNC relationships were both particle-size-dependent and spatially variable within the analytical laboratory.",
+    "topics": [
+      "Earth science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/3x-particle-number-concentration-ratios-71167d48"
+  },
   "/3x-particle-number-concentration-ratios-fcbd191a": {
     "answered_at_utc": "2026-12-11T11:02:42.267Z",
     "first_seen_utc": "2026-12-11T11:29:52Z",
@@ -2124,5 +2215,218 @@
       "Education"
     ],
     "url": "https://sci-bot.ru/what-are-the-names-that-cd98e16a"
+  },
+  "/what-is-the-long-term-5c16ba49": {
+    "answered_at_utc": "2026-12-11T12:14:23.384Z",
+    "first_seen_utc": "2026-12-11T12:17:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1590/1413-785220182606183925",
+        "title": "EVALUATION OF KITE AND PONSETI METHODS IN THE TREATMENT OF IDIOPATHIC CONGENITAL CLUBFOOT",
+        "year": 2018
+      },
+      {
+        "doi": "10.1053/j.jfas.2010.04.020",
+        "title": "Comparison Between Ponseti's and Kite's Clubfoot Treatment Methods: a Meta-analysis",
+        "year": 2010
+      },
+      {
+        "doi": "10.1177/230949900901700115",
+        "title": "Conservative Management of Idiopathic Clubfoot: Kite versus Ponseti Method",
+        "year": 2009
+      },
+      {
+        "doi": "10.1097/bpb.0b013e3282ff3cee",
+        "title": "Use of Ponseti's technique in recurrent clubfeet following Kite's method of correction",
+        "year": 2008
+      },
+      {
+        "doi": "10.1097/bpo.0b013e318270304e",
+        "title": "Long-term Results of Treatment of Congenital Idiopathic Clubfoot in 187 Feet",
+        "year": 2013
+      },
+      {
+        "doi": "10.1097/01202412-200405000-00009",
+        "title": "Functional treatment of clubfoot: a new series of 350 idiopathic clubfeet with long-term follow-up",
+        "year": 2004
+      },
+      {
+        "doi": "10.1097/bpo.0000000000001060",
+        "title": "A Long-term Follow-up of Young Adults With Idiopathic Clubfoot: Does Foot Morphology Relate to Pain?",
+        "year": 2019
+      },
+      {
+        "doi": "10.1097/01241398-199010010-00022",
+        "title": "Deformity and Disability From Treated Clubfoot",
+        "year": 1990
+      },
+      {
+        "doi": "10.1097/bpb.0b013e32826d18a6",
+        "title": "Comparative results of the conservative treatment in clubfoot by two different protocols",
+        "year": 2007
+      },
+      {
+        "doi": "10.1007/s11999-013-3386-8",
+        "title": "Long-term Results of Comprehensive Clubfoot Release Versus the Ponseti Method: Which Is Better?",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.fcl.2021.07.001",
+        "title": "The Treatment of Recurrent Congenital Clubfoot",
+        "year": 2021
+      },
+      {
+        "doi": "10.1097/01241398-198701000-00009",
+        "title": "Conservative and Surgical Treatment of Clubfoot",
+        "year": 1987
+      },
+      {
+        "doi": "10.1016/j.fcl.2021.07.004",
+        "title": "The Treatment of Neglected Clubfoot",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.gaitpost.2017.08.010",
+        "title": "Ponseti method is superior to surgical treatment in clubfoot – Long-term, randomized, prospective trial",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.fcl.2021.07.006",
+        "title": "The Overcorrected Clubfoot in Children",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/17453674.2018.1478570",
+        "title": "Identification and treatment of residual and relapsed idiopathic clubfoot in 88 children",
+        "year": 2018
+      },
+      {
+        "doi": "10.2106/jbjs.17.01024",
+        "title": "Sixty Years On: Ponseti Method for Clubfoot Treatment Produces High Satisfaction Despite Inherent Tendency to Relapse",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "long term prognosis of clubfoot treated with Kite method manipulation",
+      "long-term outcome in adulthood of idiopathic clubfoot treated with manipulation and casting, pain, function and osteoarthritis",
+      "long-term comparative results in patients with congenital clubfoot treated with two different protocols manipulation and casting versus posteromedial release",
+      "outcome of clubfoot treated with traditional serial casting without Achilles tenotomy residual equinus deformity and relapse rate",
+      "Ippolito long-term comparative results congenital clubfoot Ponseti method versus Marino-Zuco traditional conservative treatment twenty years follow-up",
+      "thirty-year follow-up of patients treated with the Ponseti method for clubfoot: pain, function and degenerative arthritis"
+    ],
+    "question": "what is the long term prognosis of post kite method club  feet",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/what-is-the-long-term-5c16ba49"
+  },
+  "/would-the-hg200-red-lightinfrared-591f6041": {
+    "answered_at_utc": "2026-12-11T12:10:16.549Z",
+    "first_seen_utc": "2026-12-11T12:17:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/acps.12785",
+        "title": "Light therapy: is it safe for the eyes?",
+        "year": 2017
+      },
+      {
+        "doi": "10.1100/tsw.2011.52",
+        "title": "Eye Safety Related to Near Infrared Radiation Exposure to Biometric Devices",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.clindermatol.2014.10.017",
+        "title": "Phototherapy-related ophthalmologic disorders",
+        "year": 2015
+      },
+      {
+        "doi": "10.1111/j.1524-4725.1996.tb00607.x",
+        "title": "Efficacy of Corneal Eye Shields in Protecting Patientsʼ Eyes from Laser Irradiation",
+        "year": 1996
+      },
+      {
+        "doi": "10.1001/jamaophthalmol.2025.5660",
+        "title": "Safety Evaluation of 4 Red Light Therapy Devices for Myopia",
+        "year": 2026
+      },
+      {
+        "doi": "10.7150/ijms.52980",
+        "title": "Near Infrared (NIR) Light Therapy of Eye Diseases: A Review",
+        "year": 2021
+      },
+      {
+        "doi": "10.1097/hp.0b013e3181ea51e3",
+        "title": "REVIEW OF THRESHOLDS AND RECOMMENDATIONS FOR REVISED EXPOSURE LIMITS FOR LASER AND OPTICAL RADIATION FOR THERMALLY INDUCED RETINAL INJURY",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.ajodo.2021.01.026",
+        "title": "Retinal damage related to high-intensity light-emitting diode exposure: An in vivo study",
+        "year": 2022
+      },
+      {
+        "doi": "10.1117/1.3593151",
+        "title": "Measuring and predicting eyelid spectral transmittance",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/0006-3223(95)00109-3",
+        "title": "Light attenuation by the human eyelid",
+        "year": 1996
+      },
+      {
+        "doi": "10.1016/s1011-1344(00)00082-8",
+        "title": "Measurement of the penetration depths of red and near infrared light in human “ex vivo” tissues",
+        "year": 2000
+      },
+      {
+        "doi": "10.1515/aot-2018-0053",
+        "title": "Photobiological safety of LED-based lighting systems – theory and practical hazard assessment",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s10103-016-1914-y",
+        "title": "The dark art of light measurement: accurate radiometry for low-level light therapy",
+        "year": 2016
+      },
+      {
+        "doi": "10.1002/jbio.201960014",
+        "title": "Safety of light emitting diode‐red light on human skin: Two randomized controlled trials",
+        "year": 2019
+      },
+      {
+        "doi": "10.1177/107118138002400146",
+        "title": "Safety Implications of Repeated Exposure to Near-Infrared Radiation",
+        "year": 1980
+      },
+      {
+        "doi": "10.1080/08164622.2021.1878866",
+        "title": "Photobiomodulation (low-level light therapy) and dry eye disease",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.brs.2025.07.001",
+        "title": "Insufficient low-level near infrared light penetration challenges the efficacy of transcranial photobiomodulation",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Is red and near-infrared light photobiomodulation safe for the eyes, and what are the ocular exposure limits?",
+      "Eye protection goggles during facial photobiomodulation treatment: are goggles needed and how much light reaches the retina?",
+      "Photobiological safety assessment of commercial low-level laser and LED therapy devices against IEC 62471 risk groups and eye hazards",
+      "Adverse events and safety of photobiomodulation therapy in humans: systematic review of side effects including ocular",
+      "Comparison of measured radiance from red and near-infrared LED panels with maximum permissible exposure limits for the retina",
+      "How much red and near-infrared light is transmitted through the human eyelid to the eye?",
+      "Measured irradiance and dose of consumer red light therapy devices marketed for skin and face compared with manufacturer claims",
+      "Eye safety and protective eyewear in transcranial photobiomodulation with near-infrared LED helmets and panels"
+    ],
+    "question": "would the hg200 red light+infrared lamp be safe to use on the face withough protective eyewear? summarize what the studies say about the wavelengths and specs in the HG200 (hooga), and what is needed to protect the eyes.",
+    "topics": [
+      "Biomedicine",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/would-the-hg200-red-lightinfrared-591f6041"
   }
 }
