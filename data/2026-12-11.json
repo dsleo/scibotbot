@@ -373,6 +373,65 @@
     ],
     "url": "https://sci-bot.ru/act-as-a-senior-researcher-c08ab2f9"
   },
+  "/act-as-an-expert-bioinformatitian-f06e7475": {
+    "answered_at_utc": "2026-12-11T19:25:36.416Z",
+    "first_seen_utc": "2026-12-11T20:25:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1002/pro.3954",
+        "title": "Substitution scoring matrices for proteins ‐ An overview",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/s0959-440x(96)80055-8",
+        "title": "Scores for sequence searches and alignments",
+        "year": 1996
+      },
+      {
+        "doi": "10.1038/s41594-025-01669-4",
+        "title": "Computational design of sequence-specific DNA-binding proteins",
+        "year": 2025
+      },
+      {
+        "doi": "10.1371/journal.pone.0001963",
+        "title": "Nature of Protein Family Signatures: Insights from Singular Value Analysis of Position-Specific Scoring Matrices",
+        "year": 2008
+      },
+      {
+        "doi": "10.1093/protein/gzae011",
+        "title": "Computational methods for protein design",
+        "year": 2024
+      },
+      {
+        "doi": "10.1093/nar/gki894",
+        "title": "Improvement in protein functional site prediction by distinguishing structural and functional constraints on protein family evolution using computational design",
+        "year": 2005
+      },
+      {
+        "doi": "10.1093/bioinformatics/12.2.135",
+        "title": "Using substitution probabilities to improve position-specific scoring matrices",
+        "year": 1996
+      },
+      {
+        "doi": "10.1093/nar/gkn981",
+        "title": "PSI-BLAST pseudocounts and the minimum description length principle",
+        "year": 2008
+      }
+    ],
+    "queries": [
+      "How are position-specific scoring matrices constructed from multiple sequence alignments and used in protein engineering and design?",
+      "Using position-specific scoring matrices to guide the design of protein sequences with desired family-specific properties",
+      "Position-specific scoring matrix constraints improve computational protein sequence design and mutational tolerance predictions",
+      "How do pseudocounts and sequence weighting affect position-specific scoring matrix estimates from small multiple sequence alignments?"
+    ],
+    "question": "act as an expert bioinformatitian and computational biologist and expert on memory and learning techniques, explain the concept of PSSMs in a protein design problem as an applied example.",
+    "topics": [
+      "Biomedicine",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/act-as-an-expert-bioinformatitian-f06e7475"
+  },
   "/any-attempt-to-increase-coffee-06002c49": {
     "answered_at_utc": "2026-12-11T13:45:55.292Z",
     "first_seen_utc": "2026-12-11T13:47:51Z",
@@ -579,6 +638,104 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/associative-learning-a-form-of-fbeeb993"
+  },
+  "/based-on-the-research-so-cd88527e": {
+    "answered_at_utc": "2026-12-11T19:03:27.852Z",
+    "first_seen_utc": "2026-12-11T20:25:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1155/2014/879405",
+        "title": "Reproductive Toxicity of Triptolide in Male House Rat,Rattus rattus",
+        "year": 2014
+      },
+      {
+        "doi": "10.1111/1749-4877.12013",
+        "title": "Potential of triptolide in reproductive management of the house rat,Rattus rattus",
+        "year": 2013
+      },
+      {
+        "doi": "10.1038/s41467-021-21517-5",
+        "title": "Triptonide is a reversible non-hormonal male contraceptive agent in mice and non-human primates",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.pestbp.2014.09.012",
+        "title": "Histomorphological and biochemical changes induced by triptolide treatment in male lesser bandicoot rat, Bandicota bengalensis",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.biopha.2017.04.003",
+        "title": "Toxicity of triptolide and the molecular mechanisms involved",
+        "year": 2017
+      },
+      {
+        "doi": "10.1002/ps.1623",
+        "title": "The ethics of rodent control",
+        "year": 2008
+      },
+      {
+        "doi": "10.1002/j.1939-4640.2000.tb02137.x",
+        "title": "Long‐Term Effects of Triptolide on Spermatogenesis, Epididymal Sperm Function, and Fertility in Male Rats",
+        "year": 2000
+      },
+      {
+        "doi": "10.1055/s-0031-1296570",
+        "title": "Male Reproductive Toxicity and Toxicokinetics of Triptolide in Rats",
+        "year": 2011
+      },
+      {
+        "doi": "10.3390/ani5040398",
+        "title": "Is Wildlife Fertility Control Always Humane?",
+        "year": 2015
+      },
+      {
+        "doi": "10.1111/1749-4877.12727",
+        "title": "Developing fertility control for rodents: a framework for researchers and practitioners",
+        "year": 2023
+      },
+      {
+        "doi": "10.1638/2015-0250.1",
+        "title": "COMPROMISED FERTILITY IN FREE FEEDING OF WILD-CAUGHT NORWAY RATS (RATTUS NORVEGICUS) WITH A LIQUID BAIT CONTAINING 4-VINYLCYCLOHEXENE DIEPOXIDE AND TRIPTOLIDE",
+        "year": 2017
+      },
+      {
+        "doi": "10.1638/1042-7260-44.4s.s9",
+        "title": "ACCELERATED FOLLICLE DEPLETION IN VITRO AND IN VIVO IN SPRAGUE-DAWLEY RATS USING THE COMBINATION OF 4-VINYLCYCLOHEXENE DIEPOXIDE AND TRIPTOLIDE",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/s10340-023-01607-7",
+        "title": "The demographic consequences of fertility reduction in rats and voles",
+        "year": 2023
+      },
+      {
+        "doi": "10.3109/01480545.2014.884111",
+        "title": "Effect of triptolide on reproduction of female lesser bandicoot rat,Bandicota bengalensis",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.cbpc.2024.109841",
+        "title": "Toxicology of chemical biocides: Anticoagulant rodenticides – Beyond hemostasis disturbance",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Triptolide effects on male fertility and spermatogenesis in rodents",
+      "Triptolide-induced hepatotoxicity and nephrotoxicity mechanisms and multi-organ toxicity",
+      "Humaneness and animal welfare assessment of rodent pest control methods including rodenticides",
+      "Fertility control as humane alternative to rodenticides for managing wild rodent populations: field efficacy and non-target risks",
+      "ContraPest 4-vinylcyclohexene diepoxide and triptolide oral contraceptive efficacy in wild Norway rats bait acceptance",
+      "Environmental fate and non-target toxicity of botanical rodenticide triptolide and its residues in wildlife",
+      "Relative humaneness assessment of pest control toxins welfare scoring and time to death in poisoned animals",
+      "Triptolide adverse effects on female reproduction estrous cycle and ovarian follicles in rats",
+      "Behavioural signs, time to death and suffering in rats and mice poisoned with anticoagulant rodenticides humaneness"
+    ],
+    "question": "Based on the research so far, is triptolide a good candidate for a welfare-friendly rodent contraceptive? I'm interested in efficacy, risk of off target effects, and welfare costs compared to lethal methods.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/based-on-the-research-so-cd88527e"
   },
   "/bibliometric-and-scientometric-studies-on-46dddfca": {
     "answered_at_utc": "2026-12-11T14:12:59.622Z",
@@ -1251,6 +1408,202 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/conduct-conduct-a-comprehensive-literature-423d0885"
+  },
+  "/contexte-environnementale-dans-le-bassin-9034b527": {
+    "answered_at_utc": "2026-12-11T18:43:51.338Z",
+    "first_seen_utc": "2026-12-11T20:25:44Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1007/s00704-023-04660-5",
+        "title": "Highlighting climate change by applying statistical tests and climate indices to the temperature of Kébir Rhumel watershed, Algeria",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00477-023-02488-z",
+        "title": "Quantifying the effect of climate variability on seasonal precipitation using Bayesian clustering approach in Kebir Rhumel Basin, Algeria",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s12145-024-01305-7",
+        "title": "A machine learning approach for RUSLE-based soil erosion modeling in Beni Haroun dam Watershed, Northeast Algeria",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/19443994.2014.939856",
+        "title": "Characterization of the salinity of the alluvial aquifer in the upper valley of Wadi Rhumel (eastern Algeria)",
+        "year": 2015
+      },
+      {
+        "doi": "10.1051/lhb:2007027",
+        "title": "Les bassins hydrologiques de l’Algérie orientale : ressources en eau, aménagement et environnement",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.dwt.2025.101267",
+        "title": "Monitoring water quality in Beni Haroun Dam Northeastern Algeria: Application of Water Quality Index (WQI), Pollution Index (PI), and statistical analyses",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.chemosphere.2018.11.193",
+        "title": "Assessment of water quality at the largest dam in Algeria (Beni Haroun Dam) and effects of irrigation on soil characteristics of agricultural lands",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s00704-024-04918-6",
+        "title": "Mapping of aridity in the Beni Haroun watershed, eastern Algeria",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s00704-024-05207-y",
+        "title": "Exploring hydrological and meteorological drought trends in Northeast Algeria: implications for water resource management",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jafrearsci.2019.103602",
+        "title": "Flood hazard mapping in urban area using the hydrogeomorphological approach: case study of the Boumerzoug and Rhumel alluvial plains (Constantine city, NE Algeria).",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/19443994.2014.982192",
+        "title": "Study of Beni Haroun dam pollution (Algeria)",
+        "year": 2016
+      },
+      {
+        "doi": "10.17485/ijst/2017/v10i41/115586",
+        "title": "Monitoring Land Use/Land Cover Dynamics in the Province of Constantine, Algeria Using Remote Sensing and GIS",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "Le contexte environnemental et les caractéristiques physiques du bassin versant Kebir-Rhumel en Algérie",
+      "Étude hydrologique et climatique du bassin versant du Kebir-Rhumel dans le nord-est algérien",
+      "Qualité des eaux de l'oued Rhumel et pollution urbaine et industrielle dans la région de Constantine",
+      "Évaluation de la qualité des eaux et du risque d'eutrophisation du barrage de Beni Haroun alimenté par l'oued Rhumel",
+      "Cartographie de la vulnérabilité à la pollution des eaux souterraines dans le bassin de Constantine à l'aide des systèmes d'information géographique",
+      "Modélisation pluie-débit et fonctionnement hydrogéologique karstique du bassin du Kébir-Rhumel (Haut Tell constantinois)",
+      "Cartographie du risque d'inondation dans la ville de Constantine liée aux crues de l'oued Rhumel",
+      "Évolution de l'occupation du sol et dégradation de la couverture végétale dans les montagnes du Tell constantinois Algérie par télédétection"
+    ],
+    "question": "contexte environnementale dans le bassin versant versant kebir-rhumel",
+    "topics": [
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/contexte-environnementale-dans-le-bassin-9034b527"
+  },
+  "/diet-of-myliobatis-aquila-8463847e": {
+    "answered_at_utc": "2026-12-11T19:22:57.437Z",
+    "first_seen_utc": "2026-12-11T20:25:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1093/icesjms/37.1.29",
+        "title": "Etude du regime alimentaire de l'Aigle de mer, Myliobatis aquila (L., 1758) des cotes tunisiennes",
+        "year": 1976
+      },
+      {
+        "doi": "10.1017/s0025315400029039",
+        "title": "The Comparative Feeding Ecology of Six Species of Shark and Four Species of Ray (Elasmobranchii) In The North-East Atlantic",
+        "year": 1996
+      },
+      {
+        "doi": "10.1080/19425120.2016.1167795",
+        "title": "Bycatch of Myliobatid Rays in the Central Mediterranean Sea: the Influence of Spatiotemporal, Environmental, and Operational Factors as Determined by Generalized Additive Modeling",
+        "year": 2016
+      },
+      {
+        "doi": "10.1017/s002531541700073x",
+        "title": "Feeding habits of three Batoids in the Levantine Sea (north-eastern Mediterranean Sea) based on stomach content and isotopic data",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/s0022-0981(97)00096-8",
+        "title": "Nonlinear foraging response of a large marine predator to benthic prey: eagle ray pits and bivalves in a New Zealand sandflat",
+        "year": 1997
+      },
+      {
+        "doi": "10.1007/s11160-023-09822-2",
+        "title": "An overview of the ecological roles of Mediterranean chondrichthyans through extinction scenarios",
+        "year": 2023
+      },
+      {
+        "doi": "10.1002/(sici)1097-4687(200002)243:2<113::aid-jmor1>3.0.co;2-a",
+        "title": "Stiffening the stingray skeleton ? an investigation of durophagy in Myliobatid stingrays (Chondrichthyes, Batoidea, Myliobatidae)",
+        "year": 2000
+      },
+      {
+        "doi": "10.1071/mf15469",
+        "title": "Ecological singularity of temperate mesopredatory myliobatoid rays (Chondrichthyes: Myliobatiformes)",
+        "year": 2016
+      },
+      {
+        "doi": "10.1017/s0025315418000450",
+        "title": "Comparison between the feeding habits of spotted eagle ray (Aetobatus narinari) and their potential prey in the southern Gulf of Mexico",
+        "year": 2018
+      },
+      {
+        "doi": "10.1371/journal.pone.0040227",
+        "title": "Estimating the Potential Impacts of Large Mesopredators on Benthic Resources: Integrative Assessment of Spotted Eagle Ray Foraging Ecology in Bermuda",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.rsma.2025.104465",
+        "title": "Elasmobranch fisheries in Tunisia: Characterization, fishermen’s insights and conservation options",
+        "year": 2025
+      },
+      {
+        "doi": "10.1306/212f78c9-2b24-11d7-8648000102c1865d",
+        "title": "On How Some Rays (Elasmobranchia) Excavate Feeding Depressions by Jetting Water",
+        "year": 1979
+      }
+    ],
+    "queries": [
+      "What is the diet and feeding ecology of the common eagle ray Myliobatis aquila?",
+      "Stomach contents and feeding habits of Myliobatis aquila in the Mediterranean Sea",
+      "Trophic ecology of batoid rays in the Mediterranean inferred from stomach content and stable isotopes",
+      "Biology and ecology of the common eagle ray Myliobatis aquila",
+      "Age, growth and reproduction of Myliobatis aquila from the eastern Mediterranean",
+      "Diet composition of eagle rays Myliobatis species based on stomach content analysis",
+      "Feeding habits of the eagle ray Myliobatis aquila from the Gulf of Gabes Tunisia",
+      "Distribution, habitat use and conservation status of Myliobatis aquila in the eastern Atlantic and Mediterranean",
+      "Myliobatis aquila eagle ray recorded in fishery landings and its biological characteristics",
+      "Régime alimentaire de l'aigle de mer Myliobatis aquila sur les côtes méditerranéennes",
+      "Feeding habits and trophic levels of Mediterranean batoids and rays",
+      "Jardas feeding ecology of Adriatic elasmobranchs Myliobatis aquila",
+      "What prey items are found in the stomach of the common eagle ray Myliobatis aquila?",
+      "Myliobatis aquila diet in Portuguese waters and north-east Atlantic",
+      "Stable isotope and trophic position of Myliobatis aquila in marine food webs",
+      "Species profile and biological summary of the common eagle ray Myliobatis aquila",
+      "Dentition and crushing feeding mechanism of Myliobatis eagle rays",
+      "Myliobatis aquila stomach contents prey species frequency of occurrence",
+      "Aigle de mer Myliobatis aquila contenu stomacal mollusques crustacés poissons",
+      "Capapé biology of Myliobatis aquila from Tunisian coast",
+      "Diet and feeding behavior of Myliobatis californica bat ray in coastal habitats",
+      "Eagle rays create feeding pits and bioturbate sediments while foraging for benthic prey",
+      "Occurrence of Myliobatis aquila on sandy and muddy bottoms and in coastal lagoons",
+      "First record of the common eagle ray Myliobatis aquila in northern European waters",
+      "Feeding ecology of the common eagle ray in Mediterranean coastal waters review",
+      "Ecological roles and trophic ecology of Mediterranean chondrichthyans review",
+      "Food spectrum of the common eagle ray Myliobatis aquila in the Adriatic Sea",
+      "Trophic level of Myliobatis aquila estimated from diet and stable isotopes in the Mediterranean",
+      "Myliobatid rays are durophagous predators feeding on molluscs and crustaceans in coastal sediments",
+      "Reproductive biology and size at maturity of Myliobatis aquila",
+      "Common eagle ray life history traits disc width maturity fecundity",
+      "Feeding of Myliobatis aquila in the eastern central Adriatic and its ecological role",
+      "Eagle ray diet dominated by gastropods and bivalves in coastal waters",
+      "Elasmobranch assemblage in the Gulf of Gabès including Myliobatis aquila",
+      "Myliobatis aquila captured as bycatch in Tunisian fisheries and its commercial importance",
+      "Common eagle ray Myliobatis aquila in Italian seas occurrence and feeding",
+      "Review of the biology of Myliobatis aquila with notes on its taxonomy and distribution",
+      "Aigle de mer Myliobatis aquila golfe du Lion régime alimentaire",
+      "Diet of Mediterranean rays and sharks with Myliobatis aquila prey categories molluscs crustaceans teleosts"
+    ],
+    "question": "Diet of Myliobatis aquila",
+    "topics": [
+      "Biomedicine",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/diet-of-myliobatis-aquila-8463847e"
   },
   "/do-the-chinese-love-the-7d0d3663": {
     "answered_at_utc": "2026-12-11T10:37:51.082Z",
@@ -2074,6 +2427,451 @@
     ],
     "url": "https://sci-bot.ru/give-10-peer-reviewed-child-8da31360"
   },
+  "/hi-please-help-me-to-5c31581d": {
+    "answered_at_utc": "2026-12-11T19:54:50.612Z",
+    "first_seen_utc": "2026-12-11T20:25:44Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1016/s0022-328x(00)80873-6",
+        "title": "Chemistry of the neophyl radical. The reaction of neophylmagnesium chloride with carbon tetrachloride and 1,2-dibromoethane in the solution",
+        "year": 1978
+      },
+      {
+        "doi": "10.1038/s41467-021-26962-w",
+        "title": "Mechanochemical synthesis of magnesium-based carbon nucleophiles in air and their use in organic synthesis",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/0022-328x(86)80057-2",
+        "title": "Formation and rearrangement of the Grignard reagent from 2-phenylcyclobutylmethyl bromide",
+        "year": 1986
+      },
+      {
+        "doi": "10.1016/s0040-4020(01)83250-6",
+        "title": "Radical chlorination of substituted t-butylbenzenes",
+        "year": 1969
+      },
+      {
+        "doi": "10.1080/00397919908086069",
+        "title": "A New Way to Prepare Grignard Reagent from RX (X=Cl,Br) Using the Mixture of BrCH2CH2Br and I2as an Initiator",
+        "year": 1999
+      },
+      {
+        "doi": "10.1016/j.tetlet.2015.11.077",
+        "title": "Preparation of Grignard reagents from magnesium metal under continuous flow conditions and on-line monitoring by NMR spectroscopy",
+        "year": 2016
+      },
+      {
+        "doi": "10.1351/pac198052030545",
+        "title": "A detailed description of the mechanism of reaction of Grignard reagents with ketones",
+        "year": 1980
+      },
+      {
+        "doi": "10.1016/s0022-328x(00)95163-5",
+        "title": "Peraparation of an extremely active magnesium slurry for Grignard reagent preparations by metal atom-solvent cocondensations",
+        "year": 1974
+      },
+      {
+        "doi": "10.1021/jo951626o",
+        "title": "Reactivity of Magnesium Surfaces during the Formation of Grignard Reagents",
+        "year": 1996
+      },
+      {
+        "doi": "10.1016/s0040-4039(00)78202-5",
+        "title": "New perspectives in the formation of the Grignard reagent",
+        "year": 1994
+      },
+      {
+        "doi": "10.1016/0022-328x(87)80384-4",
+        "title": "A novel, continuous high-yield synthesis of Grignard reagents",
+        "year": 1987
+      },
+      {
+        "doi": "10.1002/recl.19630820505",
+        "title": "The constitution of the Grignard reagent",
+        "year": 1963
+      },
+      {
+        "doi": "10.1021/acs.oprd.9b00493",
+        "title": "Scalable Continuous Synthesis of Grignard Reagents from in Situ-Activated Magnesium Metal",
+        "year": 2020
+      },
+      {
+        "doi": "10.1002/chin.197851109",
+        "title": "ChemInform Abstract: PHENYL MIGRATION DURING PREPARATION OF GRIGNARD REAGENTS",
+        "year": 1978
+      },
+      {
+        "doi": "10.1002/ejoc.200800790",
+        "title": "The Grignard Reagent Formation Reaction of 2‐Chloro‐1,1,1‐triphenylethane Revisited",
+        "year": 2008
+      }
+    ],
+    "queries": [
+      "synthesis of neophylmagnesium chloride from neophyl chloride and magnesium",
+      "neophyl chloride Grignard reagent preparation in diethyl ether",
+      "neophylmagnesium chloride",
+      "reactions of neophylmagnesium chloride with carbonyl compounds",
+      "neophyl chloride magnesium diethyl ether Grignard solution preparation",
+      "preparation of neophyl alcohol from neophylmagnesium chloride and formaldehyde",
+      "neophyl Grignard reagent",
+      "The preparation of neophyl chloride and its conversion into a Grignard reagent",
+      "neophyl derivatives synthesis organomagnesium",
+      "2-methyl-2-phenylpropylmagnesium chloride preparation",
+      "neophylmagnesium chloride was prepared from neophyl chloride and magnesium in ether",
+      "chemistry of the neophyl radical Grignard reagent",
+      "addition of neophylmagnesium chloride to ketones mechanism",
+      "neophyl chloride magnesium turnings anhydrous ether reflux",
+      "The preparation of neophylmagnesium chloride and its reactions",
+      "neophyl rearrangement radical from neophylmagnesium chloride",
+      "mechanism of Grignard reagent formation from alkyl chlorides and magnesium in ether",
+      "Organic Syntheses preparation of neophyl alcohol",
+      "neophyl chloride",
+      "neophylmagnesium chloride Wurtz coupling products",
+      "neophylmagnesium bromide preparation Grignard",
+      "How can I make neophylmagnesium chloride from neophyl chloride using magnesium metal?",
+      "1-chloro-2-methyl-2-phenylpropane magnesium Grignard",
+      "515-40-2 neophyl chloride magnesium",
+      "neophyl Grignard addition to benzophenone",
+      "2-methyl-2-phenylpropyl Grignard reagent formation",
+      "chlorination of tert-butylbenzene to neophyl chloride",
+      "reaction of neophyl chloride with magnesium metal to form organomagnesium compound",
+      "neophylmagnesium chloride in diethyl ether solution",
+      "neophylmagnesium halides organometallic chemistry",
+      "neophyl metals generated from metal halides and the neophyl Grignard reagent",
+      "neophyl chloride was added to a stirred suspension of magnesium turnings in ether",
+      "Neophylchlorid Magnesium Grignard Darstellung",
+      "neophylmagnesium chloride in tetrahydrofuran solution",
+      "Journal of the American Chemical Society neophylmagnesium chloride",
+      "neophyl radical rearrangement phenyl migration",
+      "formation of Grignard reagents from primary alkyl chlorides in diethyl ether",
+      "preparation of Grignard reagent using magnesium turnings and iodine initiation in ether",
+      "neophylmagnesium chloride was prepared by the reaction of neophyl chloride with magnesium",
+      "neophylmagnesium chloride reaction with chlorosilane or germanium halide",
+      "neophyl metal compounds from neophylmagnesium chloride and metal halides",
+      "sterically hindered primary alkyl chloride Grignard formation neopentyl chloride",
+      "neophylmagnesium chloride as a reagent for synthesis of neophyl ketones",
+      "synthesis of neophyl magnesium chloride from neophyl chloride in ether historical procedure",
+      "preparation of neopentylmagnesium chloride from neopentyl chloride and magnesium",
+      "neophylmagnesium",
+      "neophyl magnesium benzophenone reaction radical intermediate",
+      "neophylmagnesium radical probe in Grignard reactions",
+      "neophyl rearrangement to isobutylbenzene via phenyl migration in Grignard formation",
+      "Phenyl migration during preparation of Grignard reagents",
+      "neophyl Grignard rearrangement phenyl migration isobutylmagnesium chloride",
+      "2-methyl-2-phenylpropyl chloride magnesium ether Grignard",
+      "Boocock Hickinbottom t-butylbenzene sulfuryl chloride neophyl chloride",
+      "tert-butylbenzene sulfuryl chloride benzoyl peroxide neophyl chloride side-chain chlorination",
+      "phenyl migration during Grignard formation from 1,1,1-triphenyl-2-ethyl chloride",
+      "neophyl chloride Grignard reagent coupling product dimer in ether"
+    ],
+    "question": "Hi! Please, help me to find a method for synthesis of neophyl magnesium chloride, based on older scientific papers.",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/hi-please-help-me-to-5c31581d"
+  },
+  "/how-did-romantic-nationalism-in-8aa4d8ee": {
+    "answered_at_utc": "2026-12-11T18:21:23.320Z",
+    "first_seen_utc": "2026-12-11T20:25:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/j.1354-5078.2000.00023.x",
+        "title": "Imperial versus National Discourse: The Case of Russia",
+        "year": 2000
+      },
+      {
+        "doi": "10.1017/s0018246x04004248",
+        "title": "ORIENTALISM, NATIONALISM, AND ETHNIC DIVERSITY IN LATE IMPERIAL RUSSIA",
+        "year": 2005
+      },
+      {
+        "doi": "10.1080/13507480701852712",
+        "title": "Creating meanings and traps: competing interpretations of the idea of nation in the debates of Russian Slavophiles and Westernisers in the 1840s",
+        "year": 2008
+      },
+      {
+        "doi": "10.1111/j.1754-9469.2008.00036.x",
+        "title": "The Relevance of Kohn's Dichotomy to the Russian Nineteenth‐Century Concept of Nationalism",
+        "year": 2008
+      },
+      {
+        "doi": "10.1353/imp.2003.0000",
+        "title": "Границы в Пограничье: Белорусы и Этнолингвистическая Политика Российской Империи на Западных Окраинах в Период Великих Реформ",
+        "year": 2003
+      },
+      {
+        "doi": "10.2307/2500324",
+        "title": "Defining Us and Them: Poles and Russians in the “Western Provinces,” 1863-1914",
+        "year": 1994
+      },
+      {
+        "doi": "10.2307/2697645",
+        "title": "Russification and the Lithuanians, 1863–1905",
+        "year": 2001
+      },
+      {
+        "doi": "10.1075/wll.18.2.08tam",
+        "title": "Defining ‘Lithuanian’",
+        "year": 2015
+      },
+      {
+        "doi": "10.1086/687921",
+        "title": "Between Methodological Strictness and Moral Appeal: Questions of Language and Cultural Theory in Russia",
+        "year": 2016
+      },
+      {
+        "doi": "10.1524/slaw.2002.47.2.172",
+        "title": "Zum Verhältnis Nation und Nationalsprache in Osteuropa",
+        "year": 2002
+      },
+      {
+        "doi": "10.1080/10509585.2016.1140044",
+        "title": "Arbitrary, Natural, Other: J. G. Herder and Ideologies of Linguistic Will",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/00085006.2007.11092432",
+        "title": "The Valuev Circular and Censorship of Ukrainian Publications in the Russian Empire (1863–1876): Intention and Practice",
+        "year": 2007
+      },
+      {
+        "doi": "10.1353/kri.2012.0019",
+        "title": "Ukrainophile Activism and Imperial Governance in Russia's Southwestern Borderlands",
+        "year": 2012
+      },
+      {
+        "doi": "10.1163/221023810x534342",
+        "title": "Nation-Building and Nationalism in Karamzin's History of the Russian State",
+        "year": 2010
+      },
+      {
+        "doi": "10.1080/13507486.2022.2074821",
+        "title": "An imperial community: difference and inclusionary approaches to Russianness in the State Duma, 1906–1907",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "How did German Romantic nationalism and Herder's philosophy of language influence Russian imperial nation-building and linguistic identity?",
+      "Herder's concept of national language and its reception among Slavic national revivalists and Russian Slavophiles",
+      "Language policy and Russification in the western borderlands of the Russian Empire: bans on the Ukrainian language and the Polish question",
+      "The concept of narodnost in Uvarov's Official Nationality and its roots in German Romantic ideas of national spirit and language",
+      "The Lithuanian press ban and the introduction of Cyrillic as instruments of Russification in the Russian Empire",
+      "The idea that language defines a nation and how it shaped nationality policy in the Russian Empire and the early Soviet Union",
+      "How German Romantic philology and the notion of national spirit shaped Slavic studies and ideas of a Russian literary language in the nineteenth century",
+      "The Ukrainian question in the Russian Empire and imperial bans on the Ukrainian language and publications",
+      "The all-Russian nation project and the imperial elite's effort to construct a Russian national identity in the nineteenth century"
+    ],
+    "question": "how did romantic nationalism in western european academia inspire the russian empire to adopt the nationbuilding philosophy for its empirical identity; focus on the linguistic aspect.",
+    "topics": [
+      "History",
+      "Language"
+    ],
+    "url": "https://sci-bot.ru/how-did-romantic-nationalism-in-8aa4d8ee"
+  },
+  "/how-do-bacons-simulation-dissimulation-986f8881": {
+    "answered_at_utc": "2026-12-11T18:49:44.617Z",
+    "first_seen_utc": "2026-12-11T20:25:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/09608788.2018.1506315",
+        "title": "Home to men’s business and bosoms: philosophy and rhetoric in Francis Bacon’sEssayes",
+        "year": 2018
+      },
+      {
+        "doi": "10.2307/462824",
+        "title": "“Mountaigny Saith Prettily”: Bacon's French and the Essay",
+        "year": 1991
+      },
+      {
+        "doi": "10.1111/j.1475-6757.2009.01038.x",
+        "title": "A Defense of Puttenham'sArte of English Poesy",
+        "year": 2009
+      },
+      {
+        "doi": "10.1111/rest.12005",
+        "title": "A Poetics of the natural: sensation, decorum, and bodily appeal in <scp>P</scp>uttenham's Art of <scp>E</scp>nglish Poesy",
+        "year": 2013
+      },
+      {
+        "doi": "10.1525/rep.2010.111.1.33",
+        "title": "Peculiar Christians, Circumstantial Courtiers, and the Making of Conversation in Seventeenth-Century England",
+        "year": 2010
+      },
+      {
+        "doi": "10.1525/rh.1999.17.2.177",
+        "title": "Parrhesia: The Rhetoric of Free Speech in Early Modern England",
+        "year": 1999
+      },
+      {
+        "doi": "10.1080/0013838x.2012.700185",
+        "title": "“That thought never ytt entered my harte”: Rhetoricalities of Sincerity in Early Modern English",
+        "year": 2012
+      },
+      {
+        "doi": "10.4067/s0718-22012009000100011",
+        "title": "EL PAR SIMULACIÓN DISIMULACIÓN Y EL ARTE DE SABER VIVIR",
+        "year": 2009
+      },
+      {
+        "doi": "10.2307/450443",
+        "title": "The Courtly Figure: Spenser's Anatomy of Allegory",
+        "year": 1991
+      },
+      {
+        "doi": "10.1080/14629712.2024.2419793",
+        "title": "The Art of the Restoration Courtier: Evidence from Three Diaries",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/0268117x.2024.2431674",
+        "title": "Introduction: the uses and abuses of civility",
+        "year": 2024
+      },
+      {
+        "doi": "10.1353/con.2011.0000",
+        "title": "Deciphering the Language of Nature: Cryptography, Secrecy, and Alterity in Francis Bacon",
+        "year": 2011
+      }
+    ],
+    "queries": [
+      "Bacon's essay Of Simulation and Dissimulation and the art of complaisance in early modern English conduct literature",
+      "Puttenham The Art of English Poesy allegory and dissimulation courtly concealment of truth",
+      "The Art of Complaisance 1673 anonymous treatise obliging in conversation Restoration conduct manual",
+      "complaisance as social virtue in seventeenth-century courtesy literature and honnêteté pleasing others",
+      "the distinction between complaisance and flattery in seventeenth-century English moral thought about self-presentation and sincerity",
+      "history of simulation and dissimulation in early modern Europe: mental reservation, equivocation, and the ethics of outward conformity",
+      "the art of obliging and the ethics of pleasing in Restoration conversation manuals",
+      "Eustache de Refuge Treatise of the Court and English complaisance manuals on accommodating oneself to the humours of others",
+      "Puttenham's courtly figure of allegoria as dissimulation under covert intendments and the politics of figuration",
+      "the virtue of complaisance in Hobbes and seventeenth-century moral philosophy accommodating the opinions of others",
+      "civility as a mask: hypocrisy, complaisance and the problem of sincerity in Restoration conduct books",
+      "Bacon's essay Of Simulation and Dissimulation and the distinction between secrecy, dissimulation and lying in the Essays"
+    ],
+    "question": "How do Bacon's ‘Simulation & dissimulation’, Puttenham's ‘The art of English poesy’ and  the anonymous text ‘The art of complaisance’ treat outward and inward dispositions of truth ?",
+    "topics": [
+      "Literature"
+    ],
+    "url": "https://sci-bot.ru/how-do-bacons-simulation-dissimulation-986f8881"
+  },
+  "/how-do-lateritic-and-non-dacab2b5": {
+    "answered_at_utc": "2026-12-11T18:26:52.282Z",
+    "first_seen_utc": "2026-12-11T20:25:44Z",
+    "lang": "pt",
+    "papers": [
+      {
+        "doi": "10.1016/j.trgeo.2015.10.004",
+        "title": "Tropical soils for highway construction: Peculiarities and considerations",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/s0013-7952(96)00096-8",
+        "title": "Properties and performance of lateritic soil in road pavements",
+        "year": 1997
+      },
+      {
+        "doi": "10.1007/s42947-024-00478-0",
+        "title": "Geomechanical and Thermal Properties of Lateritic Gravels for the Design of Road Pavements in Tropical African Environments",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.trgeo.2015.10.002",
+        "title": "A review of specifications for lateritic materials for low volume roads",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.jrmge.2023.04.005",
+        "title": "Influence of variables related to soil weathering on the geomechanical performance of tropical soils",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.trgeo.2015.09.005",
+        "title": "Compressibility and microstructure of compacted laterites",
+        "year": 2015
+      },
+      {
+        "doi": "10.1097/00010694-197704000-00006",
+        "title": "THREEFOLD STONELINES IN SOUTHWESTERN NIGERIA",
+        "year": 1977
+      },
+      {
+        "doi": "10.1007/s44378-025-00056-1",
+        "title": "Correlation between mineralogical, chemical and geotechnical properties of lateritic soils of Ngaoundal: implication for road construction",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/14680629.2018.1473283",
+        "title": "Permanent deformation parameters of fine – grained tropical soils",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.trgeo.2018.09.014",
+        "title": "Estimating resilient modulus of base aggregates for mechanistic-empirical pavement design and performance evaluation",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/14680629.2025.2467879",
+        "title": "Stabilisation of tropical soils with lime mud: materials characterisation and pavement structural analyses",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/17486025.2025.2552835",
+        "title": "Influence of compaction methods on strength, microstructure, and suction characteristics of fine-grained soils",
+        "year": 2025
+      },
+      {
+        "doi": "10.1144/gsl.eng.1995.010.01.15",
+        "title": "Engineering geology of soils in highway construction: a general overview",
+        "year": 1995
+      },
+      {
+        "doi": "10.1016/0375-6742(88)90049-0",
+        "title": "Stone line profiles: Importance in geochemical exploration",
+        "year": 1988
+      },
+      {
+        "doi": "10.1016/j.trgeo.2025.101569",
+        "title": "Mechanistic-empirical method of pavement design extending unsaturated soil mechanics",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10706-023-02545-y",
+        "title": "Assessment of the Impact of Inundation on the Strength of a Lateritic and Collapsible Soil",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.pes.2025.100102",
+        "title": "Impact of various milling regimes on structural and functional characteristics of tropical earthen soils",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "How do lateritic and non-lateritic tropical soils from above and below stone lines differ in mineralogy, compaction behaviour, unconfined compressive strength and resilient modulus for pavement design?",
+      "Stone line lateritic profile: differences in soil properties above and below the stone line and implications for road construction",
+      "Resilient modulus of compacted lateritic gravel and non-lateritic tropical soils under stress dependence for pavement base layers",
+      "Geotechnical characteristics of soils above and below a stone line in a lateritic weathering profile",
+      "Stone line as a discontinuity in tropical soil profiles and its influence on geotechnical properties of lateritic and saprolitic materials",
+      "Unconfined compressive strength and stiffness of compacted lateritic versus non-lateritic tropical soils: influence of mineralogy and microstructure",
+      "Geotechnical properties of lateritic soils above and below stone lines in southwestern Nigeria road construction",
+      "MCT classification of lateritic and non-lateritic tropical soils based on compaction and miniature CBR behaviour",
+      "Stress-dependent resilient modulus model for compacted lateritic soils and gravels used in pavement bases",
+      "Repeated load triaxial resilient modulus of lateritic soil under varying confining stress and moisture content",
+      "Resilient modulus and permanent deformation of tropical lateritic soils for mechanistically designed pavements",
+      "Geotechnical behaviour of lateritic soil above a stone line compared with saprolitic soil below in a tropical road cut",
+      "Tropical weathering profile with stone line separating upper lateritic soil from lower saprolite: physical and mechanical consequences",
+      "Soils collected above and below the stone line: lateritic versus non-lateritic characterization for road pavement materials",
+      "Stone line lateritic and non-lateritic soils tested untreated compacted: compaction, unconfined compressive strength and resilient modulus"
+    ],
+    "question": "How do lateritic and non-lateritic tropical soils, particularly those collected above and below stone lines, differ in their physical and mineralogical characteristics, compaction behavior, unconfined compressive strength, and stress-dependent resilient modulus when tested individually as untreated compacted materials, and what mechanisms explain these differences and their implications for pavement material selection and mechanistic design, considering conflicting experimental evidence and remaining research gaps?",
+    "topics": [
+      "Earth science",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/how-do-lateritic-and-non-dacab2b5"
+  },
   "/how-to-make-epoxy-mortar-23fd6643": {
     "answered_at_utc": "2026-12-11T11:46:03.097Z",
     "first_seen_utc": "2026-12-11T11:47:10Z",
@@ -2164,6 +2962,105 @@
     ],
     "url": "https://sci-bot.ru/how-to-make-epoxy-mortar-23fd6643"
   },
+  "/i-am-investigating-premature-plastic-99d4d134": {
+    "answered_at_utc": "2026-12-11T17:17:23.451Z",
+    "first_seen_utc": "2026-12-11T20:25:44Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1111/ffe.14095",
+        "title": "Influence of pre‐strain and bake hardening on the static and fatigue strength of a DP600 steel sheet",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.matdes.2014.01.001",
+        "title": "Quantification of bake hardening effect in DP600 and TRIP700 steels",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.msea.2017.05.078",
+        "title": "Microstructure and fracture behavior of laser welded joints of DP steels with different heat inputs",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s11665-023-08377-4",
+        "title": "Effect of Heat Input on the Weld Thermal Cycle, Microstructure, Tensile Damage and Fracture Behavior of Pulsed Laser-Welded Dual-Phase Steel",
+        "year": 2023
+      },
+      {
+        "doi": "10.4028/www.scientific.net/kem.635.71",
+        "title": "Cyclic Test of DP600 Steel under Tension-Compression Load for Different Pre-Strain Levels",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s11340-016-0202-x",
+        "title": "Designing a Uniaxial Tension/Compression Test for Springback Analysis in High-Strength Steel Sheets",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.matchar.2013.08.002",
+        "title": "Estimation of phase fraction in dual phase steel using microscopic characterizations and dilatometric analysis",
+        "year": 2013
+      },
+      {
+        "doi": "10.1017/s1431927615015779",
+        "title": "Phase Identification of Dual-Phase (DP980) Steels by Electron Backscatter Diffraction and Nanoindentation Techniques",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s42243-023-01133-x",
+        "title": "Changes in microstructure and properties of weld heat-affected zone of high-strength low-alloy steel",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s00170-022-10798-9",
+        "title": "Mechanical attributes and microstructural characteristics of resistance spot-welded HSLA 420 steel joints",
+        "year": 2023
+      },
+      {
+        "doi": "10.1051/jp4:2006134166",
+        "title": "Influence of uniaxial, biaxial and plane strain pre-straining on the dynamic tensile properties of high strength sheet steels",
+        "year": 2006
+      },
+      {
+        "doi": "10.1088/1757-899x/461/1/012043",
+        "title": "Applicability of miniature tensile test in the automotive sector",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.prostr.2020.04.036",
+        "title": "Development of a mini-tensile approach for sheet metal testing using Digital Image Correlation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s11665-024-09566-5",
+        "title": "Influence of Post-Weld Heat Treatment on Microstructural and Mechanical Properties of Dual-Phase Steel Gas Metal Arc-Welded Joints",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.actamat.2019.11.002",
+        "title": "On the mechanical heterogeneity in dual phase steel grades: Activation of slip systems and deformation of martensite in DP800",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "Bauschinger effect and bake hardening recovery of yield strength in cold pre-strained dual phase DP600 steel sheet",
+      "Heat affected zone softening and martensite tempering in laser and MAG welded dual phase DP600 DP800 steels microhardness",
+      "Tension-compression Bauschinger effect measurement in dual phase steel sheet using anti-buckling fixture",
+      "Quantitative metallography of ferrite and martensite volume fraction in dual phase steel by scanning electron microscopy image analysis compared with dilatometry",
+      "HSLA 420 550 steel welded joint heat affected zone softening tensile properties microhardness",
+      "Effect of pre-strain on subsequent compressive yield strength and crash performance of DP800 advanced high strength steel components",
+      "Sub-size tensile specimens machined from stamped automotive sheet components tested according to ISO 6892-1 with digital image correlation to determine local properties",
+      "Gas metal arc welding of dual phase DP600 steel heat input effect on heat affected zone softening and joint tensile strength",
+      "Tension compression asymmetry of yield strength in DP800 dual phase steel and its dependence on martensite volume fraction"
+    ],
+    "question": "I am investigating premature plastic yielding and buckling below nominal yield strength (Rp0.2) in cold-stamped Advanced High-Strength Steel (AHSS) automotive chassis rails (specifically Dual Phase DP600 / DP800 and HSLA 420/550) subjected to severe static or low-speed compressive/torsional loads without fracture.\n\nRetrieve peer-reviewed experimental studies from your database and provide a structured technical synthesis backed strictly by verifiable citations (Authors, Year, Journal, and exact DOI) covering these three mechanisms and protocols:\n\n1. Bauschinger Effect & Cold Forming: How pre-strain during cold stamping/bending reduces the effective compressive yield strength (Rp0.2) in DP600/DP800 steels, and the effectiveness of bake hardening (~170 °C for 20 min) in recovering yield strength via strain aging.\n2. Weld Heat-Affected Zone (HAZ) Softening: How MAG or laser welding thermal cycles induce martensite tempering in Dual Phase steels, reducing local microhardness and tensile strength, and quantitative data on heat input reduction.\n3. Experimental Characterization & Standards: Specific experimental protocols using uniaxial tensile testing on stamped sub-size specimens (referencing ASTM E8 or ISO 6892-1), Vickers microhardness traverses across weld/bend zones (referencing ASTM E384 or ISO 6507), and SEM/optical phase fraction quantification (ferrite vs. martensite).",
+    "topics": [
+      "Chemistry",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/i-am-investigating-premature-plastic-99d4d134"
+  },
   "/if-i-became-the-roman-57a42dd3": {
     "answered_at_utc": "2026-12-11T16:39:46.393Z",
     "first_seen_utc": "2026-12-11T17:13:18Z",
@@ -2244,6 +3141,225 @@
       "Economics"
     ],
     "url": "https://sci-bot.ru/if-i-became-the-roman-57a42dd3"
+  },
+  "/im-a-masters-student-uhasselt-d3f320d5": {
+    "answered_at_utc": "2026-12-11T18:55:22.410Z",
+    "first_seen_utc": "2026-12-11T20:25:44Z",
+    "lang": "pt",
+    "papers": [
+      {
+        "doi": "10.1007/s44311-025-00006-8",
+        "title": "A ground truth approach for assessing process mining techniques",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.dss.2020.113265",
+        "title": "Quality-informed semi-automated event log generation for process mining",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.datak.2025.102526",
+        "title": "A framework for purpose-guided event logs generation",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.dajour.2024.100452",
+        "title": "A hybrid machine learning with process analytics for predicting customer experience in online insurance services industry",
+        "year": 2024
+      },
+      {
+        "doi": "10.3390/a13110267",
+        "title": "Investigating Social Contextual Factors in Remaining-Time Predictive Process Monitoring—A Survival Analysis Approach",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s10844-024-00841-4",
+        "title": "Data- & compute-efficient deviance mining via active learning and fast ensembles",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/acsd.2011.19",
+        "title": "Cost-Based Fitness in Conformance Checking",
+        "year": 2011
+      },
+      {
+        "doi": "10.1007/978-3-642-40176-3_21",
+        "title": "Accelerating Collaboration in Task Assignment Using a Socially Enhanced Resource Model",
+        "year": 2013
+      },
+      {
+        "doi": "10.1109/tkde.2018.2841877",
+        "title": "Automated Discovery of Process Models from Event Logs: Review and Benchmark",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.is.2021.101724",
+        "title": "Stochastic process mining: Earth movers’ stochastic conformance",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.dajour.2023.100291",
+        "title": "A doubly robust approach for impact evaluation of interventions for business process improvement based on event logs",
+        "year": 2023
+      },
+      {
+        "doi": "10.3390/app9163313",
+        "title": "A Business Process Analysis Methodology Based on Process Mining for Complaint Handling Service Processes",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/icpm49681.2020.00034",
+        "title": "A Generic Framework for Trace Clustering in Process Mining",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/ficloud.2018.00040",
+        "title": "Analyzing Customer Journey with Process Mining: From Discovery to Recommendations",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/icpm60904.2023.10271971",
+        "title": "An Approximate Inductive Miner",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/978-3-030-72693-5_7",
+        "title": "Unsupervised Event Abstraction in a Process Mining Context: A Benchmark Study",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.simpat.2017.01.003",
+        "title": "Generating event logs for high-level process models",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/itms59786.2023.10317777",
+        "title": "Customer-Centric Business Process Discovery Using Process Mining Techniques",
+        "year": 2023
+      },
+      {
+        "doi": "10.1145/3331449",
+        "title": "Survey and Cross-benchmark Comparison of Remaining Time Prediction Methods in Business Process Monitoring",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/icpm63005.2024.10680673",
+        "title": "Stochastic Conformance Checking Based on Expected Subtrace Frequency",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.is.2020.101708",
+        "title": "Anti-alignments—Measuring the precision of process models and event logs",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/978-3-031-41620-0_24",
+        "title": "The Impact of Process Complexity on Process Performance: A Study Using Event Log Data",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Synthetic event log generation with ground truth for evaluating process mining algorithms",
+      "Process mining log generator PLG2 randomly generated process models and event logs for benchmarking",
+      "PUPRLE purpose-guided synthetic event log generation for evaluating process mining purposes",
+      "Process mining of web clickstream and customer journey data from the BPI Challenge 2016 customer service event log",
+      "BPI Challenge 2016 event log analysis of customer contact channel interaction and service process",
+      "Survival analysis time-to-event analysis Kaplan-Meier Cox regression applied to business process event logs",
+      "Deviance mining discriminating deviant from normal process execution traces",
+      "Alignment-based conformance checking cost-based fitness and precision of modeled behavior Adriansyah",
+      "Inductive Miner discovering block-structured process models from event logs constructive approach",
+      "Benchmark comparison of process discovery algorithms fitness precision generalization simplicity evaluation",
+      "Stochastic conformance checking comparing stochastic languages of process models and event logs",
+      "Statistical significance testing of performance differences between process variants waiting times and bottlenecks in event logs",
+      "Process mining for customer churn prediction and complaint handling escalation in service processes",
+      "Session identification and preprocessing of web server logs for mining user navigation behaviour",
+      "Process mining clickstream data to discover customer journey on a website: case notion, event abstraction and trace clustering",
+      "Discovering block-structured process models from incomplete event logs using the Inductive Miner guarantees soundness",
+      "Generating event data with intended characteristics for benchmarking process mining algorithms GEDI",
+      "Process Log Generator tool that randomly generates business process models and simulates logs with noise",
+      "Analysis of BPIC 2016 Dutch public agency customer contact process dataset process discovery variants",
+      "Survival analysis for remaining time prediction and censoring in business process monitoring event logs",
+      "Process mining overview of the discipline relating event logs and process models van der Aalst"
+    ],
+    "question": "I'm a Master's student (UHasselt) writing a thesis on statistical hypothesis testing\n(non-parametric tests, association measures such as Cramér's V) combined with\ndecision trees and trace clustering to find root causes of process problems in event\nlogs, following the control flow (how one event affects the next). I compare it with\ntraditional process mining (discovery, alignment-based conformance, performance\nanalysis). Data: BPI Challenge 2016 (customer click data, questions, messages,\ncomplaints; focus on customer interaction before service escalation) plus synthetic\nevent logs with a known ground truth.\n\nFind 20 additional peer-reviewed papers (journals/conferences such as ICPM, BPM,\nCAiSE, Information Systems, TKDE; mostly 2012 or later) on these topics ONLY:\n1. Synthetic event log generation with ground truth (e.g. PLG/PLG2, simulation-based\n   generation, benchmark logs) and evaluating process mining methods on synthetic data.\n2. BPI Challenge 2016 and web clickstream / customer journey / website navigation\n   process mining (including session identification and preprocessing).\n3. Customer complaints, service escalation or churn analysis with process mining.\n4. Survival analysis / time-to-event analysis (Kaplan-Meier, log-rank, Cox) with\n   process mining.\n5. Performance analysis (bottlenecks, waiting times, cycle time) with statistical validation.\n6. Deviance mining (discriminating deviant vs normal cases).\n7. Foundations for baselines: alignments (Adriansyah), Inductive Miner, the general\n   process mining reference, and benchmarks of discovery/conformance methods.\n8. Stochastic / probabilistic conformance checking.\n\nDo NOT include any of these (I already have them): Tavazzi 2021; Rozinat & van der\nAalst 2008; Leemans et al. TKDE (statistical tests and association measures);\nPitsch 2025 (hypothesis testing for processes); Statistical Model Checking in Process\nMining (2023); Ferreira & Vasilyev 2015; de Leoni & van der Aalst 2013; Taymouri 2021;\nBolt 2018; Sim 2018; Maaradji 2017; Dasht Bozorgi 2020 and 20",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/im-a-masters-student-uhasselt-d3f320d5"
+  },
+  "/in-the-research-domain-of-414e278e": {
+    "answered_at_utc": "2026-12-11T20:19:43.611Z",
+    "first_seen_utc": "2026-12-11T20:25:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1061/(asce)wr.1943-5452.0000749",
+        "title": "Characterizing Cyber-Physical Attacks on Water Distribution Systems",
+        "year": 2017
+      },
+      {
+        "doi": "10.1061/(asce)wr.1943-5452.0001038",
+        "title": "Pressure-Driven Modeling of Cyber-Physical Attacks on Water Distribution Systems",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.watres.2025.123719",
+        "title": "Breaking the flow and the bank: Stealthy cyberattacks on water network hydraulics",
+        "year": 2025
+      },
+      {
+        "doi": "10.1061/(asce)wr.1943-5452.0000983",
+        "title": "Deep-Learning Approach to the Detection and Localization of Cyber-Physical Attacks on Water Distribution Systems",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/access.2021.3095713",
+        "title": "A Survey of Cyber-Physical Attacks and Detection Methods in Smart Water Distribution Systems",
+        "year": 2021
+      },
+      {
+        "doi": "10.1061/(asce)wr.1943-5452.0001265",
+        "title": "Review of Modeling Methodologies for Managing Water Distribution Security",
+        "year": 2020
+      },
+      {
+        "doi": "10.1061/(asce)wr.1943-5452.0000969",
+        "title": "Battle of the Attack Detection Algorithms: Disclosing Cyber Attacks on Water Distribution Networks",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.watres.2025.123517",
+        "title": "Optimal cybersecurity framework for smart water system: Detection, localization and severity assessment",
+        "year": 2025
+      },
+      {
+        "doi": "10.1061/(asce)wr.1943-5452.0001259",
+        "title": "Detecting Cyber-Physical Attacks in Water Distribution Systems: One-Class Classifier Approach",
+        "year": 2020
+      },
+      {
+        "doi": "10.1061/(asce)wr.1943-5452.0001023",
+        "title": "Real-Time Identification of Cyber-Physical Attacks on Water Distribution Systems via Machine Learning–Based Anomaly Detection Techniques",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "hydraulic equivalence of cyber-physical attacks in water distribution networks",
+      "different attacks producing the same hydraulic effect in water distribution network attack detection",
+      "hydraulic equivalence non-uniqueness attack localization water distribution network indistinguishable attack signatures",
+      "model-based detection of cyber-physical attacks in water distribution systems Housh Ohar hydraulic model residuals",
+      "\"hydraulic equivalence\" attacks water distribution network same hydraulic response indistinguishable",
+      "identifiability of cyber-physical attacks in water networks attacks cannot be distinguished from each other based on SCADA measurements alone",
+      "same physical consequences can be caused by different attack scenarios attack-to-effect mapping ambiguity detection and localization challenge water distribution review",
+      "equivalence classes of attacks producing identical observations in water distribution cyber-physical security formal definition",
+      "Battle of the Attack Detection Algorithms disclosing cyber attacks on water distribution networks BATADAL overview"
+    ],
+    "question": "in the research domain of cyber-physical attack detection in water distribution networks, what publication defined hydraulic equivalence (different attacks having same hydraulic effect)",
+    "topics": [
+      "Computer science",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/in-the-research-domain-of-414e278e"
   },
   "/is-it-common-to-scale-cfcce31d": {
     "answered_at_utc": "2026-12-10T23:23:48.399Z",
@@ -2408,6 +3524,106 @@
       "Economics"
     ],
     "url": "https://sci-bot.ru/is-there-evidence-that-startup-c712cf99"
+  },
+  "/liste-des-tudes-sur-la-613c3d68": {
+    "answered_at_utc": "2026-12-11T17:35:57.539Z",
+    "first_seen_utc": "2026-12-11T20:25:44Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1371/journal.pone.0222207",
+        "title": "Forest resilience under global environmental change: Do we have the information we need? A systematic review",
+        "year": 2019
+      },
+      {
+        "doi": "10.1111/geb.12526",
+        "title": "Impacts of droughts on the growth resilience of Northern Hemisphere forests",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.scitotenv.2022.154517",
+        "title": "Photosynthetic and hydraulic traits influence forest resistance and resilience to drought stress across different biomes",
+        "year": 2022
+      },
+      {
+        "doi": "10.1038/s41558-024-02022-1",
+        "title": "Climate-driven disturbances amplify forest drought sensitivity",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jenvman.2023.117353",
+        "title": "European forests under global climate change: Review of tree growth processes, crises and management strategies",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.baae.2025.05.001",
+        "title": "Ecological assessment of forest management approaches to develop resilient forests in the face of global change in Central Europe",
+        "year": 2025
+      },
+      {
+        "doi": "10.1002/fee.1974",
+        "title": "Responding to climate change in forest management: two decades of recommendations",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.oneear.2025.101195",
+        "title": "Transforming forest management through rewilding: Enhancing biodiversity, resilience, and biosphere sustainability under global change",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/gcb.70196",
+        "title": "Biodiversity and Management as Central Players in the Network of Relationships Underlying Forest Resilience",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41559-025-02776-7",
+        "title": "Pervasive but biome-dependent relationship between fragmentation and resilience in forests",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.foreco.2024.122400",
+        "title": "Multiple dimensions of forest resilience to compound disturbances in a mixed sub-montane forest landscape",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/conl.12829",
+        "title": "For the sake of resilience and multifunctionality, let's diversify planted forests!",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41586-023-06970-0",
+        "title": "Critical transitions in the Amazon forest system",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41467-020-18728-7",
+        "title": "Hysteresis of tropical forests in the 21st century",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s11676-025-01850-x",
+        "title": "Nature’s wake-up call: forest adaptation cannot keep pace with climate change",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.foreco.2025.122556",
+        "title": "The future is uncertain: Wind resilient forests in a changing climate",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Comment la résilience des forêts est-elle affectée par le changement climatique et les sécheresses ?",
+      "Quelles pratiques de gestion forestière peuvent renforcer la résilience des forêts tempérées face au changement climatique ?",
+      "La diversité fonctionnelle et la biodiversité augmentent-elles la résilience des forêts aux perturbations ?",
+      "La résilience des forêts tropicales diminue-t-elle et approche-t-elle d'un point de bascule ?",
+      "Le déclin de la résilience des forêts sous le changement climatique révélé par les données satellitaires"
+    ],
+    "question": "Liste des études sur la résilience des forets au changement climatique",
+    "topics": [
+      "Earth science",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/liste-des-tudes-sur-la-613c3d68"
   },
   "/make-me-a-paper-of-23ac942c": {
     "answered_at_utc": "2026-12-10T23:01:36.822Z",
@@ -2824,6 +4040,215 @@
     ],
     "url": "https://sci-bot.ru/one-art-by-elizabeth-bishop-a1dc39e6"
   },
+  "/paraffin-wax-deoiling-and-sweating-1c0cecc3": {
+    "answered_at_utc": "2026-12-11T18:36:16.789Z",
+    "first_seen_utc": "2026-12-11T20:25:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.fuproc.2007.04.011",
+        "title": "Separation of different paraffin wax grades using two comparative deoiling techniques",
+        "year": 2007
+      },
+      {
+        "doi": "10.1080/10916469708949662",
+        "title": "CHARACTERIZATION OF TOTAL WAXES DERIVED FROM SOME INDIAN CRUDE OILS BY FRACTIONATION",
+        "year": 1997
+      },
+      {
+        "doi": "10.1016/j.fuproc.2011.12.019",
+        "title": "Competitive study on separation and characterization of microcrystalline waxes using two deoiling techniques",
+        "year": 2012
+      },
+      {
+        "doi": "10.1007/s10553-024-01705-x",
+        "title": "Study of Petrolatum Deoiling Process for Obtaining Petroleum Ceresins",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/10916460600809816",
+        "title": "Separation of Paraffin Wax Using Solvent Fractionation",
+        "year": 2008
+      },
+      {
+        "doi": "10.1002/prac.19670350103",
+        "title": "Production of Paraffinic Wax from Balayiem Land Crude",
+        "year": 1967
+      },
+      {
+        "doi": "10.1081/ss-120004461",
+        "title": "An estimation of purity and yield in purification of crystalline layers by sweating operations",
+        "year": 2002
+      },
+      {
+        "doi": "10.1080/10916466.2011.574175",
+        "title": "The Deep Deoiling of Microcrystalline Waxes by Solvent Percolation",
+        "year": 2013
+      },
+      {
+        "doi": "10.1107/s1600576717000711",
+        "title": "Crystal structure of fractionally crystallized waxes isolated from crude oil",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/s0896-8446(02)00185-7",
+        "title": "Paraffin wax fractionation: state of the art vs. supercritical fluid fractionation",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/s0032-5910(01)00379-5",
+        "title": "Purification potential of melt crystallisation",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/0022-0248(95)00481-5",
+        "title": "Purification of organic solid solutions by melt crystallization: comparison between layer and suspension crystallization",
+        "year": 1996
+      },
+      {
+        "doi": "10.1252/jcej.19.181",
+        "title": "Purification of p-dichlorobenzene and m-chloronitrobenzene crystalline particles by sweating.",
+        "year": 1986
+      },
+      {
+        "doi": "10.1081/lft-200044340",
+        "title": "Fractionation and Characterization of Waxes",
+        "year": 2006
+      },
+      {
+        "doi": "10.1021/ie000249p",
+        "title": "Fractionation of Paraffin Wax Mixtures",
+        "year": 2000
+      },
+      {
+        "doi": "10.1016/j.jclepro.2023.136500",
+        "title": "Sustainable and cleaner approach for paraffin wax treatment via CO2-induced polarity transformation of switchable solvents",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.cherd.2010.01.009",
+        "title": "Solvent-free slack wax de-oiling—Physical limits",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.ejpe.2016.10.014",
+        "title": "Porous membrane modifier as a new trend for deoiling process",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/10916460601006701",
+        "title": "Physical Properties of Petroleum Waxes. I. Effect of Oil Content",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.fuproc.2011.06.002",
+        "title": "Separation of some paraffin wax grades using solvent extraction technique",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.seppur.2025.133096",
+        "title": "Understanding the impact of process parameters on the crystallization process within an integrated suspension melt crystallization pilot plant",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "paraffin wax deoiling and sweating process for separating oil from wax",
+      "wax sweating process fractional crystallization of paraffin wax and oil separation industrial",
+      "sweating deoiling of slack wax mechanism and industrial process",
+      "How does wax sweating work in petroleum refining to remove oil from paraffin wax?",
+      "petroleum wax production by sweating and recrystallization comparison",
+      "wax sweating separation technology porous media oil removal from wax cake",
+      "sweating of paraffin wax in a wax sweater to produce low oil content wax",
+      "study of the wax sweating process",
+      "solvent-free deoiling of petroleum wax by thermal sweating",
+      "purification and fractionation of paraffin waxes for food grade and industrial applications",
+      "The process of sweating in the manufacture of paraffin wax",
+      "wax fractionation by sweating and its comparison with solvent dewaxing",
+      "sweating as a fractional crystallization method for purifying organic crystals and waxes",
+      "fractional sweating of petroleum waxes",
+      "paraffin sweating plant operation for producing fully refined wax",
+      "commercial wax fractionation processes are wax sweating recrystallization warm-up and spray deoiling",
+      "sweating pans and wax sweater operation in refineries",
+      "dewaxing by sweating of slack wax and foot oil recovery",
+      "recent advances in wax deoiling and fractionation processes",
+      "petroleum wax deoiling using green solvents and process intensification",
+      "wax sweating is a fractional crystallization technique used for deoiling slack wax",
+      "static melt crystallization deoiling of paraffin wax industrial process",
+      "influence of n-paraffin content on sweating and mechanical stability of slack wax crystals"
+    ],
+    "question": "paraffin wax deoiling and sweating",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/paraffin-wax-deoiling-and-sweating-1c0cecc3"
+  },
+  "/pigeon-voyageur-14f31fc5": {
+    "answered_at_utc": "2026-12-11T17:39:32.522Z",
+    "first_seen_utc": "2026-12-11T20:25:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1073/pnas.1401526111",
+        "title": "Drastic population fluctuations explain the rapid extinction of the passenger pigeon",
+        "year": 2014
+      },
+      {
+        "doi": "10.1890/1540-9295-12.6.315",
+        "title": "A century later: lessons learned from the passenger pigeon",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.biocon.2014.09.023",
+        "title": "Present-day risk assessment would have predicted the extinction of the passenger pigeon (Ectopistes migratorius)",
+        "year": 2014
+      },
+      {
+        "doi": "10.1111/cobi.12914",
+        "title": "On the functional extinction of the Passenger Pigeon",
+        "year": 2017
+      },
+      {
+        "doi": "10.3389/fevo.2018.00020",
+        "title": "Experimental Investigation of the Dietary Ecology of the Extinct Passenger Pigeon, Ectopistes migratorius",
+        "year": 2018
+      },
+      {
+        "doi": "10.1126/science.aao0960",
+        "title": "Natural selection shaped the rise and fall of passenger pigeon genomic diversity",
+        "year": 2017
+      },
+      {
+        "doi": "10.1111/nrm.12292",
+        "title": "An agent‐based model determining a successful reintroduction of the extinct passenger pigeon",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/0006-3207(80)90046-4",
+        "title": "The extinction of the passenger pigeon ectopistes migratorius and its relevance to contemporary conservation",
+        "year": 1980
+      },
+      {
+        "doi": "10.1080/21550085.2017.1291831",
+        "title": "Should We Bring Back the Passenger Pigeon? The Ethics of De-Extinction",
+        "year": 2017
+      },
+      {
+        "doi": "10.1002/wsb.453",
+        "title": "100th anniversary of the passenger pigeon extinction: Lessons for a complex and uncertain future",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "Pourquoi le pigeon voyageur Ectopistes migratorius s'est-il éteint au XIXe siècle ?",
+      "La diversité génomique du pigeon voyageur révélée par l'ADN ancien et la sélection naturelle",
+      "La résurrection par ingénierie génétique du pigeon voyageur est-elle éthique et faisable ?"
+    ],
+    "question": "pigeon voyageur",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/pigeon-voyageur-14f31fc5"
+  },
   "/please-make-me-a-presentation-78bf54e0": {
     "answered_at_utc": "2026-12-11T13:22:04.192Z",
     "first_seen_utc": "2026-12-11T13:27:36Z",
@@ -3117,6 +4542,260 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/polypyrrole-seebeck-coefficient-c89b7b7b"
+  },
+  "/pourcentage-de-la-population-franaise-249f46fc": {
+    "answered_at_utc": "2026-12-11T17:46:30.012Z",
+    "first_seen_utc": "2026-12-11T20:25:44Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1016/j.cmi.2017.01.006",
+        "title": "Reliability of self-reported recent antibiotic use among the general population: a cross-sectional study",
+        "year": 2017
+      },
+      {
+        "doi": "10.1128/aac.01813-13",
+        "title": "Outpatient Antibiotic Use in France between 2000 and 2010: after the Nationwide Campaign, It Is Time To Focus on the Elderly",
+        "year": 2014
+      },
+      {
+        "doi": "10.1093/eurpub/ckab143",
+        "title": "Trend of antibiotic consumption and its association with influenza-like illnesses in France between 2004 and 2018",
+        "year": 2021
+      },
+      {
+        "doi": "10.1093/femsle/fnz221",
+        "title": "A European questionnaire-based study on population awareness and risk perception of antimicrobial resistance",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.cmi.2021.08.026",
+        "title": "Factors associated with the appropriateness of antibiotics prescribed in French general practice: a cross-sectional study using reimbursement databases",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.clinthera.2017.05.039",
+        "title": "Outpatient Antibiotic Prescriptions with High Risk of Bacterial Resistance in France: A National Healthcare Insurance Database Analysis",
+        "year": 2017
+      },
+      {
+        "doi": "10.1093/jac/dkh342",
+        "title": "No significant decrease in antibiotic use from 1992 to 2000, in the French community",
+        "year": 2004
+      },
+      {
+        "doi": "10.1093/jac/dky018",
+        "title": "Discrepancies in national time trends of outpatient antibiotic utilization using different measures: a population-based study in France",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s10096-012-1743-2",
+        "title": "Approaching the quality of antibiotic prescriptions in primary care using reimbursement data",
+        "year": 2012
+      },
+      {
+        "doi": "10.46234/ccdcw2022.222",
+        "title": "National Antibiotic Resistance Strategy for Human Health in France",
+        "year": 2022
+      },
+      {
+        "doi": "10.1093/ofid/ofaa452",
+        "title": "Trends in Antibiotic Consumption and Resistance in France Over 20 Years: Large and Continuous Efforts but Contrasting Results",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.therap.2017.03.002",
+        "title": "Consommation ambulatoire des antibiotiques à risque de résistances bactériennes en 2014 en France",
+        "year": 2017
+      },
+      {
+        "doi": "10.1093/jac/dkaa162",
+        "title": "Community antibiotic prescribing for children in France from 2015 to 2017: a cross-sectional national study",
+        "year": 2020
+      },
+      {
+        "doi": "10.1371/journal.pmed.1000084",
+        "title": "Significant Reduction of Antibiotic Use in the Community after a Nationwide Campaign in France, 2002–2007",
+        "year": 2009
+      },
+      {
+        "doi": "10.1093/jac/dkaf102",
+        "title": "Holistic analysis of the determinants of antibiotic prescription in primary care in France: a cross-sectional study with nationwide panel data",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/jac/dkad266",
+        "title": "Prevalence and associated factors of antibiotic exposure during pregnancy in a large French population-based study during the 2010–19 period",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.idnow.2025.105175",
+        "title": "Knowledge of the French public on antibiotics: where do we stand, twenty years after the celebrated public health campaign “Antibiotics are not Automatic”?",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/jac/dkr571",
+        "title": "Point prevalence survey of antibiotic use in French hospitals in 2009",
+        "year": 2012
+      },
+      {
+        "doi": "10.3917/pos.432.0081",
+        "title": "Les prescriptions d'antibiotiques en ambulatoire en Alsace sur 22 mois entre 2008 et 2010",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.medmal.2015.10.001",
+        "title": "Antibiotic use and good practice in 314 French hospitals: The 2010 SPA2 prevalence study",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "Quel est le pourcentage de la population française ayant reçu au moins un antibiotique au cours d'une année ?",
+      "Enquête européenne auprès de la population générale sur l'usage d'antibiotiques au cours des douze derniers mois en France",
+      "Proportion de patients ayant bénéficié d'au moins une prescription d'antibiotique en médecine de ville en France sur une année",
+      "Nombre de patients traités par antibiotiques chaque année en France d'après les données de remboursement de l'assurance maladie",
+      "En France environ 30 à 40 % de la population reçoit au moins une prescription d'antibiotique chaque année",
+      "Part des personnes déclarant avoir consommé des antibiotiques au cours des douze derniers mois en France baromètre santé",
+      "Pourcentage de Français ayant utilisé des antibiotiques au cours de l'année écoulée enquête de population",
+      "Prévalence annuelle de la prescription d'antibiotiques en soins primaires en France parmi les bénéficiaires de l'assurance maladie",
+      "Consommation d'antibiotiques en France en 2021 et 2022, part de l'amoxicilline et des antibiotiques critiques",
+      "Proportion d'enfants et d'adultes ayant reçu au moins une prescription d'antibiotiques au cours de l'année en France, données de remboursement",
+      "Exposition annuelle de la population française aux antibiotiques : prévalence des personnes traitées et caractéristiques sociodémographiques",
+      "Eurobaromètre santé publique antibiotiques : résultats pour la France sur la prise d'antibiotiques au cours de l'année",
+      "Automédication par les antibiotiques en France : prévalence et facteurs associés dans la population générale",
+      "Enquête déclarative sur la consommation de médicaments en France : prévalence de la consommation d'antibiotiques au cours des douze derniers mois"
+    ],
+    "question": "pourcentage de la population française ayant pris au moins un antibiotique dans l'année et classes d'antibiotiques concernées",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/pourcentage-de-la-population-franaise-249f46fc"
+  },
+  "/precambarus-clarki-how-does-temperature-6e38bffb": {
+    "answered_at_utc": "2026-12-11T19:17:08.605Z",
+    "first_seen_utc": "2026-12-11T20:25:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/fwb.13429",
+        "title": "Impacts of climate change on the global potential distribution of two notorious invasive crayfishes",
+        "year": 2019
+      },
+      {
+        "doi": "10.1002/ece3.70760",
+        "title": "Some Like It Cold: Long‐Term Assessment of a Near‐Global Invader",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/0306-4565(93)90039-v",
+        "title": "Preferred and avoided temperatures in the crawfish Procambarus clarkii (Decapoda, Cambaridae)",
+        "year": 1993
+      },
+      {
+        "doi": "10.1899/08-151.1",
+        "title": "Resistance of crayfish (Procambarus spp.) populations to wetland drying depends on species and substrate",
+        "year": 2009
+      },
+      {
+        "doi": "10.1051/kmae/2018024",
+        "title": "Resistance to dehydration and positive hygrotaxis in the invasive red swamp crayfish Procambarus clarkii",
+        "year": 2018
+      },
+      {
+        "doi": "10.1111/j.1365-2109.2011.03066.x",
+        "title": "Effects of simulated precipitation extremes on crayfish (Procambarus clarkiiGirard) oviposition in artificial burrows",
+        "year": 2012
+      },
+      {
+        "doi": "10.1038/s41598-025-96379-8",
+        "title": "Movement patterns of invasive red swamp crayfish vary with sex and environmental factors",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00027-023-00993-5",
+        "title": "All in moderation: crayfish populations are affected by precipitation-driven habitat availability and water quality in a non-perennial stream",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/srep16340",
+        "title": "Hardy exotics species in temperate zone: can “warm water” crayfish invaders establish regardless of low temperatures?",
+        "year": 2015
+      },
+      {
+        "doi": "10.1051/kmae/2011053",
+        "title": "Population ecology of an alien “warm water” crayfish (Procambarus clarkii) in a new cold habitat",
+        "year": 2011
+      },
+      {
+        "doi": "10.1111/jbi.12025",
+        "title": "Geographical variability in propagule pressure and climatic suitability explain the European distribution of two highly invasive crayfish",
+        "year": 2012
+      },
+      {
+        "doi": "10.1371/journal.pone.0018429",
+        "title": "Increasing Potential Risk of a Global Aquatic Invader in Europe in Contrast to Other Continents under Future Climate Change",
+        "year": 2011
+      },
+      {
+        "doi": "10.1111/fwb.12308",
+        "title": "Climate controls the distribution of a widespread invasive species: implications for future range expansion",
+        "year": 2014
+      },
+      {
+        "doi": "10.1093/jcbiol/ruaa066",
+        "title": "Thermal stress responses of two sympatric crayfishes in Louisiana, Procambarus clarkii Girard, 1852 and Procambarus zonangulus Hobbs & Hobbs, 1990 (Decapoda: Astacoidea: Cambaridae)",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s10750-014-1808-6",
+        "title": "Rainfall stochasticity controls the distribution of invasive crayfish and its impact on amphibian guilds in Mediterranean temporary waters",
+        "year": 2014
+      },
+      {
+        "doi": "10.1051/kmae/2013084",
+        "title": "Desiccation survival capacities of two invasive crayfish species",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.aquaculture.2023.739456",
+        "title": "Field distribution characteristics and influencing factors of crayfish in rice-crayfish integrative system",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/gcb.17059",
+        "title": "Insights from the past: Invasion trajectory and niche trends of a global freshwater invader",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.aquaculture.2019.04.066",
+        "title": "Optimizing reproductive performance and embryonic development of red swamp crayfish Procambarus clarkii by manipulating water temperature",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.ecolmodel.2016.09.019",
+        "title": "Novel methods to select environmental variables in MaxEnt: A case study using invasive crayfish",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "How does temperature seasonality affect the distribution of the invasive red swamp crayfish Procambarus clarkii?",
+      "Species distribution modelling of Procambarus clarkii under climate change using bioclimatic variables",
+      "Upper thermal tolerance and critical thermal maximum of the red swamp crayfish Procambarus clarkii",
+      "Drought and burrowing behaviour allow red swamp crayfish to survive drying of wetlands",
+      "Maxent modelling identifies temperature seasonality and precipitation of driest month as main drivers of red swamp crayfish habitat suitability in China",
+      "Overwintering survival and growth of red swamp crayfish at low water temperatures in temperate Europe",
+      "Bioclimatic variables mean temperature of the warmest quarter and annual precipitation determine the potential distribution of the invasive crayfish Procambarus clarkii in Asia",
+      "Hydrological regime, water availability and rice field flooding determine red swamp crayfish abundance and spread",
+      "Intermittency and seasonal drying of Mediterranean streams constrain the invasive red swamp crayfish distribution in the Iberian Peninsula",
+      "Projected range shift of Procambarus clarkii under SSP climate scenarios using ensemble model temperature and precipitation predictors",
+      "Potential distribution of the invasive red swamp crayfish predicted with MaxEnt in a newly invaded country and the importance of warmest quarter temperature"
+    ],
+    "question": "precambarus clarki. How does temperature seasonality affect the species ? what about mean temperature of the warmest quarter? then precipiation. explain in detail",
+    "topics": [
+      "Biomedicine",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/precambarus-clarki-how-does-temperature-6e38bffb"
   },
   "/predators-of-the-aplysia-dactylomela-547b2fc1": {
     "answered_at_utc": "2026-12-11T15:15:26.883Z",
@@ -3522,6 +5201,155 @@
     ],
     "url": "https://sci-bot.ru/role-materials-engineer-elastomers-for-409439d1"
   },
+  "/sedimentary-ecosystems-in-marine-environment-54a24451": {
+    "answered_at_utc": "2026-12-11T19:47:53.637Z",
+    "first_seen_utc": "2026-12-11T20:25:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jembe.2017.01.007",
+        "title": "Meiofauna matters: The roles of meiofauna in benthic ecosystems",
+        "year": 2018
+      },
+      {
+        "doi": "10.1144/sp388.9",
+        "title": "Meiobenthos in marine coastal sediments",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.csr.2025.105593",
+        "title": "Ecosystem function: Trait diversity, bioturbation, and bio-irrigation potentials of macrobenthic invertebrate communities in the Red Sea",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.dsr2.2025.105571",
+        "title": "Vertical distribution and environmental drivers of meiofaunal communities in the Persian Gulf: insights into biodiversity and sediment dynamics",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/s41597-019-0069-7",
+        "title": "Worldwide measurements of bioturbation intensity, ventilation rate, and the mixing depth of marine sediments",
+        "year": 2019
+      },
+      {
+        "doi": "10.1002/eap.3069",
+        "title": "Seafloor sediment microtopography as a surrogate for biodiversity and ecosystem functioning",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s44358-025-00028-x",
+        "title": "Conserving seagrass ecosystems to meet global biodiversity and climate goals",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41561-025-01773-6",
+        "title": "Carbon storage in coastal wetlands",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.scitotenv.2024.171076",
+        "title": "Effects of bottom trawling and environmental factors on benthic bacteria, meiofauna and macrofauna communities and benthic ecosystem processes",
+        "year": 2024
+      },
+      {
+        "doi": "10.7717/peerj.1014",
+        "title": "Influence of sediment characteristics on the composition of soft-sediment intertidal communities in the northern Gulf of Mexico",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.cub.2007.11.056",
+        "title": "Exponential Decline of Deep-Sea Ecosystem Functioning Linked to Benthic Biodiversity Loss",
+        "year": 2008
+      }
+    ],
+    "queries": [
+      "What are the main characteristics and ecological functions of marine sedimentary ecosystems such as meiofauna communities in coastal sediments?",
+      "How does bioturbation and bio-irrigation by benthic invertebrates modify sediment biogeochemistry and ecosystem functioning in marine soft sediments?",
+      "How do seagrass meadows and coastal vegetated sediments store organic carbon and support benthic biodiversity?",
+      "What are the impacts of bottom trawling, hypoxia and organic enrichment on benthic communities and sediment ecosystem functioning?",
+      "What is the role of biodiversity in deep-sea sediment ecosystem functioning and carbon cycling?"
+    ],
+    "question": "sedimentary ecosystems in marine environment",
+    "topics": [
+      "Earth science",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/sedimentary-ecosystems-in-marine-environment-54a24451"
+  },
+  "/show-me-the-best-evidence-8d278e49": {
+    "answered_at_utc": "2026-12-11T20:06:51.319Z",
+    "first_seen_utc": "2026-12-11T20:25:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s40279-024-02018-z",
+        "title": "The Effect of Strength Training Methods on Middle-Distance and Long-Distance Runners’ Athletic Performance: A Systematic Review with Meta-analysis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1242/jeb.100420",
+        "title": "The metabolic cost of human running: is swinging the arms worth it?",
+        "year": 2014
+      },
+      {
+        "doi": "10.1249/mss.0000000000001543",
+        "title": "Effects of Strength Training on Postpubertal Adolescent Distance Runners",
+        "year": 2018
+      },
+      {
+        "doi": "10.3390/sports7080195",
+        "title": "Trunk and Upper Body Fatigue Adversely Affect Running Economy: A Three-Armed Randomized Controlled Crossover Pilot Trial",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s40279-017-0835-7",
+        "title": "Effects of Strength Training on the Physiological Determinants of Middle- and Long-Distance Running Performance: A Systematic Review",
+        "year": 2017
+      },
+      {
+        "doi": "10.1519/jsc.0b013e31818eb0c5",
+        "title": "Does Core Strength Training Influence Running Kinetics, Lower-Extremity Stability, and 5000-m Performance in Runners?",
+        "year": 2009
+      },
+      {
+        "doi": "10.1371/journal.pone.0194057",
+        "title": "Pilates training improves 5-km run performance by changing metabolic cost and muscle activity in trained runners",
+        "year": 2018
+      },
+      {
+        "doi": "10.1186/s40798-022-00511-1",
+        "title": "Heavy Resistance Training Versus Plyometric Training for Improving Running Economy and Running Time Trial Performance: A Systematic Review and Meta-analysis",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s10439-025-03688-0",
+        "title": "Active Arm Swing During Running Improves Rotational Stability of the Upper Body and Metabolic Energy Efficiency",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/14763141.2021.1906938",
+        "title": "The effects of trunk endurance training on running kinematics and its variability in novice female runners",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "Does upper body strength training improve running performance, running economy and endurance in distance runners?",
+      "Effect of upper body resistance training on running economy and endurance performance in runners",
+      "How does arm swing and upper body movement affect running economy and running performance?",
+      "Upper body strength training intervention in distance runners and its effect on performance",
+      "Does upper body fatigue or arm muscle fatigue impair subsequent running performance and running economy?",
+      "Arm and shoulder strength training for middle-distance runners to improve sprint finish and running performance",
+      "Core strength training improves 5 km running time trial performance in runners",
+      "Upper-body strength and power correlate with distance running performance and running economy",
+      "Whole-body versus lower-body-only resistance training effects on running economy and performance",
+      "Bench press, row and lat pulldown training in runners effects on trunk posture and performance"
+    ],
+    "question": "show me the best evidence on how developing upper body strength and conditioning improves running times, power and endurance. Give examples of what to focus on in the upper body for a runner to improve their runnning",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/show-me-the-best-evidence-8d278e49"
+  },
   "/supraphysiological-amounts-of-aas-endogenousexogenous-b34685a3": {
     "answered_at_utc": "2026-12-11T10:34:19.567Z",
     "first_seen_utc": "2026-12-11T11:29:52Z",
@@ -3837,6 +5665,117 @@
     ],
     "url": "https://sci-bot.ru/tell-me-anything-about-critical-94878f31"
   },
+  "/the-effectiveness-of-spaced-repetition-a708bd43": {
+    "answered_at_utc": "2026-12-11T18:57:42.847Z",
+    "first_seen_utc": "2026-12-11T20:25:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s40670-023-01839-3",
+        "title": "Implementation of Spaced Repetition by First-Year Medical Students: a Retrospective Comparison Based on Summative Exam Performance",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s40670-020-00995-0",
+        "title": "Making a Lecture Stick: the Effect of Spaced Instruction on Knowledge Retention in Medical Education",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s40670-023-01826-8",
+        "title": "A Cohort Study Assessing the Impact of Anki as a Spaced Repetition Tool on Academic Performance in Medical School",
+        "year": 2023
+      },
+      {
+        "doi": "10.1186/s12909-024-05290-9",
+        "title": "The effect of spaced learning on the learning outcome and retention of nurse anesthesia students: a randomized-controlled study",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/j.1365-2929.2006.02644.x",
+        "title": "Spaced education improves the retention of clinical knowledge by medical students: a randomised controlled trial",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.jamcollsurg.2010.04.023",
+        "title": "Online Spaced Education Generates Transfer and Improves Long-Term Retention of Diagnostic Skills: A Randomized Controlled Trial",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.amjsurg.2007.10.026",
+        "title": "Online spaced education to teach urology to medical students: a multi-institutional randomized trial",
+        "year": 2009
+      },
+      {
+        "doi": "10.1371/journal.pone.0181418",
+        "title": "Spaced education in medical residents: An electronic intervention to improve competency and retention of medical knowledge",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s40670-026-02643-5",
+        "title": "Anki Use and Academic Performance in Medical Education: A Systematic Review of Evidence and Learning Theory",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s40037-015-0220-x",
+        "title": "Student-directed retrieval practice is a predictor of medical licensing examination performance",
+        "year": 2015
+      },
+      {
+        "doi": "10.1186/s12909-024-05479-y",
+        "title": "Effectiveness of spaced repetition for clinical problem solving amongst undergraduate medical students studying paediatrics in Pakistan",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s40670-023-01864-2",
+        "title": "Factors to Consider While Implementing Spaced Repetition Software Applications Like Anki as a Learning Tool in Medical Education",
+        "year": 2023
+      },
+      {
+        "doi": "10.1097/01.sla.0000234808.85789.6a",
+        "title": "Teaching Surgical Skills: What Kind of Practice Makes Perfect?",
+        "year": 2006
+      },
+      {
+        "doi": "10.1080/07853890.2024.2363940",
+        "title": "Enhancing cosmetic suturing skill acquisition in surgical residents through spaced learning training: a randomized controlled trial",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.amjoto.2022.103495",
+        "title": "Harnessing the power of spaced repetition learning and active recall for trainee education in otolaryngology",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s13237-025-00580-z",
+        "title": "From lecture to long-term memory: impact of interpolated quizzing on memory retention of medical students",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/0142159x.2018.1430354",
+        "title": "Test-enhanced learning in health professions education: A systematic review: BEME Guide No. 48",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.jsurg.2015.03.012",
+        "title": "Improving Learning Efficiency of Factual Knowledge in Medical Education",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "Does spaced repetition improve learning and retention in medical education compared with massed study?",
+      "Meta-analysis of the spacing effect and distributed practice on learning and retention in health professions education",
+      "Spaced education delivered to surgical residents through email improves retention of urology knowledge and surgical skills",
+      "Anki spaced repetition flashcard use associated with USMLE Step 1 and Step 2 CK scores in medical students",
+      "Distributed practice versus massed practice improves retention and transfer of microsurgical skills in surgical residents",
+      "Retrieval practice and test-enhanced learning improve knowledge retention in health professions education systematic review"
+    ],
+    "question": "The Effectiveness of Spaced Repetition in Medical Education: A Systematic Review and Meta-Analysis",
+    "topics": [
+      "Education",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/the-effectiveness-of-spaced-repetition-a708bd43"
+  },
   "/the-impact-of-cashless-payment-4526cf80": {
     "answered_at_utc": "2026-12-11T11:55:39.762Z",
     "first_seen_utc": "2026-12-11T11:57:17Z",
@@ -3922,6 +5861,176 @@
       "Economics"
     ],
     "url": "https://sci-bot.ru/the-impact-of-cashless-payment-4526cf80"
+  },
+  "/thesis-on-asoct-vs-gonioscopy-161e8119": {
+    "answered_at_utc": "2026-12-11T18:57:47.755Z",
+    "first_seen_utc": "2026-12-11T20:25:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41433-025-03906-y",
+        "title": "Comparison of anterior segment optical coherence tomography versus technician led gonioscopy as a triage tool for anterior chamber angle status",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ophtha.2007.06.030",
+        "title": "Comparison of Gonioscopy and Anterior Segment Ocular Coherence Tomography in Detecting Angle Closure in Different Quadrants of the Anterior Chamber Angle",
+        "year": 2008
+      },
+      {
+        "doi": "10.1111/ceo.13120",
+        "title": "Role of anterior segment optical coherence tomography in angle‐closure disease: a review",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.ophtha.2022.08.017",
+        "title": "Assessment of Iris Trabecular Contact in Eyes with Gonioscopic Angle-Closure",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.ophtha.2013.04.020",
+        "title": "Assessment of Circumferential Angle-Closure by the Iris–Trabecular Contact Index with Swept-Source Optical Coherence Tomography",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.ajo.2019.08.004",
+        "title": "Deep Learning Classifiers for Automated Detection of Gonioscopic Angle Closure Based on Anterior Segment OCT Images",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.ajo.2019.02.028",
+        "title": "A Deep Learning System for Automated Angle-Closure Detection in Anterior Segment Optical Coherence Tomography Images",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.ophtha.2006.05.073",
+        "title": "Detection of Primary Angle Closure Using Anterior Segment Optical Coherence Tomography in Asian Eyes",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.survophthal.2007.10.012",
+        "title": "Anterior Chamber Angle Assessment Techniques",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.ophtha.2015.07.030",
+        "title": "Anterior Segment Imaging Predicts Incident Gonioscopic Angle Closure",
+        "year": 2015
+      },
+      {
+        "doi": "10.1097/ijg.0000000000001355",
+        "title": "Anterior Segment Optical Coherence Tomography: Is There a Clinical Role in the Management of Primary Angle Closure Disease?",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s41433-025-03597-5",
+        "title": "Subtypes of primary angle closure disease based on age-independent anterior segment optical coherence tomography parameters",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "How does anterior segment OCT compare with gonioscopy for assessing the anterior chamber angle in glaucoma?",
+      "Agreement between anterior segment OCT and gonioscopy in grading angle closure and detecting peripheral anterior synechiae",
+      "Diagnostic accuracy of anterior segment optical coherence tomography for detecting primary angle closure: systematic review and meta-analysis of sensitivity and specificity",
+      "Swept-source OCT 360 degree iridotrabecular contact index compared with gonioscopic grading of angle closure extent",
+      "Deep learning automated detection of angle closure on anterior segment OCT compared with clinician gonioscopy grading",
+      "Repeatability and interobserver agreement of gonioscopy versus anterior segment OCT angle measurements",
+      "Does angle closure detected on anterior segment OCT predict future progression to primary angle closure glaucoma in longitudinal follow-up?"
+    ],
+    "question": "thesis on asoct vs gonioscopy",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/thesis-on-asoct-vs-gonioscopy-161e8119"
+  },
+  "/tu-aurais-un-tat-de-f60fae1d": {
+    "answered_at_utc": "2026-12-11T18:40:04.921Z",
+    "first_seen_utc": "2026-12-11T20:25:44Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1016/j.yjoc.2025.100097",
+        "title": "An art-science perspective on artificial intelligence creativity: From problem finding to materiality and embodied cognition",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/25741136.2024.2443865",
+        "title": "Artificial intelligence in an artistic practice: a journey through surrealism and generative arts",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/0144929x.2026.2623943",
+        "title": "What’s wrong with AI art? Implications of generative AI on the value of creative media",
+        "year": 2026
+      },
+      {
+        "doi": "10.3390/arts7020018",
+        "title": "Can Computers Create Art?",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/978-3-031-88334-7_15",
+        "title": "Toward Human-AI Co-Creativity? An Exploration of Early Adopters’ Perspectives and Experiences with GenAI in the Creative Industries",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/09544828.2025.2567155",
+        "title": "The study of human-AI Co-creation design under generative artificial intelligence: cognition, process, method, and outcome",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00146-024-02083-y",
+        "title": "AI: artistic collaborator?",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/09544828.2024.2396199",
+        "title": "Exploring human-machine collaboration paths in the context of AI- generation content creation: a case study in product styling design",
+        "year": 2024
+      },
+      {
+        "doi": "10.1126/sciadv.adn5290",
+        "title": "Generative AI enhances individual creativity but reduces the collective diversity of novel content",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41562-023-01751-1",
+        "title": "Creativity in the age of generative AI",
+        "year": 2023
+      },
+      {
+        "doi": "10.1126/sciadv.adu5800",
+        "title": "Who expands the human creative frontier with generative AI: Hive minds or masterminds?",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.technovation.2025.103209",
+        "title": "Exploring the impacts of generative AI on artistic innovation routines",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s13347-024-00797-x",
+        "title": "Is AI Art Theft? The Moral Foundations of Copyright Law in the Context of AI Image Generation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s00146-023-01845-4",
+        "title": "The work of art in the age of artificial intelligibility",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Quel est l'état de l'art de l'intelligence artificielle dans les processus de création artistique et de créativité computationnelle ?",
+      "Comment la co-créativité entre humains et systèmes d'intelligence artificielle transforme-t-elle le rôle de l'artiste et du designer ?",
+      "Les modèles génératifs rendent-ils la production créative plus homogène, moins diverse et moins originale ?",
+      "Quels sont les enjeux d'auteur, de droit d'auteur et d'éthique des œuvres créées par l'intelligence artificielle générative ?"
+    ],
+    "question": "tu aurais un état de l'art sur l'IA en création ?",
+    "topics": [
+      "Arts",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/tu-aurais-un-tat-de-f60fae1d"
   },
   "/une-dermatose-bulleuse-ce0b252f": {
     "answered_at_utc": "2026-12-11T10:23:49.579Z",
@@ -4456,6 +6565,119 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/what-is-the-long-term-5c16ba49"
+  },
+  "/what-novelunusualunexpected-ways-have-people-2cf3b180": {
+    "answered_at_utc": "2026-12-11T17:59:19.466Z",
+    "first_seen_utc": "2026-12-11T20:25:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/13218719.2025.2546321",
+        "title": "A scoping review of strangulation and hanging: determining suicide from concealed homicide in equivocal death cases",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.forsciint.2017.06.015",
+        "title": "Forensic aspects of homicides by insulin overdose",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s12024-026-01180-2",
+        "title": "Fatal gelsemium alkaloid poisoning versus cardiovascular cause in a sudden death: a forensic case report",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s12024-022-00556-4",
+        "title": "Brave Clarice—healthcare serial killers, patterns, motives, and solutions",
+        "year": 2022
+      },
+      {
+        "doi": "10.1177/0025817215599696",
+        "title": "Non-vehicular homicides masquerading as road traffic accidents",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/s11896-014-9154-1",
+        "title": "Staged Homicides: An Examination of Common Features of Faked Burglaries, Suicides, Accidents and Car Accidents",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/s1353-1131(98)90058-x",
+        "title": "Fatal air embolism occurring during consensual intercourse in a non-pregnant female",
+        "year": 1998
+      },
+      {
+        "doi": "10.1136/adc.2003.036202",
+        "title": "Sudden unexpected death and covert homicide in infancy",
+        "year": 2004
+      },
+      {
+        "doi": "10.1136/adc.68.4.448",
+        "title": "Non-accidental salt poisoning.",
+        "year": 1993
+      },
+      {
+        "doi": "10.1016/j.legalmed.2019.101661",
+        "title": "Thallium toxicity due to audultered infusion with thallium sulfate in eight members belonging to the same family nucleus: Autopsy findings and ICP-MS analysis (inductively coupled plasma mass spectrometry) in a triple homicide",
+        "year": 2020
+      },
+      {
+        "doi": "10.1093/bjc/azz015",
+        "title": "‘The Perfect Murder’: An Exploratory Study of Staged Murder Scenes and Concealed Femicide",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.legalmed.2023.102357",
+        "title": "Homicide, suicide, or accident? Complex differential diagnosis. A case series",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/0379-0738(95)01781-x",
+        "title": "Injection of toxic agents: an unusual cause of death",
+        "year": 1995
+      },
+      {
+        "doi": "10.1080/13218719.2025.2546330",
+        "title": "Aberrant deaths: a conundrum in domestic homicide reviews",
+        "year": 2025
+      },
+      {
+        "doi": "10.1097/00000433-199303000-00013",
+        "title": "Homicide with a Captive Bolt Pistol",
+        "year": 1993
+      },
+      {
+        "doi": "10.1016/j.cll.2006.02.001",
+        "title": "Criminal Poisoning: Medical Murderers",
+        "year": 2006
+      },
+      {
+        "doi": "10.1097/01.paf.0000127383.69760.72",
+        "title": "The Insulin Pump as Murder Weapon",
+        "year": 2004
+      }
+    ],
+    "queries": [
+      "Homicides disguised as natural deaths or accidents: forensic pathology challenges in detecting concealed killings",
+      "homicidal insulin poisoning overlooked as natural death forensic detection of exogenous insulin",
+      "homicidal poisoning with drugs that mimic natural disease and are missed at autopsy, forensic toxicology case series",
+      "healthcare serial killers lethal injection of drugs in hospitals disguised as natural death of patients",
+      "staged homicide scenes faked accidents and burglaries: common features and detection avoidance",
+      "fatal air embolism from deliberate intravenous air injection as a method of homicide or disguised suicide",
+      "unusual and rare methods of homicide case reports in forensic practice, bizarre killing methods",
+      "infanticide disguised as sudden infant death syndrome: smothering and covert homicide investigations",
+      "deliberate salt poisoning causing fatal hypernatraemia in children mistaken for gastroenteritis or natural illness",
+      "homicidal thallium poisoning misdiagnosed as neurological disease, forensic and clinical detection",
+      "homicide staged as drowning or carbon monoxide poisoning: forensic differentiation of accident from homicide",
+      "retrospective analysis of homicides initially certified as natural deaths: missed murders detected at exhumation",
+      "homicide by tampering with an implanted cardiac pacemaker or defibrillator, forensic case report"
+    ],
+    "question": "what novel/unusual/unexpected ways have people been murdered with the obvious intention of making their death look natural or accidental?",
+    "topics": [
+      "Law",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/what-novelunusualunexpected-ways-have-people-2cf3b180"
   },
   "/which-glycosides-are-likely-present-9a8fd8b8": {
     "answered_at_utc": "2026-12-11T12:47:52.925Z",
