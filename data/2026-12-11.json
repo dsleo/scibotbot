@@ -1921,6 +1921,114 @@
     ],
     "url": "https://sci-bot.ru/rdige-une-revue-critique-de-6be4910b"
   },
+  "/role-materials-engineer-elastomers-for-409439d1": {
+    "answered_at_utc": "2026-12-11T12:38:26.729Z",
+    "first_seen_utc": "2026-12-11T12:47:36Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.24887/0028-2448-2021-3-106-109",
+        "title": "Study of changes in the properties of butadiene-nitrile elastomers for progressing cavity pumps",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.petrol.2019.05.019",
+        "title": "Review of elastomer seal assemblies in oil & gas wells: Performance evaluation, failure mechanisms, and gaps in industry standards",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.polymertesting.2021.107343",
+        "title": "Long-term ISO 23936-2 sweet oil ageing of HNBR",
+        "year": 2021
+      },
+      {
+        "doi": "10.2523/37455-ms",
+        "title": "Progressing Cavity (PC) Pump Design Optimization for Abrasive Applications",
+        "year": 1997
+      },
+      {
+        "doi": "10.1016/j.petrol.2014.11.011",
+        "title": "Finite element analysis for adhesive failure of progressive cavity pump with stator of even thickness",
+        "year": 2015
+      },
+      {
+        "doi": "10.1021/acsomega.2c03957",
+        "title": "Optimizing the Clearance Fit of a Progressive Cavity Pump for the Thermal Recovery of Petroleum Using Fluid–Structure Thermal Coupling",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.jlp.2019.06.003",
+        "title": "Thermal failure of 2/3 PCP in high temperature environment and optimization analysis of stator and rotor meshing parameters",
+        "year": 2019
+      },
+      {
+        "doi": "10.1002/j.1551-8833.2007.tb08113.x",
+        "title": "Life Predictions of Elastomers in Drinking Water Distribution Systems",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.energy.2011.10.023",
+        "title": "Water droplet accumulation and motion in PEM (Proton Exchange Membrane) fuel cell mini-channels",
+        "year": 2012
+      },
+      {
+        "doi": "10.1021/acs.energyfuels.0c04357",
+        "title": "Compatibility of Biologically Derivable Alcohols, Alkanes, Esters, Ketones, and an Ether as Diesel Blendstocks with Fuel System Elastomers",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.polymertesting.2019.02.010",
+        "title": "Effects of sorption and desorption of CO2 on the thermomechanical experimental behavior of HNBR and FKM O-rings - Influence of nanofiller-reinforced rubber",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.polymertesting.2018.01.001",
+        "title": "Influence of crosslinker and water on mechanical properties of carboxylated nitrile butadiene rubber (XNBR)",
+        "year": 2018
+      },
+      {
+        "doi": "10.1088/1755-1315/242/3/032021",
+        "title": "Experimental Evaluation and Mechanism Analysis of Elastomer Failure Caused by Rapid Gas Decompression",
+        "year": 2019
+      },
+      {
+        "doi": "10.3390/molecules26020509",
+        "title": "Characterisation of Elastomers as Food Contact Materials–Part 1: Quantification of Extractable Compounds, Swelling of Elastomers in Food Simulants and Release of Elements",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.polymertesting.2019.04.008",
+        "title": "Extrusion resistance and high-pressure sealing performance of hydrogenated nitrile-butadiene rubber (HNBR)",
+        "year": 2019
+      },
+      {
+        "doi": "10.2118/191118-ms",
+        "title": "Increased Run Life in Progressive Cavity Pumps from Characterization of High Nitrile Elastomers in the Orinoco Oil Belt",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "elastomer stator performance progressive cavity pump chemical compatibility swelling",
+      "rapid gas decompression failure of elastomer seals in oil and gas",
+      "abrasive wear resistance of stator rubber in progressive cavity pumps sand slurry",
+      "hydrogenated nitrile rubber swelling in crude oil and brine at high temperature aging",
+      "even thickness stator elastomer progressive cavity pump finite element interference fit thermal expansion",
+      "fluoroelastomer FKM FEPM FFKM temperature resistance and chemical compatibility sealing applications review",
+      "elastomer stator screw pump failure in high temperature thermal recovery well optimization",
+      "chemical resistance of rubber materials in wastewater hypochlorite and disinfectants EPDM nitrile",
+      "comparison of abrasion resistance of natural rubber nitrile rubber polyurethane and HNBR using DIN abrasion test",
+      "swelling of nitrile rubber in biodiesel and diesel fuel volume change hardness",
+      "explosive decompression resistance of HNBR and FKM elastomers tested with carbon dioxide and methane at high pressure",
+      "carboxylated nitrile rubber XNBR mechanical properties abrasion tear strength ionic crosslinks",
+      "food grade elastomer compliance FDA regulation rubber articles repeated use nitrile silicone EPDM",
+      "field performance and run life of progressing cavity pumps in sand producing heavy oil wells stator elastomer"
+    ],
+    "question": "Role: materials engineer, elastomers for progressive cavity pump (PCP) stators.\n\nTask: literature review (papers, standards, maker data) on stator elastomer performance. Cite every source.\n\nMaterials: NBR (low/med/high ACN, soft, XNBR), HNBR, FKM (standard, high-F, low-temp), FEPM (Aflas), FFKM, EPDM, NR, IIR, CR, CSM, VMQ, ACM, polyurethane. Include even-wall stators.\n\n1. Chemical compatibility, per material vs:\n- crude oil (light, heavy, aromatic), diesel, gasoline\n- water, brine, steam\n- H2S, CO2, amines\n- acids, alkalis, hypochlorite\n- solvents (toluene, xylene, ketones, esters)\n- food fluids (oils, fats, dairy)\n- sewage sludge, polymer/flocculant solutions\nRate A/B/C/D with volume swell %, hardness change, tensile loss and test conditions (ASTM D471, ISO 1817).\n\n2. Temperature:\n- min/max service temperature in static and dynamic use\n- hysteresis heat build-up in the rotor/stator interference fit\n- thermal expansion and how to set interference at different temps\n- swell + temperature combined effects, failure modes (hardening, chunking, blistering, rapid gas decompression)\n\n3. Abrasion with sand slurries:\n- wear rate vs sand %, grain size/shape, hardness (Shore A), speed (rpm)\n- test methods (DIN 53516, slurry-pot, PCP test benches)\n- rank NR, soft NBR, PU, HNBR, EPDM, FKM for abrasion\n- interaction of abrasion with swelling and temperature\n\nOutput:\n- compatibility matrix (material x fluid)\n- table: temp limits, Shore A, abrasion rank, cost index\n- selection guidelines for oil & gas, wastewater, mining, food, chemical\n- research gaps\n- full reference list, priority 2010-2026",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/role-materials-engineer-elastomers-for-409439d1"
+  },
   "/supraphysiological-amounts-of-aas-endogenousexogenous-b34685a3": {
     "answered_at_utc": "2026-12-11T10:34:19.567Z",
     "first_seen_utc": "2026-12-11T11:29:52Z",
