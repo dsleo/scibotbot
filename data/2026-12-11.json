@@ -1,4 +1,81 @@
 {
+  "/3x-particle-number-concentration-ratios-fcbd191a": {
+    "answered_at_utc": "2026-12-11T11:02:42.267Z",
+    "first_seen_utc": "2026-12-11T11:29:52Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.atmosenv.2010.09.048",
+        "title": "Review of relationship between indoor and outdoor particles: I/O ratio, infiltration factor and penetration factor",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.buildenv.2004.12.016",
+        "title": "Short-term dispersion of indoor aerosols: can it be assumed the room is well mixed?",
+        "year": 2006
+      },
+      {
+        "doi": "10.1080/02786826.2025.2609928",
+        "title": "The impact of optical measurement techniques on measured aerosol particle size distributions",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/s1352-2310(03)00560-0",
+        "title": "Penetration coefficient and deposition rate as a function of particle size in non-smoking naturally ventilated residences",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/1352-2310(95)00016-r",
+        "title": "Deposition, resuspension, and penetration of particles within a residence",
+        "year": 1995
+      },
+      {
+        "doi": "10.1016/j.scitotenv.2017.04.045",
+        "title": "Indoor-to-outdoor relationship of aerosol particles inside a naturally ventilated apartment – A comparison between single-parameter analysis and indoor aerosol model simulation",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.buildenv.2015.05.023",
+        "title": "Indoor/outdoor particulate matter number and mass concentration in modern offices",
+        "year": 2015
+      },
+      {
+        "doi": "10.1021/es1001677",
+        "title": "Long-Term Characterization of Indoor and Outdoor Ultrafine Particles at a Commercial Building",
+        "year": 2010
+      },
+      {
+        "doi": "10.1021/es001477d",
+        "title": "Using Time- and Size-Resolved Particulate Data To Quantify Indoor Penetration and Deposition Behavior",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/j.chemosphere.2024.142949",
+        "title": "Long term measurements of aerosol mass concentration with optical particle counters: Discrepancies with plausible reasons",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/10473289.1996.10467522",
+        "title": "Modeling Indoor Air Concentrations Near Emission Sources in Imperfectly Mixed Rooms",
+        "year": 1996
+      }
+    ],
+    "queries": [
+      "size-resolved indoor-to-outdoor particle number concentration ratios and penetration factors for fine and coarse particles",
+      "spatial variability of particle number concentration measured at different locations within a single room",
+      "optical particle sizer OPS compared with scanning mobility particle sizer size distribution measurement uncertainties",
+      "size-dependent particle deposition loss rates measured indoors in a room using decay method",
+      "window opening and ventilation mode change indoor-to-outdoor ratios of particle number concentrations in office rooms",
+      "simultaneous measurements of ultrafine particle number concentration at different positions and heights inside a room show non-uniform distribution",
+      "indoor to outdoor concentration ratio measured near the window differs from room centre sampling position"
+    ],
+    "question": "3.X. Particle Number Concentration Ratios Based on OPS Measurements\n[Certain] The OPS-derived indoor-to-outdoor PNC ratios exhibited pronounced differences between the window and the three other laboratory locations (Figure Y). Across the window, the ratio was substantially higher than unity for smaller optically detected particles, decreasing from approximately 3.2 at 0.3 µm to approximately 1.4 at 9 µm. In contrast, measurements at the laboratory centre, across the door and at the corner generally showed ratios below unity, with values decreasing progressively as particle optical diameter increased.\n\n[Certain] At the centre, across the door and at the corner, the ratios were approximately 0.7–0.8 at 0.3 µm and declined towards approximately 0.1–0.2 at 9 µm. Although the three locations exhibited broadly similar decreasing trends, some differences were evident across the intermediate particle-size range. The corner and centre measurements generally showed comparatively lower ratios than those observed across the door at several particle sizes.\n\n[Likely] The contrasting behaviour across the window and within the laboratory suggests that particle abundance relative to outdoor conditions varied considerably with sampling location. The elevated ratios across the window indicate a greater relative indoor particle abundance at this measurement location, whereas the lower ratios at the centre, door and corner indicate comparatively reduced particle abundance relative to the outdoor reference. The progressive decrease towards larger particle diameters may be associated with size-dependent particle penetration and deposition processes. However, the ratios do not independently establish the contribution of individual removal mechanisms. [Certain] The substantial error bars, particularly for the window measurements, also indicate considerable variability. Overall, the OPS results demonstrate that indoor-to-outdoor PNC relationships were both particle-size-dependent and spatially variable within the analytical laboratory.",
+    "topics": [
+      "Earth science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/3x-particle-number-concentration-ratios-fcbd191a"
+  },
   "/can-a-dental-varnish-containing-c5610df0": {
     "answered_at_utc": "2026-12-11T00:08:40.657Z",
     "first_seen_utc": "2026-12-11T09:57:03Z",
@@ -103,6 +180,198 @@
     ],
     "url": "https://sci-bot.ru/can-a-dental-varnish-containing-c5610df0"
   },
+  "/conduct-a-comprehensive-literature-review-d56c79b4": {
+    "answered_at_utc": "2026-12-11T10:43:28.345Z",
+    "first_seen_utc": "2026-12-11T11:29:52Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/0378-8741(87)90004-3",
+        "title": "The content of psychoactive phenylpropyl and phenylpentenyl khatamines in Catha edulis Forsk. of different origin",
+        "year": 1987
+      },
+      {
+        "doi": "10.1016/j.jep.2007.08.042",
+        "title": "Developmental patterns of phenylpropylamino alkaloids accumulation in khat (Catha edulis, Forsk.)",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.forsciint.2019.110105",
+        "title": "Determination of chiral cathinone in fresh samples of Catha edulis",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.forsciint.2020.110658",
+        "title": "Determination of cathinone and cathine in Khat plant material by LC–MS/MS: Fresh vs. dried leaves",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/0031-6865(93)90014-w",
+        "title": "HPLC and TLC profiles of phenylalkylamines of khat (Catha edulis Forsk.) confiscated in Switzerland",
+        "year": 1993
+      },
+      {
+        "doi": "10.1560/ijps.56.3.207",
+        "title": "Quantitative stereoisomeric determination of phenylpropylamino alkaloids in khat (Catha edulis Forsk.) using chiral GC-MS",
+        "year": 2008
+      },
+      {
+        "doi": "10.1055/s-0031-1298430",
+        "title": "Naturally Occurring Norephedrine Oxazolidine Derivatives in Khat (Catha edulis)",
+        "year": 2012
+      },
+      {
+        "doi": "10.1590/s1415-47572011000400017",
+        "title": "Expressed sequence tag analysis of khat (Catha edulis) provides a putative molecular biochemical basis for the biosynthesis of phenylpropylamino alkaloids",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/0379-0738(93)90249-a",
+        "title": "Gas chromatographic-mass spectrometric identification of chiral derivatives of the alkaloids of KHAT",
+        "year": 1993
+      },
+      {
+        "doi": "10.3109/13880209409082984",
+        "title": "Studies on (-)-Cathinone Formation in Micropropagated Plants and Tissue Cultures of Catha edulis (Khat)",
+        "year": 1994
+      },
+      {
+        "doi": "10.1002/rcm.1085",
+        "title": "Use of doubly protonated molecules in the analysis of cathedulins in crude extracts of khat (\n                    Catha edulis\n                    ) by liquid chromatography/serial mass spectrometry",
+        "year": 2003
+      },
+      {
+        "doi": "10.1186/s13065-017-0337-6",
+        "title": "Preparative HPLC for large scale isolation, and salting-out assisted liquid–liquid extraction based method for HPLC–DAD determination of khat (Catha edulis Forsk) alkaloids",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.forsciint.2009.12.002",
+        "title": "Cathinone preservation in khat evidence via drying",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.forsciint.2011.09.028",
+        "title": "Determination of the active principles of Catha Edulis: Quali–quantitative analysis of cathinone, cathine, and phenylpropanolamine",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.brainresbull.2018.07.014",
+        "title": "Khat (Catha edulis Forsk) – And now there are three",
+        "year": 2019
+      },
+      {
+        "doi": "10.1002/pca.2671",
+        "title": "Employing Two‐stage Derivatisation and GC–MS to Assay for Cathine and Related Stimulant Alkaloids across the Celastraceae",
+        "year": 2017
+      },
+      {
+        "doi": "10.1002/ptr.1106",
+        "title": "Khat: pharmacological and medical aspects and its social use in Yemen",
+        "year": 2002
+      }
+    ],
+    "queries": [
+      "Variation of phenylpropylamino alkaloids cathinone cathine norephedrine in Catha edulis khat cultivars",
+      "Cathinone and cathine content in different Yemeni khat varieties analyzed by HPLC",
+      "Genetic diversity among Ethiopian khat (Catha edulis) landraces and cultivars assessed by molecular markers",
+      "Molecular characterization of khat Catha edulis genotypes using RAPD and ISSR markers in Ethiopia",
+      "Merucathine and pseudomerucathine phenylpentenylamine content in khat leaves of different origin",
+      "Khat chemotypes from different regions of Yemen differ in cathinone and cathine concentrations",
+      "Cathedulin alkaloid profiles of khat leaves analysed by liquid chromatography mass spectrometry",
+      "Cathinone and cathine concentrations in seized khat samples from different countries and effect of storage on alkaloid content",
+      "Review of khat chemistry and pharmacology variability of cathinone content among khat samples of different geographical origin",
+      "Cathinone content of miraa khat cultivars grown in Meru Kenya and Uganda quantified by chromatography",
+      "Comparison of red and white khat leaf colour cultivars in terms of cathinone and cathine levels",
+      "Environmental and agronomic factors such as altitude irrigation and fertilization affect alkaloid content in khat Catha edulis"
+    ],
+    "question": "Conduct a comprehensive literature review on the variation of phenylpropylamino alkaloids in Catha edulis (khat) across different cultivars.Focus specifically on the following aspects:\nIdentify the major phenylpropylamino alkaloids reported in Catha edulis (primarily cathinone, cathine, norephedrine, and related compounds).\nSummarize how the concentrations and relative proportions of these alkaloids differ among various cultivars, landraces, or geographical origins of Catha edulis.\nInclude data from analytical studies (HPLC, GC-MS, LC-MS, etc.) that quantify alkaloid content in different cultivars.\nDiscuss environmental, genetic, and cultivation factors that influence alkaloid variation between cultivars.\nHighlight any consistent patterns or trends (e.g., high-cathinone vs. high-cathine cultivars, regional differences, effects of plant age or leaf maturity).\nNote any gaps in the current literature and suggest areas for further research.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/conduct-a-comprehensive-literature-review-d56c79b4"
+  },
+  "/do-the-chinese-love-the-7d0d3663": {
+    "answered_at_utc": "2026-12-11T10:37:51.082Z",
+    "first_seen_utc": "2026-12-11T11:29:52Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1037/cfp0000109",
+        "title": "Indirect couple communication and relationship satisfaction in Chinese, Western, and Chinese-Western intercultural couples.",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.langsci.2021.101459",
+        "title": "A multifunctional analysis of off-record indirectness in Chinese interactions",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.ijintrel.2010.06.005",
+        "title": "Chinese communication characteristics: A Yin Yang perspective",
+        "year": 2011
+      },
+      {
+        "doi": "10.1007/s10919-024-00454-z",
+        "title": "Cross-cultural Differences in Using Nonverbal Behaviors to Identify Indirect Replies",
+        "year": 2024
+      },
+      {
+        "doi": "10.1037/0022-3514.85.2.363",
+        "title": "Conversing across cultures: East-West communication styles in work and nonwork contexts.",
+        "year": 2003
+      },
+      {
+        "doi": "10.1177/0146167212440291",
+        "title": "Inferring the Emotions of Friends Versus Strangers",
+        "year": 2012
+      },
+      {
+        "doi": "10.1111/1467-9280.00409",
+        "title": "As Seen by the Other … : Perspectives on the Self in the Memories and Emotional Perceptions of Easterners and Westerners",
+        "year": 2002
+      },
+      {
+        "doi": "10.1080/15456879409367262",
+        "title": "A cross‐cultural comparison of communication sensitivity and empathy among North American and East Asian students",
+        "year": 1994
+      },
+      {
+        "doi": "10.1016/s0147-1767(98)00003-0",
+        "title": "‘‘Don't take my word for it.’’—understanding Chinese speaking practices",
+        "year": 1998
+      },
+      {
+        "doi": "10.1177/1354067x12464985",
+        "title": "Contemporary Chinese communication made understandable: A cultural psychological perspective",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/s0147-1767(98)00019-4",
+        "title": "An initial analysis of the effects of face and concern for OTHER in chinese interpersonal communication",
+        "year": 1998
+      },
+      {
+        "doi": "10.1016/j.ijintrel.2010.02.007",
+        "title": "Verbal and nonverbal methods for expressing appreciation in friendships and romantic relationships: A cross-cultural comparison",
+        "year": 2010
+      }
+    ],
+    "queries": [
+      "Do Chinese people prefer indirect communication and expect others to guess their intentions more than Westerners?",
+      "Are East Asians more likely than Westerners to rely on implicit communication and mind reading in social interactions?",
+      "Do people in collectivist cultures expect close partners to understand their thoughts without explicit communication?",
+      "Chinese romantic partners value tacit understanding and saying nothing while Western couples value explicit disclosure",
+      "What does the Chinese concept of tacit understanding mean in interpersonal communication?"
+    ],
+    "question": "Do the Chinese love the feeling of people guessing your intention more than westerners?",
+    "topics": [
+      "Humanities",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/do-the-chinese-love-the-7d0d3663"
+  },
   "/emoxypine-576f8437": {
     "answered_at_utc": "2026-12-10T23:03:49.896Z",
     "first_seen_utc": "2026-12-11T09:57:03Z",
@@ -185,6 +454,78 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/emoxypine-576f8437"
+  },
+  "/find-me-nmrs-for-the-7ae13a8d": {
+    "answered_at_utc": "2026-12-11T10:28:35.549Z",
+    "first_seen_utc": "2026-12-11T11:29:52Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.saa.2010.11.015",
+        "title": "A complete 1H and 13C NMR data assignment for 3-phenylmethylene-1H,3H-naphtho-[1,8-c,d]-pyran-1-one",
+        "year": 2011
+      },
+      {
+        "doi": "10.1351/pac200880010059",
+        "title": "Further conventions for NMR shielding and chemical shifts (IUPAC Recommendations 2008)",
+        "year": 2008
+      },
+      {
+        "doi": "10.1021/ja105035r",
+        "title": "Assigning Stereochemistry to Single Diastereoisomers by GIAO NMR Calculation: The DP4 Probability",
+        "year": 2010
+      },
+      {
+        "doi": "10.1002/mrc.4737",
+        "title": "NMReDATA, a standard to report the NMR assignment and parameters of organic compounds",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41597-025-06245-5",
+        "title": "NMRexp: A database of 3.3 million experimental NMR spectra",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.phytochem.2004.08.027",
+        "title": "NMRShiftDB – compound identification and structure elucidation support through a free community-built web database",
+        "year": 2004
+      },
+      {
+        "doi": "10.1093/nar/gkab1052",
+        "title": "NP-MRD: the Natural Products Magnetic Resonance Database",
+        "year": 2021
+      },
+      {
+        "doi": "10.1021/acs.joc.5b02396",
+        "title": "Beyond DP4: an Improved Probability for the Stereochemical Assignment of Isomeric Compounds using Quantum Chemical Calculations of NMR Shifts",
+        "year": 2015
+      },
+      {
+        "doi": "10.1039/d1np00030f",
+        "title": "A critical review on the use of DP4+ in the structural elucidation of natural products: the good, the bad and the ugly. A practical guide",
+        "year": 2022
+      },
+      {
+        "doi": "10.1039/c6np00022c",
+        "title": "Dissemination of original NMR data enhances reproducibility and integrity in chemical research",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "NMR spectroscopic data for compound with CAS number 51468-87-2",
+      "identification and structural characterization of 51468-87-2",
+      "51468-87-2",
+      "experimental section reporting CAS registry number together with 1H NMR and 13C NMR data for a synthesized compound",
+      "IUPAC recommendations for referencing NMR chemical shifts and reporting NMR spectra of organic compounds",
+      "DP4+ probability analysis comparing computed and experimental NMR chemical shifts for structure assignment of natural products",
+      "open NMR spectral databases and NMReDATA standards for depositing and searching experimental NMR spectra of small molecules",
+      "CAS Common Chemistry open access resource providing chemical information linked to CAS Registry Numbers"
+    ],
+    "question": "find me NMR's for the compound with cas number: 51468-87-2",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/find-me-nmrs-for-the-7ae13a8d"
   },
   "/is-it-common-to-scale-cfcce31d": {
     "answered_at_utc": "2026-12-10T23:23:48.399Z",
@@ -459,6 +800,84 @@
     ],
     "url": "https://sci-bot.ru/make-me-a-paper-of-23ac942c"
   },
+  "/massage-guns-work-or-not-a9ff3046": {
+    "answered_at_utc": "2026-12-11T10:08:34.520Z",
+    "first_seen_utc": "2026-12-11T11:29:52Z",
+    "lang": "pt",
+    "papers": [
+      {
+        "doi": "10.1016/j.jbmt.2024.11.014",
+        "title": "The impact of protocol designs for using massage guns on lower body flexibility: A randomised cross-over design study",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.smhs.2025.03.007",
+        "title": "Effect of percussive massage treatment and static stretching on muscle tone, stiffness, and strength recovery after exercise-induced muscle fatigue: A randomized controlled study",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jbmt.2026.06.036",
+        "title": "Do manual and instrument-assisted myofascial release techniques truly change tissue stiffness? A systematic review and meta-analysis of randomized controlled trials with GRADE assessment",
+        "year": 2026
+      },
+      {
+        "doi": "10.1186/s40798-022-00421-2",
+        "title": "Does Vibration Foam Roller Influence Performance and Recovery? A Systematic Review and Meta-analysis",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s00421-022-05026-x",
+        "title": "Effect of vibroacoustic stimulation on athletes recovering from exercise",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.ctim.2025.103263",
+        "title": "A systematic review of the chronic effects of self-myofascial release on athletic performance",
+        "year": 2025
+      },
+      {
+        "doi": "10.1136/bjsports-2016-096528",
+        "title": "Massage and postexercise recovery: the science is emerging",
+        "year": 2016
+      },
+      {
+        "doi": "10.1136/bjsm.32.3.212",
+        "title": "Does post-exercise massage treatment reduce delayed onset muscle soreness? A systematic review.",
+        "year": 1998
+      },
+      {
+        "doi": "10.1089/acm.2014.0160",
+        "title": "Comparison of Blood Flow Changes with Soft Tissue Mobilization and Massage Therapy",
+        "year": 2014
+      },
+      {
+        "doi": "10.1080/15438627.2024.2439271",
+        "title": "Adding vibration and non-vibration foam rolling to routine soccer training alters muscle strength, flexibility, and dynamic balance in young male semi-professional soccer players: a randomized, controlled comparative study",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/10669817.2025.2471477",
+        "title": "From placebos and shams to high-quality control interventions in manual therapy trials to study efficacy and mechanisms",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Does percussive therapy with a massage gun improve range of motion and reduce pain? A systematic review",
+      "Effects of vibration percussion therapy on flexibility and muscle performance: a systematic review and meta-analysis",
+      "Handheld percussive massage devices for post-exercise recovery and performance in athletes",
+      "Massage gun percussive therapy reduces delayed onset muscle soreness after eccentric exercise in a randomized controlled trial",
+      "Percussive massage gun treatment for neck and shoulder pain and muscle stiffness in clinical populations",
+      "Comparison of vibration massage gun therapy with foam rolling and static stretching for improving flexibility",
+      "The effect of percussive therapy on musculoskeletal performance and pain outcomes",
+      "Local vibration and percussive massage increase muscle blood flow and skin temperature measured with near-infrared spectroscopy",
+      "Placebo and sham-controlled trials of massage devices: how much of the benefit is expectation"
+    ],
+    "question": "massage guns work or not systematic review",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/massage-guns-work-or-not-a9ff3046"
+  },
   "/miller-cycle-benefits-for-heavy-137f2fc3": {
     "answered_at_utc": "2026-12-10T23:33:15.468Z",
     "first_seen_utc": "2026-12-11T09:57:03Z",
@@ -514,6 +933,176 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/miller-cycle-benefits-for-heavy-137f2fc3"
+  },
+  "/one-art-by-elizabeth-bishop-a1dc39e6": {
+    "answered_at_utc": "2026-12-11T10:19:31.000Z",
+    "first_seen_utc": "2026-12-11T11:29:52Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/1358684x.2012.649138",
+        "title": "Two Arts. Revision and what it leaves behind",
+        "year": 2012
+      },
+      {
+        "doi": "10.2307/441702",
+        "title": "The Dailiness of Her Center: Elizabeth Bishop's Late Poetry",
+        "year": 1991
+      },
+      {
+        "doi": "10.1093/camqtly/bfy036",
+        "title": "‘I know my parents made me by my hands’: The Villanelle in Ireland",
+        "year": 2019
+      },
+      {
+        "doi": "10.1177/0963947007075983",
+        "title": "Foregrounding in poetic discourse: between deviation and cognitive constraints",
+        "year": 2007
+      },
+      {
+        "doi": "10.5840/cpsem199122",
+        "title": "Iconic Meanings of Visual Repetition in Poetry",
+        "year": 1991
+      },
+      {
+        "doi": "10.1353/bio.0.0061",
+        "title": "Owning Memory: Elizabeth Bishop’s Authorial Restraint",
+        "year": 2008
+      },
+      {
+        "doi": "10.1353/tsl.2007.0020",
+        "title": "Apostrophe, or the Lyric Art of Turning Away",
+        "year": 2007
+      },
+      {
+        "doi": "10.2307/2927871",
+        "title": "Elizabeth Bishop: Questions of Mastery.",
+        "year": 1992
+      },
+      {
+        "doi": "10.1163/156852403322849242",
+        "title": "Time and Uncertainty in Elizabeth Bishop's Poems",
+        "year": 2003
+      },
+      {
+        "doi": "10.1093/english/efq018",
+        "title": "AUBADE AND ELEGY: ELIZABETH BISHOP'S LOVE POEMS",
+        "year": 2010
+      },
+      {
+        "doi": "10.5325/style.50.1.0037",
+        "title": "A Reading in Temporal Poetics: Elizabeth Bishop's “The Map”",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/0950236x.2024.2394060",
+        "title": "To decompose the gender possibilities of the contemporary sestina: queer formalism reimagined through a poetic fixed form",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Elizabeth Bishop \"One Art\" villanelle stylistic analysis of form and repetition",
+      "Elizabeth Bishop's poetics of loss and the villanelle refrain in \"One Art\"",
+      "the villanelle as a fixed form in twentieth-century English poetry repetition and refrain",
+      "Elizabeth Bishop's poetic style of understatement, reticence and irony",
+      "close reading of Elizabeth Bishop's poem \"One Art\" and its treatment of loss and mastery",
+      "the stylistic function of parentheses and dashes in poetry",
+      "enjambment and line breaks in English poetry: a stylistic and cognitive approach",
+      "foregrounding, parallelism and deviation in poetic language: a stylistic framework",
+      "Elizabeth Bishop's Geography III and her late style of loss and memory",
+      "apostrophe and second-person address in lyric poetry: rhetoric and effect",
+      "Elizabeth Bishop questions of mastery: art, loss and control in her poetry",
+      "Elizabeth Bishop and Alice Methfessel: love, separation and the writing of the villanelle",
+      "Elizabeth Bishop's \"Sestina\" and her use of fixed forms to figure grief and repetition"
+    ],
+    "question": "“One Art” by Elizabeth Bishop literary stlistics analysis",
+    "topics": [
+      "Literature",
+      "Language"
+    ],
+    "url": "https://sci-bot.ru/one-art-by-elizabeth-bishop-a1dc39e6"
+  },
+  "/polypyrrole-seebeck-coefficient-c89b7b7b": {
+    "answered_at_utc": "2026-12-11T10:52:28.298Z",
+    "first_seen_utc": "2026-12-11T11:29:52Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/0379-6779(89)90474-8",
+        "title": "Thermoelectric power of polypyrrole",
+        "year": 1989
+      },
+      {
+        "doi": "10.1007/s10854-023-11069-3",
+        "title": "Enhanced thermoelectric properties of polypyrrole/metals hydroxides composites",
+        "year": 2023
+      },
+      {
+        "doi": "10.1039/c6qm00061d",
+        "title": "Polypyrrole nanostructures and their thermoelectric performance",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.synthmet.2014.08.001",
+        "title": "Polypyrrole nanotube film for flexible thermoelectric application",
+        "year": 2014
+      },
+      {
+        "doi": "10.1039/c4ra07774a",
+        "title": "Preparation of polypyrrole/graphene nanosheets composites with enhanced thermoelectric properties",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.compscitech.2019.107794",
+        "title": "Toward high thermoelectric performance for polypyrrole composites by dynamic 3-phase interfacial electropolymerization and chemical doping of carbon nanotubes",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s11664-022-09776-4",
+        "title": "Thermoelectric Properties of Titanium Carbide Filled Polypyrrole Hybrid Composites",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s10854-023-11682-2",
+        "title": "Carrier transport and thermoelectric property enhancement of polypyrrole-Nio/single-walled carbon nanotube composite system—experimental and DFT study",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10853-023-08334-5",
+        "title": "Enhanced thermoelectric power factor of PPy-based nanocomposites: effect of decorated graphene nanoplatelets by bismuth oxide nanoparticles",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/ict.1999.843415",
+        "title": "Thermoelectric power factor for electrically conductive polymers",
+        "year": null
+      },
+      {
+        "doi": "10.1007/s10854-024-12654-w",
+        "title": "Ternary composites of PPy/MWCNTs/metals hydroxide for thermoelectric applications",
+        "year": 2024
+      },
+      {
+        "doi": "10.1039/c2ee22124a",
+        "title": "Prospects for polymer-based thermoelectrics: state of the art and theoretical analysis",
+        "year": 2012
+      }
+    ],
+    "queries": [
+      "How does doping affect the Seebeck coefficient and thermoelectric power factor of polypyrrole?",
+      "Polypyrrole nanotubes and nanowires with high Seebeck coefficient for flexible thermoelectric generators",
+      "Polypyrrole graphene and carbon nanotube composite thermoelectric power factor enhancement",
+      "Effect of different dopant anions on the electrical conductivity and thermopower of electropolymerized polypyrrole films",
+      "Polypyrrole telluride and inorganic hybrid composites with enhanced Seebeck coefficient and reduced thermal conductivity",
+      "Origin of the large Seebeck coefficient in polypyrrole: polaron hopping and energy filtering at interfaces",
+      "Recent progress and strategies for enhancing thermoelectric performance of polypyrrole based materials"
+    ],
+    "question": "polypyrrole seebeck coefficient",
+    "topics": [
+      "Chemistry",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/polypyrrole-seebeck-coefficient-c89b7b7b"
   },
   "/rdige-une-revue-critique-de-6be4910b": {
     "answered_at_utc": "2026-12-10T23:19:13.406Z",
@@ -619,6 +1208,241 @@
       "Humanities"
     ],
     "url": "https://sci-bot.ru/rdige-une-revue-critique-de-6be4910b"
+  },
+  "/supraphysiological-amounts-of-aas-endogenousexogenous-b34685a3": {
+    "answered_at_utc": "2026-12-11T10:34:19.567Z",
+    "first_seen_utc": "2026-12-11T11:29:52Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.3389/fncel.2013.00069",
+        "title": "Supraphysiological doses of performance enhancing anabolic-androgenic steroids exert direct toxic effects on neuron-like cells",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.brainres.2007.06.047",
+        "title": "Nanomolar concentrations of anabolic–androgenic steroids amplify excitotoxic neuronal death in mixed mouse cortical cultures",
+        "year": 2007
+      },
+      {
+        "doi": "10.1002/jnr.22578",
+        "title": "Neurotoxic properties of the anabolic androgenic steroids nandrolone and methandrostenolone in primary neuronal cultures",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.neuroscience.2018.11.035",
+        "title": "Toxic Impact of Anabolic Androgenic Steroids in Primary Rat Cortical Cell Cultures",
+        "year": 2019
+      },
+      {
+        "doi": "10.1074/jbc.m603193200",
+        "title": "Elevated Testosterone Induces Apoptosis in Neuronal Cells",
+        "year": 2006
+      },
+      {
+        "doi": "10.2174/138955711795445880",
+        "title": "Anabolic Androgenic Steroids and Intracellular Calcium Signaling: A Mini Review on Mechanisms and Physiological Implications",
+        "year": 2011
+      },
+      {
+        "doi": "10.3390/molecules15031168",
+        "title": "Control of Intracellular Calcium Signaling as a Neuroprotective Strategy",
+        "year": 2010
+      },
+      {
+        "doi": "10.1007/s00424-014-1454-x",
+        "title": "T-type calcium channel blockers as neuroprotective agents",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s11064-021-03521-9",
+        "title": "Calpain Inhibitors as Potential Therapeutic Modulators in Neurodegenerative Diseases",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.ijdevneu.2012.05.007",
+        "title": "Neuroprotective effects of nimodipine and nifedipine in the NGF‐differentiated PC12 cells exposed to oxygen‐glucose deprivation or trophic withdrawal",
+        "year": 2012
+      },
+      {
+        "doi": "10.1111/jcmm.12748",
+        "title": "Lipid peroxidation and apoptotic response in rat brain areas induced by long‐term administration of nandrolone: the mutual crosstalk between<scp>ROS</scp>and<scp>NF</scp>‐<scp>kB</scp>",
+        "year": 2016
+      },
+      {
+        "doi": "10.2174/1570159x13666141210225822",
+        "title": "The Impact of Nandrolone Decanoate on the Central Nervous System",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.toxlet.2006.12.008",
+        "title": "Detrimental effects of anabolic steroids on human endothelial cells",
+        "year": 2007
+      },
+      {
+        "doi": "10.1210/en.2005-1139",
+        "title": "Testosterone Induces an Intracellular Calcium Increase by a Nongenomic Mechanism in Cultured Rat Cardiac Myocytes",
+        "year": 2006
+      },
+      {
+        "doi": "10.1186/s13578-023-01068-6",
+        "title": "Calcineurin inhibition protects against dopamine toxicity and attenuates behavioral decline in a Parkinson’s disease model",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.ceca.2012.02.008",
+        "title": "Mitochondrial Ca2+ and apoptosis",
+        "year": 2012
+      },
+      {
+        "doi": "10.1007/s11064-021-03521-9",
+        "title": "Calpain Inhibitors as Potential Therapeutic Modulators in Neurodegenerative Diseases",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s12035-023-03352-5",
+        "title": "Neuronal Store-Operated Calcium Channels",
+        "year": 2023
+      },
+      {
+        "doi": "10.1186/1750-1326-6-81",
+        "title": "Dantrolene is neuroprotective in Huntington's disease transgenic mouse model",
+        "year": 2011
+      },
+      {
+        "doi": "10.1523/jneurosci.3108-09.2009",
+        "title": "Chronic Exposure to Anabolic Androgenic Steroids Alters Neuronal Function in the Mammalian Forebrain via Androgen Receptor- and Estrogen Receptor-Mediated Mechanisms",
+        "year": 2009
+      }
+    ],
+    "queries": [
+      "Anabolic-androgenic steroids at supraphysiological doses cause neurotoxicity via calcium signaling and apoptosis in neurons",
+      "Calcium channel blockers protect against anabolic steroid induced neurotoxicity in the brain",
+      "Testosterone at supraphysiological concentrations alters inositol 1,4,5-trisphosphate receptor mediated intracellular calcium signaling and induces apoptosis in neuroblastoma cells",
+      "Nandrolone increases intracellular calcium and reactive oxygen species causing apoptosis in neuronal cells prevented by calcium channel blocker",
+      "L-type voltage-gated calcium channel blocker nimodipine neuroprotection against excitotoxic and apoptotic neuronal death",
+      "Store-operated calcium entry and calcium release-activated calcium channel inhibitors as neuroprotective drugs",
+      "Nandrolone decanoate administration induces oxidative stress, mitochondrial dysfunction and apoptosis in rat brain cortex and hippocampus in vivo",
+      "Anabolic androgenic steroids modulate GABA-A and NMDA receptor function increasing seizure susceptibility and excitotoxicity in the brain",
+      "Blocking L-type calcium channels or chelating intracellular calcium prevents anabolic androgen induced apoptosis in muscle and endothelial cells",
+      "Mitochondrial calcium uniporter inhibition or calpain inhibition prevents glutamate excitotoxicity induced neuronal death",
+      "Calcium channel antagonist verapamil or amlodipine attenuates nandrolone and testosterone induced cardiac apoptosis and oxidative damage",
+      "Memantine uncompetitive NMDA receptor antagonist protects neurons from excitotoxic calcium overload and is used in Alzheimer's disease",
+      "Pharmacological inhibition of calcium signaling rescues cells from androgen-induced apoptosis and mitochondrial membrane depolarization",
+      "Anabolic androgenic steroid abuse associated with ischemic stroke and cerebral infarction in young bodybuilders",
+      "Dantrolene stabilizes ryanodine receptors and protects neurons from calcium leak and excitotoxic death"
+    ],
+    "question": "SupraPhysiological amounts of AAS (endogenous/exogenous) and Ca2+ inhibitors for neurotoxicity mitigation",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/supraphysiological-amounts-of-aas-endogenousexogenous-b34685a3"
+  },
+  "/tell-me-about-some-of-290c5530": {
+    "answered_at_utc": "2026-12-11T11:26:01.860Z",
+    "first_seen_utc": "2026-12-11T11:29:52Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/09515070.2024.2394766",
+        "title": "Finding a voice: A qualitative investigation of the therapeutic relationship with patients suffering from avoidant personality disorder",
+        "year": 2024
+      },
+      {
+        "doi": "10.3389/fpsyg.2019.02879",
+        "title": "Lived Experience of Treatment for Avoidant Personality Disorder: Searching for Courage to Be",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.janxdis.2024.102860",
+        "title": "Group schema therapy versus group cognitive behavioral therapy for patients with social anxiety disorder and comorbid avoidant personality disorder: A randomized controlled trial",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.janxdis.2024.102860",
+        "title": "Group schema therapy versus group cognitive behavioral therapy for patients with social anxiety disorder and comorbid avoidant personality disorder: A randomized controlled trial",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/10503307.2024.2361451",
+        "title": "Group schema therapy for personality disorders: Systematic review, research agenda and treatment implications",
+        "year": 2024
+      },
+      {
+        "doi": "10.1002/jclp.23118",
+        "title": "Group schema therapy for patients with cluster‐C personality disorders: A case study on avoidant personality disorder",
+        "year": 2021
+      },
+      {
+        "doi": "10.1159/000497738",
+        "title": "Treatment of Social Anxiety Disorder and Avoidant Personality Disorder in Routine Care: A Naturalistic Study of Combined Individual and Group Therapy",
+        "year": 2019
+      },
+      {
+        "doi": "10.1002/pmh.1193",
+        "title": "Personality disorders with over‐regulation of emotions and poor self‐reflectivity—The case of a man with avoidant and not‐otherwise specified personality disorder and social phobia treated with Metacognitive Interpersonal Therapy",
+        "year": 2012
+      },
+      {
+        "doi": "10.1080/15289168.2019.1625655",
+        "title": "Mentalization-Based Group Therapy for Adolescents with Avoidant Personality Disorder: Adaptations and Findings from a Practice-Based Pilot Evaluation",
+        "year": 2019
+      },
+      {
+        "doi": "10.1002/jclp.23152",
+        "title": "Incorporating narrative repair in the treatment of avoidant personality disorders: A case in point",
+        "year": 2021
+      },
+      {
+        "doi": "10.1002/jclp.23160",
+        "title": "Transdiagnostic conceptualization of social avoidance through the lens of personality functioning and traits",
+        "year": 2021
+      },
+      {
+        "doi": "10.1002/jclp.23143",
+        "title": "Building the alliance and using experiential techniques in the early phases of psychotherapy for avoidant personality disorder",
+        "year": 2021
+      },
+      {
+        "doi": "10.1037/0022-006x.74.2.337",
+        "title": "Early alliance, alliance ruptures, and symptom change in a nonrandomized trial of cognitive therapy for avoidant and obsessive-compulsive personality disorders.",
+        "year": 2006
+      },
+      {
+        "doi": "10.1002/jclp.23013",
+        "title": "Subjective experience of the origin and development of avoidant personality disorder",
+        "year": 2020
+      },
+      {
+        "doi": "10.1177/1534650115575788",
+        "title": "An Integrative Approach Using Third-Generation Cognitive-Behavioral Therapies for Avoidant Personality Disorder",
+        "year": 2015
+      },
+      {
+        "doi": "10.1176/appi.psychotherapy.2016.70.3.233",
+        "title": "The Talking Cure of Avoidant Personality Disorder: Remission through Earned-Secure Attachment",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "Psychotherapy treatment for avoidant personality disorder: latest evidence and outcomes",
+      "Schema therapy versus cognitive behavioral therapy for avoidant personality disorder randomized controlled trial",
+      "Change in avoidant personality disorder symptoms after group schema therapy: predictors and mechanisms of change",
+      "Mentalization-based treatment combined group and individual psychotherapy for avoidant personality disorder pilot study outcomes",
+      "Recent advances in understanding and treating avoidant personality disorder: a narrative review",
+      "Metacognitive interpersonal therapy for avoidant personality disorder pilot randomized trial 2023",
+      "Pharmacological treatment options for avoidant personality disorder and social anxiety medication evidence",
+      "Long-term course and remission of avoidant personality disorder in a clinical sample",
+      "Predictors of dropout and alliance ruptures in psychotherapy for patients with avoidant personality disorder",
+      "Compassion focused therapy for shame and self-criticism in avoidant personality disorder",
+      "Internet-delivered cognitive behavioral therapy for social anxiety disorder with comorbid avoidant personality disorder",
+      "Specialized two-year combined group and individual psychotherapy program for avoidant personality disorder: outcomes and one-year follow-up"
+    ],
+    "question": "Tell me about some of the latest insights in treating Avoidant Personaity Disorder.",
+    "topics": [
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/tell-me-about-some-of-290c5530"
   },
   "/what-are-the-main-articles-ea2474d8": {
     "answered_at_utc": "2026-12-10T23:53:02.413Z",
