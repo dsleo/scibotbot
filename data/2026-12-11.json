@@ -229,6 +229,150 @@
     ],
     "url": "https://sci-bot.ru/3x-particle-number-concentration-ratios-fcbd191a"
   },
+  "/act-as-a-senior-researcher-c08ab2f9": {
+    "answered_at_utc": "2026-12-11T13:04:44.878Z",
+    "first_seen_utc": "2026-12-11T13:07:31Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.iswa.2025.200521",
+        "title": "Vehicle route optimizer for waste collection and routing optimization problem",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/sm57895.2023.10112307",
+        "title": "Scalable Planning of Garbage Collection in a Smart City",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10100-023-00892-y",
+        "title": "Waste collection routing: a survey on problems and methods",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/01605682.2024.2432605",
+        "title": "Adaptive large neighbourhood search for the multi-depot arc routing problem with flexible assignment of end depot and different arc types",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/10962247.2021.1957040",
+        "title": "Optimization of municipal solid waste collection routes in a Latin-American context",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jag.2024.104219",
+        "title": "Optimizing rural waste management: Leveraging high-resolution remote sensing and GIS for efficient collection and routing",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.scs.2024.105798",
+        "title": "Urban digital twin-based solution using geospatial information for solid waste management",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11081-023-09862-4",
+        "title": "A multiperiod household waste collection system for a set of rural islands with dynamic transfer port selection",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10489-025-06932-1",
+        "title": "An improved graph attention network combined with reinforcement learning for capacitated vehicle routing problem",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/13658816.2024.2413394",
+        "title": "A hierarchical deep reinforcement learning method for solving urban route planning problems under large-scale customers and real-time traffic conditions",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s00521-022-08173-6",
+        "title": "A hybrid firefly and particle swarm optimization algorithm with local search for the problem of municipal solid waste collection: a real-life example",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s12597-024-00851-4",
+        "title": "Using a hybrid genetic- simulated annealing algorithm for designing a recyclable waste collection system",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/itor.13235",
+        "title": "A data‐driven optimization approach to plan smart waste collection operations",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.cie.2022.108457",
+        "title": "IoT-based smart bin allocation and vehicle routing in solid waste management: A case study in South Korea",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s10163-024-01966-y",
+        "title": "Optimization of municipal solid waste collection system: systematic review with bibliometric literature analysis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s00530-024-01409-6",
+        "title": "Electric vehicle routing optimization under 3D electric energy modeling",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.eswa.2023.121301",
+        "title": "Solving a real-life multi-period trailer-truck waste collection problem with time windows",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jii.2024.100611",
+        "title": "An integrated temporal and spatial synchronization for two-echelon vehicle routing problem in waste collection system",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jclepro.2017.04.005",
+        "title": "Combining operational research and Life Cycle Assessment to optimize municipal solid waste collection in a district in Lima (Peru)",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s10163-024-01910-0",
+        "title": "Optimizing Indonesian municipal solid waste collection scenarios: integration of multi-objective search simulation and social cost–benefit analysis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.cities.2020.102916",
+        "title": "An exploratory evaluation of urban street networks for last mile distribution",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.apm.2023.11.009",
+        "title": "A multi-day waste collection and transportation problem with selective collection and split delivery",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10700-025-09465-x",
+        "title": "Multi-objective capacitated location-routing problems with stochastic demands and time windows with applications to household solid waste management",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Route optimization for municipal solid waste collection using vehicle routing problem models in a mid-sized city",
+      "Capacitated arc routing problem for urban waste collection on street networks with metaheuristic solution",
+      "Waste collection route optimization case study in a medium-sized Latin American city using GIS road network and OpenStreetMap",
+      "Zoning and districting of the city territory for solid waste collection with clustering and workload balancing",
+      "Deep reinforcement learning and graph neural networks for solving vehicle routing problems",
+      "Comparison of genetic algorithm and ant colony optimization for municipal solid waste collection routing minimizing fuel consumption and CO2 emissions",
+      "Dynamic waste collection routing using IoT smart bins with real-time fill level data and route re-optimization",
+      "Systematic literature review of optimization models and methods for municipal solid waste collection and transportation published recently",
+      "Effect of road slope and terrain gradient on fuel consumption in waste collection vehicle routing in hilly cities",
+      "Optimizing municipal solid waste collection routes for minimum fuel consumption using three-dimensional road network with elevation data",
+      "Heterogeneous fleet multi-depot vehicle routing problem with time windows for urban solid waste collection in a large city real case study",
+      "Solid waste collection route optimization in Peruvian municipalities and Andean cities",
+      "Using OSMnx and OpenStreetMap street network graphs for urban logistics routing analysis in intermediate cities",
+      "Periodic vehicle routing problem with visit frequency selection and intermediate facilities for household waste collection"
+    ],
+    "question": "Act as a senior researcher in operations research and urban logistics. Conduct a literature review on route optimization for municipal solid waste collection.\n\nCONTEXT: Chachapoyas (Peru), a mid-sized Andean-Amazonian city with steep topography and narrow streets. It is modeled as a graph G=(V,E): intersections = nodes, streets = edges (length, direction, slope), divided into 5 collection zones. Goal: compare 5 methods for optimizing garbage truck routes and publish a scientific article.\n\nSEARCH: 20–30 peer-reviewed papers (journal articles and surveys) published from 2022 onward (prioritize 2023–2025), preferably Q1 (state the journal and quartile; if not Q1, justify inclusion). English or Spanish. Cover: waste collection routing; VRP and variants (CVRP, VRPTW, periodic, multi-depot, heterogeneous fleet); CARP / MCARP / Rural Postman; node vs. arc routing; zoning/districting/clustering; road graphs from OpenStreetMap/OSMnx; small and mid-sized cities or Latin America; sustainability (fuel, CO2); dynamic routing with IoT; exact methods (MILP), heuristics, metaheuristics (GA, ACO, SA, Tabu, ALNS), hybrids, and RL/GNN approaches.\n\nPER PAPER (table): full reference and DOI; journal and quartile; case-study city and size; how the city is modeled (graph, zones, data source); problem type (VRP, CARP...); objective function; constraints; method and key parameters; evaluation metrics (gap, computation time, % savings, statistical tests); benchmarks/software; main results; limitations; applicability to my case (high/medium/low).\n\nDELIVERABLES: 1) a table ordered by relevance; 2) a comparative synthesis covering common ways of modeling and zoning cities, most frequent problem types, common evaluation metrics, trends, and research gaps; 3) a TOP 5 of methods for my project, each with justification, supporting papers from the list, pros/cons, implementation difficulty (Python/OR-Tools/NetworkX), and recommended metrics for comparing them.\n\nRULES: do not invent papers or DOIs; write \"not reported\" when data is missing...",
+    "topics": [
+      "Computer science",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/act-as-a-senior-researcher-c08ab2f9"
+  },
   "/can-a-dental-varnish-containing-c5610df0": {
     "answered_at_utc": "2026-12-11T00:08:40.657Z",
     "first_seen_utc": "2026-12-11T09:57:03Z",
