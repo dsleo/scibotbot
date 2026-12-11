@@ -1,4 +1,66 @@
 {
+  "/3x-particle-number-concentration-ratios-38bbfa00": {
+    "answered_at_utc": "2026-12-11T09:59:26.144Z",
+    "first_seen_utc": "2026-12-11T11:38:15Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1034/j.1600-0668.2003.00177.x",
+        "title": "How do the indoor size distributions of airborne submicron and ultrafine particles in the absence of significant indoor sources depend on outdoor distributions?",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/j.atmosenv.2010.09.048",
+        "title": "Review of relationship between indoor and outdoor particles: I/O ratio, infiltration factor and penetration factor",
+        "year": 2011
+      },
+      {
+        "doi": "10.1021/es101202a",
+        "title": "Infiltration of Outdoor Ultrafine Particles into a Test House",
+        "year": 2010
+      },
+      {
+        "doi": "10.1021/es1001677",
+        "title": "Long-Term Characterization of Indoor and Outdoor Ultrafine Particles at a Commercial Building",
+        "year": 2010
+      },
+      {
+        "doi": "10.1021/es303613e",
+        "title": "Indoor Ultrafine Particles of Outdoor Origin: Importance of Window Opening Area and Fan Operation Condition",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.atmosenv.2005.03.011",
+        "title": "Indoor and outdoor particle size characterization at a family house in Espoo–Finland",
+        "year": 2005
+      },
+      {
+        "doi": "10.1021/es502278k",
+        "title": "Size-Resolved Deposition Rates for Ultrafine and Submicrometer Particles in a Residential Housing Unit",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.atmosenv.2012.12.008",
+        "title": "Multi-zone modeling of size-resolved outdoor ultrafine particle entry into a test house",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "How do indoor-to-outdoor particle number concentration ratios vary with particle size for ultrafine particles?",
+      "What controls the penetration efficiency of ultrafine particles through building envelopes and indoor deposition loss rates?",
+      "Size-resolved infiltration and penetration factors of outdoor ultrafine particles into a test house under closed-window conditions",
+      "How do diurnal patterns of indoor and outdoor ultrafine particle number concentrations affect indoor-to-outdoor ratios in residences?",
+      "How do window opening area and fan operation affect indoor ultrafine particle concentrations and indoor-to-outdoor ratios?",
+      "What are the size-resolved indoor and outdoor particle number concentrations and I/O ratios measured at a family house?",
+      "What are the size-dependent indoor deposition loss rates for ultrafine, fine, and coarse particles in buildings?",
+      "How can multi-zone mass balance modeling separate particle penetration, deposition, and inter-room transport for outdoor ultrafine particles?"
+    ],
+    "question": "3.X. Particle Number Concentration Ratios Based on SMPS Measurements\n[Certain] The SMPS measurements across the window revealed distinct size-dependent and temporal variations in indoor-to-outdoor particle number concentration (PNC) ratios (Figure X). The observed ratios generally increased with particle diameter, although the magnitude and pattern of variation differed among the four sampling periods. During the morning, the ratio increased progressively from approximately 0.15–0.25 for particles near 10 nm to approximately 1.0–1.1 towards the upper end of the measured size range. A similar increasing tendency was observed during the night, with ratios remaining comparatively low for smaller particles before increasing to approximately 0.7–0.8 at larger diameters.\n\n[Certain] Afternoon measurements exhibited greater variability at smaller particle diameters, followed by an increase in the ratio towards approximately 0.8–1.0 across the intermediate and larger particle-size ranges. Evening measurements generally showed comparatively higher ratios for smaller particles, remaining around 0.7–0.9 across much of the measured size range, although substantial variability was evident.\n\n[Likely] The generally increasing PNC ratios with particle diameter suggest that the relative indoor abundance of smaller particles was lower than that of larger particles, particularly during the morning and night. This size-dependent behaviour may reflect differences in particle penetration through the building envelope and subsequent indoor particle losses. However, the observed ratios alone cannot distinguish between these processes. [Certain] The relatively large error bars, particularly for the evening and afternoon measurements, indicate substantial variability and warrant caution when interpreting differences between sampling periods. Since SMPS measurements were restricted to the window location, these findings characterise the particle-size-dependent behaviour across the window rather than the spatial distribution throughout lab",
+    "topics": [
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/3x-particle-number-concentration-ratios-38bbfa00"
+  },
   "/3x-particle-number-concentration-ratios-fcbd191a": {
     "answered_at_utc": "2026-12-11T11:02:42.267Z",
     "first_seen_utc": "2026-12-11T11:29:52Z",
@@ -606,6 +668,90 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/is-it-common-to-scale-cfcce31d"
+  },
+  "/is-there-evidence-that-startup-c712cf99": {
+    "answered_at_utc": "2026-12-11T11:30:59.996Z",
+    "first_seen_utc": "2026-12-11T11:38:15Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s10961-012-9254-y",
+        "title": "A control group study of incubators’ impact to promote firm survival",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.technovation.2019.102102",
+        "title": "The role of accelerators in firm survival: An fsQCA analysis of Italian startups",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s11187-025-01132-0",
+        "title": "Venture builders: new venture production in the entrepreneurship industry",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.bushor.2025.09.001",
+        "title": "Venture studios beyond the hype: Key challenges and a way forward",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10961-025-10218-6",
+        "title": "A meta-analysis towards the effectiveness of startup accelerators",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/rfs/hhx103",
+        "title": "The Effects of Business Accelerators on Venture Performance: Evidence from Start-Up Chile",
+        "year": 2017
+      },
+      {
+        "doi": "10.5465/amj.2011.0652",
+        "title": "Organizational Sponsorship and Founding Environments: A Contingency View on the Survival of Business-Incubated Firms, 1994–2007",
+        "year": 2013
+      },
+      {
+        "doi": "10.1287/orsc.2019.1304",
+        "title": "Do Accelerators Work? If So, How?",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jbusres.2014.11.030",
+        "title": "Firm survival: The role of incubators and business characteristics",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/13691066.2023.2185168",
+        "title": "The influence of differences between venture studios on differences in venture outcomes",
+        "year": 2023
+      },
+      {
+        "doi": "10.1287/mnsc.2018.3256",
+        "title": "How Do Accelerators Impact the Performance of High-Technology Ventures?",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/09537325.2024.2383608",
+        "title": "Do accelerators promote the growth of startups? Analysing the effectiveness of startup accelerators through the lens of big data",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Do startup incubators and accelerators increase the survival rates of new ventures?",
+      "Venture builders and venture studios: how do they create and develop new startups?",
+      "Quasi-experimental evidence on the effects of business accelerators on startup performance and survival",
+      "Organizational sponsorship and survival of business-incubated firms: a contingency view",
+      "Meta-analysis of business incubator effectiveness on tenant firm performance and survival",
+      "Do accelerators work and how do accelerator programs affect new venture outcomes across multiple programs",
+      "Firm survival of incubated versus non-incubated new ventures: evidence from Spanish incubators",
+      "Performance outcomes of startups built by venture builders and startup studios compared to independent startups",
+      "How do accelerators impact the performance of high-technology ventures by speeding up failure and exit",
+      "Accelerator participation and startup survival: large-sample evidence from European startups with selection correction"
+    ],
+    "question": "is there evidence that startup incubators or venture studios result in higher survival rates for startups?",
+    "topics": [
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/is-there-evidence-that-startup-c712cf99"
   },
   "/make-me-a-paper-of-23ac942c": {
     "answered_at_utc": "2026-12-10T23:01:36.822Z",
