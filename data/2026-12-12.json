@@ -1,0 +1,89 @@
+{
+  "/find-me-applications-i-can-679c8cc8": {
+    "answered_at_utc": "2026-12-11T23:58:06.073Z",
+    "first_seen_utc": "2026-12-12T00:05:35Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.52202/068431-0037",
+        "title": "Why Do Tree-Based Models Still Outperform Deep Learning on Typical Tabular Data?",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/cseet49119.2020.9206229",
+        "title": "Project-Based Learning in a Machine Learning Course with Differentiated Industrial Projects for Various Computer Science Master Programs",
+        "year": 2020
+      },
+      {
+        "doi": "10.1609/aaai.v33i01.33014039",
+        "title": "Precision-Recall versus Accuracy and the Role of Large Data Sets",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/bf01436075",
+        "title": "Numerical methods for solving linear least squares problems",
+        "year": 1965
+      },
+      {
+        "doi": "10.1214/07-aoas147",
+        "title": "Coordinate descent algorithms for lasso penalized regression",
+        "year": 2008
+      },
+      {
+        "doi": "10.1145/1273496.1273567",
+        "title": "Trust region Newton methods for large-scale logistic regression",
+        "year": 2007
+      },
+      {
+        "doi": "10.1145/3195106.3195133",
+        "title": "House Prices Prediction with Machine Learning Algorithms",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/cdan.2016.7570883",
+        "title": "Analysis of customer churn prediction in telecom industry using decision trees and logistic regression",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s11042-023-14689-3",
+        "title": "Comparison of machine learning techniques for spam detection",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/02664760500078946",
+        "title": "A simulation study on SPSS ridge regression and ordinary least squares regression procedures for multicollinearity data",
+        "year": 2005
+      },
+      {
+        "doi": "10.1088/1742-6596/1213/3/032021",
+        "title": "Influence of feature scaling on convergence of gradient iterative algorithm",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.patter.2023.100804",
+        "title": "Leakage and the reproducibility crisis in machine-learning-based science",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Why do tree-based models outperform deep learning on typical tabular data benchmark datasets",
+      "teaching machine learning by having students implement algorithms from scratch in project-based courses",
+      "accuracy is a misleading metric for imbalanced classification precision recall F-measure",
+      "numerical stability of normal equations versus QR and SVD for solving linear least squares problems",
+      "regularization paths for generalized linear models via coordinate descent lasso ridge elastic net",
+      "glmnet cyclical coordinate descent algorithm for lasso and elastic net penalized regression",
+      "comparison of numerical optimizers for logistic regression Newton method versus gradient descent convergence",
+      "house price prediction using machine learning regression on the Ames housing dataset feature engineering",
+      "customer churn prediction with logistic regression and machine learning on telecom datasets",
+      "SMS spam detection using machine learning classifiers text classification dataset comparison",
+      "ridge regression versus ordinary least squares under multicollinearity correlated predictors coefficient stability",
+      "effect of feature standardization and learning rate on convergence of gradient descent in linear regression",
+      "data leakage in machine learning leads to overoptimistic performance estimates and how to avoid it"
+    ],
+    "question": "find me applications i can use to implement Based on **this book’s scope**, here are the models/algorithms you can reasonably **implement from scratch** (NumPy/Python, without `scikit-learn`) and use in a project. I’ll separate **core models explicitly taught** from **briefly mentioned / extension models**.\n\n## Core models you can implement from scratch\n\n| Model | Type | What you implement from scratch | Typical project |\n|---|---|---|---|\n| **Mean/median baseline regressor** | Supervised regression baseline | Compute mean/median of training target; predict it for every input | House-price project: prove your real model beats “always predict average price” |\n| **Majority-class baseline classifier** | Supervised classification baseline | Count classes in training set; predict most frequent class | Churn/spam project: show why accuracy alone is misleading |\n| **Simple linear regression** | Supervised regression | Slope/intercept via OLS formulas: \n𝛽\n1\n=\n∑\n(\n𝑥\n−\n𝑥\nˉ\n)\n(\n𝑦\n−\n𝑦\nˉ\n)\n∑\n(\n𝑥\n−\n𝑥\nˉ\n)\n2\nβ\n1\n\t​\n\n=\n∑(x−\nx\nˉ\n)\n2\n∑(x−\nx\nˉ\n)(y−\ny\nˉ\n\t​\n\n)\n\t​\n\n, \n𝛽\n0\n=\n𝑦\nˉ\n−\n𝛽\n1\n𝑥\nˉ\nβ\n0\n\t​\n\n=\ny\nˉ\n\t​\n\n−β\n1\n\t​\n\nx\nˉ\n | Predict price from surface only |\n| **Multiple linear regression** | Supervised regression | Design matrix \n𝑋\nX, normal equations \n𝛽\n^\n=\n(\n𝑋\n𝑇\n𝑋\n)\n−\n1\n𝑋\n𝑇\n𝑦\nβ\n^\n\t​\n\n=(X\nT\nX)\n−1\nX\nT\ny, or QR/SVD | Predict price from surface, rooms, age, quartier-encoded features |\n| **Linear regression by gradient descent** | Supervised regression | Cost \n𝐽\nJ, gradient \n∇\n𝐽\n∇J, update \n𝛽\n←\n𝛽\n−\n𝜂\n∇\n𝐽\nβ←β−η∇J, learning-rate tuning | Same project, but compare OLS vs. gradient descent |\n| **Ridge regression** | Regularized regression | Closed form \n(\n𝑋\n𝑇\n𝑋\n+\n𝜆\n𝐼\n)\n−\n1\n𝑋\n𝑇\n𝑦\n(X\nT\nX+λI)\n−1\nX\nT\ny or gradient descent with L2 penalty | When features are correlated; apartment-price project |\n| **Lasso regression** | Regularized regression | Coordinate descent or subgradient for L1 penalty | Feature selection on a small tabular dataset |\n| **Logistic regression** | Supervised binary classification | Linear score \n𝑧\n=\n𝛽\n𝑇\n𝑥\nz=β\nT\nx, sigmoid \n𝜎\n(\n𝑧\n)\n=\n1\n/\n(\n1\n+\n𝑒\n−\n𝑧\n)\nσ(z)=1/(1+e\n−z\n), log loss, gradient descent | Spam filter, churn prediction",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/find-me-applications-i-can-679c8cc8"
+  }
+}
