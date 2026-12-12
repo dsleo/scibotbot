@@ -2272,6 +2272,100 @@
     ],
     "url": "https://sci-bot.ru/search-for-and-summarize-peer-98fdb50c"
   },
+  "/verify-4-citing-claims-from-351793a4": {
+    "answered_at_utc": "2026-12-12T07:03:36.971Z",
+    "first_seen_utc": "2026-12-12T07:07:12Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s10858-018-0165-6",
+        "title": "Simultaneous detection of intra- and inter-molecular paramagnetic relaxation enhancements in protein complexes",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.jmr.2006.10.003",
+        "title": "Practical aspects of 1H transverse paramagnetic relaxation enhancement measurements on macromolecules",
+        "year": 2007
+      },
+      {
+        "doi": "10.1002/anie.201106190",
+        "title": "Noncovalent Dimerization of Ubiquitin",
+        "year": 2011
+      },
+      {
+        "doi": "10.7554/elife.05767",
+        "title": "Lys63-linked ubiquitin chain adopts multiple conformational states for specific target recognition",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.jmr.2011.10.008",
+        "title": "FLAMEnGO: A fuzzy logic approach for methyl group assignment using NOESY and paramagnetic relaxation enhancement data",
+        "year": 2012
+      },
+      {
+        "doi": "10.7554/elife.05767",
+        "title": "Lys63-linked ubiquitin chain adopts multiple conformational states for specific target recognition",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.dib.2016.02.003",
+        "title": "Ensemble structure description of Lys63-linked diubiquitin",
+        "year": 2016
+      },
+      {
+        "doi": "10.7554/elife.05767",
+        "title": "Lys63-linked ubiquitin chain adopts multiple conformational states for specific target recognition",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/s10858-007-9185-3",
+        "title": "Carbonyl carbon label selective (CCLS) 1H–15N HSQC experiment for improved detection of backbone 13C–15N cross peaks in larger proteins",
+        "year": 2007
+      },
+      {
+        "doi": "10.3390/molecules23081937",
+        "title": "Probing Protein-Protein Interactions Using Asymmetric Labeling and Carbonyl-Carbon Selective Heteronuclear NMR Spectroscopy",
+        "year": 2018
+      },
+      {
+        "doi": "10.1021/cr800464r",
+        "title": "Chemical Synthesis of Heterocyclic−Sugar Nucleoside Analogues",
+        "year": 2010
+      },
+      {
+        "doi": "10.7554/elife.05767.001",
+        "title": "Abstract",
+        "year": null
+      },
+      {
+        "doi": "10.1002/cphc.202100187",
+        "title": "Conformational Space Sampled by Domain Reorientation of Linear Diubiquitin Reflected in Its Binding Mode for Target Proteins",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jmb.2009.07.090",
+        "title": "The Structure and Conformation of Lys63-Linked Tetraubiquitin",
+        "year": 2009
+      },
+      {
+        "doi": "10.7554/elife.05767.002",
+        "title": "eLife digest",
+        "year": null
+      }
+    ],
+    "queries": [
+      "Noncovalent dimerization of ubiquitin studied by paramagnetic relaxation enhancement NMR",
+      "Lys63-linked diubiquitin adopts multiple conformational states for target recognition studied by NMR and paramagnetic relaxation enhancement",
+      "Carbonyl carbon label selective CCLS 1H-15N HSQC experiment for improved detection of backbone cross peaks in larger proteins",
+      "Weak transient self-association of ubiquitin in solution measured by NMR dissociation constant"
+    ],
+    "question": "Verify 4 citing claims from Olivieri et al. (2018), J. Biomol. NMR 70:133-139 (10.1007/s10858-018-0165-6). For each, inspect the cited paper and report: (a) verdict (Supported, Partially Supported, Contradicted, or Misattributed), (b) verbatim quotes, numbers, and page/section locations, and (c) discrepancies. Never guess from abstracts; if unreadable in full, write \"UNREADABLE IN FULL\".\n\n1. \"For our experiments, we produced a sample containing an equimolar mixture of UbiWT and UbiK48C mutant to a final concentration of 0.6 mM. Under these experimental conditions, the estimated population of the Ubi dimer is approximately 6% [23].\" AND \"In fact, Liu et al. utilized an equimolar ratio of UbiWT and UbiK48C of 0.5 uM each for a total concentration of 1 mM [23].\"\nCited: Liu et al., Angew. Chem. Int. Ed. 2012, 51:469-472 (10.1002/anie.201106190). Check Kd, dimer population at 0.6/0.3 mM, and concentrations/constructs.\n\n2. \"Figure 5 displays the inter-molecular Gamma2 rates measured on the UbiWT spectrum. These values are remarkably similar to those obtained for both non-covalent and covalent dimers previously reported [23, 28].\"\nCited: Liu et al., eLife 2015, 4:e05767 (10.7554/eLife.05767). Check linkage, spin-label sites, Gamma2 values, and interface.\n\n3. \"Uniformly labeled U-13C,15N UbiWT was expressed using E. coli BL21(DE3) cells in M9 minimal media and purified as previously described [24].\"\nCited: Chao et al., J. Magn. Reson. 2012, 214:103-110 (10.1016/j.jmr.2011.10.008). Check whether Chao et al. describes ubiquitin expression or purification.\n\n4. \"The experiments were performed in an interleaved manner using a relaxation duration of 4 (Ta) and 14 (Tb) ms. The 1HN-Gamma2 relaxation rates were calculated as reported by Iwahara [8].\"\nCited: Iwahara, Tang & Clore, J. Magn. Reson. 2007, 184:185-195 (10.1016/j.jmr.2006.10.003). Check equations, Ta/Tb = 4/14 ms, and CCLS subtraction compatibility.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/verify-4-citing-claims-from-351793a4"
+  },
   "/verify-4-citing-claims-from-98eb5997": {
     "answered_at_utc": "2026-12-12T01:47:18.156Z",
     "first_seen_utc": "2026-12-12T01:56:06Z",
