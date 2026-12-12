@@ -629,6 +629,90 @@
     ],
     "url": "https://sci-bot.ru/does-bonesmashing-work-58241969"
   },
+  "/drone-surveillance-27316ea2": {
+    "answered_at_utc": "2026-12-12T05:12:42.677Z",
+    "first_seen_utc": "2026-12-12T05:17:06Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.3390/fi13070174",
+        "title": "Networked Unmanned Aerial Vehicles for Surveillance and Monitoring: A Survey",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s10515-022-00323-3",
+        "title": "UAV surveillance for violence detection and individual identification",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/msp.2018.3761721",
+        "title": "Privacy and Civilian Drone Use: The Need for Further Regulation",
+        "year": 2018
+      },
+      {
+        "doi": "10.1111/puar.12506",
+        "title": "The Domestic Use of Drones: An Ethical Analysis of Surveillance Issues",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.phycom.2025.102676",
+        "title": "Anti-UAV detection and identification technology: Fundamentals, methods and challenges",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/mcom.2018.1700455",
+        "title": "Detection, Tracking, and Interdiction for Amateur Drones",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s00521-025-11446-5",
+        "title": "Human detection in UAV imagery using deep learning: a review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s42405-023-00632-1",
+        "title": "Deep Learning-Based Human Detection Using RGB and IR Images from Drones",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s12198-026-00334-1",
+        "title": "An overview of anti-drone systems: Technologies, challenges, and future directions",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s00500-023-08289-4",
+        "title": "Autonomous pedestrian detection for crowd surveillance using deep learning framework",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10846-024-02071-w",
+        "title": "Privacy’s Sky-High Battle: The Use of Unmanned Aircraft Systems for Law Enforcement in the European Union",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/13600834.2025.2541125",
+        "title": "Towards regulating human oversight: challenges for EU drone law",
+        "year": 2025
+      },
+      {
+        "doi": "10.1002/bsl.2357",
+        "title": "Comparing public concern and support for drone regulation to the current legal framework",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "How are unmanned aerial vehicles used for surveillance and what technologies enable drone surveillance?",
+      "Privacy and ethical concerns of drone surveillance in public spaces and the need for regulation",
+      "How can unauthorized or hostile drones be detected and countered using radar, radio frequency and computer vision?",
+      "Deep learning person detection and crowd monitoring from UAV aerial imagery for public safety",
+      "How does European Union aviation law and the AI Act regulate drone operations and airborne surveillance of people?"
+    ],
+    "question": "drone surveillance",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/drone-surveillance-27316ea2"
+  },
   "/evidence-that-uncertainty-modulates-learning-4c1abd22": {
     "answered_at_utc": "2026-12-12T03:45:00.582Z",
     "first_seen_utc": "2026-12-12T03:46:45Z",
