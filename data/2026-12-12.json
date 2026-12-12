@@ -423,6 +423,96 @@
     ],
     "url": "https://sci-bot.ru/how-does-ecofascism-reframe-environmental-85eb1054"
   },
+  "/i-am-researching-a-teleoperation-4c42e069": {
+    "answered_at_utc": "2026-12-12T02:49:43.994Z",
+    "first_seen_utc": "2026-12-12T02:56:30Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s12206-023-1036-y",
+        "title": "Decision of impedance-based scaling factor for workspace mapping in teleoperation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.ifacol.2019.12.202",
+        "title": "Time Domain Control for Passive Variable Motion and Force Scaling in Delayed Teleoperation",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/access.2018.2809860",
+        "title": "Modular Development of Master-Slave Asymmetric Teleoperation Systems With a Novel Workspace Mapping Algorithm",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.robot.2021.103781",
+        "title": "A hybrid position–rate teleoperation system",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jfranklin.2014.07.016",
+        "title": "An adaptive controller for nonlinear teleoperators with variable time-delays",
+        "year": 2014
+      },
+      {
+        "doi": "10.1109/icra.2012.6224736",
+        "title": "Dynamic scaling interface for assisted teleoperation",
+        "year": 2012
+      },
+      {
+        "doi": "10.1017/s0263574717000583",
+        "title": "Discrete-time control of bilateral teleoperation systems: a review",
+        "year": 2017
+      },
+      {
+        "doi": "10.1126/scirobotics.adi5227",
+        "title": "Enhancing scientific exploration of the deep sea through shared autonomy in remote manipulation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/robio.2012.6491191",
+        "title": "Development of a teleoperation system with a new workspace spanning technique",
+        "year": 2012
+      },
+      {
+        "doi": "10.1109/robot.2007.364015",
+        "title": "Stable Bilateral Control of Teleoperators Under Time-varying Communication Delay: Time Domain Passivity Approach",
+        "year": 2007
+      },
+      {
+        "doi": "10.1007/s12555-022-0158-9",
+        "title": "Adaptive FNN Backstepping Control for Nonlinear Bilateral Teleoperation With Asymmetric Time Delays and Uncertainties",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/induscon58041.2023.10374937",
+        "title": "A Brief Overview of Teleoperation and Its Applications",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "How should one design a unilateral teleoperation system with workspace scaling and robust control?",
+      "Unilateral teleoperation control architecture with position scaling and time delay compensation",
+      "Unilateral teleoperation without force feedback design and evaluation",
+      "Master-slave position mapping with scalable workspace for robot teleoperation",
+      "Hybrid position-rate control for teleoperation with large workspace differences",
+      "Nonlinear adaptive control of teleoperation systems with uncertain dynamics and communication delay",
+      "Effects of position scaling and workspace mapping on human teleoperation performance",
+      "Safety constraints and control barrier functions for teleoperated robot manipulators",
+      "Review of teleoperation control architectures and stability transparency",
+      "Supervisory control and shared autonomy for unilateral teleoperation of manipulators",
+      "Clutching and indexing methods for extending master workspace in teleoperation",
+      "Motion scaling and trajectory generation for precise teleoperation",
+      "Task-space control of robot manipulators with joint limits and kinematic singularities",
+      "Energy-based control for unilateral teleoperation with communication delay",
+      "Adaptive teleoperation control with uncertain slave dynamics and asymmetric workspace scaling",
+      "Recent advances in workspace mapping and scaling for robot teleoperation 2024"
+    ],
+    "question": "I am researching a teleoperation system, mainly unilateral, where workspace scaling, control part, everything has to be there. How do I approach this problem?",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/i-am-researching-a-teleoperation-4c42e069"
+  },
   "/i-must-conduct-a-systematic-d447bd01": {
     "answered_at_utc": "2026-12-12T00:54:50.801Z",
     "first_seen_utc": "2026-12-12T00:55:56Z",
