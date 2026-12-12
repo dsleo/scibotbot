@@ -2898,6 +2898,92 @@
     ],
     "url": "https://sci-bot.ru/hiv-drug-resistance-mathematical-model-79a3cc0a"
   },
+  "/hiv-within-host-model-logistic-83728e01": {
+    "answered_at_utc": "2026-12-12T15:20:52.802Z",
+    "first_seen_utc": "2026-12-12T15:30:02Z",
+    "lang": "pt",
+    "papers": [
+      {
+        "doi": "10.1080/17513758.2019.1602171",
+        "title": "Hopf bifurcation of an age-structured HIV infection model with logistic target-cell growth",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.chaos.2015.09.003",
+        "title": "Analysis of an HIV infection model with logistic target-cell growth and cell-to-cell transmission",
+        "year": 2015
+      },
+      {
+        "doi": "10.1002/mma.3609",
+        "title": "Bifurcation analysis of the HIV‐1 within host model",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.jmaa.2014.10.086",
+        "title": "Modeling cell-to-cell spread of HIV-1 with logistic target cell growth",
+        "year": 2015
+      },
+      {
+        "doi": "10.1093/imamat/hxy034",
+        "title": "Analysis of an age-structured HIV infection model with logistic target-cell growth and antiretroviral therapy",
+        "year": 2018
+      },
+      {
+        "doi": "10.1142/s0218127418501092",
+        "title": "Bifurcation Analysis of an Age Structured HIV Infection Model with Both Virus-to-Cell and Cell-to-Cell Transmissions",
+        "year": 2018
+      },
+      {
+        "doi": "10.1017/s0956792519000275",
+        "title": "Analysis of an age-structured HIV in-host model with proliferation and two infection modes",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.nonrwa.2022.103618",
+        "title": "Dynamics of an HIV infection model with virus diffusion and latently infected cell activation",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.nonrwa.2015.07.014",
+        "title": "Analysis of stability and Hopf bifurcation for HIV-1 dynamics with PI and three intracellular delays",
+        "year": 2016
+      },
+      {
+        "doi": "10.3934/dcdsb.2014.19.1749",
+        "title": "Global stability and backward bifurcation of a general viral infection model with virus-driven proliferation of target cells",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.amc.2015.02.053",
+        "title": "Stability and Hopf bifurcation in a delayed viral infection model with mitosis transmission",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/s00285-025-02328-4",
+        "title": "Threshold dynamics of an age-structured HIV model with virus-to-cell, cell-to-cell transmissions, and CTL immune response",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s40314-025-03579-z",
+        "title": "Hopf bifurcation and control in a delayed HCV infection model incorporating cellular diffusion and logistic growth",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.chaos.2017.09.038",
+        "title": "Effect of explicit dynamics of free virus and intracellular delay",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "HIV within-host model with logistic target cell proliferation and Hopf bifurcation",
+      "target-cell proliferation determines whether Hopf bifurcation occurs in within-host viral infection models"
+    ],
+    "question": "HIV within-host model logistic target cell proliferation Hopf bifurcation",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/hiv-within-host-model-logistic-83728e01"
+  },
   "/how-do-cultural-traditional-and-b07437ac": {
     "answered_at_utc": "2026-12-12T13:24:09.420Z",
     "first_seen_utc": "2026-12-12T13:28:37Z",
