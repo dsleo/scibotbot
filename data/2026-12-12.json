@@ -1,4 +1,69 @@
 {
+  "/01123ijsnem2026-0041-tu-sais-de-937b87b1": {
+    "answered_at_utc": "2026-12-12T21:22:06.906Z",
+    "first_seen_utc": "2026-12-12T21:27:00Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1186/s12970-021-00409-5",
+        "title": "Structure and trends of international sport nutrition research between 2000 and 2018: bibliometric mapping of sport nutrition science",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/15502783.2026.2629828",
+        "title": "International Society of Sports Nutrition position stand: effects of dietary antioxidants on exercise and sports performance",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s40279-024-02130-0",
+        "title": "Low Energy Availability and Relative Energy Deficiency in Sport: A Systematic Review and Meta-analysis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jsams.2024.10.008",
+        "title": "Effects of low energy availability on performance in male athletes: A scoping review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s40279-025-02245-y",
+        "title": "Caffeine and Sports Performance: The Conflict between Caffeine Intake to Enhance Performance and Avoiding Caffeine to Ensure Sleep Quality",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/02640414.2011.619204",
+        "title": "Dietary protein for athletes: From requirements to optimum adaptation",
+        "year": 2011
+      },
+      {
+        "doi": "10.1123/ijsnem.2017-0429",
+        "title": "Athletes and Supplements: Prevalence and Perspectives",
+        "year": 2018
+      },
+      {
+        "doi": "10.3390/nu13030887",
+        "title": "Rehydration during Endurance Exercise: Challenges, Research, Options, Methods",
+        "year": 2021
+      },
+      {
+        "doi": "10.1123/ijsnem.2013-0174",
+        "title": "Doping Through Supplement Use: A Review of the Available Empirical Data",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "Quels sont les sujets récents publiés dans la revue International Journal of Sport Nutrition and Exercise Metabolism ?",
+      "Quel est l'effet d'une faible disponibilité énergétique sur la santé et la performance des athlètes ?",
+      "Quel est l'effet ergogénique de la caféine sur la performance sportive et quelles doses sont recommandées ?",
+      "Quelle quantité de protéines faut-il consommer pour maximiser la croissance musculaire chez les athlètes ?",
+      "Quelle est la prévalence de la consommation de compléments alimentaires chez les athlètes et quels sont les risques de dopage accidentel ?",
+      "Comment s'hydrater pendant l'exercice d'endurance pour prévenir la déshydratation et préserver la performance ?"
+    ],
+    "question": "0.1123/ijsnem.2026-0041 tu sais de quoi ça parle ?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/01123ijsnem2026-0041-tu-sais-de-937b87b1"
+  },
   "/a-metric-to-quantify-the-e2820a19": {
     "answered_at_utc": "2026-12-12T05:01:48.374Z",
     "first_seen_utc": "2026-12-12T05:06:56Z",
@@ -5394,6 +5459,118 @@
       "Education"
     ],
     "url": "https://sci-bot.ru/is-it-better-for-children-9e688ea0"
+  },
+  "/is-the-dosage-of-the-c9dc6996": {
+    "answered_at_utc": "2026-12-12T21:12:05.257Z",
+    "first_seen_utc": "2026-12-12T21:27:00Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1155/2011/984245",
+        "title": "Weight Considerations in Pharmacotherapy for Type 2 Diabetes",
+        "year": 2011
+      },
+      {
+        "doi": "10.1038/sj.clpt.6100381",
+        "title": "Dosing in Obesity: A Simple Solution to a Big Problem",
+        "year": 2007
+      },
+      {
+        "doi": "10.1002/dmrr.3418",
+        "title": "A practical approach to the clinical challenges in initiation of basal insulin therapy in people with type 2 diabetes",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.diabres.2020.108531",
+        "title": "Metformin dosage patterns in type 2 diabetes patients in a real-world setting in the United States",
+        "year": 2021
+      },
+      {
+        "doi": "10.1111/jcpt.13230",
+        "title": "A review of GLP‐1 receptor agonists in type 2 diabetes: A focus on the mechanism of action of once‐weekly agents",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s13300-017-0277-0",
+        "title": "Practical Approach to Initiating SGLT2 Inhibitors in Type 2 Diabetes",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.mcna.2025.12.006",
+        "title": "Noninsulin Medications for Type 2 Diabetes",
+        "year": 2026
+      },
+      {
+        "doi": "10.7326/m20-2470",
+        "title": "Pharmacologic Approaches to Glycemic Treatment of Type 2 Diabetes: Synopsis of the 2020 American Diabetes Association's Standards of Medical Care in Diabetes Clinical Guideline",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41574-025-01114-y",
+        "title": "Insulin resistance in type 2 diabetes mellitus",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ecl.2024.10.004",
+        "title": "Treatment of Type 2 Diabetes in Patients with Obesity",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/17425255.2018.1440287",
+        "title": "Obesity and drug pharmacology: a review of the influence of obesity on pharmacokinetic and pharmacodynamic parameters",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.jcte.2018.05.001",
+        "title": "Patient-factors associated with metformin steady-state levels in type 2 diabetes mellitus with therapeutic dosage",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s40262-022-01207-1",
+        "title": "The Effect of BMI on Pharmacokinetic and Pharmacodynamic Parameters of Insulin Degludec: Results from an Euglycemic Glucose Clamp Study",
+        "year": 2023
+      },
+      {
+        "doi": "10.2337/dc06-2545",
+        "title": "Effect of Renal Insufficiency on the Pharmacokinetics of Sitagliptin, a Dipeptidyl Peptidase-4 Inhibitor",
+        "year": 2007
+      },
+      {
+        "doi": "10.18773/austprescr.2017.053",
+        "title": "Drug dosing in obese adults",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.diabres.2025.112152",
+        "title": "IDF global clinical practice recommendations for managing type 2 diabetes – 2025",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "How is the dosage of anti-diabetic drugs in type 2 diabetes adjusted for body weight or body mass index?",
+      "Does obesity alter the pharmacokinetics and dosing requirements of glucose-lowering drugs in type 2 diabetes?",
+      "How is insulin therapy initiated and titrated in type 2 diabetes and are doses calculated per kilogram of body weight?",
+      "Is metformin dosing based on body weight or fixed dose in type 2 diabetes?",
+      "Are GLP-1 receptor agonist doses fixed or adjusted according to body weight in type 2 diabetes?",
+      "Are SGLT2 inhibitor doses in type 2 diabetes fixed without adjustment for body weight?",
+      "Practical guide to prescribing SGLT2 inhibitors in type 2 diabetes including fixed daily doses and renal adjustments",
+      "Are sulfonylurea and DPP-4 inhibitor doses fixed rather than weight-based in type 2 diabetes treatment?",
+      "American Diabetes Association Standards of Care pharmacologic approaches to glycemic treatment type 2 diabetes dosing",
+      "Do patients with obesity and type 2 diabetes require higher insulin doses because of insulin resistance?",
+      "What is the relationship between body mass index and daily insulin dose requirement in type 2 diabetes?",
+      "Weight-based dosing of insulin in obese patients with type 2 diabetes clinical pharmacokinetics",
+      "Population pharmacokinetics of metformin in obese and non-obese patients with type 2 diabetes mellitus",
+      "Dosing of antihyperglycemic medications in obese patients with type 2 diabetes review of current recommendations",
+      "Sitagliptin is given as a fixed 100 mg daily dose with renal adjustment rather than weight-based dosing",
+      "Should insulin be dosed on actual body weight or adjusted body weight in obese patients with diabetes?",
+      "Are glucose-lowering drugs dosed per kilogram in clinical practice or are standard doses used regardless of weight?",
+      "ADA Standards of Care in Diabetes 2025 pharmacologic approaches glycemic treatment body weight dosing insulin"
+    ],
+    "question": "is the dosage of the anti-diabetics commonly prescribed in type 2 diabetes often scaled to the patient's body mass?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/is-the-dosage-of-the-c9dc6996"
   },
   "/iso17025-normes-laboratoire-exigence-accrditation-bc2c4373": {
     "answered_at_utc": "2026-12-12T01:16:48.733Z",
