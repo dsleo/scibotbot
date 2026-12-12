@@ -538,6 +538,121 @@
     ],
     "url": "https://sci-bot.ru/chinese-mnes-in-south-east-f479c831"
   },
+  "/clocks-modulo-m-on-finite-97df30fc": {
+    "answered_at_utc": "2026-12-12T07:08:44.178Z",
+    "first_seen_utc": "2026-12-12T07:17:12Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/10586458.1993.10504277",
+        "title": "Asymptotic Behavior of Excitable Cellular Automata",
+        "year": 1993
+      },
+      {
+        "doi": "10.1142/s0217984997001572",
+        "title": "Spiral Waves in a Cyclic Cellular Automaton Model for Excitable Media",
+        "year": 1997
+      },
+      {
+        "doi": "10.1016/0375-9601(90)90183-o",
+        "title": "Transition from circular to linear rotation of a vortex in an excitable cellular medium",
+        "year": 1990
+      },
+      {
+        "doi": "10.1007/s00373-021-02443-1",
+        "title": "Cyclic arrangements with minimum modulo m winding numbers",
+        "year": 2022
+      },
+      {
+        "doi": "10.1017/etds.2020.18",
+        "title": "Dynamics and topological entropy of 1D Greenberg–Hastings cellular automata",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.cag.2009.04.008",
+        "title": "Medley of spirals from cyclic cellular automata",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/0378-4371(89)90443-3",
+        "title": "A geometrical interpretation of the chaotic state of inhomogeneous deterministic cellular automata",
+        "year": 1989
+      },
+      {
+        "doi": "10.1007/s11047-026-10065-w",
+        "title": "Dividing sum of cycles in the semiring of functional digraphs",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.disc.2023.113800",
+        "title": "Full-homomorphisms to paths and cycles",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/0167-2789(90)90170-t",
+        "title": "Cyclic cellular automata and related processes",
+        "year": 1990
+      },
+      {
+        "doi": "10.1016/0167-2789(94)00221-b",
+        "title": "A heuristic description of spiral wave instability in discrete media",
+        "year": 1995
+      },
+      {
+        "doi": "10.1016/j.chaos.2022.112105",
+        "title": "Spiral waves and their characterization through spatioperiod and spatioenergy under distinct excitable media",
+        "year": 2022
+      },
+      {
+        "doi": "10.1515/156939206778609732",
+        "title": "Endomorphisms of functional graphs",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.chaos.2011.06.014",
+        "title": "Cyclic cellular automata in 3D",
+        "year": 2011
+      },
+      {
+        "doi": "10.1063/1.3183549",
+        "title": "Global Orbit Patterns for Dynamical Systems On Finite Sets",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/0167-2789(90)90101-t",
+        "title": "A cellular automaton model of excitable media",
+        "year": 1990
+      },
+      {
+        "doi": "10.1088/0305-4470/23/3/014",
+        "title": "Dynamics of spiral waves in non-equilibrium media",
+        "year": 1990
+      }
+    ],
+    "queries": [
+      "When does a finite dynamical system admit a function to the integers modulo m that increases by one at each step along every orbit?",
+      "Discrete winding number defined by a phase clock function around a spiral wave core in an excitable cellular automaton",
+      "Rotation period of spiral waves in the Greenberg-Hastings excitable cellular automaton as a function of the number of states",
+      "Existence of a potential function on a finite functional graph taking values modulo m and increasing by one along each orbit",
+      "Topological charge and phase singularity of spiral waves in discrete excitable systems computed from a phase variable",
+      "How does the perimeter and rotation period of a spiral core in cyclic cellular automata depend on the number of colors K and on the neighborhood used?",
+      "Comparing Moore and von Neumann neighborhoods in excitable lattice automata: wave speed, spiral tip meandering and rotation period",
+      "Computing the winding number of a spiral wave by summing phase differences modulo the number of states around a closed contour",
+      "Assigning to each state of a finite dynamical system a value modulo m that increases by one along each trajectory, and its relation to winding numbers of spirals",
+      "Definition of the topological charge of a spiral in a cellular automaton whose cells carry a phase in a cyclic group of K states",
+      "Homomorphism from the functional graph of an endofunction on a finite set onto a directed cycle, forcing divisibility of cycle lengths",
+      "Cyclic cellular automata and related processes: phase diagram, threshold, spiral cores and self-organization from random initial states",
+      "Spiral waves in the Greenberg-Hastings model with three states and threshold one rotate periodically, period equals number of states",
+      "Simulations of spiral waves in the two-dimensional Greenberg-Hastings cellular automaton and measurement of their rotation period and core size",
+      "Windings and clock functions for the Greenberg-Hastings automaton: how the phase of a spiral core winds around the defect"
+    ],
+    "question": "Clocks modulo m on finite dynamical systems, and rotation periods of spirals in excitable cellular automata\nAlready have: Greenberg et al. 1980, excitable media; Durrett et al. 1993, Greenberg–Hastings automata.\n(1) For a finite dynamical system, which results characterise when a function with values mod m exists that advances by one at every step, and are such functions related in print to winding numbers in excitable media?\n(2) Greenberg–Hastings excitable automaton with threshold 1: is the rotation period of spiral cores known as a function of the number of states and of the neighbourhood (von Neumann against Moore)?\nCounts as an answer: the theorem or section with a short quote, per sub-question, or NOT FOUND.\nOutput rules: (A) answer each sub-question FOUND (citation + theorem / section number + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 30 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English.",
+    "topics": [
+      "Mathematics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/clocks-modulo-m-on-finite-97df30fc"
+  },
   "/cryogenicthermal-cycling-controller-using-plc-2d07241b": {
     "answered_at_utc": "2026-12-12T06:22:49.614Z",
     "first_seen_utc": "2026-12-12T06:27:00Z",
