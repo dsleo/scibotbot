@@ -1269,5 +1269,67 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/write-a-concise-technical-critique-2af0ba45"
+  },
+  "/write-a-concise-technical-critique-a44b5b75": {
+    "answered_at_utc": "2026-12-12T02:57:39.913Z",
+    "first_seen_utc": "2026-12-12T03:06:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1063/1.5095757",
+        "title": "Understanding the methyl-TROSY effect over a wide range of magnetic fields",
+        "year": 2019
+      },
+      {
+        "doi": "10.1021/ja030153x",
+        "title": "Cross-Correlated Relaxation Enhanced 1H−13C NMR Spectroscopy of Methyl Groups in Very High Molecular Weight Proteins and Protein Complexes",
+        "year": 2003
+      },
+      {
+        "doi": "10.1021/ja809880p",
+        "title": "Fast Two-Dimensional NMR Spectroscopy of High Molecular Weight Protein Assemblies",
+        "year": 2009
+      },
+      {
+        "doi": "10.1002/cpch.35",
+        "title": "ALARM NMR for HTS Triage and Chemical Probe Validation",
+        "year": 2018
+      },
+      {
+        "doi": "10.1021/ja051306e",
+        "title": "Very Fast Two-Dimensional NMR Spectroscopy for Real-Time Investigation of Dynamic Events in Proteins on the Time Scale of Seconds",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.pnmrs.2019.09.004",
+        "title": "Methyl TROSY spectroscopy: A versatile NMR approach to study challenging biological systems",
+        "year": 2020
+      },
+      {
+        "doi": "10.1021/ja066915g",
+        "title": "UltraSOFAST HMQC NMR and the Repetitive Acquisition of 2D Protein Spectra at Hz Rates",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.jmr.2011.03.008",
+        "title": "Solution NMR spectroscopy of supra-molecular systems, why bother? A methyl-TROSY view",
+        "year": 2011
+      }
+    ],
+    "queries": [
+      "Dahlin 2018 Current Protocols in Chemical Biology methyl-TROSY SOFAST-HMQC protein NMR protocol",
+      "methyl-TROSY transverse relaxation optimized spectroscopy of methyl groups in high molecular weight proteins",
+      "SOFAST-HMQC very fast two-dimensional NMR spectroscopy for real-time investigation of proteins in solution",
+      "isotope labeling strategy for methyl TROSY spectroscopy U-15N,2H background protonation of methyl groups",
+      "SOFAST-HMQC experiments for band-selective heteronuclear correlation spectroscopy in biomolecules Schanda Kupce Brutscher Journal of Biomolecular NMR 2005",
+      "An isotope labeling strategy for methyl TROSY spectroscopy Tugarinov Kay 2004 Journal of Biomolecular NMR",
+      "effect of protonation level and external protons on methyl TROSY HMQC linewidths in protonated proteins"
+    ],
+    "question": "Write a concise technical critique of the methyl-TROSY and SOFAST-HMQC NMR acquisition physics in Dahlin et al. (2018), Curr. Protoc. Chem. Biol. 10:91-117 (DOI: 10.1002/cpch.35). Scope the analysis strictly to the two points below, citing 2 to 4 primary sources (e.g., Tugarinov et al. 2003 JACS; Tugarinov and Kay 2004 J. Biomol. NMR; Schanda et al. 2005 J. Biomol. NMR; Amero et al. 2009 JACS) to keep the response concise.\n\n1. Methyl-TROSY in a fully protonated (non-deuterated) protein and magnetic-field dependence (Basic Protocol 1 and 2): Dahlin et al. express the ~25 kDa La antigen reporter in protonated H2O M9 media with non-deuterated glucose and 13C-methyl precursors (no D2O in growth media), yet state that conventional methyl HMQC takes advantage of TROSY \"for enhanced spectral sensitivity and resolution, though this effect is most pronounced at higher magnetic fields.\" Quantitatively evaluate (a) whether methyl-TROSY dipolar cancellation is magnetic-field dependent or field-independent (versus 15N amide DD-CSA TROSY), and (b) how severely external 1H-1H dipolar relaxation in a fully protonated ~25 kDa protein degrades the methyl-TROSY HMQC advantage compared with highly deuterated proteins.\n\n2. SOFAST-HMQC sensitivity claim at a 1.0 s repetition delay (Basic Protocol 2): The authors state that SOFAST-HMQC can \"increase signal sensitivity up to 50%, making data acquisition even faster,\" yet prescribe a 1 s repetition delay at 310 K (16 scans, 2048 x 80 points, ~25 min per sample). Quantitatively evaluate the Ernst-angle / L-optimization physics of methyl SOFAST-HMQC at a 1.0 s recycle delay versus the ~0.1-0.2 s recycle delays used in Schanda et al. (2005) and Amero et al. (2009), and assess whether a 50% sensitivity gain is physically realized under the protocol's 1 s delay.\n\nIf any cited paper or full text is unreadable or unavailable, state that explicitly rather than guessing or extrapolating.",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/write-a-concise-technical-critique-a44b5b75"
   }
 }
