@@ -1,4 +1,110 @@
 {
+  "/a-metric-to-quantify-the-e2820a19": {
+    "answered_at_utc": "2026-12-12T05:01:48.374Z",
+    "first_seen_utc": "2026-12-12T05:06:56Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1109/bibm.2007.12",
+        "title": "The Normalized Similarity Metric and Its Applications",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.ins.2016.06.012",
+        "title": "Mathematical properties of soft cardinality: Enhancing Jaccard, Dice and cosine similarity measures with element-wise distance",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/tpami.1982.4767257",
+        "title": "Similarity Measures Between Strings Extended to Sets of Strings",
+        "year": 1982
+      },
+      {
+        "doi": "10.1186/1471-2105-7-501",
+        "title": "Predicting Class II MHC-Peptide binding: a kernel based approach using similarity scores",
+        "year": 2006
+      },
+      {
+        "doi": "10.1002/psc.2419",
+        "title": "Homology, similarity, and identity in peptide epitope immunodefinition",
+        "year": 2012
+      },
+      {
+        "doi": "10.1145/1031453.1031465",
+        "title": "Measuring similarity between collection of values",
+        "year": 2004
+      },
+      {
+        "doi": "10.3390/a2010498",
+        "title": "A Novel Algorithm for Macromolecular Epitope Matching",
+        "year": 2009
+      },
+      {
+        "doi": "10.1093/bioinformatics/btae037",
+        "title": "Multi-indicator comparative evaluation for deep learning-based protein sequence design methods",
+        "year": 2024
+      },
+      {
+        "doi": "10.1093/bib/bbw115",
+        "title": "Visualizing and comparing results of different peptide identification methods",
+        "year": 2016
+      },
+      {
+        "doi": "10.1089/cmb.2007.0208",
+        "title": "New, Improved, and Practical k-Stem Sequence Similarity Measures for Probe Design",
+        "year": 2008
+      },
+      {
+        "doi": "10.3233/fi-2013-911",
+        "title": "Using Non-Zero Dimensions for the Cosine and Tanimoto Similarity Search Among Real Valued Vectors",
+        "year": 2013
+      },
+      {
+        "doi": "10.3127/ajis.v22i0.1538",
+        "title": "Comparing sets of patterns with the Jaccard index",
+        "year": 2018
+      },
+      {
+        "doi": "10.1561/2200000060",
+        "title": "Kernel Mean Embedding of Distributions: A Review and Beyond",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s00726-023-03317-x",
+        "title": "PepAnalyzer: predicting peptide properties using its sequence",
+        "year": 2023
+      },
+      {
+        "doi": "10.1021/pr0499444",
+        "title": "Peptide Identification Using Peptide Amino Acid Attribute Vectors",
+        "year": 2004
+      }
+    ],
+    "queries": [
+      "metric to quantify the similarity between two sets of peptides where each peptide is represented as a vector of similarity values",
+      "comparing two peptide repertoires using a soft overlap metric based on pairwise sequence similarity between peptides",
+      "soft Jaccard index for comparing peptide lists from two experiments using amino acid substitution similarity",
+      "measuring similarity of two lists of peptides by matching each peptide to its most similar counterpart in the other list",
+      "peptide sequence similarity score based on BLOSUM alignment to compare epitope sets and quantify cross-reactivity",
+      "Monge-Elkan measure for comparing sets of strings by averaging maximum pairwise similarity",
+      "comparing immunopeptidomics peptide repertoires with a similarity measure that accounts for near-identical peptide sequences rather than exact overlap",
+      "comparing sets of peptide sequences using kernel mean embedding and maximum mean discrepancy with a string kernel",
+      "Monge-Elkan similarity for comparing tuples of strings and its metric properties",
+      "sequence-similarity aware overlap measure for comparing peptide identification results between two proteomics pipelines",
+      "evaluating novelty and similarity of generated antimicrobial peptide sets using pairwise sequence similarity to known peptides",
+      "benchmarking immunopeptidomics datasets comparison of HLA ligand repertoires overlap and reproducibility metrics",
+      "Frechet distance and maximum mean discrepancy between sets of generated and natural peptide sequences using protein language model embeddings",
+      "quantifying similarity between two sets of epitopes using bipartite matching of similar peptide sequences",
+      "novelty of designed peptides measured as maximum sequence identity to the nearest peptide in the training set",
+      "why the Tanimoto coefficient is appropriate for similarity calculations with continuous real-valued descriptor vectors",
+      "kernel mean embedding of distributions review representing a set of objects by its mean feature vector"
+    ],
+    "question": "A metric to quantify the similarity between two sets of peptides, treating each peptide as a vector of similarity values?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/a-metric-to-quantify-the-e2820a19"
+  },
   "/analyse-the-political-situation-in-9944528d": {
     "answered_at_utc": "2026-12-12T02:35:39.529Z",
     "first_seen_utc": "2026-12-12T02:36:09Z",
