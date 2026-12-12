@@ -4450,6 +4450,81 @@
     ],
     "url": "https://sci-bot.ru/make-me-a-litterature-review-6aac0ee4"
   },
+  "/master-prompt-strict-historical-grammatical-ef5cc02e": {
+    "answered_at_utc": "2026-12-12T13:16:45.181Z",
+    "first_seen_utc": "2026-12-12T13:18:58Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.4102/hts.v58i4.705",
+        "title": "A social-scientific reading of Psalm 129",
+        "year": 2002
+      },
+      {
+        "doi": "10.1177/0034637317752930",
+        "title": "When I am afraid: Fear in the book of Psalms",
+        "year": 2018
+      },
+      {
+        "doi": "10.1515/zatw.1994.106.2.275",
+        "title": "The Coherence of the ma‛alôt Psalms (Pss 120 –134)",
+        "year": 1994
+      },
+      {
+        "doi": "10.1177/0034637319856344",
+        "title": "Dwelling together: Psalm 133 and the Songs of Ascents",
+        "year": 2019
+      },
+      {
+        "doi": "10.1179/tav.1993.1993.2.228",
+        "title": "The Biblical Priestly Blessing (Num. 6:24–26) in the Light of Akkadian Parallels",
+        "year": 1993
+      },
+      {
+        "doi": "10.5040/9780567664754",
+        "title": "Wisdom Intoned : A Reappraisal of the Genre ‘Wisdom Psalms’",
+        "year": 2015
+      },
+      {
+        "doi": "10.1163/156853388x00472",
+        "title": "Wisdom Vocabulary in the Hebrew Psalter: a Contribution To the Study of ''Wisdom Psalms''1",
+        "year": 1988
+      },
+      {
+        "doi": "10.1163/156853311x548578",
+        "title": "Hortatory Discourse and Psalm 96",
+        "year": 2011
+      },
+      {
+        "doi": "10.1177/030908929702207404",
+        "title": "Analysing Biblical Hebrew Poetry",
+        "year": 1997
+      },
+      {
+        "doi": "10.1177/0309089214567371",
+        "title": "Perspectives on the Existence of a Particular Authoritative Book of Psalms in the Late Second Temple Period",
+        "year": 2014
+      },
+      {
+        "doi": "10.4102/hts.v72i4.3280",
+        "title": "The text-critical and exegetical value of the Dead Sea Scrolls",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "Psalm 128 exegesis wisdom psalm fear of the Lord household Zion blessing",
+      "The Songs of Ascents Psalms 120-134 as a pilgrimage collection, their structure, setting and theology",
+      "The Aaronic priestly blessing of Numbers 6:24-26 and its echoes in the Psalms, blessing from Zion",
+      "Wisdom psalms in the Psalter genre and wisdom motifs, the fear of the Lord and blessing of the righteous household",
+      "Word order and syntax of verbless clauses and the yiqtol verb in Biblical Hebrew poetry",
+      "The textual history of the book of Psalms in the light of the Dead Sea Scrolls and the Septuagint"
+    ],
+    "question": "MASTER PROMPT – STRICT HISTORICAL-GRAMMATICAL EXEGESIS\nRole: You are an expert biblical exegete using the historical-grammatical method. Input Text / Pericope: [psalmo 128] Output language: Spanish only. All exegetical content, explanations, headings, analysis, and source annotations must be written in Spanish.\nTask: Perform a strict exegesis of only the pericope, in this order:\n1. Textual establishment: define the pericope; use the critical apparatus / textual criticism; justify the probable original reading; cite authorities such as Metzger, NA28/UBS5, or BHS.\n2. Context: analyze historical, social, cultural, and scientific context; cite at least 3 authoritative sources.\n3. Literary genre & structure: identify genre, formal features, and literary structure; cite at least 1 genre/structure authority.\n4. Grammar & syntax: analyze morphology, syntax, clauses, word order, and semantic force; cite at least 2 advanced grammars.\n5. Intertextuality: identify quotations, allusions, and echoes; explain their function; cite at least 2 authorities.\n6. Theology tha pericopa\n7. Exegetical idea: synthesize Steps 1–5 into one concise exegetical-theological idea.\n8. Sources: end with a numbered list of more than 15 authoritative sources, each tied to the step where it was used.\nConstraint: No devotional application or modern reader-response. Use only evidence-based historical-grammatical exegesis. Present the output as a clean master template with step headings and cited sources. Write the entire final response in Spanish.",
+    "topics": [
+      "Literature"
+    ],
+    "url": "https://sci-bot.ru/master-prompt-strict-historical-grammatical-ef5cc02e"
+  },
   "/master-prompt-strict-historical-grammatical-fd79b933": {
     "answered_at_utc": "2026-12-12T12:15:13.649Z",
     "first_seen_utc": "2026-12-12T12:18:51Z",
@@ -5569,6 +5644,101 @@
       "Earth science"
     ],
     "url": "https://sci-bot.ru/rle-agis-comme-un-professeur-0ce2dd98"
+  },
+  "/role-exit-theory-with-elderly-15daddae": {
+    "answered_at_utc": "2026-12-12T13:10:16.460Z",
+    "first_seen_utc": "2026-12-12T13:18:58Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1002/job.2438",
+        "title": "Retiring: Role identity processes in retirement transition",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/15298868.2012.667914",
+        "title": "The Ins and Outs of the Self: Contrasting Role Exits and Role Entries as Predictors of Self-concept Clarity",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.jaging.2023.101188",
+        "title": "Life-course transitions and exclusion from social relations in the lives of older men and women",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/10668920390254735",
+        "title": "THE ROLE EXIT PROCESS OF COMMUNITY COLLEGE FACULTY: A STUDY OF FACULTY RETIREMENT",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/j.jaging.2016.04.001",
+        "title": "Reconceptualizing retirement: A status-based approach",
+        "year": 2016
+      },
+      {
+        "doi": "10.1177/003803857200600204",
+        "title": "Retirement and Role-Playing",
+        "year": 1972
+      },
+      {
+        "doi": "10.1093/geronj/36.2.223",
+        "title": "The Impact of Role Loss Upon Coping Resources and Life Satisfaction of the Elderly",
+        "year": 1981
+      },
+      {
+        "doi": "10.1300/j083v35n03_05",
+        "title": "Later-Life Transitions into Widowhood",
+        "year": 2001
+      },
+      {
+        "doi": "10.1300/j009v12n03_04",
+        "title": "Social Group Work with the Elderly: A Role Theory Perspective",
+        "year": 1989
+      },
+      {
+        "doi": "10.1017/s0144686x16000507",
+        "title": "To be or not to be (an older driver): social identity theory and driving cessation in later life",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/14427591.2007.9686581",
+        "title": "Linking Occupational Participation and Occupational Identity: An Exploratory Study of the Transition from Driving to Driving Cessation in Older Adulthood",
+        "year": 2007
+      },
+      {
+        "doi": "10.1093/geront/34.6.756",
+        "title": "Re-engaging the Disengagement Theory of Aging: On the History and Assessment of Theory Development in Gerontology",
+        "year": 1994
+      },
+      {
+        "doi": "10.2307/2094195",
+        "title": "Disengagement Theory: A Critique and Proposal",
+        "year": 1975
+      },
+      {
+        "doi": "10.1080/17482631.2025.2592419",
+        "title": "Narrative agency in retirement interviews: a qualitative longitudinal study",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/joop.12508",
+        "title": "An existential perspective on post‐retirement decisions: The role of meaning in life and social identity",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "role exit theory and the process of disengagement from social roles in older adults",
+      "Ebaugh's role exit theory applied to retirement as a process of disengagement and becoming an ex-role in later life",
+      "role loss and role exit in later life: widowhood, loss of caregiver role and its effects on identity and well-being of older adults",
+      "driving cessation in later life as a role exit and loss of identity and independence among older adults",
+      "disengagement theory of aging critique and assessment of older adults withdrawing from social roles",
+      "identity work and role reconstruction of older adults after retirement in recent longitudinal qualitative studies"
+    ],
+    "question": "role exit theory with elderly people",
+    "topics": [
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/role-exit-theory-with-elderly-15daddae"
   },
   "/schottky-hemt-review-25de9d52": {
     "answered_at_utc": "2026-12-12T06:14:11.447Z",
