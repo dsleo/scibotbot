@@ -254,6 +254,68 @@
     ],
     "url": "https://sci-bot.ru/cadre-dvaluation-de-la-gouvernance-5041164d"
   },
+  "/evidence-that-uncertainty-modulates-learning-4c1abd22": {
+    "answered_at_utc": "2026-12-12T03:45:00.582Z",
+    "first_seen_utc": "2026-12-12T03:46:45Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.cub.2021.12.006",
+        "title": "Serotonin neurons modulate learning rate through uncertainty",
+        "year": 2022
+      },
+      {
+        "doi": "10.1126/sciadv.add0501",
+        "title": "Adaptive tuning of human learning and choice variability to unexpected uncertainty",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/nn.3130",
+        "title": "Rational regulation of learning dynamics by pupil-linked arousal systems",
+        "year": 2012
+      },
+      {
+        "doi": "10.1126/sciadv.adu2014",
+        "title": "Volatility-driven learning in human infants",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s44159-023-00156-1",
+        "title": "Understanding clinical fear and anxiety through the lens of human fear conditioning",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41586-025-09466-1",
+        "title": "Rate and noise in human amygdala drive increased exploration in aversive learning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.tins.2020.06.009",
+        "title": "How Outcome Uncertainty Mediates Attention, Learning, and Decision-Making",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jml.2017.05.003",
+        "title": "The role of reward and reward uncertainty in episodic memory",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "How does uncertainty modulate learning in the human brain?",
+      "Does environmental volatility increase learning rates during human reinforcement learning?",
+      "Volatility and surprise update learning rate in human decision making",
+      "Noradrenaline and pupil dilation track unexpected uncertainty to adapt learning in humans",
+      "Volatility-driven learning in human infants",
+      "How does threat uncertainty alter fear learning and avoidance in humans?",
+      "Does outcome uncertainty enhance memory formation and learning in humans?"
+    ],
+    "question": "evidence that uncertainty modulates learning",
+    "topics": [
+      "Neuroscience",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/evidence-that-uncertainty-modulates-learning-4c1abd22"
+  },
   "/find-me-applications-i-can-679c8cc8": {
     "answered_at_utc": "2026-12-11T23:58:06.073Z",
     "first_seen_utc": "2026-12-12T00:05:35Z",
@@ -951,6 +1013,94 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/quelle-est-lutilisation-recommande-de-dc7f3b98"
+  },
+  "/search-for-and-summarize-peer-98fdb50c": {
+    "answered_at_utc": "2026-12-12T03:40:48.643Z",
+    "first_seen_utc": "2026-12-12T03:46:45Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1007/s10967-025-10233-9",
+        "title": "Radiolabeled nanoparticles in multimodal nuclear imaging, diagnostics and therapy",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41551-024-01333-0",
+        "title": "Nanoprobes for X-ray-mediated theranostics",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ijpharm.2025.126192",
+        "title": "Smart inorganic nanoparticles in nanomedicine: Strategies for synthesis and functionalization",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jconrel.2023.04.040",
+        "title": "Unleashing the potential of cell biomimetic nanoparticles: Strategies and challenges in their design and fabrication for therapeutic applications",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00210-024-03236-y",
+        "title": "Biogenic metallic nanoparticles: from green synthesis to clinical translation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ijpharm.2024.124057",
+        "title": "Gold nanoparticles-mediated photothermal and photodynamic therapies for cancer",
+        "year": 2024
+      },
+      {
+        "doi": "10.1002/med.21642",
+        "title": "Recent advances in the development of nanoparticles for multimodality imaging and therapy of cancer",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s44222-024-00257-3",
+        "title": "Imaging-guided precision hyperthermia with magnetic nanoparticles",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.colsurfb.2024.113754",
+        "title": "Recent advances in functionalized ferrite nanoparticles: From fundamentals to magnetic hyperthermia cancer therapy",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41565-024-01753-8",
+        "title": "Designing nanotheranostics with machine learning",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.medj.2022.12.001",
+        "title": "Cancer nanomedicine toward clinical translation: Obstacles, opportunities, and future prospects",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jconrel.2025.113991",
+        "title": "Clinical cancer nanomedicines",
+        "year": 2025
+      },
+      {
+        "doi": "10.1186/s40580-022-00313-x",
+        "title": "Smart nanomaterials for cancer diagnosis and treatment",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "Recent advances in nanoparticle-based theranostics combining imaging diagnostics and therapy",
+      "Synthesis strategies for core-shell and multifunctional theranostic nanoparticles with controlled size and surface functionalization",
+      "Green synthesis of biocompatible metal and metal oxide nanoparticles for theranostic applications",
+      "Photothermal and photodynamic therapy combined with multimodal imaging using nanoparticles for cancer theranostics",
+      "Magnetic iron oxide nanoparticles for magnetic hyperthermia and MRI-guided cancer therapy clinical translation",
+      "Artificial intelligence and machine learning for nanoparticle design and nanomedicine optimization",
+      "Clinical translation of cancer nanomedicine: regulatory hurdles, scalability and manufacturing challenges",
+      "Biodegradable and renal-clearable nanomaterials as safer alternatives to heavy-metal containing theranostic agents"
+    ],
+    "question": "Search for and summarize peer-reviewed scientific papers (prioritizing recent reviews and high-impact studies, including DOIs or links when available) that combine nanoparticles and nanomaterials with theranostics (integrated diagnostics and therapy).\n\nStructure the search results and paper summaries around these three core pillars:\n\nSynthesis and Fabrication: synthesis methods (bottom-up, top-down, green synthesis, self-assembly, surface functionalization, encapsulation, or core-shell architectures), size/morphology control, and biocompatibility strategies.\n\nCurrent Applications: major preclinical and clinical uses (such as MRI, fluorescence imaging, or PET/SPECT combined with photothermal therapy, photodynamic therapy, magnetic hyperthermia, or targeted drug delivery, especially in oncology).\n\nFuture Perspectives and Challenges: emerging trends (biodegradable or heavy-metal-free nanomaterials, AI-driven nanodesign and dosimetry, personalized nanomedicine, scalable manufacturing, and overcoming toxicity or regulatory barriers).\n\nAt the end, briefly list the search keywords and filtering criteria you used so I can refine the query if needed.",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/search-for-and-summarize-peer-98fdb50c"
   },
   "/verify-4-citing-claims-from-98eb5997": {
     "answered_at_utc": "2026-12-12T01:47:18.156Z",
