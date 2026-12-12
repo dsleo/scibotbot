@@ -6827,6 +6827,95 @@
     ],
     "url": "https://sci-bot.ru/molecular-markers-its-lsu-atp6-e0ca5ce4"
   },
+  "/monocycle-ringbot-robot-with-legs-f204f4b3": {
+    "answered_at_utc": "2026-12-12T19:44:36.169Z",
+    "first_seen_utc": "2026-12-12T19:46:51Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/tro.2024.3362326",
+        "title": "Ringbot: Monocycle Robot With Legs",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.robot.2011.05.002",
+        "title": "The mono-wheel robot with dynamic stabilisation",
+        "year": 2011
+      },
+      {
+        "doi": "10.1007/s11044-023-09923-7",
+        "title": "Autonomous unicycle: modeling, dynamics, and control",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/tmech.2016.2590020",
+        "title": "Unicycle Robot Stabilized by the Effect of Gyroscopic Precession and Its Control Realization Based on Centrifugal Force Compensation",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/tmech.2013.2253615",
+        "title": "Quattroped: A Leg--Wheel Transformable Robot",
+        "year": 2014
+      },
+      {
+        "doi": "10.1109/humanoids57100.2023.10375169",
+        "title": "Legway: Design and Development of a Transformable Wheel-Leg Hybrid robot",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10846-023-01882-7",
+        "title": "Balance and Posture Control of Legged Robots: A Survey",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s42235-025-00657-0",
+        "title": "Whole-Body Hybrid Torque-Position Control for Balancing with a New Wheeled Bipedal Robot",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s40430-025-06052-4",
+        "title": "A robust balance controller of a two-wheeled legged robot based on adaptive neuro-fuzzy inference system",
+        "year": 2025
+      },
+      {
+        "doi": "10.1155/2018/5240594",
+        "title": "Steering Control Method for an Underactuated Unicycle Robot Based on Dynamic Model",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/rcar.2018.8621827",
+        "title": "Analytical Solution to Global Dynamic Balance Control of the Acrobot",
+        "year": 2018
+      },
+      {
+        "doi": "10.4028/www.scientific.net/amr.383-390.183",
+        "title": "Analysis for Obstacle Negotiation Capability of Wheel-Legged Robot",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.mechatronics.2016.10.011",
+        "title": "Development and control of a unicycle robot with double flywheels",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "Ringbot monocycle robot with two legs: design and dynamics",
+      "single wheel balancing robot with leg mechanism dynamics and control",
+      "unicycle robot lateral balance using control moment gyroscope and reaction wheel dynamics",
+      "wheel-leg transformable quadruped robot that converts legs into wheels for hybrid locomotion",
+      "self-righting and fall recovery of a ball-balanced or legged wheeled robot pushing the ground with its legs",
+      "balance and posture control of legged robots survey of methods and future challenges",
+      "steering control of an underactuated unicycle robot by tilting roll angle and gyroscopic precession turning radius",
+      "acrobot underactuated two-link pendulum balancing control by state feedback of the second joint",
+      "ability of a large single wheel to climb over curbs, steps and speed bumps obstacle negotiation wheel diameter"
+    ],
+    "question": "monocycle ringbot robot with legs research and physics",
+    "topics": [
+      "Physics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/monocycle-ringbot-robot-with-legs-f204f4b3"
+  },
   "/multiple-time-scales-hiv-viral-16b2efa2": {
     "answered_at_utc": "2026-12-12T18:28:06.546Z",
     "first_seen_utc": "2026-12-12T19:07:22Z",
