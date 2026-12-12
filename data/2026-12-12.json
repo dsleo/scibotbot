@@ -1711,6 +1711,93 @@
     ],
     "url": "https://sci-bot.ru/what-would-be-a-better-0e48922c"
   },
+  "/what-would-be-the-best-5b2f05f7": {
+    "answered_at_utc": "2026-12-12T04:42:57.956Z",
+    "first_seen_utc": "2026-12-12T04:46:32Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.earscirev.2024.104958",
+        "title": "Geology from aeromagnetic data",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.cageo.2015.11.010",
+        "title": "Improving assessment of geological structure interpretation of magnetic data: An advanced data analytics approach",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.cageo.2021.104701",
+        "title": "3D geological structure inversion from Noddy-generated magnetic data using deep learning methods",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s10712-022-09752-x",
+        "title": "Potential-Field Filters for Gravity and Magnetic Interpretation: A Review",
+        "year": 2022
+      },
+      {
+        "doi": "10.1190/1.2357831",
+        "title": "Linear feature analysis for aeromagnetic data",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.earscirev.2024.104958",
+        "title": "Geology from aeromagnetic data",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s12665-024-11913-7",
+        "title": "Enhanced and multi-purpose analysis of aeromagnetic anomalies supported by topographic data",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11600-022-00937-x",
+        "title": "A Machine learning approach for the magnetic data interpretation of 2-D dipping dike",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s12040-022-02012-x",
+        "title": "Automatic inversion of magnetic anomalies caused by 2D listric fault sources with arbitrary magnetisation",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s11600-025-01537-1",
+        "title": "Edge recognition of magnetic anomaly source body based on convolutional neural networks in Red Sea Basin",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41598-025-30926-1",
+        "title": "Enhancing marine magnetic anomaly interpretation with anisotropic diffusion and deep transfer learning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11600-024-01494-1",
+        "title": "3D Euler deconvolution of irregularly spaced magnetic data on an uneven topographic surface",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "automated structural interpretation of aeromagnetic data using edge detection and lineament extraction",
+      "deep learning automatic interpretation of magnetic anomalies for geological structures and faults",
+      "comparison of edge detection filters for magnetic data structural boundaries tilt derivative theta map",
+      "automatic lineament extraction from aeromagnetic images using Hough transform and self-organizing maps",
+      "geology from aeromagnetic data review interpretation workflow",
+      "U-Net convolutional neural network segmentation of magnetic anomaly maps for fault and contact detection",
+      "machine learning automatic structural mapping using airborne magnetic data lineaments",
+      "automatic Euler deconvolution and structural index estimation for magnetic data fault mapping",
+      "self-organizing map and artificial neural network for magnetic anomaly interpretation and structural mapping",
+      "deep learning recognition of geological structures from aeromagnetic anomaly images",
+      "physics-informed machine learning for potential field geophysics structural interpretation uncertainty",
+      "automated lineament detection magnetic data deep learning semantic segmentation"
+    ],
+    "question": "What would be the best way to automate structural interpretation of aeromagnetic data?",
+    "topics": [
+      "Earth science",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/what-would-be-the-best-5b2f05f7"
+  },
   "/write-a-concise-technical-critique-2af0ba45": {
     "answered_at_utc": "2026-12-12T00:51:12.004Z",
     "first_seen_utc": "2026-12-12T00:55:56Z",
