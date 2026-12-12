@@ -653,6 +653,86 @@
     ],
     "url": "https://sci-bot.ru/clocks-modulo-m-on-finite-97df30fc"
   },
+  "/contexte-agricole-dans-le-bassin-fc34cfe9": {
+    "answered_at_utc": "2026-12-12T08:16:34.658Z",
+    "first_seen_utc": "2026-12-12T08:17:30Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1016/j.agwat.2021.106937",
+        "title": "Spatial and temporal variability of water stress risk in the Kebir Rhumel Basin, Algeria",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/19443994.2014.939856",
+        "title": "Characterization of the salinity of the alluvial aquifer in the upper valley of Wadi Rhumel (eastern Algeria)",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/15715124.2019.1628031",
+        "title": "Quality assessment of shallow groundwater for irrigation purposes in Tadjenanet – Chelghoum Laid area (Eastern Algeria)",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/19443994.2013.874702",
+        "title": "Risk assessment of agricultural pollution on groundwater quality in the high valley of Tadjenanet-Chelghoum Laid (Eastern Algeria)",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s00704-023-04660-5",
+        "title": "Highlighting climate change by applying statistical tests and climate indices to the temperature of Kébir Rhumel watershed, Algeria",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10113-025-02378-w",
+        "title": "Future water requirements of the wheat crop in Northern Algeria under climate change scenarios",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/1023697x.2011.10668219",
+        "title": "Temporal Variability in Sediment Concentration and Hysteresis in the Wadi Kebir Rhumel Basin of Algeria",
+        "year": 2011
+      },
+      {
+        "doi": "10.1051/lhb:2007027",
+        "title": "Les bassins hydrologiques de l’Algérie orientale : ressources en eau, aménagement et environnement",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.chemosphere.2018.11.193",
+        "title": "Assessment of water quality at the largest dam in Algeria (Beni Haroun Dam) and effects of irrigation on soil characteristics of agricultural lands",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s00704-024-04918-6",
+        "title": "Mapping of aridity in the Beni Haroun watershed, eastern Algeria",
+        "year": 2024
+      },
+      {
+        "doi": "10.5897/ajar09.603",
+        "title": "Farm diversity and crop growing practices in semi-arid regions: A case study of the Setif high plains in Algeria",
+        "year": 2012
+      },
+      {
+        "doi": "10.1684/sec.2009.0187",
+        "title": "Céréaliculture en sec et précipitations annuelles: le cas de l'Algérie du Nord",
+        "year": 2009
+      }
+    ],
+    "queries": [
+      "Quel est le contexte agricole et l'occupation des terres dans le bassin versant de la Kebir-Rhumel en Algérie ?",
+      "Comment l'irrigation et l'utilisation des eaux souterraines affectent-elles l'agriculture dans la plaine de Tadjenanet-Chelghoum Laid et la vallée du Rhumel ?",
+      "Quels sont les impacts de la sécheresse et du changement climatique sur les rendements céréaliers dans le bassin de la Kebir Rhumel en Algérie ?",
+      "Quelle est l'évolution de l'occupation du sol et de l'urbanisation des terres agricoles dans le bassin versant de la Kebir Rhumel ?",
+      "Comment le barrage de Beni Haroun et l'envasement des retenues affectent-ils la disponibilité de l'eau pour l'irrigation dans le Constantinois ?",
+      "Quels sont les systèmes de culture et les pratiques agricoles des Hautes Plaines constantinoises en Algérie, céréaliculture et élevage ovin ?"
+    ],
+    "question": "contexte agricole dans le bassin versant kebir-rhumel",
+    "topics": [
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/contexte-agricole-dans-le-bassin-fc34cfe9"
+  },
   "/cryogenicthermal-cycling-controller-using-plc-2d07241b": {
     "answered_at_utc": "2026-12-12T06:22:49.614Z",
     "first_seen_utc": "2026-12-12T06:27:00Z",
@@ -1118,6 +1198,112 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/drone-surveillance-27316ea2"
+  },
+  "/efuse-programming-feedback-circuits-and-07f75023": {
+    "answered_at_utc": "2026-12-12T08:13:41.355Z",
+    "first_seen_utc": "2026-12-12T08:17:30Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1109/cicc.2007.4405850",
+        "title": "Electrically Programmable Fuse (eFUSE): From Memory Redundancy to Autonomic Chips",
+        "year": 2007
+      },
+      {
+        "doi": "10.1109/irws.2008.4796148",
+        "title": "eFuse Design and Reliability",
+        "year": 2008
+      },
+      {
+        "doi": "10.1109/essder.2006.307680",
+        "title": "Analysis of a Novel Electrically Programmable Active Fuse for Advanced CMOS SOI One-Time Programmable Memory Applications",
+        "year": 2006
+      },
+      {
+        "doi": "10.1109/icsict.2016.7998984",
+        "title": "A low power self-turnoff program method for one-time programmable memory",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/cicc.2005.1568657",
+        "title": "A one time programming cell using more than two resistance levels of a polyfuse",
+        "year": null
+      },
+      {
+        "doi": "10.1109/ted.2019.2900282",
+        "title": "Antifuse OTP Cell in a Cross-Point Array by Advanced CMOS FinFET Process",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/ecticon.2011.5947785",
+        "title": "Design of 1-kbit antifuse OTP memory IP using dual program voltage and its measurement",
+        "year": 2011
+      },
+      {
+        "doi": "10.1109/led.2002.802657",
+        "title": "Electrically programmable fuse (eFUSE) using electromigration in silicides",
+        "year": 2002
+      },
+      {
+        "doi": "10.1109/irps.2014.6861135",
+        "title": "A voltage base electrothermal model for the interconnection and E-Fuse under the DC and pulse stresses",
+        "year": 2014
+      },
+      {
+        "doi": "10.1109/icsict49897.2020.9278016",
+        "title": "A Simple and Efficient Fuse-Trimming Circuit for Analog Design",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/bipol.2007.4351878",
+        "title": "Electrically Programmable Fuses for Analog and Mixed Signal Applications in Silicon Germanium BiCMOS Technologies",
+        "year": 2007
+      },
+      {
+        "doi": "10.1109/tvlsi.2011.2106808",
+        "title": "Embedded I/O PAD Circuit Design for OTP Memory Power-Switch Functionality",
+        "year": 2012
+      },
+      {
+        "doi": "10.1109/ted.2021.3074118",
+        "title": "An ESD-Protected, One-Time Programmable Memory Front-End Circuit for High-Voltage, Silicon-on-Insulator Technology",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/tcsii.2019.2908967",
+        "title": "Switching Event Detection and Self-Termination Programming Circuit for Energy Efficient ReRAM Memory Arrays",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/cstic.2017.7919737",
+        "title": "Reliability investigations on the programming currents of 28nm metal e-Fuse",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/vlsitsa60681.2024.10546348",
+        "title": "A New Ultra-Low Voltage Metal Fuse for High Density OTP Applications",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "electrically programmable fuse eFuse programming circuit with feedback control of fuse resistance",
+      "closed-loop feedback control of programming current and voltage for one-time programmable fuse in CMOS",
+      "program-verify scheme sensing fuse resistance after programming and repeating program pulses until target resistance reached for OTP memory",
+      "current mirror feedback limiting programming current in antifuse OTP memory array to prevent overstress",
+      "detecting completion of fuse blow by monitoring fuse current or voltage and automatically terminating the programming pulse",
+      "electromigration fuse programming physics positive feedback thermal runaway model for silicided polysilicon eFuse",
+      "eFuse macro circuit design with regulated program voltage generator compensating IR drop and local clamping in power grid",
+      "techniques to improve eFuse programming window and sensing margin in advanced CMOS technology nodes",
+      "fuse trimming circuit that compares fuse resistance with a target and feeds back to continue or stop programming for analog trimming applications",
+      "read circuit that clamps the voltage across a programmed fuse during sensing to avoid disturb and uses feedback amplifier for reference generation",
+      "program voltage switching circuit preventing disturb of unselected cells in OTP fuse memory array during programming"
+    ],
+    "question": "\"eFUSE programming feedback circuits and methods\"",
+    "topics": [
+      "Computer science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/efuse-programming-feedback-circuits-and-07f75023"
   },
   "/evidence-that-uncertainty-modulates-learning-4c1abd22": {
     "answered_at_utc": "2026-12-12T03:45:00.582Z",
