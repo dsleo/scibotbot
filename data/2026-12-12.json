@@ -1668,6 +1668,123 @@
     ],
     "url": "https://sci-bot.ru/iso17025-normes-laboratoire-exigence-accrditation-bc2c4373"
   },
+  "/meets-and-joins-of-lumpable-79980b31": {
+    "answered_at_utc": "2026-12-12T06:52:09.387Z",
+    "first_seen_utc": "2026-12-12T06:57:27Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1017/s002190020002876x",
+        "title": "Lumpability for non-irreducible finite markov chains",
+        "year": 1984
+      },
+      {
+        "doi": "10.1239/jap/1421763331",
+        "title": "Lumpings of Markov Chains, Entropy Rate Preservation, and Higher-Order Lumpability",
+        "year": 2014
+      },
+      {
+        "doi": "10.1080/03081087.2019.1572708",
+        "title": "On equitable partition of matrices and its applications",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.difgeo.2016.06.001",
+        "title": "Characterization of exact lumpability for vector fields on smooth manifolds",
+        "year": 2016
+      },
+      {
+        "doi": "10.1002/jgt.3190020104",
+        "title": "Graphs with unique maximal clumpings",
+        "year": 1978
+      },
+      {
+        "doi": "10.1016/s1571-0661(05)80750-9",
+        "title": "Exploiting Partial Symmetries for Markov Chain Aggregation",
+        "year": 2000
+      },
+      {
+        "doi": "10.1287/opre.25.6.1028",
+        "title": "Technical Note—An Eigenvector Condition for Markov Chain Lumpability",
+        "year": 1977
+      },
+      {
+        "doi": "10.1137/100819795",
+        "title": "Computation of Balanced Equivalence Relations and Their Lattice for a Coupled Cell Network",
+        "year": 2013
+      },
+      {
+        "doi": "10.1137/140980119",
+        "title": "Synchrony and Elementary Operations on Coupled Cell Networks",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/s0012-365x(97)00061-7",
+        "title": "Distributive laws for commuting equivalence relations",
+        "year": 1998
+      },
+      {
+        "doi": "10.1137/19m1283495",
+        "title": "Invariant Synchrony Subspaces of Sets of Matrices",
+        "year": 2020
+      },
+      {
+        "doi": "10.1017/s0021900200107338",
+        "title": "Exact and ordinary lumpability in finite Markov chains",
+        "year": 1994
+      },
+      {
+        "doi": "10.1016/s1571-0661(04)80371-2",
+        "title": "Greatest Bisimulations for Binary Methods",
+        "year": 2002
+      },
+      {
+        "doi": "10.1016/j.cosrev.2025.100802",
+        "title": "Information-theoretic reduction of Markov chains",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.artint.2014.05.007",
+        "title": "Logical characterizations of regular equivalence in weighted social networks",
+        "year": 2014
+      },
+      {
+        "doi": "10.1017/s0021900200101561",
+        "title": "A geometric invariant in weak lumpability of finite Markov chains",
+        "year": 1997
+      }
+    ],
+    "queries": [
+      "The set of lumpable partitions of a finite Markov chain forms a lattice closed under join and meet",
+      "join of two strongly lumpable partitions of a Markov chain is again lumpable",
+      "equitable partitions of a graph the set of equitable partitions is not closed under join or meet",
+      "equitable partition corresponds to an invariant subspace spanned by the characteristic vectors of the cells of the partition",
+      "exact lumpability as invariance of a subspace spanned by indicator functions of the partition under the Koopman or transfer operator",
+      "the coarsest lumpable partition exists because lumpable partitions are closed under join and the meet may fail to be lumpable",
+      "lattice of lumpable partitions for Markov chain aggregation join of lumpings is a lumping",
+      "Gurvits Ledoux linear algebra approach to lumpability of Markov chains invariant subspaces",
+      "unique maximal lumping of chemical reaction networks computed as the join of all consistent lumpings forward and backward bisimulation",
+      "balanced equivalence relations of a coupled cell network form a complete lattice join and meet of balanced relations",
+      "modular pairs in the lattice of partitions of a set Ore characterization commuting equivalence relations",
+      "two commuting equivalence relations generate the algebra of invariant functions of their intersection as the sum of the two invariant subspaces",
+      "algorithm to compute the lattice of synchrony subspaces of a coupled cell network join of two synchrony subspaces as a sum",
+      "ordinary and exact lumpability of stochastic matrices invariant partitions lattice coarsest lumping algorithm comparison",
+      "proof that the join of two lumpable partitions is lumpable and existence of the coarsest lumpable partition for a Markov chain",
+      "bisimulation relations are closed under union and composition so bisimulation equivalences form a complete lattice",
+      "universal coalgebra bisimulations are closed under arbitrary unions and the greatest bisimulation exists",
+      "coarse-graining of Markov chains via invariant subspaces of the Koopman operator spanned by indicator functions of a partition",
+      "survey of state space reduction for Markov chains by lumping and bisimulation with lattice of equivalence relations",
+      "regular equivalence relations in social networks do not form a lattice join and meet of regular equivalences",
+      "a partition is exactly lumpable if and only if the subspace spanned by the block indicator vectors is invariant under the transpose of the transition matrix",
+      "piecewise constant Koopman eigenfunctions indicator functions of a partition and lumpability of the dynamics"
+    ],
+    "question": "Meets and joins of lumpable partitions, equitable partitions and bisimulation equivalences, and invariant subspaces of block-constant functions\nAlready have: Kemeny et al. 1976, Finite Markov Chains; Buchholz 1994, Exact and ordinary lumpability in finite Markov chains; Derisavi et al. 2003, Optimal state-space lumping; Borgatti et al. 1989, The class of all regular equivalences; Godsil et al., Algebraic Graph Theory; Budišić et al. 2012, Applied Koopmanism; Johnson 1964, Distinguished rings of linear transformations; Boyd et al. 1999, Relations, residuals, regular interiors, and relative regular equivalence; Stewart 2007, The lattice of balanced equivalence relations of a coupled cell network.\n(1) For a finite discrete-time Markov chain, where is it proved that the strongly lumpable partitions are closed under the join, and what is printed about their meet (the set-theoretic intersection of two partitions)?\n(2) For two partitions of a finite set, when does the sum of the two spaces of block-constant functions equal the space of functions constant on the blocks of their intersection? Any characterisation in print.\n(3) For equitable partitions of graphs, bisimulation equivalences of transition systems or coalgebras, and regular equivalences of networks: what is known about when the intersection of two such equivalences is again one?\n(4) Where is an exact lumping described as an invariant subspace of the transfer (Koopman) operator spanned by block indicators, and is that used to prove lattice properties?\nCounts as an answer: the theorem or section with a short quote, per sub-question, or NOT FOUND.\nOutput rules: (A) answer each sub-question FOUND (citation + theorem / section number + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 30 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English.",
+    "topics": [
+      "Mathematics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/meets-and-joins-of-lumpable-79980b31"
+  },
   "/molecular-markers-its-lsu-atp6-e0ca5ce4": {
     "answered_at_utc": "2026-12-12T05:43:38.524Z",
     "first_seen_utc": "2026-12-12T05:46:53Z",
