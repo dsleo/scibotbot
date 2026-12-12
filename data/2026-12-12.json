@@ -516,6 +516,73 @@
     ],
     "url": "https://sci-bot.ru/quelle-est-lutilisation-recommande-de-dc7f3b98"
   },
+  "/verify-4-citing-claims-from-98eb5997": {
+    "answered_at_utc": "2026-12-12T01:47:18.156Z",
+    "first_seen_utc": "2026-12-12T01:56:06Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1002/cpch.35",
+        "title": "ALARM NMR for HTS Triage and Chemical Probe Validation",
+        "year": 2018
+      },
+      {
+        "doi": "10.1063/1.5095757",
+        "title": "Understanding the methyl-TROSY effect over a wide range of magnetic fields",
+        "year": 2019
+      },
+      {
+        "doi": "10.1021/ja030153x",
+        "title": "Cross-Correlated Relaxation Enhanced 1H−13C NMR Spectroscopy of Methyl Groups in Very High Molecular Weight Proteins and Protein Complexes",
+        "year": 2003
+      },
+      {
+        "doi": "10.1073/pnas.94.23.12366",
+        "title": "Attenuated\n            T\n            2\n            relaxation by mutual cancellation of dipole–dipole coupling and chemical shift anisotropy indicates an avenue to NMR structures of very large biological macromolecules in solution",
+        "year": 1997
+      },
+      {
+        "doi": "10.1023/a:1008393201236",
+        "title": "A robust and cost-effective method for the production of Val, Leu, Ile (δ1) methyl-protonated 15N-, 13C-, 2H-labeled proteins",
+        "year": 1999
+      },
+      {
+        "doi": "10.1021/ja000350l",
+        "title": "NMR-Based Screening of Proteins Containing 13C-Labeled Methyl Groups",
+        "year": 2000
+      },
+      {
+        "doi": "10.1007/s10858-005-4425-x",
+        "title": "SOFAST-HMQC Experiments for Recording Two-dimensional Deteronuclear Correlation Spectra of Proteins within a Few Seconds",
+        "year": 2005
+      },
+      {
+        "doi": "10.1021/ja0455547",
+        "title": "ALARM NMR:  A Rapid and Robust Experimental Method To Detect Reactive False Positives in Biochemical Screens",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.pnmrs.2019.09.004",
+        "title": "Methyl TROSY spectroscopy: A versatile NMR approach to study challenging biological systems",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s10858-021-00357-x",
+        "title": "A simple and cost-effective protocol for high-yield expression of deuterated and selectively isoleucine/leucine/valine methyl protonated proteins in Escherichia coli grown in shaker flasks",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "Transverse relaxation-optimized spectroscopy TROSY for methyl groups in large proteins",
+      "Cell-free protein synthesis selective 13C labeling of isoleucine valine leucine using alpha-ketobutyrate and alpha-ketoisovalerate"
+    ],
+    "question": "Verify 4 citing claims from Dahlin et al. (2018), Curr. Protoc. Chem. Biol. 10:91-117 (DOI: 10.1002/cpch.35) against the cited primary papers. Classify each as Supported, Partially Supported, Unsupported, or Contradicted with exact values or quotes.\n\n1. Tugarinov et al. (JACS 2003, 125:10420; 10.1021/ja030153x) and Pervushin et al. (PNAS 1997, 94:12366; 10.1073/pnas.94.23.12366): \"Notably, conventional HMQC pulse sequences of methyl groups take advantage of transverse relaxation-optimized spectroscopy (TROSY) for enhanced spectral sensitivity and resolution, though this effect is most pronounced at higher magnetic fields.\" Check whether methyl-TROSY HMQC is field-dependent or field-independent versus 15N amide TROSY.\n\n2. Goto et al. (J. Biomol. NMR 1999, 13:369; 10.1023/a:1008393201236) and Hajduk et al. (JACS 2000, 122:7898): \"the addition of 13C-labeled amino acid precursors such as [3-13C]-alpha-ketobutyrate (isoleucine precursor) and [3,3-13C]-alpha-ketoisovalerate (valine, leucine precursor) to the culture medium.\" Check the exact 13C-labeling positions and precursor names in both papers.\n\n3. Schanda et al. (J. Biomol. NMR 2005, 33:199; 10.1007/s10858-005-4425-x): \"Note that SOFAST versions of HMQC are able to increase signal sensitivity up to 50%, making data acquisition even faster.\" Check which nucleus Schanda et al. studied and the exact sensitivity gain reported.\n\n4. Huth et al. (JACS 2005, 127:217; 10.1021/ja0455547): \"the La antigen reporter protein is grossly stable between pH 6.0 and 9.5\" and \"the C245 residue appears to be more reactive than C232, and chemical shifts nearest C245 (i.e., L249) may be more pronounced at lower compound concentrations.\" Check whether Huth et al. reported pH 6.0-9.5 stability and higher C245 reactivity over C232.\n\nIf any cited paper or full text is unreadable or unavailable, state that explicitly rather than guessing.",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-citing-claims-from-98eb5997"
+  },
   "/what-is-costens-syndrome-in-f9093cc8": {
     "answered_at_utc": "2026-12-12T00:32:42.297Z",
     "first_seen_utc": "2026-12-12T00:35:54Z",
@@ -709,6 +776,85 @@
       "Psychology"
     ],
     "url": "https://sci-bot.ru/what-is-the-relationship-between-e4615b43"
+  },
+  "/what-would-be-a-better-0e48922c": {
+    "answered_at_utc": "2026-12-12T01:55:41.152Z",
+    "first_seen_utc": "2026-12-12T01:56:06Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1519/00124278-200502000-00025",
+        "title": "DYNAMIC AND ELECTROMYOGRAPHICAL ANALYSIS IN VARIANTS OF PUSH-UP EXERCISE",
+        "year": 2005
+      },
+      {
+        "doi": "10.1249/01.mss.0000477729.68655.1b",
+        "title": "Traditional Vs. Suspended Push-up Muscle Activation In Collegiate Female Soccer Players And Gymnasts",
+        "year": 2015
+      },
+      {
+        "doi": "10.1589/jpts.28.446",
+        "title": "Effect of the push-up exercise at different palmar width on muscle activities",
+        "year": 2016
+      },
+      {
+        "doi": "10.2478/hukin-2013-0070",
+        "title": "Electromyographic Comparison of Traditional and Suspension Push-Ups",
+        "year": 2013
+      },
+      {
+        "doi": "10.1519/00124278-200508000-00024",
+        "title": "COMPARISON OF MUSCLE ACTIVATION USING VARIOUS HAND POSITIONS DURING THE PUSH-UP EXERCISE",
+        "year": 2005
+      },
+      {
+        "doi": "10.1007/s40279-025-02344-w",
+        "title": "The Resistance Training Dose Response: Meta-Regressions Exploring the Effects of Weekly Volume and Frequency on Muscle Hypertrophy and Strength Gains",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jesf.2017.06.003",
+        "title": "Low-load bench press and push-up induce similar muscle hypertrophy and strength gain",
+        "year": 2017
+      },
+      {
+        "doi": "10.1519/ssc.0b013e3181d81c29",
+        "title": "Is Unstable Surface Training Advisable for Healthy Adults?",
+        "year": 2010
+      },
+      {
+        "doi": "10.1519/ssc.0b013e318297c1c4",
+        "title": "Advanced Loading Variations in the Push-up Exercise",
+        "year": 2013
+      },
+      {
+        "doi": "10.4085/1062-6050-50.9.09",
+        "title": "Selective Activation of Shoulder, Trunk, and Arm Muscles: A Comparative Analysis of Different Push-Up Variants",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/14763141.2018.1472293",
+        "title": "Muscle activation in suspension training: a systematic review",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "How does muscle activation differ between ring push-ups and standard push-ups?",
+      "How do push-ups performed on gymnastics rings change muscle activation in the chest, shoulders and triceps?",
+      "Do suspension trainer push-ups increase core and upper-body muscle activation compared with regular push-ups?",
+      "How does the archer push-up change muscle activity compared with a standard push-up?",
+      "What training variables drive muscle hypertrophy, especially mechanical tension and progressive overload?",
+      "Does adding external weight to push-ups increase chest and triceps muscle size and strength?",
+      "Does unstable surface training reduce force output and limit muscle hypertrophy compared with stable heavy resistance training?",
+      "How much load does a one-arm push-up place on the working arm compared with a two-arm push-up?",
+      "How does unilateral loading during a push-up affect activation of the pectoralis major and triceps?",
+      "What happens to shoulder and elbow stability when performing push-ups on gymnastics rings?"
+    ],
+    "question": "what would be a better progressive overload going from ring push ups to weighted ring push ups or going to ring archer push ups if i am looking for push chain (triceps, shoulders, chest) muscles hypertrophy",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/what-would-be-a-better-0e48922c"
   },
   "/write-a-concise-technical-critique-2af0ba45": {
     "answered_at_utc": "2026-12-12T00:51:12.004Z",
