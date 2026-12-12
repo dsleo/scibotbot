@@ -538,6 +538,92 @@
     ],
     "url": "https://sci-bot.ru/chinese-mnes-in-south-east-f479c831"
   },
+  "/cryogenicthermal-cycling-controller-using-plc-2d07241b": {
+    "answered_at_utc": "2026-12-12T06:22:49.614Z",
+    "first_seen_utc": "2026-12-12T06:27:00Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s42835-024-01978-6",
+        "title": "Design of a Multi-Channel PID Temperature Control System Based on PLC and Internet of Things (IOT)",
+        "year": 2024
+      },
+      {
+        "doi": "10.1134/s0020441215010261",
+        "title": "A laboratory thermocycling installation for test operation in a wide temperature range",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/i2mtc.2016.7520326",
+        "title": "A thermoelectric module thermal-cycling testing platform with automated measurement capabilities",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s11630-023-1762-6",
+        "title": "A Review on the Precise Control of the Liquid Nitrogen Supplying System in Transonic Cryogenic Wind Tunnel",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.fusengdes.2025.115174",
+        "title": "Improvement of reliability in long-term operation of the LHD cryogenic system",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.microrel.2017.07.090",
+        "title": "A newly developed rapid uniform thermal cycle test system for electronic components",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/ecai.2018.8678933",
+        "title": "Temperature Control System for Accelerated Aging Tests on Printed Circuit Boards",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/tasc.2024.3356479",
+        "title": "Design of Control System for the Super-X Test Facility",
+        "year": 2024
+      },
+      {
+        "doi": "10.1088/1757-899x/755/1/012144",
+        "title": "Control and Commissioning of a Subcooled Helium Cryogenic Testing Platform with Cold Compressors",
+        "year": 2020
+      },
+      {
+        "doi": "10.1051/matecconf/201710003031",
+        "title": "The PLC-based Industrial Temperature Control System: Design and Implementation",
+        "year": 2017
+      },
+      {
+        "doi": "10.4028/www.scientific.net/amm.148-149.413",
+        "title": "The Design of Temperature Control System in Climatic Chamber Based on PLC and PC",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.coco.2022.101180",
+        "title": "Effects of cryo-thermal cycling on interlaminar shear strength and thermal expansion coefficient of carbon fiber/graphene oxide-modified epoxy composites",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.ijhydene.2024.03.018",
+        "title": "Design of ultra-efficient and automatically temperature-variable cycle (TVC) Sieverts apparatus for testing sorption properties of hydrogen storage materials",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Design of a PLC-based control system for a cryogenic thermal cycling test facility",
+      "Automated thermal cycling test rig for cryogenic temperature cycling of materials and components",
+      "PLC-based monitoring and control system for cryogenic test facility using liquid nitrogen cooling",
+      "Programmable logic controller based automatic thermal shock and temperature cycling test system for electronic components",
+      "PLC control system for temperature regulation of a cryostat with superconducting magnet and helium refrigeration",
+      "Design and implementation of PLC and SCADA based automated temperature cycling test bench with PID control and HMI",
+      "Effect of cryogenic thermal cycling on damage and properties of carbon fiber composite laminates"
+    ],
+    "question": "Cryogenic/Thermal Cycling Controller using plc",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/cryogenicthermal-cycling-controller-using-plc-2d07241b"
+  },
   "/does-bonesmashing-work-58241969": {
     "answered_at_utc": "2026-12-12T04:06:48.478Z",
     "first_seen_utc": "2026-12-12T04:16:41Z",
@@ -2135,6 +2221,101 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/verify-4-citing-claims-from-98eb5997"
+  },
+  "/what-are-chemical-compounds-that-0b6a6420": {
+    "answered_at_utc": "2026-12-12T06:18:10.990Z",
+    "first_seen_utc": "2026-12-12T06:27:00Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.mcn.2026.104076",
+        "title": "Pharmacological regulation of adult brain neuroplasticity: Synergistic roles of neuropeptide signaling, psychedelics, and synaptic modulators",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.neuropharm.2017.09.003",
+        "title": "Chronic fluoxetine administration enhances synaptic plasticity and increases functional dynamics in hippocampal CA3-CA1 synapses",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.biopsych.2021.02.037",
+        "title": "Translating Ketamine’s Rapid Neuroplastic Effects From Animals to Humans",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.biopsych.2021.03.014",
+        "title": "Ketamine for a Boost of Neural Plasticity: How, but Also When?",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41583-025-01019-9",
+        "title": "Psilocybin shapes neural plasticity in selective brain networks",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.neuron.2021.06.008",
+        "title": "Psilocybin induces rapid and persistent growth of dendritic spines in frontal cortex in vivo",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/npp.2010.41",
+        "title": "Lithium-Induced Gray Matter Volume Increase As a Neural Correlate of Treatment Response in Bipolar Disorder: A Longitudinal Brain Imaging Study",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.biopsych.2010.01.022",
+        "title": "The N-Methyl-D-Aspartate Receptor Co-agonist D-Cycloserine Facilitates Declarative Learning and Hippocampal Activity in Humans",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.neuropharm.2025.110527",
+        "title": "The neuroprotective effects of N-acetylcysteine in psychiatric and neurodegenerative disorders: From modulation of glutamatergic transmission to restoration of synaptic plasticity",
+        "year": 2025
+      },
+      {
+        "doi": "10.1371/journal.pone.0031211",
+        "title": "Curcumin Enhances Neurogenesis and Cognition in Aged Rats: Implications for Transcriptional Interactions Related to Growth and Synaptic Plasticity",
+        "year": 2012
+      },
+      {
+        "doi": "10.1002/mnfr.200900201",
+        "title": "Dietary ω‐3 fatty acid supplementation for optimizing neuronal structure and function",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.neubiorev.2025.106132",
+        "title": "Neuroplasticity and psychedelics: A comprehensive examination of classic and non-classic compounds in pre and clinical models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41583-024-00876-0",
+        "title": "Structural neural plasticity evoked by rapid-acting antidepressant interventions",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41380-023-02322-6",
+        "title": "The role of polyunsaturated fatty acids in the neurobiology of major depressive disorder and suicide risk",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Which pharmacological and natural compounds have been shown to enhance neuroplasticity in the human brain?",
+      "Does fluoxetine enhance adult hippocampal neurogenesis and synaptic plasticity?",
+      "Does ketamine increase synaptic density and dendritic spine plasticity in the human brain?",
+      "Does psilocybin increase cortical dendritic spine density and synaptic plasticity?",
+      "Does lithium increase hippocampal neurogenesis and grey matter volume?",
+      "Does D-cycloserine enhance learning and neuroplasticity by acting at the NMDA receptor glycine site?",
+      "Does N-acetylcysteine promote neuroplasticity and synaptic plasticity through glutathione and BDNF pathways?",
+      "Does curcumin enhance hippocampal neurogenesis and brain-derived neurotrophic factor levels?",
+      "Do omega-3 polyunsaturated fatty acids enhance synaptic plasticity and adult neurogenesis?",
+      "Does SSRI treatment increase synaptic density in patients with depression measured by SV2A PET?"
+    ],
+    "question": "what are chemical compounds that have been proven to enhance neuroplasticity",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/what-are-chemical-compounds-that-0b6a6420"
   },
   "/what-is-costens-syndrome-in-f9093cc8": {
     "answered_at_utc": "2026-12-12T00:32:42.297Z",
