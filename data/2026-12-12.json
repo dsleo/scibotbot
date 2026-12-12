@@ -4057,5 +4057,91 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/write-a-concise-technical-critique-a44b5b75"
+  },
+  "/write-a-report-citing-5-12aaf6ad": {
+    "answered_at_utc": "2026-12-12T08:26:44.373Z",
+    "first_seen_utc": "2026-12-12T08:27:49Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1073/pnas.1510028112",
+        "title": "Low-cost solution to the grid reliability problem with 100% penetration of intermittent wind, water, and solar for all purposes",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/pvsc59419.2025.11132530",
+        "title": "A Possible Solar/Wind Dominant Zero-Carbon Electricity Grid in Texas",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.renene.2019.07.043",
+        "title": "Storage requirements for high grid penetration of wind and solar power for the MISO region of North America: A case study",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jpowsour.2018.11.084",
+        "title": "Least cost combinations of solar power, wind power, and energy storage system for powering large-scale grid",
+        "year": 2019
+      },
+      {
+        "doi": "10.1039/c7ee03029k",
+        "title": "Geophysical constraints on the reliability of solar and wind power in the United States",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41586-025-09266-7",
+        "title": "Strategies for climate-resilient global wind and solar power systems",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41560-024-01640-5",
+        "title": "Temporally compounding energy droughts in European electricity systems with hydropower",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.enconman.2025.120399",
+        "title": "Firm wind and solar photovoltaic power with proactive curtailment: A European analysis",
+        "year": 2026
+      },
+      {
+        "doi": "10.1002/wene.376",
+        "title": "Addressing technical challenges in 100% variable inverter‐based renewable energy power systems",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/access.2025.3558772",
+        "title": "Toward 100% Renewable Power Grids: A Review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.est.2022.104774",
+        "title": "Can a fully renewable system with storage cost-effectively cover the total demand of a big scale standalone grid? Analysis of three scenarios applied to the Grand Canary Island, Spain by 2040",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.isci.2020.101484",
+        "title": "Effects of Deep Reductions in Energy Storage Costs on Highly Reliable Wind and Solar Electricity Systems",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.renene.2011.02.009",
+        "title": "Reduced storage and balancing needs in a fully renewable European power system with excess wind and solar power generation",
+        "year": 2011
+      }
+    ],
+    "queries": [
+      "Can a national power grid be powered entirely by wind and solar with minimal storage and no gas firming?",
+      "Seasonal energy storage requirements for a fully renewable wind and solar electricity system with limited hydropower availability",
+      "Geophysical constraints on the reliability of solar and wind power worldwide and the need for seasonal storage",
+      "Dark doldrums wind drought events that challenge a wind and solar only power system without firm capacity",
+      "Can a power system operate with 100% inverter-based wind and solar generation without synchronous machines and what grid-forming controls are needed",
+      "Hydrogen seasonal storage versus overbuilding generation to balance a fully renewable wind and solar electricity system across years"
+    ],
+    "question": "Write a report citing 5 sources explaining the viability of running a nationwide power grid on only wind and solar, with no gas firming and 1.5% hydro and pumped hydro.",
+    "topics": [
+      "Earth science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/write-a-report-citing-5-12aaf6ad"
   }
 }
