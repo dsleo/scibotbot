@@ -3685,6 +3685,89 @@
     ],
     "url": "https://sci-bot.ru/impacts-of-pm25-air-pollution-dfc8032a"
   },
+  "/is-it-better-for-children-9e688ea0": {
+    "answered_at_utc": "2026-12-12T14:20:40.188Z",
+    "first_seen_utc": "2026-12-12T14:29:20Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1080/09243453.2016.1190385",
+        "title": "School size and student achievement: a longitudinal analysis",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.econedurev.2016.03.007",
+        "title": "Are all schools created equal? Learning environments in small and large public high schools in New York City",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.edurev.2006.03.001",
+        "title": "Does secondary school size make a difference?",
+        "year": 2006
+      },
+      {
+        "doi": "10.1111/j.1540-6237.2007.00483.x",
+        "title": "Smaller Isn't Always Better: School Size and School Participation Among Young People*",
+        "year": 2007
+      },
+      {
+        "doi": "10.3102/01623737019003205",
+        "title": "High School Size: Which Works Best and for Whom?",
+        "year": 1997
+      },
+      {
+        "doi": "10.2307/1163470",
+        "title": "School Size in Chicago Elementary Schools: Effects on Teachers' Attitudes and Students' Achievement",
+        "year": 2000
+      },
+      {
+        "doi": "10.1093/cs/22.2.69",
+        "title": "School Size and Middle School Students' Perceptions of the School Environment",
+        "year": 2000
+      },
+      {
+        "doi": "10.3102/01623737013002189",
+        "title": "School Size, Characteristics, and Outcomes",
+        "year": 1991
+      },
+      {
+        "doi": "10.1007/s12144-023-05164-1",
+        "title": "Relationship between school connectedness and psychological well-being in adolescents: a meta-analysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/13504851.2025.2559404",
+        "title": "Beyond academic achievement: class size and distress in early school years",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/09645292.2023.2239526",
+        "title": "Do small high schools affect rates of risky health behaviors and poor mental health among low-income teenagers? Evidence from New York city",
+        "year": 2023
+      },
+      {
+        "doi": "10.3102/01623737022002147",
+        "title": "Inside Large and Small High Schools: Curriculum and Social Relations",
+        "year": 2000
+      },
+      {
+        "doi": "10.1111/j.0038-4941.2004.00275.x",
+        "title": "School Size and the Interpersonal Side of Education: An Examination of Race/Ethnicity and Organizational Context*",
+        "year": 2004
+      }
+    ],
+    "queries": [
+      "How does school size affect children's academic achievement, social outcomes, and well-being in small versus large schools?",
+      "Recent meta-analysis of school size and student academic achievement, wellbeing, and social outcomes",
+      "School size and adolescent mental health, bullying, and school safety: recent empirical evidence",
+      "How does attending a very large high school affect students' sense of belonging and psychological wellbeing compared with a small school?"
+    ],
+    "question": "Is it better for children to study in a big school or a small school?",
+    "topics": [
+      "Education"
+    ],
+    "url": "https://sci-bot.ru/is-it-better-for-children-9e688ea0"
+  },
   "/iso17025-normes-laboratoire-exigence-accrditation-bc2c4373": {
     "answered_at_utc": "2026-12-12T01:16:48.733Z",
     "first_seen_utc": "2026-12-12T01:25:56Z",
@@ -7537,6 +7620,69 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/what-would-be-the-best-5b2f05f7"
+  },
+  "/write-a-concise-quantitative-critique-d085200e": {
+    "answered_at_utc": "2026-12-12T14:28:33.430Z",
+    "first_seen_utc": "2026-12-12T14:29:20Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1126/sciadv.1600663",
+        "title": "A dynamic hydrophobic core orchestrates allostery in protein kinases",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/s0076-6879(01)39315-1",
+        "title": "Nuclear Magnetic Resonance Methods for Quantifying Microsecond-to-Millisecond Motions in Biological Macromolecules",
+        "year": 2001
+      },
+      {
+        "doi": "10.1007/s10858-011-9589-y",
+        "title": "GUARDD: user-friendly MATLAB software for rigorous analysis of CPMG RD NMR data",
+        "year": 2012
+      },
+      {
+        "doi": "10.1021/acs.biochem.8b00370",
+        "title": "General Expressions for Carr–Purcell–Meiboom–Gill Relaxation Dispersion for N-Site Chemical Exchange",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.jmr.2014.02.023",
+        "title": "An exact solution for R2,eff in CPMG experiments in the case of two site chemical exchange",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.jmr.2006.01.010",
+        "title": "Faithful estimation of dynamics parameters from CPMG relaxation dispersion measurements",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.jmr.2020.106846",
+        "title": "Algebraic expressions for Carr-Purcell-Meiboom-Gill relaxation dispersion for N-site chemical exchange",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s10858-025-00474-x",
+        "title": "An optimized 13C single-quantum CPMG relaxation dispersion experiment for investigating microsecond-to-millisecond timescale dynamics in large proteins",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Kim 2017 Science Advances CPMG relaxation dispersion equation ATPgammaN PLN1-19 two-point Rex estimator",
+      "\"A\" 2017 Sci Adv 3 e1600663 Kim CPMG ATPgammaN",
+      "Exact two-site Carver-Richards equation for CPMG relaxation dispersion and definition of eta plus minus psi zeta",
+      "Carver Richards exact CPMG relaxation dispersion equation with D plus D minus and eta plus eta minus definitions in protein NMR",
+      "\"eta_plus\" \"D_plus\" Carver Richards CPMG equation two-site exchange",
+      "Review of CPMG relaxation dispersion theory for two-site exchange including Carver-Richards psi zeta parameters and fast exchange Luz Meiboom",
+      "Kempf Loria 2003 protein dynamics CPMG relaxation dispersion methods review equations",
+      "Korzhnev 2004 multiple quantum Carr-Purcell-Meiboom-Gill relaxation dispersion equation all time scales"
+    ],
+    "question": "Write a concise quantitative critique of the CPMG relaxation dispersion equations and two-point Rex estimator in Kim et al. (2017), Sci. Adv. 3:e1600663 (10.1126/sciadv.1600663), using Palmer, Kroenke & Loria (2001, 10.1016/s0076-6879(01)39315-1) and Kleckner & Foster (2012, 10.1007/s10858-011-9589-y). Keep the response brief and focused strictly on these 2 CPMG items; if a cited paper cannot be read in full, state \"UNREADABLE IN FULL\".\n\n1. Truncated Carver-Richards eta equation: \n𝐼\n𝑛\n𝑀\n𝑎\n𝑡\n𝑒\n𝑟\n𝑖\n𝑎\n𝑙\n𝑠\n𝑎\n𝑛\n𝑑\n𝑀\n𝑒\n𝑡\nℎ\n𝑜\n𝑑\n𝑠\n,\n𝐾\n𝑖\n𝑚\n𝑒\n𝑡\n𝑎\n𝑙\n.\n𝑝\n𝑟\n𝑖\n𝑛\n𝑡\n𝑒\n𝑡\n𝑎\n(\n+\n/\n−\n)\n=\n(\n𝑡\n𝑎\n𝑢\n𝑐\n𝑝\n/\n2\n)\n(\n(\n𝑝\n𝑠\n𝑖\n2\n+\n𝑥\n𝑖\n2\n)\n(\n1\n/\n2\n)\n)\n(\n1\n/\n2\n)\n(\n𝑑\n𝑟\n𝑜\n𝑝\n𝑝\n𝑖\n𝑛\n𝑔\n+\n/\n−\n𝑝\n𝑠\n𝑖\n𝑖\n𝑛\n𝑠\n𝑖\n𝑑\n𝑒\n𝑡\nℎ\n𝑒\n𝑟\n𝑎\n𝑑\n𝑖\n𝑐\n𝑎\n𝑙\n𝑎\n𝑛\n𝑑\n𝑢\n𝑠\n𝑖\n𝑛\n𝑔\n1\n/\n2\n𝑖\n𝑛\n𝑠\n𝑡\n𝑒\n𝑎\n𝑑\n𝑜\n𝑓\n1\n/\n𝑠\n𝑞\n𝑟\n𝑡\n(\n2\n)\n)\n𝑎\n𝑛\n𝑑\n𝑤\n𝑟\n𝑖\n𝑡\n𝑒\n𝑅\n2\n(\n1\n/\n𝑡\n𝑎\n𝑢\n𝑐\n)\n𝑖\n𝑛\n𝑠\n𝑡\n𝑒\n𝑎\n𝑑\n𝑜\n𝑓\n𝑅\n2\n(\n1\n/\n𝑡\n𝑎\n𝑢\n𝑐\n𝑝\n)\n.\n𝑆\nℎ\n𝑜\n𝑤\n𝑚\n𝑎\n𝑡\nℎ\n𝑒\n𝑚\n𝑎\n𝑡\n𝑖\n𝑐\n𝑎\n𝑙\n𝑙\n𝑦\nℎ\n𝑜\n𝑤\n𝑑\n𝑟\n𝑜\n𝑝\n𝑝\n𝑖\n𝑛\n𝑔\n+\n/\n−\n𝑝\n𝑠\n𝑖\n𝑐\n𝑜\n𝑙\n𝑙\n𝑎\n𝑝\n𝑠\n𝑒\n𝑠\n𝑒\n𝑡\n𝑎\n(\n+\n)\n=\n𝑒\n𝑡\n𝑎\n(\n−\n)\n𝑎\n𝑛\n𝑑\n𝑞\n𝑢\n𝑎\n𝑛\n𝑡\n𝑖\n𝑓\n𝑦\n𝑡\nℎ\n𝑒\n𝑟\n𝑒\n𝑠\n𝑢\n𝑙\n𝑡\n𝑖\n𝑛\n𝑔\n𝑒\n𝑟\n𝑟\n𝑜\n𝑟\n𝑖\n𝑛\n𝑅\n𝑒\n𝑥\n𝑎\n𝑡\n𝑘\n𝑒\n𝑥\n=\n2500\n𝑠\n−\n1\n(\n𝑤\nℎ\n𝑖\n𝑙\n𝑒\n𝑛\n𝑜\n𝑡\n𝑖\n𝑛\n𝑔\n𝑤\nℎ\n𝑒\n𝑡\nℎ\n𝑒\n𝑟\n𝐺\n𝑈\n𝐴\n𝑅\n𝐷\n𝐷\n𝑖\n𝑚\n𝑝\n𝑙\n𝑒\n𝑚\n𝑒\n𝑛\n𝑡\n𝑠\n𝑡\nℎ\n𝑒\n𝑐\n𝑜\n𝑟\n𝑟\n𝑒\n𝑐\n𝑡\n𝑒\n𝑞\n𝑢\n𝑎\n𝑡\n𝑖\n𝑜\n𝑛\n)\nInMaterialsandMethods,Kimetal.printeta(+/−)=(taucp/2)((psi\n2\n+xi\n2\n)\n(\n1/2))\n(\n1/2)(dropping+/−psiinsidetheradicalandusing1/2insteadof1/sqrt(2))andwriteR2(1/tauc)insteadofR2(1/taucp).Showmathematicallyhowdropping+/−psicollapseseta(+)=eta(−)andquantifytheresultingerrorinRexatkex=2500s\n−\n1(whilenotingwhetherGUARDDimplementsthecorrectequation).\n\n2. Two-point Rex underestimation: For ATPgammaN/PLN1-19, Kim et al. estimate Rex from taucp = 1 ms (nuCPMG = 500 Hz) and taucp = 20 ms (nuCPMG = 25 Hz, T = 40 ms, a single spin echo). Using the fast-exchange Luz-Meiboom expression at kex = 2500 +/- 300 s^-1, calculate the exact fraction of true Rex missed by this two-point estimator.",
+    "topics": [
+      "Physics",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/write-a-concise-quantitative-critique-d085200e"
   },
   "/write-a-concise-technical-critique-2af0ba45": {
     "answered_at_utc": "2026-12-12T00:51:12.004Z",
