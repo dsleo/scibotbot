@@ -531,6 +531,172 @@
     ],
     "url": "https://sci-bot.ru/cadre-dvaluation-de-la-gouvernance-96282fca"
   },
+  "/checking-a-third-party-lean-33480f4a": {
+    "answered_at_utc": "2026-12-12T11:32:58.494Z",
+    "first_seen_utc": "2026-12-12T11:38:13Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1145/3372885.3373824",
+        "title": "The lean mathematical library",
+        "year": 2020
+      },
+      {
+        "doi": "10.1145/3372885.3373826",
+        "title": "A formal proof of the independence of the continuum hypothesis",
+        "year": 2020
+      },
+      {
+        "doi": "10.1145/3110278",
+        "title": "A metaprogramming framework for formal verification",
+        "year": 2017
+      },
+      {
+        "doi": "10.1145/3372885.3373827",
+        "title": "Exploration of neural machine translation in autoformalization of mathematics in Mizar",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/icse-nier66352.2025.00006",
+        "title": "AI-Assisted Autoformalization of Combinatorics Problems in Proof Assistants",
+        "year": 2025
+      },
+      {
+        "doi": "10.1145/3371076",
+        "title": "Coq Coq correct! verification of type checking and erasure for Coq, in Coq",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/ms.2021.3073045",
+        "title": "Reproducible Builds: Increasing the Integrity of Software Supply Chains",
+        "year": 2022
+      },
+      {
+        "doi": "10.1093/philmat/nkn014",
+        "title": "The Epistemological Status of Computer-Assisted Proofs",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.jal.2005.10.010",
+        "title": "Supporting the formal verification of mathematical texts",
+        "year": 2006
+      },
+      {
+        "doi": "10.1093/jigpal/9.1.1",
+        "title": "How to avoid the formal verification of a theorem prover",
+        "year": 2001
+      },
+      {
+        "doi": "10.1007/s10817-016-9380-6",
+        "title": "A Semantic Framework for Proof Evidence",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s10817-021-09604-0",
+        "title": "Experiences from Exporting Major Proof Assistant Libraries",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jlamp.2020.100530",
+        "title": "A verified proof checker for higher-order logic",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s10009-022-00690-y",
+        "title": "Verified Propagation Redundancy and Compositional UNSAT Checking in CakeML",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/00029890.2025.2571375",
+        "title": "Chain Bounding, the Leanest Proof of Zorn’s Lemma, and an Illustration of Computerized Proof Formalization",
+        "year": 2025
+      },
+      {
+        "doi": "10.1145/2591012",
+        "title": "Formally verified mathematics",
+        "year": 2014
+      },
+      {
+        "doi": "10.1039/d3dd00077j",
+        "title": "Formalizing chemical physics using the Lean theorem prover",
+        "year": 2024
+      },
+      {
+        "doi": "10.1561/2500000045",
+        "title": "QED at Large: A Survey of Engineering of Formally Verified Software",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s10817-025-09743-8",
+        "title": "Candle: A Verified Implementation of HOL Light (Extended Version)",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/philmat/nkv008",
+        "title": "A Problem with the Dependence of Informal Proofs on Formal Proofs",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/978-3-030-53518-6_1",
+        "title": "A Promising Path Towards Autoformalization and General Artificial Intelligence",
+        "year": 2020
+      },
+      {
+        "doi": "10.1365/s13291-020-00221-1",
+        "title": "Formalising Mathematics – in Praxis; A Mathematician’s First Experiences with Isabelle/HOL and the Why and How of Getting Started",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/00268976.2025.2539421",
+        "title": "Benchmarking energy calculations using formal proofs",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/arith58626.2023.00026",
+        "title": "Slimmer Formal Proofs for Mathematical Libraries",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.entcs.2015.04.004",
+        "title": "A Framework for Developing Stand-Alone Certifiers",
+        "year": 2015
+      },
+      {
+        "doi": "10.1145/888251.888276",
+        "title": "Foundational proof checkers with small witnesses",
+        "year": 2003
+      }
+    ],
+    "queries": [
+      "checking a third-party Lean 4 Mathlib proof offline with independent kernel re-checking",
+      "The Lean 4 theorem prover and programming language architecture and kernel implementation",
+      "Metamath Zero verified verifier small trusted kernel for proof checking",
+      "de Bruijn criterion trusted kernel independent proof checking for interactive theorem provers",
+      "Leonardo de Moura Sebastian Ullrich Lean 4 theorem prover release paper CADE",
+      "autoformalization translating informal mathematical statements into formal proof assistant statements with large language models",
+      "Coq Coq Correct verification of type checking and erasure for Coq in Coq",
+      "consistent axiomatization of Lean type theory with quotient types and choice principle",
+      "reproducible builds increasing the integrity of software supply chains deterministic rebuild",
+      "Liquid Tensor Experiment formalizing condensed mathematics in Lean challenge statement",
+      "how trustworthy are machine-checked proofs philosophical analysis of proof assistant reliance",
+      "Naproche controlled natural language for checking mathematical texts and proofs",
+      "foundational proof certificates for independent checking of proofs from different theorem provers",
+      "survey of formalized mathematics libraries and large formalization projects in proof assistants",
+      "verified checker for propositional proof certificates from SAT solvers LRAT DRAT",
+      "Kevin Buzzard on the future of mathematics formalization in Lean and trusting computer proofs",
+      "tracking axioms and dependencies used by a formalized theorem to audit the trusted basis of a proof",
+      "formalizing competition mathematics problems in Lean and verifying that the formal statement matches the original problem",
+      "self-formalisation of higher-order logic verified kernel HOL Light in HOL4",
+      "detecting unproven gaps and extra axioms in formal developments to ensure proofs are complete and sound",
+      "risk of mis-formalization when a formal statement does not express the intended informal theorem",
+      "fuzzing and testing the kernel of a proof assistant to find soundness bugs"
+    ],
+    "question": "Checking a third-party Lean 4 / Mathlib proof offline\nAlready have: the Lean checker (leanchecker) documentation; the Comparator README.\n(1) What are the best references on checking a third-party Lean 4 / Mathlib proof offline: reproducible builds without the prebuilt cache, kernel re-checking, and audits of the axioms used?\n(2) Which methods check statement fidelity: that the formal statement matches the intended theorem?\nCounts as an answer: the theorem or section with a short quote, per sub-question, or NOT FOUND.\nOutput rules: (A) answer each sub-question FOUND (citation + theorem / section number + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 30 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/checking-a-third-party-lean-33480f4a"
+  },
   "/chinese-mnes-in-south-east-f479c831": {
     "answered_at_utc": "2026-12-12T03:59:03.848Z",
     "first_seen_utc": "2026-12-12T04:06:26Z",
@@ -3001,6 +3167,131 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/living-seawalls-nature-based-solutions-506ae8e5"
+  },
+  "/make-me-a-litherature-review-fefdfe3b": {
+    "answered_at_utc": "2026-12-12T11:28:36.686Z",
+    "first_seen_utc": "2026-12-12T11:38:13Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1080/00207233.2024.2435778",
+        "title": "Assessment of burnout and perceived stress among health professionals: the role of the hospital work environment in Sidi Slimane, Morocco",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.shaw.2022.12.002",
+        "title": "The Effect of Occupational Moral Injury on Career Abandonment Intention Among Physicians in the Context of the COVID-19 Pandemic",
+        "year": 2023
+      },
+      {
+        "doi": "10.1177/0969733019880241",
+        "title": "Moral distress experienced by non-Western nurses: An integrative review",
+        "year": 2019
+      },
+      {
+        "doi": "10.1186/s13010-022-00126-0",
+        "title": "The severity of moral distress in nurses: a systematic review and meta-analysis",
+        "year": 2022
+      },
+      {
+        "doi": "10.1177/0969733020966776",
+        "title": "Moral injury in healthcare professionals: A scoping review and discussion",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.ijnurstu.2020.103767",
+        "title": "Instruments to assess moral distress among healthcare workers: A systematic review of measurement properties",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.hrtlng.2022.04.015",
+        "title": "Critical Care Nurse Burnout, Moral Distress, and Mental Health During the COVID-19 Pandemic: A United States Survey",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.ijnurstu.2022.104385",
+        "title": "Association of burnout and intention-to-leave the profession with work environment: A nationwide cross-sectional study among Belgian intensive care nurses after two years of pandemic",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/13623699.2025.2554581",
+        "title": "Medical ethics under fire: navigating moral dilemmas in Sudan's conflict zones",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10459-024-10399-z",
+        "title": "The moral distress, protective factors, and resilience: the role of ethical decision-making competence among student nurses",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/10872981.2020.1784374",
+        "title": "Medical students' dilemma during the Covid-19 pandemic; between the will to help and the fear of contamination",
+        "year": 2020
+      },
+      {
+        "doi": "10.11124/jbies-20-00167",
+        "title": "Updated methodological guidance for the conduct of scoping reviews",
+        "year": 2020
+      },
+      {
+        "doi": "10.7326/m18-0850",
+        "title": "PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation",
+        "year": 2018
+      },
+      {
+        "doi": "10.1177/09697330211035489",
+        "title": "Moral distress interventions: An integrative literature review",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.iccn.2022.103377",
+        "title": "Influence of spirituality on moral distress and resilience in critical care staff: A scoping review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00134-025-07800-9",
+        "title": "End-of-life practices in intensive care units in Morocco: challenges and unmet educational needs",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.amp.2012.02.024",
+        "title": "Enquête sur le syndrome d’épuisement professionnel chez les personnels d’anesthésie réanimation de quatre hôpitaux universitaires marocains",
+        "year": 2013
+      },
+      {
+        "doi": "10.1080/15555240.2025.2593432",
+        "title": "Moral distress in healthcare professionals: Links with organizational dehumanization, interprofessional team coordination, and empathy",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10943-023-01803-w",
+        "title": "The Perceptions of Healthcare Staff Regarding Moral Injury and the Impact on Staff Life and Work During COVID-19: A Scoping Review of International Evidence",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.ijnss.2024.10.005",
+        "title": "Characteristics of moral distress from nurses’ perspectives: An integrative review",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "La détresse morale chez les professionnels de santé au Maroc",
+      "La détresse morale chez les infirmières dans les pays arabes du Maghreb et du Moyen-Orient : causes et conséquences",
+      "La blessure morale chez les soignants : définition, différences avec la détresse morale et instruments de mesure",
+      "Épuisement professionnel et intention de quitter la profession chez les infirmiers marocains pendant la pandémie de COVID-19",
+      "Les dilemmes éthiques et la souffrance morale des soignants en Afrique du Nord",
+      "Méthodologie de la revue de portée scoping review selon le cadre du Joanna Briggs Institute et la liste PRISMA-ScR",
+      "Les interventions efficaces pour réduire la détresse morale des professionnels de santé : revue systématique",
+      "L'épuisement professionnel des personnels soignants en réanimation au Maroc et la pénurie de ressources humaines dans les hôpitaux publics marocains",
+      "La détresse morale chez les soignants en lien avec la déshumanisation organisationnelle et la coordination des équipes interprofessionnelles",
+      "Revue intégrative récente sur les caractéristiques de la détresse morale du point de vue des infirmières"
+    ],
+    "question": "make me a litherature review in english about:la détresse morale et le préjudice moral (moral distress / moral injury) chez les professionnels de santé \n𝑚\n𝑎\n𝑟\n𝑜\n𝑐\n𝑎\n𝑖\n𝑛\n𝑠\n𝑠\n𝑐\n𝑜\n𝑝\n𝑖\n𝑛\n𝑔\n𝑟\n𝑒\n𝑣\n𝑖\n𝑒\n𝑤\nmarocains\ns\n\t​\n\ncopingreview",
+    "topics": [
+      "Psychology",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/make-me-a-litherature-review-fefdfe3b"
   },
   "/make-me-a-litherature-revue-fafc80d2": {
     "answered_at_utc": "2026-12-12T09:25:29.464Z",
