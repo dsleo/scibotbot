@@ -2152,6 +2152,125 @@
     ],
     "url": "https://sci-bot.ru/evidence-that-uncertainty-modulates-learning-4c1abd22"
   },
+  "/expert-in-green-vehicle-routing-5f7be92c": {
+    "answered_at_utc": "2026-12-12T15:36:02.374Z",
+    "first_seen_utc": "2026-12-12T15:39:23Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1007/978-981-19-4193-1_59",
+        "title": "Route Optimization for Waste Collection",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.iswa.2025.200521",
+        "title": "Vehicle route optimizer for waste collection and routing optimization problem",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10878-023-01043-4",
+        "title": "A theoretical and computational study of green vehicle routing problems",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11573-023-01168-2",
+        "title": "Direct and indirect emissions: a bi-objective model for hybrid vehicle routing problem",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.trd.2025.104746",
+        "title": "Well-to-wheels emissions of garbage trucks fuelled with compressed biomethane",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/10962247.2021.1957040",
+        "title": "Optimization of municipal solid waste collection routes in a Latin-American context",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.compenvurbsys.2018.08.002",
+        "title": "Eco-friendly 3D-Routing: A GIS based 3D-Routing-Model to estimate and reduce CO2-emissions of distribution transports",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s41598-026-38829-5",
+        "title": "An emission-capacitated vehicle routing model for sustainable urban waste collection using hybrid guided local search",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.engappai.2023.105954",
+        "title": "Green location routing problem with flexible multi-compartment for source-separated waste: A Q-learning and multi-strategy-based hyper-heuristic algorithm",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jag.2024.104219",
+        "title": "Optimizing rural waste management: Leveraging high-resolution remote sensing and GIS for efficient collection and routing",
+        "year": 2024
+      },
+      {
+        "doi": "10.1177/0734242x09337656",
+        "title": "Fuel consumption estimation for kerbside municipal solid waste (MSW) collection activities",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.trb.2011.02.004",
+        "title": "The Pollution-Routing Problem",
+        "year": 2011
+      },
+      {
+        "doi": "10.1007/s11356-022-24547-8",
+        "title": "Dual-objective modeling and optimization of a low-carbon waste-classified collection problem",
+        "year": 2022
+      },
+      {
+        "doi": "10.3390/su11041067",
+        "title": "Emission Factors of a Euro VI Heavy-duty Diesel Refuse Collection Vehicle",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.cacint.2023.100112",
+        "title": "Solid waste management and urban environmental quality of public space in Chiclayo, Peru",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11356-024-33042-1",
+        "title": "A review on the evaluation models and impact factors of greenhouse gas emissions from municipal solid waste management processes",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.cie.2022.108457",
+        "title": "IoT-based smart bin allocation and vehicle routing in solid waste management: A case study in South Korea",
+        "year": 2022
+      },
+      {
+        "doi": "10.1371/journal.pone.0234789",
+        "title": "Modelling carbon emissions of diesel trucks on longitudinal slope sections in China",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "fuel consumption and emissions modeling in waste collection vehicle routing optimization",
+      "Pollution-Routing Problem with road gradient fuel consumption and greenhouse gas emissions heavy-duty vehicles",
+      "diesel fuel consumption and CO2 emissions of municipal solid waste collection compactor trucks per tonne of waste collected",
+      "route optimization of municipal solid waste collection reduces fuel consumption and carbon emissions case study in a developing country city",
+      "road grade elevation from digital elevation model incorporated into vehicle routing to estimate fuel consumption and emissions",
+      "green vehicle routing problem minimizing fuel consumption, carbon emissions and operating cost for municipal waste collection fleet 2024",
+      "operating costs per tonne of municipal solid waste collection in developing countries fuel labour maintenance breakdown",
+      "carbon footprint of the waste collection and transport stage in Latin American cities greenhouse gas emissions per tonne",
+      "GIS-based optimization of municipal waste collection routes minimizing fuel consumption and pollutant emissions in hilly terrain municipality",
+      "pollution routing problem with load-dependent fuel consumption rate and time-dependent speeds trade-off between emissions and cost",
+      "multi-objective optimization of solid waste collection routes minimizing cost and CO2 emissions with load-dependent fuel consumption",
+      "real-world emission factors of refuse collection trucks measured with portable emission measurement system NOx CO2 fuel per kilometer",
+      "municipal solid waste generation rate per capita and collection service coverage in Peruvian cities",
+      "impact of longitudinal road slope on heavy truck fuel consumption modelling and emission estimation",
+      "total cost of ownership and life cycle greenhouse gas emissions of electric versus diesel garbage collection trucks"
+    ],
+    "question": "Expert in green vehicle routing and waste logistics. Find 12-15 peer-reviewed papers (2022 or later, Q1 preferred; state journal and quartile) on fuel consumption, emissions, and costs in waste collection routing, for a project in Chachapoyas, Peru (hilly city, diesel compactor trucks).\n\nCOVER: fuel consumption models depending on load, speed, and road slope (e.g., Pollution-Routing Problem, CMEM, COPERT/MOVES-based, energy models); emission factors and methods (IPCC, EMEP/EEA, MOVES) applied to garbage trucks; CO2 and pollutant minimization as objectives; cost models (fuel, labor, maintenance, per-trip and per-ton costs); elevation in routing (DEM, SRTM); typical compactor capacity, consumption, and generation rates in Latin American or developing-country cities; sensitivity analysis of parameters.\n\nFOR EACH PAPER: reference + DOI | year | journal, quartile | location | model or formula used (include the equation if available) | parameters and values with units and source | emission factors used | cost components | objective function | results | limitations | usefulness (H/M/L)\n\nTHEN: a table of parameter values (value, unit, source, range) that I can reuse, and a recommendation of the fuel/emission model best suited to a hilly city.\n\nRULES: Never fabricate papers, DOIs, or numbers. Give the page/table for every value. Write \"not reported\" if missing. If fewer than 12 qualify, say so.",
+    "topics": [
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/expert-in-green-vehicle-routing-5f7be92c"
+  },
   "/financial-development-spillover-theory-c319362b": {
     "answered_at_utc": "2026-12-12T13:03:15.718Z",
     "first_seen_utc": "2026-12-12T13:08:32Z",
@@ -7262,6 +7381,76 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/verify-4-citing-claims-from-351793a4"
+  },
+  "/verify-4-citing-claims-from-3ce4ca4d": {
+    "answered_at_utc": "2026-12-12T15:30:55.528Z",
+    "first_seen_utc": "2026-12-12T15:39:23Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jmr.2016.03.001",
+        "title": "Multiple acquisitions via sequential transfer of orphan spin polarization (MAeSTOSO): How far can we push residual spin polarization in solid-state NMR?",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s10858-011-9571-8",
+        "title": "Multidimensional oriented solid-state NMR experiments enable the sequential assignment of uniformly 15N labeled integral membrane proteins in magnetically aligned lipid bilayers",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.jmr.2012.04.006",
+        "title": "3D DUMAS: Simultaneous acquisition of three-dimensional magic angle spinning solid-state NMR experiments of proteins",
+        "year": 2012
+      },
+      {
+        "doi": "10.1021/ja030547o",
+        "title": "Assignments of Carbon NMR Resonances for Microcrystalline Ubiquitin",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/j.jmr.2008.07.004",
+        "title": "Double-acquisition: Utilization of discarded coherences in a 2D separation experiment using the States method",
+        "year": 2008
+      },
+      {
+        "doi": "10.1063/1.4803126",
+        "title": "Orphan spin operators enable the acquisition of multiple 2D and 3D magic angle spinning solid-state NMR spectra",
+        "year": 2013
+      },
+      {
+        "doi": "10.1002/anie.201108132",
+        "title": "Dual Acquisition Magic‐Angle Spinning Solid‐State NMR‐Spectroscopy: Simultaneous Acquisition of Multidimensional Spectra of Biomacromolecules",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.jmr.2015.01.001",
+        "title": "Multiple acquisition of magic angle spinning solid-state NMR experiments using one receiver: Application to microcrystalline and membrane protein preparations",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/s10858-020-00316-y",
+        "title": "Multi-receiver solid-state NMR using polarization optimized experiments (POE) at ultrafast magic angle spinning",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/s1090-7807(03)00253-2",
+        "title": "Preparation of protein nanocrystals and their characterization by solid state NMR",
+        "year": 2003
+      }
+    ],
+    "queries": [
+      "Mote Kumar Chugh Gopinath Veglia two-dimensional NMR spectroscopy membrane proteins 2011 assignment of backbone resonances",
+      "Mote Gopinath Traaseth Veglia assignment of membrane protein backbone resonances using two-dimensional solid-state NMR 2011",
+      "Fukuchi Takegoshi simultaneous acquisition of multiple solid-state NMR spectra using discarded coherence transfer pathways",
+      "MEIOSIS multiple experiments via orphan spin operators solid-state NMR simultaneous acquisition of four multidimensional experiments",
+      "orphan spin polarization a catalyst for high-throughput solid-state NMR spectroscopy of proteins review of polarization optimized experiments"
+    ],
+    "question": "Verify 4 citing claims from Gopinath & Veglia (2016), J. Magn. Reson. 267:1-8 (10.1016/j.jmr.2016.03.001). For each, inspect the cited paper and report: (a) verdict (Supported, Partially Supported, Contradicted, or Misattributed), (b) verbatim quotes, numbers, and page/section locations, and (c) discrepancies. Never guess from abstracts; if unreadable in full, write \"UNREADABLE IN FULL\".\n\n1. \"The first POE were the 2D DUMAS and MEIOSIS suite of experiments that are now routinely used in our laboratory for both crystalline and membrane proteins [8, 10-12, 22].\"\nCited: Mote et al., J. Biomol. NMR 2011, 51:339-346 (10.1007/s10858-011-9571-8). Check whether Mote et al. (2011) uses DUMAS, MEIOSIS, or POE at all.\n\n2. \"A 6 ms tau/2-(pi/2)-tau/2 is applied at the end of 1st acquisition period to dephase any unwanted polarization that would otherwise interferes with the subsequent acquisition [10]. Note that this spin-echo sequence is applied at the end of the 2nd and 3rd acquisitions as well.\"\nCited: Gopinath & Veglia, J. Magn. Reson. 2012, 220:79-84 (10.1016/j.jmr.2012.04.006). Check exact dephasing/echo element (pi vs pi/2, duration, function).\n\n3. \"The microcrystalline U-13C,15N-labeled ubiquitin sample was crystallized from 10 mg of powder dissolved in 20 mM citrate buffer at pH 4.1. The protein was then crystallized by adding 2-methyl-2,4-pentanediol (60% final volume) [14].\"\nCited: Igumenova et al., J. Am. Chem. Soc. 2004, 126:6720-6727 (10.1021/ja030547o). Check exact buffer, pH, precipitant, and volume percentage.\n\n4. \"The idea of multiple acquisitions using discarded coherences was introduced by Takegoshi and co-workers [23].\"\nCited: Fukuchi et al., J. Magn. Reson. 2008, 194:300-302 (10.1016/j.jmr.2008.07.004). Check what Fukuchi et al. actually introduced and whether it matches this characterization.",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-citing-claims-from-3ce4ca4d"
   },
   "/verify-4-citing-claims-from-98eb5997": {
     "answered_at_utc": "2026-12-12T01:47:18.156Z",
