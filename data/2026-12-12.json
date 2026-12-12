@@ -1721,6 +1721,134 @@
     ],
     "url": "https://sci-bot.ru/find-me-applications-i-can-679c8cc8"
   },
+  "/functions-of-finite-markov-chains-18830f20": {
+    "answered_at_utc": "2026-12-12T10:30:54.804Z",
+    "first_seen_utc": "2026-12-12T10:38:25Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/0304-4149(91)90091-p",
+        "title": "A finite characterization of weak lumpable Markov processes. Part I: The discrete time case",
+        "year": 1991
+      },
+      {
+        "doi": "10.1017/s0021900200101561",
+        "title": "A geometric invariant in weak lumpability of finite Markov chains",
+        "year": 1997
+      },
+      {
+        "doi": "10.1216/rmjm/1020171674",
+        "title": "Factor Maps, Entropy and Fiber Cardinality for Markov Shifts",
+        "year": 2001
+      },
+      {
+        "doi": "10.1017/s0021900200106412",
+        "title": "On aggregated Markov processes",
+        "year": 1986
+      },
+      {
+        "doi": "10.1016/j.cosrev.2025.100802",
+        "title": "Information-theoretic reduction of Markov chains",
+        "year": 2026
+      },
+      {
+        "doi": "10.1080/15427951.2005.10129100",
+        "title": "Symmetry Analysis of Reversible Markov Chains",
+        "year": 2005
+      },
+      {
+        "doi": "10.1006/jmva.1999.1855",
+        "title": "Singularly Perturbed Markov Chains: Convergence and Aggregation",
+        "year": 2000
+      },
+      {
+        "doi": "10.1137/1107038",
+        "title": "On Derived and Nonstationary Markov Chains",
+        "year": 1962
+      },
+      {
+        "doi": "10.1214/aoms/1177700162",
+        "title": "A Characterisation of a Class of Functions of Finite Markov Chains",
+        "year": 1965
+      },
+      {
+        "doi": "10.1016/s0167-7152(00)00216-9",
+        "title": "On the Markov property of a finite hidden Markov chain",
+        "year": 2001
+      },
+      {
+        "doi": "10.1142/s0219493715500227",
+        "title": "Statistics of transitions for Markov chains with periodic forcing",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/0304-4149(93)90062-9",
+        "title": "Aggregation of Markov chains",
+        "year": 1993
+      },
+      {
+        "doi": "10.1017/s0305004100060217",
+        "title": "On a class of non-homogeneous Markov chains",
+        "year": 1982
+      },
+      {
+        "doi": "10.1016/0167-7152(95)00091-7",
+        "title": "On weak lumpability of a finite Markov chain",
+        "year": 1996
+      },
+      {
+        "doi": "10.1080/17442508.2015.1036433",
+        "title": "Reduction of Markov chains with two-time-scale state transitions",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/s1571-0661(05)80750-9",
+        "title": "Exploiting Partial Symmetries for Markov Chain Aggregation",
+        "year": 2000
+      },
+      {
+        "doi": "10.1109/cdc.2011.6161404",
+        "title": "A counterexample to aggregation based model reduction of Hidden Markov Models",
+        "year": 2011
+      },
+      {
+        "doi": "10.2307/1999457",
+        "title": "Infinite-to-One Codes and Markov Measures",
+        "year": 1984
+      },
+      {
+        "doi": "10.1016/j.spa.2020.12.006",
+        "title": "On regularity of functions of Markov chains",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "weak lumpability of a function of a Markov chain aggregated process is Markov for a given initial distribution",
+      "lumpability and aggregation of periodic time-inhomogeneous Markov chains with periodically varying transition matrices",
+      "factor maps between Markov measures on shifts of finite type and hidden Markov measures symbolic dynamics",
+      "aggregation of a time-inhomogeneous Markov chain with periodic transition probabilities into a smaller chain, lumping of composite periodic chains",
+      "lumpability and state aggregation of hidden Markov models, equivalence and reduction of hidden Markov chains",
+      "periodically driven Markov chain with a phase variable, coarse graining and effective Markov dynamics in the stroboscopic period",
+      "image of a Markov measure under a finite-to-one factor map is a sofic measure, when is the image measure again Markov",
+      "quotient Markov chain under the action of a symmetry group and lumpability of symmetric transition matrices",
+      "periodic Markov chain with cyclic classes, the d-step chain, and aggregation of the periodic chain into an aperiodic lumped chain",
+      "Markov chains with block circulant transition matrices and aggregation by residue classes modulo a period",
+      "Markov functions: characterizing when a function of a Markov chain is itself a Markov chain",
+      "cyclostationary Markov chain with periodically time-varying transition probabilities and its reduced order representation",
+      "skew product over a periodic rotation with Markov base and its factors, group extension of a Markov chain",
+      "hidden Markov model with periodically varying transition probabilities and periodic regime switching, estimation and identifiability",
+      "merging states from different periodic classes of a periodic Markov chain into one aggregate state and the resulting aggregated chain",
+      "lumping of non-homogeneous Markov chains with time-dependent partitions where the lumped chain remains Markov",
+      "For a periodically time-inhomogeneous Markov chain, when is the aggregated observed process again a Markov chain with periodically varying transition matrices",
+      "sofic measures as images of Markov measures under one-block codes and the question of when the image measure is Markov again"
+    ],
+    "question": "Functions of finite Markov chains with a deterministic periodic component: weak lumpability under other names Already have: Kemeny et al. 1976, Finite Markov Chains; Rubino, Sericola 1989, weak lumpability; Gurvits, Ledoux 2005, Markov property for a function of a Markov chain; D'Angeli, Donno 2013, lumpability on poset block structures; Ball, Yeo 1993, Lumpability and marginalisability; Alfa, Margolius 2008, time-inhomogeneous Markov chains, the periodic case; Bujorianu 2015, Functional model reduction of inhomogeneous Markov chains; Buchholz 1994, Exact and ordinary lumpability; Abdel-Moneim, Leysieffer 1984, Lumpability for non-irreducible finite Markov chains; Gilbert 1959, identifiability problem for functions of finite Markov chains; Marin, Rossi 2014, lumpability and reversibility. (1) A function of a finite Markov chain is again Markov for a given initial law (weak lumpability). What is known when the chain carries a deterministic periodic component (a phase, a clock, a cyclic counter), under other names: aggregation of periodic or cyclostationary chains, time-augmented chains, skew products with a finite rotation, factor maps of Markov measures on shifts of finite type not one-to-one on the period classes, hidden Markov processes in symbolic dynamics? (2) In particular: partitions whose blocks mix different phases. Counts as an answer: the theorem or section with a short quote, per sub-question, or NOT FOUND. Output rules: (A) answer each sub-question FOUND (citation + theorem / section number + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 30 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English.",
+    "topics": [
+      "Mathematics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/functions-of-finite-markov-chains-18830f20"
+  },
   "/give-me-references-on-ibl-48cc7352": {
     "answered_at_utc": "2026-12-12T08:01:37.089Z",
     "first_seen_utc": "2026-12-12T08:07:42Z",
@@ -2595,6 +2723,93 @@
       "Earth science"
     ],
     "url": "https://sci-bot.ru/iso17025-normes-laboratoire-exigence-accrditation-bc2c4373"
+  },
+  "/list-all-known-cbd-and-958e7773": {
+    "answered_at_utc": "2026-12-12T10:34:18.892Z",
+    "first_seen_utc": "2026-12-12T10:38:25Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.3389/fphar.2017.00422",
+        "title": "An Overview on Medicinal Chemistry of Synthetic and Natural Derivatives of Cannabidiol",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/s41598-023-45565-7",
+        "title": "Mannich-type modifications of (−)-cannabidiol and (−)-cannabigerol leading to new, bioactive derivatives",
+        "year": 2023
+      },
+      {
+        "doi": "10.1021/acs.jnatprod.0c00436",
+        "title": "Cannabidiol as the Substrate in Acid-Catalyzed Intramolecular Cyclization",
+        "year": 2020
+      },
+      {
+        "doi": "10.1021/acs.orglett.8b03907",
+        "title": "Synthesis of Para (−)-Δ8-THC Triflate as a Building Block for the Preparation of THC Derivatives Bearing Different Side Chains",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.bmcl.2009.12.092",
+        "title": "Synthesis and structure–activity relationship of substitutions at the C-1 position of Δ9-tetrahydrocannabinol",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.bmc.2008.05.034",
+        "title": "Exploring the substituent effects on a novel series of C1′-dimethyl-aryl Δ8-tetrahydrocannabinol analogs",
+        "year": 2008
+      },
+      {
+        "doi": "10.1021/acs.jnatprod.9b00831",
+        "title": "Synthesis of the Major Mammalian Metabolites of THCV",
+        "year": 2020
+      },
+      {
+        "doi": "10.1039/p19830002867",
+        "title": "Cannabis. Part 27. Synthesis of 8-, 10-, and 11-oxygenated cannabinols",
+        "year": 1983
+      },
+      {
+        "doi": "10.1016/j.tetlet.2008.03.075",
+        "title": "Efficient one-pot synthetic approaches for cannabinoid analogues and their application to biologically interesting (−)-hexahydrocannabinol and (+)-hexahydrocannabinol",
+        "year": 2008
+      },
+      {
+        "doi": "10.1021/acs.joc.3c00300",
+        "title": "Continuous-Flow Synthesis of Δ9-Tetrahydrocannabinol and Δ8-Tetrahydrocannabinol from Cannabidiol",
+        "year": 2023
+      },
+      {
+        "doi": "10.3390/molecules26061761",
+        "title": "Cannabinoid Quinones—A Review and Novel Observations",
+        "year": 2021
+      },
+      {
+        "doi": "10.1039/d3ob00068k",
+        "title": "“Breaking bud”: the effect of direct chemical modifications of phytocannabinoids on their bioavailability, physiological effects, and therapeutic potential",
+        "year": 2023
+      },
+      {
+        "doi": "10.1021/acs.jnatprod.4c00674",
+        "title": "Total Synthesis of the Dimeric Phytocannabinoid Cannabitwinol (CBD Dimer) and Its Analogues",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "semisynthetic derivatives of cannabidiol CBD structural modification synthesis",
+      "delta-8-tetrahydrocannabinol synthesis from cannabidiol acid catalyzed cyclization and derivatives",
+      "late stage diversification of tetrahydrocannabinol to analogues library structural modification",
+      "allylic oxidation of tetrahydrocannabinol to 11-hydroxy and carboxy THC metabolites synthesis",
+      "hexahydrocannabinol HHC synthesis by hydrogenation or cyclization of cannabidiol one-pot cannabinoid analogues",
+      "cannabidiol oxidation to quinone HU-331 synthesis and antitumor activity",
+      "medicinal chemistry of phytocannabinoid derivatives review structural modifications of CBD and THC analogues"
+    ],
+    "question": "list all known cbd and thc derivatives and sort them by least to most amount of synthetic steps when the starting material is cbd or d8-thc",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/list-all-known-cbd-and-958e7773"
   },
   "/living-seawalls-nature-based-solutions-506ae8e5": {
     "answered_at_utc": "2026-12-12T09:59:40.001Z",
