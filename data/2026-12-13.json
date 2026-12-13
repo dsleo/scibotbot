@@ -2996,6 +2996,69 @@
     ],
     "url": "https://sci-bot.ru/expert-in-urban-logistics-and-11b43392"
   },
+  "/explain-the-aim-of-this-ef2320bf": {
+    "answered_at_utc": "2026-12-13T17:09:21.994Z",
+    "first_seen_utc": "2026-12-13T17:10:30Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1103/physrevapplied.12.044066",
+        "title": "On-chip Thermometry for Microwave Optomechanics Implemented in a Nuclear Demagnetization Cryostat",
+        "year": 2019
+      },
+      {
+        "doi": "10.1103/physrevx.4.041003",
+        "title": "Observation and Interpretation of Motional Sideband Asymmetry in a Quantum Electromechanical Device",
+        "year": 2014
+      },
+      {
+        "doi": "10.1088/1367-2630/15/11/113034",
+        "title": "A microkelvin cryogen-free experimental platform with integrated noise thermometry",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/s10909-006-9279-4",
+        "title": "Quartz Tuning Fork: Thermometer, Pressure- and Viscometer for Helium Liquids",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.aop.2013.08.003",
+        "title": "A general procedure for thermomechanical calibration of nano/micro-mechanical resonators",
+        "year": 2013
+      },
+      {
+        "doi": "10.1103/physrevlett.97.243905",
+        "title": "Radiation Pressure Cooling of a Micromechanical Oscillator Using Dynamical Backaction",
+        "year": 2006
+      },
+      {
+        "doi": "10.1103/physrevlett.90.085504",
+        "title": "Quantum Friction of Micromechanical Resonators at Low Temperatures",
+        "year": 2003
+      },
+      {
+        "doi": "10.1038/nphys974",
+        "title": "Measuring nanomechanical motion with a microwave cavity interferometer",
+        "year": 2008
+      }
+    ],
+    "queries": [
+      "On-chip thermometry for microwave optomechanics implemented in a nuclear demagnetization cryostat",
+      "microwave optomechanical sideband thermometry of a mechanical mode using blue-detuned parametric instability",
+      "nuclear adiabatic demagnetization cryostat cooling to below one millikelvin and thermometry with SQUID noise thermometer",
+      "quartz tuning fork viscometer thermometer for superfluid helium-3 at millikelvin temperatures",
+      "nanomechanical resonator thermometry calibration of mode temperature using microwave cavity optomechanics at millikelvin temperatures",
+      "optomechanical parametric amplification and self-oscillation with blue-detuned laser pumping",
+      "cavity optomechanics radiation pressure sideband cooling and amplification of a micromechanical oscillator",
+      "stochastic force and two-level systems in superconducting microwave nanomechanical resonators at ultralow temperatures",
+      "microwave optomechanical measurement of thermalization and heating in superconducting cavity nanomechanical beam at millikelvin"
+    ],
+    "question": "explain the aim of this paper and the mechanism of how they measured below 1K temperatures : On-chip Thermometry for Microwave Optomechanics Implemented in a Nuclear Demagnetization Cryostat",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/explain-the-aim-of-this-ef2320bf"
+  },
   "/factors-affect-invasive-arterial-pressure-0b1c8981": {
     "answered_at_utc": "2026-12-13T10:39:33.702Z",
     "first_seen_utc": "2026-12-13T10:48:45Z",
