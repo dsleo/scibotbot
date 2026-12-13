@@ -488,6 +488,106 @@
     ],
     "url": "https://sci-bot.ru/bilan-ergothrapeutique-dautonomie-abaf54d3"
   },
+  "/byte-level-and-patch-based-c7396465": {
+    "answered_at_utc": "2026-12-13T08:54:51.321Z",
+    "first_seen_utc": "2026-12-13T08:58:36Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/j.neunet.2024.106550",
+        "title": "Arithmetic with language models: From memorization to computation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/tlt.2025.3630117",
+        "title": "Benchmarking In-Context Learning Strategies of Large Language Models for Math Reasoning Tasks",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icse-nier66352.2025.00006",
+        "title": "AI-Assisted Autoformalization of Combinatorics Problems in Proof Assistants",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11390-026-6040-0",
+        "title": "Automated Conjecturing and Theorem Finding: A Survey",
+        "year": 2026
+      },
+      {
+        "doi": "10.1109/indicon49873.2020.9342053",
+        "title": "Performance analysis of SOTA Transformer Network in Numerical Expression Calculation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.rico.2025.100532",
+        "title": "A comparison study on optical character recognition models in mathematical equations and in any language",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10115-024-02216-1",
+        "title": "Targeted training for numerical reasoning with large language models",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s13194-024-00569-6",
+        "title": "Theorem proving in artificial neural networks: new frontiers in mathematical AI",
+        "year": 2024
+      },
+      {
+        "doi": "10.3390/e23070857",
+        "title": "Learning Numerosity Representations with Transformers: Number Generation Tasks and Out-of-Distribution Generalization",
+        "year": 2021
+      },
+      {
+        "doi": "10.1103/v8f8-s11v",
+        "title": "Can large language models correctly interpret equations with errors?",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/bigcomp64353.2025.00031",
+        "title": "Exploring performance and consistency in mathematical reasoning across problem types",
+        "year": 2025
+      },
+      {
+        "doi": "10.1039/d5dd00176e",
+        "title": "Inconsistency of LLMs in molecular representations",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/fllm67465.2025.11390956",
+        "title": "Tokenization Disparities as Infrastructure Bias: How Subword Systems Create Inequities in LLM Access and Efficiency",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "byte-level language model versus subword tokenizer comparison on mathematical text and formal proofs",
+      "tokenization effects on arithmetic performance of large language models",
+      "tokenizer design impacts mathematical reasoning ability of large language models on math benchmarks",
+      "large language models for formal theorem proving in Lean interactive theorem prover",
+      "token-free byte-level models that process raw bytes without a fixed vocabulary",
+      "robustness of neural language models to typographical and character-level spelling errors",
+      "survey of large language models for mathematical reasoning and automated theorem proving",
+      "digit-level tokenization of numbers improves numerical reasoning in transformer language models",
+      "how tokenization schemes affect language model performance on LaTeX mathematical formula generation and math OCR",
+      "byte pair encoding subword segmentation inconsistencies and their effects on downstream tasks",
+      "pretraining language models on LaTeX scientific documents for mathematical understanding",
+      "adversarial character-level perturbations attack mathematical reasoning of large language models",
+      "Byte Latent Transformer dynamic patch encoding scales better than tokenization",
+      "robustness of neural theorem provers to syntax errors and noisy formal statements in proof assistants",
+      "how transformers represent numerals and generalize to unseen digit lengths",
+      "subtokens and tokenization choices for pretraining language models on source code",
+      "error analysis of large language models solving mathematical problems with notation and place value mistakes",
+      "large language models are sensitive to irrelevant context and formatting changes in math word problems",
+      "tokenization granularity of SMILES chemical strings affects molecular language model performance",
+      "tokenizer quality across languages affects downstream benchmark scores and reasoning fairness",
+      "language models struggle with character-level tasks such as counting letters and reversing words because of tokenization"
+    ],
+    "question": "Byte-level and patch-based language models against subword tokenizers on mathematical text and formal proofs (1) Since the Byte Latent Transformer (2024), which papers compare byte-level or patch-based models with subword tokenizers on mathematical text or formal proofs specifically? (2) Which studies measure how tokenization of mathematical notation (digits, symbols, LaTeX) affects arithmetic or theorem-proving performance? (3) Which studies measure robustness of such models to typos or character-level perturbations in mathematical text, as opposed to ordinary prose? Counts as an answer: the theorem or section with a short quote, per sub-question, or NOT FOUND. Output rules: (A) answer each sub-question FOUND (citation + theorem / section number + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 30 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/byte-level-and-patch-based-c7396465"
+  },
   "/can-you-download-those-papers-b88a9dad": {
     "answered_at_utc": "2026-12-13T06:22:27.579Z",
     "first_seen_utc": "2026-12-13T06:39:10Z",
@@ -3472,6 +3572,107 @@
       "Economics"
     ],
     "url": "https://sci-bot.ru/overview-of-public-private-partnership-b4f463ec"
+  },
+  "/primary-autoimmune-neutropenia-of-infancy-a82741e8": {
+    "answered_at_utc": "2026-12-13T08:58:04.341Z",
+    "first_seen_utc": "2026-12-13T08:58:36Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1182/blood.v91.1.181",
+        "title": "Diagnosis and Clinical Course of Autoimmune Neutropenia in Infancy: Analysis of 240 Cases",
+        "year": 1998
+      },
+      {
+        "doi": "10.1177/2040620714556642",
+        "title": "Diagnosis and management of primary autoimmune neutropenia in children: insights for clinicians",
+        "year": 2014
+      },
+      {
+        "doi": "10.1182/blood.v99.9.3468",
+        "title": "Significance of the detection of antineutrophil antibodies in children with chronic neutropenia",
+        "year": 2002
+      },
+      {
+        "doi": "10.1002/pbc.22247",
+        "title": "Prolonged acquired neutropenia in children",
+        "year": 2009
+      },
+      {
+        "doi": "10.1007/s12185-023-03661-4",
+        "title": "Clinical significance of human neutrophil antigen-1 antibodies in children with neutropenia",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10875-024-01816-4",
+        "title": "A large cohort from an immunology reference center and an algorithm for the follow-up of chronic neutropenia",
+        "year": 2024
+      },
+      {
+        "doi": "10.1182/bloodadvances.2020002793",
+        "title": "Late-onset and long-lasting autoimmune neutropenia: an analysis from the Italian Neutropenia Registry",
+        "year": 2020
+      },
+      {
+        "doi": "10.1542/peds.2019-3637",
+        "title": "Outcomes of Isolated Neutropenia Referred to Pediatric Hematology-Oncology Clinic",
+        "year": 2020
+      },
+      {
+        "doi": "10.1111/j.1399-3038.2010.01117.x",
+        "title": "Autoimmune neutropenia in children: analysis of 116 cases",
+        "year": 2011
+      },
+      {
+        "doi": "10.1111/pai.12177",
+        "title": "Etiology, clinical outcome, and laboratory features in children with neutropenia: Analysis of 104 cases",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.jfma.2010.12.003",
+        "title": "Clinical manifestations and outcomes of pediatric chronic neutropenia",
+        "year": 2012
+      },
+      {
+        "doi": "10.1097/inf.0b013e3182814b5a",
+        "title": "Infectious Complications In Children With Severe Congenital, Autoimmune Or Idiopathic Neutropenia",
+        "year": 2013
+      },
+      {
+        "doi": "10.1136/adc.2006.094706",
+        "title": "The investigation and management of chronic neutropenia in children",
+        "year": 2006
+      },
+      {
+        "doi": "10.1111/ddg.14986",
+        "title": "Primary autoimmune neutropenia in infancy and childhood accompanied by cutaneous infection",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/j.1365-2141.2009.07662.x",
+        "title": "Deficiency of regulatory T cells in children with autoimmune neutropenia",
+        "year": 2009
+      },
+      {
+        "doi": "10.1111/cei.13559",
+        "title": "Possible involvement of regulatory T cell abnormalities and variational usage of TCR repertoire in children with autoimmune neutropenia",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "Spontaneous remission and duration of neutropenia in primary autoimmune neutropenia of infancy",
+      "Predictors of prolonged neutropenia and delayed recovery in children with autoimmune neutropenia",
+      "Long-term follow-up of autoimmune neutropenia in children enrolled in a national neutropenia registry: outcome and resolution",
+      "Autoimmune neutropenia in children: analysis of 116 cases with antineutrophil antibodies and outcome",
+      "Clinical manifestations and outcomes of pediatric chronic neutropenia in Taiwanese children",
+      "Risk factors for severe infections and hospitalization in children with autoimmune neutropenia",
+      "Decreased regulatory T cells in infants with autoimmune neutropenia and their normalization at recovery"
+    ],
+    "question": "Primary autoimmune neutropenia of infancy in young children: time to spontaneous remission, duration of neutropenia, and factors that predict faster or slower recovery",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/primary-autoimmune-neutropenia-of-infancy-a82741e8"
   },
   "/provide-a-concise-summary-of-9855aa64": {
     "answered_at_utc": "2026-12-12T22:50:32.432Z",
