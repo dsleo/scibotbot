@@ -7544,6 +7544,158 @@
     ],
     "url": "https://sci-bot.ru/overview-of-public-private-partnership-b4f463ec"
   },
+  "/overview-of-studies-that-use-7ca250b2": {
+    "answered_at_utc": "2026-12-13T18:45:51.409Z",
+    "first_seen_utc": "2026-12-13T19:00:50Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1080/19388079109558047",
+        "title": "Children's choice and critical acclaim: A unified perspective for children's literature",
+        "year": 1991
+      },
+      {
+        "doi": "10.1145/3297280.3297382",
+        "title": "Study of linguistic features incorporated in a literary book recommender system",
+        "year": 2019
+      },
+      {
+        "doi": "10.1145/3148330.3154512",
+        "title": "Understanding Book Popularity on Goodreads",
+        "year": 2018
+      },
+      {
+        "doi": "10.1140/epjds/s13688-016-0093-1",
+        "title": "The emotional arcs of stories are dominated by six basic shapes",
+        "year": 2016
+      },
+      {
+        "doi": "10.1126/sciadv.adl2013",
+        "title": "Narrative reversals and story success",
+        "year": 2024
+      },
+      {
+        "doi": "10.1093/llc/fqx016",
+        "title": "Blue eyes and porcelain cheeks: Computational extraction of physical descriptions from Dutch chick lit and literary novels",
+        "year": 2017
+      },
+      {
+        "doi": "10.1093/reseval/rvs017",
+        "title": "Quality and influence in literary work: evaluating the 'educated imagination'",
+        "year": 2012
+      },
+      {
+        "doi": "10.1007/s42803-023-00082-x",
+        "title": "Reproducing disciplinary and literary prestige: “The index of major literary prizes in the US”",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/0304-422x(94)00011-5",
+        "title": "Foregrounding, defamiliarization, and affect: Response to literary stories",
+        "year": 1994
+      },
+      {
+        "doi": "10.1162/tacl_a_00007",
+        "title": "Towards Evaluating Narrative Quality In Student Writing",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s00354-020-00111-1",
+        "title": "Quantitative Characteristics of Human-Written Short Stories as a Metric for Automated Storytelling",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/dexa.2015.62",
+        "title": "Genre Classification on German Novels",
+        "year": 2015
+      },
+      {
+        "doi": "10.1075/ssol.7.1.03sie",
+        "title": "Perceptual qualities of literary style",
+        "year": 2017
+      },
+      {
+        "doi": "10.1145/3437802.3437831",
+        "title": "Fiction Popularity Prediction Based on Emotion Analysis",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/0969594x.2025.2467664",
+        "title": "Assessing writing quality using crowdsourced non-expert comparative judgement ratings",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11192-016-1930-5",
+        "title": "Measuring book impact based on the multi-granularity online review mining",
+        "year": 2016
+      },
+      {
+        "doi": "10.1140/epjds/s13688-018-0135-y",
+        "title": "Success in books: a big data approach to bestsellers",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s11192-023-04783-6",
+        "title": "Knowledge discovery from the texts of Nobel Prize winners in literature: sentiment analysis and Latent Dirichlet Allocation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.lisr.2017.07.001",
+        "title": "Measures of greatness: A Lotkaian approach to literary authors using OCLC WorldCat",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/09296174.2025.2496172",
+        "title": "Estimating the Influence of Sequentially Correlated Literary Properties in Textual Classification: A Data-Centric Hypothesis-Testing Approach",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/llc/fqaf010",
+        "title": "Can machine translation of literary texts fool stylometry?",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/sibircon63777.2024.10758508",
+        "title": "Comparative method for quantitative assessment of the quality of translations",
+        "year": 2024
+      },
+      {
+        "doi": "10.1093/llc/fqaf130",
+        "title": "The institutional repertoire in the hands of ordinary readers: a quantitative analysis of the impact of works from the French and Portuguese school canons on Goodreads",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Stylometric comparison of bestselling novels and critically acclaimed literary fiction",
+      "Textual features predicting Goodreads ratings of novels high versus low rated books",
+      "Sentiment and emotional arcs of stories predict popularity and success of novels",
+      "Computational stylistics predicting perceived literariness of Dutch novels",
+      "Stylistic and syntactic differences between chick lit and literary novels corpus study",
+      "What makes a novel literary? computational text features correlated with reader appreciation",
+      "Measuring literary prestige quantitatively with word embeddings highbrow and lowbrow culture",
+      "Predicting bestsellers from textual style features of novels",
+      "Foregrounding and literariness empirical study quantifying stylistic deviation and perceived poeticity",
+      "Automatic evaluation of story quality and its correlation with human ratings of narratives",
+      "Predicting literary quality ratings of Dutch novels using machine learning with textual features",
+      "Stylometric features distinguishing literary fiction from popular genre fiction classification",
+      "What predicts the popularity and ratings of fanfiction stories textual features and reviews",
+      "Text mining online book reviews to predict star ratings and review helpfulness",
+      "Predicting the commercial success of books from text and early sales data",
+      "Comparing award-winning novels to non-award-winning novels using computational text analysis",
+      "Emotional dynamics and literary quality evaluation of Nobel Prize winning literature computational",
+      "Quantifying literary quality comparing Nobel laureates with popular fiction computationally",
+      "A multi-task approach to predict likability of books using emotion arcs from text",
+      "Quantitative corpus-based comparison of literary translation quality and translator style",
+      "The Riddle of Literary Quality a computational approach to what makes novels literary",
+      "Goodreads classics canon formation reader ratings cultural consecration computational study",
+      "Distant reading of canon formation: stylistic features that distinguish canonical from non-canonical literature"
+    ],
+    "question": "overview of studies that use quantitative methods for comparing more and less \"quality\" fiction. also quantitevely comparing works with higher and lower ratings",
+    "topics": [
+      "Literature"
+    ],
+    "url": "https://sci-bot.ru/overview-of-studies-that-use-7ca250b2"
+  },
   "/papers-on-children-deprivation-of-64e9c970": {
     "answered_at_utc": "2026-12-13T11:34:43.533Z",
     "first_seen_utc": "2026-12-13T11:39:00Z",
@@ -9458,6 +9610,111 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/sensitivity-analysis-hiv-model-latin-72a7bc20"
+  },
+  "/serranus-atricauda-predators-c9f06426": {
+    "answered_at_utc": "2026-12-13T18:55:57.395Z",
+    "first_seen_utc": "2026-12-13T19:00:50Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/s0165-7836(00)00189-2",
+        "title": "Feeding habits, seasonal and ontogenetic diet shift of blacktail comber, Serranus atricauda (Pisces: Serranidae), from the Azores, north-eastern Atlantic",
+        "year": 2000
+      },
+      {
+        "doi": "10.1016/j.dsr.2012.08.003",
+        "title": "Spatio-temporal variation in the diet of Cory’s shearwater Calonectris diomedea in the Azores archipelago, northeast Atlantic",
+        "year": 2012
+      },
+      {
+        "doi": "10.1017/s0025315412001853",
+        "title": "Trophic ecology of a coastal fish assemblage in Portuguese waters",
+        "year": 2013
+      },
+      {
+        "doi": "10.1111/j.1095-8649.2002.tb01741.x",
+        "title": "Size related dietary shifts of Epinephelus marginatus in a western Mediterranean littoral ecosystem: an isotope and stomach content analysis",
+        "year": 2002
+      },
+      {
+        "doi": "10.1111/jfb.12336",
+        "title": "Assessing the potential biological implications of recreational inshore fisheries on sub‐tidal fish communities of Azores (north‐east Atlantic Ocean) using catch and effort data",
+        "year": 2014
+      },
+      {
+        "doi": "10.1080/17451000.2013.863351",
+        "title": "Food preferences of the Mediterranean moray eel,Muraena helena(Pisces: Muraenidae), in the southern Adriatic Sea",
+        "year": 2014
+      },
+      {
+        "doi": "10.1017/s0025315409990555",
+        "title": "Feeding ecology of conger eels (Conger conger) in north-east Atlantic waters",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.fishres.2015.12.014",
+        "title": "Contrasting movements and residency of two serranids in a small Macaronesian MPA",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.biocon.2005.09.012",
+        "title": "Populations of inshore serranids across the Canarian Archipelago: Relationships with human pressure and implications for conservation",
+        "year": 2006
+      },
+      {
+        "doi": "10.1017/s0025315417000030",
+        "title": "Feeding ofScorpaena porcus(Scorpaenidae) in intertidal rock pools in the Gulf of Cadiz (NE Atlantic)",
+        "year": 2017
+      },
+      {
+        "doi": "10.1017/s0025315415001770",
+        "title": "Feeding behaviour of greater amberjackSeriola dumerili(Risso, 1810) from Central Mediterranean (Gulf of Gabes, Tunisia)",
+        "year": 2016
+      },
+      {
+        "doi": "10.1017/s0025315400015356",
+        "title": "The Food of Seriola Dumerili (Pisces: Carangidae) in the Catalan Sea (Western Mediterranean)",
+        "year": 1995
+      },
+      {
+        "doi": "10.1007/s10152-013-0373-0",
+        "title": "Reproductive patterns of blacktail comber (Serranus atricauda, Serranidae) from south-west Portugal seamounts",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/s0022-0981(96)02704-9",
+        "title": "The relationship between large predatory fish and recruitment and mortality of juvenile coral reef-fish on artificial reefs",
+        "year": 1997
+      }
+    ],
+    "queries": [
+      "Which marine predators prey on the blacktail comber Serranus atricauda?",
+      "Trophic ecology and feeding habits of Serranus atricauda in the Canary Islands",
+      "Diet of the dusky grouper Epinephelus marginatus in the Azores with fish prey species composition",
+      "Serranus atricauda is consumed as prey by larger fish predators in Macaronesian waters",
+      "Feeding habits of the yellowmouth barracuda Sphyraena viridensis in the Azores and its fish prey",
+      "Stomach contents of large demersal predators such as conger eel and moray in the Azores include small serranid fishes",
+      "Diet of the island grouper Mycteroperca fusca in the Canary Islands and the fish species it preys upon",
+      "Blacktail comber Serranus atricauda biology and ecology of a hermaphroditic serranid in the Azores",
+      "Trophic relationships and predator-prey interactions among demersal fishes around the Azores archipelago",
+      "Predators of comber Serranus species in Mediterranean rocky reefs and Posidonia meadows food web",
+      "Feeding ecology of large piscivorous reef fishes in Madeira and the Canary Islands and the small benthic fishes they eat",
+      "Diet of scorpionfish Scorpaena scrofa and other benthic piscivores on rocky bottoms of the eastern Atlantic",
+      "Yellowmouth barracuda schooling and predatory behaviour in the Azores with observations of prey fish species",
+      "Diet of the Mediterranean monk seal in the Madeira archipelago based on prey remains and fish species consumed",
+      "Feeding ecology of the painted comber Serranus scriba in Mediterranean coastal habitats",
+      "Feeding habits of the moray eel Muraena helena on rocky reefs of the eastern Atlantic and its fish prey",
+      "Feeding habits of the almaco jack Seriola rivoliana in the Azores and its fish prey",
+      "Diet of demersal sharks and rays in the Azores feeding on benthic and benthopelagic fishes",
+      "Mesopredator release of comber Serranus when large predatory fishes are depleted in marine protected areas and fished reefs",
+      "Diet of the greater amberjack Seriola dumerili in the Mediterranean Sea with fish and cephalopods as prey",
+      "Stomach content records of blacktail comber Serranus atricauda found in the guts of larger predatory fishes in the Azores"
+    ],
+    "question": "Serranus atricauda predators",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/serranus-atricauda-predators-c9f06426"
   },
   "/singular-perturbation-quasi-steady-state-60ed6c80": {
     "answered_at_utc": "2026-12-13T12:21:23.898Z",
