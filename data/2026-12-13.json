@@ -5693,6 +5693,124 @@
     ],
     "url": "https://sci-bot.ru/ibp-waveform-analysis-823426b1"
   },
+  "/im-looking-for-a-quantum-2c678f06": {
+    "answered_at_utc": "2026-12-13T18:46:06.449Z",
+    "first_seen_utc": "2026-12-13T18:50:48Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.cam.2012.09.015",
+        "title": "A region-based quantum evolutionary algorithm (RQEA) for global numerical optimization",
+        "year": 2013
+      },
+      {
+        "doi": "10.1038/s41598-025-91407-z",
+        "title": "Quantum global minimum finder based on variational quantum search",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10898-013-0112-8",
+        "title": "A new hybrid classical-quantum algorithm for continuous global optimization problems",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/s0375-9601(02)00187-1",
+        "title": "Solving a class of continuous global optimization problems using quantum algorithms",
+        "year": 2002
+      },
+      {
+        "doi": "10.1007/s11433-025-2654-2",
+        "title": "Quantum search algorithm for continuous domains",
+        "year": 2025
+      },
+      {
+        "doi": "10.1145/3377929.3389990",
+        "title": "A quantum simulation algorithm for continuous optimization",
+        "year": 2020
+      },
+      {
+        "doi": "10.1103/physreva.109.012433",
+        "title": "Landscape approximation of low-energy solutions to binary optimization problems",
+        "year": 2024
+      },
+      {
+        "doi": "10.1088/1367-2630/aa59c4",
+        "title": "Modernizing quantum annealing using local searches",
+        "year": 2017
+      },
+      {
+        "doi": "10.1063/1.1649728",
+        "title": "Multicanonical basin hopping: A new global optimization method for complex systems",
+        "year": 2004
+      },
+      {
+        "doi": "10.1038/s42254-024-00770-9",
+        "title": "Challenges and opportunities in quantum optimization",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/bf02592070",
+        "title": "Stochastic global optimization methods part I: Clustering methods",
+        "year": 1987
+      },
+      {
+        "doi": "10.1016/j.eswa.2023.121870",
+        "title": "Bare-bones multi-scale quantum harmonic oscillator algorithm for global optimization",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/s0020-0255(00)00052-9",
+        "title": "Quantum optimization",
+        "year": 2000
+      },
+      {
+        "doi": "10.1007/s11433-022-2060-3",
+        "title": "A general quantum minimum searching algorithm with high success rate and its implementation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1137/040605072",
+        "title": "Grover's Quantum Algorithm Applied to Global Optimization",
+        "year": 2005
+      },
+      {
+        "doi": "10.1115/detc2014-34634",
+        "title": "Global Optimization With Quantum Walk Enhanced Grover Search",
+        "year": 2014
+      },
+      {
+        "doi": "10.1109/smc.2017.8122888",
+        "title": "Combinatorial optimization method with search strategy based on hierarchical interpretation of solution space",
+        "year": 2017
+      },
+      {
+        "doi": "10.1103/physreva.61.052311",
+        "title": "Quantum search heuristics",
+        "year": 2000
+      }
+    ],
+    "queries": [
+      "quantum algorithm for global optimization that first finds a region with many local minima and then recursively searches inside it",
+      "quantum basin hopping algorithm using quantum tunneling to escape local minima in global optimization of continuous functions",
+      "hierarchical coarse-to-fine quantum search algorithm that zooms into the most promising subdomain to locate the global minimum of a function",
+      "quantum branch and bound algorithm that subdivides the search domain and prunes unpromising regions for continuous global optimization",
+      "survey of quantum computing methods for non-convex black-box global optimization of continuous functions and their comparison with classical multistart methods",
+      "Sampling many local minima with a quantum annealer and then restricting the anneal to the subregion where low-energy minima cluster most densely",
+      "basin hopping and its improved variants for global optimization of rugged multimodal energy landscapes",
+      "clustering-based multistart global optimization that starts local searches only in regions where local minima are densely clustered",
+      "heuristic principle that the global minimum is most likely to lie in the region of the search space that contains the largest number of local minima",
+      "quantum algorithm for finding the global minimum of a functional in a variational problem with many local minima",
+      "renormalization group coarse-graining of an optimization landscape into blocks of nearby solutions, solved hierarchically and recursively at successive scales",
+      "quantum algorithm that clusters the search space and then applies Grover search only within the most promising cluster, repeating the clustering at a finer scale",
+      "hybrid quantum search that first locates the basin of attraction that may contain the global optimum and then refines the solution inside that basin"
+    ],
+    "question": "Im looking for a quantum optimization algorithm for functionals, specifically for finding global minima. The way it works is that first it searchs for a region with a high concentration of local minima, then iteratively repeats the process inside said region. Help me find said algorithm. Additionally help me find any algorithm that may be related to it, either improvements or others that share similar ideas",
+    "topics": [
+      "Physics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/im-looking-for-a-quantum-2c678f06"
+  },
   "/in-cases-of-parent-permitted-357d38e4": {
     "answered_at_utc": "2026-12-13T16:32:03.373Z",
     "first_seen_utc": "2026-12-13T16:40:21Z",
