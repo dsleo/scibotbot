@@ -3652,6 +3652,143 @@
     ],
     "url": "https://sci-bot.ru/evaluating-the-northern-continuity-and-0b37b03c"
   },
+  "/expert-in-districting-and-arcvehicle-4ee24e79": {
+    "answered_at_utc": "2026-12-13T19:59:24.709Z",
+    "first_seen_utc": "2026-12-13T22:42:17Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s10100-023-00892-y",
+        "title": "Waste collection routing: a survey on problems and methods",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/978-981-19-4193-1_59",
+        "title": "Route Optimization for Waste Collection",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.procs.2025.10.295",
+        "title": "A solution approach to districting modification and route optimization in waste collection",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/itor.13515",
+        "title": "Municipal street‐sweeping area generation with route optimization",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/access.2023.3241626",
+        "title": "Waste Collection Area Generation Using a 2 Stage Cluster Optimization Process and GIS Data",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/itor.13282",
+        "title": "Clustered vehicle routing problem for waste collection with smart operational management approaches",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/itor.13572",
+        "title": "Districting in last‐mile delivery with stochastic customers",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/itor.13572",
+        "title": "Districting in last‐mile delivery with stochastic customers",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jag.2024.104219",
+        "title": "Optimizing rural waste management: Leveraging high-resolution remote sensing and GIS for efficient collection and routing",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.cie.2022.108457",
+        "title": "IoT-based smart bin allocation and vehicle routing in solid waste management: A case study in South Korea",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.tre.2023.103219",
+        "title": "Note: Demonstrating analytics in a low-tech context–truck-routing for solid-waste collection in an Indian metropolis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/15567036.2024.2435540",
+        "title": "Enhancing municipal solid waste management efficiency through clustering: A case study",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jii.2024.100611",
+        "title": "An integrated temporal and spatial synchronization for two-echelon vehicle routing problem in waste collection system",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.procs.2025.10.303",
+        "title": "Optimized Routing for Residential Waste Collection in Mixed-Density Areas",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.apm.2023.11.009",
+        "title": "A multi-day waste collection and transportation problem with selective collection and split delivery",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11081-023-09862-4",
+        "title": "A multiperiod household waste collection system for a set of rural islands with dynamic transfer port selection",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/mipro65660.2025.11131793",
+        "title": "Clustering Approaches in Vehicle Routing Problems: A Comparative Study on Real-World Scenarios",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.iswa.2025.200521",
+        "title": "Vehicle route optimizer for waste collection and routing optimization problem",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ejtl.2023.100114",
+        "title": "Clustering and routing in waste management: A two-stage optimisation approach",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "districting and routing two-stage approach comparison with existing zones for municipal waste collection",
+      "comparison of routing results under different zoning schemes waste collection districts",
+      "districting model for waste collection with compactness and workload balance then vehicle routing compared to current districts",
+      "districting problem for street sweeping and snow plowing routes comparing alternative sector designs",
+      "two-stage clustering weighted k-means differential evolution waste collection area generation balancing workload and route distance",
+      "territory design problem for waste collection zones with routing cost and balance constraints case study",
+      "simultaneous districting and routing problem designing service zones for collection vehicles balancing workload",
+      "redesigning municipal solid waste collection sectors and evaluating impact on vehicle routing distance and workload distribution",
+      "effect of the number of collection zones on total routing cost and fleet size in urban waste collection",
+      "districting design for postal and last-mile delivery zones and its effect on routing efficiency",
+      "winter road maintenance snowplow sectors design and routing comparison between existing and optimized districts",
+      "cluster-first route-second approach for municipal waste collection comparing new clusters with existing municipal routes case study",
+      "literature review of districting problems compactness contiguity balance measures and routing integration",
+      "Voronoi diagram and clustering based zoning of collection areas for waste bins and route optimization in Beijing",
+      "design of collection districts for household waste and recyclables considering vehicle routing and workload equity among crews",
+      "route planning for utility meter reading districts and comparison with existing reading zones",
+      "integrated zoning and routing optimization for solid waste collection in a city district",
+      "impact of delivery zone design on routing performance comparing grid based and k-means based zones with balanced workload",
+      "scenario analysis of alternative zoning configurations for waste collection routes evaluated with GIS network analysis",
+      "sector-based crew scheduling and routing for municipal waste collection with workload balancing among districts",
+      "k-means clustering to define waste collection zones and compare route lengths before and after in an Indian city",
+      "hierarchical clustering framework to optimize waste collection point locations in large cities",
+      "sensitivity of vehicle routing results to the way a city is partitioned into service territories",
+      "street sweeping route optimization with district division and workload balance in a metropolitan city",
+      "route-first cluster-second versus cluster-first route-second comparison for waste collection districts",
+      "genetic algorithm optimization of the number and boundaries of waste collection districts in a municipality",
+      "dividing the city into waste collection districts comparing administrative boundaries with optimization based districts route cost",
+      "sectorization of a city for waste collection with contiguity and compactness constraints solved by a matheuristic"
+    ],
+    "question": "Expert in districting and arc/vehicle routing. Find 10-15 peer-reviewed papers (2022 or later, Q1 preferred; state journal and quartile) in which a study compares routing results under different zoning or districting schemes, or redesigns existing collection/service zones and compares against the current ones. Prefer waste collection, and also accept street sweeping, snow plowing, meter reading, or postal delivery if the design transfers.\n\nCover: districting + routing (two-stage and integrated), redistricting of existing sectors, comparison with the current zoning as a baseline, control or naive partitions (k-means, grid), balance and compactness measures, and sensitivity of routing results to zone definition.\n\nFOR EACH PAPER: reference + DOI | year | journal, quartile | application and city | how zones were generated (algorithm, criteria) | baseline zoning used | routing method | how the zoning comparison was designed (factors, runs, controls) | zone-quality metrics | routing metrics | main findings | limitations | usefulness (H/M/L)\n\nTHEN: summarize the common experimental designs for zoning comparisons, the metrics used, and whether a zoning x routing-method design appears in the literature. Flag gaps.\n\nRULES: Never fabricate papers or DOIs. Write \"not reported\" if missing. If fewer than 10 qualify, say so.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/expert-in-districting-and-arcvehicle-4ee24e79"
+  },
   "/expert-in-urban-logistics-and-11b43392": {
     "answered_at_utc": "2026-12-13T04:12:32.702Z",
     "first_seen_utc": "2026-12-13T06:39:10Z",
@@ -10981,6 +11118,113 @@
       "Economics"
     ],
     "url": "https://sci-bot.ru/role-act-as-a-research-056e60f8"
+  },
+  "/scopolamine-31faed46": {
+    "answered_at_utc": "2026-12-13T22:33:33.609Z",
+    "first_seen_utc": "2026-12-13T22:42:17Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1162/jocn.1989.1.4.327",
+        "title": "Does Scopolamine Directly Impair Memory?",
+        "year": 1989
+      },
+      {
+        "doi": "10.1371/journal.pone.0032082",
+        "title": "Scopolamine Administration Modulates Muscarinic, Nicotinic and NMDA Receptor Systems",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.bbr.2024.115344",
+        "title": "Scopolamine animal model of memory impairment",
+        "year": 2025
+      },
+      {
+        "doi": "10.1002/hup.470030106",
+        "title": "An investigation of the range of cognitive impairments induced by scopolamine 0·6 mg s.c",
+        "year": 1988
+      },
+      {
+        "doi": "10.1097/00000539-200207000-00024",
+        "title": "The Efficacy and Safety of Transdermal Scopolamine for the Prevention of Postoperative Nausea and Vomiting: A Quantitative Systematic Review",
+        "year": 2002
+      },
+      {
+        "doi": "10.1213/01.ane.0000250364.91567.72",
+        "title": "Transdermal Scopolamine: An Alternative to Ondansetron and Droperidol for the Prevention of Postoperative and Postdischarge Emetic Symptoms",
+        "year": 2007
+      },
+      {
+        "doi": "10.1001/archpsyc.63.10.1121",
+        "title": "Antidepressant Efficacy of the Antimuscarinic Drug Scopolamine",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.biopsych.2009.11.021",
+        "title": "Replication of Scopolamine's Antidepressant Efficacy in Major Depressive Disorder: A Randomized, Placebo-Controlled Clinical Trial",
+        "year": 2010
+      },
+      {
+        "doi": "10.1177/2045125320938556",
+        "title": "The effects of intramuscular administration of scopolamine augmentation in moderate to severe major depressive disorder: a randomized, double-blind, placebo-controlled trial",
+        "year": 2020
+      },
+      {
+        "doi": "10.1097/01.ftd.0000168293.48226.57",
+        "title": "Pharmacokinetics and Pharmacodynamics in Clinical Use of Scopolamine",
+        "year": 2005
+      },
+      {
+        "doi": "10.1021/acs.molpharmaceut.1c00238",
+        "title": "Skin Pharmacokinetics of Transdermal Scopolamine: Measurements and Modeling",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jemermed.2017.05.003",
+        "title": "Postoperative Anticholinergic Poisoning: Concealed Complications of a Commonly Used Medication",
+        "year": 2017
+      },
+      {
+        "doi": "10.1177/102490790601300406",
+        "title": "Two Cases of Anticholinergic Poisoning from Transdermal Scopolamine Patch",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/s0929-6646(11)60031-4",
+        "title": "Delirium due to Scopolamine Patch in a 4-Year-Old Boy",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/0885-3924(96)00151-0",
+        "title": "Death rattle: An audit of hyoscine (scopolamine) use and review of management",
+        "year": 1996
+      },
+      {
+        "doi": "10.2146/ajhp080194",
+        "title": "Anticholinergic medications for managing noisy respirations in adult hospice patients",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.biopsych.2013.04.025",
+        "title": "Scopolamine Rapidly Increases Mammalian Target of Rapamycin Complex 1 Signaling, Synaptogenesis, and Antidepressant Behavioral Responses",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "Scopolamine as a muscarinic acetylcholine receptor antagonist and its effects on memory and cognition",
+      "Transdermal scopolamine patch for prevention of postoperative nausea and vomiting and motion sickness",
+      "Intravenous scopolamine produces rapid antidepressant effects in major depressive disorder",
+      "Pharmacokinetics and metabolism of scopolamine in humans after intravenous and transdermal administration",
+      "Scopolamine poisoning and anticholinergic toxidrome with delirium and hallucinations",
+      "Scopolamine for the management of respiratory tract secretions in palliative care",
+      "Scopolamine rapid antidepressant mechanism involving glutamatergic signalling and mTOR-dependent synaptogenesis"
+    ],
+    "question": "scopolamine",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/scopolamine-31faed46"
   },
   "/search-for-any-bookresource-anywhere-01d0df7a": {
     "answered_at_utc": "2026-12-13T06:26:50.108Z",
