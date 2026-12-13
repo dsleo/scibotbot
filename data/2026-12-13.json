@@ -1246,6 +1246,90 @@
     ],
     "url": "https://sci-bot.ru/find-academic-papers-textbooks-and-06f7edfc"
   },
+  "/find-research-papers-about-how-1b237b5b": {
+    "answered_at_utc": "2026-12-13T07:19:22.031Z",
+    "first_seen_utc": "2026-12-13T07:28:20Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41588-023-01425-8",
+        "title": "Cross-ancestry genome-wide association meta-analyses of hippocampal and subfield volumes",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41588-024-01951-z",
+        "title": "Genomic analysis of intracranial and subcortical brain volumes yields polygenic scores accounting for variation across ancestries",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41467-020-18367-y",
+        "title": "Genetic correlations and genome-wide associations of cortical structure in general population samples of 22,824 adults",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.intell.2019.01.011",
+        "title": "The causal influence of brain size on human intelligence: Evidence from within-family phenotypic associations and GWAS modeling",
+        "year": 2019
+      },
+      {
+        "doi": "10.1093/cercor/bhz007",
+        "title": "The Dynamic Associations Between Cortical Thickness and General Intelligence are Genetically Mediated",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.ajhg.2024.06.002",
+        "title": "A transcriptomic atlas of the human brain reveals genetically determined aspects of neuropsychiatric health",
+        "year": 2024
+      },
+      {
+        "doi": "10.1126/science.aay6690",
+        "title": "The genetic architecture of the human cerebral cortex",
+        "year": 2020
+      },
+      {
+        "doi": "10.1093/cercor/bhz333",
+        "title": "Individual-Level Identification of Gene Expression Associated with Volume Differences among Neocortical Areas",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41467-018-04362-x",
+        "title": "Study of 300,486 individuals identifies 148 independent genetic loci influencing general cognitive function",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41588-019-0516-6",
+        "title": "Genome-wide association analysis of 19,629 individuals identifies variants influencing regional brain volumes and refines their genetic co-architecture with cognitive and mental health traits",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.neuroimage.2019.01.011",
+        "title": "A practical guide to linking brain-wide gene expression and neuroimaging data",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "shared genetic variants associated with hippocampal volume and cognitive ability genome-wide association study",
+      "MAGMA gene-based test and pathway enrichment linking cortical structure to cognitive function",
+      "genetic correlation between cortical surface area and general intelligence estimated by LD score regression",
+      "Mendelian randomization causal effect of brain volume on cognitive function and intelligence",
+      "Allen Human Brain Atlas gene expression correlates with cortical thickness and cognitive ability across brain regions",
+      "machine learning combining genetic and MRI data to predict cognitive scores in Alzheimer's Disease Neuroimaging Initiative",
+      "genetic architecture of the human cerebral cortex ENIGMA 360 loci cortical surface area genetic correlation with cognition",
+      "gene-set enrichment analysis of general cognitive function implicates synaptic genes and neurodevelopment",
+      "heritability enrichment of genes specifically expressed in hippocampus and cortex for cognitive ability using Allen Human Brain Atlas",
+      "brain-wide gene expression Allen Human Brain Atlas explains regional variation in cortical thickness heritability and intelligence",
+      "combining polygenic risk scores and hippocampal MRI measures to predict cognitive decline with machine learning in ADNI participants",
+      "prediction of general cognitive ability from polygenic scores and brain imaging phenotypes in Human Connectome Project",
+      "Study of 300,486 individuals identifies 148 independent genetic loci influencing general cognitive function",
+      "multivariate genome-wide analysis shared genetic architecture of cognitive abilities and brain structural correlates",
+      "multimodal prediction of cognitive impairment using APOE genotype polygenic risk score hippocampal volume and memory scores in older adults"
+    ],
+    "question": "Find research papers about how genes shape both brain structure and thinking ability in humans.\n\nI want papers on these topics:\n\n1. **Shared genes** — Do the same gene variants link to both hippocampus/brain size and IQ or memory? Look for GWAS studies (from ENIGMA and others) plus genetic correlation analysis (LDSC).\n\n2. **Genes and pathways** — Which genes and biological paths (synapses, nerve growth, memory) are tied to both brain shape and cognition? Look for MAGMA gene tests and pathway enrichment studies.\n\n3. **Gene expression in brain regions** — Papers mixing Allen Brain Atlas data (where genes are active in the brain) with genetic findings on brain size or thinking.\n\n4. **Related methods** — Mendelian rpapers about how genes shape both brainr structure and thinking ability in humans.\nI want papers on these topics:\n\n    Shared genes — Do the same gene variants link to both hippocampus/brain size and IQ or memory? Look for GWAS studies (from ENIGMA and others) plus genetic correlation analysis (LDSC).\n    Genes and pathways — Which genes and biological paths (synapses, nerve growth, memory) are tied to both brain shape and cognition? Look for MAGMA gene tests and pathway enrichment studies.\n    Gene expression in brain regions — Papers mixing Allen Brain Atlas data (where genes are active in the brain) with genetic findings on brain size or thinking.\n    Related methods — Mendelian randomization (does brain size cause cognition?); simple machine learning that mixes genes + MRI + cognition scores (ADNI or HCP data).\n\nKey words: GWAS, hippocampus, cortex, cognitive function, memory, genetic correlation, MAGMA, ENIGMA, Allen Brain Atlas, gene expression, Mendelian randomization.\nRules:\n\n    Human studies only, from 2015 to now.\n    Big studies first (over 10,000 people).\n    Skip: animal studies, deep learning papers with no biology, UK Biobank-only papers.\n\nFor each paper give me: title, authors, year, journal, data used, main result, and why it matters for my thesis.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/find-research-papers-about-how-1b237b5b"
+  },
   "/froebel-early-years-play-e7f77d91": {
     "answered_at_utc": "2026-12-13T07:12:23.254Z",
     "first_seen_utc": "2026-12-13T07:17:46Z",
@@ -4151,6 +4235,91 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/what-causes-gravity-320c2bb1"
+  },
+  "/what-does-polio-cause-and-f13b1a8c": {
+    "answered_at_utc": "2026-12-13T07:22:19.623Z",
+    "first_seen_utc": "2026-12-13T07:28:20Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.virusres.2005.04.008",
+        "title": "Poliovirus and poliomyelitis: A tale of guts, brains, and an accidental event",
+        "year": 2005
+      },
+      {
+        "doi": "10.3390/geriatrics2020014",
+        "title": "Diagnosing Post-Polio Syndrome in the Elderly, a Case Report",
+        "year": 2017
+      },
+      {
+        "doi": "10.1136/bmj.1.5122.616",
+        "title": "Some Diagnostic Problems Surrounding Poliomyelitis",
+        "year": 1959
+      },
+      {
+        "doi": "10.2105/ajph.79.4.495",
+        "title": "A new epidemiologic and laboratory classification system for paralytic poliomyelitis cases.",
+        "year": 1989
+      },
+      {
+        "doi": "10.1007/s00431-019-03435-3",
+        "title": "Acute flaccid myelitis and enterovirus D68: lessons from the past and present",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/s1474-4422(10)70110-1",
+        "title": "Postpolio syndrome: unanswered questions regarding cause, course, risk factors, and therapies",
+        "year": 2010
+      },
+      {
+        "doi": "10.1056/nejm195202212460805",
+        "title": "A Comparison of the Clinical Features of Poliomyelitis in Adults and in Children",
+        "year": 1952
+      },
+      {
+        "doi": "10.1097/00007611-198511000-00002",
+        "title": "Late Effects of Poliomyelitis Part I",
+        "year": 1985
+      },
+      {
+        "doi": "10.1093/oxfordjournals.qjmed.a067405",
+        "title": "Late Onset Respiratory Failure in Patients with Previous Poliomyelitis",
+        "year": 1974
+      },
+      {
+        "doi": "10.1056/nejm200210173471616",
+        "title": "Poliomyelitis Due to West Nile Virus",
+        "year": 2002
+      },
+      {
+        "doi": "10.1093/infdis/jiu184",
+        "title": "Vaccine-Associated Paralytic Poliomyelitis: A Review of the Epidemiology and Estimation of the Global Burden",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.actpha.2025.09.024",
+        "title": "La poliomyélite, des progrès et des défis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00415-025-13364-x",
+        "title": "Low-grade persistent poliovirus infection in long-term polio survivors diagnosed with post-polio syndrome: diagnostic and clinical implications",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "What are the clinical manifestations and complications of poliomyelitis caused by poliovirus infection?",
+      "Abortive nonparalytic poliomyelitis aseptic meningitis clinical classification of polio infection",
+      "Acute flaccid myelitis and polio-like paralysis associated with enterovirus D68 infection in children",
+      "Post-polio syndrome definition, diagnostic criteria and pathophysiology in polio survivors",
+      "Acute poliomyelitis clinical management respiratory failure bulbar paralysis and rehabilitation of residual weakness",
+      "Vaccine-associated paralytic poliomyelitis and outbreaks of circulating vaccine-derived poliovirus type 2"
+    ],
+    "question": "what does polio cause and is there anything like partial polio?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/what-does-polio-cause-and-f13b1a8c"
   },
   "/what-has-the-journal-critical-4af1da9c": {
     "answered_at_utc": "2026-12-13T02:50:48.866Z",
