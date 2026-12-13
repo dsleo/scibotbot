@@ -498,6 +498,99 @@
     ],
     "url": "https://sci-bot.ru/article-that-explains-definition-of-b19bd076"
   },
+  "/assembly-risc-v-fb3ac603": {
+    "answered_at_utc": "2026-12-13T17:16:57.639Z",
+    "first_seen_utc": "2026-12-13T17:20:43Z",
+    "lang": "it",
+    "papers": [
+      {
+        "doi": "10.1145/3408877.3432472",
+        "title": "RISC-V Reward",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/et59121.2023.10279744",
+        "title": "A Practical Computer Architecture Education with RISC-V and TL-Verilog",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/taee59541.2024.10604978",
+        "title": "Open Architectures (RISC-V) as Demo Platforms for Electronic Design Teaching",
+        "year": 2024
+      },
+      {
+        "doi": "10.1145/3338698.3338894",
+        "title": "WebRISC-V",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/access.2024.3406935",
+        "title": "CREATOR: An Educational Integrated Development Environment for RISC-V Programming",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/itnec60942.2024.10733182",
+        "title": "Procedural Abstraction on RISC-V Using TP Register",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.micpro.2018.05.007",
+        "title": "A low-cost synthesizable RISC-V dual-issue processor core leveraging the compressed Instruction Set Extension",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/tc.2024.3483631",
+        "title": "ECO-CRYSTALS: Efficient Cryptography CRYSTALS on Standard RISC-V ISA",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/sepoc67005.2025.11297719",
+        "title": "Interactive Simulator for RISC-V Assembly Programming",
+        "year": 2025
+      },
+      {
+        "doi": "10.1145/3210713.3210741",
+        "title": "Making a real processor step by step using RISC-VISA",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/csci49370.2019.00148",
+        "title": "Framework and Tools for Undergraduates Designing RISC-V Processors on an FPGA in Computer Architecture Education",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/pdp66500.2025.00013",
+        "title": "Portable, High Performance Matrix Multiplication Micro-Kernels for RISC-V with ExO",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/snpd-summer57817.2022.00020",
+        "title": "Assembly code translation from ARM64 to RISC-V",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/access.2023.3246491",
+        "title": "RISC-V Instruction Set Architecture Extensions: A Survey",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "teaching RISC-V assembly language programming to computer architecture students",
+      "WebRISC-V web-based education-oriented RISC-V pipeline simulation environment for assembly programming",
+      "RISC-V procedure call standard register usage and stack frame conventions for compiled code",
+      "RISC-V compressed 16-bit instruction extension code density improvement",
+      "hand-written RISC-V assembly optimization of cryptographic and signal processing kernels using registers and unrolling",
+      "RVfpga curriculum teaching RISC-V system on chip and toolchain with FPGA hands-on labs",
+      "RISC-V vector extension assembly implementation of matrix multiplication and convolution kernels",
+      "adding custom RISC-V instructions to the GCC toolchain and using inline assembly intrinsics in applications",
+      "survey of the RISC-V instruction set architecture base integer and standard extensions overview"
+    ],
+    "question": "Assembly risc-V",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/assembly-risc-v-fb3ac603"
+  },
   "/authoritarian-nostalgia-during-rodrigo-dutertes-6ed9a943": {
     "answered_at_utc": "2026-12-13T05:56:20.997Z",
     "first_seen_utc": "2026-12-13T06:39:10Z",
