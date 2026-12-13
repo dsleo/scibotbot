@@ -5786,6 +5786,97 @@
     ],
     "url": "https://sci-bot.ru/search-for-any-bookresource-anywhere-76f3c6e2"
   },
+  "/singular-perturbation-quasi-steady-state-60ed6c80": {
+    "answered_at_utc": "2026-12-13T12:21:23.898Z",
+    "first_seen_utc": "2026-12-13T12:29:27Z",
+    "lang": "pt",
+    "papers": [
+      {
+        "doi": "10.1016/j.chaos.2006.03.106",
+        "title": "Global stability of a deterministic model for HIV infection in vivo",
+        "year": 2007
+      },
+      {
+        "doi": "10.3389/fmicb.2018.00054",
+        "title": "A Quasi-Steady-State Approximation to the Basic Target-Cell-Limited Viral Dynamics Model with a Non-Cytopathic Effect",
+        "year": 2018
+      },
+      {
+        "doi": "10.1186/1741-7007-11-96",
+        "title": "Modeling the within-host dynamics of HIV infection",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/s00285-022-01768-6",
+        "title": "Stochastic enzyme kinetics and the quasi-steady-state reductions: Application of the slow scale linear noise approximation à la Fenichel",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.imu.2021.100600",
+        "title": "Presence of long-term stable quasispecies of human immunodeficiency virus type 1 inferred using a quasi-steady-state multiscale model",
+        "year": 2021
+      },
+      {
+        "doi": "10.1515/rnam-2023-0007",
+        "title": "Computational methods for multiscale modelling of virus infection dynamics",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.biosystems.2003.11.004",
+        "title": "On the behavior of solutions in viral dynamical models",
+        "year": 2004
+      },
+      {
+        "doi": "10.1007/s00285-009-0266-7",
+        "title": "Geometric singular perturbation theory in biological practice",
+        "year": 2009
+      },
+      {
+        "doi": "10.1007/s00285-025-02285-y",
+        "title": "Dynamical modeling and data analysis of HIV infection with infection-age, CTLs immune response and delayed antibody immune response",
+        "year": 2025
+      },
+      {
+        "doi": "10.1137/130930145",
+        "title": "Modeling HIV-1 Virus Dynamics with Both Virus-to-Cell Infection and Cell-to-Cell Transmission",
+        "year": 2014
+      },
+      {
+        "doi": "10.1098/rsta.2009.0132",
+        "title": "Study of a virus–bacteria interaction model in a chemostat: application of geometrical singular perturbation theory",
+        "year": 2009
+      },
+      {
+        "doi": "10.1093/femspd/ftz043",
+        "title": "Simulating the entire natural course of HIV infection by extending the basic viral dynamics equations to include declining viral clearance",
+        "year": 2019
+      },
+      {
+        "doi": "10.3182/20090812-3-dk-2006.0100",
+        "title": "Increasing biological accuracy in models of HIV progression while minimising complexity",
+        "year": 2009
+      }
+    ],
+    "queries": [
+      "singular perturbation analysis and quasi-steady state approximation in HIV infection models",
+      "quasi-steady-state assumption reduces multiscale viral dynamics model to within-host HIV model with multiple timescales",
+      "singular perturbation and timescale separation analysis of HIV infection model with latently infected cells and intracellular delay",
+      "slow-fast dynamical system reduction of virus infection model using quasi-steady state approximation for free virions validity",
+      "comparison of full three-dimensional HIV viral dynamics model and reduced two-dimensional quasi-steady state model under antiretroviral therapy",
+      "Tuckwell Wan reduction of the basic viral dynamical model using rapid viral dynamics showing no periodic solutions",
+      "multiscale model of HIV-1 with intracellular processes simplified by quasi-steady state assumption for viral protein dynamics",
+      "justification of assuming viral load proportional to infected cells based on faster virion clearance compared with infected cell death in HIV models",
+      "geometric singular perturbation theory applications in mathematical biology and multiple time scale models of infection review",
+      "two time scale HIV model with cytotoxic T lymphocyte immune response analysed by singular perturbation reduction to slow manifold",
+      "model order reduction of within-host HIV dynamics exploiting time scale separation and its effect on the basic reproduction number",
+      "saturating infection incidence derived from quasi-steady state of virus target cell complexes in viral dynamics models"
+    ],
+    "question": "singular perturbation quasi-steady state approximation HIV model",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/singular-perturbation-quasi-steady-state-60ed6c80"
+  },
   "/social-injustice-within-the-heating-51dd7a55": {
     "answered_at_utc": "2026-12-13T08:38:29.365Z",
     "first_seen_utc": "2026-12-13T08:38:35Z",
@@ -7038,6 +7129,94 @@
     ],
     "url": "https://sci-bot.ru/what-are-some-diagnostic-clues-c37d43fb"
   },
+  "/what-can-you-tell-me-0e691514": {
+    "answered_at_utc": "2026-12-13T12:24:21.326Z",
+    "first_seen_utc": "2026-12-13T12:29:27Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41559-024-02474-w",
+        "title": "Metabolism, genome and age of the last universal common ancestor",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s00239-024-10193-w",
+        "title": "A New View of the Last Universal Common Ancestor",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41579-024-01044-y",
+        "title": "Co‐evolution of early Earth environments and microbial life",
+        "year": 2024
+      },
+      {
+        "doi": "10.1073/pnas.2613108123",
+        "title": "Rethinking the origin of life at seafloor hydrothermal vents",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s00239-024-10186-9",
+        "title": "The Last Universal Common Ancestor of Ribosome-Encoding Organisms: Portrait of LUCA",
+        "year": 2024
+      },
+      {
+        "doi": "10.1371/journal.pgen.1007518",
+        "title": "The last universal common ancestor between ancient Earth chemistry and the onset of genetics",
+        "year": 2018
+      },
+      {
+        "doi": "10.1089/ast.2015.1406",
+        "title": "The Origin of Life in Alkaline Hydrothermal Vents",
+        "year": 2016
+      },
+      {
+        "doi": "10.1126/science.1251653",
+        "title": "Energy at life's origin",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s00239-024-10187-8",
+        "title": "The Unfinished Reconstructed Nature of the Last Universal Common Ancestor",
+        "year": 2024
+      },
+      {
+        "doi": "10.1093/molbev/msag043",
+        "title": "Towards a genomic understanding of the tree of life",
+        "year": 2026
+      },
+      {
+        "doi": "10.1146/annurev.ecolsys.38.091206.095825",
+        "title": "The Very Early Stages of Biological Evolution and the Nature of the Last Common Ancestor of the Three Major Cell Domains",
+        "year": 2007
+      },
+      {
+        "doi": "10.1038/s41561-022-01067-1",
+        "title": "Diverse geochemical conditions for prebiotic chemistry in shallow-sea alkaline hydrothermal vents",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "What is the Last Universal Common Ancestor and what environment did it live in?",
+      "The nature of the last universal common ancestor and its impact on the early Earth system",
+      "Did the last universal common ancestor live in hydrothermal vents or a terrestrial geothermal environment?",
+      "Alkaline hydrothermal vent theory for the origin of life and early cellular evolution",
+      "The physiology and habitat of the last universal common ancestor reconstructed from ancestral gene families",
+      "How is the root of the tree of life determined using universal paralogs and phylogenomic methods?",
+      "How does horizontal gene transfer complicate reconstruction of the last universal common ancestor genome?",
+      "Reconstructing the last universal common ancestor as a network rather than a tree",
+      "Molecular clock dating of the age of LUCA and early cellular life",
+      "Moody 2024 nature ecology evolution last universal common ancestor 4.2 billion years acetogen",
+      "Were the earliest cells and LUCA from terrestrial hot springs rather than the ocean?",
+      "Gene tree species tree reconciliation reveals ancient gene families present in LUCA",
+      "Ancient gene duplications and the root of the universal tree of life"
+    ],
+    "question": "What can you tell me about the Last Universal Common Ancestor, the proposed environments it lived in, how it evolved, and how its phylogeny is determined?",
+    "topics": [
+      "Biomedicine",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/what-can-you-tell-me-0e691514"
+  },
   "/what-causes-gravity-320c2bb1": {
     "answered_at_utc": "2026-12-13T04:19:41.917Z",
     "first_seen_utc": "2026-12-13T06:39:10Z",
@@ -7111,6 +7290,88 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/what-causes-gravity-320c2bb1"
+  },
+  "/what-do-you-know-about-9831721f": {
+    "answered_at_utc": "2026-12-13T12:26:58.983Z",
+    "first_seen_utc": "2026-12-13T12:29:27Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1017/s026144480800520x",
+        "title": "The role of literature in instructed foreign language learning and teaching: An evidence-based survey",
+        "year": 2008
+      },
+      {
+        "doi": "10.1017/s0142716418000620",
+        "title": "The role of literariness in second language incidental vocabulary acquisition",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.system.2012.05.002",
+        "title": "Reading strategies and literature instruction: Teaching learners to generate questions to foster literary reading in the second language",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.amper.2024.100201",
+        "title": "Literature-based language learning: Challenges, and opportunities for English learners",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/flan.12038",
+        "title": "Questioning the Text: Advancing Literary Reading in the Second Language Through Web‐Based Strategy Training",
+        "year": 2013
+      },
+      {
+        "doi": "10.1017/s0261444809990309",
+        "title": "Between the lines: When culture, language and poetry meet in the classroom",
+        "year": 2009
+      },
+      {
+        "doi": "10.1080/00313831.2017.1402366",
+        "title": "Fostering the “Intercultural Reader”? An Empirical Study of Socio-Cultural Approaches to EFL Literature",
+        "year": 2017
+      },
+      {
+        "doi": "10.1111/j.1944-9720.2004.tb02194.x",
+        "title": "Literature in Lower‐Level Courses: Making Progress in Both Language and Reading Skills",
+        "year": 2004
+      },
+      {
+        "doi": "10.1177/1362168820917909",
+        "title": "Literature in contemporary foreign language school textbooks in Russia: Content, approaches, and readability",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s10648-025-10068-6",
+        "title": "Learning a Language Through Reading: A Meta-analysis of Studies on the Effects of Extensive Reading on Second and Foreign Language Learning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1177/1362168820972345",
+        "title": "The language and non-language benefits of literature in foreign language education: An exploratory study of learners’ views",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/09571736.2017.1298149",
+        "title": "Students’ perspective on the benefits of EFL literature education",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "reading literature in a second language: what role do literary texts play in second language acquisition",
+      "how do second language readers process literary texts: think-aloud studies of literary reading comprehension",
+      "reading poetry in a foreign language: learners' aesthetic and emotional responses to literary texts",
+      "developing intercultural competence through reading literary texts in the foreign language classroom",
+      "lexical demands and readability of literary texts for second language learners in textbooks",
+      "book flood and extensive reading programmes: effects on second language literacy, vocabulary and reading motivation",
+      "students' beliefs and attitudes towards literature in foreign language education cross-country survey"
+    ],
+    "question": "what do you know about reading literature at a second language?",
+    "topics": [
+      "Language",
+      "Literature"
+    ],
+    "url": "https://sci-bot.ru/what-do-you-know-about-9831721f"
   },
   "/what-does-polio-cause-and-f13b1a8c": {
     "answered_at_utc": "2026-12-13T07:22:19.623Z",
