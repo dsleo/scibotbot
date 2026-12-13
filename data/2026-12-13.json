@@ -7976,6 +7976,150 @@
     ],
     "url": "https://sci-bot.ru/parle-moi-de-lobsit-dans-203abbf3"
   },
+  "/please-find-a-scientific-journal-89879b29": {
+    "answered_at_utc": "2026-12-13T19:20:59.404Z",
+    "first_seen_utc": "2026-12-13T19:21:07Z",
+    "lang": "de",
+    "papers": [
+      {
+        "doi": "10.3390/su9050795",
+        "title": "Wind Speed for Load Forecasting Models",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.apenergy.2012.03.053",
+        "title": "Relationships between meteorological variables and monthly electricity demand",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.eneco.2013.07.023",
+        "title": "Scale-specific importance of weather variables for explanation of variations of electricity consumption: The case of Prague, Czech Republic",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.enbuild.2017.01.083",
+        "title": "Data driven prediction models of energy use of appliances in a low-energy house",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.apenergy.2015.01.040",
+        "title": "The impact of weather variation on energy consumption in residential houses",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/icaccp.2019.8882890",
+        "title": "Analysis of Weather Parameters on Electrical Energy Consumption of a Residential Building",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/reepe60449.2024.10479850",
+        "title": "The Influence of Meteorological Factors on the Electrical Load of Residential Buildings",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10584-023-03590-5",
+        "title": "Heterogeneous responses to climate: evidence from residential electricity consumption",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00521-022-08130-3",
+        "title": "Federated learning for interpretable short-term residential load forecasting in edge computing network",
+        "year": 2022
+      },
+      {
+        "doi": "10.1088/1755-1315/784/1/012025",
+        "title": "The Effect Analysis Based on Least Square Method on Meteorological Factors to Residential Electricity Consumption in Fujian Province",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/s0360-5442(97)00053-4",
+        "title": "Climate and residential electricity consumption in Hong Kong",
+        "year": 1998
+      },
+      {
+        "doi": "10.1016/0360-5442(88)90097-7",
+        "title": "Peak load prediction using weather variables",
+        "year": 1988
+      },
+      {
+        "doi": "10.1016/j.energy.2019.115956",
+        "title": "Modeling and disaggregating hourly effects of weather on sectoral electricity demand",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s42835-021-00917-z",
+        "title": "Short-Term Residential Load Forecasting Using 2-Step SARIMAX",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.egypro.2017.09.700",
+        "title": "Sensitivity Analysis of Meteorological Parameters on Building Energy Consumption",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.jobe.2015.07.004",
+        "title": "Re-examination of external temperature as a predictor of energy usage in buildings",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.energy.2025.139749",
+        "title": "Socioeconomic and climatic factors affecting household electricity consumption in Indonesia",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.energy.2013.03.086",
+        "title": "Determinants of residential electricity consumption: Using smart meter data to examine the effect of climate, building characteristics, appliance stock, and occupants' behavior",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/s11069-019-03653-w",
+        "title": "Climate impacts: temperature and electricity consumption",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/14786451.2020.1718675",
+        "title": "Managing household electricity consumption: a correlational, regression analysis",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/s0196-8904(97)10008-5",
+        "title": "Climatic and economic influences on residential electricity consumption",
+        "year": 1998
+      },
+      {
+        "doi": "10.1016/j.enbuild.2016.02.042",
+        "title": "Modeling and disaggregating hourly electricity consumption in Norwegian dwellings based on smart meter data",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/rtucon.2018.8659812",
+        "title": "Complexities associated with modeling of residential electricity consumption",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "Residential electricity consumption forecasting: which weather variables such as temperature, wind speed and cloud cover are relevant predictors?",
+      "Residential electricity demand model finds temperature is the only significant weather predictor while wind speed and cloud cover are not significant",
+      "Impact of weather variation on energy consumption in residential houses temperature wind speed precipitation",
+      "Residential electricity load forecasting feature importance shows only temperature among weather variables matters, wind speed and cloud cover have negligible effect",
+      "Weather variables and residential electricity demand: empirical evidence that wind speed and cloud cover are insignificant while temperature matters",
+      "Feature selection for household electricity load forecasting identifies temperature as the only useful weather feature",
+      "Residential electricity demand regression finds wind speed and cloud cover not statistically significant, temperature significant",
+      "Residential load forecasting with weather features temperature humidity wind speed cloud cover: only temperature improves forecast accuracy",
+      "Residential building electricity consumption prediction selected only outdoor temperature as weather input because wind speed and solar radiation were irrelevant",
+      "Which meteorological variables explain household electricity consumption? Temperature is important but wind speed and cloud cover are not",
+      "\"temperature\" only weather variable significantly affects residential electricity consumption while wind and cloud cover have no significant effect",
+      "Wind speed and cloud cover were not significant predictors of household electricity consumption in a regression model",
+      "Residential electricity consumption in Hong Kong weather variables temperature wind speed cloud cover regression",
+      "Modeling hourly residential electricity consumption in Norwegian dwellings with outdoor temperature and other weather variables",
+      "Residential electricity consumption model includes temperature humidity wind speed cloudiness and finds temperature is the dominant meteorological variable"
+    ],
+    "question": "Please find a scientific journal paper that dealt with residential electricity load/consumption/demand modeling/forecasting, and found that among weather features, only temperature is a relevant predictor, or at least that wind speed and cloudiness do not have an impact",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/please-find-a-scientific-journal-89879b29"
+  },
   "/please-research-the-historian-richard-d989507d": {
     "answered_at_utc": "2026-12-13T15:03:02.042Z",
     "first_seen_utc": "2026-12-13T15:09:56Z",
@@ -13383,6 +13527,115 @@
       "Psychology"
     ],
     "url": "https://sci-bot.ru/y-a-t-il-un-85380b3a"
+  },
+  "/y-a-t-il-un-8aa1662e": {
+    "answered_at_utc": "2026-12-13T19:13:57.322Z",
+    "first_seen_utc": "2026-12-13T19:21:07Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1186/s40748-017-0068-7",
+        "title": "Nuchal cord and its implications",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/jp.2012.79",
+        "title": "Neonatal outcomes following a tight nuchal cord",
+        "year": 2012
+      },
+      {
+        "doi": "10.1002/da.20007",
+        "title": "Pregnancy complications associated with childhood anxiety disorders",
+        "year": 2004
+      },
+      {
+        "doi": "10.1002/icd.2130",
+        "title": "Perinatal complications are associated with social anxiety: Indirect effects through temperament",
+        "year": 2019
+      },
+      {
+        "doi": "10.1002/lary.23482",
+        "title": "Tinnitus in children: Association with stress and trait anxiety",
+        "year": 2012
+      },
+      {
+        "doi": "10.1111/jcpp.70027",
+        "title": "Sensory hyperacusis as a predictor of anxiety in adolescence",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00431-007-0437-8",
+        "title": "Long-term cognitive and behavioral consequences of neonatal encephalopathy following perinatal asphyxia: a review",
+        "year": 2007
+      },
+      {
+        "doi": "10.1111/j.1467-7687.2006.00499.x",
+        "title": "Brain and cognitive‐behavioural development after asphyxia at term birth",
+        "year": 2006
+      },
+      {
+        "doi": "10.1097/00004583-199807000-00010",
+        "title": "Nervous Habits and Stereotyped Behaviors in Preschool Children",
+        "year": 1998
+      },
+      {
+        "doi": "10.1109/jbhi.2016.2603159",
+        "title": "Movements Indicate Threat Response Phases in Children at Risk for Anxiety",
+        "year": 2017
+      },
+      {
+        "doi": "10.3917/dev.144.0291",
+        "title": "Le stress prénatal et le développement humain : une réponse adaptative à un environnement adverse ou un effet tératogène au développement de l’enfant ?",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/10253890.2024.2327328",
+        "title": "Exposure to prenatal stressors and infant autonomic nervous system regulation of stress",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ijpam.2020.04.003",
+        "title": "Influence of tension of the nuchal cord to the developmental output in a one-year-old child",
+        "year": 2021
+      },
+      {
+        "doi": "10.1001/archpsyc.61.6.618",
+        "title": "Perinatal Factors and the Development of Autism",
+        "year": 2004
+      },
+      {
+        "doi": "10.1080/02646838.2023.2261057",
+        "title": "Maternal childbirth-related posttraumatic stress symptoms, bonding, and infant development: a prospective study",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/infa.12553",
+        "title": "Persistent symptoms of maternal post‐traumatic stress following childbirth across the first months postpartum: Associations with perturbations in maternal behavior and infant avoidance of social gaze toward mother",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jad.2024.08.025",
+        "title": "Early mother-infant interactions within the context of childbirth-related posttraumatic stress symptoms",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Quel est le lien entre une circularité serrée du cordon ombilical et l'asphyxie périnatale du nouveau-né ?",
+      "Les complications de la naissance et l'asphyxie périnatale sont-elles associées à des troubles anxieux chez l'enfant ?",
+      "L'expérience traumatique de l'accouchement peut-elle provoquer un trouble de stress post-traumatique ou une hypervigilance chez l'enfant ?",
+      "Les acouphènes chez l'enfant sont-ils associés à l'anxiété et au stress émotionnel ?",
+      "Quelles sont les conséquences à long terme de l'asphyxie à la naissance sur le comportement émotionnel et l'anxiété de l'enfant ?",
+      "Les balancements du corps et les stéréotypies motrices chez l'enfant sont-ils liés au stress et à l'anxiété ?",
+      "Le stress prénatal modifie-t-il le développement de l'amygdale et la réactivité à la menace chez le nourrisson ?",
+      "La circulaire du cordon ombilical autour du cou est-elle un facteur de risque de trouble du spectre de l'autisme ou de trouble du développement chez l'enfant ?",
+      "Le stress post-traumatique maternel après un accouchement difficile affecte-t-il le développement socio-émotionnel du nourrisson ?"
+    ],
+    "question": "y a-t-il un lien entre circularité serrée du cordon ombilical vécue dans l’urgence, avec un bébé bleu, et anxiété de l'enfant avec balancements, nervosité, mise en retrait, hypervigilence, acouphènes ?",
+    "topics": [
+      "Biomedicine",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/y-a-t-il-un-8aa1662e"
   },
   "/y-a-t-il-un-9065d055": {
     "answered_at_utc": "2026-12-13T16:09:12.152Z",
