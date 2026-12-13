@@ -327,6 +327,107 @@
     ],
     "url": "https://sci-bot.ru/authoritarian-nostalgia-during-rodrigo-dutertes-6ed9a943"
   },
+  "/best-healthcare-system-globally-b47b798a": {
+    "answered_at_utc": "2026-12-13T09:48:39.009Z",
+    "first_seen_utc": "2026-12-13T09:58:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/13876988.2023.2198983",
+        "title": "Which Country Has the World's Best Healthcare?",
+        "year": 2023
+      },
+      {
+        "doi": "10.7189/jogh.08.010407",
+        "title": "Health systems around the world – a comparison of existing health system rankings",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/978-3-030-62249-7_3",
+        "title": "Healthcare Systems Around the World",
+        "year": 2021
+      },
+      {
+        "doi": "10.2105/ajph.92.1.30",
+        "title": "The World Health Report 2000: Can Health Care Systems Be Compared Using a Single Measure of Performance?",
+        "year": 2002
+      },
+      {
+        "doi": "10.1377/hlthaff.2020.01566",
+        "title": "Income-Related Inequality In Affordability And Access To Primary Care In Eleven High-Income Countries",
+        "year": 2021
+      },
+      {
+        "doi": "10.1177/0958928720905290",
+        "title": "Healthcare funding and its relationship to equity and outcomes: A QCA analysis of Commonwealth Fund and OECD data",
+        "year": 2020
+      },
+      {
+        "doi": "10.1056/nejmp1708704",
+        "title": "From Last to First — Could the U.S. Health Care System Become the Best in the World?",
+        "year": 2017
+      },
+      {
+        "doi": "10.1136/bmj.g4080",
+        "title": "Health system report ranks UK first, US last",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.lanepe.2025.101210",
+        "title": "Avoidable mortality does not allow valid conclusions on population health and health system quality in Western Europe",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.healthpol.2011.08.002",
+        "title": "Variations in amenable mortality—Trends in 16 high-income nations",
+        "year": 2011
+      },
+      {
+        "doi": "10.1111/1758-5899.12212",
+        "title": "Using Data Envelopment Analysis to Address the Challenges of Comparing Health System Efficiency",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/00036846.2016.1139682",
+        "title": "Measuring the efficiency of health systems of OECD countries by data envelopment analysis",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/s0140-6736(18)30994-2",
+        "title": "Measuring performance on the Healthcare Access and Quality Index for 195 countries and territories and selected subnational locations: a systematic analysis from the Global Burden of Disease Study 2016",
+        "year": 2018
+      },
+      {
+        "doi": "10.1001/jama.2021.15468",
+        "title": "US Health System Ranks Last Among High-Income Countries",
+        "year": 2021
+      },
+      {
+        "doi": "10.1377/hlthaff.2012.1338",
+        "title": "An Analysis Of Survey Data From Eleven Countries Finds That ‘Satisfaction’ With Health System Performance Means Many Things",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.healthpol.2021.08.005",
+        "title": "Public satisfaction with health care system in 30 countries: The effects of individual characteristics and social contexts",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "Which country has the best healthcare system in the world and how is performance measured?",
+      "Commonwealth Fund Mirror Mirror international comparison of eleven high-income countries health system performance access equity outcomes",
+      "avoidable and amenable mortality as an indicator of health system performance across OECD countries trends",
+      "measuring efficiency and value for money of health systems in high-income countries with data envelopment analysis",
+      "Healthcare Access and Quality Index from the Global Burden of Disease study ranking countries by personal health care access and quality",
+      "public satisfaction and trust in the health system across countries comparison and what drives it"
+    ],
+    "question": "best healthcare system globally",
+    "topics": [
+      "Biomedicine",
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/best-healthcare-system-globally-b47b798a"
+  },
   "/bilan-dautonomie-en-sant-mentale-db9465b6": {
     "answered_at_utc": "2026-12-13T08:44:15.085Z",
     "first_seen_utc": "2026-12-13T08:48:24Z",
@@ -487,6 +588,117 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/bilan-ergothrapeutique-dautonomie-abaf54d3"
+  },
+  "/byte-level-and-patch-based-3a3dd9ce": {
+    "answered_at_utc": "2026-12-13T09:55:34.626Z",
+    "first_seen_utc": "2026-12-13T09:58:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/icassp49660.2025.10889733",
+        "title": "LBPE: Long-token-first Tokenization to Improve Large Language Models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.neunet.2024.106550",
+        "title": "Arithmetic with language models: From memorization to computation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41598-025-29770-0",
+        "title": "Large language models robustness against perturbation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10115-024-02216-1",
+        "title": "Targeted training for numerical reasoning with large language models",
+        "year": 2024
+      },
+      {
+        "doi": "10.1017/s1351324920000145",
+        "title": "Emerging trends: Subwords, seriously?",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/icse-nier66352.2025.00006",
+        "title": "AI-Assisted Autoformalization of Combinatorics Problems in Proof Assistants",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10994-024-06681-1",
+        "title": "ArithmeticGPT: empowering small-size large language models with advanced arithmetic skills",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/isas64331.2024.10845568",
+        "title": "Equation Tokenization for LLM Data Processing",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/indicon49873.2020.9342053",
+        "title": "Performance analysis of SOTA Transformer Network in Numerical Expression Calculation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1093/bioinformatics/btaf456",
+        "title": "The impact of tokenizer selection in genomic language models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s41870-025-02454-8",
+        "title": "Performance evaluation of tokenizers in large language models for the Assamese language",
+        "year": 2025
+      },
+      {
+        "doi": "10.1162/tacl_a_00067",
+        "title": "Fully Character-Level Neural Machine Translation without Explicit                     Segmentation",
+        "year": 2017
+      },
+      {
+        "doi": "10.1145/3443279.3443310",
+        "title": "Character-Level Transformer-Based Neural Machine Translation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1145/3372885.3373824",
+        "title": "The lean mathematical library",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s11063-022-10990-8",
+        "title": "Evaluating Various Tokenizers for Arabic Text Classification",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "Byte Latent Transformer patch-based tokenization compared with subword tokenizers",
+      "tokenization of mathematical notation affects arithmetic and theorem proving performance",
+      "byte-level and character-level language models without tokenization",
+      "large language models are bad at arithmetic due to tokenization of numbers into digits",
+      "large language models for formal theorem proving in Lean and Isabelle",
+      "tokenization choices impact code generation and code language models",
+      "robustness of language models to typographical errors and character-level perturbations",
+      "math word problem solving with large language models number representation and tokenization",
+      "tokenizer vocabulary design for formal proofs and proof assistant language models",
+      "Byte Latent Transformer dynamic patching of bytes for tokenizer-free language modeling",
+      "survey of subword tokenization methods and their limitations for large language models",
+      "comparison of Byte Pair Encoding WordPiece and SentencePiece tokenizers on downstream task performance",
+      "adversarial perturbations and backdoor attacks on mathematical reasoning of large language models",
+      "tokenization of LaTeX mathematical expressions for machine learning models",
+      "tokens with digits splitting numbers into digits improves arithmetic of transformers",
+      "noisy text and spelling errors in math word problems affect solver accuracy",
+      "tokenization strategy for SMILES molecular string language models affects performance",
+      "how tokenizer vocabulary size and granularity affect model performance across languages",
+      "character-aware neural machine translation is more robust to noise and misspellings",
+      "inconsistent subword tokenization causes model hallucination and unstable predictions",
+      "large language models fail at comparing numbers because of how digits are tokenized",
+      "premise selection and proof step generation with language models on mathlib Lean corpus"
+    ],
+    "question": "Byte-level and patch-based language models against subword tokenizers on mathematical text and formal proofs (1) Since the Byte Latent Transformer (2024), which papers compare byte-level or patch-based models with subword tokenizers on mathematical text or formal proofs specifically? (2) Which studies measure how tokenization of mathematical notation (digits, symbols, LaTeX) affects arithmetic or theorem-proving performance? (3) Which studies measure robustness of such models to typos or character-level perturbations in mathematical text, as opposed to ordinary prose? Counts as an answer: the theorem or section with a short quote, per sub-question, or NOT FOUND. Output rules: (A) answer each sub-question FOUND (citation + theorem / section number + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 30 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/byte-level-and-patch-based-3a3dd9ce"
   },
   "/byte-level-and-patch-based-c7396465": {
     "answered_at_utc": "2026-12-13T08:54:51.321Z",
