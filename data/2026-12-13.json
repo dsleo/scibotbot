@@ -6222,6 +6222,90 @@
     ],
     "url": "https://sci-bot.ru/search-for-any-bookresource-anywhere-76f3c6e2"
   },
+  "/sensitivity-analysis-hiv-model-latin-72a7bc20": {
+    "answered_at_utc": "2026-12-13T13:21:40.311Z",
+    "first_seen_utc": "2026-12-13T13:30:10Z",
+    "lang": "pt",
+    "papers": [
+      {
+        "doi": "10.2307/1403510",
+        "title": "Sensitivity and Uncertainty Analysis of Complex Models of Disease Transmission: An HIV Model, as an Example",
+        "year": 1994
+      },
+      {
+        "doi": "10.1137/15m1008245",
+        "title": "Parameter Selection and Verification Techniques Based on Global Sensitivity Analysis Illustrated for an HIV Model",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s00285-004-0299-x",
+        "title": "A parameter sensitivity methodology in the context of HIV delay equation models",
+        "year": 2004
+      },
+      {
+        "doi": "10.1063/1.5016653",
+        "title": "Sensitivity analysis of the parameters of an HIV/AIDS model with condom campaign and antiretroviral therapy",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s12190-025-02594-x",
+        "title": "Investigating the impact of the parameters on the model of HIV infection including a cure rate and latently infected cells",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s12190-026-02766-3",
+        "title": "Fractional modeling of HIV/AIDS transmission dynamics considering pre-exposure prophylaxis and drug resistant strain",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.jtbi.2008.04.011",
+        "title": "A methodology for performing global uncertainty and sensitivity analysis in systems biology",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/s0951-8320(03)00058-9",
+        "title": "Latin hypercube sampling and the propagation of uncertainty in analyses of complex systems",
+        "year": 2003
+      },
+      {
+        "doi": "10.1021/ie900139x",
+        "title": "Global Sensitivity Analysis Challenges in Biological Systems Modeling",
+        "year": 2009
+      },
+      {
+        "doi": "10.1109/ehb47216.2019.8969898",
+        "title": "Global Sensitivity Approach for the Human Immunodeficiency Virus Pathogenesis with Cytotoxic T-Lymphocytes and Infected Cells in Eclipse Phase",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s11071-024-09653-1",
+        "title": "Modeling and analysis of the fractional-order epidemic model to investigate mutual influence in HIV/HCV co-infection",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/03610926.2026.2615231",
+        "title": "Analysis of uncertain dynamics of SICA model for HIV/AIDS transmission",
+        "year": 2026
+      },
+      {
+        "doi": "10.1098/rsif.2012.1018",
+        "title": "Sensitivity analysis of infectious disease models: methods, advances and their application",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "sensitivity analysis of HIV model using Latin hypercube sampling and partial rank correlation coefficients",
+      "global sensitivity analysis with Latin hypercube sampling identifies most influential parameters in HIV transmission model with treatment and PrEP",
+      "a methodology for performing global uncertainty and sensitivity analysis in systems biology Latin hypercube partial rank correlation",
+      "uncertainty and sensitivity analysis of an HIV model: which parameters most affect prevalence and incidence when sampled simultaneously",
+      "comparing partial rank correlation coefficients with variance-based sensitivity indices for an HIV transmission model to rank influential parameters"
+    ],
+    "question": "sensitivity analysis HIV model Latin hypercube sampling partial rank correlation",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/sensitivity-analysis-hiv-model-latin-72a7bc20"
+  },
   "/singular-perturbation-quasi-steady-state-60ed6c80": {
     "answered_at_utc": "2026-12-13T12:21:23.898Z",
     "first_seen_utc": "2026-12-13T12:29:27Z",
