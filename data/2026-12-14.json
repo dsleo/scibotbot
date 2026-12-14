@@ -860,6 +860,105 @@
     ],
     "url": "https://sci-bot.ru/tell-me-about-bamiyan-6f364631"
   },
+  "/theory-of-learned-or-dynamic-30aac769": {
+    "answered_at_utc": "2026-12-14T01:00:17.977Z",
+    "first_seen_utc": "2026-12-14T01:02:20Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.3115/1220175.1220260",
+        "title": "Contextual dependencies in unsupervised word segmentation",
+        "year": 2006
+      },
+      {
+        "doi": "10.1109/cvprw63382.2024.00369",
+        "title": "Efficient Transformer Adaptation with Soft Token Merging",
+        "year": 2024
+      },
+      {
+        "doi": "10.3115/1220575.1220699",
+        "title": "Flexible text segmentation with structured multilabel classification",
+        "year": 2005
+      },
+      {
+        "doi": "10.1137/1.9781611972764.28",
+        "title": "Efficient algorithms for sequence segmentation",
+        "year": 2006
+      },
+      {
+        "doi": "10.1109/18.265504",
+        "title": "On the minimum description length principle for sources with piecewise constant parameters",
+        "year": 1993
+      },
+      {
+        "doi": "10.1007/s10957-023-02239-8",
+        "title": "Finite Horizon Sequential Detection with Exponential Penalty for the Delay",
+        "year": 2023
+      },
+      {
+        "doi": "10.1162/tacl_a_00306",
+        "title": "Theoretical Limitations of Self-Attention in Neural Sequence Models",
+        "year": 2020
+      },
+      {
+        "doi": "10.1371/journal.pcbi.1004592",
+        "title": "Learning of Chunking Sequences in Cognition and Behavior",
+        "year": 2015
+      },
+      {
+        "doi": "10.1145/2247596.2247620",
+        "title": "An adaptive algorithm for online time series segmentation with error bound guarantee",
+        "year": 2012
+      },
+      {
+        "doi": "10.1007/s10115-023-02029-8",
+        "title": "Optimal online time-series segmentation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11168-011-9074-5",
+        "title": "Online Learning Mechanisms for Bayesian Models of Word Segmentation",
+        "year": 2010
+      },
+      {
+        "doi": "10.1007/s11263-023-01813-x",
+        "title": "What Limits the Performance of Local Self-attention?",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/tkde.2008.29",
+        "title": "Novel Online Methods for Time Series Segmentation",
+        "year": 2008
+      },
+      {
+        "doi": "10.1145/128749.128751",
+        "title": "An analysis of the longest match and the greedy heuristics in text encoding",
+        "year": 1992
+      }
+    ],
+    "queries": [
+      "theoretical analysis of learned dynamic tokenization boundary prediction in sequence models",
+      "learned word segmentation boundary decisions depend on local context window in neural language models",
+      "token merging and dynamic tokenization in transformers with approximation guarantees for sequence length reduction",
+      "tokenization instability how a small change in input text changes subword segmentation boundaries",
+      "consistency guarantees for sequence segmentation algorithms based on minimum description length criterion",
+      "locally consistent parsing signature encoding stable under local edits bounded window",
+      "byte pair encoding dropout subword regularization sampling multiple segmentations of the same word",
+      "adversarial character-level perturbations alter tokenization and degrade neural machine translation robustness",
+      "survey of tokenization methods for large language models and their design trade-offs",
+      "online change point detection with sliding window length selection and guarantees on detection delay",
+      "Can transformers learn to segment sequences into chunks theoretical analysis of local window attention sufficiency",
+      "chunking mechanisms in sequence learning how working memory limits determine chunk boundaries",
+      "segmenting streaming time series with a sliding window and bounded buffer memory online algorithm",
+      "dynamic chunk training for streaming speech recognition with limited right context attention",
+      "theoretical properties of byte pair encoding greedy merging and compression optimality of learned subword vocabularies"
+    ],
+    "question": "Theory of learned or dynamic chunking in sequence models: do boundary decisions depend on a bounded window?\nAlready have: Pagnoni et al. 2024, Byte Latent Transformer; Kallini et al. 2024, MrT5; Tay et al. 2021, Charformer.\n(1) Theoretical analyses of learned or dynamic chunking (boundary prediction, token merging, dynamic pooling) in sequence models: are the boundary decisions shown to depend only on a bounded window of the input, and what guarantees exist (consistency, stability under edits, compression bounds)?\n(2) Any result on how a local edit to the input changes the learned segmentation.\nCounts as an answer: the theorem or section with a short quote, per sub-question, or NOT FOUND.\nOutput rules: (A) answer each sub-question FOUND (exact citation + theorem/page + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 30 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/theory-of-learned-or-dynamic-30aac769"
+  },
   "/verify-4-citing-claims-from-411b8ed3": {
     "answered_at_utc": "2026-12-14T00:08:07.264Z",
     "first_seen_utc": "2026-12-14T00:12:15Z",
