@@ -1,4 +1,80 @@
 {
+  "/can-plastic-film-seal-on-fd3d3819": {
+    "answered_at_utc": "2026-12-14T00:11:04.470Z",
+    "first_seen_utc": "2026-12-14T00:12:15Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.colsurfa.2023.131789",
+        "title": "Enhancing the interfacial adhesion of PET and silicone rubber by plasma-assisted coupling agent treatment",
+        "year": 2023
+      },
+      {
+        "doi": "10.1039/c6lc00751a",
+        "title": "Thermally robust and biomolecule-friendly room-temperature bonding for the fabrication of elastomer–plastic hybrid microdevices",
+        "year": 2016
+      },
+      {
+        "doi": "10.1002/pts.2564",
+        "title": "Understanding the factors affecting the seal integrity in heat sealed flexible food packages: A review",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.mee.2006.01.195",
+        "title": "Formation of more stable hydrophilic surfaces of PDMS by plasma and chemical treatments",
+        "year": 2006
+      },
+      {
+        "doi": "10.1007/s12633-023-02361-2",
+        "title": "Synthesis of a siloxane oligomer containing ether bond for promoting the adhesion between addition-cure silicone rubber and polycarbonate (PC)",
+        "year": 2023
+      },
+      {
+        "doi": "10.1002/app.1994.070510113",
+        "title": "Heat sealing of semicrystalline polymer films. III. Effect of corona discharge treatment of LLDPE",
+        "year": 1994
+      },
+      {
+        "doi": "10.1163/156856107781192274",
+        "title": "Recent advances in silicone pressure-sensitive adhesives",
+        "year": 2007
+      },
+      {
+        "doi": "10.1039/d4lp00288a",
+        "title": "Adhesive-less bonding of incompatible thermosetting materials",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41563-025-02417-1",
+        "title": "Sealing stretchable electronics through a viscoplastic surface effect",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ijadhadh.2016.04.001",
+        "title": "Primer system for bonding conventional adhesives and coatings to silicone rubber",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "Can a plastic film be bonded or sealed onto a silicone rubber surface by plasma activation?",
+      "Bonding polydimethylsiloxane microfluidic devices to plastic films and thermoplastics without adhesive",
+      "Heat sealing plastic film to silicone rubber gasket for leak-tight packaging closure",
+      "Hydrophobic recovery of oxygen plasma treated polydimethylsiloxane surface and stability of its bonding",
+      "Self-adhesive addition-cure liquid silicone rubber bonding to thermoplastic substrate during injection molding",
+      "Corona discharge treatment increases surface energy and heat seal strength of polyethylene film",
+      "Silicone pressure-sensitive adhesive tape adhesion to low surface energy silicone elastomer substrate",
+      "Joining silicone rubber to thermoplastic polymer by laser or ultrasonic welding without adhesive",
+      "Laminating thermoplastic polyurethane film onto PDMS for encapsulation of stretchable electronics",
+      "Adhesive sealing film and silicone gasket sealing of microplate wells for PCR to prevent evaporation",
+      "Silane primer and titanate primer for bonding addition-cured silicone elastomer to plastic substrates",
+      "Thermoplastic silicone vulcanizate elastomer that can be melt processed and heat sealed to plastics"
+    ],
+    "question": "can plastic film seal on silicone ?",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/can-plastic-film-seal-on-fd3d3819"
+  },
   "/cycle-and-transient-lengths-of-dfc9bda7": {
     "answered_at_utc": "2026-12-13T23:55:58.830Z",
     "first_seen_utc": "2026-12-14T00:02:08Z",
@@ -291,5 +367,68 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/simulation-of-spring-mass-or-710408ce"
+  },
+  "/verify-4-citing-claims-from-411b8ed3": {
+    "answered_at_utc": "2026-12-14T00:08:07.264Z",
+    "first_seen_utc": "2026-12-14T00:12:15Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/bi8014357",
+        "title": "Structures of Rat and Human Islet Amyloid Polypeptide IAPP1−19 in Micelles by NMR Spectroscopy",
+        "year": 2008
+      },
+      {
+        "doi": "10.1073/pnas.0502066102",
+        "title": "Amyloid ion channels: A common structural link for protein-misfolding disease",
+        "year": 2005
+      },
+      {
+        "doi": "10.1021/bi800503j",
+        "title": "Effect of Pressure on Islet Amyloid Polypeptide Aggregation: Revealing the Polymorphic Nature of the Fibrillation Process",
+        "year": 2008
+      },
+      {
+        "doi": "10.1023/a:1008392405740",
+        "title": "Protein backbone angle restraints from searching a database for chemical shift and sequence homology",
+        "year": 1999
+      },
+      {
+        "doi": "10.1016/j.febslet.2004.12.085",
+        "title": "Neutron diffraction reveals sequence‐specific membrane insertion of pre‐fibrillar islet amyloid polypeptide and inhibition by rifampicin",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/s1090-7807(02)00014-9",
+        "title": "The Xplor-NIH NMR molecular structure determination package",
+        "year": 2003
+      },
+      {
+        "doi": "10.1093/protein/2.1.27",
+        "title": "Determination of three-dimensional structures of proteins by simulated annealing with interproton distance restraints. Application to crambin, potato carboxypeptidase inhibitor and barley serine proteinase inhibitor 2",
+        "year": 1988
+      },
+      {
+        "doi": "10.1007/s10858-009-9333-z",
+        "title": "TALOS+: a hybrid method for predicting protein backbone torsion angles from NMR chemical shifts",
+        "year": 2009
+      },
+      {
+        "doi": "10.1007/bf00197809",
+        "title": "NMRPipe: A multidimensional spectral processing system based on UNIX pipes",
+        "year": 1995
+      }
+    ],
+    "queries": [
+      "Quist 2005 amyloid ion channels islet amyloid polypeptide membrane permeation atomic force microscopy",
+      "The Xplor-NIH NMR molecular structure determination package simulated annealing torsion angle potentials",
+      "TALOS+ improved prediction of protein backbone torsion angles from NMR chemical shifts"
+    ],
+    "question": "Verify 4 citing claims from Nanga et al. (2008, Biochemistry 47:12689-12697, DOI 10.1021/bi8014357) against full texts of the cited papers. Rate each Supported, Partially supported, or Misattributed with verbatim quotes, page/section, and exact details. Flag any inaccessible paper as UNREADABLE IN FULL.\n\n1. Ref. 6 (Quist et al. 2005, DOI 10.1073/pnas.0502066102): \"All assigned NOEs were then converted into distances and modeled using the classical simulated annealing protocol built in XPLOR-NIH (6).\" Does Ref. 6 describe XPLOR-NIH simulated annealing, or AFM amyloid ion channels?\n\n2. Ref. 20 (Radovan et al. 2008, DOI 10.1021/bi800503j): \"Significantly, hIAPP 1-19 exhibits greatly reduced amyloidogenicity, forming fibers only at very high concentrations in solution (20).\" Does Ref. 20 test hIAPP 1-19 fiber formation, or full-length hIAPP under high pressure?\n\n3. Ref. 38 (Cornilescu et al. 1999, DOI 10.1023/a:1008392405740): \"Dihedral angle restraints were obtained from the empirical correlation between alpha proton chemical shifts and dihedral angles using the TALOS module in NMRPIPE (38).\" Does Ref. 38 support TALOS dihedral restraints from 1H-alpha shifts alone, or require multi-nucleus 13C/15N/1H-alpha shifts?\n\n4. Ref. 52 (Balali-Mood et al. 2005, DOI 10.1016/j.febslet.2004.12.085): \"Critically, water was detected in the interior of the bilayer in this experiment when human but not rat IAPP was added, indicating that a transmembrane orientation is related to the membrane disruption induced by human IAPP but not rat IAPP (52).\" Does Ref. 52 compare full-length human vs rat IAPP, report bilayer-core water for hIAPP, and show acyl-chain splaying for rIAPP?",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/verify-4-citing-claims-from-411b8ed3"
   }
 }
