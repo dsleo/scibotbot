@@ -1994,6 +1994,97 @@
     ],
     "url": "https://sci-bot.ru/daily-feeling-of-burning-behind-4645cc6c"
   },
+  "/deep-learning-for-radio-signal-412943da": {
+    "answered_at_utc": "2026-12-14T17:47:12.773Z",
+    "first_seen_utc": "2026-12-14T17:54:09Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1007/s10489-022-04374-7",
+        "title": "Enhancing the generalization ability of deep learning model for radio signal modulation recognition",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11042-023-15814-y",
+        "title": "Automatic modulation recognition using CNN deep learning models",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.adhoc.2026.104155",
+        "title": "A transformer-based method for radio-frequency fingerprinting of IoT devices",
+        "year": 2026
+      },
+      {
+        "doi": "10.1109/milcom61039.2024.10773654",
+        "title": "Transformer Masked Autoencoders for RF Device Fingerprinting",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11276-023-03331-7",
+        "title": "Modulation classification with data augmentation based on a semi-supervised generative model",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/tvt.2024.3483204",
+        "title": "An Efficient Model for Few-Shot Automatic Modulation Recognition Based on Supervised Contrastive Learning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/lwc.2018.2867459",
+        "title": "Adversarial Attacks on Deep-Learning Based Radio Signal Classification",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/jiot.2023.3281400",
+        "title": "Defending Wireless Receivers Against Adversarial Attacks on Modulation Classifiers",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/iscas58744.2024.10558307",
+        "title": "Efficient Hardware Design of DNN for RF Signal Modulation Recognition",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s13042-025-02608-x",
+        "title": "Modulation recognition based on adaptive denoising residual neural network",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/access.2025.3647686",
+        "title": "Radio Signals Recognition With Unsupervised Deep Learning: A Survey",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/sp61157.2025.00030",
+        "title": "Adversarial Robust ViT-Based Automatic Modulation Recognition in Practical Deep Learning-Based Wireless Systems",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11277-023-10826-1",
+        "title": "Survey of Research on Application of Deep Learning in Modulation Recognition",
+        "year": 2023
+      },
+      {
+        "doi": "10.1155/2019/5629572",
+        "title": "A Survey on Deep Learning Techniques in Wireless Signal Recognition",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "deep learning for automatic modulation recognition of radio signals",
+      "transformer-based network for radio signal classification and radio frequency fingerprint identification",
+      "few-shot and semi-supervised learning for automatic modulation classification with limited labeled samples",
+      "adversarial attacks and robustness of deep learning based radio signal classification models",
+      "lightweight and computationally efficient deep neural network architecture for real-time modulation recognition on edge devices",
+      "survey of deep learning techniques and open challenges for automatic modulation recognition of wireless signals"
+    ],
+    "question": "deep learning for radio signal recognition",
+    "topics": [
+      "Computer science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/deep-learning-for-radio-signal-412943da"
+  },
   "/develop-a-literature-review-paper-1a37703d": {
     "answered_at_utc": "2026-12-14T16:37:44.546Z",
     "first_seen_utc": "2026-12-14T16:44:46Z",
