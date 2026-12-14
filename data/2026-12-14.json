@@ -366,6 +366,146 @@
     ],
     "url": "https://sci-bot.ru/does-reframing-negative-behaviour-into-d26a6a64"
   },
+  "/i-am-a-doctoral-researcher-2b1562b4": {
+    "answered_at_utc": "2026-12-14T01:49:04.082Z",
+    "first_seen_utc": "2026-12-14T01:52:56Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1371/journal.pone.0233164",
+        "title": "Accuracy assessment of Global Human Settlement Layer (GHSL) built-up products over China",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.rse.2024.114316",
+        "title": "Comparative validation of recent 10 m-resolution global land cover maps",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/10106049.2023.2242693",
+        "title": "Current state and challenges in producing large-scale land cover maps: review based on recent land cover products",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s12665-025-12317-x",
+        "title": "Performance of pre-trained deep learning models for land use land cover classification using remote sensing imaging datasets",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jag.2025.104839",
+        "title": "Enhancing land use and land cover classification with deep learning-based satellite imagery segmentation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10113-024-02306-4",
+        "title": "Spatio-temporal changes in agricultural land and rural–urban transitions in Greater Jakarta, Indonesia",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/22797254.2025.2484711",
+        "title": "Unsupervised mapping of rice paddy fields and their inundation patterns using Sentinel-1 SAR images and GIS",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/17583004.2018.1511383",
+        "title": "The challenges of using satellite data sets to assess historical land use change and associated greenhouse gas emissions: a case study of three Indonesian provinces",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.rse.2014.02.015",
+        "title": "Good practices for estimating area and assessing accuracy of land change",
+        "year": 2014
+      },
+      {
+        "doi": "10.3390/rs6054473",
+        "title": "Time Series Analysis of Land Cover Change: Developing Statistical Tools to Determine Significance of Land Cover Changes in Persistence Analyses",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.rse.2019.04.025",
+        "title": "An efficient approach to capture continuous impervious surface dynamics using spatial-temporal rules and dense Landsat time series stacks",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.rse.2017.08.035",
+        "title": "Assessing the accuracy of multi-temporal built-up land layers across rural-urban trajectories in the United States",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s10661-023-11808-3",
+        "title": "Paddy Rice mapping in fragmented lands by improved phenology curve and correlation measurements on Sentinel-2 imagery in Google earth engine",
+        "year": 2023
+      },
+      {
+        "doi": "10.3390/agriculture9090186",
+        "title": "Factors Driving Rice Land Change 1989–2018 in the Deli Serdang Regency, Indonesia",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.compenvurbsys.2024.102104",
+        "title": "Building footprint data for countries in Africa: To what extent are existing data products comparable?",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41597-020-00580-5",
+        "title": "Outlining where humans live, the World Settlement Footprint 2015",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/13658816.2024.2397441",
+        "title": "Geospatial foundation models for image analysis: evaluating and enhancing NASA-IBM Prithvi’s domain adaptability",
+        "year": 2024
+      },
+      {
+        "doi": "10.3390/rs12091410",
+        "title": "Consistency Analysis of Remote Sensing Land Cover Products in the Tropical Rainforest Climate Region: A Case Study of Indonesia",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41597-025-06132-z",
+        "title": "From Footprints to Functions: A Comprehensive Global and Semantic Building Footprint Dataset",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.rse.2025.114714",
+        "title": "Practical global sampling methods for estimating area and map accuracy of land cover and change",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.rse.2025.114805",
+        "title": "The impact of map accuracy on area estimation with remotely sensed data within the stratified random sampling design",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.catena.2023.106924",
+        "title": "Mapping abandoned cropland using Within-Year Sentinel-2 time series",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "How accurate are Google Open Buildings footprints and temporal building products for detecting small buildings and settlement growth in Southeast Asia?",
+      "How accurate is the Dynamic World near real-time land cover product for mapping cropland and smallholder fields in Southeast Asia compared with expert reference labels?",
+      "How well do pretrained satellite embedding products and geospatial foundation models like AlphaEarth Satellite Embedding perform for land cover classification and cropland mapping compared to supervised classifiers?",
+      "Evaluation of Google AlphaEarth Satellite Embedding dataset for land cover classification and change detection accuracy at 10 m resolution",
+      "Monitoring conversion of paddy rice fields to built-up areas in peri-urban Java Indonesia using Sentinel-1 and Sentinel-2 time series",
+      "Analysis of agricultural land conversion to settlement in Indonesia using Google Earth Engine and Landsat imagery in MDPI Remote Sensing journal",
+      "Good practices for estimating area and assessing accuracy of land change with stratified random sampling and error-adjusted area estimates",
+      "How many consecutive observations are required to confirm that a detected land cover change is persistent rather than temporary in satellite time series change detection?",
+      "Validation of the World Settlement Footprint and GHSL built-up layers against very high resolution imagery showing omission of small settlements in rural areas",
+      "Mapping fragmented smallholder agricultural fields in Southeast Asia with Sentinel-1 and Sentinel-2 time series: accuracy and challenges of small plot sizes",
+      "Rice field loss and urban expansion in Indonesian cities detected with Landsat time series and its impact on food production",
+      "Assessment of the Google Open Buildings dataset for mapping building footprints and detecting new construction in developing countries",
+      "Are self-supervised geospatial foundation model embeddings useful as ready-to-use features for crop type and land cover mapping without model training?",
+      "Foundation models in Earth observation: a review of pretrained models, embeddings and their applications and limitations for land monitoring",
+      "Evaluating accuracy of global land cover and built-up products in Indonesia against reference data from very high resolution imagery in urban and agricultural areas"
+    ],
+    "question": "I am a doctoral researcher using remote sensing only as an applied tool (not developing new models) to detect paddy field conversion to non-agricultural use in a peri-urban district of Java, Indonesia (small, fragmented paddy plots, mostly under 0.5 ha; period 2021–2026; Sentinel-1/2 at 10 m).\nSynthesize evidence on:\n\nHow ready-made global AI-derived products have been used to detect cropland or paddy loss to built-up land: building and built-up products (e.g., Google Open Buildings temporal, GHSL, World Settlement Footprint), land cover products (e.g., Dynamic World, ESA WorldCover), and pretrained satellite embeddings or geospatial foundation models (e.g., AlphaEarth/Google Satellite Embedding).\nTheir reported accuracy for small or fragmented agricultural plots and for Southeast Asia or Indonesia, and the main error sources (mixed pixels, omission of small buildings, cloud cover).\nHow studies validated these products against independent reference data (high-resolution imagery interpretation, field data, area-sampling frames), and how they reported error-adjusted area estimates.\nTemporal rules used to confirm that a land change is persistent rather than temporary (e.g., number of consecutive years required), and whether any empirical basis exists for such thresholds.\nPrioritize empirical studies and reviews from 2018 onward, and distinguish between studies that develop models and studies that only apply existing products. Give full citations with DOI.",
+    "topics": [
+      "Earth science",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/i-am-a-doctoral-researcher-2b1562b4"
+  },
   "/is-education-as-a-human-b81b1697": {
     "answered_at_utc": "2026-12-14T00:13:51.693Z",
     "first_seen_utc": "2026-12-14T00:22:21Z",
@@ -527,6 +667,117 @@
       "Literature"
     ],
     "url": "https://sci-bot.ru/la-deconstruction-derridienne-pourrait-elle-5d06da8b"
+  },
+  "/mark-a-richards-james-a-07f596ad": {
+    "answered_at_utc": "2026-12-14T01:43:41.592Z",
+    "first_seen_utc": "2026-12-14T01:52:56Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/radar.2003.1278800",
+        "title": "Performance evaluation for modern radars",
+        "year": null
+      },
+      {
+        "doi": "10.1109/taes.2025.3593461",
+        "title": "Compressed Sensing-Based Iterative Echo Reconstruction for Range Ambiguity Suppression in Pulse-Doppler Radar",
+        "year": 2025
+      },
+      {
+        "doi": "10.1515/eletel-2016-0044",
+        "title": "An analysis of Chosen Image Formation Algorithms for Synthetic Aperture Radar with FMCW",
+        "year": 2016
+      },
+      {
+        "doi": "10.1186/s13634-016-0395-2",
+        "title": "Reduced-dimension space-time adaptive processing based on angle-Doppler correlation coefficient",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.dsp.2024.104494",
+        "title": "Constant false alarm rate detection method in mixed Weibull distribution sea clutter",
+        "year": 2024
+      },
+      {
+        "doi": "10.1177/1550147717747848",
+        "title": "Tracking maneuver target using interacting multiple model-square root cubature Kalman filter based on range rate measurement",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.dsp.2012.12.008",
+        "title": "On the role of waveform diversity in MIMO radar",
+        "year": 2013
+      },
+      {
+        "doi": "10.1109/access.2023.3288423",
+        "title": "A Compound ECCM Technique for FMCW Radars",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/taeece.2013.6557273",
+        "title": "An overview of electronic warfare in radar systems",
+        "year": 2013
+      },
+      {
+        "doi": "10.1109/taes.2013.6404108",
+        "title": "Performance Prediction of the Incoherent Radar Detector for Correlated Generalized Swerling-Chi Fluctuating Targets",
+        "year": 2013
+      },
+      {
+        "doi": "10.1109/rfit49453.2020.9226222",
+        "title": "Inter-radar interference in automotive FMCW radars and its mitigation challenges",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/taes.2014.130540",
+        "title": "Adaptive moving target indication in a windblown clutter environment",
+        "year": 2014
+      },
+      {
+        "doi": "10.1175/jtech-d-12-00123.1",
+        "title": "Precipitation Classification and Quantification Using X-Band Dual-Polarization Weather Radar: Application in the Hydrometeorology Testbed",
+        "year": 2013
+      },
+      {
+        "doi": "10.1017/aog.2020.16",
+        "title": "Surface and subsurface radar equations for radar sounders",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.sigpro.2021.108374",
+        "title": "Joint tracking sequence and dwell time allocation for multi-target tracking with phased array radar",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/maes.2022.3226699",
+        "title": "Defining Phased Array Bandwidth",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "radar range equation and detection theory fundamentals for modern radar systems",
+      "Doppler ambiguity resolution and pulse compression waveform design in coherent radar",
+      "synthetic aperture radar image formation algorithms range migration and azimuth resolution",
+      "space-time adaptive processing for clutter suppression in airborne surveillance radar",
+      "constant false alarm rate detection performance in non-Gaussian sea clutter with K distribution",
+      "interacting multiple model Kalman filtering for maneuvering target tracking with radar measurements",
+      "MIMO radar virtual array concept waveform diversity and spatial resolution improvement",
+      "electronic countermeasures and counter-countermeasures against deceptive jamming in radar",
+      "radar detection probability Swerling fluctuating target models and coherent integration loss",
+      "phased array antenna beam steering grating lobes and beamforming for radar",
+      "skywave over-the-horizon radar ionospheric propagation and sea clutter effects",
+      "passive coherent location radar using illuminators of opportunity signal processing",
+      "automotive FMCW radar angular resolution and mutual interference mitigation between radar sensors",
+      "moving target indication radar blind speeds Doppler filter bank clutter rejection",
+      "dual polarization weather radar quantitative precipitation estimation and hydrometeor classification",
+      "multifunction phased array radar resource management and dwell scheduling for surveillance and tracking",
+      "wideband array beam squint and time delay beamforming limitations for radar"
+    ],
+    "question": "Mark A. Richards, James A. Scheer, & William A. Holm a book was publkished in 3 volumes. Covering topics in the these, can you set tough twenty five questions (along with answer) to evaluate Advanced Engineering students",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/mark-a-richards-james-a-07f596ad"
   },
   "/multideuterated-a14e4762": {
     "answered_at_utc": "2026-12-14T01:31:22.665Z",
