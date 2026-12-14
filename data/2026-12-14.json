@@ -9098,6 +9098,84 @@
     ],
     "url": "https://sci-bot.ru/overview-of-spike-protein-detox-e8e5a5de"
   },
+  "/paper-where-the-disease-as-ccb60331": {
+    "answered_at_utc": "2026-12-14T20:54:49.385Z",
+    "first_seen_utc": "2026-12-14T20:56:01Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s00540-023-03236-x",
+        "title": "How to mitigate confounding factors in observational studies",
+        "year": 2023
+      },
+      {
+        "doi": "10.2147/clep.s129879",
+        "title": "Confounding in observational studies based on large health care databases: problems and potential solutions &ndash; a primer for the clinician",
+        "year": 2017
+      },
+      {
+        "doi": "10.1093/hmg/ddu328",
+        "title": "Mendelian randomization: genetic anchors for causal inference in epidemiological studies",
+        "year": 2014
+      },
+      {
+        "doi": "10.1080/00273171.2011.568786",
+        "title": "An Introduction to Propensity Score Methods for Reducing the Effects of Confounding in Observational Studies",
+        "year": 2011
+      },
+      {
+        "doi": "10.1097/ede.0b013e31825fa230",
+        "title": "Sibling Comparison Designs",
+        "year": 2012
+      },
+      {
+        "doi": "10.1136/bmj.i4515",
+        "title": "Self controlled case series methods: an alternative to standard epidemiological study designs",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s40471-015-0053-5",
+        "title": "The Active Comparator, New User Study Design in Pharmacoepidemiology: Historical Foundations and Contemporary Application",
+        "year": 2015
+      },
+      {
+        "doi": "10.1093/aje/kwae358",
+        "title": "The healthy user effect in pharmacoepidemiology",
+        "year": 2024
+      },
+      {
+        "doi": "10.7326/m16-2607",
+        "title": "Sensitivity Analysis in Observational Research: Introducing the E-Value",
+        "year": 2017
+      },
+      {
+        "doi": "10.1097/ede.0b013e3181d61eeb",
+        "title": "Negative Controls",
+        "year": 2010
+      },
+      {
+        "doi": "10.1093/aje/kwv254",
+        "title": "Using Big Data to Emulate a Target Trial When a Randomized Trial Is Not Available: Table 1.",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "How is confounding by disease status or disease severity neutralized in observational studies, for example by excluding diseased individuals at baseline or by using propensity scores?",
+      "Mendelian randomization eliminates confounding and reverse causation caused by preclinical disease in observational studies",
+      "Studies that neutralise confounding by pre-existing disease or comorbidity by restricting the analysis to healthy participants or by excluding people with disease at baseline to avoid reverse causation",
+      "Sibling comparison and family-based designs to control for unmeasured familial confounding shared environment and disease liability",
+      "Self-controlled case series and case-crossover designs that remove confounding by comparing individuals with themselves over time",
+      "Active comparator new-user design reduces confounding by indication and disease severity when comparing drug users with non-users",
+      "E-value and quantitative bias analysis to assess how strong unmeasured confounding by disease would need to be to explain away an association",
+      "Negative control outcomes and negative control exposures as a tool to detect residual confounding and bias in observational studies",
+      "Target trial emulation framework using observational data to estimate the effect of a treatment strategy while avoiding confounding by indication"
+    ],
+    "question": "paper where the disease as confounder was neutralised",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/paper-where-the-disease-as-ccb60331"
+  },
   "/papers-about-3d-printing-by-c58b96e4": {
     "answered_at_utc": "2026-12-14T12:04:23.247Z",
     "first_seen_utc": "2026-12-14T12:08:44Z",
@@ -11850,6 +11928,102 @@
     ],
     "url": "https://sci-bot.ru/state-of-the-art-technological-20a625df"
   },
+  "/steganography-in-binary-filesexecutables-74f46b5f": {
+    "answered_at_utc": "2026-12-14T20:42:26.303Z",
+    "first_seen_utc": "2026-12-14T20:56:01Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1504/ijitst.2011.039779",
+        "title": "A novel steganographic methodology for high capacity data hiding in executable files",
+        "year": 2011
+      },
+      {
+        "doi": "10.1109/iacsit-sc.2009.103",
+        "title": "Approved Undetectable-Antivirus Steganography for Multimedia Information in PE-File",
+        "year": 2009
+      },
+      {
+        "doi": "10.1186/s13640-020-00541-3",
+        "title": "Code fusion information-hiding algorithm based on PE file function migration",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/ictacse50438.2022.10009843",
+        "title": "An Analysis Tool that Detects The Code Caves in Specified Sizes for Portable Executable Files",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/mitp.2018.032501746",
+        "title": "The New Threats of Information Hiding: The Road Ahead",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.cose.2023.103595",
+        "title": "A survey of strategy-driven evasion methods for PE malware: Transformation, concealment, and attack",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/msp.2015.33",
+        "title": "Information Hiding as a Challenge for Malware Detection",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/euvip.2014.7018361",
+        "title": "Detecting packed executables using steganalysis",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s12652-023-04559-z",
+        "title": "An ensemble-based stegware detection system for information hiding malware attacks",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/iccsit.2010.5564461",
+        "title": "A new system for hidden data within header space for EXE-File using object oriented technique",
+        "year": 2010
+      },
+      {
+        "doi": "10.1504/ijics.2016.075305",
+        "title": "A novel approach for hiding secret data in program files",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/ictacse50438.2022.10009732",
+        "title": "A Reverse Engineering Tool that Directly Injects Shellcodes to the Code Caves in Portable Executable Files",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/blackseacom65655.2025.11193925",
+        "title": "A New Reversible Data Hiding Method in PDF Files for Secret Communication",
+        "year": 2025
+      },
+      {
+        "doi": "10.1145/3384217.3384224",
+        "title": "How to swap instructions midstream",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "steganography in executable binary files for covert communication",
+      "portable executable PE file steganography hiding data in section slack space steganalysis detection",
+      "stegomalware hiding malicious payload in executable binaries and network protocols",
+      "hiding information by replacing machine instructions with semantically equivalent instructions in binary code",
+      "covert storage channel in ELF binaries and Android applications steganography capacity undetectability",
+      "Hydan framework for hiding information in executable binaries by exploiting redundancy in instruction encoding",
+      "detecting hidden data appended after end of file in binary executables overlay steganalysis",
+      "survey of data hiding techniques in executable file formats and binary programs",
+      "data hiding in PE file import table and relocations undetectable steganographic payload for malware",
+      "stegomalware taxonomy and countermeasures review of information hiding techniques abused by malware",
+      "compiler-based steganography embedding data in generated assembly code via instruction selection and register allocation"
+    ],
+    "question": "steganography in binary files/executables",
+    "topics": [
+      "Computer science",
+      "cryptography"
+    ],
+    "url": "https://sci-bot.ru/steganography-in-binary-filesexecutables-74f46b5f"
+  },
   "/tarsonemidae-of-the-world-acari-62e2ef58": {
     "answered_at_utc": "2026-12-14T19:10:06.912Z",
     "first_seen_utc": "2026-12-14T19:14:32Z",
@@ -12173,6 +12347,101 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/tell-me-about-discretisations-of-6dfda040"
+  },
+  "/tell-me-what-is-new-cfc8f6a3": {
+    "answered_at_utc": "2026-12-14T20:46:58.336Z",
+    "first_seen_utc": "2026-12-14T20:56:01Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/03078698.2014.932617",
+        "title": "Return rates and dispersal distances of Welsh Pied FlycatchersFicedula hypoleucaand factors that influence them",
+        "year": 2014
+      },
+      {
+        "doi": "10.1038/s41559-023-02191-w",
+        "title": "Adaptation to climate change through dispersal and inherited timing in an avian migrant",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/j.1365-2656.2005.00962.x",
+        "title": "Pairs of extreme avian personalities have highest reproductive success",
+        "year": 2005
+      },
+      {
+        "doi": "10.1007/s10336-023-02081-9",
+        "title": "Timing of migration and African non-breeding grounds of geolocator-tracked European Pied Flycatchers: a multi-population assessment",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.cub.2024.09.015",
+        "title": "Non-breeding conditions induce carry-over effects on survival of migratory birds",
+        "year": 2024
+      },
+      {
+        "doi": "10.1093/beheco/arac094",
+        "title": "Size of an interspecific competitor may be a source of information in reproductive decisions",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.envpol.2022.119089",
+        "title": "Improved breeding parameters in the pied flycatcher with reduced pollutant emissions from a copper smelter",
+        "year": 2022
+      },
+      {
+        "doi": "10.1098/rsbl.2019.0360",
+        "title": "Experimentally flight-impaired females show higher levels of extra-pair paternity in the pied flycatcher\n                    Ficedula hypoleuca",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s00442-019-04529-3",
+        "title": "Impact of continuous predator threat on telomere dynamics in parent and nestling pied flycatchers",
+        "year": 2019
+      },
+      {
+        "doi": "10.1111/jav.02646",
+        "title": "Latitudinal variation in arrival and breeding phenology of the pied flycatcher\n                    Ficedula hypoleuca\n                    using large‐scale citizen science data",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s00442-020-04629-5",
+        "title": "Information collected during the post-breeding season guides future breeding decisions in a migratory bird",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.envres.2026.124012",
+        "title": "Metal-polluted environments across Europe show location dependent associations with gut microbiota and nestling performance in an insectivorous passerine",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.avrs.2025.100300",
+        "title": "Parental phenotypes and breeding performance: a review of non-experimental investigation in well-studied Western palearctic tits and flycatchers",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "recent findings on Pied Flycatcher Ficedula hypoleuca ecology and behaviour",
+      "climate change phenological mismatch between breeding time and caterpillar peak in pied flycatchers",
+      "hybridization between collared flycatcher and pied flycatcher on Öland genome introgression",
+      "pied flycatcher personality and behavioural consistency in relation to reproductive success",
+      "pied flycatcher migration routes and wintering grounds tracked with geolocators",
+      "causes of population decline in British pied flycatchers survival immigration",
+      "competition for nest boxes between pied flycatchers and great tits and its effect on breeding success",
+      "air pollution and heavy metal exposure effects on pied flycatcher breeding performance and physiology",
+      "extra-pair paternity and plumage colour signalling in pied flycatchers",
+      "pied flycatcher nest predation risk perception and parental anti-predator behaviour experiment",
+      "early-life conditions telomere length and ageing in pied flycatchers",
+      "pied flycatcher breeding timing and food availability recent long-term study 2024",
+      "pied flycatcher gut microbiome and metal pollution nestling performance across Europe",
+      "pied flycatcher plumage colouration and female mating status polygyny recent study",
+      "integrated population model of pied flycatcher in Britain drivers of population change survival and immigration"
+    ],
+    "question": "tell me what is new about Pied Flycatchers.",
+    "topics": [
+      "Biomedicine",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/tell-me-what-is-new-cfc8f6a3"
   },
   "/the-advanced-research-of-nitrous-154c4961": {
     "answered_at_utc": "2026-12-14T11:52:50.388Z",
