@@ -1,0 +1,295 @@
+{
+  "/cycle-and-transient-lengths-of-dfc9bda7": {
+    "answered_at_utc": "2026-12-13T23:55:58.830Z",
+    "first_seen_utc": "2026-12-14T00:02:08Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/isit.2006.261547",
+        "title": "Cryptographic Properties of Stream Ciphers Based on T-functions",
+        "year": 2006
+      },
+      {
+        "doi": "10.1093/comjnl/bxm101",
+        "title": "Non-Archimedean Ergodic Theory and Pseudorandom Generators",
+        "year": 2008
+      },
+      {
+        "doi": "10.1006/jnth.2001.2665",
+        "title": "On the Number of Cycles of p-adic Dynamical Systems",
+        "year": 2001
+      },
+      {
+        "doi": "10.1080/10586458.1998.10504379",
+        "title": "p-adic Chaos and Random Number Generation",
+        "year": 1998
+      },
+      {
+        "doi": "10.1556/sscmath.42.2005.1.1",
+        "title": "Grasping the connectivity of random functional graphs",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.aim.2011.06.032",
+        "title": "On minimal decomposition of p-adic polynomial dynamical systems",
+        "year": 2011
+      },
+      {
+        "doi": "10.1007/s00285-022-01796-2",
+        "title": "Cyclic attractors of nonexpanding q-ary networks",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s11786-012-0132-7",
+        "title": "The Non-Archimedean Theory of Discrete Systems",
+        "year": 2012
+      },
+      {
+        "doi": "10.1109/wcsp.2009.5371695",
+        "title": "Structures and cryptographic properties of single cycle T-functions",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.jnt.2019.10.001",
+        "title": "Dynamic structures of p-adic monomials for small primes p",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/tit.2006.883624",
+        "title": "Linear Properties in T-Functions",
+        "year": 2006
+      },
+      {
+        "doi": "10.1515/dma-2002-0204",
+        "title": "Transitive polynomial transformations of residue class rings",
+        "year": 2002
+      },
+      {
+        "doi": "10.1070/im2007v071n04abeh002374",
+        "title": "Attracting fixed points of polynomial dynamical systems in fields of $ p$-adic numbers",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.ffa.2012.05.003",
+        "title": "Two classes of sequences derived from single cycle T-functions",
+        "year": 2012
+      },
+      {
+        "doi": "10.1080/00150517.2019.12427669",
+        "title": "Distribution of Cycle Lengths of a Quadratic Map Over Finite Fields of Characteristic 2",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.jalgebra.2015.02.009",
+        "title": "Cycles of linear dynamical systems over finite local rings",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "cycle lengths and transient lengths of triangular maps on n-bit words (T-functions)",
+      "cycle lengths of compatible 1-Lipschitz maps on 2-adic integers reduced modulo powers of two",
+      "T-functions and their use in stream ciphers and hash functions",
+      "p-adic ergodic theory and pseudorandom generators based on compatible maps cycle length",
+      "number of cycles and their lengths of a non-invertible compatible map modulo 2^n on binary words",
+      "cycle structure of 2-adic dynamical systems on the ring of 2-adic integers",
+      "single cycle property of T-functions modulo a power of two and cycle structure",
+      "trajectories of triangular Boolean transformations invertibility and cycle structure",
+      "T-functions survey 2-adic dynamical systems and cryptography review paper",
+      "criteria for ergodicity of compatible functions on the p-adic integers",
+      "Anashin ergodic transformations of 2-adic integers for pseudorandom generation",
+      "periodic points and cycles of polynomial maps over the ring of integers modulo 2^n",
+      "how do cycles of a 1-Lipschitz map on the 2-adic integers behave under reduction modulo powers of two",
+      "cryptanalysis of T-function based designs like the ABC stream cipher and Tangle hash",
+      "T-functions",
+      "expected cycle length and tail length in the functional graph of a random mapping",
+      "DesJardins Zieve structure of polynomial iterates over Z/p^n Z cycles lifting",
+      "triangular Boolean mappings bijectivity criterion and iteration on n-bit words",
+      "non-invertible p-adic polynomial maps attractors and basins of attraction with cycles",
+      "non-Archimedean theory of discrete systems automata functions van der Put series",
+      "preperiodic and periodic points of a 1-Lipschitz map on the 2-adic integers",
+      "invertible T-functions as state transition functions with maximum period for stream ciphers",
+      "monomial maps on the 2-adic integers cycles periodic points and attracting basins",
+      "period and image size of non-invertible triangular state transition functions on binary words"
+    ],
+    "question": "Cycle and transient lengths of non-bijective triangular maps (T-functions) on n-bit words\nAlready have: Klimov et al. 2002, A new class of invertible mappings; Anashin 1994, uniformly distributed sequences of p-adic integers; Anashin et al. 2009, Applied Algebraic Dynamics.\n\n(\n1\n)\n𝐴\n𝑟\n𝑒\n𝑐\n𝑦\n𝑐\n𝑙\n𝑒\n𝑙\n𝑒\n𝑛\n𝑔\n𝑡\nℎ\n𝑠\n𝑎\n𝑛\n𝑑\n𝑡\n𝑟\n𝑎\n𝑛\n𝑠\n𝑖\n𝑒\n𝑛\n𝑡\n𝑙\n𝑒\n𝑛\n𝑔\n𝑡\nℎ\n𝑠\n𝑝\n𝑢\n𝑏\n𝑙\n𝑖\n𝑠\nℎ\n𝑒\n𝑑\n𝑓\n𝑜\n𝑟\n𝑛\n𝑜\n𝑛\n−\n𝑖\n𝑛\n𝑣\n𝑒\n𝑟\n𝑡\n𝑖\n𝑏\n𝑙\n𝑒\n𝑚\n𝑎\n𝑝\n𝑠\n𝑜\n𝑛\n0\n,\n1\n𝑛\n𝑤\nℎ\n𝑜\n𝑠\n𝑒\n𝑜\n𝑢\n𝑡\n𝑝\n𝑢\n𝑡\n𝑏\n𝑖\n𝑡\n𝑖\n𝑑\n𝑒\n𝑝\n𝑒\n𝑛\n𝑑\n𝑠\n𝑜\n𝑛\n𝑙\n𝑦\n𝑜\n𝑛\n𝑖\n𝑛\n𝑝\n𝑢\n𝑡\n𝑏\n𝑖\n𝑡\n𝑠\n1\n𝑡\n𝑜\n𝑖\n(1)Arecyclelengthsandtransientlengthspublishedfornon−invertiblemapson0,1\nn\nwhoseoutputbitidependsonlyoninputbits1toi?\n(2) Is the lifting of cycles from n − 1 to n bits stated for such maps with constant fibres (one cycle of the same length plus transient points)?\nCounts as an answer: the theorem or section with a short quote, per sub-question, or NOT FOUND.\nOutput rules: (A) answer each sub-question FOUND (citation + theorem / section number + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 30 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English.",
+    "topics": [
+      "Mathematics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/cycle-and-transient-lengths-of-dfc9bda7"
+  },
+  "/papers-about-scientific-career-in-4c546e03": {
+    "answered_at_utc": "2026-12-14T00:01:03.813Z",
+    "first_seen_utc": "2026-12-14T00:02:08Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41587-024-02351-8",
+        "title": "The rise of teamwork and career prospects in academic science",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10100-023-00889-7",
+        "title": "How Hartl exceeds Skiba: determinants of a successful career in academia",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/03075079.2023.2253833",
+        "title": "Precarious careers: postdoctoral researchers and wellbeing at work",
+        "year": 2023
+      },
+      {
+        "doi": "10.1002/hsr2.1649",
+        "title": "Early career researchers and mental health: Observational study of challenge and wellbeing",
+        "year": 2023
+      },
+      {
+        "doi": "10.1126/sciadv.adi2205",
+        "title": "Gender and retention patterns among U.S. faculty",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/21568235.2025.2580266",
+        "title": "Gender and career progression in academia: European evidence",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.respol.2018.02.011",
+        "title": "An advisor like me? Advisor gender and post-graduate careers in science",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41581-023-00718-9",
+        "title": "Mentorship in the lives of scholars",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10734-025-01418-y",
+        "title": "Determinants of the career pathways of doctorate holders: Evidence from eight European universities",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/07294360.2025.2515211",
+        "title": "PhD graduates pursuing careers beyond academia: a scoping review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/03075079.2025.2535371",
+        "title": "Shaping scientific careers: the role of early-career research topic dynamics in fostering novel knowledge",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/08164622.2024.2410881",
+        "title": "Top ten golden rules for carving out a successful career in academic research",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/d41586-023-04048-5",
+        "title": "How to land a scientific position even in a struggling economy",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "what factors predict success and persistence in an academic scientific research career",
+      "precarious postdoctoral employment and mental health of early career researchers",
+      "gender differences in hiring promotion and retention of women in academic science careers",
+      "how does the prestige and mentoring of a doctoral advisor affect the later career success of young scientists",
+      "career paths of PhD graduates who leave academia and the value of doctoral skills in non-academic employment"
+    ],
+    "question": "papers about scientific career in nature",
+    "topics": [
+      "Education",
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/papers-about-scientific-career-in-4c546e03"
+  },
+  "/simulation-of-spring-mass-or-710408ce": {
+    "answered_at_utc": "2026-12-13T23:57:20.310Z",
+    "first_seen_utc": "2026-12-14T00:02:08Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1080/00207390110086625",
+        "title": "Simulating harmonic oscillator and electrical circuits: a didactical proposal",
+        "year": 2002
+      },
+      {
+        "doi": "10.1080/10511979708965875",
+        "title": "A LABORATORY EXPERIENCE FOR STUDENTS OF DIFFERENTIAL EQUATIONS USING RLC CIRCUITS",
+        "year": 1997
+      },
+      {
+        "doi": "10.1088/0143-0807/37/6/065703",
+        "title": "Solving ordinary differential equations by electrical analogy: a multidisciplinary teaching tool",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/0020739x.2018.1516826",
+        "title": "An accessible, justifiable and transferable pedagogical approach for the differential equations of simple harmonic motion",
+        "year": 2018
+      },
+      {
+        "doi": "10.1088/1361-6552/ab606b",
+        "title": "The iPad as a virtual oscilloscope for measuring time constants in RC and LR circuits",
+        "year": 2020
+      },
+      {
+        "doi": "10.1119/10.0002084",
+        "title": "Using an online virtual oscilloscope",
+        "year": 2020
+      },
+      {
+        "doi": "10.1111/j.1949-8594.2002.tb17890.x",
+        "title": "Understandings of Solutions to Differential Equations Through Contexts, Web‐Based Simulations, and Student Discussion",
+        "year": 2002
+      },
+      {
+        "doi": "10.1109/educon60312.2024.10578693",
+        "title": "Breaking Barriers: Smartphone Sensors, Mobile Technology in Online Teaching of Differential Equations",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/it4od.2016.7479266",
+        "title": "Interactive simulations for teaching and learning differential equations",
+        "year": 2016
+      },
+      {
+        "doi": "10.1088/1742-6596/1869/1/012163",
+        "title": "Differential equations: Solving the oscillation system",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/02635143.2023.2202388",
+        "title": "Effectiveness of simulation, hands-on and a combined strategy in enhancing conceptual understanding on electric circuit: a comparative study",
+        "year": 2023
+      },
+      {
+        "doi": "10.1063/1.2084711",
+        "title": "Can Computer Simulations Replace Real Equipment in Undergraduate Laboratories?",
+        "year": 2005
+      },
+      {
+        "doi": "10.1080/10511979608965809",
+        "title": "INTERACTIVE TEXTS AND A VIRTUAL ENVIRONMENT FOR EXPLORING SPRING-MASS SYSTEMS",
+        "year": 1996
+      },
+      {
+        "doi": "10.7227/ijeee.43.4.5",
+        "title": "A Methodology for the Teaching of Dynamical Systems Using Analogous Electronic Circuits",
+        "year": 2006
+      }
+    ],
+    "queries": [
+      "Using computer simulations of spring-mass oscillators and electrical circuits to teach ordinary differential equations",
+      "Virtual oscilloscope simulation as a teaching tool in electronics and physics laboratory courses",
+      "Technology and interactive computer tools in undergraduate differential equations courses: effects on students' conceptual understanding",
+      "Comparing hands-on laboratory experiments with computer simulations for learning RC and RLC circuits"
+    ],
+    "question": "simulation of spring mass OR simulation of osciloscopes OR simulation of circuits in ODE teaching",
+    "topics": [
+      "Mathematics",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/simulation-of-spring-mass-or-710408ce"
+  }
+}
