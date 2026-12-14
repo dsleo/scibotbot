@@ -779,6 +779,209 @@
     ],
     "url": "https://sci-bot.ru/mark-a-richards-james-a-07f596ad"
   },
+  "/markov-chains-from-braids-the-47f73d4a": {
+    "answered_at_utc": "2026-12-14T01:56:07.879Z",
+    "first_seen_utc": "2026-12-14T02:02:44Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.2140/agt.2007.7.1345",
+        "title": "The Burau estimate for the entropy of a braid",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/s0166-8641(98)00009-1",
+        "title": "The Burau matrix and Fiedler's invariant for a closed braid",
+        "year": 1999
+      },
+      {
+        "doi": "10.1088/0305-4470/29/10/020",
+        "title": "Random walks on braid groups: Brownian bridges, complexity and statistics",
+        "year": 1996
+      },
+      {
+        "doi": "10.1088/0305-4470/36/1/304",
+        "title": "Random walks on three-strand braids and on related hyperbolic groups",
+        "year": 2002
+      },
+      {
+        "doi": "10.1142/s0218216595000132",
+        "title": "Multi-variable Burau Matrices and Labeled Line Configurations",
+        "year": 1995
+      },
+      {
+        "doi": "10.1007/s00493-005-0041-3",
+        "title": "Random Walks And The Colored Jones Function",
+        "year": 2005
+      },
+      {
+        "doi": "10.1007/s40879-023-00658-5",
+        "title": "On the distribution of Alexander polynomials in certain families of closed braids",
+        "year": 2023
+      },
+      {
+        "doi": "10.1142/s0218216514500072",
+        "title": "Walks along braids and the colored Jones polynomial",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s00208-007-0109-z",
+        "title": "On the asymptotic expansion of the colored Jones polynomial for torus knots",
+        "year": 2007
+      },
+      {
+        "doi": "10.1142/s0218216518500359",
+        "title": "Bowling ball representations of braid groups",
+        "year": 2018
+      },
+      {
+        "doi": "10.1090/s0002-9947-1987-0896009-2",
+        "title": "Braids and the Jones polynomial",
+        "year": 1987
+      },
+      {
+        "doi": "10.2307/1971403",
+        "title": "Hecke Algebra Representations of Braid Groups and Link Polynomials",
+        "year": 1987
+      },
+      {
+        "doi": "10.1142/s0218216517500407",
+        "title": "A Garside-theoretic analysis of the Burau representations",
+        "year": 2017
+      },
+      {
+        "doi": "10.1090/s0002-9939-1984-0727232-8",
+        "title": "The Burau representation is unitary",
+        "year": 1984
+      },
+      {
+        "doi": "10.1214/105051606000000754",
+        "title": "Randomly growing braid on three strands and the manta ray",
+        "year": 2007
+      },
+      {
+        "doi": "10.1070/pu1998v041n04abeh000382",
+        "title": "Problems of probabilistic topology: the statistics of knots and non-commutative random walks",
+        "year": 1998
+      },
+      {
+        "doi": "10.1007/s10711-020-00544-4",
+        "title": "Linear-central filtrations and the image of the Burau representation",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "unreduced Burau representation evaluated at 0<t<1 gives a stochastic matrix and defines a Markov chain on braid strands",
+      "random walks on braid groups and Markov chains from braid words",
+      "stochastic matrix interpretation of the Burau representation and Markov chain on strands of a braid",
+      "random walk motivated by the Burau representation and the Jones polynomial as an expectation",
+      "Burau matrices as transfer matrices of vertex models with nonnegative Boltzmann weights",
+      "walks along braids and the colored Jones polynomial",
+      "Jones probabilistic interpretation of the Burau representation as walks along the knot, and walks along tangles",
+      "the Burau matrix is a stochastic matrix with nonnegative entries and defines a Markov chain whose state space is the set of strands",
+      "mixing time and stationary distribution of a Markov chain defined by a product of stochastic matrices coming from a braid word",
+      "lumpability of Markov chains and quotients of random walks on groups by representation theory",
+      "doctoral thesis random walks on braid groups and the Burau representation with applications to knot invariants",
+      "Fried entropy and twisted cohomology and Kolev topological entropy bound from the Burau matrix spectral radius"
+    ],
+    "question": "Markov chains from braids: the unreduced Burau representation at 0 < t < 1 as a stochastic matrix\nAlready have: Armond, Walks along braids; Franks et al. 1987, Braids and the Jones polynomial.\n(1) The unreduced Burau matrices at 0 < t < 1 are stochastic. What is proved about the Markov chains on strands obtained from braid words: stationary law, reversibility, normality, lumpability, mixing?\n(2) Which knot or braid invariants have been expressed through such random walks, and with which theorems?\nCounts as an answer: the theorem or section with a short quote, per sub-question, or NOT FOUND.\nOutput rules: (A) answer each sub-question FOUND (citation + theorem / section number + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 30 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English.",
+    "topics": [
+      "Mathematics"
+    ],
+    "url": "https://sci-bot.ru/markov-chains-from-braids-the-47f73d4a"
+  },
+  "/material-conditions-of-gender-1a4dae78": {
+    "answered_at_utc": "2026-12-14T02:02:21.306Z",
+    "first_seen_utc": "2026-12-14T02:02:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/10749039.2024.2442557",
+        "title": "Is domestic labor productive labor: an inquiry based on historical materialism",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/03066150.2018.1499094",
+        "title": "Gender and class relations in rural India",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/s0277-5395(01)00187-x",
+        "title": "Why a materialist feminism is (Still) Possible—and necessary",
+        "year": 2001
+      },
+      {
+        "doi": "10.1080/08935696.2023.2291970",
+        "title": "Which Materialism and What Matter? Rethinking Marxism from a Materialist-Feminist Perspective",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/09614524.2025.2552946",
+        "title": "Invisible labour, unequal burden: gender, institutions, and the unpaid care economy in India",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/13545701.2023.2210586",
+        "title": "Informal Work and the Appropriation of Social Reproduction in Home-Based Work in India",
+        "year": 2023
+      },
+      {
+        "doi": "10.1086/678190",
+        "title": "The New Materialism and Sexual Difference",
+        "year": 2015
+      },
+      {
+        "doi": "10.1177/14647001030043001",
+        "title": "What Really Matters?",
+        "year": 2003
+      },
+      {
+        "doi": "10.1007/s11205-022-03029-x",
+        "title": "The Persistence of the Gender Earnings Gap: Cohort Trends and the Role of Education in Twelve Countries",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.actpsy.2025.105186",
+        "title": "Gendered space: associations between urban environments and gender social categories",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/15596893.2025.2558544",
+        "title": "A “weapon of survival”: the importance of material culture in trans re/presentation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/01419870.2025.2469694",
+        "title": "Techno-material entanglements and the social organisation of difference",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/s0277-9536(00)00176-3",
+        "title": "Dimensions of social inequality in the health of women in England: occupational, material and behavioural pathways",
+        "year": 2001
+      },
+      {
+        "doi": "10.1080/17544750.2025.2612526",
+        "title": "AI algorithms and gendered labor: narratives of female employees in China’s leading digital platform companies",
+        "year": 2026
+      }
+    ],
+    "queries": [
+      "How do material conditions shape gender relations and the gendered division of labor?",
+      "What does a materialist theory of gender say about the body, embodiment and the sex-gender distinction?",
+      "How does unpaid care work and the global organisation of social reproduction shape women's material conditions and economic inequality?",
+      "Why do gender gaps in pay, wealth and poverty persist despite women's rising education and employment?",
+      "How do material culture, objects and built spaces produce and reproduce gender differences?",
+      "How do gendered material conditions, deprivation and poverty shape women's health and wellbeing?",
+      "How are gender inequalities built into digital platforms, algorithms and technological infrastructures?"
+    ],
+    "question": "material conditions of gender",
+    "topics": [
+      "Humanities",
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/material-conditions-of-gender-1a4dae78"
+  },
   "/multideuterated-a14e4762": {
     "answered_at_utc": "2026-12-14T01:31:22.665Z",
     "first_seen_utc": "2026-12-14T01:32:39Z",
