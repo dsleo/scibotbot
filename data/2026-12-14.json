@@ -382,6 +382,108 @@
     ],
     "url": "https://sci-bot.ru/ambystoma-mexicanum-physiology-89d0dcee"
   },
+  "/are-there-any-most-fundamental-45ed2467": {
+    "answered_at_utc": "2026-12-14T21:49:54.331Z",
+    "first_seen_utc": "2026-12-14T21:56:33Z",
+    "lang": "fa",
+    "papers": [
+      {
+        "doi": "10.1016/j.cag.2004.03.005",
+        "title": "A top-down approach to teaching introductory computer graphics",
+        "year": 2004
+      },
+      {
+        "doi": "10.1109/te.1983.4321583",
+        "title": "Gaining Access to the Literature of Computer Graphics",
+        "year": 1983
+      },
+      {
+        "doi": "10.1016/j.cag.2012.10.005",
+        "title": "Teaching a modern graphics pipeline using a shader-based software renderer",
+        "year": 2013
+      },
+      {
+        "doi": "10.1145/1227310.1227402",
+        "title": "Teaching graphics with the openGL shading language",
+        "year": 2007
+      },
+      {
+        "doi": "10.1145/1179295.1179328",
+        "title": "knowledge base for the emerging discipline of computer graphics",
+        "year": 2006
+      },
+      {
+        "doi": "10.1145/15541.15542",
+        "title": "Computer graphics course recommendations in computer science education",
+        "year": 1986
+      },
+      {
+        "doi": "10.1016/s0097-8493(02)00109-7",
+        "title": "From pixels to scene graphs in introductory computer graphics courses",
+        "year": 2002
+      },
+      {
+        "doi": "10.1145/282991.283099",
+        "title": "The rendering pipeline in the classroom",
+        "year": 1998
+      },
+      {
+        "doi": "10.1109/mcg.2017.26",
+        "title": "The Case for Teaching Computer Graphics with WebGL: A 25-Year Perspective",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/mcg.2014.69",
+        "title": "Incorporating Modern OpenGL into Computer Graphics Education",
+        "year": 2014
+      },
+      {
+        "doi": "10.1145/1242073.1242085",
+        "title": "SIGGRAPH as textbook",
+        "year": 2002
+      },
+      {
+        "doi": "10.1145/2897826.2927302",
+        "title": "An introduction to graphics programming using WebGL",
+        "year": 2016
+      },
+      {
+        "doi": "10.1145/1187358.1187406",
+        "title": "Teaching programmable shaders",
+        "year": 2005
+      },
+      {
+        "doi": "10.1145/2522689",
+        "title": "Toward a Singleton Undergraduate Computer Graphics Course in Small and Medium-sized Colleges",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/978-1-349-16592-6",
+        "title": "A Practical Introduction to Computer Graphics",
+        "year": 1981
+      },
+      {
+        "doi": "10.1145/2407783.2407785",
+        "title": "Basics of physically-based rendering",
+        "year": 2012
+      }
+    ],
+    "queries": [
+      "foundational textbooks and core literature for teaching computer graphics programming",
+      "teaching modern graphics programming with programmable shaders and the real-time rendering pipeline",
+      "core body of knowledge and curriculum recommendations for computer graphics education",
+      "physically based rendering theory and implementation as the standard reference for rendering practitioners",
+      "Graphics Gems and GPU Gems compendia of practical graphics programming techniques for practitioners",
+      "real-time rendering textbook and game engine architecture literature for graphics programmers",
+      "recent evolution of computer graphics curriculum toward real-time GPU programming and WebGL",
+      "review of the textbook Physically Based Rendering From Theory to Implementation and its role in rendering education"
+    ],
+    "question": "are there any most fundamental text on the practice of computer graphics programming?",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/are-there-any-most-fundamental-45ed2467"
+  },
   "/are-there-any-resources-for-d609825d": {
     "answered_at_utc": "2026-12-14T19:39:16.357Z",
     "first_seen_utc": "2026-12-14T19:44:49Z",
@@ -1672,6 +1774,125 @@
       "Economics"
     ],
     "url": "https://sci-bot.ru/conduct-a-comprehensive-evidence-based-87622ffc"
+  },
+  "/conduct-a-comprehensive-literature-review-6aa291f9": {
+    "answered_at_utc": "2026-12-14T21:56:01.450Z",
+    "first_seen_utc": "2026-12-14T21:56:33Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/0040-6031(79)87086-0",
+        "title": "Determination of the KSe phase diagram in the range from 55 to 100 atomic percent selenium",
+        "year": 1979
+      },
+      {
+        "doi": "10.1016/j.jpcs.2022.111161",
+        "title": "Large birefringence in the quasi-one-dimensional material Sb2Se3: A DFT investigation of electronic and optical anisotropy",
+        "year": 2023
+      },
+      {
+        "doi": "10.1021/acs.jctc.9b00322",
+        "title": "Large-Scale Benchmark of Exchange–Correlation Functionals for the Determination of Electronic Band Gaps of Solids",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s41578-023-00620-7",
+        "title": "Extreme light confinement and control in low-symmetry phonon-polaritonic crystals",
+        "year": 2023
+      },
+      {
+        "doi": "10.1524/ncrs.1997.212.1.87",
+        "title": "Crystal structure of dinatriumtetraselenide, Na2Se4",
+        "year": 1997
+      },
+      {
+        "doi": "10.1038/sdata.2016.134",
+        "title": "High-throughput screening of inorganic compounds for the discovery of novel dielectric and optical materials",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.cpc.2006.03.005",
+        "title": "Linear optical properties of solids within the full-potential linearized augmented planewave method",
+        "year": 2006
+      },
+      {
+        "doi": "10.3390/molecules23030699",
+        "title": "Chalcogen ‘like-like’ Interactions Involving Trisulphide and Triselenide Compounds: A Combined CSD and Ab Initio Study",
+        "year": 2018
+      },
+      {
+        "doi": "10.1021/ic00057a028",
+        "title": "From isolated complex units to one-dimensional molecular chains: optical investigations of ternary alkali-metal thioferrates(III)",
+        "year": 1993
+      },
+      {
+        "doi": "10.1038/s41566-024-01501-3",
+        "title": "Colossal in-plane optical anisotropy in a two-dimensional van der Waals crystal",
+        "year": 2024
+      },
+      {
+        "doi": "10.1039/d3ta02061d",
+        "title": "Relativistic electronic structure and photovoltaic performance of K2CsSb",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/srep24246",
+        "title": "Structural properties of Sb2S3 under pressure: evidence of an electronic topological transition",
+        "year": 2016
+      },
+      {
+        "doi": "10.1088/1367-2630/14/2/023006",
+        "title": "Impact of widely used approximations to theG0W0method: an all-electron perspective",
+        "year": 2012
+      },
+      {
+        "doi": "10.1039/d0cp03521a",
+        "title": "Enhanced optical anisotropyviadimensional control in alkali-metal chalcogenides",
+        "year": 2020
+      },
+      {
+        "doi": "10.1002/adom.202400327",
+        "title": "Infrared Optical Anisotropy in Quasi‐1D Hexagonal Chalcogenide BaTiSe3",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Cesium triselenide Cs2Se3 crystal structure synthesis and electronic band structure",
+      "Alkali metal polychalcogenides A2Q3 K2S3 Rb2Se3 Cs2Se3 crystal structures and polymorphism",
+      "First-principles study of optical anisotropy and birefringence in cesium chalcogenides",
+      "Polyselenide chains in alkali metal selenides A2Se3 and their influence on anisotropic optical properties",
+      "Electronic structure and band gap of potassium sesquisulfide and related alkali metal sesquisulfides from density functional theory",
+      "Epsilon-near-zero and hyperbolic optical response in anisotropic chalcogenide crystals from first principles calculations",
+      "Dicesium triselenide Cs2Se3 structural characterization and physical properties",
+      "Single crystal X-ray diffraction structures of rubidium and cesium sesquisulfide showing trisulfide and tetrasulfide anions",
+      "Quasi-one-dimensional alkali metal chalcogenide semiconductors with high optical anisotropy for polarization sensitive photodetection",
+      "Chalcogen-chalcogen bonding interactions governing anisotropic electronic structure and charge transport in inorganic chalcogenides",
+      "A review of alkali metal chalcogenides synthesis crystal structures and functional properties",
+      "Potassium rubidium cesium sesquichalcogenides K2S3 K2Se3 K2Te3 electronic structure calculations and band gaps",
+      "Cesium selenide phase diagram Cs-Se compounds thermodynamic stability and polymorphism of Cs2Se3",
+      "Cs2Te photocathode electronic structure band gap photoemission first-principles study of cesium telluride",
+      "Benchmark of G0W0 and HSE06 and modified Becke-Johnson band gaps for semiconductors compared with experiment",
+      "Natural hyperbolic materials and epsilon-near-zero modes in layered anisotropic crystals",
+      "Crystal structure of tripotassium and dirubidium triselenide containing Se3 chains",
+      "High-throughput density functional theory database of dielectric tensors and band gaps for inorganic crystals",
+      "Pressure and strain effects on band gap and optical anisotropy of layered chalcogenide semiconductors from first principles",
+      "Antifluorite alkali metal chalcogenides K2S Rb2Se Cs2Te band structure and optoelectronic properties calculations",
+      "What is known about the crystal structure and stability of Cs2S3 and Cs2Se3?",
+      "Full-potential linearized augmented plane wave WIEN2k calculations of optical properties using the modified Becke-Johnson potential",
+      "Electronic structure and optical absorption of trisulfide and triselenide anions S3 and Se3 in solid state compounds",
+      "Experimental optical band gap determination of alkali metal sulfide and selenide powders by diffuse reflectance spectroscopy",
+      "Microscopic origin of large birefringence in optical crystals revealed by orbital-resolved dielectric tensor analysis",
+      "High pressure structural phase transitions and band gap evolution in quasi-one-dimensional Sb2S3 and Sb2Se3 chalcogenides",
+      "Polysulfide and polyselenide based infrared nonlinear optical crystals containing S3 or Se3 chains",
+      "Cesium triselenide Cs2Se3 as a promising material for photovoltaics thermoelectrics or photodetection",
+      "Giant optical anisotropy and linear dichroism in quasi-one-dimensional chalcogenide crystals In4Se3 and BaTiS3"
+    ],
+    "question": "Conduct a comprehensive literature review on bulk Cs2Se3 (cesium triselenide) and related alkali-metal polychalcogenides with the general formula A2X3, where A = K, Rb, Cs and X = S, Se, Te.\n\nInvestigate the following:\n\n1. Experimental synthesis and crystallographic characterization.\n2. Experimental and theoretical electronic band gaps.\n3. Direct or indirect band gap character.\n4. Electronic band structures and orbital-resolved density of states.\n5. DFT calculations using PBE, mBJ, HSE06, GW, and spin-orbit coupling.\n6. Frequency-dependent dielectric tensors and optical anisotropy.\n7. Optical absorption, birefringence, linear dichroism, epsilon-near-zero behavior, and hyperbolic optical response.\n8. The relationship between interunit chalcogen interactions and anisotropic electronic and optical properties.\n9. The effects of pressure and strain on electronic and optical properties.\n10. Previously published calculations using WIEN2k or other first-principles methods.\n\nProvide a table containing the material, publication year, authors, DOI, computational method, band gap value, investigated physical properties, and main findings.\n\nDistinguish experimental measurements, peer-reviewed theoretical studies, preprints, and computational database results.\n\nIdentify genuine research gaps that could support an original all-electron DFT study using WIEN2k. Pay particular attention to the microscopic origin of optical anisotropy rather than routine calculations of electronic and optical properties.\n\nVerify all references and DOI numbers. Do not fabricate publications or numerical results. Do not claim that a property has never been investigated solely because no relevant publication was found in an initial search.",
+    "topics": [
+      "Chemistry",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/conduct-a-comprehensive-literature-review-6aa291f9"
   },
   "/conduct-a-global-scientific-study-4c08e075": {
     "answered_at_utc": "2026-12-14T15:50:56.704Z",
