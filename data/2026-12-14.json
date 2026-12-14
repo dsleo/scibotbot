@@ -1132,5 +1132,80 @@
       "agriculture"
     ],
     "url": "https://sci-bot.ru/what-is-a-community-scale-770fcb16"
+  },
+  "/write-a-concise-quantitative-critique-a4642658": {
+    "answered_at_utc": "2026-12-14T01:10:27.762Z",
+    "first_seen_utc": "2026-12-14T01:12:31Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/bi8014357",
+        "title": "Structures of Rat and Human Islet Amyloid Polypeptide IAPP1−19 in Micelles by NMR Spectroscopy",
+        "year": 2008
+      },
+      {
+        "doi": "10.1023/a:1008392405740",
+        "title": "Protein backbone angle restraints from searching a database for chemical shift and sequence homology",
+        "year": 1999
+      },
+      {
+        "doi": "10.1021/acs.jctc.7b00436",
+        "title": "eNORA2 Exact NOE Analysis Program",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s10858-007-9176-4",
+        "title": "Positioning of the Alzheimer Aβ(1–40) peptide in SDS micelles using NMR and paramagnetic probes",
+        "year": 2007
+      },
+      {
+        "doi": "10.1007/s10858-009-9333-z",
+        "title": "TALOS+: a hybrid method for predicting protein backbone torsion angles from NMR chemical shifts",
+        "year": 2009
+      },
+      {
+        "doi": "10.1007/s10858-014-9873-8",
+        "title": "A 3D time-shared NOESY experiment designed to provide optimal resolution for accurate assignment of NMR distance restraints in large proteins",
+        "year": 2014
+      },
+      {
+        "doi": "10.1021/bi051432v",
+        "title": "The Role of His-18 in Amyloid Formation by Human Islet Amyloid Polypeptide",
+        "year": 2005
+      },
+      {
+        "doi": "10.1021/jp073016l",
+        "title": "Size and Shape of Detergent Micelles Determined by Small-Angle X-ray Scattering",
+        "year": 2007
+      },
+      {
+        "doi": "10.2136/sssaj1985.03615995004900030046x",
+        "title": "Diffraction Patterns and Solubility Products of Several Divalent Manganese Phosphate Compounds",
+        "year": 1985
+      },
+      {
+        "doi": "10.1016/j.sbi.2022.102386",
+        "title": "Paramagnetic effects in NMR for protein structures and ensembles: Studies of metalloproteins",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "Nanga 2008 NMR structure of human IAPP 1-19 in DPC micelles paramagnetic quenching Mn2+",
+      "TALOS database dihedral angle restraints from H-alpha chemical shifts Cornilescu",
+      "Protein backbone angle restraints from searching a database for chemical shift and sequence homology TALOS",
+      "Jarvet paramagnetic relaxation enhancement Mn2+ micelle lateral diffusion NMR peptides membrane binding",
+      "manganese(II) phosphate complexation and precipitation in phosphate buffer affects free Mn2+ concentration in NMR experiments",
+      "spin diffusion in 2D NOESY spectra of large proteins at high magnetic field limits NOE-derived distances and requires short mixing times",
+      "copper and zinc binding to histidine 18 of human islet amyloid polypeptide promotes aggregation and membrane interaction",
+      "dodecylphosphocholine micelle size aggregation number shape ellipsoid small-angle neutron scattering rotational correlation time",
+      "solubility product and speciation of manganese phosphate MnHPO4 and Mn3(PO4)2 as a function of pH in aqueous solution",
+      "orientation of human islet amyloid polypeptide in lipid bilayers determined by solid-state NMR is parallel to membrane surface not transmembrane"
+    ],
+    "question": "Write a concise quantitative critique of the NMR structure calculation and Mn2+ paramagnetic quenching analysis in Nanga et al. (2008, Biochemistry 47:12689-12697, DOI 10.1021/bi8014357). Flag any primary paper you cannot read in full as UNREADABLE IN FULL.\n\n1. Unobserved N-terminal shifts, 1H-only TALOS, and 300 ms NOESY spin diffusion: Methods use only homonuclear 2D 1H-1H TOCSY (70 ms) and NOESY (100 and 300 ms; sequential assignment and Fig. 3 at 300 ms) at 900 MHz, 30 C in 200 mM DPC micelles (1.625 mM peptide), with no J-couplings and no 13C/15N shifts. Results admit H-alpha shifts for K1-T4 and T6 could not be observed due to exchange, yet apply TALOS dihedral restraints from H-alpha shifts and report 0.58 +/- 0.12 A (rat, 180 NOEs) and 0.57 +/- 0.13 A (human, 208 NOEs) backbone RMSDs over residues 1-19. Quantify 900 MHz spin-diffusion severity (omega0 x tauc and tauc x tm at tm = 300 ms for a 20-25 kDa DPC micelle, tauc = 6-9 ns) and TALOS under-determination without 13C/15N or K1-T4/T6 shifts, benchmarking against Cornilescu et al. (1999, DOI 10.1023/a:1008392405740) and Orts et al. (2017, DOI 10.1021/acs.jctc.7b00436).\n\n2. pH 7.3 vs 6.0 His18 protonation inversion and MnCl2-phosphate speciation: The Abstract states that \"Deprotonating H18 in hIAPP 1-19 reorients the peptide to the surface of the micelle\" to match reduced disruption at pH 6.0 vs pH 7.3 (chemically inverted: \n𝑙\n𝑜\n𝑤\n𝑒\n𝑟\n𝑖\n𝑛\n𝑔\n𝑝\n𝐻\n𝑝\n𝑟\n𝑜\n𝑡\n𝑜\n𝑛\n𝑎\n𝑡\n𝑒\n𝑠\n𝐻\n18\n)\n.\n𝑀\n𝑜\n𝑟\n𝑒\n𝑜\n𝑣\n𝑒\n𝑟\n,\n𝑃\n𝑅\n𝐸\n𝑠\n𝑝\n𝑒\n𝑐\n𝑡\n𝑟\n𝑎\n𝑎\n𝑑\n𝑑\n0.4\n,\n0.8\n,\n𝑎\n𝑛\n𝑑\n1.2\n𝑚\n𝑀\n𝑀\n𝑛\n𝐶\n𝑙\n2\n𝑖\n𝑛\n𝑡\n𝑜\n20\n𝑚\n𝑀\n𝑝\nℎ\n𝑜\n𝑠\n𝑝\nℎ\n𝑎\n𝑡\n𝑒\n𝑏\n𝑢\n𝑓\n𝑓\n𝑒\n𝑟\n(\n120\n𝑚\n𝑀\n𝑁\n𝑎\n𝐶\n𝑙\n,\n30\n𝐶\n)\n𝑎\n𝑡\n𝑝\n𝐻\n7.3\n𝑎\n𝑛\n𝑑\n𝑝\n𝐻\n6.0.\n𝑄\n𝑢\n𝑎\n𝑛\n𝑡\n𝑖\n𝑓\n𝑦\n[\n𝐻\n𝑃\n𝑂\n4\n2\n−\n]\n,\n𝑀\n𝑛\n𝐻\n𝑃\n𝑂\n4\n𝑐\n𝑜\n𝑚\n𝑝\n𝑙\n𝑒\n𝑥\n𝑎\n𝑡\n𝑖\n𝑜\n𝑛\n,\n𝑎\n𝑛\n𝑑\n𝑀\n𝑛\n3\n(\n𝑃\n𝑂\n4\n)\n2\n/\n𝑀\n𝑛\n𝐻\n𝑃\n𝑂\n4\n𝑝\n𝑟\n𝑒\n𝑐\n𝑖\n𝑝\n𝑖\n𝑡\n𝑎\n𝑡\n𝑖\n𝑜\n𝑛\n𝑎\n𝑡\n𝑝\n𝐻\n7.3\n𝑣\n𝑠\n𝑝\n𝐻\n6.0\n,\n𝑎\n𝑛\n𝑑\n𝑎\n𝑠\n𝑠\n𝑒\n𝑠\n𝑠\nℎ\n𝑜\n𝑤\n𝑝\n𝐻\n−\n𝑑\n𝑒\n𝑝\n𝑒\n𝑛\n𝑑\n𝑒\n𝑛\n𝑡\n𝑓\n𝑟\n𝑒\n𝑒\n[\n𝑀\n𝑛\n2\n+\n]\n𝑑\n𝑒\n𝑝\n𝑙\n𝑒\n𝑡\n𝑖\n𝑜\n𝑛\n𝑐\n𝑜\n𝑛\n𝑓\n𝑜\n𝑢\n𝑛\n𝑑\n𝑠\n𝑡\nℎ\n𝑒\n𝑐\n𝑙\n𝑎\n𝑖\n𝑚\n𝑒\n𝑑\n𝑝\n𝐻\n−\n𝑖\n𝑛\n𝑑\n𝑢\n𝑐\n𝑒\n𝑑\n𝑚\n𝑒\n𝑚\n𝑏\n𝑟\n𝑎\n𝑛\n𝑒\n𝑟\n𝑒\n𝑜\n𝑟\n𝑖\n𝑒\n𝑛\n𝑡\n𝑎\n𝑡\n𝑖\n𝑜\n𝑛\n(\n𝑏\n𝑒\n𝑛\n𝑐\nℎ\n𝑚\n𝑎\n𝑟\n𝑘\n𝑖\n𝑛\n𝑔\n𝑎\n𝑔\n𝑎\n𝑖\n𝑛\n𝑠\n𝑡\n𝐽\n𝑎\n𝑟\n𝑣\n𝑒\n𝑡\n𝑒\n𝑡\n𝑎\n𝑙\n.\n2007\n,\n𝐷\n𝑂\n𝐼\n10.1007\n/\n𝑠\n10858\n−\n007\n−\n9176\n−\n4\n)\nloweringpHprotonatesH18).Moreover,PREspectraadd0.4,0.8,and1.2mMMnCl2into20mMphosphatebuffer(120mMNaCl,30C)atpH7.3andpH6.0.Quantify[HPO4\n2\n−],MnHPO4complexation,andMn3(PO4)2/MnHPO4precipitationatpH7.3vspH6.0,andassesshowpH−dependentfree[Mn2+]depletionconfoundstheclaimedpH−inducedmembranereorientation(benchmarkingagainstJarvetetal.2007,DOI10.1007/s10858−007−9176−4).",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/write-a-concise-quantitative-critique-a4642658"
   }
 }
