@@ -551,6 +551,114 @@
     ],
     "url": "https://sci-bot.ru/cycle-and-transient-lengths-of-dfc9bda7"
   },
+  "/cycle-and-transient-lengths-of-e720de16": {
+    "answered_at_utc": "2026-12-14T04:00:47.061Z",
+    "first_seen_utc": "2026-12-14T04:03:10Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1109/wcsp.2009.5371695",
+        "title": "Structures and cryptographic properties of single cycle T-functions",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/s0012-365x(03)00158-4",
+        "title": "On the iteration of certain quadratic maps over GF(p)",
+        "year": 2004
+      },
+      {
+        "doi": "10.1109/isit.2006.261547",
+        "title": "Cryptographic Properties of Stream Ciphers Based on T-functions",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/s0019-3577(07)80063-2",
+        "title": "Measurable dynamics of maps on profinite groups",
+        "year": 2007
+      },
+      {
+        "doi": "10.1142/s1005386712000442",
+        "title": "The Square Mapping Graphs of Finite Commutative Rings",
+        "year": 2012
+      },
+      {
+        "doi": "10.1063/1.2193107",
+        "title": "Ergodic Transformations in the Space of p-Adic Integers",
+        "year": 2006
+      },
+      {
+        "doi": "10.1088/0305-4470/33/38/304",
+        "title": "Length of state cycles of random Boolean networks: an analytic study",
+        "year": 2000
+      },
+      {
+        "doi": "10.1016/s1005-8885(10)60094-5",
+        "title": "Linear complexity of sequences produced by single cycle T-function",
+        "year": 2011
+      },
+      {
+        "doi": "10.1155/2020/3687961",
+        "title": "The Dynamics of Canalizing Boolean Networks",
+        "year": 2020
+      },
+      {
+        "doi": "10.1134/s0081543809020035",
+        "title": "Noncommutative algebraic dynamics: Ergodic theory for profinite groups",
+        "year": 2009
+      },
+      {
+        "doi": "10.1080/00207160.2019.1647338",
+        "title": "Attractors and transient in sequential dynamical systems",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/10586458.2017.1391725",
+        "title": "On Functional Graphs of Quadratic Polynomials",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/10236198.2012.691167",
+        "title": "Cooperative Boolean systems with generically long attractors I",
+        "year": 2013
+      },
+      {
+        "doi": "10.1109/tit.2007.907340",
+        "title": "Cryptanalysis of Mir-1: A T-Function-Based Stream Cipher",
+        "year": 2007
+      },
+      {
+        "doi": "10.1007/s10623-022-01155-8",
+        "title": "The cycle structure of a class of permutation polynomials",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "Cycle and transient lengths of triangular maps (T-functions) on n-bit words",
+      "single cycle T-functions with maximal period modulo 2^n: Klimov and Shamir construction",
+      "functional graph and cycle structure of iterated maps modulo 2 to the n",
+      "T-function based stream ciphers and triangular bit dependencies in cryptographic primitives",
+      "ergodic 1-Lipschitz maps on 2-adic integers transitivity modulo 2^n and cycle lengths",
+      "attractor and transient lengths of Boolean networks with canalizing or nested structure",
+      "functional graph of the squaring map modulo powers of two cycle and tail lengths",
+      "state graph of a T-function consists of cycles with attached trees transient depth",
+      "cycle lengths of non-invertible polynomial maps modulo 2^n and their transients",
+      "functions whose i-th output bit depends only on the low i input bits used in stream ciphers and hash functions",
+      "cycle structure of non-invertible T-functions and length of their transients",
+      "endomorphisms of the rooted binary tree adding machine and the cycle structure of its action on level n",
+      "T-functions definition and construction of single cycle mappings by Klimov and Shamir",
+      "the functional graph of a triangular mapping modulo 2^n with trees attached to cycles of the low bits",
+      "period of a point modulo p^n under a compatible map stays the same or is multiplied by p when n increases",
+      "T-function based design of the stream cipher TSC and the hash function Mir-1",
+      "cryptographic primitives with triangular structure where bits never propagate from the most significant to the least significant bit",
+      "hash functions built from non-invertible triangular mappings and their cycle properties"
+    ],
+    "question": "Cycle and transient lengths of non-bijective triangular maps (T-functions) on n-bit words\nAlready have: Klimov et al. 2002, A new class of invertible mappings; Anashin 1994, uniformly distributed sequences of p-adic integers; Anashin et al. 2009, Applied Algebraic Dynamics.\n\n(\n1\n)\n𝐴\n𝑟\n𝑒\n𝑐\n𝑦\n𝑐\n𝑙\n𝑒\n𝑙\n𝑒\n𝑛\n𝑔\n𝑡\nℎ\n𝑠\n𝑎\n𝑛\n𝑑\n𝑡\n𝑟\n𝑎\n𝑛\n𝑠\n𝑖\n𝑒\n𝑛\n𝑡\n𝑙\n𝑒\n𝑛\n𝑔\n𝑡\nℎ\n𝑠\n𝑝\n𝑢\n𝑏\n𝑙\n𝑖\n𝑠\nℎ\n𝑒\n𝑑\n𝑓\n𝑜\n𝑟\n𝑛\n𝑜\n𝑛\n−\n𝑖\n𝑛\n𝑣\n𝑒\n𝑟\n𝑡\n𝑖\n𝑏\n𝑙\n𝑒\n𝑚\n𝑎\n𝑝\n𝑠\n𝑜\n𝑛\n0\n,\n1\n𝑛\n𝑤\nℎ\n𝑜\n𝑠\n𝑒\n𝑜\n𝑢\n𝑡\n𝑝\n𝑢\n𝑡\n𝑏\n𝑖\n𝑡\n𝑖\n𝑑\n𝑒\n𝑝\n𝑒\n𝑛\n𝑑\n𝑠\n𝑜\n𝑛\n𝑙\n𝑦\n𝑜\n𝑛\n𝑖\n𝑛\n𝑝\n𝑢\n𝑡\n𝑏\n𝑖\n𝑡\n𝑠\n1\n𝑡\n𝑜\n𝑖\n(1)Arecyclelengthsandtransientlengthspublishedfornon−invertiblemapson0,1\nn\nwhoseoutputbitidependsonlyoninputbits1toi?\n(2) Is the lifting of cycles from n − 1 to n bits stated for such maps with constant fibres (one cycle of the same length plus transient points)?\nCounts as an answer: the theorem or section with a short quote, per sub-question, or NOT FOUND.\nOutput rules: (A) answer each sub-question FOUND (citation + theorem / section number + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 30 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English.",
+    "topics": [
+      "Mathematics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/cycle-and-transient-lengths-of-e720de16"
+  },
   "/does-reframing-negative-behaviour-into-d26a6a64": {
     "answered_at_utc": "2026-12-14T01:28:40.613Z",
     "first_seen_utc": "2026-12-14T01:32:39Z",
