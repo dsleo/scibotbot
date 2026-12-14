@@ -3214,6 +3214,76 @@
     ],
     "url": "https://sci-bot.ru/does-reframing-negative-behaviour-into-d26a6a64"
   },
+  "/doi101242dev189886-there-is-this-paper-d3512d0f": {
+    "answered_at_utc": "2026-12-14T21:28:45.089Z",
+    "first_seen_utc": "2026-12-14T21:36:03Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1242/dev.189886",
+        "title": "Opposing effects of an F-box protein and the HSP90 chaperone network on microtubule stability and neurite growth in\n                    Caenorhabditis elegans",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.cellsig.2008.12.004",
+        "title": "Tubulin acetylation favors Hsp90 recruitment to microtubules and stimulates the signaling function of the Hsp90 clients Akt/PKB and p53",
+        "year": 2009
+      },
+      {
+        "doi": "10.1093/jmcb/mjz093",
+        "title": "The molecular chaperone Hsp90 maintains Golgi organization and vesicular trafficking by regulating microtubule stability",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s41467-025-68142-0",
+        "title": "Cryo-EM structures of the tubulin cofactors reveal the molecular basis of alpha/beta-tubulin biogenesis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/g3journal/jkaf004",
+        "title": "Multiple regulators constrain the abundance of Caenorhabditis elegans DLK-1 in ciliated sensory neurons",
+        "year": 2025
+      },
+      {
+        "doi": "10.1006/bbrc.1998.9319",
+        "title": "Heat-Shock Protein 90 (hsp90) Bindsin Vitroto Tubulin Dimer and Inhibits Microtubule Formation",
+        "year": 1998
+      },
+      {
+        "doi": "10.1074/jbc.m109.096586",
+        "title": "The 90-kDa Heat Shock Protein Hsp90 Protects Tubulin against Thermal Denaturation",
+        "year": 2010
+      },
+      {
+        "doi": "10.1073/pnas.1904014116",
+        "title": "Hsp90 of\n            E. coli\n            modulates assembly of FtsZ, the bacterial tubulin homolog",
+        "year": 2019
+      },
+      {
+        "doi": "10.1242/jcs.000604",
+        "title": "Hsp90 is required to localise cyclin B and Msps/ch-TOG to the mitotic spindle inDrosophilaand humans",
+        "year": 2007
+      },
+      {
+        "doi": "10.1073/pnas.242720499",
+        "title": "Chaperones increase association of tau protein with microtubules",
+        "year": 2003
+      }
+    ],
+    "queries": [
+      "How do the Hsp70 and Hsp90 chaperones and co-chaperones regulate tubulin folding and microtubule dynamics?",
+      "Chaperone-assisted biogenesis of alpha and beta tubulin heterodimers: prefoldin, TRiC/CCT and tubulin cofactors",
+      "Hsp90 chaperone of the MAP kinase DLK controls axon regeneration and microtubule dynamics in injured neurons",
+      "Hsp90 and Hsp70 interact with tau and tubulin to modulate microtubule stability in neurons and tauopathies",
+      "How do small heat shock proteins and Hsp90 protect microtubules from depolymerization under stress?",
+      "Hsp90 is required for ciliogenesis and ciliary microtubule axoneme assembly"
+    ],
+    "question": "doi:10.1242/dev.189886 there is this paper about HSP90. Can you please summarize all there is to say about what happens to tubulin, what is the interplay between hsp and tubulin. Search also other papers that might hint that tubulin is regulated through HSP",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/doi101242dev189886-there-is-this-paper-d3512d0f"
+  },
   "/e-learning-effectiveness-8e33d290": {
     "answered_at_utc": "2026-12-14T06:30:55.344Z",
     "first_seen_utc": "2026-12-14T06:56:33Z",
