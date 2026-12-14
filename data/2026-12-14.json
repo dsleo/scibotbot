@@ -5120,6 +5120,121 @@
     ],
     "url": "https://sci-bot.ru/i-am-looking-exclusively-for-f5d42080"
   },
+  "/i-need-an-overview-of-3860fbc8": {
+    "answered_at_utc": "2026-12-14T18:00:04.023Z",
+    "first_seen_utc": "2026-12-14T18:05:02Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jaci.2024.05.025",
+        "title": "Mast cell activation syndrome: Current understanding and research needs",
+        "year": 2024
+      },
+      {
+        "doi": "10.1515/dx-2020-0005",
+        "title": "Diagnosis of mast cell activation syndrome: a global “consensus-2”",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s10238-023-01213-y",
+        "title": "Safety of COVID-19 mRNA vaccination and effects of SARS-CoV-2 infection in children and adults with mast cell disorders",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.anai.2023.10.032",
+        "title": "Mast cells in the autonomic nervous system and potential role in disorders with dysautonomia and neuroinflammation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ijid.2020.09.016",
+        "title": "Covid-19 hyperinflammation and post-Covid-19 illness may be rooted in mast cell activation syndrome",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jaip.2021.02.023",
+        "title": "COVID-19 infection in patients with mast cell disorders including mastocytosis does not impact mast cell activation symptoms",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.amjms.2016.12.013",
+        "title": "Characterization of Mast Cell Activation Syndrome",
+        "year": 2017
+      },
+      {
+        "doi": "10.3390/cells10071761",
+        "title": "Cytokine Storm Syndrome in SARS-CoV-2 Infections: A Functional Role of Mast Cells",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jaci.2020.06.009",
+        "title": "Risk and management of patients with mastocytosis and MCAS in the SARS-CoV-2 (COVID-19) pandemic: Expert opinions",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.trsl.2016.01.003",
+        "title": "Mast cell activation disease and the modern epidemic of chronic inflammatory disease",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/22221751.2025.2552712",
+        "title": "What could cause the reactivation of Epstein–Barr virus in individuals with long COVID",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.diagmicrobio.2024.116292",
+        "title": "Viral infection: A missed cause of chronic spontaneous urticaria?",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/21641846.2018.1503125",
+        "title": "ME/CFS, case definition, and serological response to Epstein-Barr virus. A systematic literature review",
+        "year": 2018
+      },
+      {
+        "doi": "10.1086/500248",
+        "title": "Prolonged Illness after Infectious Mononucleosis Is Associated with Altered Immunity but Not with Increased Viral Load",
+        "year": 2006
+      },
+      {
+        "doi": "10.1038/s41584-024-01167-9",
+        "title": "Epstein–Barr virus as a potentiator of autoimmune diseases",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s00403-023-02648-9",
+        "title": "Association between atopic dermatitis, autoimmune illnesses, Epstein-Barr virus, and cytomegalovirus",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Mast cell activation syndrome diagnosis and treatment consensus criteria",
+      "mast cell activation syndrome following SARS-CoV-2 infection and COVID-19 vaccination",
+      "Mast cell activation as a driver of long COVID hyperinflammatory state and microvascular dysfunction",
+      "Mast cell activation syndrome and long COVID overlap of symptoms post-viral dysautonomia",
+      "new-onset mast cell activation syndrome after COVID-19 case series patients meeting diagnostic criteria",
+      "Epstein-Barr virus infection triggers mast cell activation syndrome chronic fatigue",
+      "Epstein-Barr virus reactivation in mast cell activation syndrome patients after infectious mononucleosis",
+      "Which infectious triggers and viral reactivations are reported in patients with mast cell activation syndrome?",
+      "Epstein-Barr virus interaction with mast cells and IgE mediated activation",
+      "Epstein-Barr virus reactivation in myalgic encephalomyelitis chronic fatigue syndrome post-infectious fatigue",
+      "mast cell activation syndrome triggered by Epstein-Barr virus infectious mononucleosis case report",
+      "viral infections as triggers of mast cell activation and post-viral syndromes review",
+      "serological evidence of Epstein-Barr virus reactivation in patients with mast cell activation symptoms and dysautonomia",
+      "post-infectious mast cell activation syndrome following viral illness diagnostic criteria and management",
+      "herpesvirus reactivation Epstein-Barr and HHV-6 in long COVID and mast cell mediated inflammation",
+      "long-term sequelae of infectious mononucleosis fatigue post-EBV syndrome symptoms",
+      "Is Epstein-Barr virus a trigger for mast cell activation syndrome and chronic multisystem inflammation?",
+      "evidence of mast cell activation in patients with myalgic encephalomyelitis chronic fatigue syndrome",
+      "elevated mast cell mediators tryptase chymase in patients with post-acute COVID-19 syndrome",
+      "prevalence of mast cell activation syndrome criteria among patients with long COVID",
+      "Epstein-Barr virus infection and mast cell activation syndrome clinical overlap in chronic illness patients"
+    ],
+    "question": "I need an overview of the peer-reviewed literature on mast cell activation syndrome (MCAS), then on its links with COVID-19 and with Epstein-Barr virus (EBV).\n\nTask: find peer-reviewed articles on:\n1. MCAS in general;\n2. the links between MCAS and COVID-19 (SARS-CoV-2 infection);\n3. the links between MCAS and Epstein-Barr virus (EBV), including infectious mononucleosis.\nPresent the results in three separate sections, in this order.\nFor each article, give the main findings relevant to the section (short quote with page number, or paraphrase) and the article type (theoretical, review, empirical).",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/i-need-an-overview-of-3860fbc8"
+  },
   "/i-need-experimental-papers-to-74277274": {
     "answered_at_utc": "2026-12-14T10:11:22.030Z",
     "first_seen_utc": "2026-12-14T11:52:46Z",
