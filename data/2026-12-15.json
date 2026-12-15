@@ -857,6 +857,114 @@
     ],
     "url": "https://sci-bot.ru/can-you-find-me-papers-48550837"
   },
+  "/can-you-give-me-a-f6535aa0": {
+    "answered_at_utc": "2026-12-15T13:47:33.485Z",
+    "first_seen_utc": "2026-12-15T13:50:34Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.aquaculture.2024.742048",
+        "title": "Artificial intelligence in the aquaculture industry: Current state, challenges and future directions",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.aquaculture.2021.736724",
+        "title": "Application of machine learning in intelligent fish aquaculture: A review",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.compag.2024.108676",
+        "title": "Digital Twins in intensive aquaculture — Challenges, opportunities and future prospects",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/tii.2023.3331135",
+        "title": "Digital Twin for Aquaponics Factory: Analysis, Opportunities, and Research Challenges",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.aquaeng.2025.102637",
+        "title": "A review of generative AI in aquaculture: Applications, case studies and challenges for smart and sustainable farming",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s10499-025-01914-z",
+        "title": "A deep deterministic policy gradient approach for optimizing feeding rates and water quality management in recirculating aquaculture systems",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/jwas.13107",
+        "title": "Artificial intelligence methods used in various aquaculture applications: A systematic literature review",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.aiia.2025.01.012",
+        "title": "AI-driven aquaculture: A review of technological innovations and their sustainable impacts",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10462-024-11003-x",
+        "title": "Applications, technologies, and evaluation methods in smart aquaponics: a systematic literature review",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10499-024-01574-5",
+        "title": "Attention-driven LSTM and GRU deep learning techniques for precise water quality prediction in smart aquaculture",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10499-025-01942-9",
+        "title": "Research on fine-tuning strategies for text classification in the aquaculture domain by combining deep learning and large language models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/access.2024.3443859",
+        "title": "AgTech: A Survey on Digital Twins Based Aquaculture Systems",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.aquaculture.2021.737838",
+        "title": "Fish growth trajectory tracking using Q-learning in precision aquaculture",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s10499-025-02406-w",
+        "title": "Innovative solutions for aquaculture: detecting fish diseases with hybrid deep learning model and explainable artificial intelligence",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.aqrep.2021.100660",
+        "title": "Predicting for disease resistance in aquaculture species using machine learning models",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s11356-023-25759-2",
+        "title": "Data-driven prediction of greenhouse aquaponics air temperature based on adaptive time pattern network",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00521-025-11295-2",
+        "title": "Smart aquaculture: an advanced intelligent predictive analysis of disease risks and recommendation system for managing fish health",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Artificial intelligence and machine learning applications in aquaculture beyond machine vision",
+      "Digital twin technology for aquaculture and aquaponics systems modelling",
+      "Machine learning water quality prediction in recirculating aquaculture and aquaponics systems",
+      "Internet of Things sensors and edge computing with artificial intelligence for smart aquaculture monitoring",
+      "machine learning and IoT applications in aquaponics systems for nutrient and growth prediction",
+      "large language models and generative artificial intelligence for knowledge transfer and decision support in aquaculture",
+      "machine learning for traceability, supply chain and quality prediction in seafood aquaculture products",
+      "machine learning genomic prediction selective breeding disease resistance in fish aquaculture"
+    ],
+    "question": "Can you give me a review of AI use in aquaculture beyond machine vision? Machine learning, digital twin in aquaponics for example",
+    "topics": [
+      "Computer science",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/can-you-give-me-a-f6535aa0"
+  },
   "/checking-a-third-party-lean-4269fa87": {
     "answered_at_utc": "2026-12-15T00:35:58.429Z",
     "first_seen_utc": "2026-12-15T06:11:44Z",
