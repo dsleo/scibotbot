@@ -1596,6 +1596,94 @@
     ],
     "url": "https://sci-bot.ru/find-as-many-peer-reviewed-5dc70fb7"
   },
+  "/give-a-brief-review-on-29562660": {
+    "answered_at_utc": "2026-12-15T08:38:56.534Z",
+    "first_seen_utc": "2026-12-15T08:39:35Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.ejphar.2018.07.034",
+        "title": "Molecular targeted therapy: Treating cancer with specificity",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41573-022-00615-z",
+        "title": "Rational combinations of targeted cancer therapies: background, advances and challenges",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s12032-023-02184-6",
+        "title": "Recent advancement in targeted therapy and role of emerging technologies to treat cancer",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.cmrp.2017.04.002",
+        "title": "An overall review of targeted therapy in solid cancers",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.ccell.2021.07.011",
+        "title": "The promise and peril of KRAS G12C inhibitors",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.lungcan.2024.107886",
+        "title": "The next-generation KRAS inhibitors…What comes after sotorasib and adagrasib?",
+        "year": 2024
+      },
+      {
+        "doi": "10.1186/s13045-021-01056-8",
+        "title": "Next generation of immune checkpoint inhibitors and beyond",
+        "year": 2021
+      },
+      {
+        "doi": "10.1126/science.aam7344",
+        "title": "PARP inhibitors: Synthetic lethality in the clinic",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/s41573-022-00579-0",
+        "title": "Targeting HER2-positive breast cancer: advances and future directions",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s12032-023-02228-x",
+        "title": "Comprehensive genomic profiling for oncological advancements by precision medicine",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41392-021-00572-w",
+        "title": "Small molecules in targeted cancer therapy: advances, challenges, and future perspectives",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/s0140-6736(20)30165-3",
+        "title": "Cyclin-dependent kinase 4 and 6 inhibitors for hormone receptor-positive breast cancer: past, present, and future",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41417-021-00383-9",
+        "title": "The KRAS-G12C inhibitor: activity and resistance",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "Molecular targets and targeted therapies in cancer: an overview of clinically approved targets",
+      "KRAS G12C inhibitors sotorasib and adagrasib in non-small cell lung cancer and colorectal cancer",
+      "immune checkpoint inhibitors PD-1 PD-L1 CTLA-4 mechanism and clinical applications in cancer immunotherapy",
+      "PARP inhibitors and synthetic lethality in BRCA-mutated cancers and beyond",
+      "antibody-drug conjugates trastuzumab deruxtecan HER2 low expression and novel targets in solid tumours",
+      "tissue-agnostic targeted therapy for NTRK fusions, RET fusions and other rare genomic alterations in precision oncology",
+      "small molecule kinase inhibitors approved by FDA for cancer therapy mechanisms and resistance",
+      "CDK4/6 inhibitors palbociclib ribociclib abemaciclib mechanism cell cycle breast cancer"
+    ],
+    "question": "give a brief review on molecular targets examples in cancer therapy",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/give-a-brief-review-on-29562660"
+  },
   "/how-can-a-possibly-mid-a50787c4": {
     "answered_at_utc": "2026-12-15T06:16:21.296Z",
     "first_seen_utc": "2026-12-15T06:18:28Z",
