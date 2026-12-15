@@ -8056,6 +8056,100 @@
     ],
     "url": "https://sci-bot.ru/overcoming-task-paralysis-dcb160d7"
   },
+  "/overview-of-applications-of-artificial-00a76734": {
+    "answered_at_utc": "2026-12-15T22:40:14.261Z",
+    "first_seen_utc": "2026-12-15T22:43:59Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.crphys.2023.100099",
+        "title": "Machine learning and disease prediction in obstetrics",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.ajogmf.2022.100792",
+        "title": "Use of artificial intelligence in obstetrics: not quite ready for prime time",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.ajog.2024.04.022",
+        "title": "Intrapartum electronic fetal heart rate monitoring to predict acidemia at birth with the use of deep learning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s44294-025-00068-w",
+        "title": "Development and evaluation of deep learning models for cardiotocography interpretation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ajog.2020.05.025",
+        "title": "Real-time data analysis using a machine learning model significantly improves prediction of successful vaginal deliveries",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.ajog.2022.11.283",
+        "title": "Machine Learning Prediction of risk for Cesarean delivery among nulliparous women in spontaneous labor",
+        "year": 2023
+      },
+      {
+        "doi": "10.1093/jamia/ocab161",
+        "title": "Improving postpartum hemorrhage risk prediction using longitudinal electronic medical records",
+        "year": 2021
+      },
+      {
+        "doi": "10.1002/uog.23739",
+        "title": "Novel artificial intelligence approach for automatic differentiation of fetal occiput anterior and non‐occiput anterior positions during labor",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.ejogrb.2024.08.012",
+        "title": "A deep learning approach to identify the fetal head position using transperineal ultrasound during labor",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ajog.2022.04.008",
+        "title": "Natural language processing of admission notes to predict severe maternal morbidity during the delivery encounter",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.gofs.2025.09.030",
+        "title": "Human-machine collaboration in intrapartum care: A randomized study of computerized assistance for clinical cardiotocography interpretation and prediction of perinatal acidemia",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ejogrb.2025.01.030",
+        "title": "Integration of clinical features in a computerized cardiotocography system to predict severe newborn acidemia",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jogoh.2025.102976",
+        "title": "Artificial intelligence models for predicting the mode of delivery in maternal care",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00404-025-08271-5",
+        "title": "Antepartum prediction of shoulder dystocia using machine learning",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "artificial intelligence and machine learning applications in obstetrics and labour ward clinical decision support",
+      "deep learning interpretation of intrapartum cardiotocography for predicting fetal acidosis and neonatal outcome",
+      "machine learning prediction of labor progression dystocia and mode of delivery in nulliparous women",
+      "machine learning prediction of postpartum hemorrhage in labor and delivery electronic health record",
+      "automated analysis of intrapartum transperineal ultrasound with deep learning to assess fetal head position and station",
+      "large language models generative artificial intelligence in obstetrics and gynecology clinical documentation and patient communication",
+      "machine learning early warning system to predict maternal deterioration and severe maternal morbidity during delivery admission",
+      "prospective evaluation and clinical implementation of artificial intelligence decision support tools on the labor ward challenges and readiness",
+      "explainable artificial intelligence and external validation of obstetric prediction models for intrapartum monitoring review"
+    ],
+    "question": "overview of applications of artificial intelligence on the labour ward / obstetrics",
+    "topics": [
+      "Biomedicine",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/overview-of-applications-of-artificial-00a76734"
+  },
   "/pcm-for-solar-dryers-a6c11a9d": {
     "answered_at_utc": "2026-12-15T21:03:23.300Z",
     "first_seen_utc": "2026-12-15T21:14:01Z",
