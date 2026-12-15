@@ -7156,6 +7156,137 @@
     ],
     "url": "https://sci-bot.ru/literature-review-request-find-and-50d6938b"
   },
+  "/literature-search-rotorstator-geometry-kinematics-3cf71888": {
+    "answered_at_utc": "2026-12-15T22:55:45.188Z",
+    "first_seen_utc": "2026-12-15T23:04:49Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1088/1757-899x/1009/1/012003",
+        "title": "Study of the stator geometry for a Moineau pump",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/s0045-7825(00)00236-x",
+        "title": "Geometry of a cycloidal pump",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/j.petrol.2018.03.105",
+        "title": "Calculation for cross section and area efficiency of progressing cavity pump with hypotrochoidal multilobe using the differential geometric envelope approach",
+        "year": 2018
+      },
+      {
+        "doi": "10.1155/2018/3696930",
+        "title": "Analytical Model for the Flow in Progressing Cavity Pump with the Metallic Stator and Rotor in Clearance Fit",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.petrol.2021.108402",
+        "title": "Modeling pressure pulsation and backflow in progressing cavity pumps with deformable stator",
+        "year": 2021
+      },
+      {
+        "doi": "10.1155/2020/7204859",
+        "title": "Analysis of Leakage Model of All-Metal Screw Pump",
+        "year": 2020
+      },
+      {
+        "doi": "10.2118/39786-ms",
+        "title": "Progressing Cavity Pump (PCP): New Performance Equations for Optimal Design",
+        "year": 1998
+      },
+      {
+        "doi": "10.1016/j.petrol.2011.05.008",
+        "title": "A computational model for the flow within rigid stator progressing cavity pumps",
+        "year": 2011
+      },
+      {
+        "doi": "10.2118/84137-ms",
+        "title": "New Approach for Modeling Progressive Cavity Pumps Performance",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/j.petrol.2014.11.011",
+        "title": "Finite element analysis for adhesive failure of progressive cavity pump with stator of even thickness",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.petrol.2020.108121",
+        "title": "Modeling the performance of progressive cavity pump under downhole conditions",
+        "year": 2021
+      },
+      {
+        "doi": "10.2118/78705-ms",
+        "title": "Development of Composite Progressing Cavity Pumps",
+        "year": 2002
+      },
+      {
+        "doi": "10.1016/j.petrol.2014.07.009",
+        "title": "Modeling the design and performance of progressing cavity pump using 3-D vector approach",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s40430-025-05563-4",
+        "title": "Multi-objective optimization of the structural parameters of an all-metal progressive cavity pump based on Grey-Taguchi relational analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.2118/53967-ms",
+        "title": "Experimental Study of Two Phase Pumping in Progressive Cavity Pumps",
+        "year": 1999
+      },
+      {
+        "doi": "10.1109/pc52310.2021.9447511",
+        "title": "Adaptive flow rate calculation for progressing cavity pumps",
+        "year": 2021
+      },
+      {
+        "doi": "10.2118/18873-ms",
+        "title": "The Progressing Cavity Pump: Principle and Capabilities",
+        "year": 1989
+      },
+      {
+        "doi": "10.2118/136546-ms",
+        "title": "Case History of a Successful Progressing Cavity Pump Application in an Extremely Low Pressure Environment",
+        "year": 2010
+      },
+      {
+        "doi": "10.1115/1.4006745",
+        "title": "A New Pump Application in Heavy Oil Recovery",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.geoen.2023.212602",
+        "title": "Experimental and CFD modeling of a progressive cavity pump (PCP) using overset unstructured mesh part 1: Single-phase flow",
+        "year": 2024
+      },
+      {
+        "doi": "10.1115/gt2016-56599",
+        "title": "A Transient 3D CFD Model of a Progressive Cavity Pump",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "Moineau progressing cavity pump rotor stator hypocycloid geometry profile design",
+      "progressing cavity pump kinematics of rotor orbital motion eccentricity nutation downhole",
+      "progressing cavity pump single screw pump elastomer stator interference fit leakage slip",
+      "theoretical flow rate and cavity volume equation for single lobe progressing cavity pump pump factor",
+      "contact pressure interference fit between rotor and elastomer stator in progressing cavity pump sealing capability",
+      "Nguyen modified hypocycloid theory theoretical pump rate progressive cavity pump multilobe",
+      "experimental measurement of rotor motion and orbit in progressing cavity pump laboratory test rig",
+      "Müller progressing cavity pump elastomer stator rotor path deviation sensor measurement nutation",
+      "number of stages and pressure capability per stage design of progressing cavity pump for high differential pressure",
+      "progressing cavity pump artificial lift technology review applications limitations and future developments",
+      "field case history of progressing cavity pump installation in heavy oil well measured performance run life",
+      "three-dimensional geometric model of single-lobe progressing cavity pump with contact lines and cavity volume change"
+    ],
+    "question": "Literature search: rotor/stator geometry, kinematics and profile design in progressive cavity pumps (PCP), also called progressing cavity pumps, Moineau pumps, single-screw or eccentric screw pumps. Find and list as many relevant documents as you can find: journal articles, conference papers (SPE, ASME, IOP, etc.), theses, experimental and laboratory test reports, field test data, empirical studies and case histories.\n\nSCOPE:\n- Hypocycloid and modified profiles, eccentricity, pitch, rotor/stator diameter ratios\n- Kinematics of rotor orbit, nutation, rotor deviation from ideal path\n- Sealing lines, cavity formation, cavity volume and displacement equations\n- Interference fit and clearance fit: definition, measurement, effect on sealing\n- Stage count and pressure per stage\n- Classic and foundational works from Rene Moineau onward (1930-1990)\n- Analytical and 3-D geometric models, profile generation for CAD/CAM\n\nSTRICT EXCLUSION:\nOnly single-lobe rotor / two-lobe stator geometry (lobe ratio 1:2). Exclude multi-lobe designs (2:3, 3:4 or higher); include papers comparing lobe ratios only if 1:2 results are reported separately. Exclude twin-screw, triple-screw, gear and rotary lobe pumps.\n\nOUTPUT:\nPart A, verified: numbered list grouped by subtopic. For each: authors, year, title, journal or conference, DOI (mandatory when available), document type (experimental, numerical, analytical, field data, review) and one sentence on key findings, with measured values where available.\nPart B, further leads: relevant documents found in search but not read in full, with authors, year, title and DOI.\nNo duplicates. Do not invent references.",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/literature-search-rotorstator-geometry-kinematics-3cf71888"
+  },
   "/liver-cirrohosis-1755c5c8": {
     "answered_at_utc": "2026-12-15T20:42:10.967Z",
     "first_seen_utc": "2026-12-15T20:42:56Z",
