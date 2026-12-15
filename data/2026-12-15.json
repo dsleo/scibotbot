@@ -1111,6 +1111,91 @@
     ],
     "url": "https://sci-bot.ru/cold-treatment-b509c9b5"
   },
+  "/compile-a-rigorous-literature-review-73bbfd7d": {
+    "answered_at_utc": "2026-12-15T13:32:15.302Z",
+    "first_seen_utc": "2026-12-15T13:40:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1017/s0305004102006230",
+        "title": "The index of a Lie algebra, the centralizer of a nilpotent element, and the normalizer of the centralizer",
+        "year": 2003
+      },
+      {
+        "doi": "10.1080/00927872.2020.1828442",
+        "title": "On regular Lie algebras",
+        "year": 2020
+      },
+      {
+        "doi": "10.3176/proc.2010.4.03",
+        "title": "Computing the index of Lie algebras; pp. 265–271",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.jalgebra.2006.12.026",
+        "title": "On symmetric invariants of centralisers in reductive Lie algebras",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.bulsci.2010.03.005",
+        "title": "On the derived algebra of a centraliser",
+        "year": 2010
+      },
+      {
+        "doi": "10.1063/1.526143",
+        "title": "General indices of representations and Casimir invariants",
+        "year": 1984
+      },
+      {
+        "doi": "10.1142/s100538671000060x",
+        "title": "Lie Algebras with Abelian Centralizers",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/s0021-8693(02)00558-6",
+        "title": "Lie algebras with few centralizer dimensions",
+        "year": 2003
+      },
+      {
+        "doi": "10.1007/s11005-009-0321-8",
+        "title": "The Principal Element of a Frobenius Lie Algebra",
+        "year": 2009
+      },
+      {
+        "doi": "10.1007/s00031-014-9295-4",
+        "title": "RESTRICTED CARTAN TYPE LIE ALGEBRAS AND THE COADJOINT REPRESENTATION",
+        "year": 2015
+      },
+      {
+        "doi": "10.1112/s1461157000000607",
+        "title": "Computing with Nilpotent Orbits in Simple Lie Algebras of Exceptional Type",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.laa.2020.07.016",
+        "title": "The index of nilpotent Lie poset algebras",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/00927872.2014.888567",
+        "title": "The Ideal Index of Subalgebras of a Finite Dimensional Lie Algebra",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "regular elements in a Lie algebra and the index of a Lie algebra defined as the minimal dimension of centralizers in the dual space",
+      "regular linear forms on a Lie algebra and the set of non-regular functionals in the dual space, Frobenius Lie algebras",
+      "reductive Lie algebra regular elements form a dense open subset and the centralizer of a regular element is abelian of dimension equal to the rank",
+      "the index of an algebraic Lie algebra equals the transcendence degree of the field of rational invariants of the coadjoint representation",
+      "Frobenius Lie algebra has an open coadjoint orbit and the Kirillov form is nondegenerate for a regular functional",
+      "Elashvili conjecture on the index of centralisers of elements in simple Lie algebras and its proof for classical and exceptional types"
+    ],
+    "question": "Compile a rigorous literature review on the definitions and fundamental theorems regarding regular elements in Lie algebras and their dual spaces, specifically in relation to centralizers and index.",
+    "topics": [
+      "Mathematics"
+    ],
+    "url": "https://sci-bot.ru/compile-a-rigorous-literature-review-73bbfd7d"
+  },
   "/conduct-a-rigorous-yet-simple-afab13fa": {
     "answered_at_utc": "2026-12-15T07:24:21.926Z",
     "first_seen_utc": "2026-12-15T07:39:29Z",
@@ -5198,6 +5283,82 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/quel-est-le-role-des-1ffaad3b"
+  },
+  "/rdigez-un-paragraphe-scientifique-prsentant-4ab1cb0b": {
+    "answered_at_utc": "2026-12-15T13:36:54.321Z",
+    "first_seen_utc": "2026-12-15T13:40:14Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1038/s41579-024-01045-x",
+        "title": "Bacteriocin diversity, function, discovery and application as antimicrobials",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s00248-024-02357-4",
+        "title": "Revisiting the Multifaceted Roles of Bacteriocins",
+        "year": 2024
+      },
+      {
+        "doi": "10.1371/journal.pone.0167995",
+        "title": "Licheniocin 50.2 and Bacteriocins from Lactococcus lactis subsp. lactis biovar. diacetylactis BGBU1-4 Inhibit Biofilms of Coagulase Negative Staphylococci and Listeria monocytogenes Clinical Isolates",
+        "year": 2016
+      },
+      {
+        "doi": "10.1111/jam.12618",
+        "title": "Antiherpes simplex virus type 2 activity of the antimicrobial peptide subtilosin",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s12602-012-9123-x",
+        "title": "Safety, Formulation and In Vitro Antiviral Activity of the Antimicrobial Peptide Subtilosin Against Herpes Simplex Virus Type 1",
+        "year": 2013
+      },
+      {
+        "doi": "10.3389/fphar.2015.00272",
+        "title": "Bacteriocins as Potential Anticancer Agents",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/s42452-025-06929-y",
+        "title": "Bacteriocins as natural weapon against cancer: in vitro, in vivo, and in silico perspectives",
+        "year": 2025
+      },
+      {
+        "doi": "10.1021/acs.jafc.7b02592",
+        "title": "Use of the Antimicrobial Peptide Sublancin with Combined Antibacterial and Immunomodulatory Activities To Protect against Methicillin-Resistant Staphylococcus aureus Infection in Mice",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s00203-025-04389-x",
+        "title": "Sublancin alleviates Salmonella typhimurium-induced colitis and balances gut bacterial dysbiosis in mice",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ijantimicag.2015.07.011",
+        "title": "Bacteriocins and their position in the next wave of conventional antibiotics",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "Quelles sont les activités biologiques des bactériocines : antibactérienne, antivirale, anti-biofilm, anticancéreuse et immunomodulatrice ?",
+      "Activité anti-biofilm des bactériocines : inhibition de la formation et éradication des biofilms bactériens",
+      "Les bactériocines produites par les bactéries lactiques empêchent la formation de biofilm de Staphylococcus aureus et de Listeria",
+      "La nisine et les bactériocines inhibent les biofilms de pathogènes résistants et réduisent l'adhésion cellulaire",
+      "Activité antivirale des bactériocines et des peptides antimicrobiens contre les virus enveloppés comme le VIH et l'herpès",
+      "La subtilosine et la nisine présentent une activité antivirale contre le virus de l'herpès simplex et d'autres virus",
+      "Potentiel anticancéreux des bactériocines : cytotoxicité sélective envers les cellules tumorales et induction de l'apoptose",
+      "Propriétés immunomodulatrices des bactériocines : modulation des cytokines et activation des macrophages et des lymphocytes",
+      "La nisine et la sublancine modulent la réponse immunitaire innée et réduisent l'inflammation intestinale chez la souris",
+      "Effets immunomodulateurs de la nisine sur les cellules épithéliales intestinales et les macrophages",
+      "revue des effets immunomodulateurs des bactériocines sur le système immunitaire de l'hôte et le microbiote intestinal"
+    ],
+    "question": "Rédigez un paragraphe scientifique présentant les différentes activités biologiques des bactériocines, en abordant leur activité antibactérienne, antivirale, leur capacité à inhiber la formation des biofilms (activité anti-biofilm), leur potentiel anticancéreux ainsi que leurs propriétés immunomodulatrices.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/rdigez-un-paragraphe-scientifique-prsentant-4ab1cb0b"
   },
   "/replicating-abrash-using-moden-synthetic-337054b5": {
     "answered_at_utc": "2026-12-15T09:52:51.283Z",
