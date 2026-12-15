@@ -3627,6 +3627,97 @@
     ],
     "url": "https://sci-bot.ru/list-researchs-on-initial-modelhybrid-2b3a0479"
   },
+  "/liver-elastography-3d2bb899": {
+    "answered_at_utc": "2026-12-15T13:06:06.968Z",
+    "first_seen_utc": "2026-12-15T13:10:41Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.2214/ajr.15.14552",
+        "title": "Ultrasound Elastography and MR Elastography for Assessing Liver Fibrosis: Part 1, Principles and Techniques",
+        "year": 2015
+      },
+      {
+        "doi": "10.1038/s41575-023-00833-9",
+        "title": "The current status of imaging in liver fibrosis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.crad.2020.01.005",
+        "title": "Ultrasound-based liver elastography in the assessment of fibrosis",
+        "year": 2020
+      },
+      {
+        "doi": "10.5152/dir.2018.18186",
+        "title": "Magnetic resonance elastography: basic principles, technique, and clinical applications in the liver",
+        "year": 2018
+      },
+      {
+        "doi": "10.3390/ijms21114039",
+        "title": "Elastography Techniques for the Assessment of Liver Fibrosis in Non-Alcoholic Fatty Liver Disease",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jhep.2017.02.003",
+        "title": "Non-invasive evaluation of portal hypertension using ultrasound elastography",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/s2468-1253(24)00234-6",
+        "title": "Spleen stiffness measurement by vibration-controlled transient elastography at 100 Hz for non-invasive predicted diagnosis of clinically significant portal hypertension in patients with compensated advanced chronic liver disease: a modelling study",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jhep.2025.01.014",
+        "title": "Prognostic performance of the two-step clinical care pathway in metabolic dysfunction-associated steatotic liver disease",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.acra.2025.04.009",
+        "title": "Prospective Comparison of 2D-Shear Wave Elastography and Vibration-Controlled Transient Elastography in Assessing Liver Fibrosis in Metabolic Dysfunction-Associated Steatotic Liver Disease",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00261-024-04568-2",
+        "title": "Ultrasound evaluation of chronic liver disease",
+        "year": 2024
+      },
+      {
+        "doi": "10.7150/thno.40249",
+        "title": "Quantitative ultrasound approaches for diagnosis and monitoring hepatic steatosis in nonalcoholic fatty liver disease",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s00330-025-11533-0",
+        "title": "Concordance of vibration-controlled transient elastography and magnetic resonance elastography for fibrosis staging in patients with metabolic dysfunction-associated steatotic liver disease",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00261-017-1340-z",
+        "title": "Ultrasound or MR elastography of liver: which one shall I use?",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.ultrasmedbio.2024.03.013",
+        "title": "WFUMB Guideline/Guidance on Liver Multiparametric Ultrasound: Part 1. Update to 2018 Guidelines on Liver Ultrasound Elastography",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Liver elastography techniques and clinical applications for assessing liver fibrosis",
+      "spleen stiffness measurement and liver stiffness by transient elastography for prediction of clinically significant portal hypertension and varices",
+      "liver stiffness measurement as first-line triage test for MASLD risk stratification in primary care compared with FIB-4",
+      "ultrasound attenuation imaging and shear wave dispersion imaging for evaluating hepatic steatosis and inflammation",
+      "head-to-head comparison of magnetic resonance elastography and transient elastography for staging liver fibrosis and predicting liver-related events",
+      "WFUMB guidelines and recommendations for clinical use of ultrasound elastography in the liver update"
+    ],
+    "question": "Liver Elastography",
+    "topics": [
+      "Biomedicine",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/liver-elastography-3d2bb899"
+  },
   "/madder-red-dye-and-hplc-1c2817d5": {
     "answered_at_utc": "2026-12-15T00:16:26.705Z",
     "first_seen_utc": "2026-12-15T06:18:28Z",
@@ -5996,6 +6087,102 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/verify-4-citing-claims-from-b8524fb3"
+  },
+  "/what-are-mathematical-and-logical-f20ef89a": {
+    "answered_at_utc": "2026-12-15T13:01:30.255Z",
+    "first_seen_utc": "2026-12-15T13:10:41Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s11225-018-9785-9",
+        "title": "The Fundamental Problem of General Proof Theory",
+        "year": 2018
+      },
+      {
+        "doi": "10.1145/2591012",
+        "title": "Formally verified mathematics",
+        "year": 2014
+      },
+      {
+        "doi": "10.2178/bsl/1203350879",
+        "title": "The Complexity of Propositional Proofs",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.tcs.2004.03.006",
+        "title": "Getting results from programs extracted from classical proofs",
+        "year": 2004
+      },
+      {
+        "doi": "10.1007/s11225-022-10033-2",
+        "title": "On Boolean Algebraic Structure of Proofs: Towards an Algebraic Semantics for the Logic of Proofs",
+        "year": 2023
+      },
+      {
+        "doi": "10.1098/rsta.2018.0279",
+        "title": "Reshaping the metaphor of proof",
+        "year": 2019
+      },
+      {
+        "doi": "10.1017/s1755020320000441",
+        "title": "WHAT IS A RULE OF INFERENCE?",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s10817-020-09576-7",
+        "title": "Machine Learning Guidance for Connection Tableaux",
+        "year": 2020
+      },
+      {
+        "doi": "10.1093/philmat/nky010",
+        "title": "Set Existence Principles and Closure Conditions: Unravelling the Standard View of Reverse Mathematics†",
+        "year": 2018
+      },
+      {
+        "doi": "10.2307/2275367",
+        "title": "Effective bounds from ineffective proofs in analysis: An application of functional interpretation and majorization",
+        "year": 1992
+      },
+      {
+        "doi": "10.1365/s13291-020-00221-1",
+        "title": "Formalising Mathematics – in Praxis; A Mathematician’s First Experiences with Isabelle/HOL and the Why and How of Getting Started",
+        "year": 2020
+      },
+      {
+        "doi": "10.1093/philmat/nkl009",
+        "title": "Why Do Mathematicians Re-prove Theorems?",
+        "year": 2006
+      },
+      {
+        "doi": "10.1098/rsta.2005.1655",
+        "title": "Highly complex proofs and implications of such proofs",
+        "year": 2005
+      },
+      {
+        "doi": "10.1007/s10472-023-09857-y",
+        "title": "Automated generation of illustrated proofs in geometry and beyond",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "What is a mathematical proof and what is the subject matter of proof theory in mathematical logic",
+      "Interactive theorem proving and proof assistants for formalizing mathematical proofs",
+      "Automated theorem proving resolution and tableau calculi completeness of proof search procedures",
+      "Proof mining and proof interpretations extracting computational content from classical proofs",
+      "Taxonomy of mathematical proof techniques direct proof by contradiction induction contrapositive classification",
+      "Curry-Howard correspondence proofs as programs dependent type theory formal foundations",
+      "When are two proofs the same? Proof identity and categorical models of proofs",
+      "Proof-theoretic semantics meaning of logical constants determined by inference rules",
+      "Machine learning and neural models for automated theorem proving and proof search in proof assistants",
+      "Reverse mathematics subsystems of second order arithmetic and proof-theoretic strength",
+      "Kohlenbach proof mining applied proof theory bounds from ineffective proofs"
+    ],
+    "question": "What are mathematical and logical proofs, what is the formal theory of proofs and an exhaustive list of proof kinds and methodologies. Including proof formalization and models to develop systems of proofs and proofs themselves.",
+    "topics": [
+      "Mathematics",
+      "Philosophy"
+    ],
+    "url": "https://sci-bot.ru/what-are-mathematical-and-logical-f20ef89a"
   },
   "/what-are-proofs-what-is-6cc5ecd3": {
     "answered_at_utc": "2026-12-15T10:52:28.817Z",
