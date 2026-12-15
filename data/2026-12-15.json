@@ -1235,6 +1235,107 @@
     ],
     "url": "https://sci-bot.ru/ecg-ecg-sensor-ecg-monitor-adaf6103"
   },
+  "/electrocardiographyexp-or-electrocardiogratiabkw-or-ecgtiabk-22b2321a": {
+    "answered_at_utc": "2026-12-15T07:00:13.771Z",
+    "first_seen_utc": "2026-12-15T07:08:30Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1007/s11886-023-01898-3",
+        "title": "Sensitivity and Specificity of Wearables for Atrial Fibrillation in Elderly Populations: A Systematic Review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.ajem.2024.01.046",
+        "title": "Diagnostic accuracy of apple watch ECG outputs in identifying dysrhythmias: A comparison with 12-Lead ECG in emergency department",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.amjmed.2013.10.003",
+        "title": "Comparison of 24-hour Holter Monitoring with 14-day Novel Adhesive Patch Electrocardiographic Monitoring",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.jelectrocard.2019.02.012",
+        "title": "The quality of ECG data acquisition, and diagnostic performance of a novel adhesive patch for ambulatory cardiac rhythm monitoring in arrhythmia detection",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.cvdhj.2020.07.002",
+        "title": "A comparison of manual electrocardiographic interval and waveform analysis in lead 1 of 12-lead ECG and Apple Watch ECG: A validation study",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41598-021-89199-z",
+        "title": "Measurement of the QT interval using the Apple Watch",
+        "year": 2021
+      },
+      {
+        "doi": "10.1370/afm.2438",
+        "title": "Diagnostic Accuracy of a Smartphone-Operated, Single-Lead Electrocardiography Device for Detection of Rhythm and Conduction Abnormalities in Primary Care",
+        "year": 2019
+      },
+      {
+        "doi": "10.5603/cj.a2019.0001",
+        "title": "Kardia Mobile applicability in clinical practice: A comparison of Kardia Mobile and standard 12-lead electrocardiogram records in 100 consecutive patients of a tertiary cardiovascular care center",
+        "year": 2021
+      },
+      {
+        "doi": "10.1136/heartjnl-2020-316611",
+        "title": "Diagnostic accuracy of handheld electrocardiogram devices in detecting atrial fibrillation in adults in community versus hospital settings: a systematic review and meta-analysis",
+        "year": 2020
+      },
+      {
+        "doi": "10.1136/bmjopen-2018-024178",
+        "title": "Atrial fibrillation detection using single lead portable electrocardiographic monitoring: a systematic review and meta-analysis",
+        "year": 2018
+      },
+      {
+        "doi": "10.1093/ehjdh/ztab083",
+        "title": "Clinical validation and evaluation of a novel six-lead handheld electrocardiogram recorder compared to the 12-lead electrocardiogram in unselected cardiology patients (EVALECG Cardio)",
+        "year": 2021
+      },
+      {
+        "doi": "10.1001/jamanetworkopen.2024.15576",
+        "title": "Validation of a Handheld 6-Lead Device for QT Interval Monitoring in Resource-Limited Settings",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/bats67559.2025.11336181",
+        "title": "Assessment of Single-Lead Ecg Signal Quality in Wearable Devices: Comparison between Chest Straps and Adhesive Patch",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jacep.2022.02.013",
+        "title": "Comparison of 2 Smart Watch Algorithms for Detection of Atrial Fibrillation and the Benefit of Clinician Interpretation",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.jacep.2026.03.036",
+        "title": "Validation of Smartwatches Integrated With Photoplethysmography for Continuous Evaluation of Atrial Fibrillation Burden",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.hrthm.2022.11.020",
+        "title": "Comparison of data quality and monitoring completion rates between clinic and self-applied ECG patches",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Validation of wearable single-lead ECG patch against 12-lead ECG for detection of atrial fibrillation sensitivity and specificity",
+      "Adhesive ECG patch monitor compared with conventional Holter monitor for arrhythmia detection diagnostic yield agreement",
+      "Agreement of smartwatch recorded ECG intervals QRS duration QTc with standard 12-lead ECG Bland-Altman analysis",
+      "AliveCor KardiaMobile handheld single-lead ECG diagnostic accuracy versus 12-lead ECG in primary care patients with palpitations",
+      "systematic review and meta-analysis of diagnostic test accuracy of wearable and handheld single-lead ECG devices for atrial fibrillation screening",
+      "six-lead smartphone ECG compared with standard 12-lead ECG waveform measurements agreement validation"
+    ],
+    "question": "('electrocardiography'/exp OR electrocardiogra*:ti,ab,kw OR ECG:ti,ab,kw OR EKG:ti,ab,kw) AND ('ambulatory monitoring'/exp OR 'biosensor'/exp OR wearable*:ti,ab,kw OR portable:ti,ab,kw OR handheld:ti,ab,kw OR 'hand-held':ti,ab,kw OR patch:ti,ab,kw OR 'chest strap':ti,ab,kw OR smartwatch*:ti,ab,kw OR 'smart watch':ti,ab,kw OR 'smart watches':ti,ab,kw OR smartphone*:ti,ab,kw OR sensor*:ti,ab,kw OR 'mobile health':ti,ab,kw) AND ('validation study'/exp OR 'sensitivity and specificity'/exp OR 'reproducibility'/exp OR validat*:ti,ab,kw OR accuracy:ti,ab,kw OR agreement:ti,ab,kw OR 'Bland-Altman':ti,ab,kw OR 'limits of agreement':ti,ab,kw OR concordance:ti,ab,kw OR 'gold standard':ti,ab,kw OR 'reference standard':ti,ab,kw OR '12-lead':ti,ab,kw OR 'twelve-lead':ti,ab,kw OR Holter:ti,ab,kw OR 'head-to-head':ti,ab,kw OR comparative:ti,ab,kw) AND [2015-2026]/py AND ([english]/lim OR [spanish]/lim)",
+    "topics": [
+      "Biomedicine",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/electrocardiographyexp-or-electrocardiogratiabkw-or-ecgtiabk-22b2321a"
+  },
   "/find-as-many-peer-reviewed-5dc70fb7": {
     "answered_at_utc": "2026-12-15T06:13:27.236Z",
     "first_seen_utc": "2026-12-15T06:18:28Z",
