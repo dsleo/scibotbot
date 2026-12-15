@@ -4094,6 +4094,79 @@
     ],
     "url": "https://sci-bot.ru/phase-behavior-experiments-applications-in-7292a4fd"
   },
+  "/pre-whitening-for-autocorrelation-0ae7cc19": {
+    "answered_at_utc": "2026-12-15T12:45:56.725Z",
+    "first_seen_utc": "2026-12-15T12:50:02Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1623/hysj.52.4.611",
+        "title": "To prewhiten or not to prewhiten in trend analysis?",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.jhydrol.2009.01.040",
+        "title": "Enhancing the effectiveness of prewhitening in trend analysis of hydrologic data",
+        "year": 2009
+      },
+      {
+        "doi": "10.1080/02626667.2016.1222533",
+        "title": "Hydrological trend analysis with innovative and over-whitening procedures",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s00477-015-1041-5",
+        "title": "The importance of prewhitening in change point analysis under persistence",
+        "year": 2015
+      },
+      {
+        "doi": "10.1061/(asce)he.1943-5584.0001234",
+        "title": "Variance Correction Prewhitening Method for Trend Detection in Autocorrelated Data",
+        "year": 2015
+      },
+      {
+        "doi": "10.1002/joc.3370080303",
+        "title": "Use of cross correlations in the search for teleconnections",
+        "year": 1988
+      },
+      {
+        "doi": "10.1080/01621459.1976.10480353",
+        "title": "Checking the Independence of Two Covariance-Stationary Time Series: A Univariate Residual Cross-Correlation Approach",
+        "year": 1976
+      },
+      {
+        "doi": "10.1016/j.spl.2016.02.014",
+        "title": "Recursive estimation of time-average variance constants through prewhitening",
+        "year": 2016
+      },
+      {
+        "doi": "10.1029/2002wr001925",
+        "title": "Comment on “Applicability of prewhitening to eliminate the influence of serial correlation on the Mann‐Kendall test” by Sheng Yue and Chun Yuan Wang",
+        "year": 2004
+      },
+      {
+        "doi": "10.1080/02626667.2023.2224922",
+        "title": "Trends? Complicated answers to a simple question",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.physa.2014.07.054",
+        "title": "A new correlation coefficient for bivariate time-series data",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "pre-whitening to remove autocorrelation before trend detection in time series",
+      "pre-whitening cross-correlation analysis of two autocorrelated time series to identify lag relationships",
+      "prewhitening transformation of regression residuals to handle autocorrelated errors Cochrane-Orcutt Prais-Winsten",
+      "prewhitening of red noise time series before spectral estimation to reduce leakage bias"
+    ],
+    "question": "pre-whitening for autocorrelation",
+    "topics": [
+      "Mathematics"
+    ],
+    "url": "https://sci-bot.ru/pre-whitening-for-autocorrelation-0ae7cc19"
+  },
   "/precision-agriculture-applied-to-nematology-5b15d3fd": {
     "answered_at_utc": "2026-12-15T11:31:16.208Z",
     "first_seen_utc": "2026-12-15T11:39:55Z",
