@@ -4808,6 +4808,121 @@
     ],
     "url": "https://sci-bot.ru/verify-4-citing-claims-from-b8524fb3"
   },
+  "/what-are-proofs-what-is-6cc5ecd3": {
+    "answered_at_utc": "2026-12-15T10:52:28.817Z",
+    "first_seen_utc": "2026-12-15T10:59:29Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1098/rsta.2018.0279",
+        "title": "Reshaping the metaphor of proof",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s11245-022-09864-4",
+        "title": "Formal Ontology and Mathematics. A Case Study on the Identity of Proofs",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/icse-nier66352.2025.00006",
+        "title": "AI-Assisted Autoformalization of Combinatorics Problems in Proof Assistants",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10472-023-09909-3",
+        "title": "Formalization of geometry, automated and interactive geometric reasoning",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/978-3-031-50981-0_13",
+        "title": "On the Structure of Proofs",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11787-010-0011-4",
+        "title": "Some General Results About Proof Normalization",
+        "year": 2010
+      },
+      {
+        "doi": "10.1093/philmat/nkn014",
+        "title": "The Epistemological Status of Computer-Assisted Proofs",
+        "year": 2007
+      },
+      {
+        "doi": "10.1080/00029890.2025.2571375",
+        "title": "Chain Bounding, the Leanest Proof of Zorn’s Lemma, and an Illustration of Computerized Proof Formalization",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jsc.2014.09.032",
+        "title": "Learning-assisted theorem proving with millions of lemmas",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/s10817-020-09576-7",
+        "title": "Machine Learning Guidance for Connection Tableaux",
+        "year": 2020
+      },
+      {
+        "doi": "10.1098/rsta.2018.0038",
+        "title": "The problem of proof identity, and why computer scientists should care about Hilbert's 24th problem",
+        "year": 2019
+      },
+      {
+        "doi": "10.1098/rsta.2018.0035",
+        "title": "Prolegomena to any theory of proof simplicity",
+        "year": 2019
+      },
+      {
+        "doi": "10.1090/bull/1616",
+        "title": "An introduction to univalent foundations for mathematicians",
+        "year": 2018
+      },
+      {
+        "doi": "10.1017/s0960129514000577",
+        "title": "An experimental library of formalized Mathematics based on the univalent foundations",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/s0168-0072(01)00073-2",
+        "title": "Refined program extraction from classical proofs",
+        "year": 2002
+      },
+      {
+        "doi": "10.1098/rsta.2018.0032",
+        "title": "Visual thinking and simplicity of proof",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s12046-009-0001-5",
+        "title": "Proof assistants: History, ideas and future",
+        "year": 2009
+      },
+      {
+        "doi": "10.1109/mc.2024.3358928",
+        "title": "From P Versus NP to Probabilistic and Zero Knowledge Proof Systems",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "What is a mathematical proof? Philosophical and formal theory of proof and proof identity",
+      "Interactive theorem provers and large-scale formalization of mathematics in Lean and Coq",
+      "Structural proof theory: natural deduction, sequent calculus, cut elimination and normalization of proofs",
+      "Computer-assisted proofs and their epistemic status: four colour theorem, Kepler conjecture, Flyspeck formal verification",
+      "Machine learning and large language models for automated theorem proving and proof search",
+      "Hilbert's 24th problem and the notion of simple proof, criteria of proof simplicity and equivalence of proofs",
+      "Univalent foundations and homotopy type theory as a foundation for formalizing proofs and mathematics",
+      "Classification of mathematical proof methods: direct proof, proof by contradiction, induction, probabilistic and non-constructive proofs",
+      "Proof mining: extracting computational content and bounds from classical proofs",
+      "Reliability and trust in proof assistants: de Bruijn criterion, small trusted kernel, independent proof checking"
+    ],
+    "question": "What are proofs, what is the formal theory of proofs and an exhaustive list of proof kinds and methodologies. Including proof formalization and models to develop systems of proofs and proofs themselves.",
+    "topics": [
+      "Mathematics",
+      "Philosophy"
+    ],
+    "url": "https://sci-bot.ru/what-are-proofs-what-is-6cc5ecd3"
+  },
   "/what-does-the-literature-say-312caddf": {
     "answered_at_utc": "2026-12-15T03:45:17.709Z",
     "first_seen_utc": "2026-12-15T06:11:44Z",
