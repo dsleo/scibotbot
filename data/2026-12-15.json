@@ -3376,6 +3376,107 @@
     ],
     "url": "https://sci-bot.ru/est-il-ncessaire-de-travailler-dd1560be"
   },
+  "/existe-t-il-une-classification-62cc963b": {
+    "answered_at_utc": "2026-12-15T21:18:03.161Z",
+    "first_seen_utc": "2026-12-15T21:33:19Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1145/2016911.2016920",
+        "title": "Exploring programming assessment instruments",
+        "year": 2011
+      },
+      {
+        "doi": "10.1109/fie.2013.6684794",
+        "title": "A taxonomy of exercises to support individual learning paths in initial programming learning",
+        "year": 2013
+      },
+      {
+        "doi": "10.17485/ijst/2016/v9i6/85012",
+        "title": "Qualitative Assessment of Software Engineering Examination Questions with Bloom’s Taxonomy",
+        "year": 2016
+      },
+      {
+        "doi": "10.1145/1384271.1384346",
+        "title": "A taxonomy of task types in computing",
+        "year": 2008
+      },
+      {
+        "doi": "10.1145/3209087.3209097",
+        "title": "Learning Tasks for Software Engineering Education",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/sccc57464.2022.10000367",
+        "title": "Characterization of Assessments on a First Programming Course in Higher Education",
+        "year": 2022
+      },
+      {
+        "doi": "10.1145/2843043.2843062",
+        "title": "Automatically assessed electronic exams in programming courses",
+        "year": 2016
+      },
+      {
+        "doi": "10.1145/1404520.1404531",
+        "title": "Relationships between reading, tracing and writing skills in introductory programming",
+        "year": 2008
+      },
+      {
+        "doi": "10.1145/2532748.2532777",
+        "title": "Types of assignments for novice programmers",
+        "year": 2013
+      },
+      {
+        "doi": "10.1109/fie44824.2020.9273919",
+        "title": "Code Writing vs Code Completion Puzzles: Analyzing Questions in an E-exam",
+        "year": 2020
+      },
+      {
+        "doi": "10.1145/1404520.1404532",
+        "title": "Evaluating a new exam question",
+        "year": 2008
+      },
+      {
+        "doi": "10.1109/cseet62301.2024.10663036",
+        "title": "Systematic Teaching of UML and Behavioral Diagrams",
+        "year": 2024
+      },
+      {
+        "doi": "10.1145/2401796.2401822",
+        "title": "Can computing academics assess the difficulty of programming examination questions?",
+        "year": 2012
+      },
+      {
+        "doi": "10.1109/cseet.2009.41",
+        "title": "Case Studies as Assessment Tools in Software Engineering Classrooms",
+        "year": 2009
+      },
+      {
+        "doi": "10.1145/3243137",
+        "title": "Multiple-Choice Questions in Programming Courses",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "existe-t-il une classification ou taxonomie des exercices d'examen en génie logiciel",
+      "taxonomie des questions d'examen et types d'exercices dans l'enseignement de l'informatique",
+      "classification des questions d'examen en génie logiciel selon le type de connaissance évaluée dans l'enseignement supérieur",
+      "taxonomie des tâches de programmation lecture de code traçage écriture de code examen",
+      "analyse des questions d'examen en génie logiciel par type : définition, modélisation UML, étude de cas, questions à choix multiples",
+      "évaluation des apprentissages en génie logiciel par compétences et alignement constructif des examens",
+      "typologie générale des questions d'examen dans l'enseignement supérieur : questions à choix multiples, questions ouvertes, questions de performance",
+      "génération automatique de questions d'examen en génie logiciel fondée sur une taxonomie de niveaux cognitifs",
+      "types de tâches d'évaluation en programmation : traçage de code, complétion, écriture, débogage, puzzle de Parsons",
+      "compétences visées et évaluation en génie logiciel : classification des objectifs d'apprentissage et des tâches d'évaluation",
+      "analyse psychométrique des épreuves d'examen en informatique : difficulté et discrimination des types de questions"
+    ],
+    "question": "Existe-t-il une classification des exercices d'examen en génie logiciel ou plus générale ?",
+    "topics": [
+      "Computer science",
+      "Education"
+    ],
+    "url": "https://sci-bot.ru/existe-t-il-une-classification-62cc963b"
+  },
   "/experiences-of-family-members-of-9003373b": {
     "answered_at_utc": "2026-12-15T18:20:45.925Z",
     "first_seen_utc": "2026-12-15T18:22:13Z",
