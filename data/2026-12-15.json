@@ -3604,6 +3604,92 @@
     ],
     "url": "https://sci-bot.ru/personality-4be57610"
   },
+  "/phase-behavior-experiments-applications-in-6e72713c": {
+    "answered_at_utc": "2026-12-15T11:51:12.541Z",
+    "first_seen_utc": "2026-12-15T11:59:39Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.2118/16502-pa",
+        "title": "Simulation of PVT Experiments",
+        "year": 1989
+      },
+      {
+        "doi": "10.2118/172843-ms",
+        "title": "Fluid Characterization and EoS Modelling of PVT Experiments",
+        "year": 2014
+      },
+      {
+        "doi": "10.2118/165966-ms",
+        "title": "Minimum Miscibility Pressure Measurement with Slim Tube Apparatus - How Unique is the Value?",
+        "year": 2013
+      },
+      {
+        "doi": "10.1021/ef940212f",
+        "title": "Measuring CO2 Minimum Miscibility Pressures:  Slim-Tube or Rising-Bubble Method?",
+        "year": 1996
+      },
+      {
+        "doi": "10.1016/j.geoen.2023.211985",
+        "title": "Uncertain characterization of reservoir fluids due to brittleness of equation of state regression",
+        "year": 2023
+      },
+      {
+        "doi": "10.2118/184314-ms",
+        "title": "PVT Analysis: Validity Checks and EOS Tuning Techniques for Retrograde Gas Condensate Reservoirs",
+        "year": 2016
+      },
+      {
+        "doi": "10.2118/63087-ms",
+        "title": "Guidelines for Choosing Compositional and Black-Oil Models for Volatile Oil and Gas-Condensate Reservoirs",
+        "year": 2000
+      },
+      {
+        "doi": "10.2118/175563-ms",
+        "title": "Generation of Black-Oil PVT Properties Tables Using Tuned EOS Model by Integrating PVT Laboratory Test Datasets",
+        "year": 2015
+      },
+      {
+        "doi": "10.1021/ie990781g",
+        "title": "Modeling Asphaltene Precipitation in Reservoir Simulation",
+        "year": 2000
+      },
+      {
+        "doi": "10.2118/18273-pa",
+        "title": "Measurement and Modeling of Asphaltene Precipitation (includes associated paper 23831 )",
+        "year": 1990
+      },
+      {
+        "doi": "10.2118/22988-ms",
+        "title": "The Impact of PVT Data Quality on Hydrocarbon Recovery Predictions",
+        "year": 1991
+      },
+      {
+        "doi": "10.2118/185903-ms",
+        "title": "Comparing Reservoir Fluid Models to PVT Laboratory Measurements",
+        "year": 2017
+      },
+      {
+        "doi": "10.2118/35164-pa",
+        "title": "A Compositional Model for CO2 Floods Including CO2 Solubility in Water",
+        "year": 1998
+      }
+    ],
+    "queries": [
+      "How are PVT phase behavior experiments used to calibrate equation of state models for reservoir simulation?",
+      "How are minimum miscibility pressure measurements from slim tube experiments used to calibrate compositional simulation of CO2 flooding?",
+      "Why is equation of state regression non-unique and brittle when matching PVT data of reservoir fluids?",
+      "How is an equation of state converted into black oil PVT tables and compared with laboratory differential liberation data for reservoir simulation?",
+      "How is asphaltene precipitation phase behavior measured in the laboratory and modeled with equations of state in reservoir simulation?",
+      "How is mutual solubility of CO2 and brine measured and modeled for reservoir simulation of carbon storage?"
+    ],
+    "question": "Phase behavior experiments applications in reservoir simulation",
+    "topics": [
+      "Earth science",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/phase-behavior-experiments-applications-in-6e72713c"
+  },
   "/phase-behavior-experiments-applications-in-7292a4fd": {
     "answered_at_utc": "2026-12-15T00:04:03.255Z",
     "first_seen_utc": "2026-12-15T06:18:28Z",
@@ -5558,6 +5644,109 @@
       "Philosophy"
     ],
     "url": "https://sci-bot.ru/what-are-proofs-what-is-6cc5ecd3"
+  },
+  "/what-are-proofs-what-is-a3442bb4": {
+    "answered_at_utc": "2026-12-15T11:56:40.359Z",
+    "first_seen_utc": "2026-12-15T11:59:39Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1098/rsta.2018.0279",
+        "title": "Reshaping the metaphor of proof",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s11225-018-9785-9",
+        "title": "The Fundamental Problem of General Proof Theory",
+        "year": 2018
+      },
+      {
+        "doi": "10.1017/s1755020320000015",
+        "title": "CUT ELIMINATION AND NORMALIZATION FOR GENERALIZED SINGLE AND MULTI-CONCLUSION SEQUENT AND NATURAL DEDUCTION CALCULI",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jal.2017.01.002",
+        "title": "A more general general proof theory",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s10817-021-09604-0",
+        "title": "Experiences from Exporting Major Proof Assistant Libraries",
+        "year": 2021
+      },
+      {
+        "doi": "10.1017/s0960129514000437",
+        "title": "Formalization of real analysis: a survey of proof assistants and libraries",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/s13194-024-00569-6",
+        "title": "Theorem proving in artificial neural networks: new frontiers in mathematical AI",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10817-013-9286-5",
+        "title": "Premise Selection for Mathematics by Corpus Analysis and Kernel Methods",
+        "year": 2013
+      },
+      {
+        "doi": "10.2178/bsl/1203350879",
+        "title": "The Complexity of Propositional Proofs",
+        "year": 2007
+      },
+      {
+        "doi": "10.1109/focs.2019.00080",
+        "title": "Why are Proof Complexity Lower Bounds Hard?",
+        "year": 2019
+      },
+      {
+        "doi": "10.1098/rsta.2005.1656",
+        "title": "The mathematical significance of proof theory",
+        "year": 2005
+      },
+      {
+        "doi": "10.1093/logcom/exs045",
+        "title": "A proof-theoretic analysis of the classical propositional matrix method",
+        "year": 2012
+      },
+      {
+        "doi": "10.1111/phc3.12629",
+        "title": "Explanation in mathematics: Proofs and practice",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s11245-022-09864-4",
+        "title": "Formal Ontology and Mathematics. A Case Study on the Identity of Proofs",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10503-018-9474-x",
+        "title": "Argumentation Theory for Mathematical Argument",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s11098-016-0667-6",
+        "title": "Reductio ad absurdum from a dialogical perspective",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "What is a mathematical proof? Philosophical and formal analysis of the nature of proof in mathematics",
+      "How do natural deduction, sequent calculus and cut elimination form the core of formal proof theory?",
+      "How do interactive theorem provers like Coq, Isabelle and Lean formalize and verify mathematical proofs in large libraries?",
+      "How is machine learning combined with automated theorem proving to search for formal proofs and select relevant premises?",
+      "Proof complexity studies lower bounds on proof length for resolution and Frege systems and their relation to computational complexity",
+      "Proof mining and reverse mathematics extract computational content and hidden quantitative information from classical proofs",
+      "Classification of kinds of mathematical proof: direct, indirect, constructive, non-constructive, visual, diagrammatic, probabilistic and computer-assisted proofs",
+      "Dialogical logic and argumentation theory treat a mathematical proof as a dialogue between prover and challenger"
+    ],
+    "question": "What are proofs, what is the formal theory of proofs and an exhaustive list of proof kinds and methodologies. Including proof formalization and models to develop systems of proofs and proofs themselves.",
+    "topics": [
+      "Mathematics",
+      "Philosophy"
+    ],
+    "url": "https://sci-bot.ru/what-are-proofs-what-is-a3442bb4"
   },
   "/what-does-the-literature-say-312caddf": {
     "answered_at_utc": "2026-12-15T03:45:17.709Z",
