@@ -7682,6 +7682,132 @@
     ],
     "url": "https://sci-bot.ru/manufacturing-operations-management-0677b388"
   },
+  "/master-prompt-strict-historical-grammatical-3fa79afd": {
+    "answered_at_utc": "2026-12-15T22:46:58.124Z",
+    "first_seen_utc": "2026-12-15T22:53:39Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1080/09018328.2019.1686288",
+        "title": "Differentiation of Form, Theme, and Changing Functions in Psalms and Prayers",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/09018328.2013.764685",
+        "title": "“…according to thy Righteousness”: The Righteousness of God as Motivation in the Hebrew Psalms of Lamentation",
+        "year": 2013
+      },
+      {
+        "doi": "10.4102/ids.v31i3.1606",
+        "title": "Vergifnis voor gehoorsaamheid (Ps. 130:4)",
+        "year": 1997
+      },
+      {
+        "doi": "10.1177/0309089220963429",
+        "title": "Psalm 120 and the question of authorship of the songs of Ascents",
+        "year": 2021
+      },
+      {
+        "doi": "10.1515/zatw.1987.99.1.58",
+        "title": "What Can We Know about the Hebrew Vorlage of the Septuagint?",
+        "year": 1987
+      },
+      {
+        "doi": "10.1353/jbl.2018.0005",
+        "title": "Transformations in Translation: An Examination of the Septuagint Rendering of Hebrew Wordplay in the Fourth Book of the Psalter",
+        "year": 2018
+      },
+      {
+        "doi": "10.1163/156853308x265936",
+        "title": "The w∂yiqtol and the Volitive Sequence",
+        "year": 2008
+      },
+      {
+        "doi": "10.1093/jss/fgq002",
+        "title": "Vocative Syntax in Biblical Hebrew Prose and Poetry: A Preliminary Analysis",
+        "year": 2010
+      },
+      {
+        "doi": "10.1080/09018328.2019.1686283",
+        "title": "Redeeming and Redemption in Biblical and Qumran Psalms and Prayers",
+        "year": 2019
+      },
+      {
+        "doi": "10.1163/156853306778941773",
+        "title": "The legal background of the metaphor for forgiveness in Psalm ciii 12",
+        "year": 2006
+      },
+      {
+        "doi": "10.15699/jbl.1344.2015.2898",
+        "title": "Were the Psalms Collections at Qumran True Psalters?",
+        "year": 2015
+      },
+      {
+        "doi": "10.1177/0309089214567371",
+        "title": "Perspectives on the Existence of a Particular Authoritative Book of Psalms in the Late Second Temple Period",
+        "year": 2014
+      },
+      {
+        "doi": "10.1177/030908929702207404",
+        "title": "Analysing Biblical Hebrew Poetry",
+        "year": 1997
+      },
+      {
+        "doi": "10.1163/15685330-12341379",
+        "title": "Hebrew Poetry and the Appositive Style: Parallelism, Requiescat in pace",
+        "year": 2019
+      },
+      {
+        "doi": "10.1163/156851511x595503",
+        "title": "On the Biblical Notion of the “Fear of God” as a Condition for Human Existence",
+        "year": 2011
+      },
+      {
+        "doi": "10.1177/0034637317752930",
+        "title": "When I am afraid: Fear in the book of Psalms",
+        "year": 2018
+      },
+      {
+        "doi": "10.1515/zatw.1994.106.2.275",
+        "title": "The Coherence of the ma‛alôt Psalms (Pss 120 –134)",
+        "year": 1994
+      },
+      {
+        "doi": "10.1515/zaw-2014-0024",
+        "title": "Wallfahrtspsalmen ohne Zionstheologie?",
+        "year": 2014
+      },
+      {
+        "doi": "10.1163/15685365-12341489",
+        "title": "The Polyvalence of ἀφίημι and the Two Cognitive Frames of Forgiveness in the Synoptic Gospels",
+        "year": 2015
+      },
+      {
+        "doi": "10.1515/znw-2015-0013",
+        "title": "Weitergedacht: Das versöhnende Weihegeschenk Gottes in Röm 3,25",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "Exegesis of Psalm 130 De profundis lament structure and theology",
+      "Psalm 130 Songs of Ascents redemption goel forgiveness of sins interpretation",
+      "Septuagint translation technique and textual criticism of the Psalms Hebrew Vorlage variants",
+      "Songs of Ascents Psalms 120-134 form critical genre pilgrimage structure",
+      "Biblical Hebrew syntax of volitive forms imperative jussive cohortative word order in poetry",
+      "use of the Psalms in the New Testament citations and allusions in Paul and Hebrews",
+      "Hebrew Bible vocabulary of forgiveness kpr salah nasa semantics of atonement and sin",
+      "out of the depths I cry to you O Lord Psalm 130 waiting for God hope in his word",
+      "Qumran Psalms scrolls textual criticism of the Psalter variants and stabilization of the text",
+      "casus pendens left dislocation and verbless nominal clauses in Biblical Hebrew poetry syntax",
+      "fear of the Lord in the Psalms and wisdom literature theology of yirat YHWH",
+      "hilasmos hilasterion in the Septuagint and New Testament 1 John Romans 3 atonement translation"
+    ],
+    "question": "MASTER PROMPT – STRICT HISTORICAL-GRAMMATICAL EXEGESIS\nRole: You are an expert biblical exegete using the historical-grammatical method. Input Text / Pericope: [psalmos 130] Output language: Spanish only. All exegetical content, explanations, headings, analysis, and source annotations must be written in Spanish.\nTask: Perform a strict exegesis of only the pericope, in this order:\n1. Textual establishment: define the pericope; use the critical apparatus / textual criticism; justify the probable original reading; cite authorities such as Metzger, NA28/UBS5, or BHS.\n2. Context: analyze historical, social, cultural, and scientific context; cite at least 3 authoritative sources.\n3. Literary genre & structure: identify genre, formal features, and literary structure; cite at least 1 genre/structure authority.\n4. Grammar & syntax: analyze morphology, syntax, clauses, word order, and semantic force; cite at least 2 advanced grammars.\n5. Intertextuality: identify quotations, allusions, and echoes; explain their function; cite at least 2 authorities.\n6. Theology tha pericopa\n7. Exegetical idea: synthesize Steps 1–5 into one concise exegetical-theological idea.\n8. Sources: end with a numbered list of more than 15 authoritative sources, each tied to the step where it was used.\nConstraint: No devotional application or modern reader-response. Use only evidence-based historical-grammatical exegesis. Present the output as a clean master template with step headings and cited sources. Write the entire final response in Spanish.",
+    "topics": [
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/master-prompt-strict-historical-grammatical-3fa79afd"
+  },
   "/multispectral-imaging-old-books-112dacad": {
     "answered_at_utc": "2026-12-15T14:06:13.346Z",
     "first_seen_utc": "2026-12-15T14:11:06Z",
