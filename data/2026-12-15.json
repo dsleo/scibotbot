@@ -2431,6 +2431,86 @@
     ],
     "url": "https://sci-bot.ru/madder-red-dye-and-hplc-1c2817d5"
   },
+  "/manufacturing-operations-management-0677b388": {
+    "answered_at_utc": "2026-12-15T08:08:26.944Z",
+    "first_seen_utc": "2026-12-15T08:08:59Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1007/s00170-023-11707-4",
+        "title": "Multi-objective production scheduling optimization and management control system of complex aerospace components: a review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1108/17410380910984203",
+        "title": "Exploiting the concept of a manufacturing system part I",
+        "year": 2009
+      },
+      {
+        "doi": "10.1080/10429247.2025.2510224",
+        "title": "Optimizing Information Flow in Manufacturing Operations Management Through Lean–Industry 4.0 Integration",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jii.2024.100679",
+        "title": "A digital twin for operations management in manufacturing engineering-to-order environments",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/09537287.2020.1776410",
+        "title": "Practical implications and future research agenda of lean manufacturing: a systematic literature review",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s12063-025-00567-8",
+        "title": "Designing for operational excellence: integrating lean production and theory of constraints in a greenfield setting",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/00207543.2017.1403664",
+        "title": "The evolution of production systems from Industry 2.0 through Industry 4.0",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/09537280050051924",
+        "title": "The relative importance of planning and control systems in achieving good delivery performance",
+        "year": 2000
+      },
+      {
+        "doi": "10.1080/00207540601142645",
+        "title": "Performance measurement using overall equipment effectiveness (OEE): literature review and practical application discussion",
+        "year": 2008
+      },
+      {
+        "doi": "10.3390/app10186469",
+        "title": "Overall Equipment Effectiveness: Systematic Literature Review and Overview of Different Approaches",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s00170-025-16192-5",
+        "title": "The rise of human-centric manufacturing in the industry 5.0 era",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.cie.2021.107804",
+        "title": "Smart Working in Industry 4.0: How digital technologies enhance manufacturing workers' activities",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "Manufacturing Operations Management: frameworks, planning and control systems in production",
+      "Manufacturing execution systems and Industry 4.0 digitalization of production operations management",
+      "lean manufacturing practices and operational performance improvement in production management",
+      "production planning and control systems classification MRP ERP APS and their performance in manufacturing firms",
+      "overall equipment effectiveness OEE as a key performance indicator for measuring and improving manufacturing operations",
+      "human factors and workforce skills in digitalized manufacturing operations management Industry 5.0 operator"
+    ],
+    "question": "Manufacturing Operations Management",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/manufacturing-operations-management-0677b388"
+  },
   "/personality-4be57610": {
     "answered_at_utc": "2026-12-15T04:04:40.730Z",
     "first_seen_utc": "2026-12-15T06:11:44Z",
@@ -3794,6 +3874,113 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/what-research-exists-on-the-669b71d8"
+  },
+  "/which-studies-validate-wearable-or-0ddfeac4": {
+    "answered_at_utc": "2026-12-15T08:04:04.523Z",
+    "first_seen_utc": "2026-12-15T08:08:59Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/j.cvdhj.2020.07.002",
+        "title": "A comparison of manual electrocardiographic interval and waveform analysis in lead 1 of 12-lead ECG and Apple Watch ECG: A validation study",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s10840-023-01695-6",
+        "title": "Diagnostic accuracy of Apple Watch Series 6 recorded single-lead ECGs for identifying supraventricular tachyarrhythmias: a comparative analysis with invasive electrophysiological study",
+        "year": 2023
+      },
+      {
+        "doi": "10.5603/cj.a2019.0001",
+        "title": "Kardia Mobile applicability in clinical practice: A comparison of Kardia Mobile and standard 12-lead electrocardiogram records in 100 consecutive patients of a tertiary cardiovascular care center",
+        "year": 2021
+      },
+      {
+        "doi": "10.1093/ehjdh/ztab083",
+        "title": "Clinical validation and evaluation of a novel six-lead handheld electrocardiogram recorder compared to the 12-lead electrocardiogram in unselected cardiology patients (EVALECG Cardio)",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s10916-024-02077-9",
+        "title": "Comparison Between a Single-Lead ECG Garment Device and a Holter Monitor: A Signal Quality Assessment",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jelectrocard.2014.08.012",
+        "title": "Clinical validation of a low-power and wearable ECG patch for long term full-disclosure monitoring",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s00431-024-05648-7",
+        "title": "Validation of smartwatch electrocardiogram intervals in children compared to standard 12 lead electrocardiograms",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41598-025-34215-9",
+        "title": "Feasibility and diagnostic agreement of Apple Watch and KardiaMobile electrocardiograms compared with standard 12-lead ECG in children",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/europace/euaf247",
+        "title": "Feasibility and accuracy of wearable electrocardiogram monitoring in adult congenital heart disease",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/14017431.2025.2566045",
+        "title": "Smartwatch ECGs in postoperative care: a validated step toward digital rhythm monitoring",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.hroo.2025.03.019",
+        "title": "Diagnostic performance of single-lead electrocardiograms from a smartwatch and a smartring for cardiac arrhythmia detection",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ajem.2024.01.046",
+        "title": "Diagnostic accuracy of apple watch ECG outputs in identifying dysrhythmias: A comparison with 12-Lead ECG in emergency department",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ahj.2016.11.006",
+        "title": "Comparison of diagnostic value using a small, single channel, P-wave centric sternal ECG monitoring patch with a standard 3-lead Holter system over 24 hours",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/jtehm.2019.2950397",
+        "title": "Accuracy of the Apple Watch 4 to Measure Heart Rate in Patients With Atrial Fibrillation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jacep.2025.05.026",
+        "title": "Single-Lead Mobile ECGs in Patients With Cardiovascular Disease",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jelectrocard.2021.03.008",
+        "title": "Comparison between a 6‑lead smartphone ECG and 12‑lead ECG in athletes",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "Validation of wearable single-lead ECG sensor against 12-lead ECG for heart rate and RR interval agreement with Bland-Altman analysis",
+      "Accuracy of smartwatch heart rate and RR interval measurement compared with Holter monitoring in patients with arrhythmia",
+      "Validation of consumer wearable electrocardiogram devices for heart rate and rhythm agreement with standard electrocardiogram in large cohort",
+      "AliveCor KardiaMobile single-lead ECG validation against 12-lead ECG with Bland-Altman agreement of RR intervals and heart rate",
+      "Wearable ECG patch validation against Holter monitor for heart rate variability and RR interval measurement agreement",
+      "smartwatch single-lead ECG validation against 12-lead ECG in children and adolescents interval agreement",
+      "Accuracy of wrist-worn wearable heart rate monitors compared to ECG during exercise and daily living",
+      "Validation of Withings ScanWatch and Samsung Galaxy Watch ECG recordings against standard electrocardiogram in adults",
+      "Polar H10 chest strap RR interval accuracy compared with electrocardiogram for heart rate variability analysis",
+      "Apple Watch single-lead electrocardiogram compared with Holter monitoring for arrhythmia detection and heart rate in patients with palpitations",
+      "Adhesive single-lead ECG patch compared with Holter for RR interval and heart rate detection accuracy",
+      "Comparison of five smartwatches single-lead ECG recordings quality and diagnostic agreement with 12-lead ECG in patients"
+    ],
+    "question": "Which studies validate wearable or single-lead ECG sensors against a 12-lead ECG or Holter (heart rate, RR intervals, Bland-Altman agreement)? List the devices, sample sizes and main results.",
+    "topics": [
+      "Biomedicine",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/which-studies-validate-wearable-or-0ddfeac4"
   },
   "/why-do-bacteria-undergo-processes-7ded74e7": {
     "answered_at_utc": "2026-12-15T04:48:27.920Z",
