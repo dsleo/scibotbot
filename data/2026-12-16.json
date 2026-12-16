@@ -89,5 +89,114 @@
       "History"
     ],
     "url": "https://sci-bot.ru/1-what-exactly-does-the-5c21428e"
+  },
+  "/tu-es-un-assistant-de-ddaa2ca2": {
+    "answered_at_utc": "2026-12-16T00:30:54.294Z",
+    "first_seen_utc": "2026-12-16T00:35:20Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.tca.2011.03.034",
+        "title": "ICTAC Kinetics Committee recommendations for performing kinetic computations on thermal analysis data",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.tca.2015.04.026",
+        "title": "The quandary aspects of non-isothermal kinetics beyond the ICTAC kinetic committee recommendations",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.calphad.2018.07.002",
+        "title": "Thermodynamic modeling of the Mo–Ni system",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.scriptamat.2010.01.008",
+        "title": "Interdiffusion in the Ni–Mo system",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.jallcom.2009.02.115",
+        "title": "A study of Re and Al diffusion in Ni",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/s0921-5093(98)00795-3",
+        "title": "Precipitation and dissolution processes in γ / γ ′ single crystal nickel-based superalloys",
+        "year": 1998
+      },
+      {
+        "doi": "10.1016/s0925-8388(03)00493-6",
+        "title": "Enthalpies of formation of the Al–Ni intermetallic compounds",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/s0921-5093(98)01120-4",
+        "title": "Determination of the precipitation kinetics of Ni3Al in the Ni–Al system using differential scanning calorimetry",
+        "year": 1999
+      },
+      {
+        "doi": "10.1016/j.tca.2014.05.036",
+        "title": "ICTAC Kinetics Committee recommendations for collecting experimental thermal analysis data for kinetic computations",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/s0040-6031(96)03095-x",
+        "title": "Application of thermal analysis methods to nucleation and growth transformation kinetics",
+        "year": 1997
+      },
+      {
+        "doi": "10.1016/0001-6160(83)90139-6",
+        "title": "Reinvestigation of phase equilibria in the system Ni-Al-Mo and its implication to the elevated temperature stability of γ/γ′-Mo aligned eutectics",
+        "year": 1983
+      },
+      {
+        "doi": "10.1016/j.actamat.2004.02.019",
+        "title": "Ordering and topologically close packed-phase precipitation in a Ni–25at.%Mo–5at.%Al alloy",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/j.matchemphys.2011.05.046",
+        "title": "Phase transitions in alloys of the Ni–Mo system",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.calphad.2014.03.002",
+        "title": "Solution-based thermodynamic modeling of the Ni–Al–Mo system using first-principles calculations",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.tca.2019.01.026",
+        "title": "Quantitative high temperature calorimetry on precipitation in steel and nickel alloys",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s10973-023-12356-1",
+        "title": "Analysis of differential scanning calorimetry (DSC): determining the transition temperatures, and enthalpy and heat capacity changes in multicomponent systems by analytical model fitting",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Recommandations ICTAC pour l'analyse cinétique des données calorimétriques et limites du model-fitting sur une seule courbe non isotherme",
+      "Évaluation thermodynamique CALPHAD du système ternaire Ni-Mo-Al et stabilité des phases gamma prime et gamma double prime",
+      "Énergies d'activation et facteurs pré-exponentiels de diffusion de l'aluminium et du molybdène dans le nickel mesurés expérimentalement",
+      "coefficients d'interdiffusion dans les solutions solides nickel-molybdène et nickel-aluminium mesurés par couples de diffusion",
+      "diffusion de l'aluminium dans le nickel pur et dans les alliages nickel-aluminium énergie d'activation mesurée",
+      "calorimétrie différentielle à balayage des pics de dissolution et de précipitation de la phase gamma prime dans les superalliages base nickel",
+      "enthalpie de formation des composés Ni3Al Ni3Mo Ni4Mo calculée par DFT et mesurée par calorimétrie",
+      "analyse cinétique isoconversionnelle par DSC de la précipitation non isotherme dans un alliage base nickel",
+      "soustraction de ligne de base sigmoïdale et effet du saut de capacité calorifique sur l'intégration des pics de précipitation en DSC",
+      "analyse isoconversionnelle de la cristallisation d'un alliage lors du refroidissement continu et mise en évidence de la surfusion",
+      "limites de la méthode de Kissinger pour les transformations se produisant au refroidissement et rôle de la surfusion dans l'analyse cinétique",
+      "équilibres de phases dans le système ternaire Ni-Mo-Al et solubilité de la phase gamma prime à 600 700 800 degrés",
+      "précipitation durcissante de phases ordonnées Ni2Mo de type Pt2Mo et Ni4Mo dans les alliages nickel-molybdène",
+      "modélisation thermodynamique du système ternaire Ni-Mo-Al et effet de l'aluminium sur la stabilité de la phase Ni3Mo"
+    ],
+    "question": "Tu es un assistant de recherche bibliographique spécialisé en métallurgie physique et en analyse thermique (DSC). Je réalise une revue de littérature pour analyser des courbes de calorimétrie différentielle à balayage (DSC) obtenues au refroidissement continu (10 °C/min) sur une série d'alliages ternaires Ni-Mo-Al (10 à 20 %wt Mo, 2 à 3 %wt Al) présentant un pic de précipitation de phases gamma' (Ni3Al, L12) et gamma'' (ou phases riches en Mo).\n\nRecherche exclusivement des articles scientifiques évalués par les pairs (peer-reviewed) et des ouvrages de référence publiés en anglais, couvrant les 5 axes suivants :\n\n1. Cinétique DSC au refroidissement continu et traitement du signal :\n   - Recommandations ICTAC sur les limites du model-fitting sur courbe unique (effet de compensation cinétique) par rapport aux méthodes isoconversionnelles multi-vitesses.\n   - Raisons théoriques de l'échec de la méthode de Kissinger / Arrhenius simple au refroidissement continu (rôle de la surfusion).\n   - Méthodes de soustraction de ligne de base sigmoïdale (saut de Cp) et de correction de l'hystérésis thermique instrumentale.\n   - Mots-clés cibles : \"ICTAC kinetics recommendations\", \"non-isothermal cooling DSC kinetics\", \"Kissinger method cooling\", \"sigmoidal baseline DSC precipitation\".\n\n2. Thermodynamique et enthalpies du système Ni-Mo-Al :\n   - Évaluations thermodynamiques CALPHAD récentes du ternaire Ni-Mo-Al (températures de solvus gamma', domaines de stabilité de gamma'', Ni3Mo, Ni4Mo, Ni2Mo).\n   - Valeurs expérimentales ou DFT d'enthalpies de formation et de précipitation de gamma' et des phases Ni-Mo, afin de comparer l'enthalpie DSC expérimentale à l'enthalpie d'équilibre.\n   - Mots-clés cibles : \"Ni-Mo-Al thermodynamic assessment\", \"Ni-Mo-Al CALPHAD\", \"gamma prime solvus Ni-Mo-Al\", \"enthalpy of formation Ni3Al Ni3Mo Ni4Mo\".\n\n3. Données de diffusion dans la matrice gamma (Ni-Mo-Al) :\n   - Énergies d'activation (Ea) et facteurs pré-exponentiels (D0) d'interdiffusion de Al et Mo dans le nickel et les solutions solides concent",
+    "topics": [
+      "Chemistry",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/tu-es-un-assistant-de-ddaa2ca2"
   }
 }
