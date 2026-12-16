@@ -179,6 +179,102 @@
     ],
     "url": "https://sci-bot.ru/act-as-a-senior-editor-05cf51c8"
   },
+  "/act-as-a-senior-editor-48a6c851": {
+    "answered_at_utc": "2026-12-16T05:17:16.123Z",
+    "first_seen_utc": "2026-12-16T05:17:56Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jinteco.2007.04.002",
+        "title": "Financial factors and exporting decisions",
+        "year": 2007
+      },
+      {
+        "doi": "10.1111/iere.12164",
+        "title": "FINANCIAL FRICTIONS AND NEW EXPORTER DYNAMICS",
+        "year": 2016
+      },
+      {
+        "doi": "10.1093/restud/rds036",
+        "title": "Credit Constraints, Heterogeneous Firms, and International Trade",
+        "year": 2012
+      },
+      {
+        "doi": "10.1111/ecca.12080",
+        "title": "Financial Health, Exports and Firm Survival: Evidence from UK and French Firms",
+        "year": 2014
+      },
+      {
+        "doi": "10.1080/1540496x.2025.2474718",
+        "title": "The Role of Export Incentives and Bank Credit on the Export Survival of Firms in India During COVID-19",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/j.1467-9701.2010.01259.x",
+        "title": "Financial Constraints and Firm Export Behaviour",
+        "year": 2010
+      },
+      {
+        "doi": "10.1111/twec.12596",
+        "title": "Financial vulnerability and export dynamics",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.jce.2021.04.005",
+        "title": "Exchange rate disconnect and financial constraints —evidence from Chinese firms",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.qref.2014.08.003",
+        "title": "Credit constraints, firm exports and financial development: Evidence from developing countries",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.euroecorev.2014.05.001",
+        "title": "Export growth and credit constraints",
+        "year": 2014
+      },
+      {
+        "doi": "10.1093/icc/dtw033",
+        "title": "Financial constraints and firm exports: accounting for heterogeneity, self-selection, and endogeneity",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.econlet.2021.109961",
+        "title": "The 2020 trade collapse: Exporters amid the pandemic",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/00343404.2023.2282136",
+        "title": "Regional resilience during COVID-19: evidence from Colombian exporting clusters",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/twec.12167",
+        "title": "Trade Credits and Bank Credits in International Trade: Substitutes or Complements?",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "How do financial constraints and working capital frictions determine whether firms can sustain continuous export participation over multiple years?",
+      "Chaney credit constraints liquidity and international trade heterogeneous firms working capital",
+      "What determines the survival of export spells and continuous exporting for financially constrained firms in developing countries?",
+      "Is there a critical threshold of export intensity beyond which firms become more financially resilient during crises such as COVID-19?",
+      "Does export intensity have a non-linear threshold effect on firm performance and financial constraints in emerging markets?",
+      "How did the COVID-19 shock affect firm-level exports and export participation in emerging markets with financial frictions?",
+      "Does access to trade credit and bank financing buffer exporting firms against shocks in developing economies?",
+      "How do credit constraints limit export growth and the ability of exporters to expand along the intensive margin over time?",
+      "What explains export hysteresis and the probability of continued exporting when firms face sunk entry costs, evidence from Colombian manufacturing plants?",
+      "Are there nonlinear regime shifts or threshold effects in the relationship between financial constraints and firm export participation?",
+      "What does firm-level evidence show about Latin American exporters' resilience to the COVID-19 trade collapse and their access to credit?",
+      "Do firms in emerging markets use trade credit as a substitute for bank loans when credit constrained, following a financing pecking order?"
+    ],
+    "question": "Act as a Senior Editor for top International Business and Corporate Finance journals (JBR, IMR, MIR, Emerging Markets Review). Reframe an empirical paper rejected by JIBS and JWB because my old theoretical framing (Uppsala/capabilities/signaling) did not match my purely financial data.\nEmpirical Design & Findings:\n• Data & Window: Colombian firms from EMIS, tracked continuously over 8 years (2016–2023) in an emerging market marked by financial frictions, exchange-rate volatility, and the COVID-19 shock.\n• Method: I ran 41 consecutive binary Logit models, sweeping export-intensity thresholds from 0.10 to 0.50 in 0.01 increments to predict continuous 8-year persistence (≥ threshold) using 10 financial ratios.\n• 4 Endogenous Regimes: Plotting β-trajectories across 0.10–0.50 revealed:\n\t1. 0.10–0.15: Stable baseline persistence.\n\t2. 0.15–0.20 & 0.20–0.24: A critical transition zone exhibiting strong mathematical non-linearities (structural breaks and sign reversals in β).\n\t3. 0.24–0.50: High-commitment persistence beyond the 24% threshold.\nConstraints: Rely strictly on corporate and trade-finance mechanisms (e.g., Financial Constraints [Manova/Chaney], Sunk Costs & Working Capital Friction, Pecking Order, or Financial Resilience). Do NOT use Uppsala, learning, capabilities, or signaling.\nDeliverables:\n1. Theoretical Mechanism: Explain why the 0.15–0.24 band acts as a non-linear financial bottleneck for 8-year persistence in an emerging economy, stabilizing below 0.15 and above 0.24.\n2. 3 Falsifiable Hypotheses (H1–H3): Draft three hypotheses capturing the regime shifts, the 0.15–0.24 non-linear zone, and the 0.24 structural threshold using strictly financial logic.\n3. Title & Abstract Hook: Provide an academic title and a 4-sentence abstract opening centered on this discovery.",
+    "topics": [
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/act-as-a-senior-editor-48a6c851"
+  },
   "/act-as-an-expert-in-e89b6027": {
     "answered_at_utc": "2026-12-16T04:01:23.675Z",
     "first_seen_utc": "2026-12-16T04:08:12Z",
@@ -551,6 +647,106 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/can-you-summarize-this-paper-485c5782"
+  },
+  "/errata-or-later-recomputations-of-fd3bbe53": {
+    "answered_at_utc": "2026-12-16T05:06:50.459Z",
+    "first_seen_utc": "2026-12-16T05:17:56Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/0196-8858(86)90028-x",
+        "title": "Random sequence generation by cellular automata",
+        "year": 1986
+      },
+      {
+        "doi": "10.1143/ptp/89.2.325",
+        "title": "Periodicity in One-Dimensional Finite Linear Cellular Automata",
+        "year": 1993
+      },
+      {
+        "doi": "10.1016/0167-2789(88)90002-4",
+        "title": "Intriguing properties of global structure in some classes of finite cellular automata",
+        "year": 1988
+      },
+      {
+        "doi": "10.1016/0167-2789(90)90196-v",
+        "title": "Classifying circular cellular automata",
+        "year": 1990
+      },
+      {
+        "doi": "10.1016/0167-2789(89)90016-x",
+        "title": "A numerical study of one-dimensional cellular automata",
+        "year": 1989
+      },
+      {
+        "doi": "10.1109/synasc.2005.5",
+        "title": "A generalization of the cellular automata rule-30 cryptoscheme",
+        "year": 2005
+      },
+      {
+        "doi": "10.1007/s11047-022-09930-1",
+        "title": "Enumeration of maximal cycles generated by orthogonal cellular automata",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s10440-006-9041-6",
+        "title": "On the Use of Cellular Automata in Symmetric Cryptography",
+        "year": 2006
+      },
+      {
+        "doi": "10.1007/bf01223745",
+        "title": "Algebraic properties of cellular automata",
+        "year": 1984
+      },
+      {
+        "doi": "10.1016/0167-2789(94)90231-3",
+        "title": "Predecessors of cellular automata states III. Garden of Eden classification of cellular automata",
+        "year": 1994
+      },
+      {
+        "doi": "10.1142/s0129183110015440",
+        "title": "IMPROVEMENT AND ANALYSIS OF A PSEUDO-RANDOM BIT GENERATOR BY MEANS OF CELLULAR AUTOMATA",
+        "year": 2010
+      },
+      {
+        "doi": "10.3233/fi-2013-877",
+        "title": "Periodic Orbits and Dynamical Complexity in Cellular Automata",
+        "year": 2013
+      },
+      {
+        "doi": "10.1088/0305-4470/20/12/049",
+        "title": "Some more exact enumeration results for 1D cellular automata",
+        "year": 1987
+      }
+    ],
+    "queries": [
+      "cycle lengths of elementary cellular automaton rule 30 on finite periodic lattices rings",
+      "Wolfram random sequence generation by cellular automata erratum correction table",
+      "cycle structure and basins of attraction of elementary cellular automaton rule 30 on finite ring lattices with periodic boundary conditions",
+      "Wuensche global dynamics of cellular automata attractor basins of all 256 elementary rules on finite lattices",
+      "maximal cycle lengths of rule 30 cellular automaton in circular registers of size N revisited computational verification",
+      "exhaustive enumeration of limit cycles and basin sizes of all 256 elementary cellular automata on periodic lattices",
+      "erratum corrigendum Wolfram 1986 Advances in Applied Mathematics random sequence generation cellular automata Table 9.1 corrections",
+      "statistical comparison of attractor cycle lengths in cellular automata with random mapping heuristic exponential growth finite lattice",
+      "periods of chaotic elementary cellular automata grow exponentially with system size numerical study of large rings rule 30 rule 22",
+      "longest cycle length 10846 rule 30 ring of 17 sites state transition diagram",
+      "cryptanalysis and period analysis of pseudorandom generators based on Wolfram rule 30 cellular automaton",
+      "Wuensche Z parameter attractor basins rule 30 discrete dynamics laboratory finite periodic boundary data",
+      "efficient algorithm for computing attractor cycles of cellular automata on rings and enumeration up to large N",
+      "finite-size scaling of attractor periods in chaotic cellular automata numerical experiments on torus sizes up to thirty",
+      "Meier Staffelbach analysis of pseudo random sequences generated by cellular automata attack on rule 30 generator",
+      "algebraic properties of cellular automata Martin Odlyzko Wolfram cycle lengths rule 90 finite rings",
+      "Garden of Eden configurations regular language growth rate rule 30 elementary cellular automata enumeration of configurations with no predecessors",
+      "recent survey of randomness and periodicity results for elementary cellular automaton rule 30 central column sequence",
+      "we recomputed cycle structure of rule 30 for ring sizes and confirmed Wolfram 1986 results table cycle lengths multiplicities",
+      "Wolfram New Kind of Science rule 30 repetition in finite arrays cycle lengths notes and corrections commentary"
+    ],
+    "question": "Errata or later recomputations of Table 9.1 in Wolfram's 1986 paper on random sequence generation by cellular automata\nAlready have: S. Wolfram, \"Random sequence generation by cellular automata\", Adv. Appl. Math. 7 (1986) 123–169; its reprint in S. Wolfram, Cellular Automata and Complexity: Collected Papers (Addison-Wesley 1994), p. 290, and the 2018 reprint of that collection.\n(1) Any published erratum, correction or later recomputation of this table (cycle lengths and multiplicities of rule 30 on rings), by the author or others: give the citation, the page, and what differs.\nCounts as an answer: bibliographic data + page + what was corrected, or NOT FOUND.\nOutput rules: (A) answer each sub-question FOUND (exact citation + theorem/page + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 5 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English; (F) search arXiv preprints as well as journals, and name the databases you searched.",
+    "topics": [
+      "Mathematics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/errata-or-later-recomputations-of-fd3bbe53"
   },
   "/for-my-presentation-i-need-b5bdcd78": {
     "answered_at_utc": "2026-12-16T01:00:30.863Z",
