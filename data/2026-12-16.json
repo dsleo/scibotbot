@@ -8658,5 +8658,119 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/you-are-a-research-agent-8688ee96"
+  },
+  "/youre-an-occupational-therapist-and-431c5f02": {
+    "answered_at_utc": "2026-12-16T16:29:19.861Z",
+    "first_seen_utc": "2026-12-16T16:32:39Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1177/0308022618777985",
+        "title": "Everyday technology use for men with multiple sclerosis: An occupational perspective",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/17483107.2020.1765032",
+        "title": "Information and communication technology-based assistive technology to compensate for impaired cognition in everyday life: a systematic review",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/09602011.2015.1113997",
+        "title": "External memory aids for memory problems in people with multiple sclerosis: A systematic review",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/17483100802239648",
+        "title": "Use of cognitive aids and other assistive technology by individuals with multiple sclerosis",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.msard.2023.104628",
+        "title": "Mobile apps used for people living with multiple sclerosis: A scoping review",
+        "year": 2023
+      },
+      {
+        "doi": "10.3233/tad-200315",
+        "title": "Encouraging physical activities at home for people with multiple sclerosis with mHealth tools: A literature review",
+        "year": 2021
+      },
+      {
+        "doi": "10.1177/1359105316677293",
+        "title": "Matching and accepting assistive technology in multiple sclerosis: A focus group study with people with multiple sclerosis, carers and occupational therapists",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/17483107.2024.2385052",
+        "title": "Perspectives on and use of assistive technology by persons with MS: a scoping review",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41746-024-01162-0",
+        "title": "A scoping review assessing the usability of digital health technologies targeting people with multiple sclerosis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1002/14651858.cd013834.pub2",
+        "title": "Virtual reality for multiple sclerosis rehabilitation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jns.2024.123214",
+        "title": "Feasibility and effectiveness of telerehabilitation on mobility and balance function in multiple sclerosis: A systematic review and meta-analysis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.msard.2019.05.001",
+        "title": "Comparison of telemedicine versus in-person visits for persons with multiple sclerosis: A randomized crossover study of feasibility, cost, and satisfaction",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s10072-021-05398-6",
+        "title": "Patient’s point of view on the use of telemedicine in multiple sclerosis: a web-based survey",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.msard.2017.12.017",
+        "title": "Efficacy of computer-based cognitive training in neuropsychological performance of patients with multiple sclerosis: A systematic review and meta-analysis",
+        "year": 2018
+      },
+      {
+        "doi": "10.3233/nre-2009-0517",
+        "title": "Smart homes for people with neurological disability: State of the art",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.msard.2019.04.020",
+        "title": "Engaging across dimensions of diversity: A cross-national perspective on mHealth tools for managing relapsing remitting and progressive multiple sclerosis",
+        "year": 2019
+      },
+      {
+        "doi": "10.3233/jvr-150732",
+        "title": "The prevalence and nature of modified housing and assistive devices use among Americans with multiple sclerosis",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.msard.2018.03.020",
+        "title": "Improving fatigue in multiple sclerosis by smartphone-supported energy management: The MS TeleCoach feasibility study",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "How does technology use and assistive technology affect occupational performance and daily living in people with multiple sclerosis?",
+      "Assistive technology and cognitive aids improve participation and everyday functioning in people with multiple sclerosis: systematic review of effectiveness",
+      "External memory aids and electronic cognitive aids for memory problems in people with multiple sclerosis",
+      "Digital health and smartphone app self-management interventions for fatigue and physical activity in multiple sclerosis: effectiveness and user acceptance",
+      "Barriers and facilitators to using assistive and digital technology among people with multiple sclerosis: digital divide and technology abandonment",
+      "Effectiveness of telerehabilitation and virtual reality training on upper limb function and activities of daily living in multiple sclerosis randomized controlled trials",
+      "Everyday technology use competence and participation restrictions in people with multiple sclerosis measured with the Everyday Technology Use Questionnaire",
+      "Telehealth and teleneurology in multiple sclerosis care: patient experiences, satisfaction, access to care and remote monitoring",
+      "Effectiveness of technology-based cognitive rehabilitation and compensatory strategy training for cognitive impairment in multiple sclerosis",
+      "Smart home technology, voice assistants and environmental control for people with multiple sclerosis and their caregivers"
+    ],
+    "question": "you're an occupational therapist and are researching how does technology use affect/help/asist people with multiple sclerosis",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/youre-an-occupational-therapist-and-431c5f02"
   }
 }
