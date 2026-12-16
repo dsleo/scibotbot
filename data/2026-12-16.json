@@ -653,6 +653,95 @@
     ],
     "url": "https://sci-bot.ru/for-my-presentation-i-need-b5bdcd78"
   },
+  "/give-me-a-brief-idea-b3a0e054": {
+    "answered_at_utc": "2026-12-16T04:22:48.838Z",
+    "first_seen_utc": "2026-12-16T04:48:43Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1208/s12249-011-9625-y",
+        "title": "Injectability Evaluation: An Open Issue",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.ijpharm.2015.07.054",
+        "title": "Calculation of injection forces for highly concentrated protein solutions",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.xphs.2020.06.014",
+        "title": "Using First Principles to Link Silicone Oil/Formulation Interfacial Tension With Syringe Functionality in Pre-Filled Syringes Systems",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/17425247.2020.1704730",
+        "title": "Hold the device against the skin: the impact of injection duration on user’s force for handheld autoinjectors",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.xphs.2016.04.009",
+        "title": "Understanding Subcutaneous Tissue Pressure for Engineering Injection Devices for Large-Volume Protein Delivery",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.xphs.2019.03.035",
+        "title": "In Vitro Simulation of Tissue Back-Pressure for Pen Injectors and Auto-Injectors",
+        "year": 2019
+      },
+      {
+        "doi": "10.1002/jps.23297",
+        "title": "Characterization of protein rheology and delivery forces for combination products",
+        "year": 2012
+      },
+      {
+        "doi": "10.1002/jps.23945",
+        "title": "Functional Evaluation and Characterization of a Newly Developed Silicone Oil-Free Prefillable Syringe System",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.hfh.2025.100091",
+        "title": "Engineered testbeds for investigating syringe injection performance in human factors studies",
+        "year": 2025
+      },
+      {
+        "doi": "10.5731/pdajpst.2017.008169",
+        "title": "Impact of Drug Formulation Variables on Silicone Oil Structure and Functionality of Prefilled Syringe System",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.ijpharm.2020.120008",
+        "title": "An experimentally validated dynamic model for spring-driven autoinjectors",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.ejpb.2018.05.006",
+        "title": "On the needle clogging of staked-in-needle pre-filled syringes: Mechanism of liquid entering the needle and solidification process",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.ejpb.2018.02.016",
+        "title": "Clogging in staked-in needle pre-filled syringes (SIN-PFS): Influence of water vapor transmission through the needle shield",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "break-loose force and glide force testing for injectability of parenteral drug products in prefilled syringes",
+      "injectability assessment of highly concentrated protein formulations syringe needle viscosity injection time",
+      "ISO 11040-4 prefilled syringe test methods break-loose glide force acceptance criteria silicone oil lubrication",
+      "human factors injection time and thumb force limits for subcutaneous self-injection device design",
+      "measurement of injection force in prefilled syringes needle geometry influence method parameters Allmendinger",
+      "subcutaneous back pressure and injection site tissue resistance during large volume subcutaneous injection tolerability",
+      "glide force specification and acceptance criteria for prefilled syringe siliconization variability aging functionality",
+      "maximum acceptable thumb push force for manual injection of prefilled syringe human factors capability",
+      "injection time and force requirement for autoinjector spring design with high viscosity formulation needle gauge optimization",
+      "needle clogging of staked-in-needle pre-filled syringes mechanism of liquid entering the needle and solidification"
+    ],
+    "question": "Give me a brief idea for injectability assessment for parental drug product. If needed, please use the following information: 2.25mL syringe, 29G,1/2 inch needle, 2 mL injection volume, viscosity ~20cP (at 25C)\nWhat else should be considered when doing the assessment? What should be the acceptance criteria/threshold for BL/GF?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/give-me-a-brief-idea-b3a0e054"
+  },
   "/la-gestion-lectronique-des-rclamations-48d4f9c1": {
     "answered_at_utc": "2026-12-16T02:28:44.912Z",
     "first_seen_utc": "2026-12-16T02:37:07Z",
