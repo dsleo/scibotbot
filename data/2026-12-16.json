@@ -2481,6 +2481,103 @@
     ],
     "url": "https://sci-bot.ru/quel-point-le-son-intense-b5710e70"
   },
+  "/research-prompt-geochemical-behaviour-of-e590b992": {
+    "answered_at_utc": "2026-12-16T06:23:46.031Z",
+    "first_seen_utc": "2026-12-16T06:28:13Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s00128-025-04128-4",
+        "title": "Mobility and Bioavailability of Heavy Metals in Sediments Using the Sequential Extraction in Yeongsan River Basin, South Korea",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jhazmat.2021.126743",
+        "title": "Adsorption-desorption behavior of heavy metals in aquatic environments: Influence of sediment, water and metal ionic properties",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s10661-022-09975-w",
+        "title": "Dissolved oxygen drives the environmental behavior of heavy metals in coastal sediments",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s10653-024-01930-7",
+        "title": "Assessing the spatial distribution of elemental concentrations in surface sediments of Lake Victoria, Kenya: implications for ecological health and management",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/lre.12040",
+        "title": "Comparative spatial metal concentrations and partitioning in bottom sediments of two tropical freshwater lake basins, Kenya",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/0016-7037(92)90055-n",
+        "title": "The relative importance of manganese and iron oxides and organic matter in the sorption of trace metals by surficial lake sediments",
+        "year": 1992
+      },
+      {
+        "doi": "10.1016/j.chemosphere.2017.05.177",
+        "title": "Investigation of heavy metals release from sediment with bioturbation/bioirrigation",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.scitotenv.2007.04.001",
+        "title": "Geochemistry of trace metals in a fresh water sediment: Field results and diagenetic modeling",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/s0883-2927(01)00132-9",
+        "title": "Role of sediment composition in trace metal distribution in lake sediments",
+        "year": 2002
+      },
+      {
+        "doi": "10.1016/j.envres.2025.123057",
+        "title": "The impact of climate change on the flux and fate of metals in freshwater systems: Implications for metal exposure across different scales",
+        "year": 2025
+      },
+      {
+        "doi": "10.2166/wst.1993.0622",
+        "title": "Binding and Mobilization of Heavy Metals in Contaminated Sediments Affected by pH and Redox Potential",
+        "year": 1993
+      },
+      {
+        "doi": "10.1016/j.jes.2020.05.004",
+        "title": "In-situ observations of internal dissolved heavy metal release in relation to sediment suspension in lake Taihu, China",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s11356-023-26178-z",
+        "title": "Investigating the combined effects of pH changes and UV radiation exposure on dissolved metal-humate complexes: an important process in aquatic systems",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.scitotenv.2008.07.025",
+        "title": "Trace metal behaviour in estuarine and riverine floodplain soils and sediments: A review",
+        "year": 2009
+      }
+    ],
+    "queries": [
+      "Heavy metal speciation and geochemical partitioning in freshwater surface sediments using sequential extraction (BCR) and assessment of mobility and bioavailability",
+      "Sediments as secondary sources of heavy metals: redox-driven release and remobilisation from resuspended freshwater sediments under changing pH and oxygen conditions",
+      "Heavy metals in surface sediments of Lake Victoria and Winam Gulf Kenya: spatial distribution, enrichment and pollution indices",
+      "Iron and manganese oxyhydroxides control scavenging, coprecipitation and release of trace metals in lake sediments",
+      "Bioturbation, sediment resuspension and hydrodynamic disturbance control the release and redistribution of heavy metals in shallow lake sediments",
+      "Early diagenesis and recycling of trace metals between sediment and pore water in lake sediments: burial, remobilisation and authigenic sulphide formation",
+      "Grain size, clay mineralogy, cation exchange capacity and organic matter as controls on heavy metal concentrations in river and lake sediments",
+      "Temperature and warming increase heavy metal release and mobility from freshwater sediments during incubation experiments",
+      "Effect of pH, redox potential and salinity on the binding and mobilization of heavy metals in contaminated sediments",
+      "Complexation of trace metals with humic substances and dissolved organic carbon, and the role of carbonates and phosphates in controlling metal solubility in aquatic systems",
+      "Trace metal behaviour in estuarine and riverine floodplain soils and sediments: a review of the influence of redox, pH, salinity, temperature and organic matter",
+      "Homa Bay Lake Victoria Kenya sediment heavy metals contamination assessment"
+    ],
+    "question": "# RESEARCH PROMPT: GEOCHEMICAL BEHAVIOUR OF HEAVY METALS IN FRESHWATER SURFACE SEDIMENTS\n\nAct as an environmental geochemist and aquatic pollution researcher specialising in heavy-metal behaviour in freshwater sediments.\n\nPrepare a comprehensive, scientifically detailed literature review on the **geochemical behaviour, distribution, partitioning, mobility, retention and environmental fate of Cadmium (Cd), Lead (Pb), Chromium (Cr), Zinc (Zn), Nickel (Ni) and Copper (Cu) in freshwater surface sediments.**\n\nThe research should be suitable for an MSc in Environmental Chemistry and relevant to my study of heavy metals in the surface sediments of Homa Bay, Lake Victoria, Kenya.\n\n## 1. General behaviour of heavy metals\nExplain:\n- How heavy metals enter aquatic environments and accumulate in sediments.\n- Why sediments act as both sinks and secondary sources of metal contamination.\n- Metal transport from water to sediments.\n- Sediment–water interactions and metal partitioning.\n- Factors controlling metal accumulation, retention and release.\n\n## 2. Geochemical mechanisms\nExplain the processes controlling heavy-metal behaviour, including:\n- Adsorption and desorption.\n- Ion exchange.\n- Precipitation and dissolution.\n- Complexation and chelation with organic matter.\n- Coprecipitation and scavenging by Fe/Mn oxides.\n- Sediment diagenesis.\n- Bioturbation and sediment resuspension.\n\nFor each mechanism, explain how it occurs, the chemical reactions involved and its environmental significance.\n\n## 3. Physicochemical factors\nDiscuss how the following parameters influence metal mobility, accumulation, bioavailability and retention:\n\n- pH.\n- Redox potential (Eh).\n- Dissolved oxygen (DO).\n- Organic matter and dissolved organic carbon.\n- Sediment grain size.\n- Clay minerals and cation exchange capacity.\n- Iron and manganese oxides.\n- Temperature.\n- Electrical conductivity and salinity.\n- Carbonates and phosphates.\n- Hydrodynamic conditions.\n\nExplain how changes in each parameter affect metal behaviour, including relevant exceptions.\n\n#",
+    "topics": [
+      "Earth science",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/research-prompt-geochemical-behaviour-of-e590b992"
+  },
   "/review-about-natural-disasters-from-3001c0e6": {
     "answered_at_utc": "2026-12-16T05:00:39.805Z",
     "first_seen_utc": "2026-12-16T05:08:28Z",
