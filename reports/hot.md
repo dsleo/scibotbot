@@ -1,12 +1,12 @@
-# Hot topics: last 5d (580 askers, 754 asks) vs previous 14d (1208 askers, 1637 asks)
+# Hot topics: last 5d (613 askers, 801 asks) vs previous 14d (1177 askers, 1581 asks)
 
-Askers = pseudo-users (template campaigns and same-locale follow-ups citing the same paper count once); asks = every archived question, repeats included. Overdispersion fitted on 6 earlier windows: field/asks 0.017, field/surge 0.004, keyword/asks 0.384, keyword/surge 0.0, keyword/within 0.0, subfield/asks 0.107, subfield/surge 0.031, subfield/within 0.009, topic/asks 0.41, topic/surge 0.032, topic/within 0.0. BH q < 0.1. Each hit is reported at its deepest level; a broader concept appears on its own only if it stays significant without the askers of its flagged sub-concepts.
+Askers = pseudo-users (template campaigns and same-locale follow-ups citing the same paper count once); asks = every archived question, repeats included. Overdispersion fitted on 7 earlier windows: field/asks 0.018, field/surge 0.006, keyword/asks 0.373, keyword/surge 0.0, keyword/within 0.0, subfield/asks 0.102, subfield/surge 0.029, subfield/within 0.008, topic/asks 0.396, topic/surge 0.025, topic/within 0.0. BH q < 0.1. Each hit is reported at its deepest level; a broader concept appears on its own only if it stays significant without the askers of its flagged sub-concepts.
 
 ## Growing: field & subfield
 
 | concept | askers now | before | expected | lift | asks now | before | days | text support | q surge | q within | q asks |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Arts and Humanities | 49 | 65 | 31.42 | 1.56 | 56 | 72 | 5 | 48% | 0.088 |  | 0.072 |
+| Medicine › Pulmonary and Respiratory Medicine | 5 | 1 | 0.78 | 6.41 | 5 | 1 | 5 | 80% | 0.082 | 0.132 | 0.061 |
 
 Also above expectation, but only through the rows listed: Earth and Planetary Sciences › Geochemistry and Petrology (via Geological and Geochemical Analysis)
 
@@ -14,9 +14,8 @@ Also above expectation, but only through the rows listed: Earth and Planetary Sc
 
 | concept | askers now | before | expected | lift | asks now | before | days | text support | q surge | q within | q asks |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Earth and Planetary Sciences › Geochemistry and Petrology › Geological and Geochemical Analysis 🆕 | 4 | 0 | 0.24 | 16.68 | 4 | 0 | 3 | 50% | 0.002 | 0.246 |  |
-| Chemistry › Spectroscopy › Advanced NMR Techniques and Applications | 6 | 3 | 1.68 | 3.57 | 21 | 12 | 5 | 100% | 0.060 | 0.246 | 0.039 |
-| Medicine › Orthopedics and Sports Medicine › Sports Performance and Training | 9 | 7 | 3.6 | 2.5 | 9 | 16 | 4 | 67% | 0.088 | 0.246 | 0.382 |
+| Earth and Planetary Sciences › Geochemistry and Petrology › Geological and Geochemical Analysis 🆕 | 4 | 0 | 0.26 | 15.37 | 4 | 0 | 3 | 50% | 0.003 | 0.252 |  |
+| Chemistry › Spectroscopy › Advanced NMR Techniques and Applications | 5 | 2 | 1.3 | 3.84 | 20 | 11 | 4 | 100% | 0.061 | 0.252 | 0.026 |
 
 ## Methods rising within their field
 
@@ -26,13 +25,15 @@ _nothing significant_
 
 | concept | askers now | before | expected | lift | asks now | before | days | text support | q surge | q within | q asks |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Mathematics › Applied Mathematics › Mathematical and Theoretical Epidemiology and Ecology Models 🆕 | 2 | 0 | 0.24 | 8.34 | 8 | 0 | 3 | 86% |  |  | 0.000 |
-| Medicine › Rehabilitation › Stroke Rehabilitation and Recovery › neuroplasticity (subject) 🆕 | 3 | 0 | 0.24 | 12.51 | 5 | 0 | 3 | 80% | 0.012 | 0.025 | 0.000 |
-| Mathematics › Applied Mathematics › Mathematical and Theoretical Epidemiology and Ecology Models › antiretroviral therapy (subject) 🆕 | 1 | 0 | 0.24 | 4.17 | 5 | 0 | 3 | 100% |  |  | 0.000 |
-| Engineering › Industrial and Manufacturing Engineering › Vehicle Routing Optimization Methods › vehicle routing (subject) 🆕 | 2 | 0 | 0.24 | 8.34 | 5 | 0 | 3 | 100% |  |  | 0.000 |
-| Agricultural and Biological Sciences › Aquatic Science › Fish Biology and Ecology Studies | 3 | 1 | 0.72 | 4.17 | 7 | 1 | 3 | 86% | 0.088 | 0.147 | 0.002 |
-| Chemistry › Spectroscopy › Advanced NMR Techniques and Applications | 6 | 3 | 1.68 | 3.57 | 21 | 12 | 5 | 100% | 0.060 | 0.246 | 0.039 |
-| Agricultural and Biological Sciences › Aquatic Science › Marine and fisheries research | 3 | 6 | 3.12 | 0.96 | 11 | 6 | 3 | 100% | 0.591 | 0.562 | 0.052 |
-| Engineering › Industrial and Manufacturing Engineering › Vehicle Routing Optimization Methods | 2 | 2 | 1.2 | 1.67 | 5 | 2 | 3 | 100% |  |  | 0.066 |
-| Chemistry › Spectroscopy | 7 | 6 | 3.12 | 2.24 | 23 | 16 | 5 | 100% | 0.395 | 0.406 | 0.091 |
+| Mathematics › Applied Mathematics › Mathematical and Theoretical Epidemiology and Ecology Models 🆕 | 2 | 0 | 0.26 | 7.69 | 8 | 0 | 3 | 100% |  |  | 0.000 |
+| Medicine › Rehabilitation › Stroke Rehabilitation and Recovery › neuroplasticity (subject) 🆕 | 3 | 0 | 0.26 | 11.53 | 5 | 0 | 3 | 80% | 0.012 | 0.018 | 0.000 |
+| Mathematics › Applied Mathematics › Mathematical and Theoretical Epidemiology and Ecology Models › antiretroviral therapy (subject) 🆕 | 1 | 0 | 0.26 | 3.84 | 5 | 0 | 3 | 100% |  |  | 0.000 |
+| Agricultural and Biological Sciences › Aquatic Science › Fish Biology and Ecology Studies | 3 | 1 | 0.78 | 3.84 | 7 | 1 | 3 | 100% | 0.108 | 0.161 | 0.003 |
+| Energy › Fuel Technology › Oil and Gas Production Techniques › progressive cavity pump (subject) | 1 | 2 | 1.3 | 0.77 | 9 | 2 | 3 | 100% |  |  | 0.003 |
+| Energy › Fuel Technology › Oil and Gas Production Techniques | 1 | 2 | 1.3 | 0.77 | 9 | 2 | 3 | 100% |  |  | 0.004 |
+| Engineering › Biomedical Engineering › Muscle activation and electromyography studies | 3 | 1 | 0.78 | 3.84 | 5 | 1 | 4 | 80% | 0.108 | 0.187 | 0.016 |
+| Computer Science › Software › Logic, programming, and type systems | 1 | 1 | 0.78 | 1.28 | 7 | 2 | 2 | 75% |  |  | 0.016 |
+| Chemistry › Spectroscopy › Advanced NMR Techniques and Applications | 5 | 2 | 1.3 | 3.84 | 20 | 11 | 4 | 100% | 0.061 | 0.252 | 0.026 |
+| Agricultural and Biological Sciences › Aquatic Science › Marine and fisheries research | 3 | 6 | 3.38 | 0.89 | 11 | 6 | 3 | 100% | 0.665 | 0.559 | 0.042 |
+| Chemistry › Spectroscopy | 6 | 5 | 2.86 | 2.1 | 22 | 15 | 4 | 100% | 0.645 | 0.490 | 0.061 |
 
