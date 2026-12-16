@@ -391,6 +391,145 @@
     ],
     "url": "https://sci-bot.ru/for-my-presentation-i-need-b5bdcd78"
   },
+  "/literature-search-hydraulic-performance-and-f9247aee": {
+    "answered_at_utc": "2026-12-16T02:03:27.288Z",
+    "first_seen_utc": "2026-12-16T02:07:46Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.2118/84137-ms",
+        "title": "New Approach for Modeling Progressive Cavity Pumps Performance",
+        "year": 2003
+      },
+      {
+        "doi": "10.2118/165881-ms",
+        "title": "Theoretical Prediction on the Volumetric Efficiency of Progressive Cavity Pumps via Finite Element Simulations with a Fluid-Solid Interaction Model",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.petrol.2020.108121",
+        "title": "Modeling the performance of progressive cavity pump under downhole conditions",
+        "year": 2021
+      },
+      {
+        "doi": "10.2118/77730-ms",
+        "title": "Experimental Study of Two-Phase Pumping in a Progressive Cavity Pump Metal to Metal",
+        "year": 2002
+      },
+      {
+        "doi": "10.1155/2018/3696930",
+        "title": "Analytical Model for the Flow in Progressing Cavity Pump with the Metallic Stator and Rotor in Clearance Fit",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.petrol.2011.05.008",
+        "title": "A computational model for the flow within rigid stator progressing cavity pumps",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.petrol.2021.108402",
+        "title": "Modeling pressure pulsation and backflow in progressing cavity pumps with deformable stator",
+        "year": 2021
+      },
+      {
+        "doi": "10.2118/165650-ms",
+        "title": "A Computational Model for Analysis of Fluid-Structure Interaction within Elastomeric Progressing Cavity Pumps",
+        "year": 2013
+      },
+      {
+        "doi": "10.2118/114110-ms",
+        "title": "Computational Modeling of the Three-Dimensional Flow in a Metallic Stator Progressing Cavity Pump",
+        "year": 2008
+      },
+      {
+        "doi": "10.1088/1757-899x/493/1/012133",
+        "title": "A Study on the Axial Flow of a Metal Progressing Cavity Pump",
+        "year": 2019
+      },
+      {
+        "doi": "10.2118/37455-ms",
+        "title": "Progressing Cavity (PC) Pump Design Optimization for Abrasive Applications",
+        "year": 1997
+      },
+      {
+        "doi": "10.1016/j.petrol.2013.04.014",
+        "title": "Three dimensional dynamics simulation of progressive cavity pump with stator of even thickness",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.petrol.2015.07.026",
+        "title": "Numerical investigation of contact stress between rotor and stator in a two-lead progressing cavity pump",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/s0262-1762(13)70275-x",
+        "title": "Correcting for heavy oil viscosity",
+        "year": 2013
+      },
+      {
+        "doi": "10.24887/0028-2448-2021-3-106-109",
+        "title": "Study of changes in the properties of butadiene-nitrile elastomers for progressing cavity pumps",
+        "year": 2021
+      },
+      {
+        "doi": "10.1088/1757-899x/1009/1/012003",
+        "title": "Study of the stator geometry for a Moineau pump",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/pc52310.2021.9447511",
+        "title": "Adaptive flow rate calculation for progressing cavity pumps",
+        "year": 2021
+      },
+      {
+        "doi": "10.2118/136546-ms",
+        "title": "Case History of a Successful Progressing Cavity Pump Application in an Extremely Low Pressure Environment",
+        "year": 2010
+      },
+      {
+        "doi": "10.2118/189732-ms",
+        "title": "Case Study: Enhancing PCP Performance through the Complex Failure Analysis of more than 200 Wells",
+        "year": 2018
+      },
+      {
+        "doi": "10.2118/178924-pa",
+        "title": "A 3D Transient Model for the Multiphase Flow in a Progressing-Cavity Pump",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/s0262-1762(05)70669-6",
+        "title": "Performance factors for progressing cavity pumps",
+        "year": 2005
+      }
+    ],
+    "queries": [
+      "Hydraulic performance and slip modeling in progressive cavity pumps: volumetric efficiency and flow rate versus differential pressure",
+      "Experimental study of progressive cavity pump performance with different fluid viscosities on a test bench: flow rate, torque and efficiency",
+      "Analytical model for single-lobe progressive cavity pump slippage through rectangular channels considering roughness",
+      "Computational fluid dynamics simulation of internal leakage and pressure distribution inside a progressive cavity pump with elastomeric stator",
+      "Dimensionless empirical model for progressing cavity pump performance prediction of flow rate and pressure drop",
+      "Friction torque and mechanical efficiency of progressing cavity pump with elastomeric stator interference fit",
+      "Simplified analytical model for the flow in progressing cavity pumps with slippage channel dimensions obtained from numerical simulation",
+      "Effect of wear and clearance growth on the volumetric efficiency of progressing cavity pumps in oil wells",
+      "Experimental measurement of pressure distribution along consecutive cavities of a progressing cavity pump with pressure transducers",
+      "Eccentric screw pump Moineau pump performance with non-Newtonian fluids experimental characteristic curves",
+      "Experimental test loop study of progressing cavity pump slippage with water and lubricating oil to validate a semi-analytical model",
+      "Review of progressing cavity pump technology for artificial lift: modeling, design and operation challenges",
+      "Single-lobe progressing cavity pump hydraulic torque and volumetric efficiency laboratory bench measurements",
+      "Finite element analysis of rotor-stator contact and elastomer stator deformation in a progressing cavity pump and its effect on pump flow rate",
+      "Correction and calibration of progressing cavity pump characteristic curves for viscosity, speed and gas content in field applications",
+      "Leakage flow through the clearance of a Moineau motor with single-lobe rotor and two-lobe stator considering Couette and pressure-driven flow",
+      "Theoretical pump rate calculation for progressive cavity pumps using hypocycloid geometry and experimental validation",
+      "Field case history of progressive cavity pump performance in heavy oil wells with sand and gas: monitoring volumetric efficiency decline",
+      "Numerical simulation of gas-liquid two-phase flow inside a progressive cavity pump and its effect on volumetric efficiency",
+      "Progressing cavity pump performance when handling non-Newtonian shear-thinning fluids such as polymer solutions"
+    ],
+    "question": "Literature search: hydraulic performance and slip modeling in progressive cavity pumps (PCP), also called progressing cavity pumps, Moineau pumps, single-screw or eccentric screw pumps. Find and list as many relevant documents as you can find: journal articles, conference papers (SPE, ASME, IOP, etc.), theses, experimental and laboratory test reports, field test data, empirical studies and case histories.\n\nSCOPE:\n- Flow rate, displacement, volumetric efficiency, pump curves (flow vs differential pressure)\n- Slip models: Couette and Poiseuille slip, longitudinal and transverse leakage\n- Effect of speed, viscosity, interference, stage count and pressure on slip\n- Pressure distribution along stages, pressure pulsation, backflow\n- Mechanical and total efficiency, hydraulic and friction torque, power\n- Test bench measurements with water, oils and non-Newtonian fluids\n- Performance prediction, curve calibration and correction methods\n\nSTRICT EXCLUSION:\nOnly single-lobe rotor / two-lobe stator geometry (lobe ratio 1:2). Exclude multi-lobe designs (2:3, 3:4 or higher); include papers comparing lobe ratios only if 1:2 results are reported separately. Exclude twin-screw, triple-screw, gear and rotary lobe pumps.\n\nOUTPUT:\nPart A, verified: numbered list grouped by subtopic. For each: authors, year, title, journal or conference, DOI (mandatory when available), document type (experimental, numerical, analytical, field data, review) and one sentence on key findings, with measured values where available.\nPart B, further leads: relevant documents found in search but not read in full, with authors, year, title and DOI.\nNo duplicates. Do not invent references.",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/literature-search-hydraulic-performance-and-f9247aee"
+  },
   "/tell-me-about-centrality-in-e54a5130": {
     "answered_at_utc": "2026-12-16T01:07:18.298Z",
     "first_seen_utc": "2026-12-16T01:36:52Z",
