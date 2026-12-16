@@ -4605,6 +4605,111 @@
     ],
     "url": "https://sci-bot.ru/hplc-and-uhplc-for-practicing-b1cd7f53"
   },
+  "/i-am-writing-a-bachelors-3401a889": {
+    "answered_at_utc": "2026-12-16T21:05:27.506Z",
+    "first_seen_utc": "2026-12-16T21:34:15Z",
+    "lang": "it",
+    "papers": [
+      {
+        "doi": "10.1016/j.jtherbio.2014.10.008",
+        "title": "Nest temperatures in a loggerhead nesting beach in Turkey is more determined by sea surface than air temperature",
+        "year": 2015
+      },
+      {
+        "doi": "10.1002/joc.5801",
+        "title": "Accounting for missing data in monthly temperature series: Testing rule‐of‐thumb omission of months with missing values",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.ecolmodel.2017.09.022",
+        "title": "Sex ratio estimates for species with temperature-dependent sex determination differ according to the proxy used",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.ecolind.2020.107229",
+        "title": "Heed the data gap: Guidelines for using incomplete datasets in annual stream temperature analyses",
+        "year": 2021
+      },
+      {
+        "doi": "10.1002/ece3.11133",
+        "title": "Green and Hawksbill Sea turtles of Eastern Atlantic: New insights into a globally important rookery in the Gulf of Guinea",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41558-017-0060-2",
+        "title": "Best practices for reporting climate data in ecology",
+        "year": 2018
+      },
+      {
+        "doi": "10.1046/j.1365-2486.2003.00606.x",
+        "title": "Climate change and sea turtles: a 150‐year reconstruction of incubation temperatures at a major marine turtle rookery",
+        "year": 2003
+      },
+      {
+        "doi": "10.1111/gcb.16952",
+        "title": "Short‐term resilience to climate‐induced temperature increases for equatorial sea turtle populations",
+        "year": 2023
+      },
+      {
+        "doi": "10.1002/ece3.7105",
+        "title": "Climate effects on nesting phenology in Nebraska turtles",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.gecco.2024.e02866",
+        "title": "Reconstructed and projected beach temperatures reveal where flatback turtles are most at risk from climate change",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/ddi.12527",
+        "title": "Neglected issues in using weather and climate information in ecology and biogeography",
+        "year": 2017
+      },
+      {
+        "doi": "10.1175/1520-0442(1999)012<1524:teodgo>2.0.co;2",
+        "title": "The Effects of Data Gaps on the Calculated Monthly Mean Maximum and Minimum Temperatures in the Continental United States: A Spatial and Temporal Study",
+        "year": 1999
+      },
+      {
+        "doi": "10.1016/j.ejrh.2015.07.008",
+        "title": "Stream temperature data collection standards for Alaska: Minimum standards to generate data useful for regional-scale analyses",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.jembe.2009.11.003",
+        "title": "Past, current and future thermal profiles of green turtle nesting grounds: Implications from climate change",
+        "year": 2010
+      },
+      {
+        "doi": "10.1175/bams-d-11-00197.1",
+        "title": "NOAA's 1981–2010 U.S. Climate Normals: An Overview",
+        "year": 2012
+      }
+    ],
+    "queries": [
+      "sea turtle nest incubation temperature estimated from air temperature weather station data logger missing days",
+      "Nests where more than 10 percent of daily mean temperature values were missing during the incubation period were excluded from the analysis",
+      "Data completeness threshold for computing mean temperature over a period: how many missing daily observations are acceptable",
+      "air temperature from nearest meteorological station used as proxy for sand temperature at nest depth to estimate sea turtle hatchling sex ratio",
+      "green turtle Chelonia mydas nesting season hatching success São Tomé Gulf of Guinea rookery",
+      "turtle nests with incomplete temperature records excluded when computing mean incubation temperature from weather station air temperature data",
+      "Recommendations for ecologists on how much missing weather data is tolerable when averaging temperature over a period",
+      "applying the WMO rule that monthly means are not computed when more than five daily values are missing in ecological analysis of temperature effects on organisms",
+      "long-term air temperature records from airport weather stations used to reconstruct sand temperature and hatchling sex ratios of sea turtles over decades",
+      "periods with less than 80 percent of daily temperature data available were excluded before calculating the mean temperature for that period",
+      "NOAA Global Summary of the Day airport weather station daily temperature data used to relate nesting phenology of turtles to temperature",
+      "proxy indicators of sand temperature using air temperature to project impacts of global warming on sea turtles northern Australia",
+      "requiring at least 70 to 80 percent of daily temperature observations present before computing annual thermal statistics quality control criteria stream temperature database",
+      "missing daily air temperature values were filled by interpolation between adjacent days before averaging over the incubation period of reptile nests",
+      "definition of the standard WMO climate normal how monthly normals are computed from daily data with incomplete months"
+    ],
+    "question": "I am writing a bachelor's thesis on sea turtle nesting (green and hawksbill turtles) on São Tomé island. For each nest I calculate the mean daily AIR temperature over that nest's own incubation period (from laying to hatching), using one weather station (airport, NOAA GSOD daily data). Some days are missing from the station record.\n\nI need peer-reviewed studies that state an explicit criterion for how many missing days are acceptable when averaging daily temperature over a period, and that justify it. Priority:\n1. Sea turtle or reptile studies that use air temperature (or weather station data) as a proxy for nest or sand temperature during incubation.\n2. Other ecological studies (birds, insects, plants, phenology) that average daily weather station data over individual or variable-length periods.\n3. Climatological standards for data completeness (e.g. WMO guidelines) that ecological studies cite.\n\nFor each study give: full reference, the exact criterion (e.g. \"excluded if more than X days missing\" or \"at least Y% of days\"), the sentence where it appears with page number, how the authors justify it, and whether they test how sensitive their results are to the threshold. Only include studies you can verify exist, with DOI or link. Say clearly if no explicit criterion is found.",
+    "topics": [
+      "Earth science",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/i-am-writing-a-bachelors-3401a889"
+  },
   "/i-got-a-thought-in-003c50d4": {
     "answered_at_utc": "2026-12-16T12:37:49.972Z",
     "first_seen_utc": "2026-12-16T12:41:44Z",
