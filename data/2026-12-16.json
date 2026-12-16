@@ -1003,6 +1003,87 @@
     ],
     "url": "https://sci-bot.ru/tu-es-un-assistant-de-ddaa2ca2"
   },
+  "/verify-4-citing-claims-from-8afe20f3": {
+    "answered_at_utc": "2026-12-16T03:16:15.345Z",
+    "first_seen_utc": "2026-12-16T03:17:27Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1126/sciadv.abg3815",
+        "title": "Activation mechanism of\n                    Drosophila\n                    cryptochrome through an allosteric switch",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/nature10618",
+        "title": "Structure of full-length Drosophila cryptochrome",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/s0960-9822(01)00656-x",
+        "title": "Redox Potential",
+        "year": 2002
+      },
+      {
+        "doi": "10.1038/nature08719",
+        "title": "Animal cryptochromes mediate magnetoreception by an unconventional photochemical mechanism",
+        "year": 2010
+      },
+      {
+        "doi": "10.1073/pnas.1606610113",
+        "title": "Changes in active site histidine hydrogen bonding trigger cryptochrome activation",
+        "year": 2016
+      },
+      {
+        "doi": "10.1021/acs.jpclett.0c00625",
+        "title": "Structural Explanations of Flavin Adenine Dinucleotide Binding in Drosophila melanogaster Cryptochrome",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s42003-021-01766-2",
+        "title": "Tuning flavin environment to detect and control light-induced conformational switching in Drosophila cryptochrome",
+        "year": 2021
+      },
+      {
+        "doi": "10.1073/pnas.1313336110",
+        "title": "Flavin reduction activates\n            Drosophila\n            cryptochrome",
+        "year": 2013
+      },
+      {
+        "doi": "10.1039/c8cp04671a",
+        "title": "The sacrificial inactivation of the blue-light photosensor cryptochrome from Drosophila melanogaster",
+        "year": 2018
+      },
+      {
+        "doi": "10.1177/0748730419878290",
+        "title": "Drosophila Cryptochrome: Variations in Blue",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.cell.2013.05.011",
+        "title": "Structures of Drosophila Cryptochrome and Mouse Cryptochrome1 Provide Insight into Circadian Function",
+        "year": 2013
+      },
+      {
+        "doi": "10.1126/sciadv.aaw1531",
+        "title": "Photoactivation of\n            Drosophila melanogaster\n            cryptochrome through sequential conformational transitions",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "Which dCRY mutants R381A and D410N abolish light-dependent activation of Drosophila cryptochrome?",
+      "Does the cry-b mutation of Drosophila cryptochrome correspond to an amino acid substitution in the flavin binding pocket?",
+      "Asp410 and Arg381 of Drosophila cryptochrome are required for light-induced conformational change and interaction with Timeless",
+      "The cry-b allele of Drosophila cryptochrome carries the D410N missense mutation in the FAD binding pocket",
+      "Structures of Drosophila cryptochrome and mouse cryptochrome 1 illuminate how the C-terminal tail is released for circadian function",
+      "Intramolecular electron transfer from the adenine moiety of FAD to the flavin ring in Drosophila cryptochrome photoreduction"
+    ],
+    "question": "Verify 4 citing claims from Wang, Veglia, Zhong, and Gao (2021), Sci. Adv. 7(25):eabg3815 (DOI: 10.1126/sciadv.abg3815) against each cited full text. For each, give: (a) verdict (Supported, Partially supported, Contradicted, or Misattributed), (b) verbatim quotes with section/page, and (c) what the source actually reports. If full text is unavailable, state UNREADABLE IN FULL and do not guess.\n\n1. Methods (System setup): \"We used the crystal structure of the full-length Drosophila cryptochrome (Protein Data Bank ID: 4GU5) (14) as the template and changed the charge state of the FAD cofactor according to the three charge-state models.\"\nRef. 14: Zoltowski et al., Nature 480, 396-399 (2011), DOI: 10.1038/nature10618.\n\n2. Discussion: \"The critical role of the Arg381-Asp410 salt bridge as an allosteric switch is consistent with experimental findings: The R381A/D410N double mutation renders the protein nonresponsive to light radiation (24).\"\nRef. 24: Froy, Chang, and Reppert, Curr. Biol. 12, 147-152 (2002), DOI: 10.1016/s0960-9822(01)00656-x.\n\n3. Introduction: \"The ET reaction can also take place competitively from other sites, including the adenine (Ade) moiety of FAD and Trp536 in the CTT helix (19).\"\nRef. 19: Gegear et al., Nature 463, 804-807 (2010), DOI: 10.1038/nature08719.\n\n4. Discussion: \"A previous computational study of dCRY found a Trp536 flip within 25 ns in the (FAD)ox state, proposed as the initial dCRY activation (22).\"\nRef. 22: Ganguly et al., Proc. Natl. Acad. Sci. U.S.A. 113, 10073-10078 (2016), DOI: 10.1073/pnas.1606610113.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/verify-4-citing-claims-from-8afe20f3"
+  },
   "/what-is-known-about-the-70e2abd9": {
     "answered_at_utc": "2026-12-16T01:17:34.171Z",
     "first_seen_utc": "2026-12-16T01:36:52Z",
