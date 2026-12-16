@@ -5819,6 +5819,126 @@
     ],
     "url": "https://sci-bot.ru/link-between-undiagnosed-adhd-and-dd803f88"
   },
+  "/literature-search-all-metal-pcps-23145d0a": {
+    "answered_at_utc": "2026-12-16T22:05:52.253Z",
+    "first_seen_utc": "2026-12-16T22:25:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.2523/97796-ms",
+        "title": "Development Status of a Metal Progressing Cavity Pump for Heavy Oil and Hot \nProduction Wells",
+        "year": 2005
+      },
+      {
+        "doi": "10.2118/165668-ms",
+        "title": "Technical Challenges and Learnings from a High Temperature Metallic Progressing Cavity Pump Test",
+        "year": 2013
+      },
+      {
+        "doi": "10.2118/184175-ms",
+        "title": "Field Performance and Technology Update of All Metal Progressing Cavity Pumps Deployed in Thermal Processes",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s40430-025-05563-4",
+        "title": "Multi-objective optimization of the structural parameters of an all-metal progressive cavity pump based on Grey-Taguchi relational analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1155/2018/3696930",
+        "title": "Analytical Model for the Flow in Progressing Cavity Pump with the Metallic Stator and Rotor in Clearance Fit",
+        "year": 2018
+      },
+      {
+        "doi": "10.1021/acsomega.0c01094",
+        "title": "Study on Speed and Clearance Optimization of All-Metal Progressing Cavity Pumps: Experiment and Simulation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1088/1757-899x/493/1/012133",
+        "title": "A Study on the Axial Flow of a Metal Progressing Cavity Pump",
+        "year": 2019
+      },
+      {
+        "doi": "10.2118/0708-0070-jpt",
+        "title": "First Metal-PCP SAGD Field Test Shows Promise for Heavy-Oil Hot Production",
+        "year": 2008
+      },
+      {
+        "doi": "10.2118/117493-ms",
+        "title": "Quest to Validate and Define Performance for the High Volume Metallic Stator PCP at 250°C",
+        "year": 2008
+      },
+      {
+        "doi": "10.2118/77730-ms",
+        "title": "Experimental Study of Two-Phase Pumping in a Progressive Cavity Pump Metal to Metal",
+        "year": 2002
+      },
+      {
+        "doi": "10.2118/150419-ms",
+        "title": "Complex Fluid Flow and Mechanical Modeling of Metal Progressing Cavity Pumps PCP's",
+        "year": 2011
+      },
+      {
+        "doi": "10.1155/2020/7204859",
+        "title": "Analysis of Leakage Model of All-Metal Screw Pump",
+        "year": 2020
+      },
+      {
+        "doi": "10.2118/110479-ms",
+        "title": "World's First Metal PCP SAGD Field Test Shows Promising Artificial-Lift Technology for Heavy-Oil Hot Production: Joslyn Field Case",
+        "year": 2007
+      },
+      {
+        "doi": "10.2118/149944-ms",
+        "title": "Succesful Application of Metal PCP Rechnology to Maximize Oil Recovery in SAGD Process",
+        "year": 2011
+      },
+      {
+        "doi": "10.24887/0028-2448-2021-3-106-109",
+        "title": "Study of changes in the properties of butadiene-nitrile elastomers for progressing cavity pumps",
+        "year": 2021
+      },
+      {
+        "doi": "10.2118/122596-ms",
+        "title": "Producing Heavy Oil by Thermal Progressive Cavity Pump in Steam Stimulation Process",
+        "year": 2009
+      },
+      {
+        "doi": "10.1115/1.4006745",
+        "title": "A New Pump Application in Heavy Oil Recovery",
+        "year": 2012
+      },
+      {
+        "doi": "10.2118/114110-ms",
+        "title": "Computational Modeling of the Three-Dimensional Flow in a Metallic Stator Progressing Cavity Pump",
+        "year": 2008
+      },
+      {
+        "doi": "10.4028/www.scientific.net/amr.655-657.372",
+        "title": "Numerical Simulation of Single Metal Progressive Cavity Pump",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "all-metal progressing cavity pump high temperature thermal recovery SAGD steam",
+      "leakage flow model of metal-to-metal progressing cavity pump with clearance between rotor and stator",
+      "high temperature elastomer stator progressing cavity pump temperature limit thermal well field trial",
+      "progressing cavity pump run life failure analysis statistics heavy oil thermal field wells",
+      "flow loop testing metallic progressing cavity pump SAGD high temperature performance C-FER ConocoPhillips",
+      "thermal expansion deformation of stator and rotor clearance variation in all metal progressing cavity pump at high temperature",
+      "all metal progressing cavity pump field application cyclic steam stimulation heavy oil operating experience",
+      "World's first metal PCP SAGD field test Joslyn field case artificial lift heavy oil hot production",
+      "development of high temperature elastomer stator PCP for thermal wells research and development hydrogenated nitrile",
+      "metal screw pump application in steam stimulation heavy oil wells China Liaohe oilfield lifting technology test",
+      "numerical simulation of all metal progressing cavity pump performance under high temperature thermal recovery conditions steam"
+    ],
+    "question": "Literature search: all-metal PCPs and high-temperature / thermal applications in progressive cavity pumps (PCP), also called progressing cavity pumps, Moineau pumps, single-screw or eccentric screw pumps. Find and list as many relevant documents as you can find: journal articles, conference papers (SPE, ASME, IOP, etc.), theses, experimental and laboratory test reports, field test data, empirical studies and case histories.\n\nSCOPE:\n- All-metal (metal-to-metal) PCP design, clearance fit, materials\n- Thermal recovery: SAGD, CSS, steam flooding, steam breakthrough\n- High-temperature elastomer PCPs and temperature limits\n- Thermal expansion of rotor and stator, fit at temperature\n- Leakage, volumetric efficiency and flow modeling of metallic pairs\n- High-temperature flow loop tests and field trials\n- Run life, failure modes and wear in thermal wells\n\nSTRICT EXCLUSION:\nOnly single-lobe rotor / two-lobe stator geometry (lobe ratio 1:2). Exclude multi-lobe designs (2:3, 3:4 or higher); include papers comparing lobe ratios only if 1:2 results are reported separately. Exclude twin-screw, triple-screw, gear and rotary lobe pumps.\n\nOUTPUT:\nPart A, verified: numbered list grouped by subtopic. For each: authors, year, title, journal or conference, DOI (mandatory when available), document type (experimental, numerical, analytical, field data, review) and one sentence on key findings, with measured values where available.\nPart B, further leads: relevant documents found in search but not read in full, with authors, year, title and DOI.\nNo duplicates. Do not invent references.",
+    "topics": [
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/literature-search-all-metal-pcps-23145d0a"
+  },
   "/literature-search-drive-train-torque-56941b9a": {
     "answered_at_utc": "2026-12-16T10:14:13.807Z",
     "first_seen_utc": "2026-12-16T10:21:38Z",
@@ -10999,6 +11119,98 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/what-is-known-in-the-248b4312"
+  },
+  "/what-litterature-exists-on-dehumanizing-e9191065": {
+    "answered_at_utc": "2026-12-16T22:19:48.985Z",
+    "first_seen_utc": "2026-12-16T22:25:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1075/jlp.7.2.o1sto",
+        "title": "Dehumanisation in language and thought",
+        "year": 2008
+      },
+      {
+        "doi": "10.1080/15027570.2023.2300225",
+        "title": "An Unethical War on Language Requires an Ethical Language of War",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/01434632.2024.2428491",
+        "title": "Anti-Semitism and the holocaust: language, rhetoric and the traditions of hatred",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.tics.2021.12.003",
+        "title": "Dehumanization: trends, insights, and challenges",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.langcom.2024.12.003",
+        "title": "Slurs and speech acts",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/17539153.2022.2056959",
+        "title": "The emergence of “extremism”: exposing the violent discourse and language of “radicalization”",
+        "year": 2022
+      },
+      {
+        "doi": "10.1111/aman.13271",
+        "title": "Dehumanization in War and Peace: Encounters with Lebanon's Ex‐Militia Fighters",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/13623699.2024.2319571",
+        "title": "The morality of the laws of war: war, law and murder",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.langcom.2013.03.008",
+        "title": "How to do things with slurs: Studies in the way of derogatory words",
+        "year": 2013
+      },
+      {
+        "doi": "10.1177/0261927x20967394",
+        "title": "The Language of Derogation and Hate: Functions, Consequences, and Reappropriation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1177/1750635210360082",
+        "title": "‘The vermin have struck again’: dehumanizing the enemy in post 9/11 media representations",
+        "year": 2010
+      },
+      {
+        "doi": "10.1075/jlp.13.2.02mus",
+        "title": "Metaphoricalparasitesand “parasitic” metaphors",
+        "year": 2014
+      },
+      {
+        "doi": "10.1017/psrm.2020.58",
+        "title": "Human or not? Political rhetoric and foreign policy attitudes",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/1060586x.2025.2562874",
+        "title": "Research on language in wartime: a critical ethnographic sociolinguistic approach",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Dehumanizing language used to describe enemies in war and its philosophical and ethical implications",
+      "Metaphor and euphemism in military language justifying killing in war: a philosophical analysis of war rhetoric",
+      "Genocidal language games and dehumanizing speech acts: how speech makes mass violence possible",
+      "Speech act theory and propaganda: how political language constructs the enemy as subhuman in wartime discourse",
+      "The ontology of enmity: Arendt, Levinas and the ethics of recognizing the enemy as human in war",
+      "Doing things with words: how hate speech and derogatory labels subordinate and silence their targets",
+      "Framing the enemy as vermin or animal: metaphors of infestation and disease in war propaganda discourse analysis"
+    ],
+    "question": "What litterature exists on dehumanizing language regarding enemies in a military context, when seen from the perspective of language philosophy?",
+    "topics": [
+      "Language",
+      "Philosophy"
+    ],
+    "url": "https://sci-bot.ru/what-litterature-exists-on-dehumanizing-e9191065"
   },
   "/what-research-has-covered-the-72d92c0a": {
     "answered_at_utc": "2026-12-16T04:51:49.138Z",
