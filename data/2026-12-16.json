@@ -2904,6 +2904,129 @@
     ],
     "url": "https://sci-bot.ru/i-want-to-start-phd-c5548700"
   },
+  "/investigate-camera-free-indoor-object-2d61eff2": {
+    "answered_at_utc": "2026-12-16T11:36:42.685Z",
+    "first_seen_utc": "2026-12-16T11:41:26Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/sas60918.2024.10636597",
+        "title": "Object Classification using Ultra Low Resolution Time-of-Flight Sensor and Tiny Convolutional Neural Network",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/iciea61579.2024.10665115",
+        "title": "Indoor Human Activity Perception Based on Infrared Thermopile Array Sensor",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/ecti-con64996.2025.11100488",
+        "title": "An Investigation of Material Classification Using 60 GHz mmWave FMCW Radar and Feature Selection-Based Machine Learning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/ccra.2018.8588139",
+        "title": "Low-cost recognition and classification system based on LIDAR sensors",
+        "year": 2018
+      },
+      {
+        "doi": "10.3390/s21041036",
+        "title": "Sensor Fusion and Convolutional Neural Networks for Indoor Occupancy Prediction Using Multiple Low-Cost Low-Resolution Heat Sensor Data",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.enbuild.2021.111390",
+        "title": "A zone-level occupancy counting system for commercial office spaces using low-resolution time-of-flight sensors",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s11042-023-15700-7",
+        "title": "Human body recognition based on the sparse point cloud data from MIMO millimeter-wave radar for smart home",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/jsen.2021.3049311",
+        "title": "Occupancy Estimation Using Thermal Imaging Sensors and Machine Learning Algorithms",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/icaice68195.2025.11382541",
+        "title": "A Generalized TinyML Workflow for Energy-Efficient Hand Gesture Recognition on ESP32S3",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/bsn66969.2025.11337584",
+        "title": "Smart Cane with ToF-Based Obstacle Detection and Multimodal Feedback for Visually Impaired Users",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/iscas58744.2024.10557968",
+        "title": "Learning-Based Human Detection via Radar for Dynamic and Cluttered Indoor Environments",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/978-3-031-25072-9_46",
+        "title": "Privacy-Preserving Person Detection Using Low-Resolution Infrared Cameras",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/imtc.2001.929501",
+        "title": "Classification of indoor environment using only one ultrasonic sensor",
+        "year": null
+      },
+      {
+        "doi": "10.1038/s41597-024-03678-2",
+        "title": "Introducing an indoor object classification dataset including sparse point clouds from mmWave radar",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/taes.2014.140301",
+        "title": "Radar signatures of furniture elements",
+        "year": 2015
+      },
+      {
+        "doi": "10.1038/s41597-024-03678-2",
+        "title": "Introducing an indoor object classification dataset including sparse point clouds from mmWave radar",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/mass58611.2023.00078",
+        "title": "Human-Computer Interactions Using Low-cost Millimeter Wave Radar Sensors",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/sa47457.2019.8938046",
+        "title": "Multi-Sensor-Fusion System for People Counting Applications",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "camera-free indoor object classification using multizone time-of-flight sensor and thermal array on ESP32",
+      "VL53L5CX multizone time-of-flight sensor human detection and object recognition embedded",
+      "low resolution infrared thermopile array MLX90640 AMG8833 human presence detection classification machine learning",
+      "millimeter wave radar indoor object material classification IWR6843 point cloud machine learning",
+      "ultrasonic sensor echo signature classification object shape recognition low cost mobile robot",
+      "fusion of low resolution depth and thermal array sensor for occupancy detection and person identification in smart buildings",
+      "low resolution time-of-flight sensor matrix for people counting and gesture recognition embedded microcontroller implementation",
+      "multimodal fusion millimeter wave radar and infrared thermal array sensor for indoor human sensing and detection",
+      "TinyML deployment of neural network on ESP32-S3 microcontroller for sensor-based classification latency memory",
+      "gesture recognition with VL53L5CX multizone time-of-flight sensor on Raspberry Pi Pico microcontroller",
+      "obstacle detection and classification for visually impaired people using time-of-flight sensor and ultrasonic sensors with deep learning",
+      "fusion of infrared thermal and millimeter wave radar for robust human detection in low visibility indoor environments",
+      "multizone time-of-flight sensor array for 3D mapping and obstacle detection on a mobile robot low-cost",
+      "ultrasonic echo pattern classification of objects using machine learning acoustic signature indoor surfaces",
+      "radar cross section and micro-Doppler features distinguishing object size and shape of household objects indoors",
+      "combining depth map and thermal image features for object classification with low resolution sensors",
+      "comparison of passive infrared and 24 GHz millimeter wave radar presence sensors for smart home occupancy accuracy",
+      "fusion of thermal infrared and depth sensing for people counting and scene analysis with edge computing"
+    ],
+    "question": "Investigate camera-free indoor object detection/classification using ESP32/ESP32-S3 and non-visual sensors. Goals: nearest-object distance, approximate shape/size, human detection, and broad classes (person, wall, fridge/cabinet, table, chair, unknown).\n\nReview scientific papers and open-source work. Focus on multizone LiDAR/ToF (VL53L5CX/L7CX/L8CX), thermal arrays (MLX90640/90641, AMG8833), mmWave radar (LD2410C, TI IWR6843/IWRL6432), ultrasonic echoes, and fusion, especially ToF+thermal+radar.\n\nFind camera-free indoor object/furniture recognition research. Identify prototypes built and tested on ESP32 or comparable hardware. Inspect code, distinguish working prototypes from proposals, and flag camera use.\n\nFor each key paper/project report: title, authors, year, venue, DOI/URL, hardware, object classes, algorithms, dataset/sample size, test setup, measured metrics, code availability, limitations and relevance. Verify sources/results; invent nothing.\n\nCompare sensors by range, resolution, field of view, rate, interface, cost, compatibility and properties. Assess ESP32-S3 feasibility. Evaluate decision trees, Bayesian fusion, Random Forest, SVM, KNN and lightweight neural networks. Address feature/decision-level fusion, calibration, alignment, synchronization, noise and data leakage.\n\nDeliver: (1) ranked literature review; (2) verified implementations/repositories; (3) sensor comparison; (4) low-cost, balanced ESP32-S3 and advanced architectures with exact parts/costs; (5) realistic classification strategy; (6) reproducible data/testing plan; (7) research gaps and research novelty.\n\nAnswer critically: Has ToF+thermal+mmWave been demonstrated for camera-free household-object classification? Can it distinguish fridge vs cupboard or chair vs table? What extra sensing helps? Separate evidence from assumptions.\n\nPrioritize primary sources and reproducibility. Recommend the best prototype and roadmap. Use IEEE references and DOI links.",
+    "topics": [
+      "Computer science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/investigate-camera-free-indoor-object-2d61eff2"
+  },
   "/jessner-peel-alone-procedure-and-d4e89508": {
     "answered_at_utc": "2026-12-16T04:55:31.283Z",
     "first_seen_utc": "2026-12-16T04:58:25Z",
