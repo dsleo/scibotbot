@@ -290,6 +290,76 @@
     ],
     "url": "https://sci-bot.ru/broad-sense-or-narrow-sense-80e3e368"
   },
+  "/can-you-summarize-this-paper-485c5782": {
+    "answered_at_utc": "2026-12-16T02:07:59.841Z",
+    "first_seen_utc": "2026-12-16T02:17:15Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1002/bab.2364",
+        "title": "Overexpression of the key genes in the biosynthetic pathways of lipid A and peptidoglycan in Escherichia coli",
+        "year": 2023
+      },
+      {
+        "doi": "10.1128/jb.01043-10",
+        "title": "Control of Lipopolysaccharide Biosynthesis by FtsH-Mediated Proteolysis of LpxC Is Conserved in Enterobacteria but Not in All Gram-Negative Bacteria",
+        "year": 2011
+      },
+      {
+        "doi": "10.1128/jb.177.14.4194-4197.1995",
+        "title": "MurA (MurZ), the enzyme that catalyzes the first committed step in peptidoglycan biosynthesis, is essential in Escherichia coli",
+        "year": 1995
+      },
+      {
+        "doi": "10.1007/s43393-023-00183-2",
+        "title": "Metabolic engineering of Escherichia coli for the efficient production of l-threonine",
+        "year": 2023
+      },
+      {
+        "doi": "10.1128/jb.00550-16",
+        "title": "Interrupting Biosynthesis of O Antigen or the Lipopolysaccharide Core Produces Morphological Defects in Escherichia coli by Sequestering Undecaprenyl Phosphate",
+        "year": 2016
+      },
+      {
+        "doi": "10.3390/microorganisms8060826",
+        "title": "Overexpression of lpxT Gene in Escherichia coli Inhibits Cell Division and Causes Envelope Defects without Changing the Overall Phosphorylation Level of Lipid A",
+        "year": 2020
+      },
+      {
+        "doi": "10.1021/bi047704w",
+        "title": "UDP-N-acetylmuramic Acid (UDP-MurNAc) Is a Potent Inhibitor of MurA (Enolpyruvyl-UDP-GlcNAc Synthase)",
+        "year": 2005
+      },
+      {
+        "doi": "10.1186/s12934-020-01312-5",
+        "title": "Expression regulation of multiple key genes to improve l-threonine in Escherichia coli",
+        "year": 2020
+      },
+      {
+        "doi": "10.1128/mbio.00939-20",
+        "title": "An Essential Membrane Protein Modulates the Proteolysis of LpxC to Control Lipopolysaccharide Synthesis in Escherichia coli",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "Competition between peptidoglycan and lipopolysaccharide biosynthesis for the shared precursor UDP-GlcNAc in Escherichia coli affects cell growth",
+      "Overexpression of lpxA lpxD lpxH lipid A biosynthesis genes improves growth and amino acid production in Escherichia coli",
+      "FtsH protease degrades LpxC to control lipid A biosynthesis in Escherichia coli",
+      "MurA UDP-N-acetylglucosamine enolpyruvyl transferase overexpression affects peptidoglycan synthesis and cell morphology in Escherichia coli",
+      "Metabolic engineering strategies to improve L-threonine production in Escherichia coli fermentation",
+      "Undecaprenyl phosphate supply shared by peptidoglycan, O-antigen and enterobacterial common antigen biosynthesis causes morphological defects in Escherichia coli",
+      "Overexpression of lpxB in Escherichia coli causes accumulation of aberrant intracellular membranes and growth inhibition",
+      "Engineering cell envelope biosynthesis genes to improve cell growth and chemical production in Escherichia coli cell factory",
+      "Feedback inhibition of MurA by UDP-N-acetylmuramic acid regulates cell wall precursor pool size and cell size in Escherichia coli",
+      "L-threonine exporter RhtC and thrABC overexpression increase L-threonine production in Escherichia coli"
+    ],
+    "question": "can you summarize this paper? DOI: 10.1002/bab.2364",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/can-you-summarize-this-paper-485c5782"
+  },
   "/for-my-presentation-i-need-b5bdcd78": {
     "answered_at_utc": "2026-12-16T01:00:30.863Z",
     "first_seen_utc": "2026-12-16T01:36:52Z",
