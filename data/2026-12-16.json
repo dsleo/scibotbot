@@ -7823,6 +7823,105 @@
     ],
     "url": "https://sci-bot.ru/review-about-natural-disasters-from-3001c0e6"
   },
+  "/review-conventional-and-machine-learning-863d938a": {
+    "answered_at_utc": "2026-12-16T18:55:40.495Z",
+    "first_seen_utc": "2026-12-16T19:03:56Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.ijggc.2021.103336",
+        "title": "CO2 storage monitoring based on time-lapse seismic data via deep learning",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.ijggc.2020.103115",
+        "title": "Inferring CO2 saturation from synthetic surface seismic and downhole monitoring data using machine learning for leakage detection at CO2 sequestration sites",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/978-3-031-66965-1_31",
+        "title": "Spiking Neural Network for Microseismic Events Detection Using Distributed Acoustic Sensing Data",
+        "year": 2024
+      },
+      {
+        "doi": "10.1190/1.1497316",
+        "title": "Seismic repeatability, normalized rms, and predictability",
+        "year": 2002
+      },
+      {
+        "doi": "10.1111/j.1365-2478.2010.00907.x",
+        "title": "Repeatability analysis of land time-lapse seismic data: CO2CRC Otway pilot project case study",
+        "year": 2010
+      },
+      {
+        "doi": "10.1109/tgrs.2025.3641873",
+        "title": "Deep Learning-Driven Subsurface Characterization for Affordable CO\n                    2\n                    and Reservoir Monitoring",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11004-023-10089-3",
+        "title": "Seismic Data Denoising Using a Self-Supervised Deep Learning Network",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/1365-2478.13022",
+        "title": "Review Paper: Methods of measurement for 4D seismic post‐stack time shifts",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.aiig.2025.100129",
+        "title": "Enhancing microseismic event detection with TransUNet: A deep learning approach for simultaneous pickings of P-wave and S-wave first arrivals",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.geoen.2025.213817",
+        "title": "A strategy for preparing training data for machine learning for seismic noise reduction",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.geoen.2025.214086",
+        "title": "Enhancing CO2 saturation prediction from seismic data using machine learning with joint use of attenuation and elastic properties",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11600-023-01105-5",
+        "title": "A seismic random noise suppression method based on self-supervised deep learning and transfer learning",
+        "year": 2023
+      },
+      {
+        "doi": "10.1190/geo2016-0252.1",
+        "title": "Low-cost time-lapse seismic with distributed compressive sensing — Part 2: Impact on repeatability",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s10712-023-09783-y",
+        "title": "Near-Surface Seismic Arrival Time Picking with Transfer and Semi-Supervised Learning",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "DeepNRMS deep learning time-lapse seismic monitoring CO2 change detection",
+      "DeepNRMS neural network normalized root mean square attribute for 4D seismic monitoring",
+      "machine learning 4D seismic time-lapse attribute anomalies CO2 plume detection without inversion",
+      "distributed acoustic sensing deep learning microseismic event detection denoising",
+      "repeatability metrics of time-lapse seismic surveys NRMS cross-correlation acquisition differences noise",
+      "interpretable neural network directly computed dissimilarity between baseline and monitor seismic traces time-lapse monitoring",
+      "DeepNRMS time-lapse seismic attribute neural network CO2 leakage detection Sleipner",
+      "estimating time-lapse seismic traveltime shifts by warping and cross-correlation and relating them to velocity change",
+      "deep learning phase picking and event detection in passive seismic monitoring with transfer learning generalization",
+      "unsupervised deep learning autoencoder clustering for detecting anomalies in 4D seismic monitoring data",
+      "deep learning denoising and signal detection for fiber-optic distributed acoustic sensing seismic data",
+      "spectral decomposition and attenuation attributes for detecting CO2 saturation changes in time-lapse seismic data",
+      "self-supervised learning to detect time-lapse changes between repeated seismic surveys without labelled 4D data",
+      "Siamese convolutional neural network learning a dissimilarity attribute between baseline and monitor seismic traces for leakage detection"
+    ],
+    "question": "Review conventional and machine learning-based approaches for seismic change and anomaly detection. Include NRMS, cross-correlation, traveltime shifts, amplitude differences and spectral attributes, as well as supervised, unsupervised and self-supervised deep learning methods. Focus on approaches operating directly in the seismic data domain without requiring imaging or inversion, particularly for time-lapse monitoring, CO2 migration and leakage detection, passive seismic recordings and distributed acoustic sensing (DAS). Include DeepNRMS and related methods. Discuss robustness to noise, acquisition non-repeatability and sparse geometries, together with limitations related to training data availability, computational costs and generalization across datasets. Provide peer-reviewed references with DOI.",
+    "topics": [
+      "Earth science",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/review-conventional-and-machine-learning-863d938a"
+  },
   "/root-growth-and-development-in-91a661d6": {
     "answered_at_utc": "2026-12-16T13:48:37.577Z",
     "first_seen_utc": "2026-12-16T13:52:03Z",
