@@ -1719,6 +1719,84 @@
     ],
     "url": "https://sci-bot.ru/literature-search-sand-handling-abrasive-b6e41d95"
   },
+  "/parlez-moi-des-effets-des-9e342df4": {
+    "answered_at_utc": "2026-12-16T05:57:43.795Z",
+    "first_seen_utc": "2026-12-16T05:58:01Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1016/j.marpolbul.2023.115978",
+        "title": "Anthropogenic underwater noise: A review on physiological and molecular responses of marine biota",
+        "year": 2024
+      },
+      {
+        "doi": "10.1098/rspb.2011.2429",
+        "title": "Evidence that ship noise increases stress in right whales",
+        "year": 2012
+      },
+      {
+        "doi": "10.3389/fmars.2017.00295",
+        "title": "Impacts of Navy Sonar on Whales and Dolphins: Now beyond a Smoking Gun?",
+        "year": 2017
+      },
+      {
+        "doi": "10.1073/pnas.1700564114",
+        "title": "Exposure to seismic air gun signals causes physiological harm and alters behavior in the scallop\n            Pecten fumatus",
+        "year": 2017
+      },
+      {
+        "doi": "10.1093/icesjms/fsw205",
+        "title": "A sound approach to assessing the impact of underwater noise on marine fishes and invertebrates",
+        "year": 2016
+      },
+      {
+        "doi": "10.1098/rsos.191988",
+        "title": "Gentoo penguins (Pygoscelis papua) react to underwater sounds",
+        "year": 2020
+      },
+      {
+        "doi": "10.3390/ijerph121012304",
+        "title": "Noise in the Sea and Its Impacts on Marine Organisms",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.cub.2022.12.063",
+        "title": "Anthropogenic noise impairs cooperation in bottlenose dolphins",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41598-019-41786-x",
+        "title": "Continuous but not intermittent noise has a negative impact on mating success in a marine fish with paternal care",
+        "year": 2019
+      },
+      {
+        "doi": "10.1098/rspb.2019.1424",
+        "title": "Seismic air guns damage rock lobster mechanosensory organs and impair righting reflex",
+        "year": 2019
+      },
+      {
+        "doi": "10.1139/er-2019-0033",
+        "title": "Underwater noise and Arctic marine mammals: review and policy recommendations",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "Quels sont les effets du bruit anthropique sous-marin sur les mammifères marins et les poissons ?",
+      "Le bruit du trafic maritime masque la communication des baleines et induit un stress chronique",
+      "Les sonars militaires provoquent des échouages et des lésions de décompression chez les baleines à bec",
+      "Les canons à air des prospections sismiques et les explosions sous-marines nuisent aux poissons, aux larves de zooplancton et aux coquillages",
+      "Comment le bruit sous-marin d'origine humaine affecte l'audition, le comportement antiprédateur et la reproduction des poissons",
+      "Les oiseaux marins plongeurs sont-ils sensibles aux sons et au bruit sous-marins d'origine humaine ?",
+      "Les explosions sous-marines et le déminage tuent ou blessent les poissons et les mammifères marins à proximité",
+      "Le battage de pieux pour les parcs éoliens en mer éloigne les marsouins et endommage les invertébrés à coquille"
+    ],
+    "question": "Parlez moi des effets des bruits anthropiques (trafic maritime, relevés sismiques, sonar, explosions, etc.)  sur la vie marine (mammifères marins, poissons, invertébrés, oiseaux, etc.)",
+    "topics": [
+      "Earth science",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/parlez-moi-des-effets-des-9e342df4"
+  },
   "/phase-separated-nanocomposites-fdbff6d5": {
     "answered_at_utc": "2026-12-16T05:31:34.178Z",
     "first_seen_utc": "2026-12-16T05:38:37Z",
