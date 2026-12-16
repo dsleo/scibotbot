@@ -5944,5 +5944,95 @@
       "Psychology"
     ],
     "url": "https://sci-bot.ru/which-approaches-are-helpfun-in-4ae9bade"
+  },
+  "/you-are-a-research-agent-8688ee96": {
+    "answered_at_utc": "2026-12-16T11:29:28.206Z",
+    "first_seen_utc": "2026-12-16T11:31:16Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/tai.2022.3229289",
+        "title": "A Universal Metric for Robust Evaluation of Synthetic Tabular Data",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/01621459.2025.2474266",
+        "title": "Positive and Unlabeled Data: Model, Estimation, Inference, and Classification",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00778-023-00807-y",
+        "title": "Tabular data synthesis with generative adversarial networks: design space and optimizations",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/cvpr52734.2025.02851",
+        "title": "Open Set Label Shift with Test Time Out-of-Distribution Reference",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/tpami.2021.3086060",
+        "title": "Importance Weight Estimation and Generalization in Domain Adaptation Under Label Shift",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s11263-024-02184-7",
+        "title": "Rethinking Open-World DeepFake Attribution with Multi-perspective Sensory Learning",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/cvpr52733.2024.01026",
+        "title": "ManiFPT: Defining and Analyzing Fingerprints of Generative Models",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.patrec.2024.03.002",
+        "title": "A siamese-based verification system for open-set architecture attribution of synthetic images",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.patter.2025.101287",
+        "title": "Fidelity-agnostic synthetic data generation improves utility while retaining privacy",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10618-025-01102-w",
+        "title": "Deep anomaly detection with partition contrastive learning for tabular data",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/ictai66417.2025.00167",
+        "title": "A Robust Metric for Evaluating the Quality of Synthetic Tabular Data",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jjimei.2023.100177",
+        "title": "Comparison of tabular synthetic data generation techniques using propensity and cluster log metric",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "detecting synthetic tabular data generators attribution benchmark",
+      "distinguishing real from synthetic tabular data machine learning classifier AUC",
+      "estimating label distribution shift from uncalibrated classifier predictions maximum likelihood",
+      "adversarial random forests for density estimation and generative modeling",
+      "attributing synthetic data to the generative model that produced it model provenance",
+      "deepfake detection generalization to unseen generators open set attribution",
+      "separating real from synthetic tabular records using artefacts of generative models fingerprints",
+      "mixture proportion estimation with uncalibrated classifiers absent classes positive unlabeled",
+      "diffusion model generates tabular data quality evaluation comparison with GAN",
+      "open set label shift estimation with novel target classes unknown prior",
+      "synthetic tabular data detection watermarking provenance identification generator",
+      "copula-based synthetic data generator fingerprint artefacts marginal distribution smoothing",
+      "bias-corrected calibration label shift adaptation EM hard to beat",
+      "tabular data anomaly detection one-class classification detecting synthetic outliers columns",
+      "autoregressive neural network generative model for tabular data density estimation",
+      "distinguishability classifier two-sample test synthetic data detector overfitting to generator"
+    ],
+    "question": "You are a research agent. Find the newest methods for my problem (2022-2026 papers, GitHub, Kaggle write-ups). Cite every claim, never invent results, and say when you are unsure.\n\nTASK: Kaggle \"Dal Tabular Turing Test\". 38 anonymised tables (10-30 columns, scaled numbers, coded categories). Test rows are mostly real, mixed with rows from 9 hidden generators G1-G9. Same method in every table, fitted per table. Train: real rows plus only 50 labelled rows per (table, generator), 40 pairs; most test pairs have no labels in their table. Score = mean over (table, generator) pairs of 0.5 x detection AUC (generator vs real) + 0.5 x attribution AUC (G# column among the table's synthetic rows).\n\nSTATUS: public 0.889, leader 0.943. Local: detection 0.91, attribution 0.815. We use per-table simulators, ECDF/grid/donor features, logistic regression and LightGBM.\nKnown: G7 looks like ARF, G9 like TabularARGN, G3 like TVAE. G6 repeats an out-of-range cap per column (CTGAN-like?). G8 has independent smoothed marginals; G2 loses dependence. G1 and G4 are near-identical to real; nothing we tried matches them.\n\nPROBLEMS (most valuable first):\n1) Estimate which generators are present in each test table. An oracle gave +0.038; naive EM failed. Need prior estimation with uncalibrated scores and absent classes.\n2) Separate G1 from G4 (AUC about 0.54).\n3) Identify the libraries behind G1, G2, G4, G5, G6 and G8 from output artefacts.\n4) Separate G8 from G9.\n5) Detectors that transfer to unseen tables.\n\nCONSTRAINTS: no external data; OSI licences only (SDV and CTGAN are BSL, banned); models released before 14 Dec 2026; CPU plus limited Kaggle GPU; few labels.\n\nDELIVER: top 10 methods ranked by expected gain. For each: link, year, problem #, the idea in 2 lines, evidence (numbers), code and licence, implementation steps, leak risks. Then a table: G# -> likely method -> artefact to test. Be concise; no generic advice.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/you-are-a-research-agent-8688ee96"
   }
 }
