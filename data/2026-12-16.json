@@ -578,6 +578,144 @@
     ],
     "url": "https://sci-bot.ru/broad-sense-or-narrow-sense-80e3e368"
   },
+  "/byte-level-and-patch-based-f4445d8c": {
+    "answered_at_utc": "2026-12-16T06:08:21.711Z",
+    "first_seen_utc": "2026-12-16T06:18:10Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1109/isas64331.2024.10845568",
+        "title": "Equation Tokenization for LLM Data Processing",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/fllm67465.2025.11390956",
+        "title": "Tokenization Disparities as Infrastructure Bias: How Subword Systems Create Inequities in LLM Access and Efficiency",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.neunet.2024.106550",
+        "title": "Arithmetic with language models: From memorization to computation",
+        "year": 2024
+      },
+      {
+        "doi": "10.3390/e23070857",
+        "title": "Learning Numerosity Representations with Transformers: Number Generation Tasks and Out-of-Distribution Generalization",
+        "year": 2021
+      },
+      {
+        "doi": "10.1103/v8f8-s11v",
+        "title": "Can large language models correctly interpret equations with errors?",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/sds60720.2024.00049",
+        "title": "Towards Analysis and Interpretation of Large Language Models for Arithmetic Reasoning",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s13194-024-00569-6",
+        "title": "Theorem proving in artificial neural networks: new frontiers in mathematical AI",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/icse-nier66352.2025.00006",
+        "title": "AI-Assisted Autoformalization of Combinatorics Problems in Proof Assistants",
+        "year": 2025
+      },
+      {
+        "doi": "10.1017/s1351324920000145",
+        "title": "Emerging trends: Subwords, seriously?",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s10032-020-00360-2",
+        "title": "Translating math formula images to LaTeX sequences using deep neural networks with sequence-level training",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/urtc56832.2022.10002218",
+        "title": "Symbolic Math Reasoning with Language Models",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s10115-024-02216-1",
+        "title": "Targeted training for numerical reasoning with large language models",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/icassp.2019.8682674",
+        "title": "Bytes Are All You Need: End-to-end Multilingual Speech Recognition and Synthesis with Bytes",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/jeeit58638.2023.10185725",
+        "title": "Fine-Tashkeel: Fine-Tuning Byte-Level Models for Accurate Arabic Text Diacritization",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/icse55347.2025.00116",
+        "title": "Gpass: A Goal-Adaptive Neural Theorem Prover Based on Coq for Automated Formal Verification",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s41870-025-02454-8",
+        "title": "Performance evaluation of tokenizers in large language models for the Assamese language",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s13369-025-10266-y",
+        "title": "Diacritical Manipulations as Adversarial Attacks in Arabic NLP Systems",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icnlp60986.2024.10692355",
+        "title": "Linguistic-Aware WordPiece Tokenization: Semantic Enrichment and OOV Mitigation",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Byte Latent Transformer patch-based tokenization-free language model compared to subword tokenizers",
+      "how tokenization of numbers and digits affects arithmetic performance of language models",
+      "byte-level language models without tokenizers for formal theorem proving in Lean",
+      "tokenization-free byte-level models robustness to character-level noise and typographical errors",
+      "Byte Latent Transformer dynamic patch encoding entropy-based next byte prediction",
+      "large language models struggle with arithmetic due to tokenization of multi-digit numbers",
+      "arXiv preprint survey of tokenization-free language models byte-level and character-level approaches",
+      "tokenization choices affect mathematical reasoning benchmark GSM8K number splitting",
+      "ByT5 token-free future pre-trained byte-to-byte models",
+      "MEGABYTE predicting million-byte sequences with multiscale transformers",
+      "subword tokenization is a bottleneck for large language models survey of tokenizers and their limitations",
+      "autoformalization of natural language mathematics into Lean proof assistant statements with large language models",
+      "character-level and subword models compared on noisy user-generated text with typos",
+      "adversarial character-level typo attacks on large language models and robustness evaluation",
+      "Patches Scale Better Than Tokens Byte Latent Transformer",
+      "tokenization in large language models survey taxonomy challenges number handling",
+      "how transformers represent numbers digit-wise addition length generalization arithmetic learned algorithms",
+      "encoding of LaTeX mathematical expressions for neural networks tokenization and symbol layout",
+      "subword tokenization harms code understanding and identifier splitting in language models for programming",
+      "neural network proof search in formal mathematics premise selection tokenization of proof steps",
+      "tokenizer vocabulary coverage for scientific and mathematical corpora evaluation of compression on math text",
+      "evaluating large language models on perturbed mathematical problems with typographical errors and symbol substitutions",
+      "comprehensive survey of tokenization methods for large language models and their impact on downstream tasks",
+      "character-level tokenization improves robustness to misspellings and noise in neural machine translation",
+      "Isabelle HOL proof corpora tokenization symbols for learning-based automated theorem proving",
+      "counting letters and digits: why language models fail on character-level and digit-level tasks",
+      "byte-level byte pair encoding token-free models compared with subword models on downstream tasks",
+      "neural mathematical formula recognition robustness to symbol errors and noisy LaTeX sequences",
+      "changing numbers and adding irrelevant clauses in math word problems reduces reasoning accuracy of language models",
+      "sensitivity of large language models to irrelevant context and superficial perturbations in mathematical prompts",
+      "spacebyte byte grouping hierarchical patch models scaling byte-level transformers",
+      "adversarial tokenization attacks exploiting subword segmentation brittleness to character perturbations",
+      "tokenizer-induced errors in arithmetic chain of thought digit splitting inconsistency analysis",
+      "comparison of byte-level transformers and subword transformers on symbolic mathematics and code"
+    ],
+    "question": "Byte-level and patch-based language models against subword tokenizers on mathematical text and formal proofs\n(1) Since the Byte Latent Transformer (2024), which papers compare byte-level or patch-based models with subword tokenizers on mathematical text or formal proofs specifically?\n(2) Which studies measure how tokenization of mathematical notation (digits, symbols, LaTeX) affects arithmetic or theorem-proving performance?\n(3) Which studies measure robustness of such models to typos or character-level perturbations in mathematical text, as opposed to ordinary prose?\nCounts as an answer: the theorem or section with a short quote, per sub-question, or NOT FOUND.\nOutput rules: (A) answer each sub-question FOUND (citation + theorem / section number + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 10 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English; (F) search arXiv preprints (cs.CL, cs.LG, cs.LO) as well as journals and conference proceedings, and name the databases you searched.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/byte-level-and-patch-based-f4445d8c"
+  },
   "/can-you-summarize-this-paper-485c5782": {
     "answered_at_utc": "2026-12-16T02:07:59.841Z",
     "first_seen_utc": "2026-12-16T02:17:15Z",
@@ -647,6 +785,87 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/can-you-summarize-this-paper-485c5782"
+  },
+  "/comment-produire-des-semi-conducteurs-9ed4dec7": {
+    "answered_at_utc": "2026-12-16T06:17:46.762Z",
+    "first_seen_utc": "2026-12-16T06:18:10Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1038/s44287-024-00047-4",
+        "title": "Tailoring materials, structures and fabrication processes for stretchable electronics",
+        "year": 2024
+      },
+      {
+        "doi": "10.1039/c9tc05781a",
+        "title": "Fabricating flexible wafer-size inorganic semiconductor devices",
+        "year": 2020
+      },
+      {
+        "doi": "10.1002/adma.200500578",
+        "title": "Large‐Area, Selective Transfer of Microstructured Silicon: A Printing‐ Based Approach to High‐Performance Thin‐Film Transistors Supported on Flexible Substrates",
+        "year": 2005
+      },
+      {
+        "doi": "10.1038/s41565-022-01246-6",
+        "title": "Tough-interface-enabled stretchable electronics using non-stretchable polymer semiconductors and conductors",
+        "year": 2022
+      },
+      {
+        "doi": "10.1063/1.3054167",
+        "title": "Low-temperature-fabricated InGaZnO4 thin film transistors on polyimide clean-room tape",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.sse.2007.10.041",
+        "title": "Low-temperature polysilicon thin film transistors on polyimide substrates for electronics on plastic",
+        "year": 2008
+      },
+      {
+        "doi": "10.1002/admt.202001016",
+        "title": "A Review on Materials and Technologies for Organic Large‐Area Electronics",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.proeng.2016.11.459",
+        "title": "Substrate Transfer Technology for Stretchable Electronics",
+        "year": 2016
+      },
+      {
+        "doi": "10.1073/pnas.0914031107",
+        "title": "Fabricating nanowire devices on diverse substrates by simple transfer-printing methods",
+        "year": 2010
+      },
+      {
+        "doi": "10.1021/nl201901z",
+        "title": "Fabrication of Nanowire Electronics on Nonconventional Substrates by Water-Assisted Transfer Printing Method",
+        "year": 2011
+      },
+      {
+        "doi": "10.1002/adma.201201794",
+        "title": "Transfer‐Printing of As‐Fabricated Carbon Nanotube Devices onto Various Substrates",
+        "year": 2012
+      },
+      {
+        "doi": "10.1007/s10118-022-2886-y",
+        "title": "Polymers for Flexible Electronics",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "comment fabriquer des semi-conducteurs flexibles sur substrats souples",
+      "transfert de nanomembranes de silicium sur substrat plastique par impression par transfert",
+      "transistors à couches minces d'oxyde semi-conducteur fabriqués à basse température sur substrat polyimide souple",
+      "détachement par laser d'une couche de polyimide pour fabriquer de l'électronique sur plastique",
+      "impression rouleau à rouleau de semi-conducteurs organiques pour l'électronique flexible grande surface",
+      "croissance épitaxiale de semi-conducteurs III-V sur graphène pour ensuite les transférer sur substrat souple"
+    ],
+    "question": "comment produire des semi-conducteurs flexible ?",
+    "topics": [
+      "Chemistry",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/comment-produire-des-semi-conducteurs-9ed4dec7"
   },
   "/dibenzoylmethanat-difluoroboron-59d6810c": {
     "answered_at_utc": "2026-12-16T05:25:30.360Z",
@@ -1011,6 +1230,105 @@
       "Psychology"
     ],
     "url": "https://sci-bot.ru/find-peer-reviewed-hci-studies-34f91841"
+  },
+  "/find-peer-reviewed-studies-comparing-15428c00": {
+    "answered_at_utc": "2026-12-16T06:13:37.212Z",
+    "first_seen_utc": "2026-12-16T06:18:10Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1002/smll.201801154",
+        "title": "SnO2: A Wonderful Electron Transport Layer for Perovskite Solar Cells",
+        "year": 2018
+      },
+      {
+        "doi": "10.1039/d0ra00375a",
+        "title": "The influence of the electron transport layer on charge dynamics and trap-state properties in planar perovskite solar cells",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s10853-025-10883-w",
+        "title": "Electron transport layer materials of perovskite solar cells",
+        "year": 2025
+      },
+      {
+        "doi": "10.1021/acsami.4c01945",
+        "title": "Probing the Reactivity of ZnO with Perovskite Precursors",
+        "year": 2024
+      },
+      {
+        "doi": "10.1039/d0ta07282f",
+        "title": "Metal oxide alternatives for efficient electron transport in perovskite solar cells: beyond TiO2 and SnO2",
+        "year": 2020
+      },
+      {
+        "doi": "10.1021/acsaem.8b00293",
+        "title": "ZnO/SnO2 Double Electron Transport Layer Guides Improved Open Circuit Voltage for Highly Efficient CH3NH3PbI3-Based Planar Perovskite Solar Cells",
+        "year": 2018
+      },
+      {
+        "doi": "10.1021/jacs.9b06796",
+        "title": "Core–Shell ZnO@SnO2 Nanoparticles for Efficient Inorganic Perovskite Solar Cells",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s41524-020-00370-y",
+        "title": "Efficient electron extraction of SnO2 electron transport layer for lead halide perovskite solar cell",
+        "year": 2020
+      },
+      {
+        "doi": "10.1021/nn201243y",
+        "title": "Electron Mobility and Injection Dynamics in Mesoporous ZnO, SnO2, and TiO2 Films Used in Dye-Sensitized Solar Cells",
+        "year": 2011
+      },
+      {
+        "doi": "10.1063/1.5021138",
+        "title": "Minimizing performance degradation induced by interfacial recombination in perovskite solar cells through tailoring of the transport layer electronic properties",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.jpowsour.2025.238882",
+        "title": "Electron transport layers in thin-film solar cells: Materials, interfaces, and device performance",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.solener.2021.05.059",
+        "title": "SnO2/ZnO as double electron transport layer for halide perovskite solar cells",
+        "year": 2021
+      },
+      {
+        "doi": "10.1002/adfm.201802757",
+        "title": "Review on the Application of SnO2 in Perovskite Solar Cells",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "Comparison of SnO2 and ZnO electron transport layers in perovskite solar cells explaining higher power conversion efficiency of SnO2",
+      "Direct experimental comparison of ZnO and SnO2 electron transport layers in planar perovskite solar cells charge recombination and photovoltaic performance",
+      "ZnO versus SnO2 electron transport layer comparison perovskite solar cell efficiency conduction band alignment electron mobility",
+      "impedance spectroscopy comparison ZnO and SnO2 electron selective contact reduced interfacial charge recombination open circuit voltage perovskite solar cell",
+      "Chemical instability of ZnO electron transport layer reacting with perovskite causing deprotonation compared with chemically stable SnO2",
+      "Numerical simulation with SCAPS comparing ZnO and SnO2 electron transport layers device performance recombination",
+      "SnO2 versus ZnO electron transport layer in carbon-based perovskite solar cells higher efficiency and better stability comparison study",
+      "Review comparing metal oxide electron transport layers band alignment electron mobility TiO2 SnO2 ZnO perovskite solar cells",
+      "SnO2 electron transport layer delivers higher power conversion efficiency than ZnO fabricated under identical conditions perovskite solar cells compared side by side",
+      "ZnO and SnO2 as electron transport layers in inverted organic solar cells compared efficiency work function recombination",
+      "ZnO@SnO2 core-shell nanoparticles electron transport layer combining high electron mobility of ZnO with good energy level alignment of SnO2",
+      "SnO2 conduction band minimum deeper than ZnO leading to better energy level alignment with perovskite and higher open circuit voltage",
+      "Electron mobility and injection dynamics in mesoporous ZnO, SnO2 and TiO2 films used in dye-sensitized solar cells",
+      "Comparative study of zinc oxide and tin oxide electron transport layers for perovskite solar cells role of interfacial recombination and electron extraction",
+      "Which electron transport layer performs best ZnO SnO2 TiO2 devices fabricated and compared power conversion efficiency hysteresis stability",
+      "Surface hydroxyl groups and oxygen vacancy defects on ZnO act as recombination centres lowering efficiency compared with SnO2 electron transport layer",
+      "Comparative performance of ZnO and SnO2 electron transport layers in perovskite and organic solar cells band gap conduction band position electron mobility values",
+      "SnO2 and ZnO as electron transport layers in antimony chalcogenide thin film solar cells comparison of single layer devices efficiency",
+      "SnO2 electron transport layer achieves higher efficiency than ZnO counterpart due to deeper conduction band and lower interfacial trap density"
+    ],
+    "question": "\"Find peer-reviewed studies comparing SnO2 and ZnO electron transport layers in solar cells that explain why SnO2 achieves higher power conversion efficiency, including reported values of electron mobility, optical bandgap, and reduced interfacial charge recombination.\"",
+    "topics": [
+      "Physics",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/find-peer-reviewed-studies-comparing-15428c00"
   },
   "/for-my-presentation-i-need-b5bdcd78": {
     "answered_at_utc": "2026-12-16T01:00:30.863Z",
