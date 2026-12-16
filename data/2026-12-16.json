@@ -1412,6 +1412,82 @@
     ],
     "url": "https://sci-bot.ru/errata-or-later-recomputations-of-fd3bbe53"
   },
+  "/etude-de-vibration-en-tir-22576afa": {
+    "answered_at_utc": "2026-12-16T08:36:46.957Z",
+    "first_seen_utc": "2026-12-16T08:50:27Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1016/j.soildyn.2006.06.004",
+        "title": "Evaluation of blast-induced ground vibration predictors",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.ijrmms.2009.03.004",
+        "title": "Prediction of blast-induced ground vibration using artificial neural network",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.dt.2025.06.019",
+        "title": "Accurate prediction of blast-induced ground vibration intensity using optimized machine learning models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1177/0957456518781858",
+        "title": "Estimation of ambiguous blast-induced ground vibration using intelligent models: A case study",
+        "year": 2018
+      },
+      {
+        "doi": "10.1076/frag.5.3.133.7385",
+        "title": "A Survey of Blasting Vibration Regulations",
+        "year": 2001
+      },
+      {
+        "doi": "10.1007/s00603-024-03985-5",
+        "title": "Propagation and Prediction of Blasting Vibration on Ground Surface Induced by Underground Mining with Comparison to Vibration Inside Rock",
+        "year": 2024
+      },
+      {
+        "doi": "10.1590/s0370-44672003000100010",
+        "title": "Principais normas e recomendações existentes para o controle de vibrações provocadas pelo uso de explosivos em áreas urbanas: parte I",
+        "year": 2003
+      },
+      {
+        "doi": "10.1007/s10462-025-11156-3",
+        "title": "A systematic survey of hybrid ML techniques for predicting peak particle velocity (PPV) in open-cast mine blasting operations",
+        "year": 2025
+      },
+      {
+        "doi": "10.1139/cgj-2018-0073",
+        "title": "A different methodology to control and predict ground vibrations from mine blasting",
+        "year": 2019
+      },
+      {
+        "doi": "10.1177/1077546319892435",
+        "title": "Synthesis of single-hole signatures by group delay for ground vibration control in rock blasting",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s10950-023-10147-7",
+        "title": "Seismic ground motion alerts for mines",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "prédiction des vibrations induites par les tirs de mines à l'aide de modèles empiriques et d'algorithmes d'apprentissage automatique",
+      "réglementation française des vibrations engendrées par les tirs de mines dans les carrières et seuils réglementaires de vitesse particulaire",
+      "seuils de vitesse particulaire et distance d'éloignement des habitations pour les tirs de mines en carrière selon la réglementation française",
+      "revue des méthodes d'apprentissage automatique et d'intelligence artificielle pour prédire les vibrations des tirs de mines et déterminer la charge explosive admissible",
+      "maîtrise des vibrations par la méthode du trou de signature et l'optimisation des délais de mise à feu dans les tirs de mines",
+      "méthode suggérée par l'ISRM pour la surveillance des vibrations des tirs de mines et l'analyse des enregistrements sismographiques"
+    ],
+    "question": "Etude de vibration en tir de mines: formules, paramètres et mésures avec générations d'algorithme de prédictions des résultats",
+    "topics": [
+      "Earth science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/etude-de-vibration-en-tir-22576afa"
+  },
   "/factors-associated-with-auditory-lifestyle-46d3c579": {
     "answered_at_utc": "2026-12-16T05:21:21.575Z",
     "first_seen_utc": "2026-12-16T05:27:58Z",
