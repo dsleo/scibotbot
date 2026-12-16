@@ -774,6 +774,153 @@
     ],
     "url": "https://sci-bot.ru/literature-search-hydraulic-performance-and-f9247aee"
   },
+  "/literature-search-multiphase-gas-liquid-ec1a6233": {
+    "answered_at_utc": "2026-12-16T03:26:12.738Z",
+    "first_seen_utc": "2026-12-16T03:27:27Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.2118/77730-ms",
+        "title": "Experimental Study of Two-Phase Pumping in a Progressive Cavity Pump Metal to Metal",
+        "year": 2002
+      },
+      {
+        "doi": "10.2118/178924-pa",
+        "title": "A 3D Transient Model for the Multiphase Flow in a Progressing-Cavity Pump",
+        "year": 2016
+      },
+      {
+        "doi": "10.2118/53967-ms",
+        "title": "Experimental Study of Two Phase Pumping in Progressive Cavity Pumps",
+        "year": 1999
+      },
+      {
+        "doi": "10.2118/97796-ms",
+        "title": "Development Status of a Metal Progressing Cavity Pump for Heavy Oil and Hot Production Wells",
+        "year": 2005
+      },
+      {
+        "doi": "10.2118/136546-ms",
+        "title": "Case History of a Successful Progressing Cavity Pump Application in an Extremely Low Pressure Environment",
+        "year": 2010
+      },
+      {
+        "doi": "10.2118/56464-ms",
+        "title": "Multiphase Pumping for Heavy Oil: Results of a Field Test Campaign",
+        "year": 1999
+      },
+      {
+        "doi": "10.1115/gt2016-56599",
+        "title": "A Transient 3D CFD Model of a Progressive Cavity Pump",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.petrol.2011.05.008",
+        "title": "A computational model for the flow within rigid stator progressing cavity pumps",
+        "year": 2011
+      },
+      {
+        "doi": "10.2118/95272-ms",
+        "title": "Progressing Cavity Pump (PCP) Behavior in Multiphase Conditions",
+        "year": 2005
+      },
+      {
+        "doi": "10.2118/30271-ms",
+        "title": "Progressing Cavity Pumping System Applications in Heavy Oil Production",
+        "year": 1995
+      },
+      {
+        "doi": "10.2118/150299-ms",
+        "title": "Progressing Cavity Pump Challenges in Issaran Heavy Oil Fracture Carbonate Reservoir: Case Study Issaran Field, Eastern Desert, Egypt",
+        "year": 2012
+      },
+      {
+        "doi": "10.2118/39078-ms",
+        "title": "The Progressing Cavity Pump: A Cost-Effective Multiphase Transfer Solution",
+        "year": 1997
+      },
+      {
+        "doi": "10.2118/164757-ms",
+        "title": "Multiphase Boosting in Oil and Gas Production - Recent Applications and Developments",
+        "year": 2013
+      },
+      {
+        "doi": "10.2118/39078-ms",
+        "title": "The Progressing Cavity Pump: A Cost-Effective Multiphase Transfer Solution",
+        "year": 1997
+      },
+      {
+        "doi": "10.2118/152841-ms",
+        "title": "Simulating Progressive Cavity Pump for Multiphase Flow and Production System Design",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.geoen.2023.212602",
+        "title": "Experimental and CFD modeling of a progressive cavity pump (PCP) using overset unstructured mesh part 1: Single-phase flow",
+        "year": 2024
+      },
+      {
+        "doi": "10.2118/165668-ms",
+        "title": "Technical Challenges and Learnings from a High Temperature Metallic Progressing Cavity Pump Test",
+        "year": 2013
+      },
+      {
+        "doi": "10.2118/23454-ms",
+        "title": "The Progressing Cavity Pump in Coalbed Methane Extraction",
+        "year": 1991
+      },
+      {
+        "doi": "10.24887/0028-2448-2021-3-106-109",
+        "title": "Study of changes in the properties of butadiene-nitrile elastomers for progressing cavity pumps",
+        "year": 2021
+      },
+      {
+        "doi": "10.2118/169288-ms",
+        "title": "Selection and Optimization of Artificial Lift System in Heavy Oil Fields",
+        "year": 2014
+      },
+      {
+        "doi": "10.2118/69701-ms",
+        "title": "Progressing Cavity Pump Pattern Recognition in Heavy and Extra-Heavy Oil Cold Production",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/s0262-1762(05)70667-2",
+        "title": "Large progressing cavity pumps for oil field transfer application",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/s0262-1762(04)00356-6",
+        "title": "Progressing cavity pumps in oil and gas production",
+        "year": 2004
+      }
+    ],
+    "queries": [
+      "gas volume fraction effects on progressive cavity pump performance two-phase flow slip",
+      "progressive cavity pump performance with heavy and extra-heavy crude oil high viscosity emulsion laboratory tests",
+      "gas locking and gas handling capability of progressing cavity pumps downhole gas separator intake free gas",
+      "numerical simulation of gas-liquid two-phase flow inside progressive cavity pump CFD rotor stator cavities",
+      "temperature rise and heat generation in progressive cavity pump elastomer stator friction gas compression heating",
+      "progressing cavity pump cold heavy oil production with sand foamy oil field case history gas handling",
+      "analytical model predicting progressive cavity pump volumetric efficiency with free gas slippage compressibility",
+      "progressing cavity pumps used as surface multiphase booster pumps at wellhead field trial high gas content",
+      "single screw pump two-phase gas-liquid performance experiment pressure distribution along stages gas lock",
+      "downhole gas separator and pump intake design for progressing cavity pump in gassy heavy oil wells",
+      "operational limits of progressing cavity pumps with free gas field experience gas lock guidelines",
+      "effect of fluid viscosity on progressive cavity pump slippage and volumetric efficiency single-phase experiments",
+      "overset unstructured mesh CFD modeling progressive cavity pump two-phase flow gas part 2",
+      "progressing cavity pump application in SAGD thermal wells high temperature gas and steam handling",
+      "recent numerical study of gas compression inside progressive cavity pump cavities multiphase flow model",
+      "progressing cavity pump conference paper multiphase gas pumping field application case study run life improvement",
+      "water-in-oil emulsion rheology and viscosity impact on artificial lift progressing cavity pump heavy oil production",
+      "review of progressing cavity pump technology artificial lift multiphase heavy oil state of the art"
+    ],
+    "question": "Literature search: multiphase, gas-liquid and heavy oil pumping in progressive cavity pumps (PCP), also called progressing cavity pumps, Moineau pumps, single-screw or eccentric screw pumps. Find and list as many relevant documents as you can find: journal articles, conference papers (SPE, ASME, IOP, etc.), theses, experimental and laboratory test reports, field test data, empirical studies and case histories.\n\nSCOPE:\n- Gas volume fraction (GVF) effects on flow, pressure and slip\n- Pressure and temperature distribution per stage with free gas\n- Gas compression heating, thermal effects on stator, gas lock\n- Heavy and extra-heavy oil, high viscosity, emulsions, foamy oil\n- Multiphase surface transfer and wellhead boosting\n- Downhole gas separation and intake conditions\n- Experimental loops, field data and performance models for two-phase flow\n\nSTRICT EXCLUSION:\nOnly single-lobe rotor / two-lobe stator geometry (lobe ratio 1:2). Exclude multi-lobe designs (2:3, 3:4 or higher); include papers comparing lobe ratios only if 1:2 results are reported separately. Exclude twin-screw, triple-screw, gear and rotary lobe pumps.\n\nOUTPUT:\nPart A, verified: numbered list grouped by subtopic. For each: authors, year, title, journal or conference, DOI (mandatory when available), document type (experimental, numerical, analytical, field data, review) and one sentence on key findings, with measured values where available.\nPart B, further leads: relevant documents found in search but not read in full, with authors, year, title and DOI.\nNo duplicates. Do not invent references.",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/literature-search-multiphase-gas-liquid-ec1a6233"
+  },
   "/tell-me-about-centrality-in-e54a5130": {
     "answered_at_utc": "2026-12-16T01:07:18.298Z",
     "first_seen_utc": "2026-12-16T01:36:52Z",
