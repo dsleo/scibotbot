@@ -2761,6 +2761,143 @@
     ],
     "url": "https://sci-bot.ru/link-between-undiagnosed-adhd-and-dd803f88"
   },
+  "/literature-search-drive-train-torque-56941b9a": {
+    "answered_at_utc": "2026-12-16T10:14:13.807Z",
+    "first_seen_utc": "2026-12-16T10:21:38Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.2118/90153-ms",
+        "title": "PCP Axial Load: Theory and Lab Results",
+        "year": 2004
+      },
+      {
+        "doi": "10.1088/1757-899x/1111/1/012017",
+        "title": "Calculation of shock absorber parameters of torsional vibrations of screw pumps’ rod string",
+        "year": 2021
+      },
+      {
+        "doi": "10.2118/165075-ms",
+        "title": "Backspin Analysis in Progressive Cavity Pumping Systems and its Impact on Safety",
+        "year": 2013
+      },
+      {
+        "doi": "10.2118/186193-ms",
+        "title": "Downhole Permanent Magnet Synchronous Motor PMSM Drive PCP - Wide Range of Speed, Output and High Efficiency",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.petrol.2013.04.014",
+        "title": "Three dimensional dynamics simulation of progressive cavity pump with stator of even thickness",
+        "year": 2013
+      },
+      {
+        "doi": "10.2118/135808-ms",
+        "title": "Three Dimensional FEM Simulation and Parameter Study on Laden Torque of Interference Friction of PCP",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.petrol.2021.108402",
+        "title": "Modeling pressure pulsation and backflow in progressing cavity pumps with deformable stator",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s12206-025-1103-7",
+        "title": "Study on the failure mechanism and dynamic characteristics of universal joints in positive displacement motors",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.petrol.2020.108121",
+        "title": "Modeling the performance of progressive cavity pump under downhole conditions",
+        "year": 2021
+      },
+      {
+        "doi": "10.2118/171352-ms",
+        "title": "Drive String Fatigue in PCP Applications",
+        "year": 2014
+      },
+      {
+        "doi": "10.4028/www.scientific.net/amr.516-517.1643",
+        "title": "Study on Low-Speed High-Torque PMSM for Surface-Drive System of Progressive Cavity Pump",
+        "year": 2012
+      },
+      {
+        "doi": "10.2118/137271-ms",
+        "title": "Reliability Improvement of Progressive Cavity Pump in A Deep Heavy Oil Reservoir",
+        "year": 2010
+      },
+      {
+        "doi": "10.1021/acsomega.0c01094",
+        "title": "Study on Speed and Clearance Optimization of All-Metal Progressing Cavity Pumps: Experiment and Simulation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1051/matecconf/202031801016",
+        "title": "Tribological Characterization of Some Elastomers Used at Progressive Cavity and Piston Pumps",
+        "year": 2020
+      },
+      {
+        "doi": "10.2118/30271-ms",
+        "title": "Progressing Cavity Pumping System Applications in Heavy Oil Production",
+        "year": 1995
+      },
+      {
+        "doi": "10.2118/69701-ms",
+        "title": "Progressing Cavity Pump Pattern Recognition in Heavy and Extra-Heavy Oil Cold Production",
+        "year": 2001
+      },
+      {
+        "doi": "10.2118/135994-ms",
+        "title": "A Saskatchewan Field Trial to Better Understand Downhole Dynamics of PCP Systems",
+        "year": 2010
+      },
+      {
+        "doi": "10.2118/165421-ms",
+        "title": "Rodless PCP Technology: From Theory to Reality; Analyzing One Year of Performance",
+        "year": 2013
+      },
+      {
+        "doi": "10.2118/190948-ms",
+        "title": "System Run Life Improvement for Rod Driven PCP in High Deviation Well",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/s1876-3804(19)60042-x",
+        "title": "Submersible direct-drive progressing cavity pump rodless lifting technology",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "progressive cavity pump rod string torque and axial load dynamics in deviated wells",
+      "progressing cavity pump torque calculation rod string torsional deflection measurement",
+      "progressing cavity pump drive head backspin braking system rod string safety",
+      "electric submersible progressing cavity pump ESPCP downhole drive system performance",
+      "rod and tubing wear in progressing cavity pumped deviated wells contact load prediction",
+      "starting torque and friction torque of progressing cavity pump elastomer stator interference fit laboratory test",
+      "rotor whirl and lateral vibration dynamics of progressing cavity pump rotor inside stator",
+      "flexible shaft and universal joint coupling failures in progressing cavity pump drive train",
+      "torque model of rod-driven progressing cavity pump system and field validation in heavy oil wells",
+      "coupled axial and torsional vibration model of sucker rod string in progressing cavity pumping well",
+      "failure analysis and fatigue of sucker rod strings in progressing cavity pump wells",
+      "theoretical expression of hydraulic torque due to pump pressure difference in progressive cavity pump",
+      "variable frequency drive and torque monitoring of progressing cavity pump systems for production optimization",
+      "downhole measurement of torque and axial load in progressing cavity pump wells using memory gauges",
+      "design of progressing cavity pumping installation rod string selection torque capacity and power requirements",
+      "tubing wear and rod centralizer mitigation in deviated progressing cavity pump wells",
+      "all-metal progressing cavity pump structural optimization and experimental performance study",
+      "critical rotational speed and resonance of the rod string in a progressing cavity pump well",
+      "fault diagnosis of progressive cavity pump using torque and vibration signals condition monitoring",
+      "operational limitations and failure modes of progressing cavity pump systems in thermal heavy oil production",
+      "rodless downhole motor driven progressing cavity pump field application run life comparison with rod driven PCP",
+      "rodless progressing cavity pump technology field performance analysis permanent magnet motor",
+      "breakaway and start-up torque requirements of progressing cavity pumps measured in field"
+    ],
+    "question": "Literature search: drive train, torque and dynamics in progressive cavity pumps (PCP), also called progressing cavity pumps, Moineau pumps, single-screw or eccentric screw pumps. Find and list as many relevant documents as you can find: journal articles, conference papers (SPE, ASME, IOP, etc.), theses, experimental and laboratory test reports, field test data, empirical studies and case histories.\n\nSCOPE:\n- Rod strings: torque, axial load, fatigue, rod-tubing wear, deviated wells\n- Surface drive heads, backspin, braking, motors, VFD\n- Electric submersible PCP (ESPCP) and downhole drive systems\n- Starting torque, friction torque, torque measurement\n- Vibration, rotor whirl, lateral and torsional dynamics\n- Universal joints, flexible shafts, couplings, bearings, drive shafts\n- System design and power calculations\n\nSTRICT EXCLUSION:\nOnly single-lobe rotor / two-lobe stator geometry (lobe ratio 1:2). Exclude multi-lobe designs (2:3, 3:4 or higher); include papers comparing lobe ratios only if 1:2 results are reported separately. Exclude twin-screw, triple-screw, gear and rotary lobe pumps.\n\nOUTPUT:\nPart A, verified: numbered list grouped by subtopic. For each: authors, year, title, journal or conference, DOI (mandatory when available), document type (experimental, numerical, analytical, field data, review) and one sentence on key findings, with measured values where available.\nPart B, further leads: relevant documents found in search but not read in full, with authors, year, title and DOI.\nNo duplicates. Do not invent references.",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/literature-search-drive-train-torque-56941b9a"
+  },
   "/literature-search-elastomer-stator-materials-e03b5b1a": {
     "answered_at_utc": "2026-12-16T06:43:23.451Z",
     "first_seen_utc": "2026-12-16T06:49:01Z",
