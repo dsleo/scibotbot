@@ -6781,6 +6781,92 @@
     ],
     "url": "https://sci-bot.ru/paper-about-nucleair-safety-47d13506"
   },
+  "/papers-describing-in-vitro-human-398907e8": {
+    "answered_at_utc": "2026-12-16T20:31:13.897Z",
+    "first_seen_utc": "2026-12-16T20:34:34Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s00109-021-02176-x",
+        "title": "Recapitulating lipid accumulation and related metabolic dysregulation in human liver-derived organoids",
+        "year": 2022
+      },
+      {
+        "doi": "10.1038/s41592-024-02480-7",
+        "title": "Induced pluripotent stem cell-derived cardiomyocyte in vitro models: benchmarking progress and ongoing challenges",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.xpro.2023.102500",
+        "title": "Adverse outcome pathway-based analysis of liver steatosis in vitro using human liver cell lines",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jhep.2024.06.040",
+        "title": "Induction of steatosis in primary human hepatocytes recapitulates key pathophysiological aspects of metabolic dysfunction-associated steatotic liver disease",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.namjnl.2025.100039",
+        "title": "A cryopreserved and in vivo-in vitro validated human induced pluripotent stem cell blood-brain barrier model for reliable neurotoxicity assessment",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41551-021-00744-7",
+        "title": "A neurovascular-unit-on-a-chip for the evaluation of the restorative potential of stem cell therapies for ischaemic stroke",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.tox.2021.152856",
+        "title": "Derivation, characterisation and analysis of an adverse outcome pathway network for human hepatotoxicity",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.fct.2023.113781",
+        "title": "Investigating fatty liver disease-associated adverse outcome pathways of perfluorooctane sulfonate using a systems toxicology approach",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11886-025-02284-x",
+        "title": "Human iPSC-Based in Vitro Cardiovascular Tissue Models for Drug Screening Applications",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/stcltm/szae059",
+        "title": "Recent progress in modeling and treating diabetes using stem cell-derived islets",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s00204-023-03490-8",
+        "title": "In vitro to in vivo extrapolation and high-content imaging for simultaneous characterization of chemically induced liver steatosis and markers of hepatotoxicity",
+        "year": 2023
+      },
+      {
+        "doi": "10.1089/aivt.2017.0027",
+        "title": "An Update on Adverse Outcome Pathways Leading to Liver Injury",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/s41467-024-52258-w",
+        "title": "Adipocyte inflammation is the primary driver of hepatic insulin resistance in a human iPSC-based microphysiological system",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "in vitro human cellular models of cardiometabolic disease using new approach methodologies and adverse outcome pathways",
+      "adverse outcome pathway anchored in vitro assay for chemically induced hepatic steatosis using human hepatocytes",
+      "new approach methodologies for diabetes and metabolic disease hazard assessment using human stem cell derived pancreatic islet models",
+      "human induced pluripotent stem cell derived blood-brain barrier neurovascular unit microphysiological model for ischaemic stroke",
+      "adverse outcome pathway network for metabolic disruption and testing of chemicals using human in vitro models of liver and adipose tissue",
+      "human cell based in vitro models for atherosclerosis and lipid driven cardiovascular toxicity anchored to adverse outcome pathways",
+      "human in vitro adipocyte and hepatocyte co-culture model of insulin resistance for screening metabolic disrupting chemicals"
+    ],
+    "question": "papers describing in vitro human cellular models of cardiometabolic diseases (stroke, diabetes and steatosis, etc).Preferably including NAMs and defined AOPs.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/papers-describing-in-vitro-human-398907e8"
+  },
   "/papers-on-the-didactics-of-a04e4b4e": {
     "answered_at_utc": "2026-12-16T15:04:53.070Z",
     "first_seen_utc": "2026-12-16T15:12:21Z",
