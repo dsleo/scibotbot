@@ -1807,6 +1807,116 @@
     ],
     "url": "https://sci-bot.ru/conduct-a-comprehensive-scientific-literature-851e172f"
   },
+  "/conduct-a-literature-review-on-7fe7e0e2": {
+    "answered_at_utc": "2026-12-16T20:03:15.311Z",
+    "first_seen_utc": "2026-12-16T20:04:37Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s12040-025-02695-y",
+        "title": "Enhancing generalization in seismic image segmentation through multi-dataset integration and transfer learning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10712-023-09783-y",
+        "title": "Near-Surface Seismic Arrival Time Picking with Transfer and Semi-Supervised Learning",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/tgrs.2022.3171694",
+        "title": "A Stronger Baseline for Seismic Facies Classification With Less Data",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/lgrs.2023.3328847",
+        "title": "Unsupervised Seismic Facies Analysis via Class-Imbalanced Deep Embedding Clustering",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s44267-025-00085-y",
+        "title": "DASFormer: self-supervised pretraining for earthquake monitoring",
+        "year": 2025
+      },
+      {
+        "doi": "10.1190/geo2019-0056.1",
+        "title": "The importance of transfer learning in seismic modeling and imaging",
+        "year": 2019
+      },
+      {
+        "doi": "10.3997/2214-4609.201800737",
+        "title": "Leveraging Sparse Features Learned from Natural Images for Seismic Understanding",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41597-025-05088-4",
+        "title": "Comprehensive Dataset for Event Classification Using Distributed Acoustic Sensing (DAS) Systems",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10950-023-10153-9",
+        "title": "Seismic event classification based on a two-step convolutional neural network",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/tgrs.2023.3308999",
+        "title": "Self-Supervised Pretraining Vision Transformer With Masked Autoencoders for Building Subsurface Model",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/lgrs.2024.3453173",
+        "title": "A Comparative Study on Calibration of Deep Segmentation Models Over Distribution Shifts in Seismic Interpretation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.acags.2025.100301",
+        "title": "Vision transformers as SOTA models for lithological classification of Brazilian pre-salt rocks",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.soildyn.2022.107515",
+        "title": "Spectrum-matched ground motion selection method based on Siamese Convolutional Neural Networks",
+        "year": 2022
+      },
+      {
+        "doi": "10.1190/geo2017-0524.1",
+        "title": "Unsupervised seismic facies analysis via deep convolutional autoencoders",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/space63117.2024.10667700",
+        "title": "Seismic Image Retrieval and Classification with Novel Slice Shuffling Data Augmentation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/icip40778.2020.9190698",
+        "title": "Self-Supervised Annotation of Seismic Images Using Latent Space Factorization",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "transfer learning with ImageNet-pretrained convolutional neural networks applied to seismic data analysis",
+      "frozen pretrained CNN feature extractor used without fine-tuning for seismic facies classification and clustering of deep features",
+      "self-supervised vision transformer DINO features for Earth observation and geoscience image analysis",
+      "Siamese neural network for seismic time-lapse change detection and similarity of seismic images",
+      "hand-crafted deep features extracted from pretrained network for seismic texture similarity retrieval and t-SNE visualization",
+      "seismic foundation model self-supervised pretraining for subsurface interpretation and geophysical foundation models",
+      "deep learning classification of distributed acoustic sensing DAS data for seismic event detection and traffic monitoring",
+      "how well do ImageNet-pretrained networks transfer to seismic data and what is the effect of domain shift between natural images and seismic sections",
+      "UMAP and t-SNE dimensionality reduction of deep feature embeddings for clustering seismic waveforms and geophysical data",
+      "passive seismic event and earthquake signal classification using transfer learning from pretrained image networks on spectrograms",
+      "masked autoencoder self-supervised pretraining of vision transformer on seismic sections for improved downstream interpretation",
+      "contrastive self-supervised learning of seismic trace embeddings for waveform similarity search and repeatability analysis",
+      "comparing ResNet and vision transformer pretrained backbones for seismic lithology and facies classification with limited labels",
+      "Siamese network metric learning to quantify similarity between seismic image patches for 4D monitoring and anomaly ranking",
+      "self-distillation with no labels DINO self-supervised features for remote sensing scene classification and change detection"
+    ],
+    "question": "Conduct a literature review on transfer learning and representation learning for seismic and geophysical data analysis. Focus on neural networks pre-trained on natural images, including ImageNet-pretrained CNNs, ResNet architectures, vision transformers and self-supervised models such as DINO. Investigate the use of frozen feature extractors without seismic-specific training or fine-tuning. Include Siamese neural networks, deep feature embeddings, similarity metrics and dimensionality reduction techniques such as PCA, t-SNE and UMAP for change detection, anomaly identification, clustering and temporal evolution analysis. Consider applications to active seismic surveys, passive seismic recordings and DAS. Discuss transferability, domain shift, physical interpretability and computational efficiency. Provide foundational and recent peer-reviewed references with DOI.",
+    "topics": [
+      "Earth science",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/conduct-a-literature-review-on-7fe7e0e2"
+  },
   "/context-i-am-applying-for-4d427a24": {
     "answered_at_utc": "2026-12-16T17:51:45.220Z",
     "first_seen_utc": "2026-12-16T17:53:54Z",
@@ -6208,6 +6318,124 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/low-flow-cardiopulmonary-bypass-in-f8f62607"
+  },
+  "/master-prompt-strict-historical-grammatical-a298649d": {
+    "answered_at_utc": "2026-12-16T19:58:53.128Z",
+    "first_seen_utc": "2026-12-16T20:04:37Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1163/156853307x167882",
+        "title": "The Metaphor of the So-Called 'Weaned Child' in Psalm cxxxi",
+        "year": 2007
+      },
+      {
+        "doi": "10.1515/zaw-2012-0031",
+        "title": "A Woman at Prayer (Psalm 131,2b) and Arguments »from Parallelism«",
+        "year": 2012
+      },
+      {
+        "doi": "10.4102/ids.v36i1.499",
+        "title": "Die Psalms: soorte, funksie, aard en die omdigting van Psalm 131",
+        "year": 2002
+      },
+      {
+        "doi": "10.1177/0309089220963429",
+        "title": "Psalm 120 and the question of authorship of the songs of Ascents",
+        "year": 2021
+      },
+      {
+        "doi": "10.1177/0034637319856344",
+        "title": "Dwelling together: Psalm 133 and the Songs of Ascents",
+        "year": 2019
+      },
+      {
+        "doi": "10.1515/zaw-2014-0024",
+        "title": "Wallfahrtspsalmen ohne Zionstheologie?",
+        "year": 2014
+      },
+      {
+        "doi": "10.1163/156853312x629180",
+        "title": "Sounds of Silence in Biblical Hebrew: A Lexical Study",
+        "year": 2012
+      },
+      {
+        "doi": "10.1515/zatw.1987.99.1.58",
+        "title": "What Can We Know about the Hebrew Vorlage of the Septuagint?",
+        "year": 1987
+      },
+      {
+        "doi": "10.1080/09018328.2019.1686288",
+        "title": "Differentiation of Form, Theme, and Changing Functions in Psalms and Prayers",
+        "year": 2019
+      },
+      {
+        "doi": "10.1515/zaw.2007.040",
+        "title": "Regularities in Ancient Hebrew Verse: A New Descriptive Model",
+        "year": 2007
+      },
+      {
+        "doi": "10.1177/030908929702207404",
+        "title": "Analysing Biblical Hebrew Poetry",
+        "year": 1997
+      },
+      {
+        "doi": "10.1515/opth-2020-0012",
+        "title": "Mothers of a Nation: How Motherhood and Religion Intermingle in the Hebrew Bible",
+        "year": 2020
+      },
+      {
+        "doi": "10.1515/jpm.2009.132",
+        "title": "Breast feeding as human and divine nourishment",
+        "year": 2009
+      },
+      {
+        "doi": "10.1163/1568533042650840",
+        "title": "HUMILITY AS A SOCIAL VIRTUE IN THE HEBREW BIBLE?",
+        "year": 2004
+      },
+      {
+        "doi": "10.1177/030908929802308005",
+        "title": "The Composition and Theology of the Fifth Book of Psalms, Psalms 107-145",
+        "year": 1998
+      },
+      {
+        "doi": "10.31826/9781463235857",
+        "title": "A Short Introduction to the Tiberian Masoretic Bible and its Reading Tradition",
+        "year": 2013
+      },
+      {
+        "doi": "10.1515/ling.2009.028",
+        "title": "The Biblical Hebrew qatal verb: a functional discourse grammar analysis",
+        "year": 2009
+      },
+      {
+        "doi": "10.1353/hbr.2013.0012",
+        "title": "A New Methodology for Ascertaining the Semantic Potential of Biblical Hebrew Prepositions",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "Exegesis of Psalm 131 humble quiet soul like a weaned child Hebrew text and structure",
+      "Songs of Ascents Psalms 120-134 as pilgrim songs genre form and function in the Psalter",
+      "Psalm 131 intertextuality Hannah prayer 1 Samuel 2 weaned child Samuel dedication allusions",
+      "Septuagint translation technique and textual criticism of Psalm 131 LXX reading hope Israel",
+      "The verb damam silence and stillness in Psalms 62 and 131 Hebrew semantics of quiet trust",
+      "elliptical oath formula with im in biblical Hebrew poetry syntax of negative self-imprecation in Psalms",
+      "concentric symmetry and literary structure analysis of short psalm 131 trust psalm rhetorical analysis",
+      "Biblical Hebrew verbal syntax in poetry versus prose qatal yiqtol word order and clause structure",
+      "weaning and breastfeeding practices in ancient Israelite society duration of nursing children in the Hebrew Bible",
+      "pride of heart and haughty eyes humbling oneself before God in the Psalms and wisdom literature Hebrew vocabulary",
+      "wisdom elements and didactic instruction in Psalm 131 compared with Proverbs 30 Agur \"too wonderful for me\"",
+      "the exhortation \"hope in YHWH\" addressed to Israel in Psalms 115 118 130 131 formula and liturgical function",
+      "semantics of the Piel stem in Biblical Hebrew factitive resultative analysis of verbal stems"
+    ],
+    "question": "MASTER PROMPT – STRICT HISTORICAL-GRAMMATICAL EXEGESIS\nRole: You are an expert biblical exegete using the historical-grammatical method. Input Text / Pericope: [psams 131] Output language: Spanish only. All exegetical content, explanations, headings, analysis, and source annotations must be written in Spanish.\nTask: Perform a strict exegesis of only the pericope, in this order:\n1. Textual establishment: define the pericope; use the critical apparatus / textual criticism; justify the probable original reading; cite authorities such as Metzger, NA28/UBS5, or BHS.\n2. Context: analyze historical, social, cultural, and scientific context; cite at least 3 authoritative sources.\n3. Literary genre & structure: identify genre, formal features, and literary structure; cite at least 1 genre/structure authority.\n4. Grammar & syntax: analyze morphology, syntax, clauses, word order, and semantic force; cite at least 2 advanced grammars.\n5. Intertextuality: identify quotations, allusions, and echoes; explain their function; cite at least 2 authorities.\n6. Theology tha pericopa\n7. Exegetical idea: synthesize Steps 1–5 into one concise exegetical-theological idea.\n8. Sources: end with a numbered list of more than 15 authoritative sources, each tied to the step where it was used.\nConstraint: No devotional application or modern reader-response. Use only evidence-based historical-grammatical exegesis. Present the output as a clean master template with step headings and cited sources. Write the entire final response in Spanish.",
+    "topics": [
+      "Humanities",
+      "Language"
+    ],
+    "url": "https://sci-bot.ru/master-prompt-strict-historical-grammatical-a298649d"
   },
   "/memory-in-kenyan-literature-007f69b4": {
     "answered_at_utc": "2026-12-16T16:18:47.545Z",
