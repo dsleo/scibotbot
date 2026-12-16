@@ -1355,6 +1355,85 @@
     ],
     "url": "https://sci-bot.ru/can-you-summarize-this-paper-485c5782"
   },
+  "/cancer-after-covid-2d7e7488": {
+    "answered_at_utc": "2026-12-16T18:39:55.913Z",
+    "first_seen_utc": "2026-12-16T18:53:30Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.biochi.2023.05.014",
+        "title": "Possible cancer-causing capacity of COVID-19: Is SARS-CoV-2 an oncogenic agent?",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.mehy.2020.109882",
+        "title": "Persistent SARS-CoV-2 infection and the risk for cancer",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41585-023-00749-8",
+        "title": "Uncovering a link between COVID-19 and renal cell carcinoma",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/s1470-2045(23)00293-0",
+        "title": "Changes in cancer diagnoses and stage distribution during the first year of the COVID-19 pandemic in the USA: a cross-sectional nationwide assessment",
+        "year": 2023
+      },
+      {
+        "doi": "10.1002/bies.202000331",
+        "title": "Cancer as a prospective sequela of long COVID‐19",
+        "year": 2021
+      },
+      {
+        "doi": "10.7554/elife.81182",
+        "title": "Long COVID in cancer patients: preponderance of symptoms in majority of patients over long time period",
+        "year": 2023
+      },
+      {
+        "doi": "10.1093/jnci/djae180",
+        "title": "Impact of COVID-19 on 2021 cancer incidence rates and potential rebound from 2020 decline",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.chest.2023.01.008",
+        "title": "The Impact of COVID-19 on Lung Cancer Incidence in England",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.bbadis.2024.167563",
+        "title": "Linking COVID-19 and cancer: Underlying mechanism",
+        "year": 2025
+      },
+      {
+        "doi": "10.2217/fon-2020-0300",
+        "title": "Clinical Sequelae of the Novel Coronavirus: Does COVID-19 Infection Predispose Patients to Cancer?",
+        "year": 2020
+      },
+      {
+        "doi": "10.3346/jkms.2024.39.e6",
+        "title": "COVID-19 Mortality and Severity in Cancer Patients and Cancer Survivors",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10147-023-02431-w",
+        "title": "Impact of COVID-19 on gynecological cancer incidence: a large cohort study in Japan",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Does SARS-CoV-2 infection increase the risk of developing cancer after COVID-19?",
+      "Nationwide cohort study of cancer incidence among patients diagnosed with COVID-19 compared to general population",
+      "Long-term post-acute sequelae of COVID-19 in cancer patients and cancer survivors",
+      "Risk of newly diagnosed cancer following COVID-19 infection nationwide population-based cohort study incidence rate",
+      "Association between COVID-19 and subsequent diagnosis of cancer in electronic health records retrospective cohort"
+    ],
+    "question": "cancer after covid",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/cancer-after-covid-2d7e7488"
+  },
   "/comment-produire-des-semi-conducteurs-9ed4dec7": {
     "answered_at_utc": "2026-12-16T06:17:46.762Z",
     "first_seen_utc": "2026-12-16T06:18:10Z",
