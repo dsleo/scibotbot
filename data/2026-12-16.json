@@ -4831,6 +4831,97 @@
     ],
     "url": "https://sci-bot.ru/review-about-natural-disasters-from-3001c0e6"
   },
+  "/similarity-renormalisation-group-flow-or-36693654": {
+    "answered_at_utc": "2026-12-16T11:50:18.896Z",
+    "first_seen_utc": "2026-12-16T11:52:13Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s00601-008-0274-y",
+        "title": "Similarity renormalization group for few-body systems",
+        "year": 2008
+      },
+      {
+        "doi": "10.1038/s41567-024-02549-2",
+        "title": "Unravelling quantum dynamics using flow equations",
+        "year": 2024
+      },
+      {
+        "doi": "10.1002/andp.19945060203",
+        "title": "Flow‐equations for Hamiltonians",
+        "year": 1994
+      },
+      {
+        "doi": "10.1146/annurev-physchem-042018-052416",
+        "title": "Multireference Theories of Electron Correlation Based on the Driven Similarity Renormalization Group",
+        "year": 2019
+      },
+      {
+        "doi": "10.1103/physrevb.91.041114",
+        "title": "Lie algebraic similarity transformed Hamiltonians for lattice model systems",
+        "year": 2015
+      },
+      {
+        "doi": "10.1103/physrevb.94.104202",
+        "title": "Localization transition in one dimension using Wegner flow equations",
+        "year": 2016
+      },
+      {
+        "doi": "10.1103/physrevlett.103.082501",
+        "title": "Evolution of Nuclear Many-Body Forces with the Similarity Renormalization Group",
+        "year": 2009
+      },
+      {
+        "doi": "10.1140/epja/i2011-11122-4",
+        "title": "The similarity renormalization group for three-body interactions in one dimension",
+        "year": 2011
+      },
+      {
+        "doi": "10.1103/physrevlett.115.076401",
+        "title": "Analytic Flow Equations for the Fermi Liquid Parameters of the Anderson Impurity Model",
+        "year": 2015
+      },
+      {
+        "doi": "10.1103/physrevc.84.054002",
+        "title": "Similarity renormalization group with novel generators",
+        "year": 2011
+      },
+      {
+        "doi": "10.1088/1751-8113/45/1/015208",
+        "title": "Dynamics and applicability of the similarity renormalization group",
+        "year": 2011
+      },
+      {
+        "doi": "10.1103/physrevx.9.021037",
+        "title": "Flow Equation Approach to Periodically Driven Quantum Systems",
+        "year": 2019
+      },
+      {
+        "doi": "10.48550/arxiv.2303.05984",
+        "title": "A similarity renormalization group approach to Green's function methods",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "How has similarity renormalization group flow or Wegner flow been applied to interacting quantum many-body systems to generate effective Hamiltonians?",
+      "What are the computational and conceptual challenges of applying Wegner's flow equation to interacting many-body Hamiltonians, such as generated higher-body interactions and truncations?",
+      "How is the similarity renormalization group used in quantum chemistry to renormalize many-electron Hamiltonians and what challenges arise from higher-body operators?",
+      "Has Wegner's similarity renormalization group flow been applied to interacting lattice Hamiltonians such as the Hubbard model to obtain effective low-energy Hamiltonians?",
+      "How is the similarity renormalization group flow applied to quantum spin chains or lattice models to derive effective Hamiltonians and what are its limitations?",
+      "How has the Wegner flow equation been used to study many-body localization and effective Hamiltonians in disordered interacting quantum systems?",
+      "How does similarity renormalization group evolution of nuclear interactions generate induced three-body and higher-body forces and how are these truncation challenges handled?",
+      "What did studies of one-dimensional models reveal about SRG evolution of three-body interactions, truncation schemes, and induced higher-body forces?",
+      "How has the flow equation method been applied to correlated electron systems such as Anderson impurity or Kondo models, and what approximations are required?",
+      "What are the challenges in applying similarity renormalization group transformations to full many-body Hamiltonian matrices, including operator growth, memory cost, and choice of generator?",
+      "Has the similarity renormalization group flow equation been applied directly to full configuration interaction Hamiltonian matrices of interacting quantum systems?",
+      "What recent developments in 2024 or 2025 apply similarity renormalization group flow equations to interacting quantum many-body Hamiltonians?"
+    ],
+    "question": "Similarity renormalisation group flow or Wegner flow can be used to generate an effective Hamiltonian matrix where the coupling between degrees of freedom are eliminated via unitary transformations. Has this been applied in the case of interacting quantum systems? What are the challenges involved in applying similarity renormalisation flow to the interacting Hamiltonian matrices?",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/similarity-renormalisation-group-flow-or-36693654"
+  },
   "/tell-me-about-centrality-in-e54a5130": {
     "answered_at_utc": "2026-12-16T01:07:18.298Z",
     "first_seen_utc": "2026-12-16T01:36:52Z",
