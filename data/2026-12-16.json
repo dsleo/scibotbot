@@ -90,6 +90,95 @@
     ],
     "url": "https://sci-bot.ru/1-what-exactly-does-the-5c21428e"
   },
+  "/act-as-a-senior-editor-05cf51c8": {
+    "answered_at_utc": "2026-12-16T02:25:18.291Z",
+    "first_seen_utc": "2026-12-16T02:27:50Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s10290-014-0206-5",
+        "title": "Financial constraints and foreign market entries or exits: firm-level evidence from France",
+        "year": 2015
+      },
+      {
+        "doi": "10.1057/s41267-016-0015-2",
+        "title": "Explaining intermittent exporting: Exit and conditional re-entry in export markets",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.jbankfin.2017.08.004",
+        "title": "Export market exit and financial health in crises periods",
+        "year": 2018
+      },
+      {
+        "doi": "10.1093/icc/dtp014",
+        "title": "Sunk costs, uncertainty and market exit: A real options perspective",
+        "year": 2009
+      },
+      {
+        "doi": "10.1080/08985626.2016.1250820",
+        "title": "Does slack always affect resilience? A study of quasi-medium-sized Italian firms",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.jwb.2017.06.007",
+        "title": "Untangling the multiple effects of slack resources on firms’ exporting behavior",
+        "year": 2017
+      },
+      {
+        "doi": "10.1177/1042258718795318",
+        "title": "Slack, Innovation, and Export Intensity: Implications for Small– and Medium–Sized Enterprises",
+        "year": 2018
+      },
+      {
+        "doi": "10.1057/s41267-020-00328-8",
+        "title": "A review of research on the growth of multinational enterprises: A Penrosean lens",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.ibusrev.2024.102358",
+        "title": "When I have to versus when I am able to: Behavioral and resource explanations for firms’ international expansion via exporting",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/j.1467-9442.2009.01585.x",
+        "title": "Learning‐by‐Exporting Revisited: The Role of Intensity and Persistence*",
+        "year": 2009
+      },
+      {
+        "doi": "10.1093/icc/dtu037",
+        "title": "Credit constraints and exports: a survey of empirical studies using firm-level data",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s10843-025-00372-1",
+        "title": "The effect of organizational resilience on the survival of SME exporters: The Role Of Entrepreneur Resilience And Environmental Turmoil",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/j.1467-9701.2010.01259.x",
+        "title": "Financial Constraints and Firm Export Behaviour",
+        "year": 2010
+      }
+    ],
+    "queries": [
+      "How do financial constraints and access to credit affect firms' persistence in export markets?",
+      "Sunk costs, hysteresis and the band of inaction in exporter status: real options logic of export market exit",
+      "Financial health, liquidity and firm survival in export markets over time: does leverage predict exit from exporting",
+      "Does financial slack build organizational resilience and help firms maintain performance during external shocks?",
+      "Organizational slack resources and export intensity: does financial slack enable firms to sustain international sales",
+      "Internationalization strategy, firm resources and the survival of SMEs in the export market",
+      "Penrose growth of the firm managerial resources limit the rate of international expansion Penrose effect",
+      "Is there a critical threshold of export intensity beyond which firms perform differently? Nonlinear effects of export intensity",
+      "Do credit constraints widen export hysteresis by making exit more costly and locking firms into exporting?",
+      "Export resilience of firms during crises: which firms maintain their export engagement and recover after shocks"
+    ],
+    "question": "Act as a Senior Editor for top International Business journals (JIBS, JWB, JBR). I have an empirical paper rejected by JIBS and JWB.\nMy data & method: I ran multiple binary Logit models over an 8-year window using 10 financial ratios to predict the sustainability of export intensity across 4 distinct internationalization thresholds/regimes.\nThe problem: Framing the paper around \"non-linearity against the Uppsala model\" (H1), \"asymmetric capability reconfiguration at a critical threshold\" (H2), and \"financial signaling profiles per regime\" (H3) failed to convince reviewers. It feels too descriptive, atheoretical, or incremental.\nTask: Propose 3 completely different theoretical framings (e.g., financial constraints, organizational resilience, dynamic capabilities, Penrosean growth, or real options) to repackage these exact empirical findings (how specific financial indicators predict staying above certain export thresholds for 8 years). For each alternative framing, suggest:\n1. A strong, non-obvious research question.\n2. The core theoretical tension/gap it solves.\n3. The best target journals (ABS 3 or 4).",
+    "topics": [
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/act-as-a-senior-editor-05cf51c8"
+  },
   "/best-way-to-grow-glutes-d91f9554": {
     "answered_at_utc": "2026-12-16T01:25:58.806Z",
     "first_seen_utc": "2026-12-16T01:36:52Z",
