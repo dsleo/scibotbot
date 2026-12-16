@@ -855,6 +855,99 @@
     ],
     "url": "https://sci-bot.ru/broad-sense-or-narrow-sense-80e3e368"
   },
+  "/build-a-quantitative-table-for-77caaf4c": {
+    "answered_at_utc": "2026-12-16T20:12:36.508Z",
+    "first_seen_utc": "2026-12-16T20:24:51Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/s0006-3495(03)74681-5",
+        "title": "NMR Solution Structure and Topological Orientation of Monomeric Phospholamban in Dodecylphosphocholine Micelles",
+        "year": 2003
+      },
+      {
+        "doi": "10.1073/pnas.0904290106",
+        "title": "Structure and topology of monomeric phospholamban in lipid membranes determined by a hybrid solution and solid-state NMR approach",
+        "year": 2009
+      },
+      {
+        "doi": "10.1073/pnas.1016535108",
+        "title": "Structural topology of phospholamban pentamer in lipid bilayers by a hybrid solution and solid-state NMR method",
+        "year": 2011
+      },
+      {
+        "doi": "10.1073/pnas.1303006110",
+        "title": "Allosteric regulation of SERCA by phosphorylation-mediated conformational shift of phospholamban",
+        "year": 2013
+      },
+      {
+        "doi": "10.7554/elife.66226",
+        "title": "Structural basis for allosteric control of the SERCA-Phospholamban membrane complex by Ca2+ and phosphorylation",
+        "year": 2021
+      },
+      {
+        "doi": "10.7554/elife.66226",
+        "title": "Structural basis for allosteric control of the SERCA-Phospholamban membrane complex by Ca2+ and phosphorylation",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.bbamem.2024.184370",
+        "title": "Pathological mutations in the phospholamban cytoplasmic region affect its topology and dynamics modulating the extent of SERCA inhibition",
+        "year": 2024
+      },
+      {
+        "doi": "10.7554/elife.66226",
+        "title": "Structural basis for allosteric control of the SERCA-Phospholamban membrane complex by Ca2+ and phosphorylation",
+        "year": 2021
+      },
+      {
+        "doi": "10.1110/ps.072977707",
+        "title": "The structural topology of wild‐type phospholamban in oriented lipid bilayers using 15N solid‐state NMR spectroscopy",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.bbamem.2011.07.040",
+        "title": "Probing ground and excited states of phospholamban in model and native lipid membranes by magic angle spinning NMR spectroscopy",
+        "year": 2012
+      },
+      {
+        "doi": "10.1021/ja026507m",
+        "title": "Solid-State NMR and Rigid Body Molecular Dynamics To Determine Domain Orientations of Monomeric Phospholamban",
+        "year": 2002
+      },
+      {
+        "doi": "10.1529/biophysj.103.038844",
+        "title": "1H/15N Heteronuclear NMR Spectroscopy Shows Four Dynamic Domains for Phospholamban Reconstituted in Dodecylphosphocholine Micelles",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/j.str.2013.09.008",
+        "title": "Structural Dynamics and Topology of Phosphorylated Phospholamban Homopentamer Reveal Its Role in the Regulation of Calcium Transport",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.ymeth.2018.07.003",
+        "title": "Probing membrane protein ground and conformationally excited states using dipolar- and J-coupling mediated MAS solid state NMR experiments",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "Phospholamban pentamer structure solution NMR cytosolic domain dynamics tilt angle",
+      "phospholamban conformational dynamics membrane tilt angle magic angle spinning solid-state NMR reorientation",
+      "eLife 2021 phospholamban pentamer structure dynamics solid-state NMR Vostrikov Veglia",
+      "phospholamban pentamer dynamics membrane bilayer eLife 2021 study",
+      "SERCA phospholamban complex structure and regulatory mechanism cryo-EM and NMR",
+      "phospholamban phosphorylation shifts conformational equilibrium bound state SERCA headpiece solid-state NMR investigation",
+      "how does phospholamban inhibit the calcium pump and how is the inhibition reversed by phosphorylation structural study in lipid membranes",
+      "Structural basis for allosteric control of the SERCA phospholamban membrane complex by calcium and phosphorylation"
+    ],
+    "question": "Build a quantitative table for phospholamban (PLN) topology claims in these papers: 10.1016/S0006-3495(03)74681-5, 10.1073/pnas.0904290106, 10.1073/pnas.1016535108, 10.1073/pnas.1303006110, 10.7554/eLife.66226, 10.1016/j.bbamem.2024.184370. For each, quote verbatim with location (page/table/figure): construct (WT/AFA/mutant, residues), lipid or detergent and molar ratios, temperature, method (solution NMR, oriented ssNMR, MAS, EPR, MD), TM helix tilt and rotation angles with stated errors, cytoplasmic-domain state populations (T/R/B or %) and exactly how populations were measured, and PDB/BMRB accession codes. Then answer: are the tilt angles and populations across papers commensurable given the different constructs, lipids and methods? Which differences exceed combined stated errors, and which papers report no error or no population calibration? Say \"not reported\" where a value is absent; do not estimate missing values.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/build-a-quantitative-table-for-77caaf4c"
+  },
   "/byte-level-and-patch-based-f20244e5": {
     "answered_at_utc": "2026-12-16T09:13:02.688Z",
     "first_seen_utc": "2026-12-16T09:30:47Z",
@@ -10309,6 +10402,87 @@
       "Psychology"
     ],
     "url": "https://sci-bot.ru/which-approaches-are-helpfun-in-4ae9bade"
+  },
+  "/write-a-literature-review-specifically-e0e07ea2": {
+    "answered_at_utc": "2026-12-16T20:16:38.553Z",
+    "first_seen_utc": "2026-12-16T20:24:51Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/17461391.2010.551413",
+        "title": "Self‐efficacy, perceived training needs and coaching competences: The case of Portuguese handball",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.jhlste.2018.11.001",
+        "title": "The Professionalization of Sports Coaching: A case study of a graduate soccer coaching education program",
+        "year": 2019
+      },
+      {
+        "doi": "10.1123/jce.4.2.100",
+        "title": "The United States Soccer Federation’s National Youth License (NYL): A Measure of Coaching Efficacy",
+        "year": 2011
+      },
+      {
+        "doi": "10.1123/iscj.2014-0148",
+        "title": "Developing Specialised Youth Soccer Coaching Qualifications: An Exploratory Study of Course Content and Delivery Mechanisms",
+        "year": 2016
+      },
+      {
+        "doi": "10.1123/jce.5.1.20",
+        "title": "The National Youth Soccer License: The Historical Reflections, Evaluation of Coaching Efficacy and Lessons Learned",
+        "year": 2012
+      },
+      {
+        "doi": "10.1080/21640629.2021.1874688",
+        "title": "“Long ball” and “balls deep”: a critical reading of female coach-learners’ experiences of the UEFA A licence",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/1612197x.2005.9671756",
+        "title": "Sources of coaching efficacy: The coaches’ perspective",
+        "year": 2005
+      },
+      {
+        "doi": "10.1080/1750984x.2017.1290816",
+        "title": "Coaching efficacy research: learning from the past and looking to the future",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/21640629.2025.2510854",
+        "title": "Learning objectives for formal coach education – a document analysis with regard to the competence discourse",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/13573322.2025.2521347",
+        "title": "Youth soccer coaches’ practice, agency, and professionalism: an intrapersonal identity perspective",
+        "year": 2025
+      },
+      {
+        "doi": "10.3390/sports6040123",
+        "title": "Analyzing the Components of Emotional Competence of Football Coaches: A Qualitative Study from the Coaches’ Perspective",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/17408989.2025.2541637",
+        "title": "Fostering learning-supportive coaching in a nationwide talent development program: mixed-methods evaluation of a research-informed soccer coach education initiative",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "self-efficacy of football coaches and coaching competence",
+      "professional qualification and licensing of sports coaches and coach education",
+      "coaching efficacy of youth soccer coaches and coaching experience",
+      "UEFA coaching licence coach education pathway in football associations",
+      "sources of coaching efficacy beliefs among soccer coaches",
+      "coach competence self-assessment and coach development in football academies"
+    ],
+    "question": "Write a literature review specifically concerning football-related self-efficacy, competence, and professional qualification for coaches. Use the sentences exactly as they appear in the source material; do not alter or add anything.",
+    "topics": [
+      "Psychology",
+      "Education"
+    ],
+    "url": "https://sci-bot.ru/write-a-literature-review-specifically-e0e07ea2"
   },
   "/you-are-a-research-agent-8688ee96": {
     "answered_at_utc": "2026-12-16T11:29:28.206Z",
