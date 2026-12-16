@@ -742,6 +742,120 @@
     ],
     "url": "https://sci-bot.ru/broad-sense-or-narrow-sense-80e3e368"
   },
+  "/byte-level-and-patch-based-f20244e5": {
+    "answered_at_utc": "2026-12-16T09:13:02.688Z",
+    "first_seen_utc": "2026-12-16T09:30:47Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/j.neunet.2024.106550",
+        "title": "Arithmetic with language models: From memorization to computation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/fllm67465.2025.11390956",
+        "title": "Tokenization Disparities as Infrastructure Bias: How Subword Systems Create Inequities in LLM Access and Efficiency",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/isas64331.2024.10845568",
+        "title": "Equation Tokenization for LLM Data Processing",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41598-025-29770-0",
+        "title": "Large language models robustness against perturbation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/taslp.2019.2922537",
+        "title": "Effective Subword Segmentation for Text Comprehension",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/smc54092.2024.10831652",
+        "title": "TokenFree: A Tokenization-Free Generative Linguistic Steganographic Approach with Enhanced Imperceptibility",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/sds60720.2024.00049",
+        "title": "Towards Analysis and Interpretation of Large Language Models for Arithmetic Reasoning",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/indicon49873.2020.9342053",
+        "title": "Performance analysis of SOTA Transformer Network in Numerical Expression Calculation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s10462-022-10330-1",
+        "title": "A dive in white and grey shades of ML and non-ML literature: a multivocal analysis of mathematical expressions",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/icse-nier66352.2025.00006",
+        "title": "AI-Assisted Autoformalization of Combinatorics Problems in Proof Assistants",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/csci49370.2019.00101",
+        "title": "Solving Arithmetic Word Problems Automatically Using Transformer and Unambiguous Representations",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s10115-026-02724-2",
+        "title": "A semantic-based deep learning framework for mathematical expression retrieval",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s10115-024-02216-1",
+        "title": "Targeted training for numerical reasoning with large language models",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.rico.2025.100532",
+        "title": "A comparison study on optical character recognition models in mathematical equations and in any language",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11063-022-10990-8",
+        "title": "Evaluating Various Tokenizers for Arabic Text Classification",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s41870-025-02454-8",
+        "title": "Performance evaluation of tokenizers in large language models for the Assamese language",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Byte Latent Transformer patch-based tokenizer-free language model comparison with subword tokenization",
+      "tokenization effects on arithmetic and mathematical reasoning performance of language models",
+      "byte-level language models without tokenization outperform subword tokenizers on reasoning and formal mathematics",
+      "tokenization of numbers and digit splitting harms arithmetic performance in large language models",
+      "dynamic entropy-based patching byte-level language model without fixed vocabulary",
+      "tokenization of LaTeX mathematical expressions affects language model understanding of proofs",
+      "robustness of language models to typographical errors and character-level perturbations in input text",
+      "large language models for formal theorem proving in Lean and Isabelle proof assistants",
+      "Byte Latent Transformer patches scale better than tokens",
+      "character-level and byte-level tokenization improves robustness to noisy text compared with word subword segmentation",
+      "sensitivity of large language models to surface form and notation variation in mathematical word problems",
+      "how numbers are tokenized influences numerical reasoning accuracy of transformer models digit-level versus subword tokenization",
+      "survey of tokenization methods for large language models subword byte-level character-level comparison",
+      "tokenizer-free language model pretraining competitive with subword BPE models on downstream tasks",
+      "robustness of mathematical expression recognition and formula retrieval to noise and character-level errors",
+      "why subword tokenization hinders arithmetic computation in transformers and how to fix it",
+      "math-aware tokenizer design for pre-training language models on scientific documents containing formulas",
+      "byte-level sequence models applied to source code and structured formal languages without tokenization",
+      "Findings of the Association for Computational Linguistics empirical comparison of tokenizers for language model pretraining and downstream task performance",
+      "robustness of large language models mathematical reasoning benchmarks to prompt perturbations and irrelevant context"
+    ],
+    "question": "Byte-level and patch-based language models against subword tokenizers on mathematical text and formal proofs\n(1) Since the Byte Latent Transformer (2024), which papers compare byte-level or patch-based models with subword tokenizers on mathematical text or formal proofs specifically?\n(2) Which studies measure how tokenization of mathematical notation (digits, symbols, LaTeX) affects arithmetic or theorem-proving performance?\n(3) Which studies measure robustness of such models to typos or character-level perturbations in mathematical text, as opposed to ordinary prose?\nCounts as an answer: the theorem or section with a short quote, per sub-question, or NOT FOUND.\nOutput rules: (A) answer each sub-question FOUND (citation + theorem / section number + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 30 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English; (F) search arXiv preprints (cs.CL, cs.LG, cs.LO) as well as journals and conference proceedings, and name the databases you searched.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/byte-level-and-patch-based-f20244e5"
+  },
   "/byte-level-and-patch-based-f4445d8c": {
     "answered_at_utc": "2026-12-16T06:08:21.711Z",
     "first_seen_utc": "2026-12-16T06:18:10Z",
@@ -2154,6 +2268,87 @@
     ],
     "url": "https://sci-bot.ru/hplc-and-uhplc-for-practicing-b1cd7f53"
   },
+  "/i-want-to-start-phd-c5548700": {
+    "answered_at_utc": "2026-12-16T09:22:48.095Z",
+    "first_seen_utc": "2026-12-16T09:30:47Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s10980-025-02185-y",
+        "title": "Benefits of wildflower strips in agricultural field margins differ based on landscape complexity across four ecosystem services",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/ele.13576",
+        "title": "The effectiveness of flower strips and hedgerows on pest control, pollination services and crop yield: a quantitative synthesis",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.agwat.2018.06.026",
+        "title": "Effect of grass buffer strips on nitrate export from a tile-drained field site",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.geoderma.2024.116878",
+        "title": "Carbon sequestration potential in hedgerow soils: Results from 23 sites in Germany",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10113-021-01798-8",
+        "title": "Carbon sequestration in hedgerow biomass and soil in the temperate climate zone",
+        "year": 2021
+      },
+      {
+        "doi": "10.1186/s13750-018-0126-2",
+        "title": "The multifunctional roles of vegetated strips around and within agricultural fields",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.agee.2017.04.015",
+        "title": "Ecosystem service delivery of agri-environment measures: A synthesis for hedgerows and grass strips on arable land",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.agee.2021.107582",
+        "title": "Does agri-environmental management enhance biodiversity and multiple ecosystem services?: A farm-scale experiment",
+        "year": 2021
+      },
+      {
+        "doi": "10.1111/1365-2664.12747",
+        "title": "High cover of hedgerows in the landscape supports multiple ecosystem services in <scp>M</scp>editerranean cereal fields",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.agee.2020.107290",
+        "title": "Impacts of field-edge flower plantings on pollinator conservation and ecosystem service delivery – A meta-analysis",
+        "year": 2021
+      },
+      {
+        "doi": "10.1098/rspb.2018.1102",
+        "title": "Landscape context shifts the balance of costs and benefits from wildflower borders on multiple ecosystem services",
+        "year": 2018
+      },
+      {
+        "doi": "10.1111/1365-2664.12977",
+        "title": "Landscape greening and local creation of wildflower strips and hedgerows promote multiple ecosystem services",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "ecosystem services provided by field margins and sown wildflower buffer strips in agricultural landscapes",
+      "grass buffer strips along field margins reduce nitrate leaching phosphorus runoff and soil erosion",
+      "carbon sequestration and soil organic carbon stocks in hedgerows and field margins of agricultural landscapes",
+      "multifunctional roles of vegetated strips around and within agricultural fields systematic map evidence",
+      "cost-effectiveness of agri-environment measures hedgerows and grass strips for multiple ecosystem services on arable land",
+      "landscape complexity and semi-natural habitat cover modify ecosystem service delivery by field margins in arable landscapes"
+    ],
+    "question": "I want to start phD in biotehnical sciences My topic should relate to the ecosystem services of field margins.",
+    "topics": [
+      "Earth science",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/i-want-to-start-phd-c5548700"
+  },
   "/jessner-peel-alone-procedure-and-d4e89508": {
     "answered_at_utc": "2026-12-16T04:55:31.283Z",
     "first_seen_utc": "2026-12-16T04:58:25Z",
@@ -3133,6 +3328,111 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/parlez-moi-des-effets-des-9e342df4"
+  },
+  "/peux-tu-me-donner-des-aa87817d": {
+    "answered_at_utc": "2026-12-16T09:28:06.752Z",
+    "first_seen_utc": "2026-12-16T09:30:47Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1038/s44159-023-00196-7",
+        "title": "Women’s psychological distress in the perinatal period",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.psc.2023.04.003",
+        "title": "Perinatal Depression",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.ogrm.2019.12.001",
+        "title": "Understanding perinatal mortality",
+        "year": 2020
+      },
+      {
+        "doi": "10.1111/j.1651-2227.1985.tb10102.x",
+        "title": "The Search for Perinatal Definitions and Standards",
+        "year": 1985
+      },
+      {
+        "doi": "10.1007/s10995-023-03776-4",
+        "title": "A Longitudinal Examination of Mothers’ Early Postnatal Adaptation: Relative Stability Across the First Eight Weeks",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/02646838.2025.2466622",
+        "title": "The course of women’s emotions from early pregnancy to the postpartum period",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/j.1741-3737.2012.00991.x",
+        "title": "Becoming a Parent and Relationship Satisfaction: A Longitudinal Dyadic Perspective",
+        "year": 2012
+      },
+      {
+        "doi": "10.1037/a0013969",
+        "title": "The effect of the transition to parenthood on relationship quality: An 8-year prospective study.",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.ijgo.2008.12.001",
+        "title": "Hormonal changes and somatopsychologic manifestations in the first trimester of pregnancy and post partum",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.bpsgos.2025.100454",
+        "title": "Prepartal Stress, Prepartal and Postpartal Hair Glucocorticoid Concentrations, and Symptoms of Postpartum Depression 3 Days and 12 Weeks After Delivery",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11920-014-0468-6",
+        "title": "Perinatal Depression: An Update and Overview",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.psychres.2013.10.003",
+        "title": "Predictors of postpartum depression: Prospective study of 264 women followed during pregnancy and postpartum",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.neurenf.2018.07.005",
+        "title": "Le défaut de soutien familial dans l’immédiat post-partum : quels impacts sur l’émergence de la détresse maternelle ?",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/03630242.2016.1181140",
+        "title": "Associations of social support and stress with postpartum maternal mental health symptoms: Main effects, moderation, and mediation",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.sleep.2025.106791",
+        "title": "Maternal sleep trajectories from preconception to postpartum in a population-based cohort: The Generation R next study",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ejogrb.2024.07.041",
+        "title": "Objective and self-reported assessment of sleep quality during each trimester of pregnancy: A prospective observational study",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "définition de la période périnatale et modifications physiologiques et psychologiques de la grossesse et du post-partum",
+      "dépression périnatale définition prévalence facteurs de risque",
+      "définition période périnatale mortalité périnatale organisation mondiale de la santé délimitation temporelle",
+      "adaptations physiologiques maternelles pendant la grossesse et le post-partum hormones cardiovasculaire étude longitudinale",
+      "soutien social et satisfaction conjugale des parents pendant la transition vers la parentalité étude longitudinale",
+      "changements hormonaux neurostéroïdes et vulnérabilité dépressive pendant la grossesse et le post-partum immédiat",
+      "la périnatalité en France correspond à la période allant de la fin du cinquième mois de grossesse aux sept premiers jours de vie de l'enfant",
+      "dépression périnatale chez la femme enceinte et en post-partum : définition, critères diagnostiques et baby blues",
+      "évolution du soutien social perçu et de la détresse psychologique des mères au cours de la première année après la naissance",
+      "modifications du sommeil, de la fatigue et des paramètres cardiovasculaires chez la femme enceinte et en post-partum étude longitudinale prospective"
+    ],
+    "question": "peux tu me donner des articles scientifiques (études scientifiques primaires) portant sur les modifications physiologiques, psychologiques, sociaux et émotionnels de la période périnatale. Ainsi que les définitions (sourcées) de la période périnatale, et de la dépression périnatale",
+    "topics": [
+      "Biomedicine",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/peux-tu-me-donner-des-aa87817d"
   },
   "/phase-separated-nanocomposites-fdbff6d5": {
     "answered_at_utc": "2026-12-16T05:31:34.178Z",
