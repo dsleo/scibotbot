@@ -4441,6 +4441,130 @@
     ],
     "url": "https://sci-bot.ru/how-variable-is-the-parameter-39714af9"
   },
+  "/i-am-looking-for-examples-30aa64a4": {
+    "answered_at_utc": "2026-12-17T20:16:47.647Z",
+    "first_seen_utc": "2026-12-17T20:23:07Z",
+    "lang": "it",
+    "papers": [
+      {
+        "doi": "10.3390/math7100988",
+        "title": "On the Generalization for Some Power-Exponential-Trigonometric Inequalities",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/0020739x.2017.1357846",
+        "title": "On problematic aspects in learning trigonometry",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/0020739x.2018.1431851",
+        "title": "Iterated exponential inequalities: a classroom-tailored approach",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/002073902320602860",
+        "title": "A new look at solving inequalities",
+        "year": 2002
+      },
+      {
+        "doi": "10.1080/10511979908965920",
+        "title": "OBSTACLES TO GRAPHICALLY SOLVING EQUATIONS AND INEQUALITIES",
+        "year": 1999
+      },
+      {
+        "doi": "10.1142/12087",
+        "title": "Problems and Solutions in Mathematical Olympiad",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/128092a0",
+        "title": "Advanced Trigonometry",
+        "year": 1931
+      },
+      {
+        "doi": "10.1017/s0305004100027043",
+        "title": "A trigonometrical inequality",
+        "year": 1951
+      },
+      {
+        "doi": "10.1080/0025570x.1979.11976747",
+        "title": "Inequalities for a Collection",
+        "year": 1979
+      },
+      {
+        "doi": "10.1017/mag.2022.25",
+        "title": "106.10 PWW: Trigonometric inequality",
+        "year": 2022
+      },
+      {
+        "doi": "10.1186/s13660-017-1392-1",
+        "title": "The natural algorithmic approach of mixed trigonometric-polynomial problems",
+        "year": 2017
+      },
+      {
+        "doi": "10.5948/upo9780883859216",
+        "title": "An Introduction to Inequalities",
+        "year": 1961
+      },
+      {
+        "doi": "10.1080/00207390050032270",
+        "title": "A unified elementary approach to some classical inequalities",
+        "year": 2000
+      },
+      {
+        "doi": "10.1080/10511979108965600",
+        "title": "SUBSTITUTION HELPS!",
+        "year": 1991
+      },
+      {
+        "doi": "10.2307/3026823",
+        "title": "Analytic Trigonometry with Applications",
+        "year": 1979
+      },
+      {
+        "doi": "10.1080/00255572.2025.2604412",
+        "title": "Yet another trigonometrical inequality",
+        "year": 2026
+      },
+      {
+        "doi": "10.1080/0020739x.2025.2572379",
+        "title": "Exploring students’ approaches to function composition from graphs",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/00207390110038277",
+        "title": "Students' strategies and difficulties: the case of algebraic inequalities",
+        "year": 2001
+      }
+    ],
+    "queries": [
+      "solving trigonometric inequalities with composite rational function arguments using monotonicity and range of the inner function",
+      "teaching trigonometric inequalities students difficulties textbooks analysis of exercise types",
+      "problem books of olympiad mathematics containing inequalities with trigonometric functions of algebraic expressions",
+      "monotone function method and substitution for solving inequalities with composite arguments in school algebra curriculum",
+      "Putnam and Beyond problem-solving book inequalities involving sine and cosine of complicated expressions",
+      "solving equations and inequalities by using boundedness and monotonicity of functions method teaching",
+      "Inequalities a mathematical olympiad approach book with solved problems including trigonometric inequalities",
+      "Problems in Calculus of One Variable problem book exercises on inequalities with composite trigonometric arguments",
+      "Chinese college entrance examination problems on trigonometric functions whose argument is a rational expression analysis of problem types",
+      "collected olympiad inequalities problems with solutions involving sine and cosine of expressions at competition level",
+      "103 Trigonometry Problems from the Training of the USA IMO Team book trigonometric inequalities chapter",
+      "a unified approach to solving trigonometric inequalities by reducing to monotonic intervals of sine and cosine",
+      "inequality involving tangent or sine of a rational function such as 1/(1+x^2) solved by determining the range of the rational expression",
+      "Soviet university entrance examination problems in mathematics composite functions trigonometric analysis of typical problems",
+      "solving inequalities by finding preimages of intervals under a non-monotone composition with a periodic function",
+      "the inequality sine of tangent x is less than x which is less than tangent of sine x for acute angles",
+      "generalized method of intervals for solving inequalities containing compositions of functions sign chart technique",
+      "didactical proposal and teaching sequence for trigonometric inequalities in secondary and undergraduate courses",
+      "Problems in Calculus of One Variable Maron Mir Publishers textbook with exercises on function domains and ranges",
+      "Problems and Theorems in Analysis Polya Szego problem collection inequalities and trigonometric functions"
+    ],
+    "question": "I am looking for examples of a particular type of trigonometric inequalities, namely inequalities in which the argument of a trigonometric function is a non-trivial algebraic or rational expression in the variable. For example, consider the following inequality:\n\n\t\ntan\n⁡\n(\n1\n1\n+\n𝑥\n2\n)\n≥\n1.\n\t\t\n(1)\ntan(\n1+x\n2\n1\n\t​\n\n)≥1.\n(1)\n\nWhat I find particularly interesting about these problems is that the argument of the trigonometric function has a specific mathematical structure. Recognizing and reasoning about this structure is essential to finding the solution. In other words, the problem is not simply about solving a standard trigonometric inequality, but about exploiting the properties and range of the expression inside the trigonometric function.\n\nI am not referring to the usual trigonometric inequalities involving basic arguments, nor am I particularly interested in inequalities involving inverse trigonometric functions (\narcsin\n⁡\narcsin, \narccos\n⁡\narccos, \narctan\n⁡\narctan).\n\nI have consulted several university-level calculus textbooks, including Spivak, Adams, and Stewart, but I have not been able to find exercises of THIS PARTICULAR KIND.\n\nRecommend textbooks and/or other mathematical resources containing such problems like \n(\n1\n)\n(1).\n\nI would particularly appreciate examples in which identifying and studying the structure of the trigonometric argument is the key idea leading to the solution.\n\n<Sources>\nTHINK HARD AND DEEP ABOUT THIS. Cite RELEVANT sources and references (articles, books, documents, papers, etc.) to support your answer, in detail, in explanation. Ensure that the sources are correct by cross-referencing and checking DOI/URL. (THINK HARD AND DEEP ABOUT THIS: I DON'T WANT TO SEE FAKE SOURCES), very rigorously, very accurately, very thoroughly and in great, great, great, great detail.\n<Sources>",
+    "topics": [
+      "Mathematics"
+    ],
+    "url": "https://sci-bot.ru/i-am-looking-for-examples-30aa64a4"
+  },
   "/i-am-looking-for-papers-0e651955": {
     "answered_at_utc": "2026-12-17T17:35:35.756Z",
     "first_seen_utc": "2026-12-17T17:42:25Z",
@@ -8768,6 +8892,106 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/que-dit-la-littrature-sur-6eb73fe2"
+  },
+  "/quels-sont-les-traitements-naturels-d099c007": {
+    "answered_at_utc": "2026-12-17T20:19:10.357Z",
+    "first_seen_utc": "2026-12-17T20:23:07Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1007/s00347-025-02334-3",
+        "title": "Ernährung und Nahrungsergänzungsmittel bei altersabhängiger Makuladegeneration",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.phymed.2024.155522",
+        "title": "Natural products for the treatment of age-related macular degeneration",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jpha.2024.101145",
+        "title": "Natural products for the treatment of age-related macular degeneration: New insights focusing on mitochondrial quality control and cGAS/STING pathway",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.actpha.2017.02.006",
+        "title": "Prise en charge de la DMLA : des traitements de plus en plus efficaces et une prévention indispensable",
+        "year": 2017
+      },
+      {
+        "doi": "10.3945/an.116.013177",
+        "title": "The Age-Related Eye Disease 2 Study: Micronutrients in the Treatment of Macular Degeneration",
+        "year": 2017
+      },
+      {
+        "doi": "10.1159/000357528",
+        "title": "Evidence-Based Nutritional Advice for Patients Affected by Age-Related Macular Degeneration",
+        "year": 2014
+      },
+      {
+        "doi": "10.3390/nu11030649",
+        "title": "Saffron (Crocus sativus L.) in Ocular Diseases: A Narrative Review of the Existing Evidence from Clinical Studies",
+        "year": 2019
+      },
+      {
+        "doi": "10.1097/opx.0b013e318205a18f",
+        "title": "Goji Berry Effects on Macular Characteristics and Plasma Antioxidant Levels",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.ophtha.2020.04.030",
+        "title": "Adherence to the Mediterranean Diet and Progression to Late Age-Related Macular Degeneration in the Age-Related Eye Disease Studies 1 and 2",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.ophtha.2025.09.030",
+        "title": "Quantifying Effects of Diet and Lifestyle Changes on Progression to Advanced Age Related Macular Degeneration in High Genetic Risk Individuals",
+        "year": 2026
+      },
+      {
+        "doi": "10.1002/14651858.cd000253.pub4",
+        "title": "Antioxidant vitamin and mineral supplements for preventing age-related macular degeneration",
+        "year": 2017
+      },
+      {
+        "doi": "10.1111/opo.12142",
+        "title": "A review of the evidence for dietary interventions in preventing or slowing the progression of age‐related macular degeneration",
+        "year": 2014
+      },
+      {
+        "doi": "10.1001/archophthalmol.2010.314",
+        "title": "Healthy Lifestyles Related to Subsequent Prevalence of Age-Related Macular Degeneration",
+        "year": 2011
+      },
+      {
+        "doi": "10.1038/s41598-017-04697-3",
+        "title": "Combined influence of poor health behaviours on the prevalence and 15-year incidence of age-related macular degeneration",
+        "year": 2017
+      },
+      {
+        "doi": "10.3390/antiox9010048",
+        "title": "Curcumin as a Therapeutic Option in Retinal Diseases",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jpha.2024.101145",
+        "title": "Natural products for the treatment of age-related macular degeneration: New insights focusing on mitochondrial quality control and cGAS/STING pathway",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Quels sont les traitements naturels et compléments alimentaires efficaces pour prévenir la dégénérescence maculaire liée à l'âge ?",
+      "L'essai AREDS2 sur la lutéine, la zéaxanthine et les oméga-3 dans la dégénérescence maculaire liée à l'âge",
+      "Effets de la curcumine, du safran et des baies de goji sur la dégénérescence maculaire liée à l'âge",
+      "Le régime méditerranéen et le mode de vie sont-ils associés à un risque réduit de dégénérescence maculaire liée à l'âge",
+      "Les suppléments antioxydants vitaminiques préviennent-ils l'apparition de la DMLA chez les personnes en bonne santé selon la revue Cochrane",
+      "L'activité physique régulière et l'arrêt du tabac réduisent-ils le risque de dégénérescence maculaire liée à l'âge"
+    ],
+    "question": "quels sont les traitements naturels en prévention de la DMLA ?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/quels-sont-les-traitements-naturels-d099c007"
   },
   "/quest-ce-que-la-tecartherapie-ba2803a7": {
     "answered_at_utc": "2026-12-17T00:26:27.060Z",
