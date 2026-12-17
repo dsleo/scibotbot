@@ -3419,6 +3419,97 @@
     ],
     "url": "https://sci-bot.ru/find-papers-on-the-subject-a3c56269"
   },
+  "/find-peer-reviewed-academic-papers-aed2498c": {
+    "answered_at_utc": "2026-12-17T21:37:29.075Z",
+    "first_seen_utc": "2026-12-17T21:45:05Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/j.sbspro.2013.02.085",
+        "title": "Institutional Research Management using an Integrated Information System",
+        "year": 2013
+      },
+      {
+        "doi": "10.23919/cisti49556.2020.9141017",
+        "title": "Analysis of the Quality in Use and Greenability with the ISO/IEC 25010 Standard",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/hnicem64917.2024.11258693",
+        "title": "Development and Evaluation of an Enterpriselevel Information System for Digital Governance in Philippine SUCs Using Agile Software Methodology and ISO/IEC 25010 Software Quality Model",
+        "year": 2024
+      },
+      {
+        "doi": "10.1088/1742-6596/1823/1/012058",
+        "title": "The Development of Web-Based Correspondence Information Systems in University Using Scrum",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/978-3-030-74051-1_4",
+        "title": "Managing Minds: The Challenges of Current Research Information Systems for Improving University Performance",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s00766-025-00448-3",
+        "title": "Requirements management methods and practices for improving the quality of agile software development processes: a review of the literature",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/ms.2024.3357119",
+        "title": "Connecting Research and Practice for Software Product Quality Evaluation and Certification: A Software Laboratory’s 25-Year Journey",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/cisti.2016.7521509",
+        "title": "A framework for organizational memory management of research projects in institutions of higher education",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/13603108.2022.2163318",
+        "title": "Features of research project management in European higher education institutes",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/intercon67304.2025.11244688",
+        "title": "Web Platform With Scrum Approach to Improve Academic Performanace in a Private Higher Education Institution in Peru",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icts58770.2023.10330881",
+        "title": "Quality Conformity Analysis Functional and Usability in Academic Information Systems Using ISO/IEC 25010",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/cisti.2016.7521392",
+        "title": "Automated analysis of non-functional requirements for web applications",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.infsof.2024.107622",
+        "title": "Systematic mapping study on requirements engineering for regulatory compliance of software systems",
+        "year": 2025
+      },
+      {
+        "doi": "10.1145/3047273.3047341",
+        "title": "Regulatory Requirements Compliance in e-Government System Development",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "traceability and lifecycle monitoring of research projects in higher education institutions using web-based management systems",
+      "software quality evaluation of web applications based on ISO/IEC 25010 quality characteristics",
+      "Scrum agile methodology applied to development of web-based management information system in a university",
+      "requirements elicitation and specification of non-functional requirements for research management information system in university",
+      "functional suitability measurement of academic web application using ISO/IEC 25010 test cases and end-to-end workflow testing in test environment",
+      "regulatory compliance requirements engineering traceability in public sector information systems"
+    ],
+    "question": "Find peer-reviewed academic papers, journal articles, and conference proceedings published in English (and Spanish if available) relevant to the following software engineering and research management objectives:\n\n1. Research Project Traceability & Academic/Institutional Workflows:\n   - Lifecycle tracking, monitoring, and traceability of academic or institutional research projects in higher education institutions.\n   - Requirements elicitation, regulatory/compliance alignment, and functional/non-functional requirements for research management web systems.\n\n2. Agile Architecture & Scrum in Research/Management Web Systems:\n   - Designing and developing web application architectures and operational modules for tracking/management systems using the Scrum agile methodology.\n   - Modular web architectures, workflow tracking, and iterative engineering practices in academic or institutional systems.\n\n3. Software Quality Evaluation & ISO/IEC 25010:\n   - Technical, functional, and software quality evaluation of deployed web applications in controlled or test environments.\n   - Application of ISO/IEC 25010 quality characteristics/subcharacteristics, acceptance criteria, and workflow/end-to-end testing.\n\nFor each candidate reference, provide:\n- Exact Title\n- Authors\n- Year\n- Journal / Conference Name, Volume, Issue, Pages\n- DOI or verifiable URL/identifier\n- A brief 2-3 sentence summary explaining how it maps to Objective 1, Objective 2, or Objective 3.\n\nPrioritize recent, reputable sources with clear methodological or technical contributions, and do not invent or guess DOIs, page numbers, or publication details.",
+    "topics": [
+      "Computer science",
+      "Education"
+    ],
+    "url": "https://sci-bot.ru/find-peer-reviewed-academic-papers-aed2498c"
+  },
   "/for-protein-kinase-a-catalytic-4f115d7a": {
     "answered_at_utc": "2026-12-17T00:20:27.717Z",
     "first_seen_utc": "2026-12-17T00:33:13Z",
