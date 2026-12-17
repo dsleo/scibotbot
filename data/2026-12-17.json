@@ -1,4 +1,91 @@
 {
+  "/a-graphical-exploration-of-the-6e8024dd": {
+    "answered_at_utc": "2026-12-16T23:52:52.390Z",
+    "first_seen_utc": "2026-12-17T01:18:33Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1098/rsif.2019.0886",
+        "title": "Measuring aggregation in parasite populations",
+        "year": 2020
+      },
+      {
+        "doi": "10.1017/s0031182000075855",
+        "title": "Patterns of macroparasite abundance and aggregation in wildlife populations: a quantitative review",
+        "year": 1995
+      },
+      {
+        "doi": "10.1111/2041-210x.13668",
+        "title": "Three methods to measure parasite aggregation using examples from Australian fish parasites",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/0020-7519(93)90060-c",
+        "title": "The disparity between observed and uniform distributions: A new look at parasite aggregation",
+        "year": 1993
+      },
+      {
+        "doi": "10.1645/ge-281r1",
+        "title": "PROPERTIES OF CROWDING INDICES AND STATISTICAL TOOLS TO ANALYZE PARASITE CROWDING DATA",
+        "year": 2005
+      },
+      {
+        "doi": "10.1002/ecs2.1897",
+        "title": "Comparison of measures of crowding, group size, and diversity",
+        "year": 2017
+      },
+      {
+        "doi": "10.1017/s0031182000055918",
+        "title": "Temporal changes in aggregation: a laboratory study",
+        "year": 1987
+      },
+      {
+        "doi": "10.1016/0001-706x(93)90059-k",
+        "title": "Quantification of parasite aggregation: A simulation study",
+        "year": 1993
+      },
+      {
+        "doi": "10.1016/0020-7519(95)00117-4",
+        "title": "Measuring parasite aggregation: Defending the index of discrepancy",
+        "year": 1996
+      },
+      {
+        "doi": "10.1098/rsif.2016.0102",
+        "title": "Does moving up a food chain increase aggregation in parasites?",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/s0020-7519(98)00128-3",
+        "title": "Aggregated parasite distributions on hosts in a homogeneous environment: examining the Poisson null model",
+        "year": 1998
+      },
+      {
+        "doi": "10.1016/j.ijpara.2012.05.002",
+        "title": "Random parasite encounters coupled with condition-linked immunity of hosts generate parasite aggregation",
+        "year": 2012
+      },
+      {
+        "doi": "10.1007/s00436-024-08351-6",
+        "title": "Parasite abundance distribution as a model of host-parasite relationships between monogeneans Gyrodactylus spp. and cage-reared rainbow trout Oncorhynchus mykiss",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "graphical exploration of the relationship between parasite aggregation indices",
+      "parasite aggregation indices variance to mean ratio negative binomial parameter k mean crowding comparison",
+      "relationship among parasite aggregation indices Lorenz curve Gini index of discrepancy negative binomial k comparison",
+      "patterns of macroparasite aggregation in wildlife host populations Shaw Dobson",
+      "graphical exploration relationship between parasite aggregation indices simulated negative binomial distributions",
+      "how do different parasite aggregation indices relate to each other across simulated host-parasite distributions",
+      "Poulin index of discrepancy D relationship with variance to mean ratio and k negative binomial simulation of parasite distributions",
+      "Sarabeev aggregation of parasite infrapopulations indices comparison graphical approach"
+    ],
+    "question": "A graphical exploration of the relationship between parasite aggregation indices",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/a-graphical-exploration-of-the-6e8024dd"
+  },
   "/for-protein-kinase-a-catalytic-4f115d7a": {
     "answered_at_utc": "2026-12-17T00:20:27.717Z",
     "first_seen_utc": "2026-12-17T00:33:13Z",
@@ -61,6 +148,93 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/for-protein-kinase-a-catalytic-4f115d7a"
+  },
+  "/hashimotos-disease-f874a93d": {
+    "answered_at_utc": "2026-12-17T01:16:35.570Z",
+    "first_seen_utc": "2026-12-17T01:18:33Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.autrev.2020.102649",
+        "title": "Hashimoto's thyroiditis: An update on pathogenic mechanisms, diagnostic protocols, therapeutic strategies, and potential malignant transformation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.beem.2019.101367",
+        "title": "Hashimotos’ thyroiditis: Epidemiology, pathogenesis, clinic and therapy",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/s2213-8587(26)00189-0",
+        "title": "Hashimoto's thyroiditis: two decades on",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.autrev.2025.103783",
+        "title": "The immune system in Hashimoto's thyroiditis: Updating the current state of knowledge on potential therapies and animal model construction",
+        "year": 2025
+      },
+      {
+        "doi": "10.3390/medicina56010040",
+        "title": "To Treat or Not to Treat Subclinical Hypothyroidism, What Is the Evidence?",
+        "year": 2020
+      },
+      {
+        "doi": "10.4274/jcrpe.425",
+        "title": "Clinical Course of Hashimoto's Thyroiditis and Effects of Levothyroxine Therapy on the Clinical Course of the Disease in Children and Adolescents",
+        "year": 2011
+      },
+      {
+        "doi": "10.7326/m18-0284",
+        "title": "Thyroidectomy Versus Medical Management for Euthyroid Patients With Hashimoto Disease and Persisting Symptoms",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/s2213-8587(26)00189-0",
+        "title": "Hashimoto's thyroiditis: two decades on",
+        "year": 2026
+      },
+      {
+        "doi": "10.1056/nejmoa1812537",
+        "title": "Levothyroxine in Women with Thyroid Peroxidase Antibodies before Conception",
+        "year": 2019
+      },
+      {
+        "doi": "10.1089/thy.2023.0556",
+        "title": "Selenium Supplementation in Patients with Hashimoto Thyroiditis: A Systematic Review and Meta-Analysis of Randomized Clinical Trials",
+        "year": 2024
+      },
+      {
+        "doi": "10.3389/fendo.2022.937871",
+        "title": "Cancer Risk in Hashimoto’s Thyroiditis: a Systematic Review and Meta-Analysis",
+        "year": 2022
+      },
+      {
+        "doi": "10.1210/jc.2010-1980",
+        "title": "High Rate of Persistent Hypothyroidism in a Large-Scale Prospective Study of Postpartum Thyroiditis in Southern Italy",
+        "year": 2011
+      },
+      {
+        "doi": "10.1055/s-0035-1548832",
+        "title": "The Pathogenesis of Hashimoto’s Thyroiditis: Further Developments in\n                    our Understanding",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "Hashimoto's thyroiditis pathophysiology and clinical management",
+      "levothyroxine treatment of subclinical hypothyroidism in Hashimoto thyroiditis evidence and thresholds",
+      "total thyroidectomy versus medical management for euthyroid patients with Hashimoto disease and persisting symptoms randomized trial",
+      "what has changed over two decades in the understanding and management of Hashimoto's thyroiditis",
+      "thyroid peroxidase antibody positivity in euthyroid women and risk of miscarriage and preterm birth with levothyroxine treatment in pregnancy",
+      "selenium supplementation reduces thyroid peroxidase antibody levels in chronic autoimmune thyroiditis systematic review and meta-analysis",
+      "Hashimoto thyroiditis association with papillary thyroid carcinoma risk and prognosis meta-analysis",
+      "postpartum thyroiditis incidence risk of progression to permanent hypothyroidism in women with thyroid peroxidase antibodies"
+    ],
+    "question": "Hashimoto's disease",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/hashimotos-disease-f874a93d"
   },
   "/les-modle-de-transport-lectrique-bfc74efa": {
     "answered_at_utc": "2026-12-17T00:11:23.474Z",
@@ -239,6 +413,203 @@
     ],
     "url": "https://sci-bot.ru/les-traitements-de-lhmittanie-faciale-15a62ba4"
   },
+  "/literature-search-numerical-modeling-cfd-97d075ca": {
+    "answered_at_utc": "2026-12-17T00:48:09.413Z",
+    "first_seen_utc": "2026-12-17T01:18:33Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.geoen.2023.212602",
+        "title": "Experimental and CFD modeling of a progressive cavity pump (PCP) using overset unstructured mesh part 1: Single-phase flow",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.petrol.2011.05.008",
+        "title": "A computational model for the flow within rigid stator progressing cavity pumps",
+        "year": 2011
+      },
+      {
+        "doi": "10.1115/gt2016-56599",
+        "title": "A Transient 3D CFD Model of a Progressive Cavity Pump",
+        "year": 2016
+      },
+      {
+        "doi": "10.2118/165650-ms",
+        "title": "A Computational Model for Analysis of Fluid-Structure Interaction within Elastomeric Progressing Cavity Pumps",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.petrol.2015.07.026",
+        "title": "Numerical investigation of contact stress between rotor and stator in a two-lead progressing cavity pump",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.petrol.2014.11.011",
+        "title": "Finite element analysis for adhesive failure of progressive cavity pump with stator of even thickness",
+        "year": 2015
+      },
+      {
+        "doi": "10.2118/178924-pa",
+        "title": "A 3D Transient Model for the Multiphase Flow in a Progressing-Cavity Pump",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s40430-025-05563-4",
+        "title": "Multi-objective optimization of the structural parameters of an all-metal progressive cavity pump based on Grey-Taguchi relational analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s12182-020-00458-6",
+        "title": "Viscous flow simulations through multi-lobe progressive cavity pumps",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.petrol.2021.108402",
+        "title": "Modeling pressure pulsation and backflow in progressing cavity pumps with deformable stator",
+        "year": 2021
+      },
+      {
+        "doi": "10.1088/1757-899x/493/1/012133",
+        "title": "A Study on the Axial Flow of a Metal Progressing Cavity Pump",
+        "year": 2019
+      },
+      {
+        "doi": "10.2523/77730-ms",
+        "title": "Experimental Study of Two-Phase Pumping in a Progressive Cavity Pump Metal to Metal",
+        "year": 2002
+      },
+      {
+        "doi": "10.2118/137251-ms",
+        "title": "A Numerical Study on the Deformation of Even Thickness PCP's Stator",
+        "year": 2010
+      },
+      {
+        "doi": "10.4028/www.scientific.net/amr.655-657.372",
+        "title": "Numerical Simulation of Single Metal Progressive Cavity Pump",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "Computational fluid dynamics simulation of progressive cavity pump single-lobe rotor two-lobe stator flow",
+      "finite element analysis of elastomer stator deformation in progressing cavity pump contact stress interference",
+      "multiphase gas-liquid CFD simulation of progressive cavity pump two-phase flow performance",
+      "thermo-mechanical heating of elastomer stator rubber hysteresis temperature rise in progressing cavity pump",
+      "design optimization of progressing cavity pump geometry using Taguchi method response surface numerical model volumetric efficiency",
+      "comparison of lobe ratios two-lobe three-lobe progressive cavity pump numerical simulation performance",
+      "hyperelastic finite element model of stator rubber swelling thermal expansion progressive cavity pump efficiency",
+      "experimental test bench measurements of progressive cavity pump performance with metallic stator water oil two-phase",
+      "overset unstructured mesh multiphase two-phase CFD progressive cavity pump part 2 gas volume fraction experimental validation",
+      "temperature rise and friction heating numerical simulation of stator rubber in progressing cavity pump"
+    ],
+    "question": "Literature search: numerical modeling (CFD, FEM, FSI) in progressive cavity pumps (PCP), also called progressing cavity pumps, Moineau pumps, single-screw or eccentric screw pumps. Find and list as many relevant documents as you can find: journal articles, conference papers (SPE, ASME, IOP, etc.), theses, experimental and laboratory test reports, field test data, empirical studies and case histories.\n\nSCOPE:\n- 3-D transient CFD of PCP flow: meshing methods, dynamic, moving and overset meshes\n- Single-phase and multiphase CFD, turbulence and laminar regimes\n- FEM of stator: contact, interference, stress, strain, temperature\n- Fluid-structure interaction of elastomer stator deformation\n- Thermo-mechanical and hysteresis heating simulations\n- Validation against test data, sensitivity analysis\n- Design optimization using numerical models (Taguchi, response surface, etc.)\n\nSTRICT EXCLUSION:\nOnly single-lobe rotor / two-lobe stator geometry (lobe ratio 1:2). Exclude multi-lobe designs (2:3, 3:4 or higher); include papers comparing lobe ratios only if 1:2 results are reported separately. Exclude twin-screw, triple-screw, gear and rotary lobe pumps.\n\nOUTPUT:\nPart A, verified: numbered list grouped by subtopic. For each: authors, year, title, journal or conference, DOI (mandatory when available), document type (experimental, numerical, analytical, field data, review) and one sentence on key findings, with measured values where available.\nPart B, further leads: relevant documents found in search but not read in full, with authors, year, title and DOI.\nNo duplicates. Do not invent references.",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/literature-search-numerical-modeling-cfd-97d075ca"
+  },
+  "/quest-ce-que-la-tecartherapie-ba2803a7": {
+    "answered_at_utc": "2026-12-17T00:26:27.060Z",
+    "first_seen_utc": "2026-12-17T01:18:33Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1007/s10103-025-04492-x",
+        "title": "Impact of TECAR therapy on pain and function in adhesive capsulitis: a randomized controlled trial",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.pmr.2021.05.006",
+        "title": "The Use of Radiofrequency in the Treatment of Pelvic Pain",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jeud.2025.100126",
+        "title": "Complementary therapies for endometriosis associated pain: An extensive survey",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s42399-025-01794-7",
+        "title": "Effectiveness of TECAR Therapy for Managing Pain in Sports-Related Musculoskeletal Pathologies: A Systematic Review with Meta-analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.kine.2020.03.004",
+        "title": "La Técar thérapie à l’heure de la pratique factuelle : une revue exploratoire",
+        "year": 2020
+      },
+      {
+        "doi": "10.1093/pm/pnaf083",
+        "title": "Physiotherapy for endometriosis-associated pelvic pain: a systematic review and meta-analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1002/ijgo.14645",
+        "title": "Benefits of physical therapy in improving quality of life and pain associated with endometriosis: A systematic review and meta‐analysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41598-018-34303-z",
+        "title": "Heat therapy for primary dysmenorrhea: A systematic review and meta-analysis of its effects on pain relief and quality of life",
+        "year": 2018
+      },
+      {
+        "doi": "10.1002/pri.473",
+        "title": "Short wave diathermy in the symptomatic management of chronic pelvic inflammatory disease pain: A randomized controlled trial",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.jmig.2017.08.558",
+        "title": "Treatment with Radiofrequency in Patients with Chronic Pelvic Pain and Endometriosis: Pilot Study",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.cont.2024.101098",
+        "title": "Preliminary results of the use of radiofrequency in women with chronic pelvic pain and associated myofascial syndrome, compared with myofascial treatment or no treatment: A clinical trial",
+        "year": 2024
+      },
+      {
+        "doi": "10.1186/s13063-021-05321-6",
+        "title": "Efficacy of capacitive resistive monopolar radiofrequency in the physiotherapeutic treatment of chronic pelvic pain syndrome: study protocol for a randomized controlled trial",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s00192-024-05763-x",
+        "title": "Evaluating the Effectiveness of Radiofrequency Therapy and Manual Pelvic Fascial Release in Treating Myofascial Pelvic Pain",
+        "year": 2024
+      },
+      {
+        "doi": "10.5468/ogs.22171",
+        "title": "A novel radiofrequency modulation therapy versus routine physiotherapy modalities in treatment of myofascial pelvic pain syndrome: a pilot randomized trial",
+        "year": 2023
+      },
+      {
+        "doi": "10.2147/jpr.s197667",
+        "title": "<p>Research on central sensitization of endometriosis-associated pain: a systematic review of the literature</p>",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/14656566.2025.2597272",
+        "title": "The role of pharmacotherapy in the treatment of endometriosis: an update",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "La thérapie TECAR capacitive et résistive dans la prise en charge de l'endométriose et des douleurs pelviennes chroniques",
+      "Diathermie par transfert d'énergie capacitive et résistive appliquée au bassin et à la douleur pelvienne gynécologique",
+      "Revue systématique des effets de la thérapie TECAR sur la douleur et la récupération fonctionnelle en rééducation",
+      "Kinésithérapie et rééducation du plancher pelvien dans la prise en charge de la douleur de l'endométriose",
+      "Effet de la chaleur locale et de la thermothérapie sur la dysménorrhée et les douleurs pelviennes menstruelles",
+      "Essai pilote évaluant la thérapie TECAR appliquée sur la région abdomino-pelvienne chez des femmes souffrant de douleur pelvienne chronique",
+      "radiofréquence capacitive-résistive monopolaire dans le syndrome de douleur pelvienne chronique associée à un syndrome myofascial",
+      "Sensibilisation centrale et altération de la modulation de la douleur chez les femmes souffrant d'endométriose"
+    ],
+    "question": "qu'est-ce que la tecartherapie et dans qu'elles mesure peut elle etre utile face à l'endometriose ?",
+    "topics": [
+      "Biomedicine",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/quest-ce-que-la-tecartherapie-ba2803a7"
+  },
   "/the-patient-has-begun-to-1fdc74fc": {
     "answered_at_utc": "2026-12-17T00:08:47.658Z",
     "first_seen_utc": "2026-12-17T00:17:54Z",
@@ -337,6 +708,95 @@
     ],
     "url": "https://sci-bot.ru/the-patient-has-begun-to-1fdc74fc"
   },
+  "/traditional-ideals-of-masculinity-and-f7f5bd61": {
+    "answered_at_utc": "2026-12-17T01:12:22.467Z",
+    "first_seen_utc": "2026-12-17T01:18:33Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.paid.2025.113459",
+        "title": "The impact of toxic masculinity on restrictive emotionality and mental health seeking support",
+        "year": 2026
+      },
+      {
+        "doi": "10.1080/18902138.2017.1336877",
+        "title": "Male emotionality: ‘boys don’t cry’ versus ‘it’s good to talk’",
+        "year": 2017
+      },
+      {
+        "doi": "10.1037/1524-9220.7.2.113",
+        "title": "Men's restrictive emotionality: An investigation of associations with other emotion-related constructs, anxiety, and underlying dimensions.",
+        "year": 2006
+      },
+      {
+        "doi": "10.1007/s12144-025-07542-3",
+        "title": "Thought suppression strategies as mediators between traditional masculinity ideology and externalized depressive symptoms in men",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/13811118.2023.2173114",
+        "title": "Broadening the Perspective on the Dynamics of Men’s Suicide: Thought Suppression as a Mediator between Men’s Self-Reliance and Suicidality",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/18902138.2017.1378850",
+        "title": "Introduction: complicating the emotions of men and masculinities",
+        "year": 2017
+      },
+      {
+        "doi": "10.1037/a0037262",
+        "title": "“It might be nice to be a girl... Then you wouldn’t have to be emotionless”: Boys' resistance to norms of masculinity during adolescence.",
+        "year": 2014
+      },
+      {
+        "doi": "10.1111/jftr.12411",
+        "title": "Fathering and masculine norms: Implications for the socialization of children's emotion regulation",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s44220-023-00093-1",
+        "title": "Silence and its manifestations in men’s mental illness",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/09589236.2020.1724084",
+        "title": "Differences in gay and heterosexual men’s emotional restriction through their femininity: an Irish study",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/13811118.2014.957453",
+        "title": "Traditional Masculinity as a Risk Factor for Suicidal Ideation: Cross-Sectional and Prospective Evidence from a Study of Young Adults",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.heliyon.2020.e05650",
+        "title": "Masculine norms and mental health of African men: what can psychology do?",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s12144-025-07542-3",
+        "title": "Thought suppression strategies as mediators between traditional masculinity ideology and externalized depressive symptoms in men",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11199-025-01615-0",
+        "title": "Internalizing Symptoms in Men: The Role of Masculine Norms, Alexithymia, and Emotion Regulation",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "How do traditional ideals of masculinity promote emotional suppression and restrictive emotionality in men?",
+      "Normative male alexithymia and the socialization of boys to restrict emotional expression",
+      "Homophobia and fear of appearing feminine as a driver of men's emotional restriction and self-monitoring",
+      "Men's use of expressive suppression and emotion dysregulation as a consequence of masculine norm conformity"
+    ],
+    "question": "traditional ideals of masculinity and emotional suppression",
+    "topics": [
+      "Psychology",
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/traditional-ideals-of-masculinity-and-f7f5bd61"
+  },
   "/valuation-of-gas-fired-power-39c173cc": {
     "answered_at_utc": "2026-12-16T23:34:38.062Z",
     "first_seen_utc": "2026-12-17T00:17:54Z",
@@ -414,5 +874,96 @@
       "Economics"
     ],
     "url": "https://sci-bot.ru/valuation-of-gas-fired-power-39c173cc"
+  },
+  "/what-should-i-read-if-08a1fa9f": {
+    "answered_at_utc": "2026-12-17T00:44:47.940Z",
+    "first_seen_utc": "2026-12-17T01:18:33Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1163/22141332-00602003",
+        "title": "Andrea Pozzo and the Jesuit “Theatres” of the Seventeenth Century",
+        "year": 2019
+      },
+      {
+        "doi": "10.1068/p200771",
+        "title": "The Ceiling of the Church of St Ignatius and the Perception of Concave Surfaces",
+        "year": 1991
+      },
+      {
+        "doi": "10.1016/j.culher.2003.07.001",
+        "title": "The wall paintings in the former Refectory of the Trinità dei Monti convent in Rome: relating observations from restoration and archaeometric analyses to Andrea Pozzo’s own treatise on the art of mural painting",
+        "year": 2004
+      },
+      {
+        "doi": "10.1007/s00004-023-00663-x",
+        "title": "A Minimalist Approach to Baroque Optics",
+        "year": 2023
+      },
+      {
+        "doi": "10.1525/california/9780520233577.001.0001",
+        "title": "Propaganda and the Jesuit Baroque",
+        "year": 2004
+      },
+      {
+        "doi": "10.1590/0104-87752016000300003",
+        "title": "El perfil de Andrea Pozzo como maestro de perspectiva",
+        "year": 2016
+      },
+      {
+        "doi": "10.1163/22141332-00302003",
+        "title": "Joshua Stopping the Sun and Ignatius of Loyola at Il Gesù in Rome",
+        "year": 2016
+      },
+      {
+        "doi": "10.1163/22141332-00101005",
+        "title": "Early Modern Jesuit Arts and Jesuit Visual Culture",
+        "year": 2014
+      },
+      {
+        "doi": "10.3311/ppar.7471",
+        "title": "Painted scene and feigned architecture in the ceiling paintings of the late-Baroque",
+        "year": 2014
+      },
+      {
+        "doi": "10.2307/1575625",
+        "title": "Anamorphosis and the Eccentric Observer: Inverted Perspective and Construction of the Gaze",
+        "year": 1992
+      },
+      {
+        "doi": "10.1080/02666286.2018.1494483",
+        "title": "Word and image in Saint Ignatius of Loyola: the shaping of visual culture in Spain after the Council of Trent",
+        "year": 2018
+      },
+      {
+        "doi": "10.1177/0012580619865441",
+        "title": "‘Composition of Place’ and ‘Application of the Senses’ in Ignatian Prayer",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s00004-016-0299-3",
+        "title": "Perspective on Curved Surfaces in the Age of Pozzo: The Nuova Pratica di Prospettiva of Paolo Amato",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "Andrea Pozzo ceiling fresco in the church of Sant'Ignazio in Rome Triumph of Saint Ignatius perspective illusion",
+      "Church of Sant'Ignazio Rome architecture Orazio Grassi Ludovisi Jesuit church false dome Trompe-l'oeil",
+      "The iconography of Andrea Pozzo's fresco of the Triumph of Saint Ignatius and the Jesuit world mission in the four continents",
+      "anamorphosis and the single ideal viewing point in Baroque quadratura ceiling painting, the spectator's position",
+      "Jesuit self-representation and propaganda in Baroque Rome, the glorification of the Society of Jesus in ceiling frescoes of the Gesù and Sant'Ignazio",
+      "Andrea Pozzo's treatise Perspectiva Pictorum et Architectorum and its diffusion and influence on European and colonial architecture",
+      "Sant'Ignazio in Rome, the Jesuit church of the Collegio Romano: its building history, Orazio Grassi's design, and the painted fictive dome by Andrea Pozzo",
+      "Pozzo's apse fresco of Saint Ignatius in Sant'Ignazio and the veneration of the saint's relics, the Chapel of Saint Ignatius in the Gesù",
+      "Ignatian spiritual exercises, composition of place and the application of the senses, and their relation to seventeenth-century Jesuit art and architecture",
+      "the iconographic program of Pozzo's nave vault in Sant'Ignazio: the diffusion of the Jesuit mission, divine light, and the allegory of the glory of Saint Ignatius",
+      "geometric and perspective reconstruction of the fictive architecture painted by Pozzo on the vault of Sant'Ignazio, digital survey of quadratura"
+    ],
+    "question": "what should i read if i write thesis for pozzo's art in St. Ignatius Church in rome",
+    "topics": [
+      "Arts",
+      "History"
+    ],
+    "url": "https://sci-bot.ru/what-should-i-read-if-08a1fa9f"
   }
 }
