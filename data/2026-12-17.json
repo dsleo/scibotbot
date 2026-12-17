@@ -1783,6 +1783,90 @@
     ],
     "url": "https://sci-bot.ru/covid19-vaccines-and-genetic-mutations-04d444df"
   },
+  "/create-a-review-on-fundamental-e73109bf": {
+    "answered_at_utc": "2026-12-17T18:38:57.314Z",
+    "first_seen_utc": "2026-12-17T18:43:23Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1017/jfm.2021.349",
+        "title": "A new linearly unstable mode in the core-annular flow of two immiscible fluids",
+        "year": 2021
+      },
+      {
+        "doi": "10.1063/1.4829010",
+        "title": "Capillary instability of a viscous liquid thread in a cylindrical tube",
+        "year": 2013
+      },
+      {
+        "doi": "10.1017/jfm.2019.426",
+        "title": "Confinements regulate capillary instabilities of fluid threads",
+        "year": 2019
+      },
+      {
+        "doi": "10.1017/s0022112006009505",
+        "title": "The effects of gravity on the capillary instability in tubes",
+        "year": 2006
+      },
+      {
+        "doi": "10.1063/1.869799",
+        "title": "Capillary breakup of a viscous thread surrounded by another viscous fluid",
+        "year": 1998
+      },
+      {
+        "doi": "10.1103/physrevlett.83.1151",
+        "title": "Similarity Solutions for Capillary Pinch-Off in Fluids of Differing Viscosity",
+        "year": 1999
+      },
+      {
+        "doi": "10.1093/imamat/hxt028",
+        "title": "Long-wave equations and direct simulations for the breakup of a viscous fluid thread surrounded by an immiscible viscous fluid",
+        "year": 2013
+      },
+      {
+        "doi": "10.1063/1.4732545",
+        "title": "Stability of a viscous pinching thread",
+        "year": 2012
+      },
+      {
+        "doi": "10.1017/s0022112008004230",
+        "title": "Convective/absolute instability in miscible core-annular flow. Part 1: Experiments",
+        "year": 2009
+      },
+      {
+        "doi": "10.1017/s0022112084000860",
+        "title": "Instability of the flow of two immiscible liquids with different viscosities in a pipe",
+        "year": 1984
+      },
+      {
+        "doi": "10.1016/0169-5983(91)90015-b",
+        "title": "Weakly nonlinear instability of the flow of two immiscible liquids with different viscosities in a pipe",
+        "year": 1991
+      },
+      {
+        "doi": "10.1017/jfm.2020.878",
+        "title": "Linear stability and nonlinear dynamics in a long-wave model of film flows inside a tube in the presence of surfactant",
+        "year": 2020
+      },
+      {
+        "doi": "10.1137/15m1026584",
+        "title": "Stability and Breakup of Liquid Threads and Annular Layers in a Corrugated Tube with Zero Base Flow",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "core-annular flow stability in a tube two-phase viscous fingering interface",
+      "pinch-off of a liquid thread in a tube capillary instability",
+      "self-similar pinch-off of a viscous thread surrounded by another viscous fluid scaling laws",
+      "absolute and convective instability in core-annular pipe flow of two immiscible fluids of different viscosities",
+      "nonlinear evolution and breakup of core-annular flow in a tube lubrication model interface rupture waves"
+    ],
+    "question": "Create a review on fundamental fluid mechanics literature for two-phase flows (core-annular) about stability and pinch off evolution, especially in a tube",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/create-a-review-on-fundamental-e73109bf"
+  },
   "/create-a-review-on-how-2e6a02df": {
     "answered_at_utc": "2026-12-17T15:39:15.232Z",
     "first_seen_utc": "2026-12-17T15:41:32Z",
@@ -9663,6 +9747,102 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/synchrotron-cooling-rates-including-radiation-3df3747a"
+  },
+  "/tell-me-how-public-attitudes-ec11136d": {
+    "answered_at_utc": "2026-12-17T18:34:37.863Z",
+    "first_seen_utc": "2026-12-17T18:43:23Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s10488-012-0430-z",
+        "title": "Public Stigma of Mental Illness in the United States: A Systematic Literature Review",
+        "year": 2012
+      },
+      {
+        "doi": "10.1177/0022146512471197",
+        "title": "The Public Stigma of Mental Illness",
+        "year": 2013
+      },
+      {
+        "doi": "10.1176/appi.ajp.2010.09121743",
+        "title": "“A Disease Like Any Other”? A Decade of Change in Public Reactions to Schizophrenia, Depression, and Alcohol Dependence",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.ssmmh.2024.100332",
+        "title": "Otherness and stigma: The public understanding of what mental illness is moderates the association of continuum beliefs and social acceptance",
+        "year": 2024
+      },
+      {
+        "doi": "10.1176/ps.2009.60.3.306",
+        "title": "Changing Perceptions of Depression: Ten-Year Trends From the General Social Survey",
+        "year": 2009
+      },
+      {
+        "doi": "10.2105/ajph.2013.301321",
+        "title": "Attitudes Toward Mental Illness in Adults by Mental Illness–Related Factors and Chronic Disease Status: 2007 and 2009 Behavioral Risk Factor Surveillance System",
+        "year": 2013
+      },
+      {
+        "doi": "10.1177/2156869311431100",
+        "title": "Americans’ Attitudes toward Mental Illness and Involuntary Psychiatric Medication",
+        "year": 2011
+      },
+      {
+        "doi": "10.1177/0022146520984136",
+        "title": "Changes in Mental Health and Treatment, 1997–2017",
+        "year": 2021
+      },
+      {
+        "doi": "10.1377/hlthaff.2016.0011",
+        "title": "Trends In News Media Coverage Of Mental Illness In The United States: 1995–2014",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/10410236.2019.1693132",
+        "title": "Stigma in the News: The Representation and Trivialization of Stigma in U.S. News Publications",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s44159-025-00525-y",
+        "title": "The knowledge–behaviour gap in stigma towards people with mental disorders",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ssmmh.2022.100117",
+        "title": "Structural discrimination against people with mental illness; a scoping review.",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.eclinm.2025.103588",
+        "title": "Mental health stigma and its consequences: a systematic scoping review of pathways to discrimination and adverse outcomes",
+        "year": 2025
+      },
+      {
+        "doi": "10.1186/s12888-023-04680-5",
+        "title": "What is a mental disorder? Evaluating the lay concept of Mental Ill Health in the United States",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "How have public attitudes toward mental illness and stigma changed over time in the United States?",
+      "Trends in public stigma toward mental illness in the United States between 1950 and 2018",
+      "A disease like any other? A decade of change in public reactions to schizophrenia, depression, and alcohol dependence",
+      "Trends in public stigma of mental illness in the US 1996 to 2018 JAMA Network Open Pescosolido",
+      "Long-term time trends in population attitudes toward people with mental illness and desire for social distance",
+      "changes in Americans' beliefs about causes of mental illness and support for treatment over two decades of national survey data",
+      "news media portrayals of mental illness and violence in the United States and their effects on public stigma",
+      "why does mental health literacy increase without reducing prejudice the knowledge-behaviour gap in stigma",
+      "structural stigma and discrimination against people with mental illness in employment, housing and health care in the United States",
+      "2018 General Social Survey replication national stigma study mental illness vignettes trends over two decades",
+      "broadening concepts of mental illness and concept creep among laypeople in the United States and its relation to stigma"
+    ],
+    "question": "Tell me how public attitudes towards mental illness changed over the years in the context of the United States. Place particular focus on stigmatisation and how it manifested",
+    "topics": [
+      "Psychology",
+      "History"
+    ],
+    "url": "https://sci-bot.ru/tell-me-how-public-attitudes-ec11136d"
   },
   "/texas-independent-history-4ca730c6": {
     "answered_at_utc": "2026-12-17T05:01:05.581Z",
