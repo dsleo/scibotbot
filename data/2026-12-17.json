@@ -12032,6 +12032,39 @@
     ],
     "url": "https://sci-bot.ru/valuation-of-gas-fired-power-39c173cc"
   },
+  "/verify-4-verbatim-citing-claims-fcceb4a4": {
+    "answered_at_utc": "2026-12-17T20:47:24.651Z",
+    "first_seen_utc": "2026-12-17T20:53:30Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1002/prot.340080202",
+        "title": "Amphipathic helix motif: Classes and properties",
+        "year": 1990
+      },
+      {
+        "doi": "10.1021/bi026407t",
+        "title": "Comparable Levels of Ca-ATPase Inhibition by Phospholamban in Slow-Twitch Skeletal and Cardiac Sarcoplasmic Reticulum",
+        "year": 2002
+      },
+      {
+        "doi": "10.1016/s0006-3495(01)75864-x",
+        "title": "Structural Evaluation of Phospholipid Bicelles for Solution-State Studies of Membrane-Associated Biomolecules",
+        "year": 2001
+      },
+      {
+        "doi": "10.1021/bi7024194",
+        "title": "Structural Characterization of Ca2+-ATPase-Bound Phospholamban in Lipid Bilayers by Solid-State Nuclear Magnetic Resonance (NMR) Spectroscopy,",
+        "year": 2008
+      }
+    ],
+    "queries": [],
+    "question": "Verify 4 verbatim citing claims from Weber et al. (2021), eLife 10:e66226 (DOI: 10.7554/eLife.66226) against only the 4 cited DOIs below. Do NOT search for or read 10.7554/eLife.66226 itself (the citing quotes are verbatim); read only the 4 cited DOIs. For each, give concisely: (a) verdict (Supported, Partially supported, Contradicted, or Misattributed), (b) verbatim quotes with section/page, and (c) what the source actually reports. If any cited DOI is unavailable, state UNREADABLE IN FULL and do not guess.\n\n1. Introduction: \"Despite multiple crystal structures of SERCA alone (Dyla et al., 2020) and several structural studies of PLN free and bound to SERCA (Segrest et al., 1990; James et al., 2012; Karim et al., 2006), the inhibitory mechanism of PLN and its reversal upon phosphorylation or Ca2+ increase are still unknown.\"\nCited: Segrest et al., Proteins 8, 103-117 (1990), DOI: 10.1002/prot.340080202.\n\n2. Introduction: \"In cardiomyocytes, PLN is expressed in fourfold molar excess of SERCA, suggesting that this endogenous regulator is permanently bound to the enzyme in a 1:1 stoichiometric ratio (Ferrington et al., 2002).\"\nCited: Ferrington et al., Biochemistry 41, 13289-13296 (2002), DOI: 10.1021/bi026407t.\n\n3. Results: \"To maintain a functional and stable complex, we used a lipid-to-complex molar ratio of 2000:1, equivalent to one SERCA per bicelle at this q-ratio (Glover et al., 2001), with PLN concentration 10 times less than in the SERCA-free samples.\"\nCited: Glover et al., Biophys. J. 81, 2163-2171 (2001), DOI: 10.1016/S0006-3495(01)75864-X.\n\n4. Results: \"Upon binding SERCA, domain Ia transitions to a more rigid and non-inhibitory bound (B) state, becoming more populated upon phosphorylation (Seidel et al., 2008; Gustavsson et al., 2013).\"\nCited: Seidel et al., Biochemistry 47, 4369-4376 (2008), DOI: 10.1021/bi7024194.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-citing-claims-fcceb4a4"
+  },
   "/was-sind-literarische-standardwerke-in-0e0d86fa": {
     "answered_at_utc": "2026-12-17T13:56:12.341Z",
     "first_seen_utc": "2026-12-17T14:42:37Z",
