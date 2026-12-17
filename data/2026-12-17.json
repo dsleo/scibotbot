@@ -7265,6 +7265,92 @@
     ],
     "url": "https://sci-bot.ru/read-101038nchembio452-and-101073pnas1102701108-in-1205b53c"
   },
+  "/recherche-tous-les-travaux-sur-7ab80d73": {
+    "answered_at_utc": "2026-12-17T15:04:57.026Z",
+    "first_seen_utc": "2026-12-17T15:12:42Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1016/j.neucom.2009.11.035",
+        "title": "Automatic detection of onset and cessation of tree stem radius increase using dendrometer data",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.dendro.2020.125772",
+        "title": "“dendRoAnalyst”: A tool for processing and analysing dendrometer data",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jag.2018.01.011",
+        "title": "Automatic dendrometry: Tree detection, tree height and diameter estimation using terrestrial laser scanning",
+        "year": 2018
+      },
+      {
+        "doi": "10.3390/f12060765",
+        "title": "Processing and Extraction of Seasonal Tree Physiological Parameters from Stem Radius Time Series",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.ecoinf.2025.103014",
+        "title": "A comparative study of four deep learning algorithms for predicting tree stem radius measured by dendrometer: A case study",
+        "year": 2025
+      },
+      {
+        "doi": "10.1186/s13007-021-00748-z",
+        "title": "A handheld device for measuring the diameter at breast height of individual trees using laser ranging and deep-learning based image recognition",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s10661-023-11366-8",
+        "title": "Measuring tree diameter using a LiDAR-equipped smartphone: a comparison of smartphone- and caliper-based DBH",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.dendro.2016.06.001",
+        "title": "dendrometeR: Analyzing the pulse of trees in R",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.dendro.2011.01.008",
+        "title": "A three-step procedure in SAS to analyze the time series from automatic dendrometers",
+        "year": 2011
+      },
+      {
+        "doi": "10.1111/2041-210x.14183",
+        "title": "Automation of tree‐ring detection and measurements using deep learning",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s44287-024-00116-8",
+        "title": "High-resolution sensors and deep learning models for tree resource monitoring",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.agrformet.2025.110986",
+        "title": "Using point dendrometers to improve forest transpiration estimation accuracy at stand scales",
+        "year": 2026
+      },
+      {
+        "doi": "10.13031/2013.25361",
+        "title": "New Automatic Band and Point Dendrometers for Measuring Stem Diameter Growth",
+        "year": 2008
+      }
+    ],
+    "queries": [
+      "Automatiser l'analyse des signaux de dendromètres pour mesurer la croissance des arbres",
+      "Estimation automatique du diamètre des arbres à hauteur de poitrine par nuages de points LiDAR terrestre",
+      "Détecter automatiquement les phases de contraction, d'expansion et de croissance à partir de séries temporelles de dendromètres avec l'apprentissage automatique",
+      "Mesurer le diamètre des arbres de façon automatique avec un dendromètre électronique ou un smartphone",
+      "Détection automatique des anomalies et contrôle de la qualité des séries temporelles issues de réseaux de capteurs dendrométriques",
+      "Comparaison des méthodes de traitement automatique des données de dendromètres pour extraire la croissance radiale irréversible des arbres"
+    ],
+    "question": "Recherche tous les travaux sur la dendrométrie et les possibilité d'automatiser l'analyse des signaux",
+    "topics": [
+      "Earth science",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/recherche-tous-les-travaux-sur-7ab80d73"
+  },
   "/recommend-eligibilty-criteria-for-a-12ef6637": {
     "answered_at_utc": "2026-12-17T05:06:07.951Z",
     "first_seen_utc": "2026-12-17T06:34:44Z",
@@ -9800,6 +9886,103 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/what-independent-non-veglia-non-21c5cf2b"
+  },
+  "/what-is-the-best-thermal-6b3ddb38": {
+    "answered_at_utc": "2026-12-17T15:01:31.121Z",
+    "first_seen_utc": "2026-12-17T15:12:42Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.energy.2021.121200",
+        "title": "Thermal energy storage sizing for industrial waste-heat utilization in district heating: A model predictive control approach",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.enconman.2025.120323",
+        "title": "Integrating renewable energy and thermal storage in district heating networks: A design optimization approach",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.egypro.2016.09.040",
+        "title": "Evaluation of Thermal Energy Storage Capacity by Heat Load Analyses",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.apenergy.2019.113474",
+        "title": "Thermal energy storage in district heating and cooling systems: A review",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.apenergy.2013.01.030",
+        "title": "Daily heat load variations in Swedish district heating systems",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.energy.2017.05.113",
+        "title": "The role of heat storages in facilitating the adaptation of district heating systems to large amount of variable renewable electricity",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.enbuild.2019.01.044",
+        "title": "The role of seasonal thermal energy storage in increasing renewable heating shares: A techno-economic analysis for a typical residential district",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.energy.2018.07.057",
+        "title": "Socioeconomic cost-benefit-analysis of seasonal heat storages in district heating systems with industrial waste heat integration",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.energy.2019.04.082",
+        "title": "District heat network as a short-term energy storage",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.apenergy.2012.11.029",
+        "title": "Flexibility of a combined heat and power system with thermal energy storage for district heating",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.renene.2019.11.121",
+        "title": "Simulation method for assessing hourly energy flows in district heating system with seasonal thermal energy storage",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.energy.2025.134934",
+        "title": "A new framework for evaluating and enhancing the performance of district heating systems integrated with data centres using short-term thermal energy storage",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.energy.2025.138398",
+        "title": "Development of a robust data-driven surrogate model to improve energy flexibility of an integrated district heating system with a thermal storage system",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.enconman.2022.116545",
+        "title": "Modelling of 4th generation district heating systems integrated with different thermal energy storage technologies – Methodology",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jclepro.2024.144360",
+        "title": "Validation and optimization of a solar district heating system with large scale heat storage",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Optimal sizing of thermal energy storage in district heating systems relative to annual heat demand",
+      "Typical thermal energy storage capacity in Danish district heating plants measured in hours of average heat load",
+      "Review of thermal energy storage technologies and sizing in district heating systems",
+      "How large should the heat storage be to level out daily heat load variations in district heating systems",
+      "Optimal seasonal thermal energy storage capacity as a fraction of annual heat demand in solar-assisted district heating",
+      "Survey of installed heat storage capacities in Danish and Swedish district heating plants hours of average load",
+      "Cost-optimal heat storage capacity expressed as hours of average district heating load",
+      "Thermal energy storage sizing in district heating expressed as hours of average heat load flexibility wind power"
+    ],
+    "question": "What is the best thermal energy storage size for a district heating network in relation to its yearly heat delivery?",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/what-is-the-best-thermal-6b3ddb38"
   },
   "/what-is-the-difference-between-7837a626": {
     "answered_at_utc": "2026-12-17T04:05:36.594Z",
