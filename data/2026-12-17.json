@@ -1,4 +1,161 @@
 {
+  "/36-year-old-woman-with-00ea546e": {
+    "answered_at_utc": "2026-12-17T04:37:35.023Z",
+    "first_seen_utc": "2026-12-17T06:34:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s43587-025-00901-6",
+        "title": "Skin health and biological aging",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jdermsci.2023.08.006",
+        "title": "Molecular insights of human skin epidermal and dermal aging",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jid.2025.03.027",
+        "title": "Exploring the Risk Factors for Premature Hair Graying in Young Adult Women: A Cross-Sectional Study in Shanghai, China",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/ijd.17580",
+        "title": "Premature hair graying: a multifaceted phenomenon",
+        "year": 2024
+      },
+      {
+        "doi": "10.1001/jamadermatol.2017.5142",
+        "title": "Association of Facial Exercise With the Appearance of Aging",
+        "year": 2018
+      },
+      {
+        "doi": "10.1249/01.mss.0000400846.23245.32",
+        "title": "Facial Resistance Exercise Training Improves Elasticity In Middle-aged Women's Facial Skin",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.amjmed.2025.04.034",
+        "title": "Effects of Collagen Supplements on Skin Aging: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s13555-024-01251-8",
+        "title": "Restoration of the Ultrastructural Integrity of the Dermal Collagen Network by 12-Week Ingestion of Special Collagen Peptides",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.mad.2021.111513",
+        "title": "A role for estrogen in skin ageing and dermal biomechanics",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.bpobgyn.2013.06.004",
+        "title": "Skin connective tissue and ageing",
+        "year": 2013
+      },
+      {
+        "doi": "10.1038/s41586-020-1935-3",
+        "title": "Hyperactivation of sympathetic nerves drives depletion of melanocyte stem cells",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41556-025-01769-9",
+        "title": "Antagonistic stem cell fates under stress govern decisions between hair greying and melanoma",
+        "year": 2025
+      },
+      {
+        "doi": "10.4062/biomolther.2015.003",
+        "title": "Role of Micronutrients in Skin Health and Function",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/s13555-018-0278-6",
+        "title": "The Role of Vitamins and Minerals in Hair Loss: A Review",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s00403-025-04379-5",
+        "title": "The adverse cosmetic effects of GLP-1 receptor agonists on the face, body, and hair: a narrative review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/asj/sjae132",
+        "title": "Decoding the Implications of Glucagon-like Peptide-1 Receptor Agonists on Accelerated Facial and Skin Aging",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/ced.12455",
+        "title": "Does poor sleep quality affect skin ageing?",
+        "year": 2014
+      },
+      {
+        "doi": "10.1093/ced/llad196",
+        "title": "Sleep deprivation and the skin",
+        "year": 2023
+      },
+      {
+        "doi": "10.1097/med.0b013e328357b45e",
+        "title": "Thyroid hormone action on skin",
+        "year": 2012
+      },
+      {
+        "doi": "10.1038/jid.2008.361",
+        "title": "Human Female Hair Follicles Are a Direct, Nonclassical Target for Thyroid-Stimulating Hormone",
+        "year": 2009
+      },
+      {
+        "doi": "10.1111/ijd.17338",
+        "title": "Acquired cutis laxa: a clinical review",
+        "year": 2024
+      },
+      {
+        "doi": "10.1093/ced/llad170",
+        "title": "A 21-year-old woman with progressive asymptomatic skin laxity in flexural regions",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s40257-024-00893-w",
+        "title": "Comparing Tretinoin to Other Topical Therapies in the Treatment of Skin Photoaging: A Systematic Review",
+        "year": 2024
+      },
+      {
+        "doi": "10.1097/prs.0000000000000043",
+        "title": "Reversal of Skin Aging with Topical Retinoids",
+        "year": 2014
+      },
+      {
+        "doi": "10.1080/13685530600708573",
+        "title": "Skin diseases in consequence of endocrine alterations",
+        "year": 2006
+      },
+      {
+        "doi": "10.12968/hmed.2008.69.9.31046",
+        "title": "Endocrinology and the skin",
+        "year": 2008
+      }
+    ],
+    "queries": [
+      "What causes premature skin aging and loss of skin elasticity in young adults?",
+      "What causes premature hair graying in young adults and its mechanisms?",
+      "Does facial exercise training improve facial appearance and skin elasticity?",
+      "Does oral collagen peptide supplementation improve skin elasticity and dermal collagen density?",
+      "How does estrogen deficiency after menopause or ovarian insufficiency affect skin collagen and elasticity?",
+      "Does psychological stress cause hair graying through sympathetic nerve activation of melanocyte stem cells?",
+      "Which micronutrient deficiencies such as iron, zinc, copper, vitamin D and B12 affect skin and hair health?",
+      "Does rapid weight loss after GLP-1 receptor agonist treatment cause facial volume loss and skin laxity?",
+      "Does sleep deprivation or poor sleep quality accelerate skin aging and impair skin barrier recovery?",
+      "How does thyroid dysfunction affect the skin and hair, and is thyroid testing recommended in hair loss?",
+      "What causes acquired cutis laxa or mid-dermal elastolysis with rapid onset of skin laxity in young women?",
+      "Do topical retinoids and daily sunscreen use improve wrinkles and collagen in photoaged skin?",
+      "Which endocrine or systemic diseases such as Cushing syndrome or hypothyroidism cause skin thinning, easy bruising and hair changes?"
+    ],
+    "question": "36 year old woman with rapid onset of premature aging symptoms, most distressingly is saying skin under chin, and also general loss of skin elasticity  graying hairs, and wrinkles. why the rapid onset and what can she do to help reverse any of these symptoms with things like nutrition, mineral balancing, exercises and stretching, testing, etc",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/36-year-old-woman-with-00ea546e"
+  },
   "/a-graphical-exploration-of-the-6e8024dd": {
     "answered_at_utc": "2026-12-16T23:52:52.390Z",
     "first_seen_utc": "2026-12-17T01:18:33Z",
@@ -86,6 +243,263 @@
     ],
     "url": "https://sci-bot.ru/a-graphical-exploration-of-the-6e8024dd"
   },
+  "/audit-structuredata-deposition-for-these-5813f737": {
+    "answered_at_utc": "2026-12-17T04:27:27.486Z",
+    "first_seen_utc": "2026-12-17T06:34:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1073/pnas.0904290106",
+        "title": "Structure and topology of monomeric phospholamban in lipid membranes determined by a hybrid solution and solid-state NMR approach",
+        "year": 2009
+      },
+      {
+        "doi": "10.1073/pnas.1016535108",
+        "title": "Structural topology of phospholamban pentamer in lipid bilayers by a hybrid solution and solid-state NMR method",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.str.2013.09.008",
+        "title": "Structural Dynamics and Topology of Phosphorylated Phospholamban Homopentamer Reveal Its Role in the Regulation of Calcium Transport",
+        "year": 2013
+      },
+      {
+        "doi": "10.7554/elife.66226",
+        "title": "Structural basis for allosteric control of the SERCA-Phospholamban membrane complex by Ca2+ and phosphorylation",
+        "year": 2021
+      },
+      {
+        "doi": "10.7554/elife.66226",
+        "title": "Structural basis for allosteric control of the SERCA-Phospholamban membrane complex by Ca2+ and phosphorylation",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.str.2021.11.003",
+        "title": "A kink in DWORF helical structure controls the activation of the sarcoplasmic reticulum Ca2+-ATPase",
+        "year": 2022
+      },
+      {
+        "doi": "10.1126/sciadv.abi7154",
+        "title": "Structural basis for sarcolipin’s regulation of muscle thermogenesis by the sarcoplasmic reticulum Ca\n            2+\n            -ATPase",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/ncomms4827",
+        "title": "Direct observation of the three regions in α-synuclein that determine its membrane-bound behaviour",
+        "year": 2014
+      },
+      {
+        "doi": "10.1038/srep27125",
+        "title": "Structural Ensembles of Membrane-bound α-Synuclein Reveal the Molecular Determinants of Synaptic Vesicle Affinity",
+        "year": 2016
+      },
+      {
+        "doi": "10.7554/elife.66226",
+        "title": "Structural basis for allosteric control of the SERCA-Phospholamban membrane complex by Ca2+ and phosphorylation",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s10858-008-9221-y",
+        "title": "BioMagResBank (BMRB) as a partner in the Worldwide Protein Data Bank (wwPDB): new policies affecting biomolecular NMR depositions",
+        "year": 2008
+      },
+      {
+        "doi": "10.1007/s10858-025-00467-w",
+        "title": "Membrane protein structure determination from Paramagnetic Relaxation Enhancement and internuclear distance restraints",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/nmeth.3455",
+        "title": "Protein structure determination by combining sparse NMR data with evolutionary couplings",
+        "year": 2015
+      },
+      {
+        "doi": "10.1002/anie.200603627",
+        "title": "Ultrahigh‐Resolution Backbone Structure of Perdeuterated Protein GB1 Using Residual Dipolar Couplings from Two Alignment Media",
+        "year": 2006
+      }
+    ],
+    "queries": [
+      "NMR structure determination deposition of restraints PDB and BMRB accession codes residual dipolar couplings ensemble precision",
+      "Solution NMR structure of calcium-saturated calcium-free calmodulin or SERCA regulatory protein determined with residual dipolar couplings and PRE restraints deposited in PDB and BMRB",
+      "Structure of phospholamban in complex with SERCA determined by NMR spectroscopy and molecular dynamics in lipid bilayers",
+      "Solution NMR structural ensemble with NOE residual dipolar coupling and paramagnetic relaxation enhancement restraints validated by Ramachandran statistics and deposited in PDB and BMRB in Structure 2022",
+      "eLife structural ensemble of an intrinsically disordered membrane-associated protein determined by solid-state NMR and molecular dynamics simulations"
+    ],
+    "question": "Audit structure/data deposition for these NMR papers: 10.1073/pnas.0904290106, 10.1073/pnas.1016535108, 10.1016/j.str.2013.09.008, 10.7554/eLife.66226, 10.1016/j.str.2021.11.003, 10.1126/sciadv.abi7154, 10.1038/ncomms4827, 10.1038/srep27125. For each: list all PDB and BMRB accession codes stated in the paper and SI; number and type of deposited restraints (NOE by range, RDC, orientational 15N shift/dipolar coupling, PRE, chemical shift) if stated; ensemble size and RMSD with residue range; Ramachandran/validation statistics if stated. Where a code or restraint count is not stated in the text you can read, write \"not stated in accessible text\" — do not conclude it was never deposited. End with a restraint-count vs claimed angular/structural precision comparison across the eight papers.",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/audit-structuredata-deposition-for-these-5813f737"
+  },
+  "/deuterium-exchange-9dcf2d59": {
+    "answered_at_utc": "2026-12-17T06:01:44.852Z",
+    "first_seen_utc": "2026-12-17T06:34:44Z",
+    "lang": "ko",
+    "papers": [
+      {
+        "doi": "10.1039/c0cs00113a",
+        "title": "Hydrogen exchange mass spectrometry for studying protein structure and dynamics",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.sbi.2019.06.007",
+        "title": "Protein dynamics and conformational changes explored by hydrogen/deuterium exchange mass spectrometry",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.drudis.2013.07.019",
+        "title": "Hydrogen/deuterium exchange mass spectrometry for probing higher order structure of protein therapeutics: methodology and applications",
+        "year": 2014
+      },
+      {
+        "doi": "10.1039/c5sc03420e",
+        "title": "Higher-order structural interrogation of antibodies using middle-down hydrogen/deuterium exchange mass spectrometry",
+        "year": 2016
+      },
+      {
+        "doi": "10.1038/s41596-025-01279-w",
+        "title": "Hydrogen/deuterium exchange mass spectrometry analysis of ribosome-nascent chain complexes to study protein biogenesis at the peptide level",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/s41592-019-0459-y",
+        "title": "Recommendations for performing, interpreting and reporting hydrogen deuterium exchange mass spectrometry (HDX-MS) experiments",
+        "year": 2019
+      },
+      {
+        "doi": "10.1039/c7an00662d",
+        "title": "Bottom-up hydrogen deuterium exchange mass spectrometry: data analysis and interpretation",
+        "year": 2017
+      },
+      {
+        "doi": "10.1002/mas.20064",
+        "title": "Hydrogen exchange mass spectrometry for the analysis of protein dynamics",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.sbi.2025.103051",
+        "title": "The evolving role of hydrogen/deuterium exchange mass spectrometry in early-stage drug discovery",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ymeth.2018.04.023",
+        "title": "Contemporary hydrogen deuterium exchange mass spectrometry",
+        "year": 2018
+      },
+      {
+        "doi": "10.1002/pro.3853",
+        "title": "A glimpse into the molecular mechanism of integral membrane proteins through hydrogen–deuterium exchange mass spectrometry",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.biochi.2022.08.014",
+        "title": "Hydrogen-deuterium exchange coupled to mass spectrometry: A multifaceted tool to decipher the molecular mechanism of transporters",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Hydrogen-deuterium exchange mass spectrometry for analyzing protein structure and dynamics",
+      "recent advances and best practices in hydrogen deuterium exchange mass spectrometry data processing and reporting",
+      "hydrogen deuterium exchange mass spectrometry applications in drug discovery and membrane protein structural biology",
+      "hydrogen deuterium exchange mass spectrometry of membrane proteins and G protein-coupled receptors in lipid environments"
+    ],
+    "question": "deuterium exchange",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/deuterium-exchange-9dcf2d59"
+  },
+  "/does-firm-innovation-product-or-d23ada6e": {
+    "answered_at_utc": "2026-12-17T05:23:39.662Z",
+    "first_seen_utc": "2026-12-17T06:34:44Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1080/10438599.2025.2464589",
+        "title": "Fueling firm productivity: the role of institutional quality and innovation in a developing economy",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s40622-022-00303-2",
+        "title": "Role of market structure in firm-level innovation: an extended CDM model for a developing economy",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.econmod.2020.01.013",
+        "title": "Country governance, corruption, and the likelihood of firms’ innovation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.techfore.2023.123027",
+        "title": "Unravelling the innovation puzzle: The interplay between uncertainty, economic institutions, and innovation performance in advanced and developing economies",
+        "year": 2024
+      },
+      {
+        "doi": "10.2139/ssrn.2764249",
+        "title": "Innovation, Competition and Productivity: Firm Level Evidence for Eastern Europe and Central Asia",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s13132-020-00707-4",
+        "title": "Does Innovation Foster or Mitigate the Corruption Obstacle? Firm-Level Evidence from Tunisia",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/2157930x.2020.1750143",
+        "title": "The impact of regional institutional quality on firm innovation: evidence from Africa",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/20421338.2020.1866148",
+        "title": "Relationship between innovation, regional institutions and firm performance: Micro-evidence from Africa",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/00036846.2020.1791313",
+        "title": "Does corruption grease or sand the wheels of investment or innovation? Different effects in advanced and emerging economies",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/14479338.2020.1758564",
+        "title": "Implications for new product introductions: the moderating impact of institutional development",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.respol.2016.11.008",
+        "title": "Institutions, resources and innovation in East Africa: A firm level approach",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/20421338.2025.2510832",
+        "title": "The roadblocks to progress: A comprehensive study on the relationship between regional institutional quality and firms’ innovation of sub-Saharan African nations",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Does firm innovation moderate the relationship between institutional quality and firm productivity in developing countries?",
+      "CDM model innovation and productivity World Bank Enterprise Survey developing countries",
+      "Corruption and regulatory quality as moderators of the innovation-productivity link: firm-level evidence from transition economies",
+      "Innovation compensates for weak institutions: substituting effect of firm innovation for institutional quality on firm growth and productivity",
+      "Firm-level total factor productivity and business environment constraints interaction with innovation in Eastern Europe and Central Asia enterprise survey",
+      "rule of law and corruption as moderators of the effect of product and process innovation on firm labour productivity: World Bank Enterprise Survey evidence",
+      "Returns to firm innovation depend on institutional quality and governance across countries",
+      "Barasa institutions resources and innovation in East Africa firm level approach interaction with R&D",
+      "moderating role of corruption and governance in the relationship between innovation and firm productivity in emerging markets",
+      "Interaction term between institutional quality and innovation and its effect on labour productivity of firms in Pakistan",
+      "Institutional constraints reduce the productivity returns to innovation of firms in developing countries evidence from enterprise surveys",
+      "Does institutional quality enhance or substitute firm innovation in driving firm performance evidence from small and medium enterprises in emerging economies",
+      "What drives productivity in Tanzanian manufacturing firms technology or business environment innovation interaction",
+      "Innovation productivity nexus and the moderating role of institutional quality among Vietnamese small and medium enterprises"
+    ],
+    "question": "Does firm innovation (product or process) weaken or strengthen the relationship between institutional quality (rule of law, regulatory quality, corruption) and firm productivity in developing and transition economies? Specifically: (1) firm-level studies testing an innovation × institutional quality interaction on labor productivity or TFP; (2) evidence for a \"shield/substitution\" effect (innovation compensates for weak institutions) versus a \"complementarity\" effect (innovation pays more under good institutions); (3) studies using CDM (Crépon–Duguet–Mairesse) models or World Bank Enterprise Surveys. Include sample size (number of firms and countries), estimation method, sign and significance of the interaction, and stated research gaps or calls for future research.",
+    "topics": [
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/does-firm-innovation-product-or-d23ada6e"
+  },
   "/est-ce-que-la-dpendance-9ee522e7": {
     "answered_at_utc": "2026-12-17T01:49:36.426Z",
     "first_seen_utc": "2026-12-17T01:58:28Z",
@@ -153,6 +567,146 @@
       "Psychology"
     ],
     "url": "https://sci-bot.ru/est-ce-que-la-dpendance-9ee522e7"
+  },
+  "/explore-different-variations-on-the-f1cb1649": {
+    "answered_at_utc": "2026-12-17T02:35:03.928Z",
+    "first_seen_utc": "2026-12-17T06:34:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/0014-5793(86)81542-3",
+        "title": "Two rules of enzyme kinetics for reversible Michaelis‐Menten mechanisms",
+        "year": 1986
+      },
+      {
+        "doi": "10.1021/ed077p1453",
+        "title": "Understanding Enzyme Inhibition",
+        "year": 2000
+      },
+      {
+        "doi": "10.1016/j.abb.2018.06.009",
+        "title": "The many faces of partial inhibition: Revealing imposters with graphical analysis",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s00285-023-01962-0",
+        "title": "Algorithmic criteria for the validity of quasi-steady state and partial equilibrium models: the Michaelis–Menten reaction mechanism",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.bcp.2019.08.017",
+        "title": "Atypical Michaelis-Menten kinetics in cytochrome P450 enzymes: A focus on substrate inhibition",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/s0167-4838(96)00118-5",
+        "title": "Slow-binding inhibition: the general case",
+        "year": 1996
+      },
+      {
+        "doi": "10.1016/0006-3002(63)91800-6",
+        "title": "The kinetics of enzyme-catalyzed reactions with two or more substrates or products☆I. Nomenclature and rate equations",
+        "year": 1963
+      },
+      {
+        "doi": "10.1016/1357-2725(95)00067-y",
+        "title": "Analysis of Michaelis-Menten kinetics in the presence of irreversible inhibitors that react with the substrate",
+        "year": 1995
+      },
+      {
+        "doi": "10.1063/1.4973220",
+        "title": "On the generality of Michaelian kinetics",
+        "year": 2017
+      },
+      {
+        "doi": "10.1111/febs.13275",
+        "title": "Enzyme kinetics: the whole picture reveals hidden meanings",
+        "year": 2015
+      },
+      {
+        "doi": "10.1021/acs.jpclett.7b01210",
+        "title": "Conformational Nonequilibrium Enzyme Kinetics: Generalized Michaelis–Menten Equation",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "How do reversible enzyme inhibition mechanisms modify the Michaelis-Menten kinetic model?",
+      "What kinetic rate equations describe competitive, uncompetitive, noncompetitive and mixed enzyme inhibition?",
+      "How are partial inhibitors and incomplete enzyme inhibition modeled in steady-state kinetics?",
+      "What is the reversible Michaelis-Menten rate law with product inhibition and Haldane thermodynamic constraint?",
+      "How does substrate inhibition produce non-Michaelis-Menten kinetics and how is it modeled?",
+      "How do slow-binding and tight-binding inhibitors differ kinetically from rapid-equilibrium reversible inhibition?",
+      "What rate laws describe ordered, random, and ping-pong two-substrate enzyme mechanisms?",
+      "How do irreversible and mechanism-based inhibitors differ from reversible Michaelis-Menten inhibition kinetically?",
+      "How do the Monod-Wyman-Changeux and Koshland-Némethy-Filmer models generalize Michaelis-Menten kinetics for cooperative and allosteric enzymes?",
+      "What are the hidden meanings and limitations of Michaelis-Menten parameters and kinetic mechanisms?",
+      "How do allosteric effectors and cooperative binding generate sigmoidal enzyme kinetics beyond the Michaelis-Menten equation?"
+    ],
+    "question": "Explore different variations on the michaelis-menten mechanism (inhibition, reversible,...)",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/explore-different-variations-on-the-f1cb1649"
+  },
+  "/factors-controlling-soil-respiration-in-0f9d0ef9": {
+    "answered_at_utc": "2026-12-17T05:38:53.019Z",
+    "first_seen_utc": "2026-12-17T06:34:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.scitotenv.2024.175943",
+        "title": "Effects of environmental changes on soil respiration in arid, cold, temperate, and tropical zones",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.soilbio.2024.109593",
+        "title": "Study of soil heterotrophic respiration as a function of soil moisture under different land covers",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.agrformet.2024.109998",
+        "title": "Biophysical control of daytime and nighttime soil respiration during growing and non-growing seasons in a temperate deciduous forest",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11104-023-06062-y",
+        "title": "The multi-year effect of different agroecological practices on soil nematodes and soil respiration",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10021-025-00969-6",
+        "title": "Effect of Litter Changes on Soil Microbial Community and Respiration in a Coniferous–Broadleaf Mixed Forest",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.agrformet.2022.108807",
+        "title": "Aboveground and belowground contributions to ecosystem respiration in a temperate deciduous forest",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s12665-023-11112-w",
+        "title": "Soil respiration and carbon stock responses to land use changes in the temperate forest of northern Iran",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10021-023-00852-2",
+        "title": "Tree Species Effects on Soil CO2 and CH4 Fluxes in a Mixed Temperate Forest",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "What factors control soil respiration across different land uses in temperate climates",
+      "How do land use and management practices affect soil respiration in temperate agricultural, grassland and forest soils",
+      "How do litter quality, root inputs and microbial communities regulate soil respiration in temperate forest and grassland ecosystems",
+      "How does land-use change from forest and grassland to cropland affect soil respiration and soil carbon fluxes in temperate ecosystems"
+    ],
+    "question": "Factors controlling soil respiration in different land uses in a temperate climate",
+    "topics": [
+      "Earth science",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/factors-controlling-soil-respiration-in-0f9d0ef9"
   },
   "/for-protein-kinase-a-catalytic-4f115d7a": {
     "answered_at_utc": "2026-12-17T00:20:27.717Z",
@@ -304,6 +858,474 @@
     ],
     "url": "https://sci-bot.ru/hashimotos-disease-f874a93d"
   },
+  "/how-long-does-it-take-a3ca81fb": {
+    "answered_at_utc": "2026-12-17T06:14:35.663Z",
+    "first_seen_utc": "2026-12-17T06:34:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1108/ss-07-2015-0032",
+        "title": "Drying behaviour and microbial load after water damage",
+        "year": 2016
+      },
+      {
+        "doi": "10.1111/jfr3.12040",
+        "title": "Towards improved guidelines for drying flood‐damaged buildings",
+        "year": 2013
+      },
+      {
+        "doi": "10.1111/jfr3.12062",
+        "title": "Effect of long‐term exposure and delayed drying time on moisture and mechanical integrity of flooded homes",
+        "year": 2013
+      },
+      {
+        "doi": "10.1081/drt-200047926",
+        "title": "Drying Kinetics of Some Building Materials",
+        "year": 2005
+      },
+      {
+        "doi": "10.1061/(asce)cf.1943-5509.0000097",
+        "title": "Nondestructive Testing Evaluation of Drying Process in Flooded Full-Scale Masonry Walls",
+        "year": 2010
+      },
+      {
+        "doi": "10.3763/aber.2009.0308",
+        "title": "Guidelines to Avoid Mould Growth in Buildings",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.scitotenv.2008.03.033",
+        "title": "Monitoring success of remediation: Seven case studies of moisture and mold damaged buildings",
+        "year": 2008
+      },
+      {
+        "doi": "10.1108/02630800410538631",
+        "title": "Flooding in buildings: assessment, limitation and rehabilitation",
+        "year": 2004
+      },
+      {
+        "doi": "10.1061/9780784479711.082",
+        "title": "Establishing In-Place Structural Drying Goals: A Scientific Approach",
+        "year": 2015
+      },
+      {
+        "doi": "10.1680/coma.14.00042",
+        "title": "The effect of drying on timber frame connections post flooding",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.ajic.2004.04.145",
+        "title": "Remediation Following Weekend Sprinkler-Head Activation in a Clinic Setting",
+        "year": 2004
+      },
+      {
+        "doi": "10.1680/macr.13.00142",
+        "title": "Enhanced accelerated drying of concrete floor slabs",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.buildenv.2008.03.008",
+        "title": "Drying of in situ cast concrete ground slabs and covering criteria",
+        "year": 2009
+      }
+    ],
+    "queries": [
+      "How long does it take to dry a building after water damage from a burst pipe?",
+      "Drying kinetics of building materials after water damage: moisture content drying models for concrete, brick and wood",
+      "mould growth risk and time limit before remediation after water damage in buildings",
+      "measured drying time of water-damaged masonry walls with dehumidification and air movers monitored moisture content",
+      "drying time of wet timber framing and wood moisture content after plumbing leak in residential building monitored during restoration",
+      "criteria for when a building component is considered dry after water damage moisture content target values",
+      "drying time of wet screed and concrete floor slab before laying floor covering moisture content percentage"
+    ],
+    "question": "How long does it take to dry a building following a water loss such as burst pipe has occuredd ?",
+    "topics": [
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/how-long-does-it-take-a3ca81fb"
+  },
+  "/how-to-test-or-what-396116f8": {
+    "answered_at_utc": "2026-12-17T05:57:09.402Z",
+    "first_seen_utc": "2026-12-17T06:34:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.onano.2025.100251",
+        "title": "Entrapment efficiency methodology for lipid nanoparticles – a literature review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.xpro.2021.100303",
+        "title": "Protocol for the separation of extracellular vesicles by ultracentrifugation from in vitro cell culture models",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.ijpharm.2018.06.025",
+        "title": "Visual validation of the measurement of entrapment efficiency of drug nanocarriers",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/1061186x.2025.2484773",
+        "title": "Methodological advances in liposomal encapsulation efficiency determination: systematic review and analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1208/s12249-023-02624-6",
+        "title": "Impact of the Drug Loading Method on the Drug Distribution and Biological Efficacy of Exosomes",
+        "year": 2023
+      },
+      {
+        "doi": "10.1002/adhm.202100047",
+        "title": "Encapsulation of Hydrophilic Compounds in Small Extracellular Vesicles: Loading Capacity and Impact on Vesicle Functions",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s43586-023-00258-3",
+        "title": "Best practices for characterizing RNA lipid nanoparticles",
+        "year": 2023
+      },
+      {
+        "doi": "10.3791/58310",
+        "title": "Isolation of Extracellular Vesicles from Murine Bronchoalveolar Lavage Fluid Using an Ultrafiltration Centrifugation Technique",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.nano.2015.01.003",
+        "title": "Ultrafiltration with size-exclusion liquid chromatography for high yield isolation of extracellular vesicles preserving intact biophysical and functional properties",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/03639040802098177",
+        "title": "Comparison and Validation of Drug Loading Parameters of PEGylated Nanoparticles Purified by a Diafiltration Centrifugal Device and Tangential Flow Filtration",
+        "year": 2008
+      }
+    ],
+    "queries": [
+      "Determination of entrapment efficiency of nanoparticles using ultrafiltration and ultracentrifugation methods",
+      "Isolation of extracellular vesicles by differential ultracentrifugation protocol and purity assessment",
+      "comparison of separation methods for measuring encapsulation efficiency of liposomes and nanocarriers including ultrafiltration centrifugal filter validation",
+      "drug loading into extracellular vesicles and quantification of encapsulation efficiency using centrifugal ultrafiltration and ultracentrifugation",
+      "RiboGreen assay quantification of encapsulation efficiency of mRNA lipid nanoparticles after ultrafiltration purification with recovery validation",
+      "tangential flow filtration ultrafiltration concentration of extracellular vesicles compared with ultracentrifugation yield and purity",
+      "validated ultrafiltration method to separate free drug from nanocarriers assessing membrane adsorption and drug recovery mass balance"
+    ],
+    "question": "how to test or what is the step by step procedure for ultrafiltration, ultracentrifugation and then entrapment efficacy testing?",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/how-to-test-or-what-396116f8"
+  },
+  "/i-am-working-on-a-d8e909c1": {
+    "answered_at_utc": "2026-12-17T03:33:08.909Z",
+    "first_seen_utc": "2026-12-17T06:34:44Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1080/19392206.2025.2602994",
+        "title": "Views from the Horn of Africa: Conflict Management in Ethiopia – The Role of China and the UAE",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/09592318.2025.2449730",
+        "title": "Eritrea’s intervention in the Tigray war: third-party authoritarian counterinsurgency reconsidered",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/14725843.2025.2569485",
+        "title": "From peace to discord: the fragile trajectory of Ethiopia–Eritrea relations in law and practice",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/10246029.2024.2379902",
+        "title": "The conflict between the Tigray People Liberation Front (TPLF) and the Federal Democratic Republic of Ethiopia (FDRE): Special emphasis on the Pretoria Agreement",
+        "year": 2024
+      },
+      {
+        "doi": "10.1017/s0305741018001741",
+        "title": "China's New Roles and Behaviour in Conflict-Affected Regions: Reconsidering Non-Interference and Non-Intervention",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/17419166.2024.2378118",
+        "title": "The Perils of Ethio-Eritrea Rapprochement: A Critical Appraisal",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/10670564.2025.2491742",
+        "title": "Is China Truly the Spokesperson for Developing Countries? An Examination of China’s Voting Position with Africa in the United Nations Security Council",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/25765949.2023.2295678",
+        "title": "The Cooperation between China and the Gulf Arab States in the Horn of Africa: From the Perspective of the Global South",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/09592318.2025.2449730",
+        "title": "Eritrea’s intervention in the Tigray war: third-party authoritarian counterinsurgency reconsidered",
+        "year": 2025
+      },
+      {
+        "doi": "10.1017/s0305741021000242",
+        "title": "Legitimizing China's Growing Engagement in African Security: Change within Continuity of Official Discourse",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/10246029.2025.2570901",
+        "title": "Shadows of sovereignty: The role of external actors in Ethiopia's national dialogue process",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/13533312.2025.2596823",
+        "title": "The Return of Multipolarity and Its Implications on International Peace Agreements: Lessons from the Pretoria Peace Agreement",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/01436597.2022.2150609",
+        "title": "Chinese financing in Ethiopia’s infrastructure sector: agency distribution within and outside the state",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/21520844.2024.2343261",
+        "title": "The Role of Regional Multi-Actor Mediators: The Case of IGAD in the Ethiopia-Tigray Conflict",
+        "year": 2024
+      },
+      {
+        "doi": "10.1177/186810261304200102",
+        "title": "Aid Donor Meets Strategic Partner? The European Union's and China's                     Relations with Ethiopia",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "China's response and position on the Tigray war in northern Ethiopia",
+      "Eritrea's relations with Ethiopia after the Pretoria Agreement and the threat of renewed war in Tigray",
+      "China's special envoy for the Horn of Africa and Beijing's diplomatic mediation role in African conflicts",
+      "risk of renewed war in Tigray in 2025 as Eritrea's alliance with Addis Ababa collapses",
+      "China's United Nations Security Council stance on the Tigray conflict and Western pressure on Ethiopia",
+      "China's Outlook on Peace and Development in the Horn of Africa initiative and special envoy diplomacy",
+      "Chinese armed drones and arms exports to Ethiopia during the Tigray war",
+      "China's official discourse on peace and security in Africa developmental peace and legitimation of non-interference",
+      "external actors and arms suppliers in the Tigray war including UAE Turkey China and Russia",
+      "African Union mediation of the Tigray war and external involvement in the Pretoria peace agreement",
+      "China Ethiopia bilateral relations after 2022 strategic partnership BRICS accession and FOCAC commitments"
+    ],
+    "question": "I am working on a master's level end of term essay on China-Africa relations. I would like to write at least 10 pages double spaced. I want to look at China's approach to the Tigray war, and whether it has changed between the 2020-2022 war and since hostilities resumed in 2026. I am considering using the following research question: Has China's public and practical position on northern Ethiopia changed since Eritrea moved from supporting Addis to opposing it? Please pretend you are my professor and assess the feasibility and relevance of this RQ, suggesting improvements if necessary. Next, please suggest a few concrete aspects of the Chinese position on this conflict that I could test for variation, listing sources with evidence on each aspect.",
+    "topics": [
+      "Humanities",
+      "History"
+    ],
+    "url": "https://sci-bot.ru/i-am-working-on-a-d8e909c1"
+  },
+  "/i-want-a-list-of-ccfc5910": {
+    "answered_at_utc": "2026-12-17T02:26:15.031Z",
+    "first_seen_utc": "2026-12-17T06:34:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.progpolymsci.2024.101889",
+        "title": "Polypept(o)ides – Origins, synthesis, applications and future directions",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10853-025-11388-2",
+        "title": "Review: post-treatment of polyamide thin-film membranes fabricated by interfacial polymerization",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11356-025-36747-z",
+        "title": "Tuning interfacial polymerization using polyelectrolyte interlayer: synthesis of a polyamide-based forward osmosis membrane with high heavy metal ion rejection",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11696-023-02730-6",
+        "title": "Thin-film composite polymer membranes based on nylon and halloysite: synthesis, characterization, and performance",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.polymer.2025.129371",
+        "title": "Synthesis and characterization of semi-aromatic polyamides derived from bio-based 1,5-diaminopentane",
+        "year": 2026
+      },
+      {
+        "doi": "10.1080/1023666x.2024.2369108",
+        "title": "Biobased polyesteramides derived from bisfuranic diamine and aliphatic diesters of varied chain lengths: synthesis and chemical stability",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.eurpolymj.2021.110352",
+        "title": "Surface and interface modification of aramid fiber and its reinforcement for polymer composites: A review",
+        "year": 2021
+      },
+      {
+        "doi": "10.1039/d3cc05462d",
+        "title": "Effective and sustainable depolymerization of Nylon 66 – a transamidation for the complete recycling of polyamides",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.polymdegradstab.2025.111341",
+        "title": "Enzymatic depolymerization of polyamides (nylons): current challenges and future directions",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.nbt.2024.08.038",
+        "title": "Discovery and characterization of novel enzymes for Nylon-6 upcycling",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.progpolymsci.2025.101945",
+        "title": "Nanoporous aramid colloidal aerogels: Design, fabrication, and performance",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.polymer.2022.125603",
+        "title": "Miscibility, crystallization and properties of bio-based polyamide 56/polyamide 6 blends",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s44221-025-00431-w",
+        "title": "Assessment of permeance and selectivity of thin-film composite polyamide membranes for diverse applications",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41598-025-20280-7",
+        "title": "Degradation effects of reused PA12 powder in selective laser sintering on material characteristics, dimensional accuracy and mechanical strength",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41598-019-43023-x",
+        "title": "The contribution of washing processes of synthetic clothes to microplastic pollution",
+        "year": 2019
+      },
+      {
+        "doi": "10.1515/epoly-2018-0094",
+        "title": "Progress in semicrystalline heat-resistant polyamides",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "Polyamides: synthesis, structure, properties and applications",
+      "Polyamide thin-film composite reverse osmosis membranes: interfacial polymerization and performance",
+      "Bio-based polyamides from renewable resources: monomers, synthesis and properties",
+      "Aramid fibers poly(p-phenylene terephthalamide) structure, properties and interfacial adhesion in composites",
+      "Chemical recycling and depolymerization of polyamides such as nylon 6 and nylon 6,6",
+      "Enzymatic degradation and biodegradation of nylon polyamides by microorganisms and enzymes",
+      "Electrospun polyamide nanofibers for air and water filtration: morphology and performance",
+      "Crystal polymorphism and melting behavior of polyamide 6 and polyamide 66 semicrystalline structure",
+      "Polyamide nanofiltration membrane trade-off between permeability and selectivity: regulation of interfacial polymerization",
+      "Polyamide 12 powder bed fusion selective laser sintering: powder aging, recycling and mechanical properties",
+      "Synthetic microfibers from polyamide and polyester textiles released during laundering as microplastic pollution",
+      "Semi-aromatic high-temperature polyamides polyphthalamide for automotive and electronics applications",
+      "Identification and quantification of polyamide nylon microplastics in environmental samples by spectroscopy and pyrolysis"
+    ],
+    "question": "i want a list of all papers about polyamides",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/i-want-a-list-of-ccfc5910"
+  },
+  "/in-psychoanalysis-is-it-possible-e47160f6": {
+    "answered_at_utc": "2026-12-17T04:18:49.459Z",
+    "first_seen_utc": "2026-12-17T06:34:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/13533339808404170",
+        "title": "‘Desolate and sick of an old passion’: The psychodynamics of falling in and out of love",
+        "year": 1998
+      },
+      {
+        "doi": "10.1080/00332828.1998.12006049",
+        "title": "Problems in Falling in Love",
+        "year": 1998
+      },
+      {
+        "doi": "10.1002/j.2167-4086.2000.tb00557.x",
+        "title": "Idealization and Mourning in Love Relationships: Normal and Pathological Spectra",
+        "year": 2000
+      },
+      {
+        "doi": "10.1080/21674086.1996.11927505",
+        "title": "Love and Illusion",
+        "year": 1996
+      },
+      {
+        "doi": "10.1080/02668738700700181",
+        "title": "Omnipotence and idealization as contributory factors in a failure to mourn",
+        "year": 1987
+      },
+      {
+        "doi": "10.1080/02668734.2024.2393222",
+        "title": "Mourning and Metabolisation: close readings in the Psychoanalytic Literature of loss",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/1467-6494.00038",
+        "title": "Changing Notions of Defense Within Psychoanalytic Theory",
+        "year": 1998
+      },
+      {
+        "doi": "10.1521/pdps.2015.43.4.523",
+        "title": "Understanding Defense Mechanisms",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/24720038.2024.2312894",
+        "title": "Risking intimacy and creative transformation in psychoanalysis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/0092623x.2019.1683664",
+        "title": "Under, Over, or Optimal Commitment? Attachment Insecurities and Commitment Issues in Relationally Distressed Couples",
+        "year": 2019
+      },
+      {
+        "doi": "10.1177/0003065111403147",
+        "title": "More Than Enough Guilt to Go Around: Oedipal Guilt, Survival Guilt, Separation Guilt",
+        "year": 2011
+      },
+      {
+        "doi": "10.1521/jaap.1.1991.19.4.530",
+        "title": "Neglected Aspects of the Superego",
+        "year": 1991
+      },
+      {
+        "doi": "10.1353/ppp.2018.0018",
+        "title": "Madness, Badness and Immaturity: Some Conceptual Issues in Psychoanalysis and Psychotherapy",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/00797308.2017.1277117",
+        "title": "Emerging Adulthood: A Developmental Phase",
+        "year": 2017
+      },
+      {
+        "doi": "10.1111/j.1745-8315.2010.00261.x",
+        "title": "Two modalities of manic defences: Their function in adolescent breakdown",
+        "year": 2010
+      },
+      {
+        "doi": "10.1176/appi.psychotherapy.2001.55.1.105",
+        "title": "Schizoid Anxiety: A Reappraisal of the Manic Defense and the Depressive Position",
+        "year": 2001
+      }
+    ],
+    "queries": [
+      "In psychoanalytic theory, how can someone fall out of love rapidly and become enamored with a new person before mourning the lost love object?",
+      "What psychoanalytic defense mechanisms such as splitting, idealization, devaluation, and manic defenses explain rapid shifts from love to disillusionment in romantic relationships?",
+      "How do manic defenses and denial protect against the pain of loss and mourning in psychoanalytic theory?",
+      "How are defense mechanisms classified in contemporary psychoanalytic theory, including splitting, idealization, devaluation, denial, and omnipotence?",
+      "What does psychoanalytic theory say about the fear of taking responsibility and commitment in intimate relationships and its relation to emotional immaturity?",
+      "What psychoanalytic theories explain avoidance of responsibility through guilt, superego anxiety, and fear of failure?",
+      "What distinguishes emotional maturity from immaturity according to psychoanalytic and psychodynamic theories of development?",
+      "What is the psychoanalytic concept of manic defence and how does it ward off depressive pain and mourning?"
+    ],
+    "question": "In psychoanalysis, is it possible for someone who was deeply in love to quickly fall out of love and become enamored with someone else—without a clear, definitive parting from the original object of their affection? Could this be a form of defense mechanism? If so, which defense mechanisms might be involved? Why might someone fear taking responsibility—is this a sign of immaturity?",
+    "topics": [
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/in-psychoanalysis-is-it-possible-e47160f6"
+  },
   "/is-there-a-need-for-55f56fc0": {
     "answered_at_utc": "2026-12-17T01:22:14.543Z",
     "first_seen_utc": "2026-12-17T01:28:24Z",
@@ -415,6 +1437,115 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/is-there-a-need-for-55f56fc0"
+  },
+  "/latest-innovations-in-assistive-technology-cd7f221a": {
+    "answered_at_utc": "2026-12-17T04:31:56.701Z",
+    "first_seen_utc": "2026-12-17T06:34:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/10400435.2025.2485854",
+        "title": "Promise and challenge: Emerging technologies in assistive technology",
+        "year": 2025
+      },
+      {
+        "doi": "10.1155/2021/6846120",
+        "title": "Assistive Technology Innovations in Neurological Conditions",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/10400435.2025.2571782",
+        "title": "AI-NLP powered assistive technology system for individuals with vocally and hearing impairments",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s12369-023-01028-7",
+        "title": "Using Socially Assistive Robots in Speech-Language Therapy for Children with Language Impairments",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41928-023-01100-0",
+        "title": "Building a brain–computer interface to restore communication for people with paralysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1186/s12984-023-01272-y",
+        "title": "Boosting brain–computer interfaces with functional electrical stimulation: potential applications in people with locked-in syndrome",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/10400435.2026.2619686",
+        "title": "A systematic review of 3D-printed assistive technology rehabilitation interventions",
+        "year": 2026
+      },
+      {
+        "doi": "10.1080/17483107.2025.2462170",
+        "title": "Design and development of a customized 3D-printed assistive device using modular 3D blocks",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/17434440.2025.2546476",
+        "title": "Advancing gait rehabilitation through wearable technologies: current landscape and future directions",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10846-023-01940-0",
+        "title": "Wearable Extra Robotic Limbs: A Systematic Review of Current Progress and Future Prospects",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.maturitas.2025.108632",
+        "title": "Feasibility of motion sensor-based human activity recognition for supporting independence in smart homes",
+        "year": 2025
+      },
+      {
+        "doi": "10.1145/3613904.3642211",
+        "title": "Investigating Use Cases of AI-Powered Scene Description Applications for Blind and Low Vision People",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s41252-023-00350-5",
+        "title": "Advanced Language Models: Potential to Improve Augmentative and Alternative Communication for Individuals with Intellectual and Developmental Disabilities",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/17483107.2025.2463532",
+        "title": "Bridging gaps in technology adoption for disabilities",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/17483107.2025.2508387",
+        "title": "Rethinking social inclusion through assistive technologies",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/10400435.2022.2160613",
+        "title": "Breaking barriers: telehealth to improve access to assistive technology",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10111-025-00825-6",
+        "title": "Shared autonomy for cognitive load regulation in autonomous wheelchairs",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "latest innovations in assistive technology for people with disabilities",
+      "artificial intelligence and machine learning powered assistive technology for communication and speech impairments",
+      "brain-computer interface assistive communication for people with severe motor impairment locked-in syndrome",
+      "3D printing of customized assistive devices and orthoses for rehabilitation",
+      "robotic exoskeletons and wearable robots for gait assistance and rehabilitation outcomes",
+      "smart home technologies and Internet of Things supporting aging in place and independent living for older adults",
+      "artificial intelligence based visual assistance and scene description apps for people who are blind or visually impaired",
+      "augmentative and alternative communication using large language models for people with complex communication needs",
+      "shared control intelligent powered wheelchairs and assistive robotic manipulators for people with severe motor disabilities"
+    ],
+    "question": "latest innovations in assistive technology",
+    "topics": [
+      "Computer science",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/latest-innovations-in-assistive-technology-cd7f221a"
   },
   "/les-modle-de-transport-lectrique-bfc74efa": {
     "answered_at_utc": "2026-12-17T00:11:23.474Z",
@@ -592,6 +1723,114 @@
       "vet"
     ],
     "url": "https://sci-bot.ru/les-traitements-de-lhmittanie-faciale-15a62ba4"
+  },
+  "/les-vaccins-arnm-sont-ils-51f83082": {
+    "answered_at_utc": "2026-12-17T05:27:16.464Z",
+    "first_seen_utc": "2026-12-17T06:34:44Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1021/acs.chemrestox.1c00129",
+        "title": "Safety of mRNA-Based Vaccines for SARS CoV-2",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/s1773-035x(22)00297-0",
+        "title": "Qu’en est-il du risque de myocardite associée au vaccin Covid-19 ?",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.vaccine.2024.01.100",
+        "title": "COVID-19 vaccines and adverse events of special interest: A multinational Global Vaccine Data Network (GVDN) cohort study of 99 million vaccinated individuals",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/s1473-3099(22)00054-8",
+        "title": "Safety of mRNA vaccines administered during the initial 6 months of the US COVID-19 vaccination programme: an observational study of reports to the Vaccine Adverse Event Reporting System and v-safe",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.jacc.2022.09.049",
+        "title": "Prognosis of Myocarditis Developing After mRNA COVID-19 Vaccination Compared With Viral Myocarditis",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.ihj.2023.06.009",
+        "title": "Do COVID-19 viral infection and its mRNA vaccine carry an equivalent risk of myocarditis? Review of the current evidence, insights, and future directions",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.virusres.2021.198466",
+        "title": "Adenoviral Vector DNA- and SARS-CoV-2 mRNA-Based Covid-19 Vaccines: Possible Integration into the Human Genome - Are Adenoviral Genes Expressed in Vector-based Vaccines?",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/s1773-035x(22)00389-6",
+        "title": "Sars-CoV-2, déjà une nouvelle génération de vaccins à ARN ?",
+        "year": 2023
+      },
+      {
+        "doi": "10.1001/jama.2023.8658",
+        "title": "COVID-19 Vaccine and Health Care Visits for Menstrual Changes",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jiph.2023.02.019",
+        "title": "COVID-19 vaccination and menstrual disorders among women: Findings from a meta-analysis study",
+        "year": 2023
+      },
+      {
+        "doi": "10.1093/trstmh/trad093",
+        "title": "COVID-19 vaccination during pregnancy and adverse perinatal outcomes: a systematic review and meta-analysis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/14760584.2023.2150169",
+        "title": "Cardiovascular safety of COVID-19 vaccines in real-world studies: a systematic review and meta-analysis",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.vaccine.2025.127888",
+        "title": "Longitudinal proteomic and autoantibody signatures after mRNA vaccination in healthy individuals",
+        "year": 2026
+      },
+      {
+        "doi": "10.1002/prca.202300048",
+        "title": "Detection of recombinant Spike protein in the blood of individuals vaccinated against SARS‐CoV‐2: Possible molecular mechanisms",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jaad.2023.05.017",
+        "title": "Risk of autoimmune skin and connective tissue disorders after mRNA-based COVID-19 vaccination",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jaci.2024.01.025",
+        "title": "Autoimmune adverse event following COVID-19 vaccination in Seoul, South Korea",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jaip.2021.06.006",
+        "title": "The Risk of Allergic Reaction to SARS-CoV-2 Vaccines and Recommended Evaluation and Management: A Systematic Review, Meta-Analysis, GRADE Assessment, and International Consensus Approach",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "La sécurité et les effets indésirables des vaccins à ARNm contre la COVID-19 sont-ils dangereux ?",
+      "Étude de cohorte nationale sur la sécurité des vaccins à ARNm contre la COVID-19 : risque d'effets indésirables graves et de myocardite",
+      "Risque de myocardite après infection par le SARS-CoV-2 comparé au risque après vaccination à ARNm",
+      "L'ARNm du vaccin contre la COVID-19 peut-il être reverse-transcrit et intégré dans le génome humain ?",
+      "Troubles du cycle menstruel après la vaccination contre la COVID-19 : existe-t-il un lien de causalité ?",
+      "La vaccination à ARNm contre la COVID-19 pendant la grossesse est-elle sûre pour la mère et le nouveau-né ?",
+      "La protéine spike persiste-t-elle longtemps dans l'organisme après la vaccination à ARNm et quelles conséquences ?",
+      "Existe-t-il un risque accru de maladies auto-immunes après la vaccination à ARNm contre la COVID-19 ?",
+      "Quelle est l'incidence de l'anaphylaxie et des réactions allergiques sévères après les vaccins à ARNm contre la COVID-19 ?"
+    ],
+    "question": "les vaccins arnm sont ils dangereux",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/les-vaccins-arnm-sont-ils-51f83082"
   },
   "/literature-search-industrial-applications-manufacturing-0d545984": {
     "answered_at_utc": "2026-12-17T02:12:39.187Z",
@@ -934,6 +2173,337 @@
     ],
     "url": "https://sci-bot.ru/quest-ce-que-la-tecartherapie-ba2803a7"
   },
+  "/recommend-eligibilty-criteria-for-a-12ef6637": {
+    "answered_at_utc": "2026-12-17T05:06:07.951Z",
+    "first_seen_utc": "2026-12-17T06:34:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1377/hlthaff.2020.01116",
+        "title": "Developing A Definition Of Climate And Health Literacy",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.joclim.2022.100119",
+        "title": "Improving literacy in climate and health",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/s2542-5196(24)00284-5",
+        "title": "Climate and health education in public health schools worldwide during 2023–24: a survey",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/s2542-5196(24)00010-x",
+        "title": "Climate change education for health-care professionals: crucial gaps in low-income and middle-income countries",
+        "year": 2024
+      },
+      {
+        "doi": "10.1186/1472-6920-10-31",
+        "title": "Climate change: what competencies and which medical education and training approaches?",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.puhe.2025.105773",
+        "title": "Health professionals' perceptions of climate change: A systematic review of qualitative studies",
+        "year": 2025
+      },
+      {
+        "doi": "10.3390/ijerph18063222",
+        "title": "Role of Health Professionals Regarding the Impact of Climate Change on Health—An Exploratory Review",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s44220-025-00530-3",
+        "title": "Training clinicians for climate-informed mental healthcare",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/03634521003624049",
+        "title": "Medical Providers as Global Warming and Climate Change Health Educators: A Health Literacy Approach",
+        "year": 2010
+      },
+      {
+        "doi": "10.1080/13504622.2024.2431200",
+        "title": "Climate change competence—a view of professionals advancing climate change action",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41558-023-01847-6",
+        "title": "Embedding climate change education into higher-education programmes",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.acap.2025.103137",
+        "title": "Transforming Educational Innovation Into Scholarship: Reporting Standards to Guide Practice",
+        "year": 2026
+      },
+      {
+        "doi": "10.1080/0142159x.2023.2279878",
+        "title": "Impact on health professions education of the climate and nature crisis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.joclim.2021.100020",
+        "title": "Teaching medical students about the impacts of climate change on human health",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "climate change health literacy education and training for health professionals",
+      "PRISMA-ScR reporting guidance and eligibility criteria for scoping reviews of educational interventions",
+      "effectiveness of climate change and health educational interventions for health professions students evaluated knowledge attitudes outcomes"
+    ],
+    "question": "recommend eligibilty criteria for a review for training education about climate health literacy",
+    "topics": [
+      "Education",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/recommend-eligibilty-criteria-for-a-12ef6637"
+  },
+  "/related-literature-review-on-smart-713ec98a": {
+    "answered_at_utc": "2026-12-17T03:40:56.737Z",
+    "first_seen_utc": "2026-12-17T06:34:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/bsn.2015.7299348",
+        "title": "A smartwatch-based medication adherence system",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/embc.2014.6943858",
+        "title": "An interoperable pillbox system for smart medication adherence",
+        "year": 2014
+      },
+      {
+        "doi": "10.1109/jsen.2015.2497279",
+        "title": "Detection of Gestures Associated With Medication Adherence Using Smartwatch-Based Inertial Sensors",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/embc44109.2020.9176310",
+        "title": "A Machine Learning Approach to Detecting Low Medication State with Wearable Technologies",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s11606-020-05905-z",
+        "title": "Using Electronic Monitoring Devices to Assess Medication Adherence: a Research Methods Framework",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s40520-023-02562-0",
+        "title": "Evaluation of the impact on hospitalization risk of an electronic pill-box to promote therapeutic adherence in post-acute care setting: a pilot study",
+        "year": 2023
+      },
+      {
+        "doi": "10.1001/jamainternmed.2016.9627",
+        "title": "Effect of Reminder Devices on Medication Adherence",
+        "year": 2017
+      },
+      {
+        "doi": "10.1111/ijpp.12242",
+        "title": "A systematic review of electronic multi-compartment medication devices with reminder systems for improving adherence to self-administered medications",
+        "year": 2016
+      },
+      {
+        "doi": "10.2196/42714",
+        "title": "Detecting Medication-Taking Gestures Using Machine Learning and Accelerometer Data Collected via Smartwatch Technology: Instrument Validation Study",
+        "year": 2023
+      },
+      {
+        "doi": "10.1145/3397481.3450673",
+        "title": "An Activity Recognition System for Taking Medicine Using In-The-Wild Data to Promote Medication Adherence",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/embc.2018.8513169",
+        "title": "Medhere: A Smartwatch-based Medication Adherence Monitoring System using Machine Learning and Distributed Computing",
+        "year": 2018
+      },
+      {
+        "doi": "10.3390/asi1020014",
+        "title": "A Review of Medication Adherence Monitoring Technologies",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/mprv.2020.2993993",
+        "title": "Leveraging Mobile Sensing to Understand and Develop Intervention Strategies to Improve Medication Adherence",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/embc.2014.6944743",
+        "title": "A medication adherence monitoring system for pill bottles based on a wearable inertial sensor",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.smhl.2018.07.012",
+        "title": "Intelligent and privacy-preserving medication adherence system",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "Smart pillbox and wearable sensors for medication adherence monitoring and classification",
+      "Machine learning classification of medication adherence from wrist-worn smartwatch sensor data",
+      "Validation and accuracy of electronic pill bottle and pillbox monitoring systems for measuring medication adherence",
+      "Reminder devices do not improve medication adherence randomized clinical trial REMIND Choudhry",
+      "Smartwatch-based medication intake detection system classification of pill taking activities among daily activities",
+      "Scalable smartwatch-based medication intake detection system using distributed machine learning Fozoonmayeh",
+      "systematic review of wearable and sensor-based technologies for medication adherence monitoring and intervention"
+    ],
+    "question": "Related Literature Review on \"Smart watches and or smart pillboxes for medical adherance classification\"\n\nWhat are the research gaps, related papers and or conflicting papers if any on the topic?",
+    "topics": [
+      "Biomedicine",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/related-literature-review-on-smart-713ec98a"
+  },
+  "/rotterdam-criteria-to-dignose-pcos-d387e27c": {
+    "answered_at_utc": "2026-12-17T06:34:29.924Z",
+    "first_seen_utc": "2026-12-17T06:34:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1093/humrep/dew287",
+        "title": "The Rotterdam criteria for polycystic ovary syndrome: evidence-based criteria?",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.fertnstert.2016.05.003",
+        "title": "Criteria, prevalence, and phenotypes of polycystic ovary syndrome",
+        "year": 2016
+      },
+      {
+        "doi": "10.1111/cen.13795",
+        "title": "Recommendations from the international evidence‐based guideline for the assessment and management of polycystic ovary syndrome",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.fertnstert.2023.07.025",
+        "title": "Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome",
+        "year": 2023
+      },
+      {
+        "doi": "10.1210/jc.2005-2501",
+        "title": "Diagnosis of Polycystic Ovarian Syndrome: In Defense of the Rotterdam Criteria",
+        "year": 2006
+      },
+      {
+        "doi": "10.1093/humrep/det062",
+        "title": "Updated ultrasound criteria for polycystic ovary syndrome: reliable thresholds for elevated follicle population and ovarian volume",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.xfre.2022.12.003",
+        "title": "Impact of updated international diagnostic criteria for the diagnosis of polycystic ovary syndrome",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/03007995.2023.2204768",
+        "title": "Determining the age group-based cut-off values of serum anti-Mullerian hormone concentrations to diagnose polycystic ovary syndrome",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.ando.2025.101739",
+        "title": "Anti-müllerian hormone: A new diagnostic marker for polycystic ovary syndrome?",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/humrep/des213",
+        "title": "Anti-Mullerian hormone in the diagnosis of polycystic ovary syndrome: can morphologic description be replaced?",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.bpobgyn.2016.03.009",
+        "title": "Diagnostic criteria for PCOS: Is there a need for a rethink?",
+        "year": 2016
+      },
+      {
+        "doi": "10.1503/cmaj.231251",
+        "title": "Diagnosis and management of polycystic ovarian syndrome",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jpag.2020.06.017",
+        "title": "Perspectives on the International Recommendations for the Diagnosis and Treatment of Polycystic Ovary Syndrome in Adolescence",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.ando.2023.06.001",
+        "title": "Cardio-metabolic risk in Rotterdam clinical phenotypes of PCOS",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Rotterdam criteria for the diagnosis of polycystic ovary syndrome",
+      "international evidence-based guideline for the assessment and management of polycystic ovary syndrome 2018 recommendations diagnosis",
+      "anti-Müllerian hormone as a substitute for polycystic ovarian morphology in diagnosing PCOS threshold"
+    ],
+    "question": "rotterdam criteria to dignose pcos",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/rotterdam-criteria-to-dignose-pcos-d387e27c"
+  },
+  "/texas-independent-history-4ca730c6": {
+    "answered_at_utc": "2026-12-17T05:01:05.581Z",
+    "first_seen_utc": "2026-12-17T06:34:44Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1093/jahist/jaw221",
+        "title": "Contested Empire: Rethinking the Texas Revolution",
+        "year": 2016
+      },
+      {
+        "doi": "10.1177/107769909006700314",
+        "title": "Racial References in the Texas Press, 1813–1836",
+        "year": 1990
+      },
+      {
+        "doi": "10.1353/swh.2019.0050",
+        "title": "When Was the Republic of Texas No More?: Revisiting the Annexation of Texas",
+        "year": 2019
+      },
+      {
+        "doi": "10.1353/jsh.2004.0010",
+        "title": "\"Mexico in His Head\": Slavery and the Texas-Mexico Border, 1810-1860",
+        "year": 2004
+      },
+      {
+        "doi": "10.1353/swh.2020.0024",
+        "title": "Refuting History Fables: Collective Memories, Mexican Texans, and Texas History",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/14775700.2023.2214075",
+        "title": "“A Commission from Heaven”: The Legacy of Lorenzo de Zavala’s Enlightenment Discourse on Texas",
+        "year": 2023
+      },
+      {
+        "doi": "10.1353/soh.2017.0016",
+        "title": "Seeds of Empire: Cotton, Slavery, and the Transformation of the Texas Borderlands, 1800–1850 by Andrew J. Torget",
+        "year": 2017
+      },
+      {
+        "doi": "10.1093/whq/whx102",
+        "title": "Single Star of the West: The Republic of Texas, 1836–1845. Edited by Kenneth W. Howell and Charles Swanlund",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "The Texas Revolution and the independence of Texas from Mexico in 1836",
+      "The Republic of Texas as an independent nation and its annexation by the United States in 1845",
+      "Tejanos of Mexican descent who supported Texas independence and their role in the Texas Revolution",
+      "Historians debate the causes of the Texas Revolution including slavery, land speculation and Mexican centralism"
+    ],
+    "question": "Texas independent history",
+    "topics": [
+      "History",
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/texas-independent-history-4ca730c6"
+  },
   "/the-patient-has-begun-to-1fdc74fc": {
     "answered_at_utc": "2026-12-17T00:08:47.658Z",
     "first_seen_utc": "2026-12-17T00:17:54Z",
@@ -1031,6 +2601,184 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/the-patient-has-begun-to-1fdc74fc"
+  },
+  "/tissue-engineering-in-dentistry-make-cd7bc188": {
+    "answered_at_utc": "2026-12-17T04:23:22.596Z",
+    "first_seen_utc": "2026-12-17T06:34:44Z",
+    "lang": "ar",
+    "papers": [
+      {
+        "doi": "10.1007/s00441-023-03815-0",
+        "title": "Tooth-derived stem cells integrated biomaterials for bone and dental tissue engineering",
+        "year": 2023
+      },
+      {
+        "doi": "10.3390/ma14102558",
+        "title": "Hard Dental Tissues Regeneration—Approaches and Challenges",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.ijbiomac.2024.130708",
+        "title": "Recent advancements in hydrogels as novel tissue engineering scaffolds for dental pulp regeneration",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s40496-023-00329-0",
+        "title": "Dental Biomaterial Scaffolds in Tooth Tissue Engineering: a Review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/00914037.2025.2463473",
+        "title": "Hard and soft tissue engineering for peri-implant defects: the regenerative dentistry as a quadruple target for tissue repair",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ajoms.2025.07.003",
+        "title": "The fundamentals of tissue engineering in the process of alveolar bone regeneration",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s11033-025-10281-0",
+        "title": "Intrinsic and extrinsic modulators of human dental pulp stem cells: advancing strategies for tissue engineering applications",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.cej.2025.170826",
+        "title": "Harnessing dental stem cell-extracellular vesicles for osteogenesis, immunomodulation, angiogenesis, and neurogenesis during bone regeneration",
+        "year": 2025
+      },
+      {
+        "doi": "10.1590/1981-8637201800040000103409",
+        "title": "Tissue engineering perspectives in dentistry: review of the literature",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s13770-022-00514-9",
+        "title": "The Osteogenic Role of Biomaterials Combined with Human-Derived Dental Stem Cells in Bone Tissue Regeneration",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jdsr.2012.09.001",
+        "title": "Review scaffold design and stem cells for tooth regeneration",
+        "year": 2013
+      },
+      {
+        "doi": "10.1080/15583724.2024.2401992",
+        "title": "Recent Development and Advances on Polysaccharide Composite Scaffolds for Dental and Dentoalveolar Tissue Regeneration",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.reth.2025.01.002",
+        "title": "The next generation of regenerative dentistry: From tooth development biology to periodontal tissue, dental pulp, and whole tooth reconstruction in the clinical setting",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jdent.2025.105934",
+        "title": "Production and biobanking of dental stem cells for clinical applications in regenerative dentistry: Current practices and future perspectives—A narrative review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1186/s13287-022-03225-z",
+        "title": "Strategies of cell and cell-free therapies for periodontal regeneration: the state of the art",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "tissue engineering in dentistry: scaffolds, stem cells and growth factors for dental tissue regeneration",
+      "clinical translation and regulatory challenges of dental stem cell therapies and regenerative endodontics in patients"
+    ],
+    "question": "tissue engineering in dentistry make me ppt presentation of all information in this tittle and give me references",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/tissue-engineering-in-dentistry-make-cd7bc188"
+  },
+  "/track-sprint-cycling-training-periodization-f40a5063": {
+    "answered_at_utc": "2026-12-17T03:26:50.126Z",
+    "first_seen_utc": "2026-12-17T06:34:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jsams.2024.06.001",
+        "title": "Performance determinants and evidence-based practice in track cycling: A survey of coaches, practitioners, and athletes",
+        "year": 2024
+      },
+      {
+        "doi": "10.1123/ijspp.2.1.5",
+        "title": "Understanding Sprint-Cycling Performance: The Integration of Muscle Power, Resistance, and Modeling",
+        "year": 2007
+      },
+      {
+        "doi": "10.3389/fphys.2019.01132",
+        "title": "Comparison of Short-Sprint and Heavy Strength Training on Cycling Performance",
+        "year": 2019
+      },
+      {
+        "doi": "10.1519/00124278-200411000-00034",
+        "title": "THE IMPORTANCE OF ISOMETRIC MAXIMUM STRENGTH AND PEAK RATE-OF-FORCE DEVELOPMENT IN SPRINT CYCLING",
+        "year": 2004
+      },
+      {
+        "doi": "10.1519/ssc.0b013e3181e97d97",
+        "title": "Resistance Training for Elite-Level Track Cyclists",
+        "year": 2010
+      },
+      {
+        "doi": "10.1080/02640414.2023.2288435",
+        "title": "Field- and Laboratory-derived Power-Cadence Profiles in World-Class and Elite Track Sprint Cyclists",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jshs.2015.07.003",
+        "title": "The training process: Planning for strength–power training in track and field. Part 1: Theoretical aspects",
+        "year": 2015
+      },
+      {
+        "doi": "10.1111/j.1600-0838.2012.01485.x",
+        "title": "Block periodization of high‐intensity aerobic intervals provides superior training effects in trained cyclists",
+        "year": 2012
+      },
+      {
+        "doi": "10.3390/sports3030209",
+        "title": "Less Is More: The Physiological Basis for Tapering in Endurance, Strength, and Power Athletes",
+        "year": 2015
+      },
+      {
+        "doi": "10.1123/ijspp.2018-0489",
+        "title": "Higher- Versus Lower-Intensity Strength-Training Taper: Effects on Neuromuscular Performance",
+        "year": 2019
+      },
+      {
+        "doi": "10.1123/ijspp.2016-0454",
+        "title": "Methods of Monitoring Training Load and Their Relationships to Changes in Fitness and Performance in Competitive Road Cyclists",
+        "year": 2017
+      },
+      {
+        "doi": "10.1186/s40798-021-00310-0",
+        "title": "Using Field Based Data to Model Sprint Track Cycling Performance",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s40279-021-01460-7",
+        "title": "Effects of Variations in Resistance Training Frequency on Strength Development in Well-Trained Populations and Implications for In-Season Athlete Training: A Systematic Review and Meta-analysis",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "Training periodization and programming for track sprint cycling athletes",
+      "Effects of heavy strength training on sprint cycling power and performance in track cyclists",
+      "Tapering and peaking strategies to optimize sprint performance in track cyclists before major competition",
+      "Physiological profile and training characteristics of elite track sprint cyclists anaerobic power",
+      "Block periodization compared with traditional periodization for developing strength and power in athletes",
+      "Effects of pre-competition tapering on performance in strength and power athletes",
+      "Monitoring training load and its relationship with performance in sprint athletes and cyclists",
+      "Reduced strength training frequency maintains strength gains in athletes during competition season"
+    ],
+    "question": "track sprint cycling training periodization",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/track-sprint-cycling-training-periodization-f40a5063"
   },
   "/traditional-ideals-of-masculinity-and-f7f5bd61": {
     "answered_at_utc": "2026-12-17T01:12:22.467Z",
@@ -1279,6 +3027,184 @@
     ],
     "url": "https://sci-bot.ru/we-could-present-spatially-an-6872d3cd"
   },
+  "/what-are-the-experimental-isobaric-b3506bd8": {
+    "answered_at_utc": "2026-12-17T02:54:33.389Z",
+    "first_seen_utc": "2026-12-17T06:34:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jct.2009.11.020",
+        "title": "Experimental (vapour + liquid) equilibrium data of (methanol + water), (water + glycerol) and (methanol + glycerol) systems at atmospheric and sub-atmospheric pressures",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.fluid.2009.10.021",
+        "title": "Phase equilibria modeling of methanol-containing systems with the CPA and sPC-SAFT equations of state",
+        "year": 2010
+      },
+      {
+        "doi": "10.18180/tecciencia.2018.24.3",
+        "title": "Experimental Data and New Binary Interaction Parameters for Ethanol-Water VLE at Low Pressures Using NRTL and UNIQUAC",
+        "year": 2018
+      },
+      {
+        "doi": "10.1252/jcej.13we179",
+        "title": "Prediction of Vapor–Liquid Equilibria of Binary Systems at Reduced Pressures by Using Wilson Equation with Parameters Estimated from Pure-Component Properties",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.fluid.2016.09.012",
+        "title": "Interpretation and prediction of the vapor–liquid equilibrium of formaldehyde–water–methanol ternary system by the conductor-like screening model for real solvents",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.molliq.2006.08.052",
+        "title": "Excess properties of aqueous mixtures of methanol: Simple models versus experiment",
+        "year": 2007
+      },
+      {
+        "doi": "10.1080/00319100903012403",
+        "title": "Phase equilibria of binary mixtures containing methyl acetate, water, methanol or ethanol at 101.3 kPa",
+        "year": 2011
+      },
+      {
+        "doi": "10.1021/acs.jced.5b01028",
+        "title": "Experimental and Modeling of Vapor–Liquid Equilibria for Mixed Electrolyte Solution Systems",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.jct.2012.09.032",
+        "title": "Thermophysical properties of biodiesel and related systems. Part I. Vapour–liquid equilibrium at low pressures of binary and ternary systems involving methanol, ethanol, glycerol, water and NaCl",
+        "year": 2013
+      },
+      {
+        "doi": "10.1021/ie403560z",
+        "title": "Vapor–Liquid Equilibria of Binary Associating Fluids Using a Cubic Equation of State with Limited Data",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.molliq.2021.118131",
+        "title": "Intermolecular interactions in an equimolar methanol-water mixture: Neutron scattering, DFT, NBO, AIM, and MD investigations",
+        "year": 2022
+      },
+      {
+        "doi": "10.1002/aic.14293",
+        "title": "Bubble point pressures of binary methanol/water mixtures in fine‐mesh screens",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "Isobaric vapor-liquid equilibrium data for methanol-water system at subatmospheric pressure near 72 kPa",
+      "methanol water binary system vapor-liquid equilibrium thermodynamic modeling Wilson NRTL UNIQUAC activity coefficients positive deviation from Raoult's law",
+      "vacuum distillation methanol-water vapor-liquid equilibrium data low pressure activity coefficient correlation NRTL UNIQUAC",
+      "experimental vapor-liquid equilibrium of methanol and water mixtures at reduced pressure measured by ebulliometer thermodynamic consistency test",
+      "isobaric vapor-liquid equilibrium measurements for methanol + water binary mixture at several pressures from vacuum to atmospheric with NRTL correlation",
+      "new experimental vapor-liquid equilibrium data of methanol-water binary system at 101.3 kPa with Wilson NRTL UNIQUAC parameter fitting and thermodynamic consistency",
+      "modeling methanol water vapor-liquid equilibrium with CPA or PC-SAFT equation of state hydrogen bonding nonideality comparison with NRTL",
+      "isobaric vapor-liquid equilibria of alcohol-water binary mixtures measured at several sub-atmospheric pressures and correlated with Wilson NRTL UNIQUAC models",
+      "pressure dependence of vapor-liquid equilibrium for methanol-water and relative volatility near pure methanol tangent pinch vacuum distillation design",
+      "isobaric vapor-liquid equilibrium of ternary methanol water glycerol system at subatmospheric pressure Wilson model prediction from binary data",
+      "methanol-water vapor-liquid equilibrium at 540 mmHg isobaric data table temperature liquid vapor mole fraction",
+      "infinite dilution activity coefficients of methanol in water and water in methanol hydrogen bonding positive deviation from Raoult's law measurements",
+      "isobaric vapor-liquid equilibrium for methanol + water + ionic liquid ternary at 101.3 kPa with NRTL model for extractive distillation",
+      "isothermal vapor-liquid equilibrium of the binary system methanol + water measured at 353 K and 373 K with static apparatus and NRTL correlation",
+      "comparison of NRTL UNIQUAC Wilson and predictive models for representing methanol-water vapor-liquid equilibrium in distillation process simulation",
+      "COSMO-RS or COSMO-SAC prediction of vapor-liquid equilibrium for methanol-water mixtures compared with experimental data and NRTL",
+      "excess molar enthalpy of mixing methanol and water as a function of temperature sign change hydrogen bonding calorimetry",
+      "new measurements of methanol water vapor liquid equilibrium to improve accuracy and resolve discrepancies in existing literature data",
+      "methanol recovery from aqueous solutions by distillation vapor-liquid equilibrium data and process simulation at reduced pressure",
+      "vapor-liquid equilibrium measurements for methanol-water mixture with entrainer or salt showing enhanced relative volatility and NRTL modeling",
+      "vapor recompression or heat pump distillation of methanol-water mixtures operating under vacuum and experimental vapor-liquid equilibrium validation",
+      "bubble point temperatures of methanol-water mixtures measured at various pressures between 20 and 101 kPa and compared with activity coefficient model predictions",
+      "new vapor-liquid equilibrium apparatus validated with the methanol-water binary system test measurements at atmospheric pressure",
+      "methanol-water mixture exhibits positive deviations from Raoult's law with activity coefficients greater than unity and no azeotrope over the whole composition range",
+      "isobaric vapor liquid equilibria data for methanol + water measured at 20 kPa 40 kPa 60 kPa 80 kPa with Wilson NRTL UNIQUAC parameters and thermodynamic consistency",
+      "review of experimental vapor-liquid equilibrium data and thermodynamic models for aqueous alcohol binary mixtures including methanol-water hydrogen bonding",
+      "isobaric vapor-liquid equilibrium of water + methanol + imidazolium ionic liquid at 101.3 kPa measured data NRTL parameters",
+      "experimental vapor-liquid equilibrium of the ternary system glycerol + methanol + water at atmospheric pressure for biodiesel purification",
+      "vapor phase nonideality and association dimerization of methanol affecting vapor-liquid equilibrium calculations fugacity coefficients second virial",
+      "solvent recovery by vacuum distillation methanol water vapor-liquid equilibrium measurements at 100 mbar to 500 mbar and model validation",
+      "methanol-water mixture as working pair vapor-liquid equilibrium data at generator temperature and reduced pressure for absorption heat transformer"
+    ],
+    "question": "What are the experimental isobaric vapor-liquid equilibrium (T-x-y) data for the methanol-water system at subatmospheric pressures near 72 kPa (540 mmHg), and how do they deviate from Raoult's law according to activity coefficient models such as Wilson, NRTL or UNIQUAC?\nPapers Since 2006",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/what-are-the-experimental-isobaric-b3506bd8"
+  },
+  "/what-is-the-science-behind-cbb49fec": {
+    "answered_at_utc": "2026-12-17T03:05:49.587Z",
+    "first_seen_utc": "2026-12-17T06:34:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/0360-1323(84)90009-x",
+        "title": "Water movement in porous building materials—VI. Evaporation and drying in brick and block materials",
+        "year": 1984
+      },
+      {
+        "doi": "10.1061/9780784479711.082",
+        "title": "Establishing In-Place Structural Drying Goals: A Scientific Approach",
+        "year": 2015
+      },
+      {
+        "doi": "10.3390/buildings10080141",
+        "title": "Moisture Redistribution in Full-Scale Wood-Frame Wall Assemblies: Measurements and Engineering Approximation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jobe.2018.06.009",
+        "title": "Review of humidity control technologies in buildings",
+        "year": 2018
+      },
+      {
+        "doi": "10.1034/j.1600-0668.2000.010002111.x",
+        "title": "The Relationship between Measured Moisture Conditions and Fungal Concentrations in Water-Damaged Building Materials",
+        "year": 2000
+      },
+      {
+        "doi": "10.1016/j.buildenv.2008.03.008",
+        "title": "Drying of in situ cast concrete ground slabs and covering criteria",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.buildenv.2011.11.003",
+        "title": "Review of mould prediction models and their influence on mould risk evaluation",
+        "year": 2012
+      },
+      {
+        "doi": "10.1177/1420326x04044208",
+        "title": "Final Clearance Criteria After Mould Remediation",
+        "year": 2004
+      },
+      {
+        "doi": "10.1179/sic.2004.49.supplement-1.49",
+        "title": "The behaviour of water in porous building materials and structures",
+        "year": 2004
+      },
+      {
+        "doi": "10.1177/0143624407084184",
+        "title": "Moisture measurement in building materials: an overview of current methods and new approaches",
+        "year": 2007
+      }
+    ],
+    "queries": [
+      "psychrometrics and drying science of water-damaged buildings moisture transport in porous materials",
+      "drying of water-damaged buildings restoration dehumidification air movement moisture measurement verification",
+      "drying kinetics of gypsum board and wood-based wall assemblies after water damage experimental study",
+      "desiccant versus refrigerant dehumidification performance for drying buildings and latent load removal",
+      "fungal growth on building materials requires water activity moisture threshold and remediation verification by air sampling",
+      "air velocity boundary layer mass transfer coefficient controls evaporation rate from wet porous surfaces",
+      "drying rate of concrete slabs and screeds measured by equilibrium relative humidity acceptance criteria for floor coverings",
+      "modelling mould growth risk on building materials as function of temperature relative humidity and exposure time",
+      "reliability of electrical resistance and capacitance moisture meters for in situ moisture measurement in building materials"
+    ],
+    "question": "what is the science behind drying residential and commercial properties",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/what-is-the-science-behind-cbb49fec"
+  },
   "/what-should-i-read-if-08a1fa9f": {
     "answered_at_utc": "2026-12-17T00:44:47.940Z",
     "first_seen_utc": "2026-12-17T01:18:33Z",
@@ -1369,5 +3295,65 @@
       "History"
     ],
     "url": "https://sci-bot.ru/what-should-i-read-if-08a1fa9f"
+  },
+  "/write-a-concise-quantitative-critique-009f3a09": {
+    "answered_at_utc": "2026-12-17T02:43:24.999Z",
+    "first_seen_utc": "2026-12-17T06:34:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1126/sciadv.abg3815",
+        "title": "Activation mechanism of\n                    Drosophila\n                    cryptochrome through an allosteric switch",
+        "year": 2021
+      },
+      {
+        "doi": "10.1002/jcc.21367",
+        "title": "CHARMM general force field: A force field for drug‐like molecules compatible with the CHARMM all‐atom additive biological force fields",
+        "year": 2010
+      },
+      {
+        "doi": "10.1063/1.1651473",
+        "title": "Calculating potentials of mean force from steered molecular dynamics simulations",
+        "year": 2004
+      },
+      {
+        "doi": "10.1002/(sici)1096-987x(19970130)18:2<221::aid-jcc7>3.0.co;2-x",
+        "title": "A molecular mechanics force field for NAD+ NADH, and the pyrophosphate groups of nucleotides",
+        "year": 1997
+      },
+      {
+        "doi": "10.1063/1.1590311",
+        "title": "Free energy calculation from steered molecular dynamics simulations using Jarzynski’s equality",
+        "year": 2003
+      },
+      {
+        "doi": "10.1021/acs.jctc.5b01024",
+        "title": "Accelerating Steered Molecular Dynamics: Toward Smaller Velocities in Forced Unfolding Simulations",
+        "year": 2016
+      },
+      {
+        "doi": "10.1002/1439-7633(20020703)3:7<604::aid-cbic604>3.0.co;2-x",
+        "title": "Close-Range Electrostatic Interactions in Proteins",
+        "year": 2002
+      },
+      {
+        "doi": "10.1073/pnas.1606610113",
+        "title": "Changes in active site histidine hydrogen bonding trigger cryptochrome activation",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "Partial charges and force field parameters for phosphate diester and pyrophosphate groups in CHARMM nucleotide simulations",
+      "How many steered molecular dynamics trajectories are needed to converge the exponential work average for accurate free energy estimates at fast pulling speeds",
+      "Effective dielectric constant screening of salt bridge electrostatic interactions in proteins molecular dynamics",
+      "Force field parameters and partial charges for oxidized and semiquinone flavin adenine dinucleotide cofactor in molecular dynamics simulations of flavoproteins",
+      "Cryptochrome activation depends on the redox state of the flavin cofactor anionic semiquinone molecular dynamics simulations of Drosophila cryptochrome"
+    ],
+    "question": "Write a concise quantitative critique (under 1,200 words) of two MD issues in Wang, Veglia, Zhong, and Gao (2021), Sci. Adv. 7(25):eabg3815 (DOI: 10.1126/sciadv.abg3815). Use only the three DOIs listed below; do not search for supplementary files or extra references. If any listed DOI is unavailable, state UNREADABLE IN FULL.\n\n1. FAD pyrophosphate net charge: Chemically, FAD is a pyrophosphate diester (net -2 for oxidized FAD, -3 for one-electron reduced FAD). Take as given from the SI GROMACS topologies that PB (+1.10) and O1B/O2B/O3B (-0.90 each) carry terminal monoester charges despite O3B being ester-bonded to ribityl CGR, giving total charges of -3.000 e for (FAD)ox and -4.000 e for reduced states. Citing CGenFF/CHARMM36 phosphate conventions (Vanommeslaeghe et al. 2010, DOI: 10.1002/jcc.21367), tabulate the Coulombic perturbation (kcal/mol and kBT at 300 K) of this extra -1.0 e charge at r = 5, 10, 15 A for dielectric 4, 10, 20 relative to the 3.8 A Arg381-Asp410 salt bridge.\n\n2. Steered MD pulling protocol: Methods pulls Asp410-CG to Arg381-CZ from 3.8 to 6.2 A in 20 ps with k = 50,000 J/(mol A2), while Results calls this a \"constant, gentle pulling force\" and reports (FAD)ox work over 30 kcal/mol (\"three to five times greater\" than the other states). Compute pulling velocity (A/ps and m/s), k in kcal/(mol A2), implied mean force (pN), and non-equilibrium work dissipation and Jarzynski sampling bias (Park and Schulten 2004, DOI: 10.1063/1.1651473).",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/write-a-concise-quantitative-critique-009f3a09"
   }
 }
