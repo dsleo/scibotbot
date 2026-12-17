@@ -3969,6 +3969,107 @@
     ],
     "url": "https://sci-bot.ru/how-to-test-or-what-396116f8"
   },
+  "/how-variable-is-the-parameter-39714af9": {
+    "answered_at_utc": "2026-12-17T17:44:19.172Z",
+    "first_seen_utc": "2026-12-17T17:52:22Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s00468-023-02445-x",
+        "title": "Effects of microclimatic variation on plant leaf traits at the community level along a tropical forest gradient",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/1365-2435.13097",
+        "title": "A continental‐scale assessment of variability in leaf traits: Within species, across sites and between seasons",
+        "year": 2018
+      },
+      {
+        "doi": "10.1029/97jd00194",
+        "title": "Profiles of photosynthetically active radiation, nitrogen and photosynthetic capacity in the boreal forest: Implications for scaling from leaf to canopy",
+        "year": 1997
+      },
+      {
+        "doi": "10.1890/14-2111.1",
+        "title": "Global‐scale environmental control of plant photosynthetic capacity",
+        "year": 2015
+      },
+      {
+        "doi": "10.2980/21-(3-4)-3683",
+        "title": "Mass- and area-based contents in nitrogen, proteins, and chlorophyll within crowns of balsam fir (Abies balsamea) and black spruce (Picea mariana) trees located along a temperature gradient",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.fmre.2023.12.011",
+        "title": "Global photosynthetic capacity jointly determined by enzyme kinetics and eco-evo-environmental drivers",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/nph.14623",
+        "title": "The impact of alternative trait‐scaling hypotheses for the maximum photosynthetic carboxylation rate (Vcmax) on global gross primary production",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.agrformet.2024.110125",
+        "title": "Different climate conditions drive variations in gross primary productivity and woody biomass accumulation in a temperate and a boreal conifer forest in Canada",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11120-023-01043-9",
+        "title": "Variation in leaf photosynthetic capacity within plant canopies: optimization, structural, and physiological constraints and inefficiencies",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/nph.17579",
+        "title": "Spectroscopy outperforms leaf trait relationships for predicting photosynthetic capacity across different forest types",
+        "year": 2021
+      },
+      {
+        "doi": "10.1093/treephys/tpv054",
+        "title": "Fine-scale geographic variation in photosynthetic-related traits ofPicea glaucaseedlings indicates local adaptation to climate",
+        "year": 2015
+      },
+      {
+        "doi": "10.1093/treephys/tpaa115",
+        "title": "Short- and long-term responses of photosynthetic capacity to temperature in four boreal tree species in a free-air warming and rainfall manipulation experiment",
+        "year": 2020
+      },
+      {
+        "doi": "10.1111/nph.15668",
+        "title": "Acclimation and adaptation components of the temperature dependence of plant photosynthesis at the global scale",
+        "year": 2019
+      },
+      {
+        "doi": "10.1093/plphys/kiaf442",
+        "title": "Uneven gains: the effects of elevated CO2 and temperatures on photosynthetic response of boreal tree seedlings",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/treephys/21.12-13.925",
+        "title": "Photosynthesis and light-use efficiency by plants in a Canadian boreal forest ecosystem",
+        "year": 2001
+      }
+    ],
+    "queries": [
+      "spatial variability of maximum carboxylation rate Vcmax within a single tree species across sites",
+      "How much does the maximum carboxylation rate Vcmax vary among individuals and sites of the same species, and what environmental drivers explain this variation?",
+      "balsam fir photosynthetic capacity variation with canopy position, stand age and site fertility in boreal forest",
+      "Global variability of Vcmax25 within plant functional types and implications for land surface model parameterization",
+      "balsam fir Abies balsamea maximum carboxylation rate Vcmax needle photosynthesis measurements boreal forest",
+      "variation in Vcmax among individual trees and canopy positions within a single boreal conifer stand",
+      "mapping intraspecific variation in photosynthetic capacity Vcmax across landscapes from imaging spectroscopy and trait databases",
+      "intraspecific variation in photosynthetic capacity across the geographic range of a boreal conifer species provenance differences in Vcmax",
+      "global compilation of Vcmax25 measurements across species shows large range of values and Kattge nitrogen relationship",
+      "Acclimation and adaptation components of the temperature dependence of plant photosynthesis at the global scale",
+      "balsam fir and black spruce photosynthetic capacity nitrogen use efficiency compared across sites in Quebec boreal forest"
+    ],
+    "question": "How variable is the parameter vmax (max photosynthetic rate [mol CO2/m²/s]) in space (in reality) even for same tree species (eg balsam fir, boreal humid forest) )",
+    "topics": [
+      "Earth science",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/how-variable-is-the-parameter-39714af9"
+  },
   "/i-am-looking-for-papers-0e651955": {
     "answered_at_utc": "2026-12-17T17:35:35.756Z",
     "first_seen_utc": "2026-12-17T17:42:25Z",
