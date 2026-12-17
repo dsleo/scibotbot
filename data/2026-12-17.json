@@ -3048,6 +3048,88 @@
     ],
     "url": "https://sci-bot.ru/find-experimental-studies-on-the-a8eea247"
   },
+  "/find-papers-on-the-subject-a3c56269": {
+    "answered_at_utc": "2026-12-17T18:12:52.548Z",
+    "first_seen_utc": "2026-12-17T18:23:48Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.3758/s13423-020-01871-z",
+        "title": "The foreign language effect on decision-making: A meta-analysis",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.cogpsych.2017.05.003",
+        "title": "From information processing to decisions: Formalizing and comparing psychologically plausible choice models",
+        "year": 2017
+      },
+      {
+        "doi": "10.1075/jlp.14.6.02eva",
+        "title": "The rise of choice as an absolute ‘good’",
+        "year": 2015
+      },
+      {
+        "doi": "10.1017/s000841310000102x",
+        "title": "Complementation with Verbs of Choice in English",
+        "year": 2009
+      },
+      {
+        "doi": "10.1126/science.1111709",
+        "title": "Failure to Detect Mismatches Between Intention and Outcome in a Simple Decision Task",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.jcps.2013.02.002",
+        "title": "A dual‐system framework to understand preference construction processes in choice",
+        "year": 2013
+      },
+      {
+        "doi": "10.1017/s0332586504001210",
+        "title": "Natural language corpus semantics: the Free Choice controversy",
+        "year": 2004
+      },
+      {
+        "doi": "10.1177/0963721416680263",
+        "title": "On Language Processing Shaping Decision Making",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/978-3-031-76011-2_127",
+        "title": "The Influence of Metaphorical Language on Risk Perception in Decision-Making Processes",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s40622-025-00444-0",
+        "title": "The contexts of DECISION, decisions about context",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10936-022-09918-z",
+        "title": "Can Language Influence Health Decisions? The Role of Foreign Language and Grammatical Structure",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.jcps.2014.08.002",
+        "title": "Choice overload: A conceptual review and meta‐analysis",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "Cognitive linguistics analysis of the concepts of choice and decision in English",
+      "Decision-making and choice in psychology: cognitive mechanisms and heuristics",
+      "Conceptual metaphor analysis of the concepts of choice and decision in English phraseology",
+      "Semantic and cognitive corpus analysis of the English lexemes choice, choose, decision, decide: meaning and usage",
+      "Choice blindness and preference construction: how people confabulate reasons for their choices",
+      "Conceptual metaphors structuring the domain of decision-making in English discourse: DECISION IS A JOURNEY, CHOICE IS A PATH",
+      "Does the choice overload effect exist? Meta-analysis of too many options and decision difficulty"
+    ],
+    "question": "Find papers on the subject of \"choice\" and \"decision\" (choice-making) in the cognitive studies: cognitive linguistics (english language) and psychology",
+    "topics": [
+      "Psychology",
+      "Language"
+    ],
+    "url": "https://sci-bot.ru/find-papers-on-the-subject-a3c56269"
+  },
   "/for-protein-kinase-a-catalytic-4f115d7a": {
     "answered_at_utc": "2026-12-17T00:20:27.717Z",
     "first_seen_utc": "2026-12-17T00:33:13Z",
@@ -4459,6 +4541,119 @@
     "question": "I need a good book for design of experiments. I do not know much of the subject and I wish to use it in testing mechanical response of metals, pslastics and 3d printed parts.",
     "topics": [],
     "url": "https://sci-bot.ru/i-need-a-good-book-07759a42"
+  },
+  "/i-need-a-new-outlook-6dcfe231": {
+    "answered_at_utc": "2026-12-17T18:18:45.934Z",
+    "first_seen_utc": "2026-12-17T18:23:48Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/icise.2010.5691563",
+        "title": "Analysis and research on register window technique and stack frame",
+        "year": 2010
+      },
+      {
+        "doi": "10.1109/iccit.2008.239",
+        "title": "Energy Efficient Register File Window Access in SPARC Architecture",
+        "year": 2008
+      },
+      {
+        "doi": "10.1109/smc-it.2017.31",
+        "title": "LEON Processor Devices for Space Missions: First 20 Years of LEON in Space",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/dsn.2002.1028926",
+        "title": "A portable and fault-tolerant microprocessor based on the SPARC v8 architecture",
+        "year": null
+      },
+      {
+        "doi": "10.1109/tdsc.2022.3230748",
+        "title": "Window Canaries: Re-Thinking Stack Canaries for Architectures With Register Windows",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/tc.2010.85",
+        "title": "Leveraging Register Windows to Reduce Physical Registers to the Bare Minimum",
+        "year": 2010
+      },
+      {
+        "doi": "10.1109/icetran66854.2025.11114230",
+        "title": "Open-Source IC Design Tools: Implementation of PicoRV32 in 130nm Technology",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/mdat.2024.3445831",
+        "title": "Open-Source Silicon—Unleashing Innovation and Collaboration",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/aero55745.2023.10115850",
+        "title": "RISC-V Processors for Spaceflight Embedded Platforms",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/aero.2019.8742194",
+        "title": "Performance Analysis of Standalone and In-Fpga LEON3 Processors for Use in Deep Space Missions",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/icpads.2008.22",
+        "title": "Energy Efficient Register File with Reduced Window Partition",
+        "year": 2008
+      },
+      {
+        "doi": "10.1145/173682.165149",
+        "title": "Multiple threads in cyclic register windows",
+        "year": 1993
+      },
+      {
+        "doi": "10.1145/859618.859627",
+        "title": "Banked multiported register files for high-frequency superscalar microprocessors",
+        "year": 2003
+      },
+      {
+        "doi": "10.1007/s10836-025-06169-3",
+        "title": "Survey of Verification of RISC-V Processors",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/tencon66050.2025.11375089",
+        "title": "Guidelines and Logistics for Manufacturing RISC-V Vanilla Silicon Chips Using SkyWater 130nm OpenPDK",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/rivf68649.2025.11365156",
+        "title": "A Quad-core 32-bit RISC-V CPU Implementation with Design Verification on 130 nm CMOS Process",
+        "year": 2025
+      },
+      {
+        "doi": "10.1145/301177.301200",
+        "title": "Flexible design of SPARC cores",
+        "year": 1999
+      },
+      {
+        "doi": "10.1016/0165-6074(90)90231-w",
+        "title": "Evaluation of the optimal strategy for managing the register file",
+        "year": 1990
+      }
+    ],
+    "queries": [
+      "SPARC register window architecture overlapping register sets procedure call optimization",
+      "LEON SPARC V8 softcore processor FPGA implementation open source fault tolerant",
+      "register window overflow underflow trap handling performance analysis SPARC window management hardware",
+      "open source synthesizable SPARC V8 compatible processor RTL design verification binary compatibility",
+      "hardware managed register window spilling register stack engine automatic spill fill procedure call architecture",
+      "open source RISC-V softcore ASIC tapeout SkyWater 130 nm open PDK implementation results area frequency",
+      "instruction set simulator for SPARC V8 emulation validation of RTL processor against reference model",
+      "RISC-V versus SPARC LEON space processor performance comparison onboard computer trade-off",
+      "multi-ported register file implementation area delay comparison flip-flop versus SRAM macro processor ASIC"
+    ],
+    "question": "I need a new outlook on the register windows of SPARC processors and the latest softcore research which would allow efficient and fresh reimplementation with a potential ASIC route in the future. The goal is 100% binary compatible reimplementation. Core concepts only as a basis for a further research.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/i-need-a-new-outlook-6dcfe231"
   },
   "/i-need-latest-drewry-shipping-8e0848b3": {
     "answered_at_utc": "2026-12-17T12:21:35.143Z",
