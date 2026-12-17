@@ -1747,6 +1747,131 @@
     ],
     "url": "https://sci-bot.ru/create-a-review-on-how-2e6a02df"
   },
+  "/dans-le-cadre-de-la-ad786f35": {
+    "answered_at_utc": "2026-12-17T17:14:17.820Z",
+    "first_seen_utc": "2026-12-17T17:23:29Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1016/j.cpr.2020.101932",
+        "title": "Prevalence and associated factors of antenatal depression: Systematic reviews and meta-analyses",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s00737-020-01017-z",
+        "title": "Perinatal depressive symptoms often start in the prenatal rather than postpartum period: results from a longitudinal study",
+        "year": 2020
+      },
+      {
+        "doi": "10.1136/bmj.m4022",
+        "title": "Accuracy of the Edinburgh Postnatal Depression Scale (EPDS) for screening to detect major depression among pregnant and postpartum women: systematic review and meta-analysis of individual participant data",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.ijnsa.2024.100284",
+        "title": "Proposing a two-stage screening approach to distinguish between transient and enduring postnatal depressive symptoms: A prospective cohort study",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jad.2020.04.024",
+        "title": "The role of prenatal social support in social inequalities with regard to maternal postpartum depression according to migrant status",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.respe.2015.02.023",
+        "title": "Prevalence and characteristics of women reporting poor mental health during pregnancy: Findings from the 2010 French National Perinatal Survey",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/s00737-023-01327-y",
+        "title": "Effectiveness of digital psychological interventions in reducing perinatal depression: a systematic review of meta-analyses",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41591-025-03655-1",
+        "title": "Technology-assisted cognitive-behavioral therapy for perinatal depression delivered by lived-experience peers: a cluster-randomized noninferiority trial",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jad.2015.12.005",
+        "title": "Lifetime costs of perinatal anxiety and depression",
+        "year": 2016
+      },
+      {
+        "doi": "10.1038/s41390-025-03846-z",
+        "title": "Prenatal depression and child developmental vulnerability",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/19371918.2019.1635947",
+        "title": "Help Seeking in the Perinatal Period: A Review of Barriers and Facilitators",
+        "year": 2019
+      },
+      {
+        "doi": "10.1177/070674370705200802",
+        "title": "Perinatal Depression: Hiding in Plain Sight",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.genhosppsych.2024.04.011",
+        "title": "Gaps between current practice in perinatal depression screening and guideline recommendations: a systematic review",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.banm.2020.10.023",
+        "title": "Un cahier de suivi psychologique périnatal : favoriser le dépistage et la continuité entre soins pré- et postnataux en maternité",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s12144-024-05774-3",
+        "title": "Socioeconomic status and maternal postpartum depression: a PRISMA-compliant systematic review",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jad.2022.09.005",
+        "title": "The effects of social support on depression and anxiety in the perinatal period: A mixed-methods systematic review",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s11920-025-01649-x",
+        "title": "Digital Health Interventions for Perinatal Depression in Diverse Cultural Contexts: a Systematic Review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.landig.2025.100923",
+        "title": "Efficacy of standalone smartphone apps for mental health: an updated systematic review and meta-analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jogn.2016.10.006",
+        "title": "Depression Literacy and Awareness of Psychopathological Symptoms During the Perinatal Period",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/s44159-023-00196-7",
+        "title": "Women’s psychological distress in the perinatal period",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "prévalence de la dépression anténatale et postnatale chez les femmes enceintes et facteurs de risque",
+      "performance de l'EPDS pour le repérage de la dépression postnatale et distinction entre dépistage et diagnostic",
+      "inégalités sociales de santé et dépression périnatale en France chez les femmes enceintes",
+      "efficacité des interventions numériques et applis mobiles pour la dépression périnatale essai randomisé",
+      "conséquences de la dépression périnatale sur le développement de l'enfant et coûts économiques",
+      "obstacles au dépistage et aux soins de la dépression périnatale, stigma et barrières chez les femmes et les professionnels de santé",
+      "recommandations des politiques publiques et dépistage systématique de la dépression périnatale en France et dans le monde",
+      "facteurs de risque modifiables et facteurs protecteurs de la dépression périnatale revue systématique",
+      "limites des applications mobiles en santé mentale périnatale : engagement, abandon, fracture numérique et adaptation culturelle",
+      "difficulté des femmes enceintes et des professionnels à reconnaître les symptômes dépressifs périnatals et littératie en santé mentale"
+    ],
+    "question": "Dans le cadre de la création d'une application numérique pour améliorer la prévention de la dépression périnatale, fais l'etat des lieux du \"context\" selon le plan suivant, peux tu me trouver pour chaque item une ou des études scientifiques (primaires si possibe et récentes) justifiant les propos? \n\n- Justification de la prise en compte de la période anténatale.\n- Principaux symptômes de la depression périnatale.\n- Difficultés de reconnaissance des symptômes.\n- Outils de repérage, notamment l'EPDS, et distinction entre dépistage et diagnostic.\n- Epidémiologie l'échelle internationale et en France\n- épidémiologie de la Dépression anténatale et postnatale.\n- Variabilité des estimations selon les populations, les temporalités et les outils de mesure.\n- Les déterminants de la dépression périnatale\n- Identification des facteurs de risque et des facteurs protecteurs.\n- Distinction entre facteurs modifiables et non modifiables.\n- Les inégalités sociales de santé face à la dépression périnatale\n- Inégalités d'accès à la prévention, au repérage et aux soins.\n- Conséquences de la dépression périnatale (santé, sociale, économiques...)\n-Recommandations, politiques publiques et cadre réglementaire \n- Les obstacles au repérage et au soins \n- Les interventions numériques en santé mentale périnatale (ce qui existe, efficacité et limites) \n- Synthése des besoin et justification d'une nouvelle intervention numérique",
+    "topics": [
+      "Psychology",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/dans-le-cadre-de-la-ad786f35"
+  },
   "/deuterium-exchange-9dcf2d59": {
     "answered_at_utc": "2026-12-17T06:01:44.852Z",
     "first_seen_utc": "2026-12-17T06:34:44Z",
@@ -8528,6 +8653,102 @@
     ],
     "url": "https://sci-bot.ru/show-scientific-articles-and-studies-18815f2e"
   },
+  "/show-scientific-articles-and-studies-aea6870b": {
+    "answered_at_utc": "2026-12-17T17:22:00.061Z",
+    "first_seen_utc": "2026-12-17T17:23:29Z",
+    "lang": "pt",
+    "papers": [
+      {
+        "doi": "10.1123/japa.13.2.160",
+        "title": "Biomechanics of the Heel-Raise Exercise",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.ptsp.2018.05.012",
+        "title": "Can the calf-raise senior test predict functional fitness in elderly people? A validation study using electromyography, kinematics and strength tests",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.gaitpost.2012.05.004",
+        "title": "Patients with peripheral arterial disease exhibit reduced joint powers compared to velocity-matched controls",
+        "year": 2012
+      },
+      {
+        "doi": "10.1002/mus.24925",
+        "title": "Gastrocnemius muscle architecture and achilles tendon properties influence walking distance in claudicants with peripheral arterial disease",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.jvs.2015.03.039",
+        "title": "Dynamic muscle quality of the plantar flexors is impaired in claudicant patients with peripheral arterial disease and associated with poorer walking endurance",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/02640414.2024.2320522",
+        "title": "Acute effects of resistance training at different range of motions on plantar flexion mechanical properties and force",
+        "year": 2024
+      },
+      {
+        "doi": "10.1093/geronj/48.2.m58",
+        "title": "The Difference in Stiffness of the Active Plantarflexors Between Young and Elderly Human Females",
+        "year": 1993
+      },
+      {
+        "doi": "10.1016/j.jelekin.2007.11.006",
+        "title": "Antagonist mechanical contribution to resultant maximal torque at the ankle joint in young and older men",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.exger.2017.09.020",
+        "title": "Movement velocity during high- and low-velocity resistance exercise protocols in older adults",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.exger.2024.112430",
+        "title": "Home-based resistance training performed at either fast or slow speeds improves power output in older adults",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jvs.2017.01.051",
+        "title": "Muscle strength and control characteristics are altered by peripheral artery disease",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.jvs.2008.08.013",
+        "title": "Peripheral arterial disease affects kinematics during walking",
+        "year": 2009
+      },
+      {
+        "doi": "10.1682/jrrd.2015.02.0027",
+        "title": "Gait kinematics and kinetics are affected more by peripheral arterial disease than by age",
+        "year": 2016
+      },
+      {
+        "doi": "10.1111/j.1600-0838.2009.01014.x",
+        "title": "Maximal strength training improves walking performance in peripheral arterial disease patients",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.ejvs.2006.10.012",
+        "title": "Plantar Flexion as an Alternative to Treadmill Exercise for Evaluating Patients with Intermittent Claudication",
+        "year": 2007
+      }
+    ],
+    "queries": [
+      "ankle joint kinematics and muscle coactivation during calf raise exercise in older adults",
+      "ankle joint kinematics and plantar flexor muscle function during walking in patients with peripheral artery disease",
+      "resistance training of the calf muscles in peripheral artery disease improves plantar flexor strength and walking",
+      "antagonist muscle coactivation during plantar flexion and dorsiflexion in older adults compared with young adults",
+      "slow versus fast movement velocity during resistance training affects strength gains and muscle activation in older adults",
+      "muscle strength and neuromuscular control characteristics are altered in patients with peripheral artery disease",
+      "maximal strength training with heavy plantar flexion resistance exercise improves walking performance in intermittent claudication"
+    ],
+    "question": "Show scientific articles and studies analyzing ankle kinematics, shank range of motion, agonist-antagonist coactivation, joint stiffness, and movement velocity or repetition duration during calf raises, ankle exercises, or resistance training in peripheral artery disease (PAD) or older adults.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/show-scientific-articles-and-studies-aea6870b"
+  },
   "/sleep-management-and-how-it-ad98be80": {
     "answered_at_utc": "2026-12-17T11:17:47.705Z",
     "first_seen_utc": "2026-12-17T11:23:04Z",
@@ -10631,6 +10852,130 @@
       "Arts"
     ],
     "url": "https://sci-bot.ru/what-is-the-difference-between-7837a626"
+  },
+  "/what-is-the-evidence-based-2f1e2d33": {
+    "answered_at_utc": "2026-12-17T17:18:08.578Z",
+    "first_seen_utc": "2026-12-17T17:23:29Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1007/s12671-017-0781-3",
+        "title": "Adherence to Practice of Mindfulness in Novice Meditators: Practices Chosen, Amount of Time Practiced, and Long-Term Effects Following a Mindfulness-Based Intervention",
+        "year": 2017
+      },
+      {
+        "doi": "10.1111/aphw.70063",
+        "title": "Dose–response effects of reported meditation practice on mental‐health and wellbeing: A prospective longitudinal study",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.neubiorev.2021.09.032",
+        "title": "The Impact of Mindfulness Meditation on the Wandering Mind: a Systematic Review",
+        "year": 2021
+      },
+      {
+        "doi": "10.1177/1745691620917340",
+        "title": "Meditation and the Wandering Mind: A Theoretical Framework of Underlying Neurocognitive Mechanisms",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s12671-023-02125-4",
+        "title": "Mindfulness Meditation App Abandonment During the COVID-19 Pandemic: An Observational Study",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s12671-023-02217-1",
+        "title": "Meditation App Habits and Mental Health: A Longitudinal Study of Meditation App Users During the COVID-19 Pandemic",
+        "year": 2023
+      },
+      {
+        "doi": "10.3389/fpsyg.2018.02521",
+        "title": "Personalising Practice Using Preferences for Meditation Anchor Modality",
+        "year": 2018
+      },
+      {
+        "doi": "10.1111/aphw.12293",
+        "title": "Mindfulness meditation experiences of novice practitioners in an online intervention: Trajectories, predictors, and challenges",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jad.2020.09.134",
+        "title": "The efficacy of mindfulness meditation apps in enhancing users’ well-being and mental health related outcomes: a meta-analysis of randomized controlled trials",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.cpr.2023.102370",
+        "title": "The efficacy of mindfulness apps on symptoms of depression and anxiety: An updated meta-analysis of randomized controlled trials",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/00222895.2015.1008686",
+        "title": "Scheduling Scaffolding: The Extent and Arrangement of Assistance During Training Impacts Test Performance",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.neuroimage.2025.121602",
+        "title": "Attention and meditative development: A review and synthesis of long-term meditators and outlook for the study of advanced meditation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/spc3.12424",
+        "title": "Mindful moments: A review of brief, low‐intensity mindfulness meditation and induced mindful states",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s12144-024-05644-y",
+        "title": "Longitudinal increases in mindfulness practice quality are associated with changes in psychological outcomes and not vice versa – a brief report",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.cpr.2014.01.001",
+        "title": "Can mindfulness and acceptance be learnt by self-help?: A systematic review and meta-analysis of mindfulness and acceptance-based self-help interventions",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s12144-021-01655-1",
+        "title": "Metaphor can influence meta-thinking and affective levels in guided meditation",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s12671-021-01641-5",
+        "title": "What Do Meditators Do When They Meditate? Proposing a Novel Basis for Future Meditation Research",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.concog.2019.01.004",
+        "title": "Training novice practitioners to reliably report their meditation experience using shared phenomenological dimensions",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s12144-020-00881-3",
+        "title": "How does brief guided mindfulness meditation enhance empathic concern in novice meditators?: A pilot test of the suggestion hypothesis vs. the mindfulness hypothesis",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.paid.2014.12.044",
+        "title": "From a state to a trait: Trajectories of state mindfulness in meditation during intervention predict changes in trait mindfulness",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "How does meditation practice duration and frequency affect outcomes in novice meditators, dose-response relationships of mindfulness practice",
+      "Mind wandering during mindfulness meditation practice in novices and its relationship to attention and awareness",
+      "Smartphone meditation app based mindfulness training for novices: engagement, adherence and effectiveness compared to guided in-person programs",
+      "How do the wording and framing of meditation instructions and different attentional anchors (breath versus body scan) influence novice meditators' experience and outcomes?",
+      "Meta-analysis of randomized controlled trials of app-based mindfulness and meditation interventions: effect sizes and dropout rates",
+      "Does fading guidance and scaffolding in meditation training, moving from guided audio practice to unguided silent practice, support skill acquisition in novices?",
+      "Informal mindfulness practice integrated into daily life versus formal seated meditation: does it drive generalization and transfer of benefits?",
+      "Does adding explicit acceptance, self-compassion and non-judgmental language to attention-monitoring meditation instructions improve outcomes for novice meditators?",
+      "Guided versus unguided or silent meditation practice: does audio guidance help or hinder novices' state mindfulness and skill development?"
+    ],
+    "question": "What is the evidence-based approach to teaching meditation\nto adult beginners through self-guided audio recordings?\n\nInvestigate optimal practice duration, frequency,\nprogression of skills, attentional anchors, mind wandering,\ninstructional language, guidance fading, adherence,\nskill acquisition and transfer to everyday life.\n\nDistinguish empirical findings from expert recommendations.",
+    "topics": [
+      "Psychology",
+      "Education"
+    ],
+    "url": "https://sci-bot.ru/what-is-the-evidence-based-2f1e2d33"
   },
   "/what-is-the-science-behind-cbb49fec": {
     "answered_at_utc": "2026-12-17T03:05:49.587Z",
