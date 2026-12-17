@@ -1,4 +1,67 @@
 {
+  "/for-protein-kinase-a-catalytic-4f115d7a": {
+    "answered_at_utc": "2026-12-17T00:20:27.717Z",
+    "first_seen_utc": "2026-12-17T00:33:13Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1073/pnas.0709214104",
+        "title": "Allosteric cooperativity in protein kinase A",
+        "year": 2008
+      },
+      {
+        "doi": "10.1038/nchembio.452",
+        "title": "Dynamics connect substrate recognition to catalysis in protein kinase A",
+        "year": 2010
+      },
+      {
+        "doi": "10.1038/s41467-019-08655-7",
+        "title": "Globally correlated conformational entropy underlies positive and negative cooperativity in a kinase’s enzymatic cycle",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s42003-021-01819-6",
+        "title": "Defective internal allosteric network imparts dysfunctional ATP/substrate-binding cooperativity in oncogenic chimera of protein kinase A",
+        "year": 2021
+      },
+      {
+        "doi": "10.1126/sciadv.abo0696",
+        "title": "ATP-competitive inhibitors modulate the substrate binding cooperativity of a kinase by altering its conformational entropy",
+        "year": 2022
+      },
+      {
+        "doi": "10.1073/pnas.1720024115",
+        "title": "Water-mediated conformational preselection mechanism in substrate binding cooperativity to protein kinase A",
+        "year": 2018
+      },
+      {
+        "doi": "10.1126/sciadv.aaw9298",
+        "title": "Cushing’s syndrome driver mutation disrupts protein kinase A allosteric network, altering both regulation and substrate specificity",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.jmb.2021.167123",
+        "title": "Is Disrupted Nucleotide-Substrate Cooperativity a Common Trait for Cushing's Syndrome Driving Mutations of Protein Kinase A?",
+        "year": 2021
+      },
+      {
+        "doi": "10.1111/febs.12462",
+        "title": "Role of conformational entropy in the activity and regulation of the catalytic subunit of protein kinase <scp>A</scp>",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "Cooperativity factor sigma between nucleotide and peptide substrate binding in the catalytic subunit of protein kinase A measured by isothermal titration calorimetry",
+      "L205R mutation in protein kinase A catalytic subunit causing Cushing syndrome alters nucleotide and substrate binding cooperativity measured by ITC",
+      "Dissociation constants for ATP and peptide substrate binding to the catalytic subunit of protein kinase A measured by transient kinetics and fluorescent nucleotide analog synergy"
+    ],
+    "question": "For protein kinase A catalytic subunit cooperativity in 10.1073/pnas.0709214104, 10.1038/nchembio.452, 10.1038/s41467-019-08655-7, 10.1038/s42003-021-01819-6 and 10.1126/sciadv.abo0696: extract every reported Kd (with ligand, substrate/peptide, Mg2+ concentration, temperature, method, n and error) and every reported cooperativity factor σ and entropy change ΔS. Recompute σ = Kd without nucleotide / Kd with nucleotide (or the paper's own definition — quote it) and ΔΔG = −RT ln σ at the stated temperature, showing arithmetic. Flag any σ or ΔS that cannot be reproduced from the paper's own Kd table, any sign-convention inconsistency, and any comparison across papers that mixes ATP with ATP analogues (AMP-PNP, ATPγN, ATPγC) or different peptide substrates without correction. Quote locations; say \"not reported\" rather than guessing.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/for-protein-kinase-a-catalytic-4f115d7a"
+  },
   "/les-modle-de-transport-lectrique-bfc74efa": {
     "answered_at_utc": "2026-12-17T00:11:23.474Z",
     "first_seen_utc": "2026-12-17T00:17:54Z",
