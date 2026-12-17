@@ -1508,6 +1508,86 @@
     ],
     "url": "https://sci-bot.ru/changes-in-feared-outcome-expectancy-8a90a35a"
   },
+  "/chapter-content-weighting-1-introduction-824f1f3b": {
+    "answered_at_utc": "2026-12-17T22:48:52.564Z",
+    "first_seen_utc": "2026-12-17T22:54:06Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1088/1361-6641/ab37d3",
+        "title": "The quantum Hall effect in the era of the new SI",
+        "year": 2019
+      },
+      {
+        "doi": "10.1088/0034-4885/64/12/201",
+        "title": "The quantum Hall effect as an electrical resistance standard",
+        "year": 2001
+      },
+      {
+        "doi": "10.1088/1681-7575/aacd23",
+        "title": "Epitaxial graphene for quantum resistance metrology",
+        "year": 2018
+      },
+      {
+        "doi": "10.1103/physrevapplied.23.014025",
+        "title": "Graphene quantum Hall resistance standard for realizing the unit of electrical resistance under relaxed experimental conditions",
+        "year": 2025
+      },
+      {
+        "doi": "10.1088/0957-0233/14/8/306",
+        "title": "The quantum Hall effect as an electrical resistance standard",
+        "year": 2003
+      },
+      {
+        "doi": "10.1103/physrevapplied.18.034008",
+        "title": "Metrological Assessment of Quantum Anomalous Hall Properties",
+        "year": 2022
+      },
+      {
+        "doi": "10.1088/0957-0233/23/12/124010",
+        "title": "Quantum metrology triangle experiments: a status review",
+        "year": 2012
+      },
+      {
+        "doi": "10.1038/s41928-024-01168-2",
+        "title": "A voltage-balanced device for quantum resistance metrology",
+        "year": 2024
+      },
+      {
+        "doi": "10.1088/2053-1583/2/3/035015",
+        "title": "Operation of graphene quantum Hall resistance standard in a cryogen-free table-top system",
+        "year": 2015
+      },
+      {
+        "doi": "10.1088/0034-4885/76/10/104501",
+        "title": "Quantum resistance metrology using graphene",
+        "year": 2013
+      },
+      {
+        "doi": "10.1038/s41586-023-07010-7",
+        "title": "Fractional quantum anomalous Hall effect in multilayer graphene",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.crhy.2019.02.003",
+        "title": "The ampere and the electrical units in the quantum era",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "Quantum Hall effect realization of the ohm and resistance metrology after the 2019 SI redefinition",
+      "Landau levels localization extended states and chiral edge channels in the integer quantum Hall effect",
+      "Breakdown of the quantum Hall effect at high currents critical current density and heating in Hall bars",
+      "quantum metrology triangle closure test relating quantum Hall resistance, Josephson voltage and single electron current",
+      "Operation of a graphene quantum Hall resistance standard in a cryogen-free table-top system",
+      "fractional quantum Hall effect in graphene and its relevance for quantum electrical metrology"
+    ],
+    "question": "Chapter Content Weighting\n\n1. Introduction and Metrological Necessity: Artifact drift, \n𝑅\n𝐾\n−\n90\nR\nK−90\n\t​\n\n, the 2019 SI, and the definition of \n𝑅\n𝐾\nR\nK\n\t​\n\n (approximately 10%).\n2. Theoretical Framework: Hall effect, Drude model, two-dimensional electron gas (2DEG), Landau levels, localized and extended states, and edge states (approximately 20%).\n3. Derivation: Complete derivation of \n𝑅\n𝐻\n=\nℎ\n/\n(\n𝑖\n𝑒\n2\n)\nR\nH\n\t​\n\n=h/(ie\n2\n) and the physical significance of \n𝑅\n𝐾\nR\nK\n\t​\n\n (approximately 10%).\n4. Experimental Implementation: Hall bar configuration, cryostat and magnet systems, and breakdown limits (approximately 15%).\n5. Measurement Protocol: Current-to-current (CCC) scaling, plateau criteria, uncertainty budget, and BIPM guidelines (approximately 15%).\n6. Material Benchmarking: Comparison of GaAs/AlGaAs and epitaxial graphene, including a data table (approximately 15%).\n7. Outlook: Quantum anomalous Hall effect (QAHE), fractional quantum Hall effect (FQHE) for context, quantum Hall arrays, and the metrology triangle (approximately 10%).\n8. Conclusion and References: Synthesis and consistency check (approximately 5%).",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/chapter-content-weighting-1-introduction-824f1f3b"
+  },
   "/conduct-a-comprehensive-scientific-literature-ad7afcda": {
     "answered_at_utc": "2026-12-17T17:32:51.807Z",
     "first_seen_utc": "2026-12-17T17:42:25Z",
@@ -14873,5 +14953,58 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/write-a-concise-quantitative-critique-009f3a09"
+  },
+  "/write-a-concise-quantitative-critique-83ae0387": {
+    "answered_at_utc": "2026-12-17T22:53:36.221Z",
+    "first_seen_utc": "2026-12-17T22:54:06Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1074/jbc.m113.501585",
+        "title": "The Structural Basis for Phospholamban Inhibition of the Calcium Pump in Sarcoplasmic Reticulum",
+        "year": 2013
+      },
+      {
+        "doi": "10.1074/jbc.273.23.14238",
+        "title": "Phospholamban Domain Ib Mutations Influence Functional Interactions with the Ca2+-ATPase Isoform of Cardiac Sarcoplasmic Reticulum",
+        "year": 1998
+      },
+      {
+        "doi": "10.1093/bioinformatics/btaa019",
+        "title": "PISA-SPARKY: an interactive SPARKY plugin to analyze oriented solid-state NMR spectra of helical membrane proteins",
+        "year": 2020
+      },
+      {
+        "doi": "10.1093/bioinformatics/btaa019",
+        "title": "PISA-SPARKY: an interactive SPARKY plugin to analyze oriented solid-state NMR spectra of helical membrane proteins",
+        "year": 2020
+      },
+      {
+        "doi": "10.1074/jbc.273.23.14238",
+        "title": "Phospholamban Domain Ib Mutations Influence Functional Interactions with the Ca2+-ATPase Isoform of Cardiac Sarcoplasmic Reticulum",
+        "year": 1998
+      },
+      {
+        "doi": "10.1093/bioinformatics/btaa019",
+        "title": "PISA-SPARKY: an interactive SPARKY plugin to analyze oriented solid-state NMR spectra of helical membrane proteins",
+        "year": 2020
+      },
+      {
+        "doi": "10.1074/jbc.273.23.14238",
+        "title": "Phospholamban Domain Ib Mutations Influence Functional Interactions with the Ca2+-ATPase Isoform of Cardiac Sarcoplasmic Reticulum",
+        "year": 1998
+      },
+      {
+        "doi": "10.1093/bioinformatics/btaa019",
+        "title": "PISA-SPARKY: an interactive SPARKY plugin to analyze oriented solid-state NMR spectra of helical membrane proteins",
+        "year": 2020
+      }
+    ],
+    "queries": [],
+    "question": "Write a concise quantitative critique (under 1,200 words) of two methodological issues in Weber et al. (2021), eLife 10:e66226 (DOI: 10.7554/eLife.66226) using ONLY the 3 reference DOIs below plus direct math. Do NOT search for or read 10.7554/eLife.66226, its SI, or any other papers. If any listed DOI is unavailable, state UNREADABLE IN FULL and do not guess.\n\n1. Undisclosed species/charge mismatch at residue 27: All OS-ssNMR experiments used recombinant rabbit PLN-AFA (neutral Asn27, reported as N27 in Table 1), whereas the RAOR-MD simulations silently substituted human Lys27 (+1 charge) and built a central mechanistic claim that phosphorylation severs inhibitory Lys27-Phe809 (M6) contacts. Using Akin et al., J. Biol. Chem. 288:30181-30191 (2013), DOI: 10.1074/jbc.M113.501585, and Kimura et al., J. Biol. Chem. 273:14238-14241 (1998), DOI: 10.1074/jbc.273.23.14238, evaluate (a) how species-specific Asn27 vs. Lys27 and residue-27 substitutions alter SERCA binding, domain Ib packing, and inhibition, and (b) whether neutral Asn27 NMR restraints can validly parameterize a charged Lys27-Phe809 interaction in MD.\n\n2. PISA-wheel pseudoreplication and arithmetic error: Weber et al. report free pPLN tilt 34.8 +/- 0.5 deg and E2-SERCA/pPLN tilt 30.4 +/- 1.1 deg, yet state the change as -3.4 +/- 1.2 deg (p = 2.9e-14). For PLN binding SERCA, they report -4.3 +/- 1.4 deg (p = 4.3e-15) and rotation -8 +/- 8 deg (p = 0.00027), with p-values from unpaired t-tests across n = 20 synthetic Monte Carlo peak-jitter fits of a single spectrum rather than independent replicates. Using Weber et al., Bioinformatics 36:2915-2916 (2020), DOI: 10.1093/bioinformatics/btaa019, verify (a) the subtraction error, (b) why n = 20 synthetic jitter draws inflate t by sqrt(20) (compare reported p = 0.00027 for -8 +/- 8 deg against the single-spectrum z-test), and (c) what PISA-SPARKY error bars actually measure.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/write-a-concise-quantitative-critique-83ae0387"
   }
 }
