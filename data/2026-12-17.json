@@ -496,6 +496,79 @@
     ],
     "url": "https://sci-bot.ru/audit-structuredata-deposition-for-these-5813f737"
   },
+  "/can-you-make-a-comparison-7066a2f8": {
+    "answered_at_utc": "2026-12-17T08:04:24.128Z",
+    "first_seen_utc": "2026-12-17T08:05:20Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1128/jb.185.23.6815-6825.2003",
+        "title": "Factors Contributing to Hydrogen Peroxide Resistance in\n            Streptococcus pneumoniae\n            Include Pyruvate Oxidase (SpxB) and Avoidance of the Toxic Effects of the Fenton Reaction",
+        "year": 2003
+      },
+      {
+        "doi": "10.1128/msphere.00291-16",
+        "title": "Biological and Chemical Adaptation to Endogenous Hydrogen Peroxide Production in Streptococcus pneumoniae D39",
+        "year": 2017
+      },
+      {
+        "doi": "10.1128/jb.179.2.382-388.1997",
+        "title": "Homeostatic regulation of intracellular hydrogen peroxide concentration in aerobically growing Escherichia coli",
+        "year": 1997
+      },
+      {
+        "doi": "10.1016/j.abb.2012.02.007",
+        "title": "Regulators of oxidative stress response genes in Escherichia coli and their functional conservation in bacteria",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.tim.2013.01.004",
+        "title": "Streptococcus pneumoniae and reactive oxygen species: an unusual approach to living with radicals",
+        "year": 2013
+      },
+      {
+        "doi": "10.1371/journal.pgen.1008649",
+        "title": "Non-lethal exposure to H2O2 boosts bacterial survival and evolvability against oxidative stress",
+        "year": 2020
+      },
+      {
+        "doi": "10.1089/ars.2019.7964",
+        "title": "Dual Role of Hydrogen Peroxide as an Oxidant in Pneumococcal Pneumonia",
+        "year": 2021
+      },
+      {
+        "doi": "10.1128/jb.169.7.2967-2976.1987",
+        "title": "Mutagenesis and stress responses induced in Escherichia coli by hydrogen peroxide",
+        "year": 1987
+      },
+      {
+        "doi": "10.3389/fcimb.2017.00210",
+        "title": "CodY Regulates Thiol Peroxidase Expression as Part of the Pneumococcal Defense Mechanism against H2O2 Stress",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s10534-023-00523-8",
+        "title": "Manganese transporters regulate the resumption of replication in hydrogen peroxide-stressed Escherichia coli",
+        "year": 2023
+      },
+      {
+        "doi": "10.1128/jb.182.23.6842-6844.2000",
+        "title": "Hydrogen Peroxide Activates the SoxRS Regulon In Vivo",
+        "year": 2000
+      }
+    ],
+    "queries": [
+      "Hydrogen peroxide stress response in Escherichia coli OxyR regulon and adaptive response",
+      "Streptococcus pneumoniae hydrogen peroxide resistance mechanisms and oxidative stress response",
+      "Thiol peroxidase TpxD is required for pneumococcal virulence and is regulated by CodY in Streptococcus pneumoniae"
+    ],
+    "question": "Can you make a comparison to the stress response (H2O2) in E.coli VS S. pneumoniae. How do they manage this stress? How are they impacted?",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/can-you-make-a-comparison-7066a2f8"
+  },
   "/cellular-senescence-cancer-and-anti-f85a70cf": {
     "answered_at_utc": "2026-12-17T07:08:02.965Z",
     "first_seen_utc": "2026-12-17T07:14:15Z",
@@ -4606,6 +4679,99 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/what-is-the-science-behind-cbb49fec"
+  },
+  "/what-papers-talks-about-target-8a081aa2": {
+    "answered_at_utc": "2026-12-17T08:01:30.543Z",
+    "first_seen_utc": "2026-12-17T08:05:20Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/s0886-3350(13)80380-x",
+        "title": "Three versus four radial keratotomy incisions",
+        "year": 1992
+      },
+      {
+        "doi": "10.1016/s0886-3350(88)80085-3",
+        "title": "Four incision radial keratotomy",
+        "year": 1988
+      },
+      {
+        "doi": "10.1016/s0886-3350(87)80006-8",
+        "title": "Radial keratotomy: Analysis of efficacy and predictability in 1,058 consecutive cases Part II: Predictability",
+        "year": 1987
+      },
+      {
+        "doi": "10.1001/archopht.1987.01060010048030",
+        "title": "Factors Affecting Outcome and Predictability of Radial Keratotomy in the PERK Study",
+        "year": 1987
+      },
+      {
+        "doi": "10.1016/s0161-6420(85)33874-5",
+        "title": "Factors Affecting Predictability of Radial Keratotomy",
+        "year": 1985
+      },
+      {
+        "doi": "10.1016/s0161-6420(83)34504-8",
+        "title": "Predicting the Results of Radial Keratotomy",
+        "year": 1983
+      },
+      {
+        "doi": "10.1016/s0161-6420(86)33669-8",
+        "title": "Four-incision Radial Keratotomy for Low to Moderate Myopia",
+        "year": 1986
+      },
+      {
+        "doi": "10.1016/s0886-3350(98)80317-9",
+        "title": "Radial keratotomy for residual myopia after photorefractive keratectomy",
+        "year": 1998
+      },
+      {
+        "doi": "10.1016/s0886-3350(97)80080-6",
+        "title": "Refractive outcome following radial keratotomy and combined radial and astigmatic keratotomy",
+        "year": 1997
+      },
+      {
+        "doi": "10.1016/s0886-3350(86)80077-3",
+        "title": "Radial keratotomy: Analysis of efficacy and predictability in 1,058 consecutive cases Part I: Efficacy",
+        "year": 1986
+      },
+      {
+        "doi": "10.1016/s0161-6420(85)34030-7",
+        "title": "Evaluating the Predictability of Radial Keratotomy",
+        "year": 1985
+      },
+      {
+        "doi": "10.1001/archopht.1985.01050040132036",
+        "title": "A Study of Optical Zone Size and Incision Redeepening in Experimental Radial Keratotomy",
+        "year": 1985
+      },
+      {
+        "doi": "10.1016/s0161-6420(81)34947-1",
+        "title": "Radial Keratotomy in Fresh Human Cadaver Eyes",
+        "year": 1981
+      },
+      {
+        "doi": "10.1016/s0886-3350(13)80074-0",
+        "title": "Combined myopia and astigmatism surgery Review of 350 cases",
+        "year": 1992
+      }
+    ],
+    "queries": [
+      "radial keratotomy nomogram number of radial incisions and target refraction",
+      "nomogram predicting refractive outcome of radial keratotomy using optical zone diameter, incision depth and patient age",
+      "comparison of four and eight incision radial keratotomy refractive correction achieved clinical outcomes",
+      "femtosecond laser assisted radial keratotomy nomogram optical zone target correction astigmatism",
+      "planned undercorrection and target refraction in refractive keratotomy to avoid overcorrection in older patients",
+      "published radial keratotomy nomograms compared and recommended optical zone and number of incisions for each level of myopia",
+      "Arrowsmith Marks evaluating predictability of radial keratotomy nomogram for surgical planning number of incisions",
+      "cadaver eye study effect of optical zone size and number of radial incisions on corneal flattening",
+      "modern reappraisal of radial keratotomy nomogram for myopia incision number and optical zone selection long-term outcomes"
+    ],
+    "question": "what papers talks about target refraction in radial queratotomy based on the number of cuts",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/what-papers-talks-about-target-8a081aa2"
   },
   "/what-should-i-read-if-08a1fa9f": {
     "answered_at_utc": "2026-12-17T00:44:47.940Z",
