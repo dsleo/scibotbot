@@ -2288,6 +2288,86 @@
     ],
     "url": "https://sci-bot.ru/literature-search-numerical-modeling-cfd-97d075ca"
   },
+  "/littrature-travail-en-condition-dhypoxie-22844d8c": {
+    "answered_at_utc": "2026-12-17T07:00:59.017Z",
+    "first_seen_utc": "2026-12-17T07:05:32Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.3389/fphys.2019.01149",
+        "title": "Aerobic Capacity, Lactate Concentration, and Work Assessment During Maximum Exercise at Sea Level and High Altitude in Miners Exposed to Chronic Intermittent Hypobaric Hypoxia (3,800 m)",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.bbr.2025.115515",
+        "title": "The study on effects of acute exposure to high altitude hypoxia on cognitive function in lowlander",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/annhyg/meq102",
+        "title": "Work in Hypoxic Conditions-Consensus Statement of the Medical Commission of the Union Internationale des Associations d'Alpinisme (UIAA MedCom)",
+        "year": 2011
+      },
+      {
+        "doi": "10.1179/2049396714y.0000000068",
+        "title": "Oxygen enrichment and its application to life support systems for workers in high-altitude areas",
+        "year": 2014
+      },
+      {
+        "doi": "10.5665/sleep.3242",
+        "title": "Are Nocturnal Breathing, Sleep, and Cognitive Performance Impaired at Moderate Altitude (1,630–2,590 m)?",
+        "year": 2013
+      },
+      {
+        "doi": "10.1111/j.1469-8986.2012.01411.x",
+        "title": "High altitude exposure impairs sleep patterns, mood, and cognitive functions",
+        "year": 2012
+      },
+      {
+        "doi": "10.1136/bmjopen-2020-041532",
+        "title": "Does intermittent exposure to high altitude increase the risk of cardiovascular disease in workers? A systematic narrative review",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/00140139.2020.1774079",
+        "title": "Interplay between rotational work shift and high altitude-related chronic intermittent hypobaric hypoxia on cardiovascular health and sleep quality in Chilean miners",
+        "year": 2020
+      },
+      {
+        "doi": "10.1152/physiol.00057.2015",
+        "title": "Oxygen Conditioning: A New Technique for Improving Living and Working at High Altitude",
+        "year": 2016
+      },
+      {
+        "doi": "10.1177/216507991105901205",
+        "title": "Working at High Altitude",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.smhs.2021.04.001",
+        "title": "High-altitude illnesses: Old stories and new insights into the pathophysiology, treatment and prevention",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.arres.2025.100127",
+        "title": "Recent updates on sickness during acute high-altitude hypoxic exposure and its management",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "travail en condition d'hypoxie altitude performances physiques et cognitives des travailleurs",
+      "exposition intermittente à l'hypoxie hypobare chez les mineurs d'altitude et préacclimatation des travailleurs",
+      "santé au travail et aptitude médicale des salariés exposés à l'hypoxie d'altitude en milieu professionnel",
+      "effets de l'hypoxie sur la vigilance, la qualité du sommeil et le risque d'accident chez les travailleurs postés en altitude",
+      "effets cardiovasculaires et métaboliques de l'exposition professionnelle chronique intermittente à l'hypoxie hypobare chez les mineurs chiliens",
+      "revue récente de la littérature sur la médecine du travail en altitude et la prévention des risques liés à l'hypoxie chez les travailleurs"
+    ],
+    "question": "littérature travail en condition d'hypoxie depuis 2009",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/littrature-travail-en-condition-dhypoxie-22844d8c"
+  },
   "/quantum-dots-in-ga-as-df43e04d": {
     "answered_at_utc": "2026-12-17T02:47:44.580Z",
     "first_seen_utc": "2026-12-17T06:54:43Z",
@@ -2482,6 +2562,70 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/quest-ce-que-la-tecartherapie-ba2803a7"
+  },
+  "/read-101038nchembio452-and-101073pnas1102701108-in-1205b53c": {
+    "answered_at_utc": "2026-12-17T06:44:53.385Z",
+    "first_seen_utc": "2026-12-17T07:05:32Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/nchembio.452",
+        "title": "Dynamics connect substrate recognition to catalysis in protein kinase A",
+        "year": 2010
+      },
+      {
+        "doi": "10.1073/pnas.1102701108",
+        "title": "Dynamically committed, uncommitted, and quenched states encoded in protein kinase A revealed by NMR spectroscopy",
+        "year": 2011
+      },
+      {
+        "doi": "10.1111/febs.12462",
+        "title": "Role of conformational entropy in the activity and regulation of the catalytic subunit of protein kinase <scp>A</scp>",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.str.2014.09.010",
+        "title": "Synchronous Opening and Closing Motions Are Essential for cAMP-Dependent Protein Kinase A Signaling",
+        "year": 2014
+      },
+      {
+        "doi": "10.1073/pnas.0709214104",
+        "title": "Allosteric cooperativity in protein kinase A",
+        "year": 2008
+      },
+      {
+        "doi": "10.1038/s41467-019-08655-7",
+        "title": "Globally correlated conformational entropy underlies positive and negative cooperativity in a kinase’s enzymatic cycle",
+        "year": 2019
+      },
+      {
+        "doi": "10.1002/1873-3468.14610",
+        "title": "An <scp>NMR</scp> portrait of functional and dysfunctional allosteric cooperativity in <scp>cAMP</scp>‐dependent protein kinase A",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.bpj.2013.11.3590",
+        "title": "Thermodynamic Basis of the Allosteric Acitvation of Protein Kinase A",
+        "year": 2014
+      },
+      {
+        "doi": "10.1039/c4cp00110a",
+        "title": "NMR mapping of protein conformational landscapes using coordinated behavior of chemical shifts upon ligand binding",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "Isothermal titration calorimetry of protein kinase A catalytic subunit binding phospholamban and PKI peptides: dissociation constants and cooperativity with nucleotide",
+      "Conformational exchange dynamics of the protein kinase A catalytic subunit measured by NMR relaxation are correlated with the rate-limiting step of catalysis",
+      "Allosteric cooperativity in protein kinase A: Kemptide and nucleotide binding studied by NMR and calorimetry",
+      "NMR mapping of protein conformational landscapes using coordinated behavior of chemical shifts upon ligand binding CONCISE PKA populations"
+    ],
+    "question": "Read 10.1038/nchembio.452 and 10.1073/pnas.1102701108 in full including SI. (1) List every internal numerical inconsistency you can verify from the text itself: same quantity given different values in abstract, text, tables, figures or SI (Kd, kex, populations, R/Rfree, RMSD, concentrations, temperatures). Quote both values with locations. (2) For each, state whether it affects the paper's central conclusion and why. (3) Separately list quantities that appear only once with no error, no n, or no method detail sufficient to reproduce them. Do not invent inconsistencies; if a value is consistent everywhere, say so.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/read-101038nchembio452-and-101073pnas1102701108-in-1205b53c"
   },
   "/recommend-eligibilty-criteria-for-a-12ef6637": {
     "answered_at_utc": "2026-12-17T05:06:07.951Z",
