@@ -86,6 +86,74 @@
     ],
     "url": "https://sci-bot.ru/a-graphical-exploration-of-the-6e8024dd"
   },
+  "/est-ce-que-la-dpendance-9ee522e7": {
+    "answered_at_utc": "2026-12-17T01:49:36.426Z",
+    "first_seen_utc": "2026-12-17T01:58:28Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1146/annurev.med.60.041707.160511",
+        "title": "Nicotine Dependence: Biology, Behavior, and Treatment",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.drugalcdep.2013.03.008",
+        "title": "Probability and predictors of relapse to smoking: Results of the National Epidemiologic Survey on Alcohol and Related Conditions (NESARC)",
+        "year": 2013
+      },
+      {
+        "doi": "10.1038/s41598-023-29547-3",
+        "title": "Persistent impacts of smoking on resting-state EEG in male chronic smokers and past-smokers with 20 years of abstinence",
+        "year": 2023
+      },
+      {
+        "doi": "10.1093/ntr/ntq104",
+        "title": "Residual attraction to smoking and smoker identity following smoking cessation",
+        "year": 2010
+      },
+      {
+        "doi": "10.1080/14622200701188919",
+        "title": "Effects of abstinence from tobacco: Valid symptoms and time course",
+        "year": 2007
+      },
+      {
+        "doi": "10.1093/ntr/ntq009",
+        "title": "Craving among long-abstinent smokers: An Internet survey",
+        "year": 2010
+      },
+      {
+        "doi": "10.1080/14622200050147529",
+        "title": "Do former smokers respond to nicotine differently from never smokers? A pilot study",
+        "year": 2000
+      },
+      {
+        "doi": "10.1016/j.biopsych.2010.07.014",
+        "title": "Incubation of Cue-Induced Cigarette Craving During Abstinence in Human Smokers",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.drugalcdep.2006.04.004",
+        "title": "Prevalence of DSM/ICD-defined nicotine dependence",
+        "year": 2006
+      }
+    ],
+    "queries": [
+      "La dépendance à la nicotine persiste-t-elle toute la vie après l'arrêt du tabac chez l'humain ?",
+      "Le risque de rechute tabagique persiste-t-il des années après l'arrêt, et les envies de fumer réapparaissent-elles longtemps après ?",
+      "Le cerveau des anciens fumeurs récupère-t-il complètement après plusieurs années d'abstinence au tabac ?",
+      "Combien de temps durent les symptômes de sevrage nicotinique et les envies de fumer après l'arrêt du tabac ?",
+      "Pourquoi l'exposition à des images de cigarettes déclenche-t-elle des envies fortes chez un ancien fumeur abstinent depuis longtemps ?",
+      "Un ancien fumeur dépendant à la nicotine peut-il redevenir fumeur occasionnel sans rechuter durablement ?",
+      "Le risque de rechute tabagique peut-il réapparaître après des décennies d'abstinence et pourquoi le craving augmente-t-il avec le temps chez l'animal ?",
+      "La dépendance à la nicotine est-elle aujourd'hui comprise comme une maladie chronique du cerveau avec rechutes persistantes ?"
+    ],
+    "question": "est ce que la dépendance à la nicotine reste à vie chez l'humain après arrêt?",
+    "topics": [
+      "Biomedicine",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/est-ce-que-la-dpendance-9ee522e7"
+  },
   "/for-protein-kinase-a-catalytic-4f115d7a": {
     "answered_at_utc": "2026-12-17T00:20:27.717Z",
     "first_seen_utc": "2026-12-17T00:33:13Z",
