@@ -2914,6 +2914,91 @@
     ],
     "url": "https://sci-bot.ru/i-am-working-on-a-d8e909c1"
   },
+  "/i-need-a-good-book-07759a42": {
+    "answered_at_utc": "2026-12-17T11:43:12.863Z",
+    "first_seen_utc": "2026-12-17T11:53:49Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1201/9781003528531",
+        "title": "Designed Experiments for Science and Engineering",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/978-3-030-86267-1",
+        "title": "Industrial Design of Experiments",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s00170-021-08433-0",
+        "title": "Factors affecting ultimate tensile strength and impact toughness of 3D printed parts using fractional factorial design",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s40964-025-01013-8",
+        "title": "Multi-response optimization of the dimensional and mechanical properties of 3D-printed polylactic acid part by response surface methodology",
+        "year": 2025
+      },
+      {
+        "doi": "10.3390/proceedings2020049122",
+        "title": "How to Assess Repeatability and Reproducibility of a Mechanical Test? An Example for Sports Engineers",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.measurement.2016.02.041",
+        "title": "Repeatability and Reproducibility techniques for the analysis of measurement systems",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/c2012-0-03558-2",
+        "title": "Design of Experiments for Engineers and Scientists",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s12034-023-03116-w",
+        "title": "Optimization of injection moulding parameters on wear properties of ultra-high molecular weight polyethylene",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s40964-024-00921-5",
+        "title": "Design of experiment to optimize the printing parameters on tensile properties of 3D printed ethylene vinyl acetate (EVA)",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s12008-023-01214-x",
+        "title": "Optimization of mechanical properties of rotary friction welding parameters of low alloy steel tubes using design of experiments concept",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s12008-023-01429-y",
+        "title": "Optimization of welding parameters for improving welded joints used in rolling stock structures using experimental and Taguchi technique",
+        "year": 2023
+      },
+      {
+        "doi": "10.1002/cite.201800100",
+        "title": "Statistical Design of Experiments for Screening and Optimization",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s10845-023-02255-5",
+        "title": "Machine learning guided design of experiments to accelerate exploration of a material extrusion process parameter space",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "design of experiments textbook for engineers introduction to experimental design",
+      "design of experiments applied to mechanical testing of 3D printed parts mechanical properties optimization",
+      "review of design of experiments methods used in additive manufacturing research and challenges",
+      "measurement system analysis gauge repeatability reproducibility before design of experiments in mechanical testing",
+      "design of experiments optimization of process parameters laser powder bed fusion metal mechanical properties",
+      "response surface methodology optimization of injection moulding process parameters on mechanical properties of plastic parts",
+      "Taguchi design of experiments optimization of welding or heat treatment parameters tensile strength of steel joints",
+      "definitive screening designs for efficient experimentation with many factors in engineering and chemistry"
+    ],
+    "question": "I need a good book for design of experiments. I do not know much of the subject and I wish to use it in testing mechanical response of metals, pslastics and 3d printed parts.",
+    "topics": [],
+    "url": "https://sci-bot.ru/i-need-a-good-book-07759a42"
+  },
   "/i-need-papers-about-mmacro-c6efb15a": {
     "answered_at_utc": "2026-12-17T09:46:54.792Z",
     "first_seen_utc": "2026-12-17T10:01:14Z",
@@ -4714,6 +4799,80 @@
       "vetmed"
     ],
     "url": "https://sci-bot.ru/lostosarcome-du-tibia-proximal-une-43d870fa"
+  },
+  "/memory-bed98782": {
+    "answered_at_utc": "2026-12-17T11:46:56.411Z",
+    "first_seen_utc": "2026-12-17T11:53:49Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1146/annurev.psych.093008.100523",
+        "title": "Hippocampal-Neocortical Interactions in Memory Formation, Consolidation, and Reconsolidation",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.tics.2017.05.001",
+        "title": "Retrieval as a Fast Route to Memory Consolidation",
+        "year": 2017
+      },
+      {
+        "doi": "10.1152/physiol.00004.2019",
+        "title": "Brain Rhythms During Sleep and Memory Consolidation: Neurobiological Insights",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.nlm.2004.06.005",
+        "title": "Memory systems of the brain: A brief history and current perspective",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/j.arr.2015.08.006",
+        "title": "Episodic memory in normal aging and Alzheimer disease: Insights from imaging and behavioral studies",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.tics.2016.12.007",
+        "title": "The Distributed Nature of Working Memory",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/s41539-019-0048-y",
+        "title": "Is plasticity of synapses the mechanism of long-term memory storage?",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.tics.2017.04.006",
+        "title": "An Update on Memory Reconsolidation Updating",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.cub.2017.10.073",
+        "title": "The Role of Hippocampal Replay in Memory and Planning",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.tics.2011.08.004",
+        "title": "Memory distortion: an adaptive perspective",
+        "year": 2011
+      }
+    ],
+    "queries": [
+      "What are the main neural mechanisms and brain systems underlying human memory formation, consolidation and retrieval?",
+      "How does sleep contribute to the consolidation of newly learned memories?",
+      "How are declarative and nondeclarative memory systems distinguished anatomically and functionally in the human brain?",
+      "How does healthy aging and Alzheimer's disease affect episodic memory and its neural underpinnings?",
+      "What is working memory and how is it implemented in prefrontal cortical networks?",
+      "What are the molecular and cellular mechanisms of synaptic plasticity that store long-term memory?",
+      "Can consolidated emotional memories be destabilized and updated through reconsolidation blockade in humans?",
+      "How does hippocampal replay of neuronal sequences support memory consolidation and future planning?",
+      "Why is human memory reconstructive and prone to false memories and distortion?"
+    ],
+    "question": "memory",
+    "topics": [
+      "Neuroscience",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/memory-bed98782"
   },
   "/please-find-me-apapers-on-f2bec9ae": {
     "answered_at_utc": "2026-12-17T10:35:54.765Z",
