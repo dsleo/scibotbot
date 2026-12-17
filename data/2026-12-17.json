@@ -330,6 +330,77 @@
     ],
     "url": "https://sci-bot.ru/a-graphical-exploration-of-the-6e8024dd"
   },
+  "/additive-materials-957e93c3": {
+    "answered_at_utc": "2026-12-17T12:12:29.357Z",
+    "first_seen_utc": "2026-12-17T12:14:19Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1016/j.matpr.2021.04.379",
+        "title": "Additive manufacturing materials, methods and applications: A review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.matpr.2020.10.975",
+        "title": "Investigation on the materials used in additive manufacturing: A study",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.progpolymsci.2019.03.001",
+        "title": "Polymers for additive manufacturing and 4D-printing: Materials, methodologies, and biomedical applications",
+        "year": 2019
+      },
+      {
+        "doi": "10.1557/mrs.2016.217",
+        "title": "Metallic materials for 3D printing",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.compositesa.2020.106114",
+        "title": "Overview of 3D additive manufacturing (AM) and corresponding AM composites",
+        "year": 2020
+      },
+      {
+        "doi": "10.1002/adfm.202003062",
+        "title": "Recent Progress on Polymer Materials for Additive Manufacturing",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.cirp.2022.06.001",
+        "title": "3D bioprinting: Materials, processes, and applications",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s43939-025-00349-w",
+        "title": "A comprehensive review of advancements in additive manufacturing for 3D printed medical components using diverse materials",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s42464-024-00241-x",
+        "title": "Printability of elastomer as a 3D printing material for additive manufacturing",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/b978-0-12-819302-0.00002-x",
+        "title": "Polymer materials for additive manufacturing—powder materials",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jeurceramsoc.2023.07.033",
+        "title": "Additive manufacturing of ceramics: Advances, challenges, and outlook",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Materials used in additive manufacturing: polymers, metals, ceramics and composites for 3D printing",
+      "Recent progress in additive manufacturing of ceramics and ceramic matrix composites: challenges and opportunities"
+    ],
+    "question": "additive materials",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/additive-materials-957e93c3"
+  },
   "/all-predators-of-hacelia-attenuata-66840fab": {
     "answered_at_utc": "2026-12-17T07:45:34.287Z",
     "first_seen_utc": "2026-12-17T07:54:31Z",
@@ -3393,6 +3464,109 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/identify-alternative-terminology-used-in-c2101ed7"
+  },
+  "/im-looking-for-scientific-evidence-01fa8956": {
+    "answered_at_utc": "2026-12-17T11:56:01.231Z",
+    "first_seen_utc": "2026-12-17T12:14:19Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1071/ah16088",
+        "title": "Decision-making under pressure: medical errors in uncertain and dynamic environments",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.ijmedinf.2006.09.019",
+        "title": "The multitasking clinician: Decision-making and cognitive demand during and after team handoffs in emergency care",
+        "year": 2007
+      },
+      {
+        "doi": "10.2147/oaem.s270837",
+        "title": "<p>The Effects of Ambulance Response Time on Survival Following Out-of-Hospital Cardiac Arrest</p>",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/s0300-9572(24)00339-3",
+        "title": "17 Ambulance and helicopter response time. Association with patient outcome and illness severity: Systematic literature review and meta-analysis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jhealeco.2019.102279",
+        "title": "Swamped: Emergency Department Crowding and Patient Mortality",
+        "year": 2020
+      },
+      {
+        "doi": "10.1136/emermed-2021-211572",
+        "title": "Association between delays to patient admission from the emergency department and all-cause 30-day mortality",
+        "year": 2022
+      },
+      {
+        "doi": "10.1111/j.1553-2712.2011.01171.x",
+        "title": "Work Pressure and Patient Flow Management in the Emergency Department: Findings From an Ethnographic Study",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.apergo.2016.07.020",
+        "title": "Emergency doctors' strategies to manage competing workload demands in an interruptive environment: An observational workflow time study",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s43678-023-00521-2",
+        "title": "The association between paramedic service system hospital offload time and response time",
+        "year": 2023
+      },
+      {
+        "doi": "10.1017/cem.2014.62",
+        "title": "Transfer of care and offload delay: continued resistance or integrative thinking?",
+        "year": 2015
+      },
+      {
+        "doi": "10.1111/1742-6723.13747",
+        "title": "Review article: Have emergency department time‐based targets influenced patient care? A systematic review of qualitative literature",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.annemergmed.2009.07.024",
+        "title": "Emergency Medical Services Intervals and Survival in Trauma: Assessment of the “Golden Hour” in a North American Prospective Cohort",
+        "year": 2010
+      },
+      {
+        "doi": "10.1097/smj.0b013e3182882c70",
+        "title": "Does Ambulance Response Time Influence Patient Condition among Patients with Specific Medical and Trauma Emergencies?",
+        "year": 2013
+      },
+      {
+        "doi": "10.1111/1742-6723.14161",
+        "title": "Risk and reward in the resource deplete setting: Lessons from rural, regional and remote emergency medicine",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.annemergmed.2009.03.006",
+        "title": "Crowding Delays Treatment and Lengthens Emergency Department Length of Stay, Even Among High-Acuity Patients",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.ajem.2025.02.043",
+        "title": "Clinical decision-making: Cognitive biases and heuristics in triage decisions in the emergency department",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Time pressure and time scarcity in the emergency department: effects on clinical decision-making and patient care",
+      "Ambulance response time intervals and their association with patient outcomes in out-of-hospital emergency care",
+      "Emergency department crowding is associated with delayed treatment and increased patient mortality",
+      "Time as a scarce resource: how clinicians ration limited consultation time and prioritize patients under time constraints",
+      "Ethnographic study of how emergency department staff manage time pressure and temporality in their daily work",
+      "Ambulance offload delay and emergency medical services resource scarcity: effects on response times and patient care",
+      "Prehospital time intervals and survival in major trauma: does the golden hour matter",
+      "Allocating scarce emergency medical services resources: dispatch priority triage and rationing of ambulance capacity"
+    ],
+    "question": "I'm looking for scientific evidence that time is a scarce resource in the ED and in EMS. Can you help me?",
+    "topics": [
+      "Economics",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/im-looking-for-scientific-evidence-01fa8956"
   },
   "/in-psychoanalysis-is-it-possible-e47160f6": {
     "answered_at_utc": "2026-12-17T04:18:49.459Z",
