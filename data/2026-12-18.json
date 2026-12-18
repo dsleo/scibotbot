@@ -277,6 +277,107 @@
     ],
     "url": "https://sci-bot.ru/are-anti-aging-treatments-like-ee7ae319"
   },
+  "/augmented-lagrangian-based-truss-topology-db8852eb": {
+    "answered_at_utc": "2026-12-18T05:53:10.932Z",
+    "first_seen_utc": "2026-12-18T05:55:52Z",
+    "lang": "zh",
+    "papers": [
+      {
+        "doi": "10.1007/s00158-023-03693-8",
+        "title": "Augmented Lagrangian approach for multi-objective topology optimization of energy storage flywheels with local stress constraints",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.istruc.2022.04.008",
+        "title": "Topology optimization of truss structure considering nodal stability and local buckling stability",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s00158-024-03827-6",
+        "title": "Topology optimization of truss structure considering kinematic stability based on mixed-integer programming approach",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s00158-023-03693-8",
+        "title": "Augmented Lagrangian approach for multi-objective topology optimization of energy storage flywheels with local stress constraints",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00158-022-03317-7",
+        "title": "Enhanced growth method for topology and geometry optimization of truss structures",
+        "year": 2022
+      },
+      {
+        "doi": "10.1002/nme.6781",
+        "title": "Local versus global stress constraint strategies in topology optimization: A comparative study",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s00158-020-02634-z",
+        "title": "Truss geometry and topology optimization with global stability constraints",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/10556780410001682844",
+        "title": "Solving nonconvex SDP problems of structural optimization with stability control",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/j.ijsolstr.2014.03.003",
+        "title": "The nominal force method for truss geometry and topology optimization incorporating stability considerations",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s00158-019-02312-9",
+        "title": "Adaptive solution of truss layout optimization problems with global stability constraints",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s00158-019-02468-4",
+        "title": "Truss optimization applying finite element limit analysis including global and local stability",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s00158-017-1805-2",
+        "title": "Including global stability in truss layout optimization for the conceptual design of large-scale applications",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s00158-002-0177-3",
+        "title": "On the modelling and solving of the truss design problem with global stability constraints",
+        "year": 2002
+      },
+      {
+        "doi": "10.1007/s00158-019-02449-7",
+        "title": "Layout optimization of simplified trusses using mixed integer linear programming with runtime generation of constraints",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s00158-024-03826-7",
+        "title": "A smooth maximum regularization approach for robust topology optimization in the ground structure setting",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Augmented Lagrangian method for truss topology optimization with stress and stability constraints",
+      "augmented Lagrangian method truss topology optimization geometric feasibility constraints nodal stability",
+      "penalty and augmented Lagrangian methods for large scale truss topology optimization with local stress constraints",
+      "truss topology optimization with global stability constraints solved by semidefinite programming",
+      "PENNON augmented Lagrangian nonlinear semidefinite programming solver applied to truss topology optimization problems",
+      "truss layout optimization preventing crossing and overlapping members geometric constraints in ground structure",
+      "large-scale stress-constrained truss topology optimization with buckling constraints using augmented Lagrangian and adjoint sensitivity",
+      "nominal force method for truss geometry and topology optimization incorporating stability considerations",
+      "including global stability and local buckling in truss layout optimization for conceptual design of large-scale applications",
+      "augmented Lagrangian method for truss topology optimization with buckling constraints and overlapping bar constraints preventing coincident joints",
+      "geometric constraints on the ground structure to ensure feasible truss layouts with no member overlaps and no crossing bars"
+    ],
+    "question": "Augmented Lagrangian-based truss topology optimization with stability, stress, and geometric feasibility constraints",
+    "topics": [
+      "Mathematics",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/augmented-lagrangian-based-truss-topology-db8852eb"
+  },
   "/can-you-give-me-15-2d2751b0": {
     "answered_at_utc": "2026-12-18T04:38:43.532Z",
     "first_seen_utc": "2026-12-18T04:45:28Z",
