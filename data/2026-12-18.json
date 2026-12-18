@@ -11613,6 +11613,88 @@
     ],
     "url": "https://sci-bot.ru/what-research-exists-on-the-fcfa0c28"
   },
+  "/what-s-new-in-numericol-7bb032f3": {
+    "answered_at_utc": "2026-12-18T23:33:10.770Z",
+    "first_seen_utc": "2026-12-18T23:34:05Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jcp.2022.111680",
+        "title": "Numerical modelling of reservoir at pore scale: A comprehensive review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.dwt.2025.101577",
+        "title": "HG-PINN: A residual physics-informed neural network framework for heterogeneous groundwater flow simulation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.advwatres.2023.104564",
+        "title": "A mixed pressure-velocity formulation to model flow in heterogeneous porous media with physics-informed neural networks",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jhydrol.2019.124080",
+        "title": "A nonlinear attachment-detachment model with adsorption hysteresis for suspension-colloidal transport in porous media",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s11356-023-28779-0",
+        "title": "Mechanistic insights into contaminant transport dynamics in the saturated porous system in the presence of low permeability region using numerical simulations and temporal moment analysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11440-023-01870-z",
+        "title": "Influencing factors on fines deposition in porous media by CFD–DEM simulation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.advwatres.2020.103530",
+        "title": "Insight into particle retention and clogging in porous media; a pore scale study using lattice Boltzmann method",
+        "year": 2020
+      },
+      {
+        "doi": "10.1029/2019wr026868",
+        "title": "Modeling Non‐Fickian Solute Transport Due to Mass Transfer and Physical Heterogeneity on Arbitrary Groundwater Velocity Fields",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s11242-025-02159-3",
+        "title": "Discrete Exterior Calculus Method for Groundwater Flow Modeling",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.envsoft.2025.106557",
+        "title": "A seamless geo-flow modelling workflow to tackle structural uncertainty using LoopStructural and MODFLOW",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jhazmat.2024.136728",
+        "title": "Modeling microplastic transport through porous media: Challenges arising from dynamic transport behavior",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jcp.2022.111800",
+        "title": "Use of multifidelity training data and transfer learning for efficient construction of subsurface flow surrogate models",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Recent advances in numerical modelling of groundwater flow and suspended particle transport in porous media",
+      "Physics-informed neural networks and machine learning surrogates for groundwater flow simulation",
+      "Numerical simulation of suspended particle and colloid transport in saturated porous media with attachment detachment and straining",
+      "Pore-scale simulation of fine particle migration and clogging in porous media using lattice Boltzmann and discrete element coupling",
+      "Random walk particle tracking methods for solute and particle transport in groundwater with anomalous dispersion",
+      "MODFLOW 6 unstructured grid Newton formulation variable-density groundwater flow model development",
+      "Modelling transport and retention of microplastic particles in groundwater aquifers and porous media",
+      "Machine learning surrogate models for coupled groundwater flow and contaminant transport prediction with uncertainty quantification"
+    ],
+    "question": "what s new in numericol modelling of groundwater flow and suspended particle transport",
+    "topics": [
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/what-s-new-in-numericol-7bb032f3"
+  },
   "/what-techniques-are-available-or-14204c69": {
     "answered_at_utc": "2026-12-18T20:31:30.502Z",
     "first_seen_utc": "2026-12-18T20:32:58Z",
