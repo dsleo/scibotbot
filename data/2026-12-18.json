@@ -1,4 +1,100 @@
 {
+  "/are-anti-aging-treatments-like-ee7ae319": {
+    "answered_at_utc": "2026-12-18T01:50:34.937Z",
+    "first_seen_utc": "2026-12-18T01:55:28Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/jocd.13667",
+        "title": "Botulinum toxin complications in registered and off‐label aesthetic indications",
+        "year": 2020
+      },
+      {
+        "doi": "10.1111/j.1365-2133.2009.09341.x",
+        "title": "Tolerability of high-dose topical tretinoin: the Veterans Affairs Topical Tretinoin Chemoprevention Trial",
+        "year": 2009
+      },
+      {
+        "doi": "10.1001/archdermatol.2008.542",
+        "title": "Topical Tretinoin Therapy and All-Cause Mortality",
+        "year": 2009
+      },
+      {
+        "doi": "10.1038/jid.2011.483",
+        "title": "Tretinoin and the Prevention of Keratinocyte Carcinoma (Basal and Squamous Cell Carcinoma of the Skin): A Veterans Affairs Randomized Chemoprevention Trial",
+        "year": 2012
+      },
+      {
+        "doi": "10.1007/s10103-017-2310-y",
+        "title": "Lasers and intense pulsed light (IPL) association with cancerous lesions",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/s0190-9622(99)70489-5",
+        "title": "Long-term effectiveness and side effects of carbon dioxide laser resurfacing for photoaged facial skin",
+        "year": 1999
+      },
+      {
+        "doi": "10.2147/cia.s382",
+        "title": "Review of long-term adverse effects associated with the use of chemically-modified animal and nonanimal source hyaluronic acid dermal fillers",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.clindermatol.2024.06.023",
+        "title": "Rare and novel complications of botulinum neurotoxin type A and dermal filler injections",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/php.12730",
+        "title": "Photo‐co‐carcinogenesis of Topically Applied Retinyl Palmitate in SKH‐1 Hairless Mice",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.fsc.2020.06.008",
+        "title": "Recognizing and Managing Complications in Laser Resurfacing, Chemical Peels, and Dermabrasion",
+        "year": 2020
+      },
+      {
+        "doi": "10.1159/000370245",
+        "title": "Serious and Long-Term Adverse Events Associated with the Therapeutic and Cosmetic Use of Botulinum Toxin",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.abd.2024.04.007",
+        "title": "Adverse effects of the aesthetic use of botulinum toxin and dermal fillers on the face: a narrative review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/bjd.14674",
+        "title": "Foreign body reaction triggered by cytotoxic T lymphocyte-associated protein 4 blockade 25 years after dermal filler injection",
+        "year": 2016
+      },
+      {
+        "doi": "10.1517/13543784.16.2.209",
+        "title": "Use of botulinum toxins in cancer therapy",
+        "year": 2007
+      }
+    ],
+    "queries": [
+      "Does botulinum toxin injection carry risk of cancer or long-term adverse health effects?",
+      "Topical retinoid and tretinoin long-term safety and cancer risk in skin",
+      "Long-term safety of dermal filler injections adverse events and foreign body granuloma",
+      "Veterans Affairs Topical Tretinoin Chemoprevention trial results nonmelanoma skin cancer mortality",
+      "Laser skin resurfacing adverse effects long-term safety and risk of skin cancer",
+      "Dermal fillers and autoimmune disease cancer risk long-term complications",
+      "Retinyl palmitate photocarcinogenicity enhanced UV-induced skin tumors cosmetics",
+      "Microneedling and chemical peel procedures risk of skin cancer or tumor promotion",
+      "Botulinum toxin effects on muscle atrophy and central nervous system after long-term cosmetic use",
+      "Hyaluronic acid dermal filler mimicking tumor or interfering with cancer imaging and immunotherapy",
+      "botulinum toxin type A effect on tumor cells cancer growth inhibition or promotion",
+      "foreign body reaction to cosmetic injectable fillers associated lymphoma malignancy"
+    ],
+    "question": "Are anti aging treatments like botox, fillers, lasers,retinol,etc harmful to long term health? do they cause cancer?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/are-anti-aging-treatments-like-ee7ae319"
+  },
   "/critically-review-107554elife66226-as-a-a6ac0e8a": {
     "answered_at_utc": "2026-12-18T00:08:54.124Z",
     "first_seen_utc": "2026-12-18T00:14:44Z",
@@ -655,6 +751,39 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/the-study-wu-s-cai-1da36bf7"
+  },
+  "/verify-4-verbatim-citing-claims-809a338d": {
+    "answered_at_utc": "2026-12-18T01:53:11.621Z",
+    "first_seen_utc": "2026-12-18T01:55:28Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s10858-006-9070-5",
+        "title": "Magic-angle spinning solid-state NMR of a 144 kDa membrane protein complex: E. coli cytochrome bo3 oxidase",
+        "year": 2006
+      },
+      {
+        "doi": "10.1111/j.1399-3011.1986.tb01034.x",
+        "title": "Rapid and efficient method for the preparation of Fmoc‐amino acids starting from 9‐fluorenylmethanol",
+        "year": 1986
+      },
+      {
+        "doi": "10.1016/j.bbamem.2011.07.040",
+        "title": "Probing ground and excited states of phospholamban in model and native lipid membranes by magic angle spinning NMR spectroscopy",
+        "year": 2012
+      },
+      {
+        "doi": "10.1042/bj20130412",
+        "title": "SATP (YaaH), a succinate–acetate transporter protein in Escherichia coli",
+        "year": 2013
+      }
+    ],
+    "queries": [],
+    "question": "Verify 4 verbatim citing claims from Manu et al. (2019), Sci. Rep. 9:8225 (DOI: 10.1038/s41598-019-44461-3) against only the 4 cited DOIs below. Do NOT search for or read 10.1038/s41598-019-44461-3 itself (the citing quotes are verbatim); read only the 4 cited DOIs. For each, give concisely: (a) verdict (Supported, Partially supported, Contradicted, or Misattributed), (b) verbatim quotes with section/page, and (c) what the source actually reports. If any cited DOI is unavailable, state UNREADABLE IN FULL and do not guess.\n\n1. Discussion: \"Nonetheless, covariance processing improved dramatically the quality of the spectra of microcrystalline protein preparations [12] and large membrane proteins [37].\"\nCited Ref. 37: Frericks et al., J. Biomol. NMR 36, 55-71 (2006), DOI: 10.1007/s10858-006-9070-5.\n\n2. Methods (Sample preparation): \"The NAVL sample was synthesized and crystallized according to the preparations reported by Tenkortenaar et al. [40].\"\nCited Ref. 40: Ten Kortenaar et al., Int. J. Pept. Protein Res. 27, 398-400 (1986), DOI: 10.1111/j.1399-3011.1986.tb01034.x.\n\n3. Results: \"Due to the severe overlap or missing peaks, the resonance assignment of SLN has been challenging in spite of its small size and required several selectively labeled samples [22].\"\nCited Ref. 22: Gustavsson et al., Biochim. Biophys. Acta 1818, 146-153 (2012), DOI: 10.1016/j.bbamem.2011.07.040.\n\n4. Results: \"Finally, we compared the different processing methods on the [13C,13C]-DARR experiments carried out on the six-transmembrane domain SatP (Fig. S12) [18].\"\nCited Ref. 18: Sa-Pessoa et al., Biochem. J. 454, 585-595 (2013), DOI: 10.1042/BJ20130412.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-citing-claims-809a338d"
   },
   "/what-is-resulting-of-place-8d4100ed": {
     "answered_at_utc": "2026-12-18T00:19:20.632Z",
