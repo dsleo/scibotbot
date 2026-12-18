@@ -2212,5 +2212,58 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/what-open-question-in-mechanistic-bc36bd0b"
+  },
+  "/write-a-concise-quantitative-pharmacokinetic-02e807e3": {
+    "answered_at_utc": "2026-12-18T05:17:47.595Z",
+    "first_seen_utc": "2026-12-18T05:25:59Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.npep.2018.06.003",
+        "title": "Clearance kinetics of the VGF-derived neuropeptide TLQP-21",
+        "year": 2018
+      },
+      {
+        "doi": "10.1002/jps.23565",
+        "title": "On the Accuracy of a One-Compartment Approach for Determination of Drug Terminal Half-Life",
+        "year": 2013
+      },
+      {
+        "doi": "10.1002/jps.23396",
+        "title": "Prediction of Drug Terminal Half-Life and Terminal Volume of Distribution After Intravenous Dosing Based on Drug Clearance, Steady-State Volume of Distribution, and Physiological Parameters of the Body",
+        "year": 2013
+      },
+      {
+        "doi": "10.1023/a:1018943613122",
+        "title": "Physiological Parameters in Laboratory Animals and Humans",
+        "year": 1993
+      },
+      {
+        "doi": "10.1016/j.npep.2018.06.003",
+        "title": "Clearance kinetics of the VGF-derived neuropeptide TLQP-21",
+        "year": 2018
+      },
+      {
+        "doi": "10.1002/jps.23565",
+        "title": "On the Accuracy of a One-Compartment Approach for Determination of Drug Terminal Half-Life",
+        "year": 2013
+      },
+      {
+        "doi": "10.1002/jps.23396",
+        "title": "Prediction of Drug Terminal Half-Life and Terminal Volume of Distribution After Intravenous Dosing Based on Drug Clearance, Steady-State Volume of Distribution, and Physiological Parameters of the Body",
+        "year": 2013
+      },
+      {
+        "doi": "10.1023/a:1018943613122",
+        "title": "Physiological Parameters in Laboratory Animals and Humans",
+        "year": 1993
+      }
+    ],
+    "queries": [],
+    "question": "Write a concise quantitative pharmacokinetic critique (under 1,200 words) of Guo et al. (2018), Neuropeptides 71:97-103 (DOI: 10.1016/j.npep.2018.06.003) using ONLY that paper and the 3 cited PK DOIs below plus direct math. Do NOT search for supplementary files or other references. If any listed DOI is unavailable, state UNREADABLE IN FULL and do not guess.\n\nCited references to check:\n- Berezhkovskiy (2013), J. Pharm. Sci. 102:2082-2084 (DOI: 10.1002/jps.23565)\n- Berezhkovskiy (2013), J. Pharm. Sci. 102:1652-1660 (DOI: 10.1002/jps.23396)\n- Davies and Morris (1993), Pharm. Res. 10:1093-1095 (DOI: 10.1023/a:1018943613122)\n\nAudit the following quantitative PK claims in Guo et al. (2018) for i.v. bolus 125I-TLQP-21 (8.3 uCi, 40 ug) in 400 g rats with plasma volume forced to Vp = 12.5 mL:\n1. Clearance (CL) and terminal volume of distribution (Vt) consistency: Using the reported initial rate ki' = 0.71 /min (t1/2 = 0.97 min), terminal rate kt = 0.0063 /min (t1/2 = 110 min), MRT = 159 min, AUC(0-726 min) = 1.69e8 CPM min/mL, and Vp = 12.5 mL (31.25 mL/kg for a 400 g rat), recompute (a) scale-invariant CL = Vp / (AUC / Q0') and Vt = CL / kt from Fig. 1 and compare against the reported CL = 27.1 mL/kg/min and Vt = 4258 mL/kg (1.70 L per 400 g rat), and (b) direct dose/AUC clearance converting 8.3 uCi to DPM/CPM (at 70-100% gamma counting efficiency) divided by 1.69e8 CPM min/mL.\n2. Internal PK relations and physiological bounds: Check whether MRT = 1/kt = 159 min is valid for a two-compartment curve (vs. AUMC/AUC), whether Vt = 4258 mL/kg and CL = 27.1 mL/kg/min are physiologically plausible in a 400 g rat relative to renal/cardiac plasma flow in Davies and Morris (1993), and whether Berezhkovskiy (2013) supports the reported CL/Vt calculation.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/write-a-concise-quantitative-pharmacokinetic-02e807e3"
   }
 }
