@@ -6830,6 +6830,94 @@
     ],
     "url": "https://sci-bot.ru/nac-mitochondria-d12-anxiety-f93d240d"
   },
+  "/number-detection-in-video-ocr-bd87a737": {
+    "answered_at_utc": "2026-12-18T23:22:29.295Z",
+    "first_seen_utc": "2026-12-18T23:24:38Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/iccvw.2015.100",
+        "title": "Soccer Jersey Number Recognition Using Convolutional Neural Networks",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/ictbig64922.2024.10911385",
+        "title": "Automatic Number Plate Detection using Deep Learning and OCR",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/icme.2007.4284994",
+        "title": "A Real-Time Score Detection and Recognition Approach for Broadcast Basketball Video",
+        "year": 2007
+      },
+      {
+        "doi": "10.1007/s41870-023-01383-8",
+        "title": "A hybrid deep-based model for scene text detection and recognition in meter reading",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/icccnt61001.2024.10725878",
+        "title": "License Plate Detection using YOLO v8 and Performance Evaluation of EasyOCR, PaddleOCR and Tesseract",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/inmic64792.2024.11004392",
+        "title": "Benchmarking Performance Analysis of Optical Character Recognition Techniques",
+        "year": 2024
+      },
+      {
+        "doi": "10.4018/ijdcf.2020040102",
+        "title": "Reading Both Single and Multiple Digital Video Clocks Using Context-Aware Pixel Periodicity and Deep Learning",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/978-3-030-57115-3_5",
+        "title": "Real-Time Seven Segment Display Detection and Recognition Online System Using CNN",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s13198-025-02719-2",
+        "title": "Lightweight container number recognition based on deep learning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/tip.2016.2554321",
+        "title": "Text Detection, Tracking and Recognition in Video: A Comprehensive Survey",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.neucom.2023.126702",
+        "title": "A survey of text detection and recognition algorithms based on deep learning technology",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/access.2024.3375497",
+        "title": "Transforming Scene Text Detection and Recognition: A Multi-Scale End-to-End Approach With Transformer Framework",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11432-024-4235-6",
+        "title": "OCRBench: on the hidden mystery of OCR in large multimodal models",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "number detection and recognition in video frames using OCR versus deep learning",
+      "reading digits and scoreboard text from sports broadcast video using deep neural networks",
+      "video text spotting detection and recognition in videos exploiting temporal information survey",
+      "comparison of Tesseract EasyOCR and PaddleOCR engines accuracy and speed on scene text",
+      "digit recognition in video using spatio-temporal convolutional network with temporal consistency tracking",
+      "seven-segment digital display digit recognition deep learning for meter reading in video",
+      "video text detection and recognition survey deep learning methods for text in video frames",
+      "end-to-end scene text spotting transformer without post-processing character recognition",
+      "large vision language models versus OCR pipelines for reading text and numbers from images and video"
+    ],
+    "question": "Number detection in video. OCR vs AI vs Machine Learning",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/number-detection-in-video-ocr-bd87a737"
+  },
   "/option-trading-59c1bc1b": {
     "answered_at_utc": "2026-12-18T17:29:22.285Z",
     "first_seen_utc": "2026-12-18T17:32:03Z",
