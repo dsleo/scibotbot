@@ -5255,6 +5255,99 @@
     ],
     "url": "https://sci-bot.ru/in-early-onset-alzheimers-disease-a065d3ed"
   },
+  "/in-lectica-psychometric-system-there-e4f78e18": {
+    "answered_at_utc": "2026-12-18T21:59:49.259Z",
+    "first_seen_utc": "2026-12-18T22:03:33Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1080/10627197.2004.9652963",
+        "title": "The LAAS: A Computerized Scoring System for Small- and Large-Scale Developmental Assessments",
+        "year": 2004
+      },
+      {
+        "doi": "10.1023/b:jade.0000024541.84265.04",
+        "title": "Assessing Intellectual Development: Three Approaches, One Sequence",
+        "year": 2004
+      },
+      {
+        "doi": "10.1037/h0100589",
+        "title": "The construction and validation of a developmental test for stage identification: Two exploratory studies.",
+        "year": 2014
+      },
+      {
+        "doi": "10.1177/0013164495055006005",
+        "title": "Rasch Model Logits: Interpretation, Use, and Transformation",
+        "year": 1995
+      },
+      {
+        "doi": "10.1207/s15324818ame0104_7",
+        "title": "A General Form of Rasch's Extended Logistic Model for Partial Credit Scoring",
+        "year": 1988
+      },
+      {
+        "doi": "10.1080/17405620544000011",
+        "title": "The shape of development",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.cogdev.2006.10.005",
+        "title": "A cross-cultural validation of stage development: A Rasch re-analysis of longitudinal socio-moral reasoning data",
+        "year": 2007
+      },
+      {
+        "doi": "10.1177/014662167800200413",
+        "title": "Application of a Psychometric Rating Model to Ordered Categories Which Are Scored with Successive Integers",
+        "year": 1978
+      },
+      {
+        "doi": "10.1177/0013164409344532",
+        "title": "An Algorithm for Converting Ordinal Scale Measurement Data to Interval/Ratio Scale",
+        "year": 2009
+      },
+      {
+        "doi": "10.1080/13854040903074645",
+        "title": "Scoring Neuropsychological Tests Using the Rasch Model: An Illustrative Example With the Rey-Osterrieth Complex Figure",
+        "year": 2010
+      },
+      {
+        "doi": "10.3390/psych2040026",
+        "title": "Better Rating Scale Scores with Information–Based Psychometrics",
+        "year": 2020
+      },
+      {
+        "doi": "10.1177/2158244016659905",
+        "title": "Three Tales of Change",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s11092-025-09453-0",
+        "title": "Cultural sensitivity of early childhood assessments based on learning progressions: a Rasch person fit analysis",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "psychometric rating scale with letter indices and logit transformation for computing total score",
+      "Rasch model logit conversion of ordinal rating scale scores to interval scale",
+      "Lectical Assessment System Rasch logit scoring Lectica developmental assessment Dawson",
+      "Lectical levels scoring with letter indices quarters ordinal to interval Rasch calibration",
+      "hierarchical complexity Rasch scaling converting ordinal levels to interval logit scale developmental assessment",
+      "Lectica Lectical Assessment System logit scale interval measure calibration of developmental levels",
+      "Rasch partial credit model conversion table raw score to logit measure expected value of the ordinal score",
+      "the shape of development hierarchical complexity Rasch scaling uneven spacing between levels Dawson-Tunik Wilson Fischer",
+      "Rasch analysis of developmental levels showing unequal distance in logits between stages of hierarchical complexity",
+      "Lectical level scores with letter phases quarters of a level Rasch logit conversion interdisciplinary assessment of complex thinking",
+      "why composite developmental scores should be averaged in logit metric rather than ordinal level units nonlinear transformation",
+      "transformation of ordinal rating scale scores into linear Rasch measures conversion table non-linear relationship between raw scores and logit measures",
+      "computing a single developmental score from multiple scorable units with Rasch logit measures in the Lectical Assessment System"
+    ],
+    "question": "in LECTICA psychometric system there are generated a lot of numbers in the range up to 12, with letter indices equivalent to 0-3/4. this scale is not linear. they use 'logits' to calculate whole rating. how they calculate it?",
+    "topics": [
+      "Psychology",
+      "Education"
+    ],
+    "url": "https://sci-bot.ru/in-lectica-psychometric-system-there-e4f78e18"
+  },
   "/indoor-overheating-degree-b2b2b11f": {
     "answered_at_utc": "2026-12-18T14:44:17.343Z",
     "first_seen_utc": "2026-12-18T14:50:39Z",
