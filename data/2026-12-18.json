@@ -1,4 +1,99 @@
 {
+  "/ai-as-cybersecurity-attackers-a4a79100": {
+    "answered_at_utc": "2026-12-18T05:31:11.896Z",
+    "first_seen_utc": "2026-12-18T05:36:35Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.cose.2024.104077",
+        "title": "Unleashing offensive artificial intelligence: Automated attack technique code generation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/mis.2025.3610364",
+        "title": "Exploiting AI for Attacks: On the Interplay between Adversarial AI and Offensive AI",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.neunet.2025.107842",
+        "title": "Automated tactics planning for cyber attack and defense based on large language model agents",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/cars67163.2025.11337744",
+        "title": "Can Large Language Models Be Used to Conduct Attacks on Smart Home Devices?",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jisa.2020.102722",
+        "title": "Weaponized AI for cyber attacks",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/access.2025.3555500",
+        "title": "Lateral Phishing With Large Language Models: A Large Organization Comparative Study",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/bigdata62323.2024.10825007",
+        "title": "Generating Phishing Attacks and Novel Detection Algorithms in the Era of Large Language Models",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/mitp.2023.3275489",
+        "title": "Cybercrime and Privacy Threats of Large Language Models",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/acit58888.2023.10453752",
+        "title": "WormGPT: A Large Language Model Chatbot for Criminals",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/inmic64792.2024.11004322",
+        "title": "AI-Powered Cybercrime: A Survey on Emerging Threats, Tools & Techniques for Countermeasures",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/csr64739.2025.11130020",
+        "title": "Audio-deepfake: Generation Methods, Legitimate Applications and the Potential for Misuse",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/csr61664.2024.10679470",
+        "title": "Autonomous Cyberattack with Security-Augmented Generative Artificial Intelligence",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/trustcom66490.2025.00026",
+        "title": "AutoPentester: An LLM Agent-based Framework for Automated Pentesting",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/00396338.2026.2620282",
+        "title": "Weaponising AI: The New Cyber Attack Surface",
+        "year": 2026
+      },
+      {
+        "doi": "10.3390/sym12030410",
+        "title": "Artificial Intelligence in the Cyber Domain: Offense and Defense",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "How can artificial intelligence be used as an offensive weapon in cybersecurity attacks?",
+      "How capable are large language model agents at autonomously hacking websites and exploiting vulnerabilities without human intervention?",
+      "How effective are large language models at writing phishing emails compared with human-written phishing campaigns?",
+      "How are cybercriminals misusing large language models and dark web services like WormGPT and FraudGPT?",
+      "How are deepfake voice cloning and synthetic media used to commit fraud and impersonation in cyberattacks?",
+      "How do autonomous LLM-based agents perform automated penetration testing and exploit generation in cybersecurity?"
+    ],
+    "question": "Ai as cybersecurity attackers",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/ai-as-cybersecurity-attackers-a4a79100"
+  },
   "/ai-military-fb4ae159": {
     "answered_at_utc": "2026-12-18T03:52:11.479Z",
     "first_seen_utc": "2026-12-18T03:55:55Z",
@@ -359,6 +454,84 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/compare-synuclein-membrane-binding-claims-d210eb6f"
+  },
+  "/conduct-a-comprehensive-1500-word-a42ead20": {
+    "answered_at_utc": "2026-12-18T05:36:06.274Z",
+    "first_seen_utc": "2026-12-18T05:36:35Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s41027-022-00411-8",
+        "title": "Gender, Migration, and Precarity: A Case Study of Migrant Women Waste Pickers from Assam",
+        "year": 2022
+      },
+      {
+        "doi": "10.1177/0011392113484453",
+        "title": "Migrating against all the odds: International labour migration of Bangladeshi women",
+        "year": 2013
+      },
+      {
+        "doi": "10.1017/s0026749x16000810",
+        "title": "Cross-Border Intimacies: Marriage, migration, and citizenship in western India",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/14631369.2024.2391861",
+        "title": "Left behind or left out? Migrant brides’ worries for their children’s futures in cross-regional marriages in rural Haryana",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/09584935.2025.2530404",
+        "title": "Indian nurses in the Gulf: mobility capital, constraints and aspirations",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/19438192.2024.2401721",
+        "title": "Gender dynamics during COVID-19 and its impact on South Asian women migrants in GCC countries",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/09614524.2025.2585943",
+        "title": "Rewriting mobility: identifying the agency of women within the patriarchal structure of migration in Dhaka",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ajss.2023.02.001",
+        "title": "India's internal migrants and the first wave of COVID-19: The invisibility of female migrants",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/0966369x.2025.2513081",
+        "title": "Tracing the contours of care in South Asia: collective care, feminist entanglements and inquiry",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/09614524.2025.2552946",
+        "title": "Invisible labour, unequal burden: gender, institutions, and the unpaid care economy in India",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/19472498.2023.2228084",
+        "title": "South Asian migrations in global history: labour, laws and wayward lives",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/soc4.12289",
+        "title": "Women's Migration for Domestic Work and Cross‐Border Marriage in East and Southeast Asia: Reproducing Domesticity, Contesting Citizenship",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "Gender and labor migration from South Asia: women migrant workers and family structures",
+      "Care migration and transnational motherhood from South Asia to the Gulf",
+      "Cross-border bride migration and marriage migration from South Asia to India and the Gulf: dowry, citizenship and women's agency"
+    ],
+    "question": "Conduct a comprehensive 1,500-word literature review on the following topic: \"Gender, Migration, and Labor in Modern South Asia.\" Brief description of the mentioned topic: Globalization and labor migration have transformed gender roles and family structures. This theme examines the challenges and opportunities for women migrants. Include things like care migration and bride migration from South Asia. Cite two relevant case studies.",
+    "topics": [
+      "Humanities",
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/conduct-a-comprehensive-1500-word-a42ead20"
   },
   "/critically-review-101038s41467-023-39581-1477bce9": {
     "answered_at_utc": "2026-12-18T03:44:49.357Z",
@@ -1320,6 +1493,93 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/hepg2-entamoeba-histolytica-dbbc741d"
+  },
+  "/history-of-colombian-universities-providing-c05e77f8": {
+    "answered_at_utc": "2026-12-18T05:27:04.669Z",
+    "first_seen_utc": "2026-12-18T05:36:35Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/14767724.2025.2568471",
+        "title": "Pedagogy, memory, and higher education: contributions to restorative justice in Colombia",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10734-025-01485-1",
+        "title": "Higher education in prison: a comparative policy analysis of five countries",
+        "year": 2025
+      },
+      {
+        "doi": "10.1590/s0103-49792017000300010",
+        "title": "LA RESOCIALIZACIÓN COMO FIN DE LA PENA – una frustración en el sistema penitenciario y carcelario colombiano",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/978-3-030-86830-7",
+        "title": "Histories and Philosophies of Carceral Education",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s11159-021-09911-z",
+        "title": "Critical storytelling from behind invisible bars: Undergraduates and inmates write their way out",
+        "year": 2021
+      },
+      {
+        "doi": "10.1590/s2175-62362013000100003",
+        "title": "Educación contra corriente en las cárceles latinoamericanas: la enseñanza vs el castigo",
+        "year": 2013
+      },
+      {
+        "doi": "10.1080/13642987.2019.1601084",
+        "title": "Exercising fundamental rights in punitive conditions: education in Spanish prisons",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/13603116.2018.1426050",
+        "title": "Inclusion and social exclusion issues in university education in prison: considerations based on the Italian and Spanish experiences",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/15564886.2020.1827110",
+        "title": "Responding to COVID-19 in Latin American Prisons: The Cases of Argentina, Chile, Colombia, and Mexico",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.ijedro.2024.100386",
+        "title": "Drivers of adult educational engagement in Ecuadorian prisons: A gender perspective",
+        "year": 2024
+      },
+      {
+        "doi": "10.1086/701435",
+        "title": "Increasing Higher Education Access: Supply, Sorting, and Outcomes in Colombia",
+        "year": 2019
+      },
+      {
+        "doi": "10.1177/0032885519875074",
+        "title": "Studying for a University Degree in Penitentiary Centers in Spain: Challenges and Difficulties From the Internee’s Perspective",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "University education programs in prisons in Colombia, access to higher education for incarcerated people",
+      "History of higher education in Colombian penitentiary institutions, prison education policy",
+      "Higher education in prisons in Latin America and Colombia, universities teaching inside penitentiary institutions",
+      "Educational programs for prisoners in Colombia and their role in resocialization and reintegration",
+      "University teaching inside Colombian prisons, incarcerated students' experiences of higher education and emancipation",
+      "Educational model for the prison population in Colombia, Ministry of National Education policy on education in penitentiary establishments",
+      "University legal clinics and human rights work with prisoners in Colombia, university prison groups and public interest law",
+      "Comparative analysis of prison education policies in Latin American countries and the right to education of incarcerated persons",
+      "Colombian universities' social projection and social responsibility programmes offering courses to inmates in prisons",
+      "University extension programmes inside prisons in Argentina and Latin America, university-in-prison experiences and their history",
+      "Historical development of education inside Colombian penitentiaries, from religious instruction and literacy to formal schooling",
+      "Expansion of higher education access in Colombia and persistent inequalities for marginalised populations"
+    ],
+    "question": "History of Colombian universities providing access to educational opportunities in prisons",
+    "topics": [
+      "Education",
+      "History"
+    ],
+    "url": "https://sci-bot.ru/history-of-colombian-universities-providing-c05e77f8"
   },
   "/in-101021acschemrev7b00570-perturbations-of-native-3c642210": {
     "answered_at_utc": "2026-12-18T05:02:12.808Z",
