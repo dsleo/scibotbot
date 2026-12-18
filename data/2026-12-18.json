@@ -95,6 +95,79 @@
     ],
     "url": "https://sci-bot.ru/are-anti-aging-treatments-like-ee7ae319"
   },
+  "/compare-synuclein-membrane-binding-claims-d210eb6f": {
+    "answered_at_utc": "2026-12-18T02:38:02.417Z",
+    "first_seen_utc": "2026-12-18T02:45:01Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/ncomms4827",
+        "title": "Direct observation of the three regions in α-synuclein that determine its membrane-bound behaviour",
+        "year": 2014
+      },
+      {
+        "doi": "10.1038/srep27125",
+        "title": "Structural Ensembles of Membrane-bound α-Synuclein Reveal the Molecular Determinants of Synaptic Vesicle Affinity",
+        "year": 2016
+      },
+      {
+        "doi": "10.1038/ncomms12563",
+        "title": "Structural basis of synaptic vesicle assembly promoted by α-synuclein",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.febslet.2011.10.006",
+        "title": "The mode of α-synuclein binding to membranes depends on lipid composition and lipid to protein ratio",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.bpj.2008.12.3940",
+        "title": "The Influence of Vesicle Size and Composition on α-Synuclein Structure and Stability",
+        "year": 2009
+      },
+      {
+        "doi": "10.1021/bi900114z",
+        "title": "α-Synuclein Binds Large Unilamellar Vesicles as an Extended Helix",
+        "year": 2009
+      },
+      {
+        "doi": "10.1021/acs.jpcb.1c01281",
+        "title": "Membrane Interactions of α-Synuclein Revealed by Multiscale Molecular Dynamics Simulations, Markov State Models, and NMR",
+        "year": 2021
+      },
+      {
+        "doi": "10.1021/jp3106666",
+        "title": "Assessment of the Use of NMR Chemical Shifts as Replica-Averaged Structural Restraints in Molecular Dynamics Simulations to Characterize the Dynamics of Proteins",
+        "year": 2013
+      },
+      {
+        "doi": "10.1038/s41598-019-57023-4",
+        "title": "The N-terminal Acetylation of α-Synuclein Changes the Affinity for Lipid Membranes but not the Structural Properties of the Bound State",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s42003-025-08622-7",
+        "title": "Lipid packing defects are necessary and sufficient for membrane binding of α-synuclein",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.bpj.2024.09.019",
+        "title": "Folding of N-terminally acetylated α-synuclein upon interaction with lipid membranes",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "How do lipid composition, vesicle curvature, and protein-to-lipid ratio change the membrane-bound structure and helix boundaries of alpha-synuclein?",
+      "chemical shift restrained ensemble molecular dynamics alpha-synuclein membrane anchor number of NMR restraints and root mean square deviation",
+      "Does N-terminal acetylation of alpha-synuclein change its affinity for lipid membranes or the structural properties of the membrane-bound state?"
+    ],
+    "question": "Compare α-synuclein membrane-binding claims in 10.1038/ncomms4827, 10.1038/srep27125 and 10.1038/ncomms12563. Table: lipid composition, vesicle/micelle type and size, protein:lipid ratio, protein concentration, temperature, method (CEST, MAS ssNMR, PRE, MD), residue boundaries claimed for anchor/sensor/C-terminus, bound fraction if measured, ensemble RMSD and restraint counts. Then answer: are the three papers' boundaries quantitatively consistent once conditions differ, or do they describe different states? Quote the exact sentences defining each boundary and the threshold/criterion used.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/compare-synuclein-membrane-binding-claims-d210eb6f"
+  },
   "/critically-review-107554elife66226-as-a-a6ac0e8a": {
     "answered_at_utc": "2026-12-18T00:08:54.124Z",
     "first_seen_utc": "2026-12-18T00:14:44Z",
