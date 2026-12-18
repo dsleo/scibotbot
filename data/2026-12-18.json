@@ -210,6 +210,99 @@
     ],
     "url": "https://sci-bot.ru/electrolyte-for-zinc-bromine-battery-ece43945"
   },
+  "/find-the-best-resources-papers-ccdcee58": {
+    "answered_at_utc": "2026-12-18T00:33:45.648Z",
+    "first_seen_utc": "2026-12-18T00:34:39Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.neuroimage.2010.07.073",
+        "title": "Encoding and decoding in fMRI",
+        "year": 2011
+      },
+      {
+        "doi": "10.1093/cercor/bhx268",
+        "title": "Neural Encoding and Decoding with Deep Learning for Dynamic Natural Vision",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.neuroimage.2008.11.007",
+        "title": "Machine learning classifiers and fMRI: A tutorial overview",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.eng.2019.03.010",
+        "title": "Brain Encoding and Decoding in fMRI with Bidirectional Deep Generative Models",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.neuroimage.2018.04.053",
+        "title": "Transferring and generalizing deep-learning-based neural encoding models across subjects",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.neunet.2025.108029",
+        "title": "On the application of neural networks for structured domains to fMRI data",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.scib.2024.02.035",
+        "title": "Enhancing neural encoding models for naturalistic perception with a multi-level integration of deep neural networks and cortical networks",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41597-026-06591-y",
+        "title": "CNeuroMod-THINGS, a densely-sampled fMRI dataset for visual neuroscience",
+        "year": 2026
+      },
+      {
+        "doi": "10.1093/scan/nsaa057",
+        "title": "Tools of the Trade Multivoxel pattern analysis in fMRI: a practical introduction for social and affective neuroscientists",
+        "year": 2020
+      },
+      {
+        "doi": "10.1093/bib/bbaa355",
+        "title": "Deep learning approaches for neural decoding across architectures and recording modalities",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41586-026-10150-1",
+        "title": "Compact deep neural network models of the visual cortex",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/s41593-023-01458-6",
+        "title": "Bayesian encoding and decoding as distinct perspectives on neural coding",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Encoding and decoding in fMRI: foundational review of model-based analysis of neuroimaging data",
+      "deep neural networks for brain encoding and decoding: a survey of methods for vision, language and audio",
+      "brain encoding models for naturalistic stimuli survey of deep learning approaches predicting fMRI responses to video and speech",
+      "Algonauts challenge predicting fMRI responses to natural scenes videos deep neural networks benchmark",
+      "survey of deep learning methods for brain encoding and decoding across vision audition and language modalities",
+      "Algonauts Project challenge explaining the human brain with computational and mathematical models of natural scenes",
+      "tutorial on multivariate pattern analysis and encoding models for fMRI data analysis with practical code examples",
+      "review of deep learning based encoding models of the human brain in naturalistic settings across vision audition and language",
+      "recent advances and open challenges in using artificial neural networks to predict brain responses to naturalistic video and language",
+      "fMRI dataset recorded while participants played a video game to study naturalistic brain activity and event-related responses",
+      "open source Python toolbox for voxelwise encoding model estimation and fMRI decoding with ridge regression and cross-validation",
+      "progress and challenges in fMRI-based brain decoding with deep learning and generative models review",
+      "comparing feature spaces from pretrained deep neural networks for predicting fMRI responses to naturalistic video stimuli",
+      "Courtois NeuroMod project large-scale individual fMRI dataset naturalistic movies and video games",
+      "large language models and transformers as encoding models of brain activity during naturalistic language and movie comprehension",
+      "predicting fMRI responses to movies using combined vision audio and language model features multimodal encoding model",
+      "survey of methods for reconstructing seen images and language from fMRI brain activity with deep learning",
+      "Brain-Score benchmarking neural network models against brain responses across vision language and audition"
+    ],
+    "question": "Find the best resources (papers, books, or courses) that explain fMRI brain encoding and decoding models, from foundational concepts to modern deep learning approaches. Prioritize:\n1. A single, clearest foundational paper defining encoding vs decoding in fMRI\n2. A recent survey covering deep neural networks for brain encoding/decoding (vision, audio, language, multimodal)\n3. A hands-on tutorial or course with code\n\nFor each resource give: title, authors, year, venue/DOI or arXiv link, why it's recommended, and a suggested reading order. Context: I'm preparing for a brain encoding challenge where the goal is predicting fMRI activity from video game gameplay (video, audio, actions, events).",
+    "topics": [
+      "Neuroscience",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/find-the-best-resources-papers-ccdcee58"
+  },
   "/what-is-resulting-of-place-8d4100ed": {
     "answered_at_utc": "2026-12-18T00:19:20.632Z",
     "first_seen_utc": "2026-12-18T00:24:45Z",
