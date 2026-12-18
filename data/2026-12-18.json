@@ -3824,6 +3824,86 @@
     ],
     "url": "https://sci-bot.ru/in-early-onset-alzheimers-disease-a065d3ed"
   },
+  "/indoor-overheating-degree-b2b2b11f": {
+    "answered_at_utc": "2026-12-18T14:44:17.343Z",
+    "first_seen_utc": "2026-12-18T14:50:39Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/j.enbuild.2023.113170",
+        "title": "Overheating calculation methods, criteria, and indicators in European regulation for residential buildings",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.buildenv.2025.114094",
+        "title": "Interior accumulated thermal overload (IATO): A novel indoor temperature-based metric for assessing heat-related mortality through building simulations",
+        "year": 2026
+      },
+      {
+        "doi": "10.1080/19401493.2023.2276711",
+        "title": "An empirical review of methods to assess overheating in buildings in the context of changes to extreme heat events",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.enbuild.2012.06.015",
+        "title": "A review of indices for the long-term evaluation of the general thermal comfort conditions in buildings",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.buildenv.2017.06.031",
+        "title": "The impact of climate change on the overheating risk in dwellings—A Dutch case study",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.buildenv.2023.110124",
+        "title": "Evaluating thermal resilience of building designs using building performance simulation – A review of existing practices",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.enbuild.2021.110869",
+        "title": "Resilient cooling of buildings to protect against heat waves and power outages: Key concepts and definition",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.buildenv.2023.110806",
+        "title": "Ten questions concerning thermal resilience of buildings and occupants for climate adaptation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.enbuild.2020.110360",
+        "title": "A new methodology of evaluation of overheating in buildings",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.enpol.2013.01.030",
+        "title": "Methods for assessing domestic overheating for future building regulation compliance",
+        "year": 2013
+      },
+      {
+        "doi": "10.1080/00038628.2017.1300130",
+        "title": "Experimental validation of simulation and measurement-based overheating assessment approaches for residential buildings",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s12273-022-0967-z",
+        "title": "A method of determining typical meteorological year for evaluating overheating performance of passive buildings",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "indoor overheating degree-hours as a metric for assessing overheating risk in buildings",
+      "indoor overheating degree IOD ambient warmness degree overheating escalation factor climate change overheating risk index",
+      "review of time-integrated overheating evaluation methods for residential buildings in Western Europe degree-hours indicators",
+      "impact of climate change on overheating risk in Dutch dwellings indoor overheating degree ambient warmness degree escalation factor",
+      "resilient cooling of buildings to protect against heat waves and power outages key concepts and definition",
+      "applying the indoor overheating degree metric to evaluate residential building overheating under future climate scenarios"
+    ],
+    "question": "\"indoor overheating degree\"",
+    "topics": [
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/indoor-overheating-degree-b2b2b11f"
+  },
   "/influence-of-alcohol-on-person-6018b3f8": {
     "answered_at_utc": "2026-12-18T00:59:09.911Z",
     "first_seen_utc": "2026-12-18T01:05:01Z",
@@ -5592,6 +5672,85 @@
     ],
     "url": "https://sci-bot.ru/segmentation-of-a-symbol-stream-2927eb06"
   },
+  "/sequential-displacement-coded-positioner-d804dfd8": {
+    "answered_at_utc": "2026-12-18T14:41:26.834Z",
+    "first_seen_utc": "2026-12-18T14:50:39Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1088/0960-1317/10/4/305",
+        "title": "Compact and precise positioner based on the Inchworm principle",
+        "year": 2000
+      },
+      {
+        "doi": "10.1063/1.1149794",
+        "title": "A high resolution long travel friction-drive micropositioner with programmable step size",
+        "year": 1999
+      },
+      {
+        "doi": "10.1016/j.sna.2019.04.006",
+        "title": "Stepping piezoelectric actuators with large working stroke for nano-positioning systems: A review",
+        "year": 2019
+      },
+      {
+        "doi": "10.3390/act4040217",
+        "title": "Design and Characterization of a High-Precision Digital Electromagnetic Actuator with Four Discrete Positions",
+        "year": 2015
+      },
+      {
+        "doi": "10.1088/1742-6596/986/1/012002",
+        "title": "Improvement of absolute positioning of precision stage based on cooperation the zero position pulse signal and incremental displacement signal",
+        "year": 2018
+      },
+      {
+        "doi": "10.1063/1.4983034",
+        "title": "A high accuracy algorithm of displacement measurement for a micro-positioning stage",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/84.846702",
+        "title": "Microelectromechanical digital-to-analog converters of displacement for step motion actuators",
+        "year": 2000
+      },
+      {
+        "doi": "10.1143/jjap.38.l593",
+        "title": "A Digital-to-Analog Converter of Displacement by an Integrated Micromechanism",
+        "year": 1999
+      },
+      {
+        "doi": "10.1109/tie.2013.2290755",
+        "title": "Development of a Control Module for a Digital Electromagnetic Actuators Array",
+        "year": 2014
+      },
+      {
+        "doi": "10.1109/memsys.2007.4433126",
+        "title": "12-bit microelectromechanical digital-to-analog converter of displacement: Design, fabrication and characterization",
+        "year": 2007
+      },
+      {
+        "doi": "10.1063/1.1142526",
+        "title": "A spring-guided micropositioner with linearized subnanometer resolution",
+        "year": 1991
+      },
+      {
+        "doi": "10.1016/j.ymssp.2019.106360",
+        "title": "A novel bidirectional complementary-type inchworm actuator with parasitic motion based clamping",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "sequential displacement-coded positioner for precise micro-positioning",
+      "digital displacement coded actuator discrete step positioner binary coded actuation",
+      "inchworm piezoelectric actuator sequential clamping and extension steps for long range nanopositioning",
+      "absolute position encoding of a stepping positioner by counting discrete displacement increments without an encoder",
+      "array of digital actuators as a displacement digital-to-analog converter producing coded multi-level positions"
+    ],
+    "question": "sequential displacement-coded positioner",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/sequential-displacement-coded-positioner-d804dfd8"
+  },
   "/special-behaviour-of-half-bridge-9d3f730e": {
     "answered_at_utc": "2026-12-18T11:34:10.167Z",
     "first_seen_utc": "2026-12-18T13:21:10Z",
@@ -7337,6 +7496,110 @@
       "Psychology"
     ],
     "url": "https://sci-bot.ru/what-is-resulting-of-place-8d4100ed"
+  },
+  "/what-is-the-effect-of-35a3d8cd": {
+    "answered_at_utc": "2026-12-18T14:46:51.000Z",
+    "first_seen_utc": "2026-12-18T14:50:39Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s11145-025-10648-6",
+        "title": "The impact of reading time constraints on text comprehension and eye movements",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/10888438.2025.2612649",
+        "title": "Testing the Speed-Accuracy Trade-Off in Reading: Effects of Reading Speed on Comprehension and Eye Movements",
+        "year": 2026
+      },
+      {
+        "doi": "10.1080/0270271960170201",
+        "title": "THE CONDITIONS OF FLOW IN READING: TWO STUDIES OF OPTIMAL EXPERIENCE",
+        "year": 1996
+      },
+      {
+        "doi": "10.3389/fpsyg.2018.02542",
+        "title": "Measuring Optimal Reading Experiences: The Reading Flow Short Scale",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.learninstruc.2018.12.006",
+        "title": "Text difficulty, topic interest, and mind wandering during reading",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/17470218.2015.1107109",
+        "title": "On the influence of re-reading on mind wandering",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/00220973.2020.1751578",
+        "title": "TL;DR: Longer Sections of Text Increase Rates of Unintentional Mind-Wandering",
+        "year": 2020
+      },
+      {
+        "doi": "10.1177/0018720815617395",
+        "title": "The Effects of Varying Break Length on Attention and Time on Task",
+        "year": 2015
+      },
+      {
+        "doi": "10.1111/lit.12152",
+        "title": "The pleasures of reading non‐fiction",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s11145-020-10112-7",
+        "title": "What’s your pleasure? exploring the predictors of leisure reading for fiction and nonfiction",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41539-023-00160-3",
+        "title": "Using a willingness to wait design to assess how readers value text",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/00131857.2025.2486651",
+        "title": "Negotiating attention: An ecology of reading in the digital age",
+        "year": 2025
+      },
+      {
+        "doi": "10.1002/rrq.404",
+        "title": "Reading Volume and Reading Achievement: A Review of Recent Research",
+        "year": 2021
+      },
+      {
+        "doi": "10.1111/lnc3.12412",
+        "title": "Mind wandering during reading: An interdisciplinary and integrative review of psychological, computing, and intervention research and theory",
+        "year": 2021
+      },
+      {
+        "doi": "10.1075/ssol.4.1.05kui",
+        "title": "Exploring absorbing reading experiences",
+        "year": 2014
+      },
+      {
+        "doi": "10.1080/0163853x.2020.1857619",
+        "title": "Lost in a Story, Detached from the Words",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "How does the length of a reading session affect reading comprehension and sustained attention during reading?",
+      "Flow state and absorption during reading: how readers enter flow and how it relates to reading enjoyment and comprehension",
+      "Does sustained attention decline over time during a long reading session, and how does mind wandering during reading affect comprehension?",
+      "Time-on-task fatigue effect on reading comprehension and attention across a long reading session and the benefits of breaks",
+      "Differences between fiction and non-fiction reading in enjoyment, engagement, absorption and comprehension",
+      "Why do readers enjoy difficult literary fiction? Processing effort, aesthetic appreciation and absorption in literary versus popular texts",
+      "What conditions and antecedents help a reader enter a flow state during reading, such as interest, challenge-skill balance and freedom from distraction?",
+      "Does attention and reading speed decline over the course of reading a long text, measured with eye movements or reading times?",
+      "How does immersion and narrative engagement develop over the course of reading a text, and does it take time to become absorbed in a story?"
+    ],
+    "question": "What is the effect of reading session length on reading comprehension and enjoyment for various types of books, e.g. classics and science/non-fiction. How does focus vary over the course of a reading session and how does one enter the flow state.",
+    "topics": [
+      "Psychology",
+      "Education"
+    ],
+    "url": "https://sci-bot.ru/what-is-the-effect-of-35a3d8cd"
   },
   "/what-is-the-original-species-dadcce88": {
     "answered_at_utc": "2026-12-18T06:29:02.279Z",
