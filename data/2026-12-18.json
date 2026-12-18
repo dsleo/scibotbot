@@ -984,6 +984,84 @@
     ],
     "url": "https://sci-bot.ru/can-you-give-me-15-2d2751b0"
   },
+  "/compare-101016jjmb2025169466-with-its-corrigendum-934af43a": {
+    "answered_at_utc": "2026-12-18T13:28:33.924Z",
+    "first_seen_utc": "2026-12-18T13:30:47Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jmb.2025.169466",
+        "title": "Protein Kinase A Phosphorylates a Conformationally High-energy State of Raf Kinase Inhibitory Protein",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jmb.2025.169466",
+        "title": "Protein Kinase A Phosphorylates a Conformationally High-energy State of Raf Kinase Inhibitory Protein",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jmr.2014.10.010",
+        "title": "Effects of J couplings and unobservable minor states on kinetics parameters extracted from CEST data",
+        "year": 2014
+      },
+      {
+        "doi": "10.1021/jp311109u",
+        "title": "Measurement of Proton Chemical Shifts in Invisible States of Slowly Exchanging Protein Systems by Chemical Exchange Saturation Transfer",
+        "year": 2012
+      },
+      {
+        "doi": "10.1002/anie.201511711",
+        "title": "Rapid Determination of Fast Protein Dynamics from NMR Chemical Exchange Saturation Transfer Data",
+        "year": 2016
+      },
+      {
+        "doi": "10.1002/cmr.a.21387",
+        "title": "Common problems and artifacts encountered in solution‐state <scp>NMR</scp> experiments",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/07391102.1987.10507664",
+        "title": "New Modification of Model-Free Approach to Analysis of Nuclear Magnetic Relaxation Data in Proteins",
+        "year": 1987
+      },
+      {
+        "doi": "10.1016/j.jmr.2005.08.017",
+        "title": "Rectifying system-specific errors in NMR relaxation measurements",
+        "year": 2006
+      },
+      {
+        "doi": "10.1021/jp400797y",
+        "title": "NMR Relaxation in Proteins with Fast Internal Motions and Slow Conformational Exchange: Model-Free Framework and Markov State Simulations",
+        "year": 2013
+      },
+      {
+        "doi": "10.1002/(sici)1097-0134(199708)28:4<481::aid-prot3>3.0.co;2-d",
+        "title": "Accuracy and precision of NMR relaxation experiments and MD simulations for characterizing protein dynamics",
+        "year": 1997
+      },
+      {
+        "doi": "10.1021/ar010020l",
+        "title": "Molecular Dynamics and NMR Spin Relaxation in Proteins",
+        "year": 2001
+      },
+      {
+        "doi": "10.1021/jacs.4c10208",
+        "title": "Correction to “Structural Mass Spectrometry Captures Residue-Resolved Comprehensive Conformational Rearrangements of a G Protein-Coupled Receptor”",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Journal of Molecular Biology article with corrigendum on protein dynamics NMR CEST ModelFree relaxation",
+      "Corrigendum to a Journal of Molecular Biology research article on NMR chemical exchange saturation transfer and Lipari-Szabo model-free analysis of a protein",
+      "common errors and inconsistencies in reported protein NMR CEST exchange parameters and model-free order parameters, and how corrections change conclusions",
+      "Journal of Molecular Biology corrigendum notice correcting a protein NMR paper's table values, sample concentrations and PDB accession codes"
+    ],
+    "question": "Compare 10.1016/j.jmb.2025.169466 with its corrigendum 10.1016/j.jmb.2026.170016. List what the corrigendum changed, then check the corrected version for remaining internal inconsistencies you can verify from text/SI: residue numbering vs sequence length, CEST Table 1 vs profiles, ModelFree table completeness, concentrations, PDB codes cited. Quote both versions where they differ. Distinguish typographical issues from ones affecting conclusions.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/compare-101016jjmb2025169466-with-its-corrigendum-934af43a"
+  },
   "/compare-synuclein-membrane-binding-claims-d210eb6f": {
     "answered_at_utc": "2026-12-18T02:38:02.417Z",
     "first_seen_utc": "2026-12-18T02:45:01Z",
