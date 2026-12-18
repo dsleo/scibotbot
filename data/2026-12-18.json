@@ -5588,6 +5588,91 @@
     ],
     "url": "https://sci-bot.ru/papers-describing-the-gastrointestinal-digestion-17d04b80"
   },
+  "/pci-express-60-base-specification-4a55d8fd": {
+    "answered_at_utc": "2026-12-18T17:51:32.446Z",
+    "first_seen_utc": "2026-12-18T17:52:25Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/mm.2020.3039925",
+        "title": "PCI Express 6.0 Specification: A Low-Latency, High-Bandwidth, High-Reliability, and Cost-Effective Interconnect With 64.0 GT/s PAM-4 Signaling",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/hoti59126.2023.00015",
+        "title": "Pipelined and Partitionable Forward Error Correction and Cyclic Redundancy Check Circuitry Implementation for PCI Express® 6.0",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/iscaie57739.2023.10165160",
+        "title": "Paving the Way for 64 Gbps PCIe 6.0 End to End Physical Link Compliance in Multi-board Digital System",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/lamc59011.2023.10375599",
+        "title": "PCIe Gen6 Physical Layer Equalization Tuning by Using Unsupervised and Supervised Machine Learning Techniques",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/mm.2023.3328832",
+        "title": "Pipelined and Partitionable Forward Error Correction and Cyclic Redundancy Check Circuitry Implementation for PCI Express 6.0 and Compute Express Link 3.0",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/vlsitechnologyandcir46783.2024.10631462",
+        "title": "A 4.6pJ/b 64Gb/s Transceiver Enabling PCIe 6.0 and CXL 3.0 in Intel 3 CMOS Technology",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/epeps53828.2022.9947183",
+        "title": "Crosstalk Analysis for PCIe 6.0 (PAM4) Under Different Transmitter Conditions",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/epeps61853.2024.10753949",
+        "title": "PCIe Gen 6.0 SSD Receiver PAM-4 SI Analysis Based on End-Port Time-domain Measurements for Unknown System Channel",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/emcsipi50001.2023.10241720",
+        "title": "Transmission Line Intra-pair Skew Analysis and Management on PCIe 6.0",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/spi52361.2021.9505209",
+        "title": "Generalized ccICN (component contribution Integrated Crosstalk Noise) for PAM-N",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/impact67645.2025.11281776",
+        "title": "Signal Integrity Considerations for Breakout Routing and Via Stub in 128 Gbps PCIe 7.0 Channels",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/a-sscc60305.2024.10849120",
+        "title": "A 45-fsrms Accumulated Jitter PLL Using Advanced Design Techniques for PCIe Gen6 Reference Clock Generation in 2 nm MBCFET Technology",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/epeps61853.2024.10754021",
+        "title": "Fan-Out Region Crosstalk Optimization of High-Density PCIe 6.0 SMT Connectors",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "PCI Express 6.0 specification PAM4 signaling 64 GT/s FLIT mode forward error correction",
+      "64 GT/s PCIe 6.0 link training equalization adaptation retimer channel reach signal integrity",
+      "Integrity and Data Encryption PCI Express IDE security protocol performance overhead latency",
+      "Compute Express Link 3.0 using PCI Express 6.0 physical layer flit mode for cache coherent interconnect",
+      "PCI Express 7.0 128 GT/s PAM4 next generation interconnect roadmap beyond 64 GT/s",
+      "system level evaluation of PCIe 6.0 flit mode link layer retry bandwidth efficiency and latency simulation"
+    ],
+    "question": "PCI Express 6.0 base Specification",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/pci-express-60-base-specification-4a55d8fd"
+  },
   "/pedagogical-practice-and-prison-abolition-1e2d6239": {
     "answered_at_utc": "2026-12-18T03:21:16.617Z",
     "first_seen_utc": "2026-12-18T03:25:10Z",
