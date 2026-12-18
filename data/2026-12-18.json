@@ -1385,6 +1385,88 @@
     ],
     "url": "https://sci-bot.ru/find-the-best-resources-papers-ccdcee58"
   },
+  "/for-101038s41467-019-08655-7-d2611f00": {
+    "answered_at_utc": "2026-12-18T06:05:51.737Z",
+    "first_seen_utc": "2026-12-18T06:15:57Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41467-019-08655-7",
+        "title": "Globally correlated conformational entropy underlies positive and negative cooperativity in a kinase’s enzymatic cycle",
+        "year": 2019
+      },
+      {
+        "doi": "10.1126/sciadv.abo0696",
+        "title": "ATP-competitive inhibitors modulate the substrate binding cooperativity of a kinase by altering its conformational entropy",
+        "year": 2022
+      },
+      {
+        "doi": "10.1073/pnas.1102701108",
+        "title": "Dynamically committed, uncommitted, and quenched states encoded in protein kinase A revealed by NMR spectroscopy",
+        "year": 2011
+      },
+      {
+        "doi": "10.7554/elife.66226",
+        "title": "Structural basis for allosteric control of the SERCA-Phospholamban membrane complex by Ca2+ and phosphorylation",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41467-023-39581-4",
+        "title": "AI-designed NMR spectroscopy RF pulses for fast acquisition at high and ultra-high magnetic fields",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/ncomms4827",
+        "title": "Direct observation of the three regions in α-synuclein that determine its membrane-bound behaviour",
+        "year": 2014
+      },
+      {
+        "doi": "10.7554/elife.66226",
+        "title": "Structural basis for allosteric control of the SERCA-Phospholamban membrane complex by Ca2+ and phosphorylation",
+        "year": 2021
+      },
+      {
+        "doi": "10.1002/1873-3468.13086",
+        "title": "Structural biology data archiving – where we are and what lies ahead",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/ncomms10882",
+        "title": "Data publication with the structural biology data grid supports live analysis",
+        "year": 2016
+      },
+      {
+        "doi": "10.1038/s41597-023-02879-5",
+        "title": "The 100-protein NMR spectra dataset: A resource for biomolecular NMR data analysis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10858-008-9221-y",
+        "title": "BioMagResBank (BMRB) as a partner in the Worldwide Protein Data Bank (wwPDB): new policies affecting biomolecular NMR depositions",
+        "year": 2008
+      },
+      {
+        "doi": "10.1039/c7np00064b",
+        "title": "The value of universally available raw NMR data for transparency, reproducibility, and integrity in natural product research",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "data availability and deposition of raw NMR spectra, peak lists and molecular dynamics trajectories in structural biology publications",
+      "protein kinase A conformational entropy methyl order parameters relaxation dispersion eLife 2021 study of kinase dynamics",
+      "unphosphorylated and phosphorylated protein kinase A activation loop dynamics NMR residual dipolar couplings eLife",
+      "eLife 2021 article reporting NMR chemical shift covariance analysis and ITC of kinase allostery with molecular dynamics simulations and deposited data",
+      "conformational dynamics of the PKA catalytic subunit bound to regulatory subunit and inhibitor studied by methyl NMR and molecular dynamics with data deposited in public repository",
+      "pulse sequence code and analysis scripts deposited on GitHub with raw NMR data in BMRB for a biomolecular NMR study of protein dynamics",
+      "allosteric mutation Y204A in protein kinase A quenches conformational exchange and lowers binding cooperativity studied by NMR, ITC and molecular dynamics",
+      "study published in eLife investigating enzyme or kinase function with NMR relaxation experiments, isothermal titration calorimetry and molecular dynamics simulations, with data deposited in public repositories"
+    ],
+    "question": "For 10.1038/s41467-019-08655-7, 10.1126/sciadv.abo0696, 10.1073/pnas.1102701108, 10.7554/eLife.66226, 10.1038/s41467-023-39581-4 and 10.1038/ncomms4827: quote each paper's data/code availability statement verbatim, and list what is actually deposited (PDB, BMRB, repository DOI, GitHub) vs \"available on request\" vs not mentioned — separately for raw NMR spectra/FIDs, processed peak lists, ITC thermograms, fitting code, and MD trajectories/topologies. Do not infer availability beyond the statements and deposits you can identify.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/for-101038s41467-019-08655-7-d2611f00"
+  },
   "/genetics-of-tilapia-9d5fb3c4": {
     "answered_at_utc": "2026-12-18T03:58:30.114Z",
     "first_seen_utc": "2026-12-18T04:05:12Z",
@@ -2020,6 +2102,123 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/influence-of-alcohol-on-person-6018b3f8"
+  },
+  "/inline-buffer-dilution-system-4c5b7970": {
+    "answered_at_utc": "2026-12-18T06:12:35.523Z",
+    "first_seen_utc": "2026-12-18T06:15:57Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.chroma.2024.465545",
+        "title": "Improving the sustainability of biopharmaceutical downstream processing through buffer recycling",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.bioeco.2024.100065",
+        "title": "Economic analysis of buffer preparation strategy for single-use bioprocessing of monoclonal antibodies",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.chroma.2024.465545",
+        "title": "Improving the sustainability of biopharmaceutical downstream processing through buffer recycling",
+        "year": 2025
+      },
+      {
+        "doi": "10.1002/bit.26812",
+        "title": "Progression of continuous downstream processing of monoclonal antibodies: Current trends and challenges",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/19420862.2021.1903664",
+        "title": "Developments and opportunities in continuous biopharmaceutical manufacturing",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/978-3-031-45669-5_5",
+        "title": "Continuous Bioprocessing for Downstream",
+        "year": 2023
+      },
+      {
+        "doi": "10.1021/acs.oprd.1c00101",
+        "title": "Proof-of-Concept Design of an In-Line pH Neutralization System with Coarse and Fine Adjustments for the Continuous Manufacturing of Pharmaceuticals",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.seppur.2020.116556",
+        "title": "Automated multistep column chromatography on ÄKTA pure system using in-line sample dilution",
+        "year": 2020
+      },
+      {
+        "doi": "10.1002/biot.201700718",
+        "title": "Continuous In‐Line Virus Inactivation for Next Generation Bioprocessing",
+        "year": 2018
+      },
+      {
+        "doi": "10.1002/btpr.2702",
+        "title": "Quantitative assessment of environmental impact of biologics manufacturing using process mass intensity analysis",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.cherd.2016.02.014",
+        "title": "Incorporating potential environmental impact from water for injection in environmental assessment of monoclonal antibody production",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.nbt.2022.11.002",
+        "title": "Comparison of process mass intensity (PMI) of continuous and batch manufacturing processes for biologics",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.tibtech.2012.10.004",
+        "title": "Single-use disposable technologies for biopharmaceutical manufacturing",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.tibtech.2024.10.007",
+        "title": "Advancing biopharmaceutical manufacturing: economic and sustainability assessment of end-to-end continuous production of monoclonal antibodies",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/sensors56945.2023.10325309",
+        "title": "Demonstration of a Wide Range Conductivity Sensor for Buffers on-Demand Manufacturing",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/s0021-9673(00)01087-6",
+        "title": "Advances in process chromatography gradient elution using binary linear gradients",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/j.coche.2015.06.001",
+        "title": "Buffer recycling in downstream processing of biologics",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "inline buffer dilution system bioprocess buffer preparation downstream processing",
+      "inline conditioning buffer dilution chromatography chromatography column feed preparation in-line dilution",
+      "single-use buffer preparation and inline dilution reduce footprint in biopharmaceutical manufacturing",
+      "automated in-line buffer preparation system mixing accuracy pH and conductivity control for chromatography purification",
+      "mass flow controlled continuous in-line dilution of buffer concentrates for preparative chromatography",
+      "reducing buffer consumption and process mass intensity in monoclonal antibody downstream processing buffer management",
+      "on-demand buffer preparation using concentrated stock solutions in biomanufacturing footprint and sustainability benefits",
+      "development of an inline buffer dilution system based on buffer concentrates for on-demand buffer supply in biopharmaceutical production",
+      "continuous preparation of buffer solutions directly from solid salts and water without intermediate storage for bioprocesses",
+      "in-line dilution and pH adjustment of chromatography eluate to enable direct loading onto subsequent chromatography step without intermediate holding tank",
+      "automated two-step purification of monoclonal antibodies using a static binary mixer for in-line dilution between protein A and cation exchange chromatography",
+      "review of buffer preparation strategies and technologies for biopharmaceutical manufacturing including in-line dilution and conditioning",
+      "how do inline buffer dilution systems prepare buffers on demand from concentrates and water for injection in bioprocessing facilities",
+      "process mass intensity and water consumption of buffer preparation in monoclonal antibody manufacturing environmental impact assessment",
+      "advantages and challenges of inline buffer dilution compared to batch buffer preparation in biopharmaceutical facilities",
+      "automated buffer dilution skid mixing performance validation for on-demand buffer supply in GMP biopharmaceutical manufacturing",
+      "inline dilution of buffer concentrates reduces buffer storage tank volume and water usage in downstream processing facilities"
+    ],
+    "question": "Inline buffer dilution system",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/inline-buffer-dilution-system-4c5b7970"
   },
   "/life-skills-for-secondary-school-14d3e80f": {
     "answered_at_utc": "2026-12-18T03:34:38.168Z",
