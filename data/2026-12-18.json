@@ -2546,6 +2546,79 @@
     ],
     "url": "https://sci-bot.ru/in-101021acschemrev7b00570-perturbations-of-native-3c642210"
   },
+  "/in-101038s41467-019-08655-7-4392e2b9": {
+    "answered_at_utc": "2026-12-18T09:48:12.381Z",
+    "first_seen_utc": "2026-12-18T10:08:17Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41467-019-08655-7",
+        "title": "Globally correlated conformational entropy underlies positive and negative cooperativity in a kinase’s enzymatic cycle",
+        "year": 2019
+      },
+      {
+        "doi": "10.1021/ja030153x",
+        "title": "Cross-Correlated Relaxation Enhanced 1H−13C NMR Spectroscopy of Methyl Groups in Very High Molecular Weight Proteins and Protein Complexes",
+        "year": 2003
+      },
+      {
+        "doi": "10.1073/pnas.1621154114",
+        "title": "Entropy in molecular recognition by proteins",
+        "year": 2017
+      },
+      {
+        "doi": "10.1021/ja902477s",
+        "title": "A Dictionary for Protein Side-Chain Entropies from NMR Order Parameters",
+        "year": 2009
+      },
+      {
+        "doi": "10.1021/ja405200u",
+        "title": "Microscopic Insights into the NMR Relaxation-Based Protein Conformational Entropy Meter",
+        "year": 2013
+      },
+      {
+        "doi": "10.1021/ja060817d",
+        "title": "Relaxation Rates of Degenerate 1H Transitions in Methyl Groups of Proteins as Reporters of Side-Chain Dynamics",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.bpc.2008.06.002",
+        "title": "Protein effective rotational correlation times from translational self-diffusion coefficients measured by PFG-NMR",
+        "year": 2008
+      },
+      {
+        "doi": "10.1038/nchembio.452",
+        "title": "Dynamics connect substrate recognition to catalysis in protein kinase A",
+        "year": 2010
+      },
+      {
+        "doi": "10.1111/febs.12462",
+        "title": "Role of conformational entropy in the activity and regulation of the catalytic subunit of protein kinase <scp>A</scp>",
+        "year": 2013
+      },
+      {
+        "doi": "10.1039/c8cp03915a",
+        "title": "Narrowing the gap between experimental and computational determination of methyl group dynamics in proteins",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "How is the methyl group order parameter O2 calculated from the 1H-13C dipolar cross-correlated relaxation rate and the rotational correlation time in methyl-TROSY NMR?",
+      "Methyl axis order parameter obtained as the ratio of the measured cross-correlated relaxation rate to the rotational correlation time using a known constant from intra-methyl dipolar couplings",
+      "Conformational entropy changes in proteins quantified from NMR methyl side chain order parameters and compared with calorimetric entropy of binding",
+      "Relaxation violated coherence transfer cross-correlation gives the methyl symmetry axis order parameter scaled by the overall rotational correlation time",
+      "Microscopic insights into the NMR relaxation-based protein conformational entropy meter order parameter sensitivity to rotational correlation time",
+      "Using relaxation-violated coherence transfer cross-correlation experiments to measure methyl-bearing side-chain order parameters in proteins",
+      "Comparison of protein rotational correlation times determined by dynamic light scattering versus NMR spin relaxation and the influence of aggregation on the estimate",
+      "Methyl relaxation dynamics of the catalytic subunit of protein kinase A bound to nucleotide and peptide substrate reveal conformational entropy"
+    ],
+    "question": "In 10.1038/s41467-019-08655-7, extract verbatim: \nℎ\n𝑜\n𝑤\n𝑡\nℎ\n𝑒\n𝑟\n𝑜\n𝑡\n𝑎\n𝑡\n𝑖\n𝑜\n𝑛\n𝑎\n𝑙\n𝑐\n𝑜\n𝑟\n𝑟\n𝑒\n𝑙\n𝑎\n𝑡\n𝑖\n𝑜\n𝑛\n𝑡\n𝑖\n𝑚\n𝑒\n𝑡\n𝑎\n𝑢\n𝑐\n𝑤\n𝑎\n𝑠\n𝑑\n𝑒\n𝑡\n𝑒\n𝑟\n𝑚\n𝑖\n𝑛\n𝑒\n𝑑\n𝑓\n𝑜\n𝑟\n𝑒\n𝑎\n𝑐\nℎ\n𝑠\n𝑡\n𝑎\n𝑡\n𝑒\n(\n𝐷\n𝐿\n𝑆\n,\n𝑁\n𝑀\n𝑅\n𝑟\n𝑒\n𝑙\n𝑎\n𝑥\n𝑎\n𝑡\n𝑖\n𝑜\n𝑛\n,\n𝑜\n𝑟\n𝑜\n𝑡\nℎ\n𝑒\n𝑟\n)\n,\n𝑡\nℎ\n𝑒\n𝑡\n𝑎\n𝑢\n𝑐\n𝑣\n𝑎\n𝑙\n𝑢\n𝑒\n𝑠\n𝑤\n𝑖\n𝑡\nℎ\n𝑒\n𝑟\n𝑟\n𝑜\n𝑟\n𝑠\n,\n𝐸\n𝑞\n.\n6\n𝑜\n𝑟\n𝑡\nℎ\n𝑒\n𝑒\n𝑞\n𝑢\n𝑎\n𝑡\n𝑖\n𝑜\n𝑛\n𝑐\n𝑜\n𝑛\n𝑣\n𝑒\n𝑟\n𝑡\n𝑖\n𝑛\n𝑔\n𝑚\n𝑒\n𝑡\nℎ\n𝑦\n𝑙\n𝑟\n𝑒\n𝑙\n𝑎\n𝑥\n𝑎\n𝑡\n𝑖\n𝑜\n𝑛\n/\n𝑜\n𝑟\n𝑑\n𝑒\n𝑟\n𝑝\n𝑎\n𝑟\n𝑎\n𝑚\n𝑒\n𝑡\n𝑒\n𝑟\n𝑠\n,\n𝑎\n𝑛\n𝑑\n𝑡\nℎ\n𝑒\n𝑟\n𝑒\n𝑠\n𝑢\n𝑙\n𝑡\n𝑖\n𝑛\n𝑔\nhowtherotationalcorrelationtimetau\nc\n\t​\n\nwasdeterminedforeachstate(DLS,NMRrelaxation,orother),thetau\nc\n\t​\n\nvalueswitherrors,Eq.6ortheequationconvertingmethylrelaxation/orderparameters,andtheresulting ΔS values. Recompute: \n𝑖\n𝑓\n𝑡\n𝑎\n𝑢\n𝑐\n𝑑\n𝑖\n𝑓\n𝑓\n𝑒\n𝑟\n𝑠\n𝑏\n𝑦\n17\niftau\nc\n\t​\n\ndiffersby17% \n𝑏\n𝑒\n𝑡\n𝑤\n𝑒\n𝑒\n𝑛\n𝑠\n𝑡\n𝑎\n𝑡\n𝑒\n𝑠\n,\nℎ\n𝑜\n𝑤\n𝑚\n𝑢\n𝑐\nℎ\n𝑜\n𝑓\n𝑡\nℎ\n𝑒\n𝑟\n𝑒\n𝑝\n𝑜\n𝑟\n𝑡\n𝑒\n𝑑\n𝑜\n𝑟\n𝑑\n𝑒\n𝑟\n−\n𝑝\n𝑎\n𝑟\n𝑎\n𝑚\n𝑒\n𝑡\n𝑒\n𝑟\n/\n𝑒\n𝑛\n𝑡\n𝑟\n𝑜\n𝑝\n𝑦\n𝑑\n𝑖\n𝑓\n𝑓\n𝑒\n𝑟\n𝑒\n𝑛\n𝑐\n𝑒\n𝑓\n𝑜\n𝑙\n𝑙\n𝑜\n𝑤\n𝑠\n𝑎\n𝑟\n𝑖\n𝑡\nℎ\n𝑚\n𝑒\n𝑡\n𝑖\n𝑐\n𝑎\n𝑙\n𝑙\n𝑦\n𝑓\n𝑟\n𝑜\n𝑚\n𝑡\n𝑎\n𝑢\n𝑐\n𝑎\n𝑙\n𝑜\n𝑛\n𝑒\nbetweenstates,howmuchofthereportedorder−parameter/entropydifferencefollowsarithmeticallyfromtau\nc\n\t​\n\nalone? \n𝑆\nℎ\n𝑜\n𝑤\n𝑡\nℎ\n𝑒\n𝑐\n𝑎\n𝑙\n𝑐\n𝑢\n𝑙\n𝑎\n𝑡\n𝑖\n𝑜\n𝑛\n𝑤\n𝑖\n𝑡\nℎ\n𝑡\nℎ\n𝑒\n𝑝\n𝑎\n𝑝\n𝑒\n𝑟\n′\n𝑠\n𝑜\n𝑤\n𝑛\n𝑛\n𝑢\n𝑚\n𝑏\n𝑒\n𝑟\n𝑠\n.\n𝑆\n𝑡\n𝑎\n𝑡\n𝑒\n𝑤\nℎ\n𝑎\n𝑡\n𝑚\n𝑜\n𝑛\n𝑜\n𝑚\n𝑒\n𝑟\n𝑖\n𝑐\n𝑡\n𝑎\n𝑢\n𝑐\n𝑓\n𝑟\n𝑜\n𝑚\n𝑁\n𝑀\n𝑅\n𝑤\n𝑜\n𝑢\n𝑙\n𝑑\n𝑏\n𝑒\n𝑛\n𝑒\n𝑒\n𝑑\n𝑒\n𝑑\n𝑡\n𝑜\n𝑠\n𝑒\n𝑡\n𝑡\n𝑙\n𝑒\n𝑖\n𝑡\n,\n𝑎\n𝑛\n𝑑\n𝑤\nℎ\n𝑒\n𝑡\nℎ\n𝑒\n𝑟\n𝑡\nℎ\n𝑒\n𝑝\n𝑎\n𝑝\n𝑒\n𝑟\n𝑟\n𝑒\n𝑝\n𝑜\n𝑟\n𝑡\n𝑠\n𝑖\n𝑡\nShowthecalculationwiththepaper\n′\nsownnumbers.Statewhatmonomerictau\nc\n\t​\n\nfromNMRwouldbeneededtosettleit,andwhetherthepaperreportsit.",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/in-101038s41467-019-08655-7-4392e2b9"
+  },
   "/in-early-onset-alzheimers-disease-a065d3ed": {
     "answered_at_utc": "2026-12-18T09:12:39.127Z",
     "first_seen_utc": "2026-12-18T09:14:06Z",
