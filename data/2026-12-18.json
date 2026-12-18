@@ -10407,6 +10407,91 @@
     ],
     "url": "https://sci-bot.ru/what-is-the-effect-of-35a3d8cd"
   },
+  "/what-is-the-latest-research-d9a9f7cb": {
+    "answered_at_utc": "2026-12-18T21:42:48.025Z",
+    "first_seen_utc": "2026-12-18T21:44:10Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s10462-025-11331-6",
+        "title": "Video diffusion generation: comprehensive review and open problems",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.inffus.2025.104030",
+        "title": "PreciseVideo: a dual-process framework for zero-shot text-to-video generation with quantitative content control",
+        "year": 2026
+      },
+      {
+        "doi": "10.1109/vcip67698.2025.11396889",
+        "title": "CVBench: Benchmarking and Comparing Video Generation with Large Multimodal Models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00371-025-04006-4",
+        "title": "Transforming time and space: efficient video super-resolution with hybrid attention and deformable transformers",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icbaie66852.2025.11326569",
+        "title": "SUE-Adapter: Enhancing Complex-Semantic-Long-Text to Video Generation Models with Large Language Models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icra57147.2024.10610873",
+        "title": "Rank2Reward: Learning Shaped Reward Functions from Passive Video",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11229-025-05174-5",
+        "title": "New horizons in machine understanding: explanatory and objectual understanding in deep learning video generation models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/cvpr52733.2024.00845",
+        "title": "Make Pixels Dance: High-Dynamic Video Generation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/cvpr52734.2025.02645",
+        "title": "ShotAdapter: Text-to-Multi-Shot Video Generation with Diffusion Models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/iccvw69036.2025.00731",
+        "title": "A Survey on Long-Video Storytelling Generation: Architectures, Consistency, and Cinematic Quality",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/cvpr52734.2025.00787",
+        "title": "T2V-CompBench: A Comprehensive Benchmark for Compositional Text-to-video Generation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/cvpr52734.2025.01757",
+        "title": "Video-Bench: Human-Aligned Video Generation Benchmark",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Seedance 1.0 video generation model technical report ByteDance Seed",
+      "Seedance 1.0 exploring the boundaries of video generation models multi-shot unified architecture",
+      "benchmark comparison of commercial text-to-video generators Sora Veo Kling Seedance evaluated by human raters",
+      "diffusion transformer with decoupled spatial and temporal attention for efficient high-resolution video generation",
+      "large language model based prompt rewriting and scene planning improves text-to-video generation semantic alignment",
+      "reinforcement learning with reward models to align text-to-video generation with human preferences post-training",
+      "do video generation models understand physics evaluating physical plausibility of generated videos as world models",
+      "multi-shot video generation producing coherent narratives with consistent characters across shots",
+      "inference acceleration of large video diffusion transformers through step distillation and parallel serving systems",
+      "benchmark testing whether generated videos obey physical laws and object permanence in video generators",
+      "agentic pipeline where a multimodal large language model plans verifies and self-refines generated videos"
+    ],
+    "question": "what is the latest research that explains how seedance understands and builds novel videos",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/what-is-the-latest-research-d9a9f7cb"
+  },
   "/what-is-the-original-species-dadcce88": {
     "answered_at_utc": "2026-12-18T06:29:02.279Z",
     "first_seen_utc": "2026-12-18T06:36:15Z",
