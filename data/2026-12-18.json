@@ -1,4 +1,113 @@
 {
+  "/act-as-a-specialist-in-77c18a81": {
+    "answered_at_utc": "2026-12-18T09:45:00.950Z",
+    "first_seen_utc": "2026-12-18T10:18:43Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1098/rspb.1994.0048",
+        "title": "A pessimistic estimate of the time required for an eye to evolve",
+        "year": 1994
+      },
+      {
+        "doi": "10.1098/rstb.2009.0104",
+        "title": "The ‘division of labour’ model of eye evolution",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/s0168-9525(99)01776-x",
+        "title": "Pax 6: mastering eye morphogenesis and eye evolution",
+        "year": 1999
+      },
+      {
+        "doi": "10.1016/j.gde.2005.05.001",
+        "title": "Pax genes in eye development and evolution",
+        "year": 2005
+      },
+      {
+        "doi": "10.1098/rstb.2009.0051",
+        "title": "Evolution of opsins and phototransduction",
+        "year": 2009
+      },
+      {
+        "doi": "10.1098/rstb.2009.0106",
+        "title": "The evolution of phototransduction and eyes",
+        "year": 2009
+      },
+      {
+        "doi": "10.1007/s12052-008-0084-1",
+        "title": "Charting Evolution’s Trajectory: Using Molluscan Eye Diversity to Understand Parallel and Convergent Evolution",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.cub.2023.07.049",
+        "title": "Cephalopod versus vertebrate eyes",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s12052-008-0076-1",
+        "title": "The Evolution of Complex Organs",
+        "year": 2008
+      },
+      {
+        "doi": "10.1086/656904",
+        "title": "Irreducible Incoherence and Intelligent Design: A Look into the Conceptual Toolbox of a Pseudoscience",
+        "year": 2010
+      },
+      {
+        "doi": "10.1007/s12052-008-0091-2",
+        "title": "The Origin of the Vertebrate Eye",
+        "year": 2008
+      },
+      {
+        "doi": "10.1001/archophthalmol.2010.189",
+        "title": "Darwin and Helmholtz on Imperfections of the Eye",
+        "year": 2010
+      },
+      {
+        "doi": "10.1098/rspb.1994.0048",
+        "title": "A pessimistic estimate of the time required for an eye to evolve",
+        "year": 1994
+      },
+      {
+        "doi": "10.1098/rstb.2009.0072",
+        "title": "Evolution of phototaxis",
+        "year": 2009
+      },
+      {
+        "doi": "10.1093/icb/19.2.647",
+        "title": "Evolutionary Significance of Photoreceptors: In Retrospect",
+        "year": 1979
+      },
+      {
+        "doi": "10.1098/rstb.2001.0971",
+        "title": "Reconstructing the eyes of Urbilateria",
+        "year": 2001
+      },
+      {
+        "doi": "10.1038/srep01432",
+        "title": "Loss of the six3/6 controlling pathways might have resulted in pinhole-eye evolution in Nautilus",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "Darwin's argument about the evolution of the eye and the misuse of the passage in creationist critiques",
+      "Nilsson and Pelger model of the evolution of the camera eye from a light-sensitive patch",
+      "Pax6 master control gene and deep homology of eye development across animals",
+      "evolution of opsin gene families ciliary and rhabdomeric photoreceptor cells across metazoa",
+      "Nautilus pinhole eye and graded series of eye complexity in molluscs as evidence of gradual evolution",
+      "irreducible complexity argument against eye evolution and the scientific rebuttal of intelligent design claims",
+      "evolution of phototaxis in unicellular eukaryotes eyespot and ciliary steering",
+      "critique of assumptions underlying the Nilsson and Pelger estimate of how fast an eye can evolve",
+      "reconstructing the eyes of Urbilateria and the evolutionary origin of photoreceptor cell types"
+    ],
+    "question": "Act as a specialist in evolutionary developmental biology and the history of science. I want a deep, narrative-style analysis of the evolution of the eye. Structure it in this order:\n\n1. History: Paley's watchmaker argument, Darwin's actual passage (quote it fully, not selectively), and how it is misused.\n2. Mechanism: Walk through the stepwise path from photoreceptor patch to camera eye. Use Nilsson & Pelger (1994), and state its assumptions and limits.\n3. Living intermediates: Euglena, flatworms, Nautilus, annelids, cephalopods, vertebrates.\n4. Molecular layer: opsin families (ciliary vs rhabdomeric), Pax6, deep homology (Gehring, Arendt), and the debate between monophyly and convergence.\n5. Critiques: irreducible complexity, \"half an eye,\" the inverted-retina argument (both directions), and probability arguments. For each, give the strongest version of the critique first, then the rebuttal.\n6. Unresolved problems: What do scientists still not know? Where is the model weak?\n\nRules: cite peer-reviewed sources only; flag any misattributed quote; separate established facts from hypotheses; do not simplify, and tell me if you simplify anything. Write at a high intellectual level.",
+    "topics": [
+      "Biomedicine",
+      "History"
+    ],
+    "url": "https://sci-bot.ru/act-as-a-specialist-in-77c18a81"
+  },
   "/ai-as-cybersecurity-attackers-a4a79100": {
     "answered_at_utc": "2026-12-18T05:31:11.896Z",
     "first_seen_utc": "2026-12-18T05:36:35Z",
@@ -4036,6 +4145,135 @@
     ],
     "url": "https://sci-bot.ru/the-study-wu-s-cai-1da36bf7"
   },
+  "/time-scaled-phylogenies-were-inferred-686bcaba": {
+    "answered_at_utc": "2026-12-18T10:08:55.370Z",
+    "first_seen_utc": "2026-12-18T10:18:43Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1093/ve/vey016",
+        "title": "Bayesian phylogenetic and phylodynamic data integration using BEAST 1.10",
+        "year": 2018
+      },
+      {
+        "doi": "10.1093/sysbio/syae005",
+        "title": "Bayesian Phylogenetic Analysis on Multi-Core Compute Architectures: Implementation and Evaluation of <tt>BEAGLE</tt> in <tt>RevBayes</tt> With <tt>MPI</tt>",
+        "year": 2024
+      },
+      {
+        "doi": "10.1093/molbev/mss265",
+        "title": "Improving Bayesian Population Dynamics Inference: A Coalescent-Based Model for Multiple Loci",
+        "year": 2012
+      },
+      {
+        "doi": "10.1038/s41559-017-0280-x",
+        "title": "A biologist’s guide to Bayesian phylogenetic analysis",
+        "year": 2017
+      },
+      {
+        "doi": "10.1002/cpz1.98",
+        "title": "Bayesian Phylogeographic Analysis Incorporating Predictors and Individual Travel Histories in BEAST",
+        "year": 2021
+      },
+      {
+        "doi": "10.1371/journal.ppat.1000520",
+        "title": "Chemokine Coreceptor Signaling in HIV-1 Infection and Pathogenesis",
+        "year": 2009
+      },
+      {
+        "doi": "10.1111/2041-210x.12628",
+        "title": "<scp>ggtree</scp>\n                    : an\n                    <scp>r</scp>\n                    package for visualization and annotation of phylogenetic trees with their covariates and other associated data",
+        "year": 2017
+      },
+      {
+        "doi": "10.1093/bioinformatics/btu393",
+        "title": "circlizeimplements and enhances circular visualization in R",
+        "year": 2014
+      },
+      {
+        "doi": "10.1093/bioinformatics/btw319",
+        "title": "Revealing aperiodic aspects of solenoid proteins from sequence information",
+        "year": 2016
+      },
+      {
+        "doi": "10.1093/ve/veac088",
+        "title": "SPREAD 4: online visualisation of pathogen phylogeographic reconstructions",
+        "year": 2022
+      },
+      {
+        "doi": "10.1371/journal.pcbi.1000520",
+        "title": "Bayesian Phylogeography Finds Its Roots",
+        "year": 2009
+      },
+      {
+        "doi": "10.1038/s41592-025-02751-x",
+        "title": "BEAST X for Bayesian phylogenetic, phylogeographic and phylodynamic inference",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/sysbio/syx083",
+        "title": "Corrigendum to: “Probabilistic Distances Between Trees”",
+        "year": 2018
+      },
+      {
+        "doi": "10.1093/sysbio/syy032",
+        "title": "Posterior Summarization in Bayesian Phylogenetics Using Tracer 1.7",
+        "year": 2018
+      },
+      {
+        "doi": "10.1093/molbev/mss075",
+        "title": "Bayesian Phylogenetics with BEAUti and the BEAST 1.7",
+        "year": 2012
+      },
+      {
+        "doi": "10.1007/bf02101694",
+        "title": "Dating of the human-ape splitting by a molecular clock of mitochondrial DNA",
+        "year": 1985
+      },
+      {
+        "doi": "10.1109/icppw.2017.17",
+        "title": "Heterogeneous Hardware Support in BEAGLE, a High-Performance Computing Library for Statistical Phylogenetics",
+        "year": 2017
+      },
+      {
+        "doi": "10.1093/bioinformatics/btae030",
+        "title": "Many-core algorithms for high-dimensional gradients on phylogenetic trees",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/mec.12953",
+        "title": "Molecular‐clock methods for estimating evolutionary rates and timescales",
+        "year": 2014
+      },
+      {
+        "doi": "10.1038/s41467-020-19122-z",
+        "title": "Epidemiological hypothesis testing using a phylogeographic and phylodynamic framework",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "Bayesian phylogenetic and phylodynamic data integration using BEAST 1.10",
+      "BEAGLE 4 high-performance library for statistical phylogenetics parallel computation of phylogenetic likelihoods",
+      "Improving Bayesian population dynamics inference: a coalescent-based model for multiple loci (Bayesian skygrid)",
+      "Posterior summarization in Bayesian phylogenetics using Tracer 1.7",
+      "Bayesian phylogeography finds its roots discrete asymmetric diffusion model Bayesian stochastic search variable selection",
+      "Discrete trait phylogeographic reconstruction of virus dispersal between locations using continuous-time Markov chain model with Bayesian stochastic search variable selection in BEAST",
+      "SpreaD3 interactive visualization of phylogeographic and epidemiological data reveals global viral transmission patterns",
+      "Bayesian phylogeography finds its roots: joint estimation of the spatial diffusion process and phylogenetic history",
+      "Markov jump counting complete transition histories for continuous-time Markov chains of discrete traits along phylogenies",
+      "Counting labeled transitions in continuous-time Markov models of evolution Markov jumps",
+      "BEAGLE high performance computing library for statistical phylogenetics new version with GPU and CPU parallelization of likelihood calculations",
+      "strict molecular clock versus relaxed molecular clocks in Bayesian estimation of evolutionary rates and divergence times",
+      "discrete phylogeographic analysis viral lineage transitions between regions supported by Bayes factor threshold of 10 well supported dispersal routes",
+      "interpreting Bayes factors for transition rates in discrete phylogeographic analyses strong support threshold migration graph of supported links"
+    ],
+    "question": "Time-scaled phylogenies were inferred in BEAST v1.10.5 (31) with the BEAGLE v4.0.0 library (34) using a strict molecular clock, the HKY85 substitution model, and a Bayesian Skygrid coalescent prior. Markov Chain Monte Carlo (MCMC) chains were run for 200 million iterations and combined with LogCombiner v1.10.5 after burn-in removal. Convergence was confirmed in Tracer v1.7 (32) with effective sample sizes > 200; uncertainty was expressed through 95% Highest Posterior Density (HPD) intervals. Maximum clade credibility trees were summarized in TreeAnnotator v1.10.5 and visualized with ‘ggtree’ R package (33).\nTo reconstruct the spatiotemporal dispersal for lineages, we implemented a discrete asymmetric phylogeographic model fitted across a posterior set of 1,000 trees randomly sampled from the BEAST posterior distribution for each lineage. Spatial dissemination patterns were inferred using discrete phylogeographic models in BEAST. Discrete asymmetric phylogeographic models were fitted using a continuous-time Markov chain (CTMC) approach with Bayesian stochastic search variable selection (BSSVS). Sampling locations were defined at the state level and aggregated into macroregions; international genomes were assigned to global regions. Markov jump transition histories were inferred from the posterior tree distribution using the ‘TreeMarkovJumpHistoryAnalyzer’ utility, enabling quantification of transition events across the phylogeny. Transition events were restricted to those supported by a Bayes factor exceeding 10, as recommended for well-supported phylogeographic links. Diffusion patterns were visualized using chord diagrams generated with the ‘circlize’ R package (35). Phylogeographic interpretations were restricted to monophyletic clades with posterior state probability > 0.9 and at least 20 sequences.\n\nquero referencias para cada frase dessa metodologia",
+    "topics": [
+      "Biomedicine",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/time-scaled-phylogenies-were-inferred-686bcaba"
+  },
   "/tokenizer-free-language-models-on-ffd2cb8e": {
     "answered_at_utc": "2026-12-18T08:25:16.976Z",
     "first_seen_utc": "2026-12-18T08:44:58Z",
@@ -4997,6 +5235,88 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/what-open-question-in-mechanistic-bc36bd0b"
+  },
+  "/what-physicochemical-and-optical-characterization-3e027ec4": {
+    "answered_at_utc": "2026-12-18T10:17:44.208Z",
+    "first_seen_utc": "2026-12-18T10:18:43Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1080/02678292.2019.1599454",
+        "title": "Helical twisting power and compatibility in twisted nematic phase of new chiral liquid crystalline dopants with various liquid crystalline matrices",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s12596-023-01542-x",
+        "title": "Chiral dopant effects on the birefringence and transmittance of nematic and polymer-stabilized liquid crystals for future applications",
+        "year": 2023
+      },
+      {
+        "doi": "10.3390/molecules22020317",
+        "title": "A Study on the Electro-Optical Properties of Thiol-Ene Polymer Dispersed Cholesteric Liquid Crystal (PDChLC) Films",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/02678290802175756",
+        "title": "Simple method for accurate measurements of the cholesteric pitch using a “stripe–wedge” Grandjean–Cano cell",
+        "year": 2008
+      },
+      {
+        "doi": "10.1080/02678292.2017.1363914",
+        "title": "The measurement of weak chirality using nematic liquid crystals",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.optmat.2021.111611",
+        "title": "Preparation of chiral polymer/cholesteric liquid crystals composite films with broadband reflective capability for smart windows and thermal management of buildings",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s10854-024-13670-6",
+        "title": "Determination of optical and dielectric parameters of cholesteric liquid crystals: the study on chiral dopant concentration effect",
+        "year": 2024
+      },
+      {
+        "doi": "10.1039/c8tc05296d",
+        "title": "Relationship between molecular structures of uniquely designed C2-symmetric axially chiral dopants and their helical twisting properties in cholesteric liquid crystals",
+        "year": 2019
+      },
+      {
+        "doi": "10.1039/c4sm01214c",
+        "title": "Simple and highly efficient chiral dopant molecules possessing both rod- and arch-like units",
+        "year": 2014
+      },
+      {
+        "doi": "10.1002/app.26201",
+        "title": "Effect of a chiral dopant on the electro‐optical properties of polymer‐dispersed liquid‐crystal films",
+        "year": 2007
+      },
+      {
+        "doi": "10.1080/02678292.2019.1641854",
+        "title": "Controlling morphological and electro-optical properties via the phase separation in polymer/liquid-crystal composite materials",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/02678292.2025.2499849",
+        "title": "Effect of dye doping on the thermal and optical properties of cholesteric liquid crystals",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "characterization of chiral dopants in nematic liquid crystals using DSC, polarized optical microscopy and Grandjean-Cano wedge method for helical twisting power determination",
+      "chiral dopant doped polymer dispersed liquid crystal PDLC electro-optical properties and morphology characterization",
+      "Grandjean-Cano wedge cell method determination of cholesteric pitch and helical twisting power accuracy comparison with selective reflection spectroscopy",
+      "cholesteric liquid crystal composite films characterized by differential scanning calorimetry polarized optical microscopy and UV-Vis-NIR spectroscopy for reflection band tuning by chiral dopant concentration",
+      "new axially chiral dopant with high helical twisting power characterized thermal behaviour enantiomeric excess and helical twisting power in nematic host",
+      "effects of chiral additives on the electro-optical properties and phase separation of polymer dispersed liquid crystal films",
+      "differential scanning calorimetry study of thermal stability and phase behaviour of polymer stabilized cholesteric liquid crystal with chiral dopant"
+    ],
+    "question": "What physicochemical and optical characterization methods (such as DSC, polarized optical microscopy, Grandjean-Cano wedge method, UV-Vis-NIR spectroscopy) are used to evaluate new chiral dopants and their compatibility with liquid crystal hosts and polymer matrices in PDLC systems?",
+    "topics": [
+      "Chemistry",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/what-physicochemical-and-optical-characterization-3e027ec4"
   },
   "/why-ammonia-is-prefered-over-f2b0cecb": {
     "answered_at_utc": "2026-12-18T09:37:32.317Z",
