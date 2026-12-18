@@ -181,6 +181,199 @@
     ],
     "url": "https://sci-bot.ru/ai-military-fb4ae159"
   },
+  "/analyze-the-structure-property-relationships-a52b25c7": {
+    "answered_at_utc": "2026-12-18T08:42:44.358Z",
+    "first_seen_utc": "2026-12-18T08:53:24Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1039/c8tc05296d",
+        "title": "Relationship between molecular structures of uniquely designed C2-symmetric axially chiral dopants and their helical twisting properties in cholesteric liquid crystals",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/02678292.2019.1599454",
+        "title": "Helical twisting power and compatibility in twisted nematic phase of new chiral liquid crystalline dopants with various liquid crystalline matrices",
+        "year": 2019
+      },
+      {
+        "doi": "10.1039/d3sm00225j",
+        "title": "The contribution of network elasticity to electro-optic response in polymer stabilized cholesteric liquid crystals",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s12596-023-01542-x",
+        "title": "Chiral dopant effects on the birefringence and transmittance of nematic and polymer-stabilized liquid crystals for future applications",
+        "year": 2023
+      },
+      {
+        "doi": "10.1039/d4qo01672f",
+        "title": "An <scp>l</scp>-isosorbide-based reactive chiral dopant with high helical twisting power for cholesteric liquid crystal polymers reflecting left-handed circularly polarized light",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/15421406.2010.526523",
+        "title": "Tuning Helical Twisting Power of Isosorbide-Based Chiral Dopants by Chemical Modifications",
+        "year": 2011
+      },
+      {
+        "doi": "10.1364/oe.22.015467",
+        "title": "Temperature-independent pitch invariance in cholesteric liquid crystal",
+        "year": 2014
+      },
+      {
+        "doi": "10.1080/15421406.2016.1277321",
+        "title": "A thermally tunable narrowband selector based on a chiral nematic containing a binary thermosensitive chiral dopant mixture",
+        "year": 2017
+      },
+      {
+        "doi": "10.1103/physreve.47.4611",
+        "title": "Calculating the helical twisting power of dopants in a liquid crystal by computer simulation",
+        "year": 1993
+      },
+      {
+        "doi": "10.1063/1.480703",
+        "title": "Calculation of helical twisting power for liquid crystal chiral dopants",
+        "year": 2000
+      },
+      {
+        "doi": "10.1080/10587259908047555",
+        "title": "Effect of Polymer Concentration on the Structure of Cholesteric Liquid Crystal Composites and their Scattering Properties",
+        "year": 1999
+      },
+      {
+        "doi": "10.1080/15421406.2011.572505",
+        "title": "An Influence of Nematic Medium on Helical Twisting Power of Chiral Compounds",
+        "year": 2011
+      },
+      {
+        "doi": "10.1080/02678292.2024.2311278",
+        "title": "Enhancing the electro-optic response of polymer stabilised cholesteric liquid crystals with ionic dopants",
+        "year": 2024
+      },
+      {
+        "doi": "10.1039/d5ra06362k",
+        "title": "Chirality inversion in cholesteric phases of bent-shaped liquid crystal dimers with chiral dopants",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "How does the molecular structure of chiral dopants determine the helical twisting power in nematic liquid crystals?",
+      "Chiral dopant design in polymer-stabilized cholesteric liquid crystal composites: effect on helical pitch and reflection band tuning",
+      "Isosorbide and sorbitol based chiral dopants: structure–property relationships and high helical twisting power in nematic hosts",
+      "Temperature dependence of the helical twisting power of chiral dopants and temperature-independent cholesteric pitch",
+      "How do host nematic liquid crystal and dopant molecular shape jointly determine helical twisting power and helical sense inversion?"
+    ],
+    "question": "Analyze the structure-property relationships of chiral dopants used in nematic and cholesteric liquid crystals. How does the molecular structure of optically active dopants determine their helical twisting power (HTP), solubility, temperature stability, and the resulting pitch of the cholesteric helix in polymer-liquid crystal composites?",
+    "topics": [
+      "Chemistry",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/analyze-the-structure-property-relationships-a52b25c7"
+  },
+  "/anopheles-larvae-direct-detection-from-c1850d35": {
+    "answered_at_utc": "2026-12-18T08:48:13.851Z",
+    "first_seen_utc": "2026-12-18T08:53:24Z",
+    "lang": "ja",
+    "papers": [
+      {
+        "doi": "10.1371/journal.pntd.0007105",
+        "title": "High-accuracy detection of malaria vector larval habitats using drone-based multispectral imagery",
+        "year": 2019
+      },
+      {
+        "doi": "10.1186/s12936-021-03759-2",
+        "title": "The application of drones for mosquito larval habitat identification in rural environments: a practical approach for malaria control?",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.onehlt.2025.101167",
+        "title": "Real-time malaria detection in the Amazon rainforest via drone-collected eDNA and portable qPCR",
+        "year": 2025
+      },
+      {
+        "doi": "10.1186/s13071-017-1973-3",
+        "title": "Using low-cost drones to map malaria vector habitats",
+        "year": 2017
+      },
+      {
+        "doi": "10.3390/rs11050593",
+        "title": "Automatic Detection of Open and Vegetated Water Bodies Using Sentinel 1 to Map African Malaria Vector Mosquito Breeding Habitats",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s41748-025-00865-y",
+        "title": "A Two-steps Remote Sensing and Machine Learning Framework for Predicting Malaria Prone Areas by Mapping Anopheles Larval Habitats",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s41748-025-00865-y",
+        "title": "A Two-steps Remote Sensing and Machine Learning Framework for Predicting Malaria Prone Areas by Mapping Anopheles Larval Habitats",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/01431160512331299306",
+        "title": "Capabilities of multispectral thermal data for identification of Anopheles gambiae mosquito larval habitats in African urban environments",
+        "year": 2005
+      },
+      {
+        "doi": "10.3376/1081-1710(2008)33[1:agsmfs]2.0.co;2",
+        "title": "A geographical sampling method for surveys of mosquito larvae in an urban area using high-resolution satellite imagery",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.actatropica.2024.107234",
+        "title": "Using UAV images and deep learning in investigating potential breeding sites of Aedes albopictus",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/icicsp66564.2025.11338232",
+        "title": "Mosquito Breeding Grounds Detection With UAV Images and CSPDC-YOLO",
+        "year": 2025
+      },
+      {
+        "doi": "10.1186/s12936-016-1321-7",
+        "title": "Overhead tank is the potential breeding habitat of Anopheles stephensi in an urban transmission setting of Chennai, India",
+        "year": 2016
+      },
+      {
+        "doi": "10.1186/1475-2875-5-13",
+        "title": "Landscape determinants and remote sensing of anopheline mosquito larval habitats in the western Kenya highlands",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.rse.2013.06.015",
+        "title": "Airborne imaging spectroscopy to monitor urban mosquito microhabitats",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/s10661-025-14066-7",
+        "title": "Geospatial artificial intelligence for detection and mapping of small water bodies in satellite imagery",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/ghtc46280.2020.9342952",
+        "title": "Remote sensing and on-site characterization of wetlands as potential habitats for malaria vectors – A pilot study in southern Germany",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "Satellite remote sensing detection of Anopheles mosquito larval habitats for malaria vector control",
+      "Using low-cost drones to map malaria vector habitats in Zanzibar",
+      "automatic detection of open and vegetated water bodies using Sentinel-1 and Sentinel-2 to map African malaria mosquito breeding habitats",
+      "mapping Anopheles stephensi urban larval habitats using satellite imagery in India and Africa",
+      "deep learning object detection of mosquito breeding sites in UAV imagery for malaria vector surveillance",
+      "Sentinel-2 satellite mapping of Anopheles stephensi breeding habitats in urban India malaria",
+      "spectral signature of mosquito larvae and water surface in airborne hyperspectral imagery for direct larval detection",
+      "recent advances in earth observation and artificial intelligence for mapping malaria vector larval habitats and larval source management"
+    ],
+    "question": "anopheles larvae direct detection from the sky",
+    "topics": [
+      "Earth science",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/anopheles-larvae-direct-detection-from-c1850d35"
+  },
   "/are-anti-aging-treatments-like-ee7ae319": {
     "answered_at_utc": "2026-12-18T01:50:34.937Z",
     "first_seen_utc": "2026-12-18T01:55:28Z",
