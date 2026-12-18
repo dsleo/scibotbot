@@ -1304,6 +1304,100 @@
     ],
     "url": "https://sci-bot.ru/bipolar-type-2-a6e62150"
   },
+  "/bloch-analysis-of-a-biot-7fcb8db7": {
+    "answered_at_utc": "2026-12-18T23:11:52.305Z",
+    "first_seen_utc": "2026-12-18T23:14:03Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1109/metamaterials.2019.8900854",
+        "title": "Wave propagation in poro-elastic materials using a shifted cell method for theory of Biot",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/74.475860",
+        "title": "Spurious modes in finite-element methods",
+        "year": 1995
+      },
+      {
+        "doi": "10.1016/j.apm.2020.08.044",
+        "title": "Homogenization approach and Floquet-Bloch theory for wave analysis in fluid-saturated porous media with mesoscopic heterogeneities",
+        "year": 2021
+      },
+      {
+        "doi": "10.1063/1.4819209",
+        "title": "Complex band structures of two dimensional phononic crystals: Analysis by the finite element method",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.ijsolstr.2011.06.002",
+        "title": "Floquet–Bloch decomposition for the computation of dispersion of two-dimensional periodic, damped mechanical systems",
+        "year": 2011
+      },
+      {
+        "doi": "10.1137/16m1056109",
+        "title": "A Study of Two Modes of Locking in Poroelasticity",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.wavemoti.2021.102809",
+        "title": "Variational principles and finite element Bloch analysis in couple stress elastodynamics",
+        "year": 2021
+      },
+      {
+        "doi": "10.1121/1.419652",
+        "title": "The usage of standard finite element codes for computation of dispersion relations in materials with periodic microstructure",
+        "year": 1997
+      },
+      {
+        "doi": "10.1142/s2591728519500051",
+        "title": "A General-Purpose Element-Based Approach to Compute Dispersion Relations in Periodic Materials with Existing Finite Element Codes",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.cma.2021.113848",
+        "title": "Fully decoupling geometry from discretization in the Bloch–Floquet finite element analysis of phononic crystals",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jsv.2014.09.022",
+        "title": "Wave properties in poroelastic media using a Wave Finite Element Method",
+        "year": 2015
+      },
+      {
+        "doi": "10.1002/nme.2457",
+        "title": "Classical and enriched finite element formulations for Bloch‐periodic boundary conditions",
+        "year": 2008
+      },
+      {
+        "doi": "10.1121/1.424355",
+        "title": "A mixed displacement-pressure formulation for poroelastic materials",
+        "year": 1998
+      }
+    ],
+    "queries": [
+      "Bloch wave analysis of poroelastic Biot medium finite element implementation spurious modes",
+      "Floquet-Bloch finite element analysis of periodic elastic and poroelastic metamaterials prescribing wavevector spurious modes guidelines",
+      "wave finite element method complex wavenumber dispersion curves periodic structures nonlinear eigenvalue problem spurious solutions",
+      "Bloch wave dispersion in periodic saturated porous media modeled with Biot theory and Floquet periodicity applied to solid displacement and pore pressure",
+      "computing complex band structure of phononic crystals at prescribed real frequency selection of physical eigenvalues among numerical artifacts",
+      "Bloch-Floquet dispersion analysis of poroelastic metamaterials periodic unit cell finite element implementation periodic boundary conditions pore pressure",
+      "Floquet-Bloch decomposition for computing dispersion of two-dimensional periodic damped mechanical systems complex eigenvalues",
+      "spurious pressure modes and inf-sup stability of mixed finite element discretizations of Biot poroelasticity",
+      "wave finite element method for periodic waveguides guidelines on mesh size and conditioning when computing complex wavenumbers of damped structures",
+      "how to distinguish physical wave modes from spurious eigenvalues when solving the quadratic eigenvalue problem for Bloch wavenumbers of periodic structures",
+      "band gaps and dispersion of elastic waves in periodic porous and locally resonant poroelastic structures computed with finite element Bloch analysis",
+      "recommendations and best practices for computing dispersion diagrams of periodic metamaterials with the finite element method mode tracking validation",
+      "finite element Bloch formulation with phase factor inside the unit cell shift operator versus imposing complex periodic boundary conditions on unit cell edges dispersion",
+      "finite element weak formulation of Biot poroelastodynamics for wave propagation with dissipation and accurate capture of the slow compressional wave",
+      "phantom modes spurious eigenvalues appearing in Bloch wave analysis of poroelastic metamaterials when frequency and wave direction are prescribed"
+    ],
+    "question": "Bloch analysis of a biot type model prescribing frequency and wave direction seems to be considerably difficult no matter if full field or gauge transformation is used. One of the problems are phantom modes. Are there some guidelines for FEM implementation?",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/bloch-analysis-of-a-biot-7fcb8db7"
+  },
   "/building-a-stock-picker-c19a8b8d": {
     "answered_at_utc": "2026-12-18T15:16:23.480Z",
     "first_seen_utc": "2026-12-18T15:21:36Z",
