@@ -2385,6 +2385,301 @@
     ],
     "url": "https://sci-bot.ru/pedagogical-practice-and-prison-abolition-1e2d6239"
   },
+  "/quantify-construct-dependence-in-veglia-c53444eb": {
+    "answered_at_utc": "2026-12-18T07:08:07.280Z",
+    "first_seen_utc": "2026-12-18T07:20:59Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1073/pnas.0904290106",
+        "title": "Structure and topology of monomeric phospholamban in lipid membranes determined by a hybrid solution and solid-state NMR approach",
+        "year": 2009
+      },
+      {
+        "doi": "10.1073/pnas.1303006110",
+        "title": "Allosteric regulation of SERCA by phosphorylation-mediated conformational shift of phospholamban",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.bbamem.2024.184370",
+        "title": "Pathological mutations in the phospholamban cytoplasmic region affect its topology and dynamics modulating the extent of SERCA inhibition",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/nchembio.452",
+        "title": "Dynamics connect substrate recognition to catalysis in protein kinase A",
+        "year": 2010
+      },
+      {
+        "doi": "10.1038/s41467-019-08655-7",
+        "title": "Globally correlated conformational entropy underlies positive and negative cooperativity in a kinase’s enzymatic cycle",
+        "year": 2019
+      },
+      {
+        "doi": "10.1126/sciadv.abo0696",
+        "title": "ATP-competitive inhibitors modulate the substrate binding cooperativity of a kinase by altering its conformational entropy",
+        "year": 2022
+      },
+      {
+        "doi": "10.1110/ps.072977707",
+        "title": "The structural topology of wild‐type phospholamban in oriented lipid bilayers using 15N solid‐state NMR spectroscopy",
+        "year": 2007
+      },
+      {
+        "doi": "10.1073/pnas.1016535108",
+        "title": "Structural topology of phospholamban pentamer in lipid bilayers by a hybrid solution and solid-state NMR method",
+        "year": 2011
+      },
+      {
+        "doi": "10.1093/cvr/cvad037",
+        "title": "Phospholamban pentamerization increases sensitivity and dynamic range of cardiac relaxation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.yjmcc.2014.12.020",
+        "title": "Phospholamban pentamers attenuate PKA-dependent phosphorylation of monomers",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.bbapap.2004.11.016",
+        "title": "Comparison of cAMP-dependent protein kinase substrate specificity in reaction with proteins and synthetic peptides",
+        "year": 2005
+      },
+      {
+        "doi": "10.1073/pnas.1013987108",
+        "title": "Lethal Arg9Cys phospholamban mutation hinders Ca\n            2+\n            -ATPase regulation and phosphorylation by protein kinase A",
+        "year": 2011
+      }
+    ],
+    "queries": [
+      "What tilt angle and orientation does wild-type pentameric phospholamban adopt in oriented lipid bilayers measured by solid-state NMR?",
+      "Is the monomeric AFA phospholamban mutant a gain-of-function superinhibitory mutant relative to wild-type pentameric phospholamban in vivo?",
+      "Transgenic mice expressing monomeric versus pentameric phospholamban show that the pentamer is required for normal SERCA regulation in the heart",
+      "How does substrate recognition by PKA differ between short peptide substrates and full-length protein substrates in kinetics and specificity?",
+      "How does PKA recognize and phosphorylate phospholamban within the pentamer and how does the transmembrane domain affect phosphorylation kinetics?",
+      "Arginine 9 of phospholamban is required for PKA recognition and phosphorylation of protomers within the pentamer"
+    ],
+    "question": "Quantify construct dependence in Veglia-lab conclusions: (1) phospholamban papers using the AFA mutant (C36A/C41F/C46A) vs WT — which headline numbers (tilt, populations, pKCa, phosphorylation shift) come from AFA, and what WT comparison data exist in the same papers? Use 10.1073/pnas.0904290106, 10.1073/pnas.1303006110, 10.1016/j.bbamem.2024.184370. (2) PKA papers using peptide substrates (Kemptide, PKS/PKI peptides, PLN1-19) and ATP analogues vs full-length protein substrates and ATP — which σ/entropy conclusions rest on peptides/analogues? Use 10.1038/nchembio.452, 10.1038/s41467-019-08655-7, 10.1126/sciadv.abo0696. Quote construct definitions and any authors' own caveats verbatim.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/quantify-construct-dependence-in-veglia-c53444eb"
+  },
+  "/segmentation-of-a-symbol-stream-2927eb06": {
+    "answered_at_utc": "2026-12-18T07:20:07.111Z",
+    "first_seen_utc": "2026-12-18T07:20:59Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1017/s0021900200107338",
+        "title": "Exact and ordinary lumpability in finite Markov chains",
+        "year": 1994
+      },
+      {
+        "doi": "10.1016/j.cosrev.2025.100802",
+        "title": "Information-theoretic reduction of Markov chains",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/s0378-4371(00)00545-8",
+        "title": "Minimum entropy approach to word segmentation problems",
+        "year": 2001
+      },
+      {
+        "doi": "10.2478/pralin-2013-0017",
+        "title": "Sequence Segmentation by Enumeration: An Exploration",
+        "year": 2013
+      },
+      {
+        "doi": "10.1017/s0021900200106412",
+        "title": "On aggregated Markov processes",
+        "year": 1986
+      },
+      {
+        "doi": "10.1109/cdc.2011.6161404",
+        "title": "A counterexample to aggregation based model reduction of Hidden Markov Models",
+        "year": 2011
+      },
+      {
+        "doi": "10.1017/jpr.2015.20",
+        "title": "Continuity properties of a factor of Markov chains",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s12215-023-00937-w",
+        "title": "The narrow recurrence of Markov Chains",
+        "year": 2023
+      },
+      {
+        "doi": "10.2307/1426808",
+        "title": "Properties of aggregated Markov chains",
+        "year": 1979
+      },
+      {
+        "doi": "10.1016/0304-4149(93)90062-9",
+        "title": "Aggregation of Markov chains",
+        "year": 1993
+      },
+      {
+        "doi": "10.1214/aoms/1177704864",
+        "title": "Markov Renewal Processes with Finitely Many States",
+        "year": 1961
+      },
+      {
+        "doi": "10.1017/s0021900200020295",
+        "title": "On the entropy for semi-Markov processes",
+        "year": 2003
+      },
+      {
+        "doi": "10.1103/physreve.75.011915",
+        "title": "Markov models of genome segmentation",
+        "year": 2007
+      },
+      {
+        "doi": "10.1111/j.0006-341x.2004.00206.x",
+        "title": "A Bayesian Approach to DNA Sequence Segmentation",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/c2014-0-02508-7",
+        "title": "Hidden Semi-Markov Models",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.matcom.2014.11.009",
+        "title": "Semi-hidden Markov models for generation and analysis of sequences",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/s10955-021-02769-3",
+        "title": "Shannon Entropy Rate of Hidden Markov Processes",
+        "year": 2021
+      },
+      {
+        "doi": "10.1088/1751-8113/42/36/362002",
+        "title": "Information accessibility and cryptic processes",
+        "year": 2009
+      },
+      {
+        "doi": "10.2307/3214403",
+        "title": "On weak lumpability in Markov chains",
+        "year": 1989
+      },
+      {
+        "doi": "10.1016/0167-7152(94)00238-5",
+        "title": "On weak lumpability of denumerable Markov chains",
+        "year": 1995
+      },
+      {
+        "doi": "10.3115/1220175.1220260",
+        "title": "Contextual dependencies in unsupervised word segmentation",
+        "year": 2006
+      },
+      {
+        "doi": "10.1162/089120101317066113",
+        "title": "A Statistical Model for Word Discovery in Transcribed Speech",
+        "year": 2001
+      },
+      {
+        "doi": "10.1007/bf01111420",
+        "title": "Entropy of first return partitions of a Markov chain",
+        "year": 1970
+      },
+      {
+        "doi": "10.1080/03461238.1984.10413760",
+        "title": "A note on random time changes of Markov chains",
+        "year": 1984
+      },
+      {
+        "doi": "10.1109/icassp.2019.8682473",
+        "title": "An Information-theoretic Approach for Automatically Determining the Number of State Groups When Aggregating Markov Chains",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/allerton.2012.6483389",
+        "title": "A fundamental limitation to the reduction of Markov chains via aggregation",
+        "year": 2012
+      },
+      {
+        "doi": "10.1007/s11222-022-10191-2",
+        "title": "Detecting renewal states in chains of variable length via intrinsic Bayes factors",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/0304-3975(92)90044-g",
+        "title": "A note on renewal systems",
+        "year": 1992
+      },
+      {
+        "doi": "10.1109/icdm.2009.87",
+        "title": "Hierarchical Probabilistic Segmentation of Discrete Events",
+        "year": 2009
+      },
+      {
+        "doi": "10.3115/1220355.1220507",
+        "title": "Efficient unsupervised recursive word segmentation using minimum description length",
+        "year": 2004
+      },
+      {
+        "doi": "10.1089/10665270050081360",
+        "title": "Probabilistic and Statistical Properties of Words: An Overview",
+        "year": 2000
+      },
+      {
+        "doi": "10.1145/1120582.1120586",
+        "title": "Hidden word statistics",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/s0378-4371(97)00512-8",
+        "title": "Markov processes and linguistics",
+        "year": 1998
+      },
+      {
+        "doi": "10.5121/ijdkp.2017.7103",
+        "title": "Statistical Markovian Data Modeling for Natural Language Processing",
+        "year": 2017
+      },
+      {
+        "doi": "10.2307/2286933",
+        "title": "An Approximate Test of Markov Chain Lumpability",
+        "year": 1977
+      }
+    ],
+    "queries": [
+      "strong lumpability of a Markov chain conditions under which an aggregated process is again Markov",
+      "renewal theory segmentation of a Markov chain into blocks with boundary rules",
+      "segmentation of a discrete symbol sequence into variable-length blocks modeled by a hidden Markov model",
+      "unsupervised word segmentation of a symbol stream by minimizing entropy or description length of a lexicon",
+      "entropy-based segmentation of symbolic sequences and texts into words using Ebeling entropy estimate",
+      "lumpability of hidden Markov models when is the aggregated hidden state process still hidden Markov",
+      "renewal process induced segmentation of a Markov chain into symbols with variable lengths when is the symbol sequence Markov",
+      "Freguglia Garcia renewal symbols segmentation of Markov chains",
+      "necessary and sufficient conditions for an aggregated function of a Markov chain to be again a Markov chain Burke Rosenblatt",
+      "byte latent transformer entropy-based dynamic patching tokenization follows up theory 2025",
+      "statistical properties of subword token sequences tokenization Markov property language model",
+      "Markov renewal process embedded jump chain semi-Markov kernel definition and theorems",
+      "embedded jump chain of a Markov chain is again a Markov chain strong Markov property at stopping times",
+      "segmentation of DNA sequences into homogeneous Markov chain regions with different Markov orders",
+      "hidden semi-Markov models review explicit state duration density segmental models",
+      "hidden Markov processes survey entropy rate output process infinite order not Markov",
+      "survey of lumpability and aggregation methods for Markov chains partition refinement algorithms",
+      "Bayesian unsupervised word segmentation model with unigram and bigram language model over words",
+      "trace of a Markov chain on a subset first return times is again a Markov chain with modified transition probabilities",
+      "variable-length Markov chains context tree model state aggregation by merging contexts with identical transition distributions",
+      "renewal symbols as a segmentation of a Markov chain sofic shift symbolic dynamics",
+      "minimum description length unsupervised segmentation of a symbol stream into lexicon and grammar de Marcken",
+      "statistical properties of words in DNA and texts an overview probabilistic models of word occurrences",
+      "quasi-lumpability approximate lumpability building coarsest lumpable partition algorithm Markov chain bisimulation"
+    ],
+    "question": "Segmentation of a symbol stream as aggregation of a Markov chain, for entropy-based or learned boundary rules\nAlready have: Pagnoni et al. 2024, Byte Latent Transformer; Kemeny et al. 1976, Finite Markov Chains; Freguglia and Garcia 2022 (renewal-symbol segmentation of Markov chains).\n(1) Is segmentation of a text or symbol stream studied as aggregation (lumping) of a Markov chain or a hidden Markov process, with conditions under which the segmented sequence is again Markov?\n(2) Are such conditions known for boundary rules that depend on an entropy estimate or are learned, as opposed to a fixed vocabulary?\nCounts as an answer: the theorem or section with a short quote, per sub-question, or NOT FOUND.\nOutput rules: (A) answer each sub-question FOUND (exact citation + theorem/page + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 30 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English; (F) search arXiv preprints (math.PR, cs.IT, cs.CL, cs.FL) as well as journals, and name the databases you searched.",
+    "topics": [
+      "Mathematics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/segmentation-of-a-symbol-stream-2927eb06"
+  },
   "/thc-impact-on-immune-system-b722ddc2": {
     "answered_at_utc": "2026-12-18T01:08:24.003Z",
     "first_seen_utc": "2026-12-18T01:14:42Z",
