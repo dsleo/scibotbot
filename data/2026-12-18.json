@@ -4159,6 +4159,103 @@
     ],
     "url": "https://sci-bot.ru/how-are-life-skills-measured-1365ab50"
   },
+  "/how-can-a-computational-financial-29e1969c": {
+    "answered_at_utc": "2026-12-18T18:13:29.096Z",
+    "first_seen_utc": "2026-12-18T18:22:48Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s10489-026-07335-6",
+        "title": "Interpretable financial time series anomaly detection based on frequency domain features and enhanced sparse attention",
+        "year": 2026
+      },
+      {
+        "doi": "10.1371/journal.pone.0105874",
+        "title": "Cross-Correlation Asymmetries and Causal Relationships between Stock and Market Risk",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s11071-023-08282-4",
+        "title": "Assessing stock market contagion and complex dynamic risk spillovers during COVID-19 pandemic",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10479-024-06035-z",
+        "title": "Identifying patterns in financial markets: extending the statistical jump model for regime identification",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.dss.2025.114528",
+        "title": "Modeling hybrid firm relationships with graph neural networks for stock investment decisions",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/10864415.2018.1512283",
+        "title": "How Do the Global Stock Markets Influence One Another? Evidence from Finance Big Data and Granger Causality Directed Network",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/access.2024.3445413",
+        "title": "Large Language Models and Sentiment Analysis in Financial Markets: A Review, Datasets, and Case Study",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.datak.2024.102365",
+        "title": "State-transition-aware anomaly detection under concept drifts",
+        "year": 2024
+      },
+      {
+        "doi": "10.1186/s40854-023-00498-y",
+        "title": "Tail spillover effects between cryptocurrencies and uncertainty in the gold, oil, and stock markets",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/s0378-4266(00)00091-1",
+        "title": "Return predictability following large price changes and information releases",
+        "year": 2001
+      },
+      {
+        "doi": "10.1080/1351847x.2026.2624485",
+        "title": "High-frequency market manipulation detection with a Markov-modulated Hawkes process",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s11301-023-00320-0",
+        "title": "Applications of Explainable Artificial Intelligence in Finance—a systematic review of Finance, Information Systems, and Computer Science literature",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11227-023-05772-5",
+        "title": "A graph attention network-based model for anomaly detection in multivariate time series",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/14697688.2020.1831047",
+        "title": "Multilayer information spillover networks: measuring interconnectedness of financial institutions",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "statistical anomaly detection in multivariate financial time series using machine learning",
+      "cross-market correlations and lead-lag relationships between international equity markets",
+      "financial contagion and systemic risk measurement with spillover indices across markets",
+      "market regime detection and structural breaks in financial time series with hidden Markov models and change point detection",
+      "graph neural networks for modeling corporate supply chain relationships and ownership networks to predict stock returns",
+      "causal inference versus correlation in financial markets Granger causality transfer entropy network approaches",
+      "detecting financial market anomalies from news and social media sentiment using large language models",
+      "concept drift adaptation and false positive reduction in streaming anomaly detection systems",
+      "abnormal returns around corporate and regulatory announcements event study detecting information leakage and pre-announcement price drift",
+      "cross-asset spillovers between commodities currencies cryptocurrencies and equities during crises",
+      "Hawkes process modeling of order flow and detection of market manipulation and abnormal trading activity",
+      "explainable artificial intelligence for financial risk monitoring model governance and regulatory supervision"
+    ],
+    "question": "How can a computational financial research system systematically detect, classify and explain anomalous behaviour across interconnected global equity markets, currencies, commodities, derivatives, cryptocurrencies and macroeconomic indicators?\n\nConduct an evidence-based literature review covering:\n1. Statistical anomaly detection and multivariate time-series analysis.\n2. Cross-market correlations, lead-lag relationships and structural breaks.\n3. Financial contagion, systemic risk and intermarket dependencies.\n4. Causal inference versus coincidental correlation.\n5. Market regime detection and changing relationships between variables.\n6. Graph-based modelling of corporate relationships, supply chains, institutional ownership and financial exposure.\n7. Integration of qualitative signals from news, social media, regulatory announcements and geopolitical developments.\n8. Detection of anomalies involving the absence of expected market reactions.\n9. False-positive reduction, model drift, explainability and observability.\n10. Computationally efficient implementation using publicly accessible data and consumer-grade hardware.\nInclude mathematical formulations, comparative empirical results, recommended algorithms, data sources, computational requirements, limitations and a reproducible minimum viable architecture. Prioritise peer-reviewed research and distinguish established evidence from experimental approaches.",
+    "topics": [
+      "Economics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/how-can-a-computational-financial-29e1969c"
+  },
   "/how-expectations-change-our-bodys-5a793a6c": {
     "answered_at_utc": "2026-12-18T10:39:26.919Z",
     "first_seen_utc": "2026-12-18T10:48:20Z",
