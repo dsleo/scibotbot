@@ -1142,6 +1142,96 @@
     ],
     "url": "https://sci-bot.ru/between-habrochaites-and-lycopersicum-what-e853938f"
   },
+  "/building-a-stock-picker-c19a8b8d": {
+    "answered_at_utc": "2026-12-18T15:16:23.480Z",
+    "first_seen_utc": "2026-12-18T15:21:36Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s00521-024-10867-y",
+        "title": "A survey of recent machine learning techniques for stock prediction methodologies",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s43546-023-00487-4",
+        "title": "Predicting European stock returns using machine learning",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jedc.2023.104725",
+        "title": "Machine learning goes global: Cross-sectional return predictability in international stock markets",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/0015198x.2024.2388024",
+        "title": "Choices Matter When Training Machine Learning Models for Return Prediction",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jedc.2023.104725",
+        "title": "Machine learning goes global: Cross-sectional return predictability in international stock markets",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.ememar.2023.101022",
+        "title": "Machine learning and the cross-section of emerging market stock returns",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jfineco.2020.02.012",
+        "title": "What you see is not what you get: The costs of trading market anomalies",
+        "year": 2020
+      },
+      {
+        "doi": "10.1093/rfs/hhv063",
+        "title": "A Taxonomy of Anomalies and Their Trading Costs",
+        "year": 2015
+      },
+      {
+        "doi": "10.2139/ssrn.3159577",
+        "title": "Empirical Asset Pricing via Machine Learning",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s42521-023-00076-y",
+        "title": "Can deep neural networks outperform Fama-MacBeth regression and other supervised learning approaches in stock returns prediction with asset-pricing factors?",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/14697688.2019.1622311",
+        "title": "Detection of false investment strategies using unsupervised learning methods",
+        "year": 2019
+      },
+      {
+        "doi": "10.2139/ssrn.3374195",
+        "title": "Backtesting",
+        "year": 2018
+      },
+      {
+        "doi": "10.1002/for.3021",
+        "title": "Stock picking with machine learning",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/0015198x.2019.1596678",
+        "title": "Machine Learning for Stock Selection",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "Machine learning methods for stock return prediction and portfolio construction",
+      "Cross-sectional stock return predictability with firm characteristics and machine learning out-of-sample Sharpe ratio of long-short portfolios",
+      "Anomaly strategies net of transaction costs and trading frictions: which factors survive implementation costs",
+      "Empirical asset pricing via machine learning neural networks trees outperform linear models in predicting stock returns",
+      "Backtest overfitting and false discoveries in finance: how to avoid data snooping when validating trading strategies",
+      "Machine learning stock selection strategies performance concentrated in difficult to arbitrage stocks and disappears after excluding microcaps"
+    ],
+    "question": "Building a stock picker",
+    "topics": [
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/building-a-stock-picker-c19a8b8d"
+  },
   "/can-you-give-me-15-2d2751b0": {
     "answered_at_utc": "2026-12-18T04:38:43.532Z",
     "first_seen_utc": "2026-12-18T04:45:28Z",
