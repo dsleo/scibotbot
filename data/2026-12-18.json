@@ -1387,6 +1387,107 @@
     ],
     "url": "https://sci-bot.ru/did-wasth-rodrigues-and-modigliani-480ad273"
   },
+  "/digital-hydraulic-positioners-multi-chamber-f0be1692": {
+    "answered_at_utc": "2026-12-18T09:28:12.495Z",
+    "first_seen_utc": "2026-12-18T09:34:52Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1177/0959651817754035",
+        "title": "Model-based force and position tracking control of a multi-pressure hydraulic cylinder",
+        "year": 2018
+      },
+      {
+        "doi": "10.1088/1742-6596/1624/2/022010",
+        "title": "Mechanism Modeling and Simulink Simulation Analysis of Digital Hydraulic Cylinder",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/14399776.2010.10781011",
+        "title": "Energy Efficiency of Three-Chamber Cylinder with Digital Valve System",
+        "year": 2010
+      },
+      {
+        "doi": "10.1080/14399776.2010.10780995",
+        "title": "Comparative Study Of Position Control with 2-Way and 3-Way on/off Electrohydraulic Valves",
+        "year": 2010
+      },
+      {
+        "doi": "10.1115/fpmc2015-9514",
+        "title": "Development of a Position Controlled Digital Hydraulic Valve",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/s00170-025-16307-y",
+        "title": "Development and application of digital hydraulic valves",
+        "year": 2025
+      },
+      {
+        "doi": "10.1115/fpmc2018-8891",
+        "title": "Novel Fine Positioning Method for Hydraulic Drives Utilizing On/Off-Valves",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.csmssp.2015.06.001",
+        "title": "A throttle-less single rod hydraulic cylinder positioning system for switching loads",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/aus.2016.7748139",
+        "title": "The four-chamber hydraulic cylinder",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/14399776.2017.1302775",
+        "title": "Digital hydraulic multi-pressure actuator – the concept, simulation study and first experimental results",
+        "year": 2017
+      },
+      {
+        "doi": "10.1177/0959651819884749",
+        "title": "Investigation on positioning control strategy and switching optimization of an equal coded digital valve system",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/s0967-0661(02)00021-7",
+        "title": "Theoretical and experimental investigation of a pulse-width modulated digital hydraulic position control system",
+        "year": 2002
+      },
+      {
+        "doi": "10.1080/14399776.2018.1447065",
+        "title": "A hydraulic hybrid excavator based on multi-chamber cylinders and secondary control – design and experimental validation",
+        "year": 2018
+      },
+      {
+        "doi": "10.1115/1.4033105",
+        "title": "A Combined Variable Displacement–Digital Cylinder Hydraulic Drive for Large Presses With High Operating Frequencies",
+        "year": 2016
+      },
+      {
+        "doi": "10.1299/jamdsm.2019jamdsm0048",
+        "title": "Analyzing of influencing factors on dynamic response characteristics of double closed-loop control digital hydraulic cylinder",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/14399776.2016.1185876",
+        "title": "Model-based force and position tracking control of an asymmetric cylinder with a digital hydraulic valve",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "Digital hydraulic positioner using multi-chamber cylinder and discrete valve control for accurate positioning",
+      "energy efficient position control of a multi-chamber hydraulic cylinder using digital hydraulic on/off valves and binary coded valve combinations",
+      "incremental digital hydraulic positioning with binary coded multi-chamber cylinder and on/off valves for discrete step resolution",
+      "fine positioning of a digital hydraulic cylinder by injecting small fluid pulses with the smallest on/off valve",
+      "multi-chamber digital hydraulic cylinder with independently controlled chambers for energy-efficient force and velocity control",
+      "tracking and positioning performance of an equal coded digital hydraulic valve system using pulse number and pulse frequency modulation",
+      "secondary controlled digital hydraulic four-chamber cylinder with binary coded chamber areas for high inertia loads"
+    ],
+    "question": "digital hydraulic positioners, multi-chamber positioning cylinders, discrete incremental hydraulic positioning systems",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/digital-hydraulic-positioners-multi-chamber-f0be1692"
+  },
   "/electrolyte-for-zinc-bromine-battery-ece43945": {
     "answered_at_utc": "2026-12-18T00:00:18.899Z",
     "first_seen_utc": "2026-12-18T00:04:38Z",
