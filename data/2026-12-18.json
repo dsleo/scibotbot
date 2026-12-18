@@ -168,6 +168,101 @@
     ],
     "url": "https://sci-bot.ru/compare-synuclein-membrane-binding-claims-d210eb6f"
   },
+  "/critically-review-101038s41467-023-39581-1477bce9": {
+    "answered_at_utc": "2026-12-18T03:44:49.357Z",
+    "first_seen_utc": "2026-12-18T03:46:13Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41467-023-39581-4",
+        "title": "AI-designed NMR spectroscopy RF pulses for fast acquisition at high and ultra-high magnetic fields",
+        "year": 2023
+      },
+      {
+        "doi": "10.1039/d3cc05370a",
+        "title": "AI-designed RF pulses enable fast pulsing heteronuclear multiple quantum coherence NMR experiment at high and ultra-high magnetic fields",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.pnmrs.2025.101575",
+        "title": "Machine learning in NMR spectroscopy",
+        "year": 2025
+      },
+      {
+        "doi": "10.1126/sciadv.adj1133",
+        "title": "Optimal control pulses for the 1.2-GHz (28.2-T) NMR spectrometers",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jmr.2009.12.001",
+        "title": "Guidelines for the use of band-selective radiofrequency pulses in hetero-nuclear NMR: Example of longitudinal-relaxation-enhanced BEST-type 1H–15N correlation experiments",
+        "year": 2010
+      },
+      {
+        "doi": "10.1007/s10858-017-0153-2",
+        "title": "Enhancing the sensitivity of multidimensional NMR experiments by using triply-compensated π pulses",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/s42004-024-01325-w",
+        "title": "Beyond traditional magnetic resonance processing with artificial intelligence",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.xcrp.2025.102863",
+        "title": "Toward fast ultrahigh-resolution NMR spectroscopy with deep learning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jmr.2015.09.010",
+        "title": "Genetic algorithm optimized triply compensated pulses in NMR spectroscopy",
+        "year": 2015
+      },
+      {
+        "doi": "10.1002/mrc.4749",
+        "title": "Shortening NMR experimental times",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s00723-023-01528-9",
+        "title": "Design of NMR Pulses by Iterative Optimization of Phases",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s43588-025-00783-z",
+        "title": "Toward a unified benchmark and framework for deep learning-based prediction of nuclear magnetic resonance chemical shifts",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41596-023-00921-9",
+        "title": "Optimal 13C NMR investigation of intrinsically disordered proteins at 1.2 GHz",
+        "year": 2023
+      },
+      {
+        "doi": "10.1021/ja027149q",
+        "title": "Longitudinal 1H Relaxation Optimization in TROSY NMR Spectroscopy",
+        "year": 2002
+      }
+    ],
+    "queries": [
+      "AI-designed NMR radiofrequency pulses RAPID-TROSY deep learning pulse optimization",
+      "GENETICS-AI evolutionary algorithm design of broadband compensated NMR radiofrequency pulses",
+      "water irradiation devoid WADE pulses and deep learning designed NMR pulses for methyl and amide detection Veglia",
+      "GENErator of TrIply Compensated RF pulses via artificial intelligence for broadband NMR excitation and inversion",
+      "GENETICS-AI software availability MATLAB code for NMR pulse shape design data availability statement",
+      "optimal control designed band-selective pulses improve sensitivity of triple resonance NMR experiments at 1.2 GHz",
+      "BEST-TROSY band-selective excitation short transient sensitivity enhancement for large proteins fast pulsing",
+      "genetic algorithm optimization of broadband NMR pulses with simultaneous compensation of offset RF inhomogeneity and J-coupling evolution Manu Veglia",
+      "benchmarking machine learning and optimal control designed pulses for NMR reproducibility signal-to-noise per unit time experimental evaluation",
+      "evaluation of RAPID-TROSY AI-designed pulses compared with BEST-TROSY in protein NMR sensitivity per unit time at high magnetic field"
+    ],
+    "question": "Critically review 10.1038/s41467-023-39581-4 (AI-designed NMR RF pulses, RAPID-TROSY). Extract: pulse fidelity definition and whether values are simulated or experimentally measured, B1 inhomogeneity and offset ranges tested, sensitivity-per-unit-time comparisons (same sample, field, temperature, total time?) for the 21/42/180 kDa systems, number of independent samples/repeats, data and code availability, and declared competing interests. List strengths, then issues ranked by impact, quoting values/locations. State what an independent replication would need to report to confirm the sensitivity claim.",
+    "topics": [
+      "Chemistry",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/critically-review-101038s41467-023-39581-1477bce9"
+  },
   "/critically-review-107554elife66226-as-a-a6ac0e8a": {
     "answered_at_utc": "2026-12-18T00:08:54.124Z",
     "first_seen_utc": "2026-12-18T00:14:44Z",
