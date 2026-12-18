@@ -1,4 +1,91 @@
 {
+  "/ai-military-fb4ae159": {
+    "answered_at_utc": "2026-12-18T03:52:11.479Z",
+    "first_seen_utc": "2026-12-18T03:55:55Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/access.2020.3009840",
+        "title": "Investigation on Works and Military Applications of Artificial Intelligence",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/14751798.2019.1600800",
+        "title": "Artificial intelligence & future warfare: implications for international security",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s43681-024-00448-z",
+        "title": "Regulating autonomous and AI-enabled weapon systems: the dangers of hype",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10676-023-09694-x",
+        "title": "Governing (ir)responsibilities for future military AI systems",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10676-023-09695-w",
+        "title": "Role of emotions in responsible military AI",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/16544951.2025.2540131",
+        "title": "The ethical legitimacy of autonomous Weapons systems: reconfiguring war accountability in the age of artificial Intelligence",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/bigdia51454.2020.00026",
+        "title": "Application of Artificial Intelligence in Military: From Projects View",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/access.2020.3044453",
+        "title": "Artificial Intelligence Aided Electronic Warfare Systems- Recent Trends and Evolving Applications",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s10676-023-09683-0",
+        "title": "The irresponsibility of not using AI in the military",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/10357718.2024.2327383",
+        "title": "Human-AI cognitive teaming: using AI to support state-level decision making on the resort to force",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/08850607.2025.2596587",
+        "title": "AI, intelligence processing, analysis, and decision-making in the Russo-Ukrainian war",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/01402390.2025.2463451",
+        "title": "Navigating the AI frontier: Insights from the Ukraine conflict for NATO’s governance role in military AI",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s42256-025-01123-6",
+        "title": "Rethinking human roles in AI warfare",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/01402390.2022.2104255",
+        "title": "Artificial intelligence and the future of warfare: The USA, China, and strategic stability",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "How is artificial intelligence being applied in military applications and autonomous weapons systems?",
+      "How is AI-enabled decision support and machine learning changing military intelligence analysis and command decision-making?",
+      "How are drones and artificial intelligence shaping autonomous warfare in the war in Ukraine?"
+    ],
+    "question": "Ai military",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/ai-military-fb4ae159"
+  },
   "/are-anti-aging-treatments-like-ee7ae319": {
     "answered_at_utc": "2026-12-18T01:50:34.937Z",
     "first_seen_utc": "2026-12-18T01:55:28Z",
@@ -847,6 +934,83 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/gut-microbiota-alterations-in-alzheimers-d5bdee72"
+  },
+  "/hepg2-entamoeba-histolytica-dbbc741d": {
+    "answered_at_utc": "2026-12-18T03:49:12.571Z",
+    "first_seen_utc": "2026-12-18T03:55:55Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/j.micpath.2018.07.012",
+        "title": "O-deGlcNAcylation is required for Entamoeba histolytica-induced HepG2 cell death",
+        "year": 2018
+      },
+      {
+        "doi": "10.1371/journal.ppat.1004381",
+        "title": "A New Human 3D-Liver Model Unravels the Role of Galectins in Liver Infection by the Parasite Entamoeba histolytica",
+        "year": 2014
+      },
+      {
+        "doi": "10.1111/j.1462-5822.2011.01604.x",
+        "title": "Human liver sinusoidal endothelial cells respond to interaction with Entamoeba histolytica by changes in morphology, integrin signalling and cell death",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.ijpara.2006.10.008",
+        "title": "Initiation of inflammation and cell death during liver abscess formation by Entamoeba histolytica depends on activity of the galactose/N-acetyl-d-galactosamine lectin",
+        "year": 2007
+      },
+      {
+        "doi": "10.1046/j.1462-5822.2000.00085.x",
+        "title": "Caspase 3-dependent killing of host cells by the parasite Entamoeba histolytica",
+        "year": 2000
+      },
+      {
+        "doi": "10.1556/eujmi.1.2011.1.4",
+        "title": "New insights into host-pathogen interactions duringEntamoeba histolyticaliver infection",
+        "year": 2011
+      },
+      {
+        "doi": "10.1038/nature13242",
+        "title": "Trogocytosis by Entamoeba histolytica contributes to cell killing and tissue invasion",
+        "year": 2014
+      },
+      {
+        "doi": "10.1038/mi.2013.100",
+        "title": "Gal-lectin-dependent contact activates the inflammasome by invasive Entamoeba histolytica",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.exppara.2012.09.012",
+        "title": "Induction of virulence factors, apoptosis, and cytokines in precision-cut hamster liver slices infected with Entamoeba histolytica",
+        "year": 2012
+      },
+      {
+        "doi": "10.2307/3283284",
+        "title": "Role of Cysteine Proteinases of Entamoeba histolytica on the Cytopathogenicity of Axenic Trophozoites on Rat and Hamster Hepatocytes In vitro",
+        "year": 1993
+      },
+      {
+        "doi": "10.1371/journal.pone.0148667",
+        "title": "Human Liver Infection in a Dish: Easy-To-Build 3D Liver Models for Studying Microbial Infection",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "Entamoeba histolytica infection of HepG2 human hepatoma cells cytotoxicity and apoptosis",
+      "Entamoeba histolytica trophozoites kill hepatocytes in amoebic liver abscess through Gal/GalNAc lectin and cysteine proteases",
+      "Entamoeba histolytica induces apoptosis in human hepatoma cell line via reactive oxygen species and caspase-3 activation",
+      "HepG2 hepatoma cells as an in vitro model system to study Entamoeba histolytica cytopathogenicity and adherence",
+      "Trogocytosis by Entamoeba histolytica contributes to cell killing and tissue invasion",
+      "Entamoeba histolytica induces inflammasome activation and pro-inflammatory cytokine release in human hepatocytes",
+      "antiamoebic activity of natural products against Entamoeba histolytica trophozoites with cytotoxicity evaluation on HepG2 cells",
+      "three-dimensional HepG2 spheroid liver model to study Entamoeba histolytica invasion and hepatotoxicity"
+    ],
+    "question": "HepG2 entamoeba histolytica",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/hepg2-entamoeba-histolytica-dbbc741d"
   },
   "/influence-of-alcohol-on-person-6018b3f8": {
     "answered_at_utc": "2026-12-18T00:59:09.911Z",
