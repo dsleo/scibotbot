@@ -3572,6 +3572,92 @@
     ],
     "url": "https://sci-bot.ru/process-mining-74017b99"
   },
+  "/recent-transcriptomics-studies-in-plants-3559ef9f": {
+    "answered_at_utc": "2026-12-19T10:01:30.455Z",
+    "first_seen_utc": "2026-12-19T10:18:20Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.hpj.2025.02.003",
+        "title": "Protein post-translational modification in plants: Regulation and beyond",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/plcell/koad303",
+        "title": "Correction to: Phase separation-based visualization of protein–protein interactions and kinase activities in plants",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/nph.20303",
+        "title": "The promising role of proteomes and metabolomes in defining the single‐cell landscapes of plants",
+        "year": 2024
+      },
+      {
+        "doi": "10.1021/acschembio.4c00485",
+        "title": "Protein Visualizer 2.0: Intuitive and Interactive Visualization of Protein Topology and Co/Post-Translational Modifications",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.cropd.2024.100077",
+        "title": "Decoding post-translational modification for understanding stress tolerance in plant",
+        "year": 2024
+      },
+      {
+        "doi": "10.1093/nar/gkab945",
+        "title": "qPTMplants: an integrative database of quantitative post-translational modifications in plants",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.patter.2024.101148",
+        "title": "PhosNetVis: A web-based tool for fast kinase-substrate enrichment analysis and interactive 2D/3D network visualizations of phosphoproteomics data",
+        "year": 2025
+      },
+      {
+        "doi": "10.1146/annurev-arplant-050718-100211",
+        "title": "The Scope, Functions, and Dynamics of Posttranslational Protein Modifications",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.jmb.2019.01.044",
+        "title": "Visualization and Analysis of Epiproteome Dynamics",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.xplc.2022.100508",
+        "title": "Single-cell and spatial multi-omics in the plant sciences: Technical advances, applications, and perspectives",
+        "year": 2023
+      },
+      {
+        "doi": "10.1039/c8mo00027a",
+        "title": "PTMscape: an open source tool to predict generic post-translational modifications and map modification crosstalk in protein domains and biological processes",
+        "year": 2018
+      },
+      {
+        "doi": "10.1093/jxb/erae270",
+        "title": "The Plant PTM Viewer 2.0: in-depth exploration of plant protein modification landscapes",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "visualizing post-translational modifications in plants using transcriptomics data",
+      "single-cell and spatial transcriptomics combined with post-translational modification analysis in plants",
+      "web tools and databases for visualizing post-translational modification sites on plant protein structures",
+      "plant phosphoproteome atlas integrated with transcriptome to reveal kinase signaling networks",
+      "integrated transcriptome and acetylome or ubiquitome analysis reveals stress response mechanisms in crops",
+      "qPTMplants database of plant post-translational modification sites integrating transcriptome data",
+      "PhosPhAt 4.0 Arabidopsis phosphorylation site database with visualization and expression data",
+      "expression atlas of protein kinases and ubiquitin ligases across plant tissues visualized with transcriptome data",
+      "Plant PTM Viewer web resource browsing visualization of plant protein post-translational modifications",
+      "integrating histone modification profiling with RNA-seq to visualize chromatin marks and gene expression in plants",
+      "Plant PTM Viewer community resource to browse experimentally determined modification sites and their dynamics in Arabidopsis and maize"
+    ],
+    "question": "recent transcriptomics studies in plants for visualizing post translational modifications",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/recent-transcriptomics-studies-in-plants-3559ef9f"
+  },
   "/research-gaps-related-to-ai-fd6dff7a": {
     "answered_at_utc": "2026-12-19T07:10:41.358Z",
     "first_seen_utc": "2026-12-19T07:18:11Z",
