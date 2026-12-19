@@ -8945,6 +8945,63 @@
     ],
     "url": "https://sci-bot.ru/use-relevant-journal-articles-all-6bfa28b2"
   },
+  "/verify-4-verbatim-citing-claims-38ca00bc": {
+    "answered_at_utc": "2026-12-19T21:26:38.799Z",
+    "first_seen_utc": "2026-12-19T21:33:22Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/j.1432-1033.1991.tb16260.x",
+        "title": "The plasma membrane H+ ‐ATPase from yeast",
+        "year": 1991
+      },
+      {
+        "doi": "10.1074/jbc.m102495200",
+        "title": "Sarcolipin, the Shorter Homologue of Phospholamban, Forms Oligomeric Structures in Detergent Micelles and in Liposomes",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/0005-2736(91)90319-4",
+        "title": "Effects of Mg2+ and ATP on the phosphate transporter of sarcoplasmic reticulum",
+        "year": 1991
+      },
+      {
+        "doi": "10.1073/pnas.0510883103",
+        "title": "Cardiac-specific overexpression of sarcolipin in phospholamban null mice impairs myocyte function that is restored by phosphorylation",
+        "year": 2006
+      },
+      {
+        "doi": "10.1074/jbc.m112.436915",
+        "title": "Sarcolipin Protein Interaction with Sarco(endo)plasmic Reticulum Ca2+ATPase (SERCA) Is Distinct from Phospholamban Protein, and Only Sarcolipin Can Promote Uncoupling of the SERCA Pump",
+        "year": 2013
+      },
+      {
+        "doi": "10.1111/j.1749-6632.2003.tb07231.x",
+        "title": "The Regulation of SERCA‐Type Pumps by Phospholamban and Sarcolipin",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/s0021-9258(18)31542-4",
+        "title": "Effects of alkaline pH on sarcoplasmic reticulum Ca2+ release and Ca2+ uptake",
+        "year": 1991
+      },
+      {
+        "doi": "10.1016/0005-2736(91)90318-3",
+        "title": "Covalent and non-covalent inhibitors of the phosphate transporter of sarcoplasmic reticulum",
+        "year": 1991
+      }
+    ],
+    "queries": [
+      "Does sarcolipin increase maximal Ca2+ uptake rate Vmax of SERCA by uncoupling ATP hydrolysis from calcium transport?",
+      "Does alkaline pH above 7.5 promote spontaneous ATP hydrolysis in the absence of calcium and phosphate transport in sarcoplasmic reticulum vesicles?",
+      "Phosphate transporter of sarcoplasmic reticulum is protected by ATP against modification and transports H2PO4- faster than HPO4^2-"
+    ],
+    "question": "Verify 4 verbatim citing claims from Becucci et al. (2009), Biophys. J. 97(10):2693-2699 (DOI: 10.1016/j.bpj.2009.08.035) against ONLY the 4 cited DOIs below. Do NOT search for or read 10.1016/j.bpj.2009.08.035 itself. For each, give concisely: (a) verdict (Supported, Partially supported, Contradicted, or Misattributed), (b) verbatim quotes with section/page, and (c) what the source reports. If unavailable, state UNREADABLE IN FULL.\n\n1. Results: \"The time spent at pH values >7.5 in the latter measurements amounts to ~10 min, and is, therefore, short enough to exclude appreciable ATP hydrolysis at these relatively high pH values (see Wach and Gräber (19)).\" — Ref. 19: Wach & Gräber (1991), DOI: 10.1111/j.1432-1033.1991.tb16260.x.\n\n2. Introduction: \"In contrast to PLN, SLN has been reported to stimulate maximal Ca2+ uptake rates (Vmax) (1,6).\" — Ref. 6: Hellstern et al. (2001), DOI: 10.1074/jbc.M102495200.\n\n3. Introduction: \n\"\n𝐼\n𝑓\n𝐴\n𝑇\n𝑃\n𝑖\n𝑠\n𝑎\n𝑑\n𝑑\n𝑒\n𝑑\n𝑡\n𝑜\n𝑡\nℎ\n𝑒\n𝑆\n𝑅\n𝑣\n𝑒\n𝑠\n𝑖\n𝑐\n𝑙\n𝑒\n𝑠\n𝑏\n𝑒\n𝑓\n𝑜\n𝑟\n𝑒\n𝑡\nℎ\n𝑒\n𝑎\n𝑑\n𝑑\n𝑖\n𝑡\n𝑖\n𝑜\n𝑛\n𝑜\n𝑓\n𝑝\nℎ\n𝑜\n𝑠\n𝑝\nℎ\n𝑎\n𝑡\n𝑒\n,\n𝑖\n𝑡\n𝑠\n𝑒\n𝑛\nℎ\n𝑎\n𝑛\n𝑐\n𝑖\n𝑛\n𝑔\n𝑒\n𝑓\n𝑓\n𝑒\n𝑐\n𝑡\n𝑜\n𝑛\n𝑡\nℎ\n𝑒\n𝑙\n𝑒\n𝑣\n𝑒\n𝑙\n𝑜\n𝑓\n𝑎\n𝑐\n𝑐\n𝑢\n𝑚\n𝑢\n𝑙\n𝑎\n𝑡\n𝑖\n𝑜\n𝑛\n𝑜\n𝑓\n𝑐\n𝑎\n𝑙\n𝑐\n𝑖\n𝑢\n𝑚\n𝑖\n𝑜\n𝑛\n𝑠\n𝑑\n𝑒\n𝑐\n𝑟\n𝑒\n𝑎\n𝑠\n𝑒\n𝑠\n𝑝\n𝑟\n𝑜\n𝑔\n𝑟\n𝑒\n𝑠\n𝑠\n𝑖\n𝑣\n𝑒\n𝑙\n𝑦\n𝑤\n𝑖\n𝑡\nℎ\n𝑎\n𝑛\n𝑖\n𝑛\n𝑐\n𝑟\n𝑒\n𝑎\n𝑠\n𝑒\n𝑖\n𝑛\n𝑡\nℎ\n𝑒\n𝑡\n𝑖\n𝑚\n𝑒\n𝑒\n𝑙\n𝑎\n𝑝\n𝑠\n𝑒\n𝑑\n𝑏\n𝑒\n𝑡\n𝑤\n𝑒\n𝑒\n𝑛\n𝑡\nℎ\n𝑒\n𝑡\n𝑤\n𝑜\n𝑎\n𝑑\n𝑑\n𝑖\n𝑡\n𝑖\n𝑜\n𝑛\n𝑠\n(\n16\n)\n.\n𝐼\n𝑛\n𝑝\n𝑟\n𝑎\n𝑐\n𝑡\n𝑖\n𝑐\n𝑒\n,\n𝑡\nℎ\n𝑒\n𝑒\n𝑛\nℎ\n𝑎\n𝑛\n𝑐\n𝑒\n𝑚\n𝑒\n𝑛\n𝑡\n𝑣\n𝑎\n𝑛\n𝑖\n𝑠\nℎ\n𝑒\n𝑠\n𝑎\n𝑓\n𝑡\n𝑒\n𝑟\n10\n𝑚\n𝑖\n𝑛\n,\n𝑑\n𝑢\n𝑟\n𝑖\n𝑛\n𝑔\n𝑤\nℎ\n𝑖\n𝑐\nℎ\n𝐶\n𝑎\n−\n𝐴\n𝑇\n𝑃\n𝑎\n𝑠\n𝑒\n𝑐\n𝑜\n𝑛\n𝑡\n𝑖\n𝑛\n𝑢\n𝑒\n𝑠\n𝑝\n𝑢\n𝑚\n𝑝\n𝑖\n𝑛\n𝑔\n𝑐\n𝑎\n𝑙\n𝑐\n𝑖\n𝑢\n𝑚\n𝑖\n𝑜\n𝑛\n𝑠\n𝑖\n𝑛\n𝑡\nℎ\n𝑒\n𝑎\n𝑏\n𝑠\n𝑒\n𝑛\n𝑐\n𝑒\n𝑜\n𝑓\n𝑝\nℎ\n𝑜\n𝑠\n𝑝\nℎ\n𝑎\n𝑡\n𝑒\n.\n𝑇\nℎ\n𝑒\n𝑟\n𝑎\n𝑡\n𝑒\n𝑜\n𝑓\n𝑡\nℎ\n𝑒\n𝑃\n𝑖\n𝑡\n𝑟\n𝑎\n𝑛\n𝑠\n𝑝\n𝑜\n𝑟\n𝑡\n𝑒\n𝑟\n𝑖\n𝑠\nℎ\n𝑖\n𝑔\nℎ\n𝑒\n𝑟\n𝑎\n𝑡\n𝑝\n𝐻\n5.3\n𝑡\nℎ\n𝑎\n𝑛\n𝑎\n𝑡\n𝑝\n𝐻\n8\n,\n𝑡\nℎ\n𝑢\n𝑠\n𝑠\n𝑢\n𝑔\n𝑔\n𝑒\n𝑠\n𝑡\n𝑖\n𝑛\n𝑔\n𝑡\nℎ\n𝑎\n𝑡\n𝑡\nℎ\n𝑒\n𝑡\n𝑟\n𝑎\n𝑛\n𝑠\n𝑝\n𝑜\n𝑟\n𝑡\n𝑜\n𝑓\n𝐻\n2\n𝑃\n𝑂\n4\n−\n𝑖\n𝑠\n𝑓\n𝑎\n𝑠\n𝑡\n𝑒\n𝑟\n𝑡\nℎ\n𝑎\n𝑛\n𝑡\nℎ\n𝑎\n𝑡\n𝑜\n𝑓\n𝐻\n𝑃\n𝑂\n4\n2\n−\n(\n16\n)\n.\n\"\n\"IfATPisaddedtotheSRvesiclesbeforetheadditionofphosphate,itsenhancingeffectonthelevelofaccumulationofcalciumionsdecreasesprogressivelywithanincreaseinthetimeelapsedbetweenthetwoadditions(16).Inpractice,theenhancementvanishesafter10min,duringwhichCa−ATPasecontinuespumpingcalciumionsintheabsenceofphosphate.TherateofthePitransporterishigheratpH5.3thanatpH8,thussuggestingthatthetransportofH2PO4−isfasterthanthatofHPO4\n2\n−(16).\" — Ref. 16: Stefanova et al. (1991), DOI: 10.1016/0005-2736(91)90319-4.\n\n4. Introduction: \"However, it was shown recently that mutation of the threonine residue (Thr5) at the SLN amino terminus abolishes the inhibitory effect of SLN on SERCA function. These studies identified Thr5 as a potential phosphorylation site and showed that serine-threonine protein kinase 16 (STK16) could phosphorylate SLN (8).\" — Ref. 8: Gramolini et al. (2006), DOI: 10.1073/pnas.0510883103.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-citing-claims-38ca00bc"
+  },
   "/verify-4-verbatim-citing-claims-4ebb918b": {
     "answered_at_utc": "2026-12-19T16:57:41.097Z",
     "first_seen_utc": "2026-12-19T17:10:44Z",
