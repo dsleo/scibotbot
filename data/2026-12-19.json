@@ -2171,6 +2171,72 @@
     ],
     "url": "https://sci-bot.ru/if-i-am-looking-for-05ed69e0"
   },
+  "/in-under-1200-words-recompute-5b96de8e": {
+    "answered_at_utc": "2026-12-19T07:00:07.031Z",
+    "first_seen_utc": "2026-12-19T07:02:17Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41467-019-08655-7",
+        "title": "Globally correlated conformational entropy underlies positive and negative cooperativity in a kinase’s enzymatic cycle",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.bbagen.2017.11.020",
+        "title": "Accounting for apparent deviations between calorimetric and van't Hoff enthalpies",
+        "year": 2018
+      },
+      {
+        "doi": "10.1111/febs.12462",
+        "title": "Role of conformational entropy in the activity and regulation of the catalytic subunit of protein kinase <scp>A</scp>",
+        "year": 2013
+      },
+      {
+        "doi": "10.1073/pnas.1102701108",
+        "title": "Dynamically committed, uncommitted, and quenched states encoded in protein kinase A revealed by NMR spectroscopy",
+        "year": 2011
+      },
+      {
+        "doi": "10.1002/cbic.200500010",
+        "title": "Probing the Binding Entropy of Ligand–Protein Interactions by NMR",
+        "year": 2005
+      },
+      {
+        "doi": "10.1126/sciadv.aav0482",
+        "title": "Zooming in on protons: Neutron structure of protein kinase A trapped in a product complex",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.bbagen.2016.09.002",
+        "title": "Evaluation and Minimization of Uncertainty in ITC Binding Measurements: Heat Error, Concentration Error, Saturation, and Stoichiometry",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.ab.2014.11.010",
+        "title": "Misuse of thermodynamics in the interpretation of isothermal titration calorimetry data for ligand binding to proteins",
+        "year": 2015
+      },
+      {
+        "doi": "10.1002/pro.692",
+        "title": "Extent of enthalpy–entropy compensation in protein–ligand interactions",
+        "year": 2011
+      }
+    ],
+    "queries": [
+      "thermodynamics of ligand binding measured by NMR, enthalpy entropy free energy values in Nature Communications 2019 article 41467-019-08655",
+      "How correlated errors in isothermal titration calorimetry produce spurious enthalpy-entropy compensation in protein-ligand binding",
+      "Nucleotide and peptide substrate binding thermodynamics and binding cooperativity of the catalytic subunit of protein kinase A measured by isothermal titration calorimetry",
+      "Dynamically committed uncommitted and quenched states of protein kinase A revealed by NMR spectroscopy Masterson Veglia",
+      "calibrating the NMR entropy meter to relate methyl order parameters to total binding entropy measured by calorimetry",
+      "Misuse of thermodynamics in interpreting isothermal titration calorimetry data for ligand binding to proteins standard state and entropy determination",
+      "extent of enthalpy-entropy compensation in protein-ligand interactions and whether it is an artifact of measurement errors"
+    ],
+    "question": "In under 1,200 words, recompute the thermodynamics in 10.1038/s41467-019-08655-7 from its own tables: for each state/ligand, quote Kd, ΔH, ΔG, ΔS with locations, then check ΔG = ΔH − TΔS and Δ\n𝐺\n=\n𝑅\n𝑇\n𝑙\n𝑛\n𝐾\n𝑑\n𝑎\n𝑡\n𝑡\nℎ\n𝑒\n𝑠\n𝑡\n𝑎\n𝑡\n𝑒\n𝑑\n𝑡\n𝑒\n𝑚\n𝑝\n𝑒\n𝑟\n𝑎\n𝑡\n𝑢\n𝑟\n𝑒\n,\n𝑠\nℎ\n𝑜\n𝑤\n𝑖\n𝑛\n𝑔\n𝑎\n𝑟\n𝑖\n𝑡\nℎ\n𝑚\n𝑒\n𝑡\n𝑖\n𝑐\n𝑎\n𝑛\n𝑑\n𝑒\n𝑟\n𝑟\n𝑜\n𝑟\n𝑠\n.\n𝐿\n𝑖\n𝑠\n𝑡\n𝑒\n𝑣\n𝑒\n𝑟\n𝑦\n𝑣\n𝑎\n𝑙\n𝑢\n𝑒\n𝑡\nℎ\n𝑎\n𝑡\n𝑑\n𝑜\n𝑒\n𝑠\n𝑛\n𝑜\n𝑡\n𝑟\n𝑒\n𝑝\n𝑟\n𝑜\n𝑑\n𝑢\n𝑐\n𝑒\n𝑤\n𝑖\n𝑡\nℎ\n𝑖\n𝑛\n𝑠\n𝑡\n𝑎\n𝑡\n𝑒\n𝑑\n𝑒\n𝑟\n𝑟\n𝑜\n𝑟\n,\n𝑎\n𝑛\n𝑑\n𝑒\n𝑣\n𝑒\n𝑟\n𝑦\n𝑞\n𝑢\n𝑎\n𝑛\n𝑡\n𝑖\n𝑡\n𝑦\n𝑟\n𝑒\n𝑝\n𝑜\n𝑟\n𝑡\n𝑒\n𝑑\n𝑤\n𝑖\n𝑡\nℎ\n𝑑\n𝑖\n𝑓\n𝑓\n𝑒\n𝑟\n𝑒\n𝑛\n𝑡\n𝑣\n𝑎\n𝑙\n𝑢\n𝑒\n𝑠\n𝑖\n𝑛\n𝑡\n𝑒\n𝑥\n𝑡\n,\n𝑓\n𝑖\n𝑔\n𝑢\n𝑟\n𝑒\n𝑠\n𝑎\n𝑛\n𝑑\n𝑆\n𝐼\n.\n𝐷\n𝑜\n𝑛\n𝑜\n𝑡\n𝑑\n𝑖\n𝑠\n𝑐\n𝑢\n𝑠\n𝑠\n𝑜\n𝑟\n𝑑\n𝑒\n𝑟\n𝑝\n𝑎\n𝑟\n𝑎\n𝑚\n𝑒\n𝑡\n𝑒\n𝑟\n𝑠\n𝑜\n𝑟\n𝑡\n𝑎\n𝑢\n𝑐\nG=RTlnKdatthestatedtemperature,showingarithmeticanderrors.Listeveryvaluethatdoesnotreproducewithinstatederror,andeveryquantityreportedwithdifferentvaluesintext,figuresandSI.Donotdiscussorderparametersortau\nc\n\t​\n\n; arithmetic only.",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/in-under-1200-words-recompute-5b96de8e"
+  },
   "/lightweight-post-quantum-cryptography-pqc-95cdc13e": {
     "answered_at_utc": "2026-12-19T03:28:29.678Z",
     "first_seen_utc": "2026-12-19T03:45:42Z",
