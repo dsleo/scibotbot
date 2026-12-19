@@ -1603,6 +1603,133 @@
     ],
     "url": "https://sci-bot.ru/est-ce-quil-y-a-f48ce848"
   },
+  "/exact-algebraic-structure-in-learned-914a6c3d": {
+    "answered_at_utc": "2026-12-19T10:25:50.246Z",
+    "first_seen_utc": "2026-12-19T10:28:13Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1103/physreve.100.032402",
+        "title": "Cellular automata as convolutional neural networks",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s40993-023-00462-w",
+        "title": "Ranks of elliptic curves and deep neural networks",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s43586-022-00125-7",
+        "title": "Piecewise linear neural networks and deep learning",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s00006-023-01279-7",
+        "title": "Clifford Algebras, Quantum Neural Networks and Generalized Quantum Fourier Transform",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s41870-025-02644-4",
+        "title": "On Brzozowski’s algorithm, pumping lemma, and monoid representation for a typical hesitant fuzzy multiset language",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ic.2006.09.003",
+        "title": "Subword conditions and subword histories",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/s0304-3975(96)00053-9",
+        "title": "The “magic” rule spaces of neural-like elementary cellular automata",
+        "year": 1997
+      },
+      {
+        "doi": "10.1109/ntci64025.2024.10776314",
+        "title": "Data-Driven Discovery of Nonlinear Dynamical Systems from Noisy and Sparse Observations",
+        "year": 2024
+      },
+      {
+        "doi": "10.1162/isal_a_00175",
+        "title": "Convolutional Neural Networks for Cellular Automata Classification",
+        "year": 2019
+      },
+      {
+        "doi": "10.1142/s0218127405012168",
+        "title": "A NEIGHBORHOOD SELECTION METHOD FOR CELLULAR AUTOMATA MODELS",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.tcs.2016.05.030",
+        "title": "Survey: Finite-state technology in natural language processing",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.neunet.2025.107742",
+        "title": "Uniform approximation with quadratic neural networks",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.neunet.2023.01.042",
+        "title": "A feedforward unitary equivariant neural network",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jcp.2023.112243",
+        "title": "An equivariant neural operator for developing nonlocal tensorial constitutive models",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/ijcnn.2009.5178977",
+        "title": "New properties of 2D Cellular Automata found through Polynomial Cellular Neural Networks",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.ipl.2010.06.015",
+        "title": "Weakly-non-overlapping non-collapsing shallow term rewriting systems are confluent",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.jbi.2023.104503",
+        "title": "Hyperbolic hierarchical knowledge graph embeddings for biological entities",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/tsmcb.2003.810438",
+        "title": "Identification of the neighborhood and CA rules from spatio-temporal CA patterns",
+        "year": 2003
+      },
+      {
+        "doi": "10.1007/s10590-019-09243-8",
+        "title": "Optimizing segmentation granularity for neural machine translation",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "Learning elementary cellular automaton rules with neural networks and proving exact recovery of the local rule",
+      "p-adic neural networks universal approximation theorem and non-Archimedean deep learning",
+      "p-adic valuation based neural network with p-adic weights architecture for hierarchical data",
+      "Clifford algebra neural networks equivariant layers expressivity theorem",
+      "byte-pair encoding tokenization as a monoid homomorphism on strings confluence of merge lists",
+      "formal analysis of subword tokenization algorithms ambiguity and non-uniqueness of tokenizations",
+      "neural network learns cellular automaton local update rule exactly from trajectories identifiability of the rule table",
+      "sparse identification of local interaction rules in cellular automata from observed spacetime data exact recovery guarantees",
+      "neural cellular automata learning local update rules analysis of learned kernels self-organizing patterns",
+      "identifying the neighbourhood radius and exact transition function of a cellular automaton learned by a neural network theoretical guarantee",
+      "finite-state transducer greedy longest-match segmentation and compositionality of subword tokenizers",
+      "approximation of p-adic continuous functions by neural networks non-Archimedean universal approximator",
+      "geometric algebra multivector neural network layers with proven equivariance and expressivity theorems",
+      "sample complexity and identifiability theory for learning the transition function of a cellular automaton with neural networks",
+      "confluence and Church-Rosser property of string rewriting systems critical pairs theorem",
+      "ultrametric hierarchical structure of data and p-adic embeddings for machine learning classification",
+      "symbolic regression recovers the exact Boolean local rule of a cellular automaton from observed configurations",
+      "byte pair encoding subword units for neural machine translation open-vocabulary text representation"
+    ],
+    "question": "Exact algebraic structure in learned models: rule recovery for neural cellular automata, and subword tokenizers as maps on strings\nAlready have: A. Mordvintsev, E. Randazzo, E. Niklasson, M. Levin, \"Growing neural cellular automata\", Distill 5(2) (2020).\n(1) Papers that train a network on cellular-automaton data and prove exact recovery of the local rule (with its neighbourhood radius).\n(2) Networks with p-adic or Clifford-algebra weights that come with theorems (expressivity, equivariance, exactness).\n(3) For byte-pair encoding or other merge-list tokenizers: a theorem characterising when the tokenizer is a monoid homomorphism on strings, or when a merge list is confluent.\nCounts as an answer: a theorem or proposition with its number.\nOutput rules: (A) answer each sub-question FOUND (exact citation + theorem/section/page + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 30 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English; (F) search arXiv preprints as well as journals, and name the databases you searched.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/exact-algebraic-structure-in-learned-914a6c3d"
+  },
   "/flat-foot-in-pediatrics-vs-c3a31e5e": {
     "answered_at_utc": "2026-12-19T03:11:58.242Z",
     "first_seen_utc": "2026-12-19T03:25:39Z",
