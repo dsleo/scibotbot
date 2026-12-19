@@ -2757,6 +2757,88 @@
     ],
     "url": "https://sci-bot.ru/prevalence-of-balance-disorder-in-ae769f2d"
   },
+  "/process-mining-74017b99": {
+    "answered_at_utc": "2026-12-19T08:13:40.155Z",
+    "first_seen_utc": "2026-12-19T08:28:42Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1007/s41060-022-00379-0",
+        "title": "Process mining: software comparison, trends, and challenges",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s10115-024-02147-x",
+        "title": "An overview of semantic-based process mining techniques: trends and future directions",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10115-025-02461-y",
+        "title": "A comparative analysis of predictive process monitoring: object-centric versus classical event logs",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s12599-023-00794-y",
+        "title": "A Systematic Review of Anomaly Detection for Business Process Event Logs",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10009-022-00668-w",
+        "title": "OC-PM: analyzing object-centric event logs and process models",
+        "year": 2022
+      },
+      {
+        "doi": "10.1142/s0218843014400012",
+        "title": "Quality Dimensions in Process Discovery: The Importance of Fitness, Precision, Generalization and Simplicity",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.is.2017.06.002",
+        "title": "A comparative study of existing quality measures for process discovery",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.jbi.2016.04.007",
+        "title": "Process mining in healthcare: A literature review",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s12599-020-00641-4",
+        "title": "Robotic Process Mining: Vision and Challenges",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s13218-024-00879-0",
+        "title": "Alignment-based conformance checking for stochastic Petri nets",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.eswa.2025.127571",
+        "title": "Towards integrating process mining with agent-based modeling and simulation: State of the art and outlook",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10115-025-02501-7",
+        "title": "Explainable prediction for business process activity with transformer neural networks",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Process mining: foundations, algorithms and current research directions for event log analysis",
+      "Conformance checking and alignments in process mining",
+      "Predictive process monitoring with deep learning for remaining time and next activity prediction",
+      "Object-centric process mining with object-centric event logs OCEL",
+      "Inductive Miner process discovery algorithm guarantees and quality dimensions fitness precision generalization simplicity",
+      "process mining applications in healthcare to improve clinical pathways and hospital workflows",
+      "process mining for robotic process automation and task mining to identify automation candidates"
+    ],
+    "question": "process mining",
+    "topics": [
+      "Computer science",
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/process-mining-74017b99"
+  },
   "/research-gaps-related-to-ai-fd6dff7a": {
     "answered_at_utc": "2026-12-19T07:10:41.358Z",
     "first_seen_utc": "2026-12-19T07:18:11Z",
