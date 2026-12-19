@@ -89,5 +89,77 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/if-i-am-looking-for-05ed69e0"
+  },
+  "/space-charge-limited-current-asymptotic-e7d24f15": {
+    "answered_at_utc": "2026-12-19T00:06:37.259Z",
+    "first_seen_utc": "2026-12-19T00:14:20Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1063/1.4913512",
+        "title": "Quantum theory of space charge limited current in solids",
+        "year": 2015
+      },
+      {
+        "doi": "10.1063/1.331003",
+        "title": "The interpretation of space-charge-limited currents in semiconductors and insulators",
+        "year": 1982
+      },
+      {
+        "doi": "10.1002/pssa.2210110114",
+        "title": "On the theory of the transition from space-charge-limited current to electrode-limited current",
+        "year": 1972
+      },
+      {
+        "doi": "10.1063/1.4892987",
+        "title": "Overall current-voltage characteristics of space charge controlled currents for thin films by a single carrier species",
+        "year": 2014
+      },
+      {
+        "doi": "10.1088/1361-648x/aaabad",
+        "title": "Exploring the validity and limitations of the Mott–Gurney law for charge-carrier mobility determination of semiconducting thin-films",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/00207218708939141",
+        "title": "Analytical current-voltage characteristics of space-charge-limited currents for a non-linear velocity-field relationship",
+        "year": 1987
+      },
+      {
+        "doi": "10.1080/09500839408240995",
+        "title": "Trap-free space-charge-limited current: Analytical solution for an arbitrary mobility law",
+        "year": 1994
+      },
+      {
+        "doi": "10.1063/5.0042355",
+        "title": "Space–charge limited current in nanodiodes: Ballistic, collisional, and dynamical effects",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s42005-025-02202-1",
+        "title": "Advanced space-charge-limited current model for analyzing fermi level shift in the bandgap of halide perovskites",
+        "year": 2025
+      },
+      {
+        "doi": "10.1021/acs.jpclett.4c02379",
+        "title": "Space-Charge-Limited Current Measurements: A Problematic Technique for Metal Halide Perovskites",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "space-charge-limited current asymptotic curve Mott-Gurney law and asymptotic regimes in solids",
+      "asymptotic current-voltage characteristics of space-charge-limited conduction with traps transition from Ohmic to quadratic law",
+      "asymptotic space-charge-limited current curve high voltage limiting behavior and interpolation formula",
+      "Mott-Gurney law asymptotic behavior diffusion and space-charge-limited current in thin films",
+      "space charge limited current asymptotic curve fit current voltage characteristic asymptotic behavior",
+      "asymptotic analysis of trap-free space-charge-limited current with field-dependent mobility",
+      "space-charge-limited current measurements in semiconductors mechanisms regimes review",
+      "space-charge-limited current in metal halide perovskites current-voltage regimes and mobility determination"
+    ],
+    "question": "space charge limited current asymptotic curve",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/space-charge-limited-current-asymptotic-e7d24f15"
   }
 }
