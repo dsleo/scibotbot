@@ -5460,6 +5460,108 @@
     ],
     "url": "https://sci-bot.ru/i-want-all-the-updated-22164a94"
   },
+  "/identify-a-focused-selection-of-1740b982": {
+    "answered_at_utc": "2026-12-19T21:58:53.038Z",
+    "first_seen_utc": "2026-12-19T22:03:35Z",
+    "lang": "fa",
+    "papers": [
+      {
+        "doi": "10.1007/s11804-024-00462-x",
+        "title": "Review of Underwater Anechoic Coating Technology Under Hydrostatic Pressure",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ultras.2018.10.002",
+        "title": "A PDMS-based broadband acoustic impedance matched material for underwater applications",
+        "year": 2019
+      },
+      {
+        "doi": "10.1126/sciadv.1501595",
+        "title": "Acoustic metamaterials: From local resonances to broad horizons",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s13726-021-01006-8",
+        "title": "Sound-absorbing porous materials: a review on polyurethane-based foams",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.jsv.2018.02.022",
+        "title": "Effect of Poisson's loss factor of rubbery material on underwater sound absorption of anechoic coatings",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.apacoust.2018.09.003",
+        "title": "Sound absorption by rubber coatings with periodic voids and hard inclusions",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.compstruct.2019.03.091",
+        "title": "2D underwater acoustic metamaterials incorporating a combination of particle-filled polyurethane and spiral-based local resonance mechanisms",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.apacoust.2023.109676",
+        "title": "Underwater low-frequency sound absorption performance and broadband absorption design of membrane-type acoustic metamaterials",
+        "year": 2023
+      },
+      {
+        "doi": "10.1093/nsr/nwac246",
+        "title": "Underwater acoustic metamaterials",
+        "year": 2022
+      },
+      {
+        "doi": "10.1088/1361-6463/ac82d3",
+        "title": "An effective method to enhance the underwater sound absorption performance by constructing a membrane-type acoustic metamaterial",
+        "year": 2022
+      },
+      {
+        "doi": "10.1103/physrevapplied.18.044008",
+        "title": "Hydroacoustic High Absorption with Broadband and Wide-Angle Impedance Matching",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.apacoust.2020.107605",
+        "title": "Experimental investigation of underwater locally multi-resonant metamaterials under high hydrostatic pressure for low frequency sound absorption",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/0041-624x(89)90020-6",
+        "title": "Some acoustical properties of certain polyurethane elastomers",
+        "year": 1989
+      },
+      {
+        "doi": "10.1016/j.jsv.2012.05.027",
+        "title": "Optimization of locally resonant acoustic metamaterials on underwater sound absorption characteristics",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.polymertesting.2021.107115",
+        "title": "A review on polymer-based materials for underwater sound absorption",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.compstruct.2019.111761",
+        "title": "A sandwich anechoic coating embedded with a micro-perforated panel in high-viscosity condition for underwater sound absorption",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "underwater acoustic absorption materials challenges impedance matching low frequency hydrostatic pressure",
+      "locally resonant acoustic metamaterials subwavelength sound absorption mechanism review",
+      "polyurethane elastomer underwater sound absorption coating viscoelastic damping molecular structure effect",
+      "underwater acoustic metamaterial absorber 3D printed polyurethane subwavelength low frequency broadband experimental validation",
+      "review of underwater acoustic metamaterials design fabrication low frequency absorption applications",
+      "water impedance matched viscoelastic polymer coating shear wave conversion longitudinal to transverse wave dissipation elastomer",
+      "polyurethane matrix underwater anechoic coating fillers hollow spheres impedance matching sound absorption performance"
+    ],
+    "question": "Identify a focused selection of reliable scientific publications to support these five sections:\n\n1. **Background and Motivation:** Importance and applications of underwater acoustic absorption; major challenges such as impedance matching, energy dissipation, low-frequency performance, bandwidth, thickness, and hydrostatic pressure.\n\n2. **Fundamental Principles:** Acoustic impedance, reflection, transmission, absorption coefficient, viscoelastic damping, and relevant longitudinal-to-shear wave conversion mechanisms.\n\n3. **Polymer-Based Underwater Acoustic Materials:** Conventional polymeric absorbers, elastomers, polyurethane, their advantages and limitations, and the relationship between material properties and acoustic performance.\n\n4. **Acoustic Metamaterials and Structural Resonance:** Acoustic metamaterial fundamentals, subwavelength structures, local resonance, polymer-based resonant absorbers, and the distinction between conventional absorbers and genuine acoustic metamaterials.\n\n5. **Research Problem and Objectives:** Established limitations in underwater acoustic materials and defensible research gaps relevant to polyurethane-based structural absorbers.\n\n**Source requirements:**\n- Prioritize peer-reviewed journal articles and original research.\n- Emphasize relevant publications from 2018–2026, while retaining essential foundational studies.\n- Prioritize underwater acoustics; use general acoustic studies only when they explain directly relevant physical principles.\n- Avoid Nature Portfolio journals.\n- Verify bibliographic information, DOI, and publication status.\n- Avoid irrelevant, repetitive, or weakly supported sources.\n\n**Required output:**\n\nProvide approximately 12–18 prioritized sources, organized by the five sections. Also provide:\n\nA subsection-to-source mapping table.\n\nEssential older foundational references.\n\nA concise, evidence-based assessment of the research gaps.\n\nDo not write the chapter. Do not invent references, DOIs, numerical results, or research gaps. Clearly identify any subsection la",
+    "topics": [
+      "Earth science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/identify-a-focused-selection-of-1740b982"
+  },
   "/if-a-person-has-had-de3a3fc6": {
     "answered_at_utc": "2026-12-19T02:03:07.275Z",
     "first_seen_utc": "2026-12-19T02:05:14Z",
