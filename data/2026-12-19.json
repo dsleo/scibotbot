@@ -3277,6 +3277,96 @@
     ],
     "url": "https://sci-bot.ru/how-climate-change-impacts-health-012f00c1"
   },
+  "/how-deadly-is-covid-now-8d9df7b8": {
+    "answered_at_utc": "2026-12-19T17:04:39.804Z",
+    "first_seen_utc": "2026-12-19T17:10:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jiph.2022.11.030",
+        "title": "Comparison of the causes of death associated with delta and Omicron SARS-CoV-2 variants infection",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jiph.2025.102698",
+        "title": "COVID-19 case fatality rate and infection fatality rate from 2020 to 2023: Nationwide analysis in Austria",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41467-024-52668-w",
+        "title": "Immune escape and attenuated severity associated with the SARS-CoV-2 BA.2.86/JN.1 lineage",
+        "year": 2024
+      },
+      {
+        "doi": "10.1093/ofid/ofaf115",
+        "title": "Rates of Hospitalization and Death due to COVID-19 in US Veterans With SARS-CoV-2 Infection in the XBB-, JN.1-, and KP-Predominant Eras",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ijid.2025.108312",
+        "title": "Increased 30-day mortality risk in COVID-19 compared with seasonal influenza",
+        "year": 2026
+      },
+      {
+        "doi": "10.1001/jamanetworkopen.2022.55599",
+        "title": "Hospital Outcomes of Community-Acquired SARS-CoV-2 Omicron Variant Infection Compared With Influenza Infection in Switzerland",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41579-025-01255-x",
+        "title": "SARS-CoV-2 variants: biology, pathogenicity, immunity and control",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41467-025-67981-1",
+        "title": "Excess mortality in Europe estimated by EuroMOMO during the COVID-19 pandemic and previous influenza seasons",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/s1473-3099(24)00150-6",
+        "title": "Effectiveness of XBB.1.5 vaccines and antiviral drugs against severe outcomes of omicron infection in the USA",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.acra.2023.05.008",
+        "title": "Prevalence of Pneumonia Among Patients Who Died with COVID-19 Infection in Ancestral Versus Omicron Variant Eras",
+        "year": 2024
+      },
+      {
+        "doi": "10.4103/jfmpc.jfmpc_2329_22",
+        "title": "What is a COVID-19 death?",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s44197-025-00510-x",
+        "title": "The Emergence and Characterization of SARS-CoV-2 Variant XFG (“Stratus”): Comparative Virological, Epidemiological, and Public-Health Perspectives",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.pmedr.2026.103373",
+        "title": "Mortality trends in the United States in recent years including provisional 2024 data",
+        "year": 2026
+      }
+    ],
+    "queries": [
+      "How deadly is COVID-19 now? Current case fatality rate and infection fatality rate of SARS-CoV-2 in the Omicron era",
+      "Case fatality ratio of hospitalised COVID-19 patients during Omicron sublineage waves in 2023 and 2024 compared with influenza",
+      "Clinical severity and mortality of SARS-CoV-2 JN.1 and KP.3 variants in 2024 compared with earlier Omicron subvariants",
+      "Mortality burden of COVID-19 compared with seasonal influenza in hospitalised patients during the 2023-2024 season",
+      "Severity and mortality of SARS-CoV-2 variants XFG and LP.8.1 circulating in 2025",
+      "Excess mortality attributable to COVID-19 in the United States and Europe during 2024 and 2025 after the pandemic ended",
+      "Clinical outcomes and deaths during the 2025 COVID-19 wave in Hong Kong and China caused by NB.1.8.1 and XDV variants",
+      "Effectiveness of nirmatrelvir-ritonavir in reducing mortality among outpatients with COVID-19 during the Omicron era in vaccinated populations",
+      "Trends in COVID-19 mortality rates among vaccinated and unvaccinated adults during the Omicron era and risk factors for death",
+      "Is COVID-19 still a leading cause of death in 2024 and 2025 ranking among causes of mortality",
+      "Population-wide infection fatality ratio of SARS-CoV-2 estimated from seroprevalence in the post-vaccination era 2023 to 2024"
+    ],
+    "question": "how deadly is covid now",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/how-deadly-is-covid-now-8d9df7b8"
+  },
   "/how-do-you-think-that-3d42a790": {
     "answered_at_utc": "2026-12-19T07:28:11.184Z",
     "first_seen_utc": "2026-12-19T07:37:16Z",
@@ -6899,6 +6989,39 @@
       "Psychology"
     ],
     "url": "https://sci-bot.ru/use-relevant-journal-articles-all-6bfa28b2"
+  },
+  "/verify-4-verbatim-citing-claims-4ebb918b": {
+    "answered_at_utc": "2026-12-19T16:57:41.097Z",
+    "first_seen_utc": "2026-12-19T17:10:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1074/jbc.m703516200",
+        "title": "Mechanism of Reversal of Phospholamban Inhibition of the Cardiac Ca2+-ATPase by Protein Kinase A and by Anti-phospholamban Monoclonal Antibody 2D12",
+        "year": 2007
+      },
+      {
+        "doi": "10.1021/bi7024194",
+        "title": "Structural Characterization of Ca2+-ATPase-Bound Phospholamban in Lipid Bilayers by Solid-State Nuclear Magnetic Resonance (NMR) Spectroscopy,",
+        "year": 2008
+      },
+      {
+        "doi": "10.1529/biophysj.107.108910",
+        "title": "Rotational Dynamics of Phospholamban Determined by Multifrequency Electron Paramagnetic Resonance",
+        "year": 2007
+      },
+      {
+        "doi": "10.1007/s002329900402",
+        "title": "Membrane Asymmetry in Isolated Canine Cardiac Sarcoplasmic Reticulum: Comparison with Skeletal Muscle Sarcoplasmic Reticulum",
+        "year": 1998
+      }
+    ],
+    "queries": [],
+    "question": "Verify 4 verbatim citing claims from Gustavsson et al. (2013), PNAS 110(43):17338-17343 (DOI: 10.1073/pnas.1303006110) against ONLY the 4 cited DOIs below. Do NOT search for or read 10.1073/pnas.1303006110 itself. For each, give concisely: (a) verdict (Supported, Partially supported, Contradicted, or Misattributed), (b) verbatim quotes with section/page, and (c) what the source reports. If unavailable, state UNREADABLE IN FULL.\n\n1. Methods (p. 17343): \"PLNAFA and PLN23-52AFA were synthesized using a microwave synthesizer (CEM Corporation) (14, 20, 21).\" Ref. 14: Chen, Akin, and Jones (2007), DOI: 10.1074/jbc.M703516200.\n\n2. Results (p. 17339): \"In fact, at lower temperatures (235-270 K), the R state is virtually invisible to NMR (11) and can only be detected by electron paramagnetic resonance (EPR) (24).\" Ref. 11: Seidel et al. (2008), DOI: 10.1021/bi7024194.\n\n3. Introduction (p. 17338): \"On average, the L-shaped T state is the most populated in either monomeric or pentameric PLN (Fig. 1) (21, 23), with the R state accounting for 16-20% of the conformational ensemble (24).\" Ref. 24: Nesmelov et al. (2007), DOI: 10.1529/biophysj.107.108910.\n\n4. Results (p. 17339): \"The SERCA/PLNAFA complex was then coreconstituted in phosphatidylcholine/phosphatidylethanolamine/phosphatidic acid (PC/PE/PA) lipid vesicles (8:1:1 molar ratio) at a 150:1:1 lipid:SERCA:PLNAFA molar ratio to mimic the SR membrane composition (30).\" Ref. 30: Bick et al. (1998), DOI: 10.1007/s002329900402.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-citing-claims-4ebb918b"
   },
   "/verify-4-verbatim-citing-claims-70531e49": {
     "answered_at_utc": "2026-12-19T07:04:13.204Z",
