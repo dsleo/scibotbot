@@ -3321,6 +3321,151 @@
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-citing-claims-a598427f"
   },
+  "/verify-4-verbatim-citing-claims-b3933aa6": {
+    "answered_at_utc": "2026-12-19T08:07:36.499Z",
+    "first_seen_utc": "2026-12-19T08:07:48Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/s0008-6363(01)00487-4",
+        "title": "Hypertrophy and functional alterations in hyperdynamic phospholamban-knockout mouse hearts under chronic aortic stenosis",
+        "year": 2002
+      },
+      {
+        "doi": "10.1016/0022-2364(81)90219-5",
+        "title": "Two-dimensional 13C1H polarization transfer J spectroscopy",
+        "year": 1981
+      },
+      {
+        "doi": "10.1073/pnas.1303006110",
+        "title": "Allosteric regulation of SERCA by phosphorylation-mediated conformational shift of phospholamban",
+        "year": 2013
+      },
+      {
+        "doi": "10.1529/biophysj.103.022087",
+        "title": "Photobleaching-Corrected FRET Efficiency Imaging of Live Cells",
+        "year": 2004
+      },
+      {
+        "doi": "10.1126/science.1081578",
+        "title": "Dilated Cardiomyopathy and Heart Failure Caused by a Mutation in Phospholamban",
+        "year": 2003
+      },
+      {
+        "doi": "10.1021/ja054411x",
+        "title": "Proton to Carbon-13 INEPT in Solid-State NMR Spectroscopy",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.bbamem.2011.07.040",
+        "title": "Probing ground and excited states of phospholamban in model and native lipid membranes by magic angle spinning NMR spectroscopy",
+        "year": 2012
+      },
+      {
+        "doi": "10.1073/pnas.0510519103",
+        "title": "A mutation in the human phospholamban gene, deleting arginine 14, results in lethal, hereditary cardiomyopathy",
+        "year": 2006
+      }
+    ],
+    "queries": [
+      "A mutation in phospholamban causes lethal dilated cardiomyopathy and heart failure in humans",
+      "refocused INEPT solid-state NMR selectively detects mobile protein domains while rigid transmembrane segments remain invisible",
+      "phospholamban cytoplasmic domain is dynamic and exchanges between membrane-associated and detached conformations detected by rINEPT solid-state NMR"
+    ],
+    "question": "Verify 4 verbatim citing claims from Soller et al. (2015), Sci. Rep. 5:13000 (DOI: 10.1038/srep13000) against ONLY the 4 DOIs below. Do NOT search or read 10.1038/srep13000. For each, give concisely: (a) verdict (Supported, Partially supported, Contradicted, or Misattributed), (b) verbatim quotes with section/page, (c) what the source reports. If unavailable, state UNREADABLE IN FULL.\n\n1. Intro (p. 2): \"In fact, PLN-knockout mice [15] and PLN-null mutations in humans [16] progress to heart failure and lethal dilated cardiomyopathy, respectively.\" Ref. 15: Kiriazis et al. (2002), DOI: 10.1016/s0008-6363(01)00487-4.\n\n2. Results (p. 6): \"To detect the dynamic cytoplasmic domain of PLN, we used the refocused [1H, 13C]-RINEPT experiment [27], which is well suited for protein domains undergoing fast reorientation (cytoplasmic domain of PLN) and insensitive to rigid domains on the NMR time scale (PLN's transmembrane domain) [28].\" Ref. 27: Thomas et al. (1981), DOI: 10.1016/0022-2364(81)90219-5.\n\n3. Results (pp. 6-7): \"Previously, we found that PLN bound to SERCA undergoes conformational transitions between three major states (Fig. 6b): an inhibitory T state, with the transmembrane (TM) domain bound to SERCA and the cytoplasmic domain associated to the membrane; an inhibitory R state, with the TM domain bound to SERCA and the cytoplasmic domain unfolded and dissociated from the membrane; and a sparsely populated, non-inhibitory B or bound state, with both the TM and cytoplasmic domains interacting with SERCA [28].\" Ref. 28: Gustavsson et al. (2013), DOI: 10.1073/pnas.1303006110.\n\n4. Methods (pp. 11-12): \"quantified in live cells using wide-field fluorescence microscopy by acceptor sensitization FRET (EFRET) as described previously [24,52]. ... FRET efficiency was calculated according to the equation (4): E = (IDA - a IDA - d IDD) / (IDA - a IDA + (G - d) IDD).\" Ref. 52: Zal and Gascoigne (2004), DOI: 10.1529/biophysj.103.022087.",
+    "topics": [],
+    "url": "https://sci-bot.ru/verify-4-verbatim-citing-claims-b3933aa6"
+  },
+  "/veterinary-medicine-or-animal-health-7a585f98": {
+    "answered_at_utc": "2026-12-19T08:01:54.329Z",
+    "first_seen_utc": "2026-12-19T08:07:48Z",
+    "lang": "fa",
+    "papers": [
+      {
+        "doi": "10.1016/j.prevetmed.2025.106423",
+        "title": "A scoping review of studies reporting biosecurity practices in small and backyard farms raising livestock or poultry in developed countries, 2000–2022",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.prevetmed.2024.106119",
+        "title": "Biosecurity implementation on large-scale poultry farms in Europe: A qualitative interview study with farmers",
+        "year": 2024
+      },
+      {
+        "doi": "10.1093/jac/dkad350",
+        "title": "Strategies to reduce antimicrobials in livestock and aquaculture, and their impact under field conditions: a structured scoping literature review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s43016-023-00835-5",
+        "title": "Improving antimicrobial resistance surveillance in livestock production",
+        "year": 2023
+      },
+      {
+        "doi": "10.1093/af/vfaf060",
+        "title": "Towards Smart Health Monitoring: Multimodal Sensing and Intelligent Disease Diagnosis in Poultry and Livestock",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.animal.2025.101527",
+        "title": "Review: Emerging sensors and instrumentation systems for bovine health monitoring",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/zph.12830",
+        "title": "Disinfectant testing for veterinary and agricultural applications: A review",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.psj.2025.105453",
+        "title": "Evaluation of cleaning and disinfection procedures on poultry farms",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.aninu.2024.01.012",
+        "title": "Phytogenic feed additives as natural antibiotic alternatives in animal health and production: A review of the literature of the last decade",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.aninu.2018.03.002",
+        "title": "Use of antibiotics in broiler production: Global impacts and alternatives",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.vaccine.2025.127243",
+        "title": "A comprehensive analysis of the current strategy for developing live attenuated vaccines against African swine fever: A systematic review and meta-analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.vaccine.2015.03.052",
+        "title": "Vaccines against influenza A viruses in poultry and swine: Status and future developments",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.anifeedsci.2025.116333",
+        "title": "Reviving hope: Phage therapy application for antimicrobial resistance in farm animal production over the past decade",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.prevetmed.2025.106636",
+        "title": "Assessing the impact of behaviour change intervention strategies on the biosecurity knowledge, attitudes, and practices of pig producers in New South Wales, Australia",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Biosecurity measures and disease prevention on livestock and poultry farms: effectiveness, farmer compliance and barriers to implementation",
+      "Antimicrobial resistance in livestock and reduction of antimicrobial use on farms: surveillance, interventions and alternatives",
+      "Precision livestock farming and digital sensor technologies for early detection of disease in farm animals",
+      "Disinfectant efficacy against animal viruses and bacteria on livestock farms: evaluation of chemical disinfectants and cleaning protocols",
+      "Feed additives such as probiotics, phytogenics and postbiotics as alternatives to antibiotic growth promoters for gut health in poultry and pigs",
+      "Vaccination and immunization strategies to control major transboundary livestock diseases such as African swine fever and avian influenza"
+    ],
+    "question": "(\"Veterinary Medicine\" OR \"Animal Health\" OR \"Veterinary Science\") AND (\"Livestock\" OR \"Poultry\" OR \"Farm Animals\") AND (\"Disease Prevention\" OR \"Veterinary Therapeutics\" OR \"Biosecurity\" OR \"Disinfectants\" OR \"Animal Nutrition\" OR \"Antimicrobial Resistance\" OR \"Emerging Technologies\")",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/veterinary-medicine-or-animal-health-7a585f98"
+  },
   "/what-are-the-current-trends-d9ec5a75": {
     "answered_at_utc": "2026-12-19T01:09:40.644Z",
     "first_seen_utc": "2026-12-19T01:14:51Z",
