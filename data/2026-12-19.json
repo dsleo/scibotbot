@@ -6939,6 +6939,104 @@
     ],
     "url": "https://sci-bot.ru/please-find-case-report-related-bb7f1768"
   },
+  "/practical-implementation-case-studies-are-28c43c42": {
+    "answered_at_utc": "2026-12-19T21:34:21.191Z",
+    "first_seen_utc": "2026-12-19T21:43:30Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.2139/ssrn.6608440",
+        "title": "The Enterprise Context Layer: A Hierarchical Architecture for Memory, Governance, and Intelligent Routing in Production AI Agent Systems",
+        "year": 2026
+      },
+      {
+        "doi": "10.1109/aimlsystems67835.2025.11330332",
+        "title": "Memoria: A Scalable Agentic Memory Framework for Personalized Conversational AI",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/ichi.2014.18",
+        "title": "A Field-Validated Architecture for the Collection of Health-Relevant Behavioural Data",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s13042-023-01786-w",
+        "title": "A graph-powered large-scale fraud detection system",
+        "year": 2023
+      },
+      {
+        "doi": "10.1145/3469379.3469389",
+        "title": "Taking the Pulse of Financial Activities with Online Graph Processing",
+        "year": 2021
+      },
+      {
+        "doi": "10.1145/3329781.3332266",
+        "title": "Industry-scale Knowledge Graphs: Lessons and Challenges",
+        "year": 2019
+      },
+      {
+        "doi": "10.1145/3423459.3430760",
+        "title": "COVID-19 Joint Pandemic Modeling and Analysis Platform",
+        "year": 2020
+      },
+      {
+        "doi": "10.1145/3448016.3452745",
+        "title": "A System for Automated Open-Source Threat Intelligence Gathering and Management",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s43856-025-01013-3",
+        "title": "Challenges and standardisation strategies for sensor-based data collection for digital phenotyping",
+        "year": 2025
+      },
+      {
+        "doi": "10.1145/3267305.3267579",
+        "title": "RADAR-base",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/1369118x.2024.2410255",
+        "title": "A world of Palantir – ontological politics in the Danish police’s POL-INTEL",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/17517575.2026.2624369",
+        "title": "Enterprise data catalogue as the cornerstone of data governance: a comparative study of open-source solutions",
+        "year": 2026
+      },
+      {
+        "doi": "10.1145/1286240.1286246",
+        "title": "Lesson learnt from a large-scale industrial semantic web application",
+        "year": 2007
+      },
+      {
+        "doi": "10.48550/arxiv.2301.12013",
+        "title": "Cybersecurity Threat Hunting and Vulnerability Analysis Using a Neo4j Graph Database of Open Source Intelligence",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "MemGPT and Mem0: building long-term memory systems for LLM agents with hierarchical memory management",
+      "Zep temporal knowledge graph memory architecture for AI agents with benchmark evaluation on LongMemEval and DMR accuracy latency",
+      "architecture of a longitudinal cohort study data platform for behavioural and wearable sensor data collection, ingestion and analytics",
+      "real-time financial fraud detection platform architecture with graph analytics, streaming ingestion and sub-second anomaly detection latency in production",
+      "enterprise knowledge graph construction and ontology management in industry: architecture, schema design and deployment lessons learned",
+      "industrial knowledge graph platform deployment with SPARQL ontology reasoner, throughput and query latency benchmarks in a large organization",
+      "cross-domain intelligence analysis and decision support platform linking heterogeneous data sources for situational awareness and investigative analytics",
+      "open-source threat intelligence platform based on STIX 2.1 and MITRE ATT&CK knowledge graph for cyber threat analysis (OpenCTI)",
+      "digital phenotyping platform for longitudinal smartphone sensing studies: scalable ingestion pipeline, storage design and analytics for thousands of participants",
+      "RADAR-base open source mHealth platform for collecting and analysing sensor, wearable and mobile device data in remote monitoring studies",
+      "SNOMED CT ontology management and release process at scale: quality assurance, description logic classification and versioning in a national health terminology service",
+      "Palantir Foundry ontology-based data integration platform for enterprise digital twin and operational decision making",
+      "enterprise metadata knowledge graph for data catalog and data governance: implementation, adoption metrics and lessons learned in a large company",
+      "deployed knowledge graph in a manufacturing enterprise: ontology design, entity resolution pipeline, triple store performance and business outcomes evaluation"
+    ],
+    "question": "Practical implementation case studies are mandatory.\nIdentify 12 documented real-world implementations, organised into six pairs of increasing complexity, covering:\n1.\tPersonal knowledge and contextual memory systems.\n2.\tBehavioural data and longitudinal research platforms.\n3.\tFinancial intelligence and anomaly detection systems.\n4.\tEnterprise knowledge graphs and ontology management.\n5.\tCross-domain intelligence and decision-support platforms.\n6.\tOpen-source alternatives to Palantir Foundry.\nFor each implementation, provide where documented:\n•\tBusiness problem and intended outcome.\n•\tTechnical architecture and system design.\n•\tDatabase schema, taxonomy and ontology examples.\n•\tTechnology stack and hardware specifications.\n•\tData volumes, ingestion frequency and query latency.\n•\tDevelopment duration, team size and operating costs.\n•\tScalability and extensibility across domains.\n•\tEvidence of successful deployment or measurable outcomes.\n•\tArchitectural mistakes, limitations and failed approaches.\n•\tSource code, GitHub repositories, technical documentation and reproducibility instructions.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/practical-implementation-case-studies-are-28c43c42"
+  },
   "/prevalence-of-balance-disorder-in-ae769f2d": {
     "answered_at_utc": "2026-12-19T06:20:38.669Z",
     "first_seen_utc": "2026-12-19T06:26:46Z",
