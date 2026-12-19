@@ -719,6 +719,143 @@
     ],
     "url": "https://sci-bot.ru/commutativity-of-nonderogatory-matrices-with-e1753d93"
   },
+  "/conduct-an-evidence-based-literature-f12f8db7": {
+    "answered_at_utc": "2026-12-19T08:48:47.589Z",
+    "first_seen_utc": "2026-12-19T08:57:42Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.websem.2025.100862",
+        "title": "Accelerating knowledge graph and ontology engineering with large language models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.websem.2024.100819",
+        "title": "A survey on semantic data management as intersection of ontology-based data access, semantic modeling and data lakes",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10844-023-00780-6",
+        "title": "Modeling and querying temporal RDF knowledge graphs with relational databases",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.knosys.2024.112454",
+        "title": "A survey on temporal knowledge graph embedding: Models and applications",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.cosrev.2026.100925",
+        "title": "From vectors to knowledge graphs: A comprehensive analysis of modern retrieval-augmented generation architectures",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s41019-019-00110-3",
+        "title": "Which Category Is Better: Benchmarking Relational and Graph Database Management Systems",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s41019-020-00118-0",
+        "title": "Provenance-Aware Knowledge Representation: A Survey of Data Models and Contextualized Knowledge Graphs",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s13222-023-00463-0",
+        "title": "Managing Provenance Data in Knowledge Graph Management Platforms",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10115-025-02407-4",
+        "title": "Learn to unlearn: meta-learning-based knowledge graph embedding unlearning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/ccaa.2016.7813917",
+        "title": "Data isolation in multi-tenant SaaS environment",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s11042-024-19306-5",
+        "title": "Multi-layered access control based auto tuning relational key implications in enterprise-level multi-tenancy",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.websem.2024.100856",
+        "title": "Integrating Knowledge Graphs with Symbolic AI: The Path to Interpretable Hybrid AI Systems in Medicine",
+        "year": 2025
+      },
+      {
+        "doi": "10.1177/18758967251394597",
+        "title": "Formal Knowledge Augmented Language Models for Explainable and Robust Reasoning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.eswa.2023.122156",
+        "title": "Financial fraud detection using graph neural networks: A systematic review",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.dss.2020.113303",
+        "title": "Fraud detection: A systematic literature review of graph-based anomaly detection approaches",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.websem.2024.100858",
+        "title": "Knowledge Graphs as a source of trust for LLM-powered enterprise question answering",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/mitp.2017.4241469",
+        "title": "Transmuting Information to Knowledge with an Enterprise Knowledge Graph",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.eng.2025.01.012",
+        "title": "Machine Memory Intelligence: Inspired by Human Memory Mechanisms",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/iros60139.2025.11247595",
+        "title": "ContextCache: Task-Aware Lifecycle Management for Memory-Efficient LLM Agent Deployment",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.clsr.2023.105885",
+        "title": "Algorithms that forget: Machine unlearning and the right to erasure",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/cybermatics_2018.2018.00067",
+        "title": "Towards Enforcement of the EU GDPR: Enabling Data Erasure",
+        "year": 2018
+      },
+      {
+        "doi": "10.1147/sj.461.0151",
+        "title": "Infrastructure for a clinical-decision-intelligence system",
+        "year": 2007
+      }
+    ],
+    "queries": [
+      "Ontology engineering and evolving taxonomy management in knowledge graph systems",
+      "temporal knowledge graph representation of time-varying facts and temporal querying",
+      "Benchmarking graph databases versus relational databases versus vector similarity search for retrieval augmented generation",
+      "Provenance tracking and belief revision for handling contradictory information in knowledge graphs",
+      "Machine unlearning and cascading deletion of derived data for consent withdrawal in knowledge graphs",
+      "Multi-tenant data isolation and row-level security for shared domain-independent data platforms",
+      "Neuro-symbolic integration of knowledge graphs with large language models for explainable and verifiable reasoning",
+      "Graph-based anomaly detection for financial fraud with knowledge graphs and empirical benchmark evaluation",
+      "Enterprise knowledge graph for organisational knowledge management case study implementation and evaluation",
+      "Building enterprise knowledge graphs from internal corporate documents to support knowledge management and question answering",
+      "Memory mechanisms for LLM agents: context-dependent retrieval, memory compression and forgetting",
+      "GDPR right to erasure and deletion propagation across derived data and provenance in data pipelines",
+      "Palantir Foundry ontology-based data integration platform architecture for operational decision making"
+    ],
+    "question": "Conduct an evidence-based literature review on building a reusable, domain-independent intelligence infrastructure using open-source technologies, drawing architectural principles from Palantir Foundry and its Ontology.\nInvestigate:\n1.\tOntology engineering and evolving taxonomies.\n2.\tTemporal knowledge graphs and conditional relationships.\n3.\tContext-dependent memory retrieval and knowledge compression.\n4.\tRelational, graph, vector and hybrid database architectures.\n5.\tPreservation of contradictory observations, provenance and historical context.\n6.\tAutomated knowledge extraction, classification and reclassification.\n7.\tCross-domain software reuse with strict data isolation.\n8.\tDeterministic reasoning versus machine learning and generative AI.\n9.\tComputational efficiency, retrieval accuracy and infrastructure costs.\n10.\tPrivacy, consent withdrawal and cascading deletion of derived knowledge.\nEvaluate applicability across behavioural research, financial anomaly detection and organisational knowledge management.\nCompare existing open-source implementations against conventional indexed PostgreSQL and RAG baselines. Identify circumstances where additional architectural complexity produces no measurable benefit.\nInclude mathematical foundations, empirical benchmarks, implementation case studies, failure modes, consumer-grade hardware requirements and a reproducible minimum viable architecture. Prioritise peer-reviewed research and distinguish demonstrated results from theoretical proposals.\nPractical implementation case studies are mandatory.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/conduct-an-evidence-based-literature-f12f8db7"
+  },
   "/does-islam-promote-socialism-19f3ea1b": {
     "answered_at_utc": "2026-12-19T02:36:48.777Z",
     "first_seen_utc": "2026-12-19T02:45:55Z",
