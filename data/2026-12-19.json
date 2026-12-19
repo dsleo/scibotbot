@@ -937,6 +937,80 @@
     ],
     "url": "https://sci-bot.ru/if-i-am-looking-for-05ed69e0"
   },
+  "/lightweight-post-quantum-cryptography-pqc-95cdc13e": {
+    "answered_at_utc": "2026-12-19T03:28:29.678Z",
+    "first_seen_utc": "2026-12-19T03:45:42Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/tce.2025.3611586",
+        "title": "Lightweight Post-Quantum Secure Communication Protocol for IoT Devices Using Code-Based Cryptography",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s43926-025-00238-x",
+        "title": "Implementation and performance of post-quantum cryptography for resource constrained consumer electronics",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/aiccsa63423.2024.10912602",
+        "title": "Performance Evaluation and Benchmarking of PQC CRYSTALS-Kyber on Embedded Devices",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ifacol.2018.07.104",
+        "title": "On Feasibility of Post-Quantum Cryptography on Small Devices",
+        "year": 2018
+      },
+      {
+        "doi": "10.1145/3450268.3453528",
+        "title": "On the Energy Costs of Post-Quantum KEMs in TLS-based Low-Power Secure IoT",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/tetc.2024.3482324",
+        "title": "Area-Time Efficient Hardware Implementation for Binary Ring-LWE Based Post-Quantum Cryptography",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/iwcmc65282.2025.11059522",
+        "title": "Complexity of Post-Quantum Cryptography in Embedded Systems and Its Optimization Strategies",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/978-3-030-41702-4_7",
+        "title": "A Lightweight Implementation of NTRU Prime for the Post-quantum Internet of Things",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/wispnet64060.2025.11004937",
+        "title": "Side-Channel and Fault Attacks on ML-KEM: A Survey of Vulnerabilities and Countermeasures",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10586-024-04799-4",
+        "title": "Securing the future: exploring post-quantum cryptography for authentication and user privacy in IoT devices",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/esscirc55480.2022.9911531",
+        "title": "Configurable Energy-Efficient Lattice-Based Post-Quantum Cryptography Processor for IoT Devices",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "Lightweight post-quantum cryptography for resource-constrained embedded devices",
+      "Benchmarking NIST post-quantum standardization candidates Kyber Dilithium on ARM Cortex-M4 microcontroller",
+      "Hardware-software co-design of lightweight post-quantum cryptography accelerator for IoT with area and energy efficiency",
+      "Lightweight implementation of ML-KEM and ML-DSA on 8-bit AVR microcontrollers and small embedded platforms",
+      "NIST post-quantum cryptography standards FIPS 203 ML-KEM FIPS 204 ML-DSA FIPS 205 SLH-DSA migration and performance comparison for embedded systems"
+    ],
+    "question": "Lightweight Post-Quantum Cryptography (PQC)",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/lightweight-post-quantum-cryptography-pqc-95cdc13e"
+  },
   "/master-prompt-strict-historical-grammatical-3f9ff878": {
     "answered_at_utc": "2026-12-19T02:43:16.927Z",
     "first_seen_utc": "2026-12-19T02:45:55Z",
