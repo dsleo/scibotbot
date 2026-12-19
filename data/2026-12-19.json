@@ -1176,6 +1176,86 @@
     ],
     "url": "https://sci-bot.ru/design-of-a-robust-coordinated-4b9c3508"
   },
+  "/differentially-expressed-genes-to-phenotype-05e32d84": {
+    "answered_at_utc": "2026-12-19T13:56:51.637Z",
+    "first_seen_utc": "2026-12-19T14:00:08Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s00344-023-11181-y",
+        "title": "Quantitative Trait Locus Mapping Combined with RNA Sequencing Reveals Candidate Genes for Chlorophyll Content in Oilseed Rape Leaves",
+        "year": 2023
+      },
+      {
+        "doi": "10.1093/hr/uhaf112",
+        "title": "Integration of GWAS and transcriptome approaches for the identification of nitrogen-, phosphorus-, and potassium-responsive genes in tomato",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11105-023-01411-8",
+        "title": "eQTL-seq: a Rapid Genome-Wide Integrative Genetical Genomics Strategy to Dissect Complex Regulatory Architecture of Gene Expression Underlying Quantitative Trait Variation in Crop Plants",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.pbi.2012.01.005",
+        "title": "Lessons from eQTL mapping studies: non-coding regions and their role behind natural phenotypic variation in plants",
+        "year": 2012
+      },
+      {
+        "doi": "10.1007/s00122-025-05110-8",
+        "title": "Genome-wide association study, linkage mapping and transcriptomic analysis reveal candidate genes associated with nitrogen use efficiency in wheat",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00122-023-04449-0",
+        "title": "Genome-wide association and targeted transcriptomic analyses reveal loci and candidate genes regulating preharvest sprouting in barley",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.molp.2022.12.019",
+        "title": "A wheat integrative regulatory network from large-scale complementary functional datasets enables trait-associated gene discovery for crop improvement",
+        "year": 2023
+      },
+      {
+        "doi": "10.1093/plphys/kiac339",
+        "title": "Rice co-expression network analysis identifies gene modules associated with agronomic traits",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.molp.2020.01.008",
+        "title": "Crop Phenomics and High-Throughput Phenotyping: Past Decades, Current Challenges, and Future Perspectives",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.nbt.2024.08.049",
+        "title": "Plant phenotyping for stress resilience",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jare.2022.09.008",
+        "title": "Genome resequencing and transcriptome profiling reveal molecular evidence of tolerance to water deficit in barley",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10725-023-01056-3",
+        "title": "Combined QTL-seq and QTL mapping strategies identify genes related to alkalinity tolerance in rice seedlings",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "linking differentially expressed genes to plant phenotypes using transcriptome analysis",
+      "expression quantitative trait locus eQTL mapping connects gene expression variation to plant phenotypic traits",
+      "transcriptome-wide association study identifies candidate genes regulating agronomic traits in crops",
+      "weighted gene co-expression network analysis identifies gene modules correlated with agronomic phenotypic traits in crops",
+      "high-throughput plant phenotyping combined with transcriptomics to link genotype to phenotype in crops",
+      "candidate gene from RNA-seq differentially expressed genes validated by virus-induced gene silencing or CRISPR confirms phenotype in crops"
+    ],
+    "question": "differentially expressed genes to phenotype plants",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/differentially-expressed-genes-to-phenotype-05e32d84"
+  },
   "/does-islam-promote-socialism-19f3ea1b": {
     "answered_at_utc": "2026-12-19T02:36:48.777Z",
     "first_seen_utc": "2026-12-19T02:45:55Z",
