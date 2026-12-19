@@ -2582,6 +2582,95 @@
     ],
     "url": "https://sci-bot.ru/prevalence-of-balance-disorder-in-ae769f2d"
   },
+  "/research-gaps-related-to-ai-fd6dff7a": {
+    "answered_at_utc": "2026-12-19T07:10:41.358Z",
+    "first_seen_utc": "2026-12-19T07:18:11Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s10462-026-11510-z",
+        "title": "Overloaded minds and machines: a cognitive load framework for human-AI symbiosis",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.chb.2023.107987",
+        "title": "Can AI really help? The double-edged sword effect of AI assistant on employees’ innovation behavior",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.paid.2023.112343",
+        "title": "Flow metacognition and flow at work: Initial evidence of a directional relationship",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.ijinfomgt.2025.103001",
+        "title": "Gain or loss? The dual effects of dependence on AI on employee’s creativity",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/s41562-026-02566-6",
+        "title": "Generative AI and the temporary upskilling of knowledge workers",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.tics.2016.07.002",
+        "title": "Cognitive Offloading",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.chb.2025.108779",
+        "title": "AI makes you smarter but none the wiser: The disconnect between performance and metacognition",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s10490-025-10104-7",
+        "title": "Organizational AI adoption: a bane or a boon for employee thriving at work?",
+        "year": 2026
+      },
+      {
+        "doi": "10.1080/02642069.2024.2375746",
+        "title": "Employees’ foe or friend: artificial intelligence and employee outcomes",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41562-024-01859-y",
+        "title": "Use of large language models might affect our cognitive skills",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41598-025-98385-2",
+        "title": "Human-generative AI collaboration enhances task performance but undermines human’s intrinsic motivation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.dss.2026.114739",
+        "title": "Designing satisfying AI-based work processes: The role of collaboration modality and task characteristics",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.ergon.2024.103629",
+        "title": "Human-AI collaboration: Unraveling the effects of user proficiency and AI agent capability in intelligent decision support systems",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "How does cognitive offloading to artificial intelligence affect flow experience at work",
+      "Flow experience at work and its relationship with cognitive demands, skill and challenge balance",
+      "Does reliance on generative AI reduce critical thinking and cognitive engagement in knowledge workers",
+      "Cognitive offloading: the worth of thinking and how outsourcing cognition to technology changes metacognitive effort",
+      "Does artificial intelligence assistance enhance or undermine employees' flow experience and work engagement",
+      "How do technology-related interruptions and technostress disrupt flow at work and how is flow measured with experience sampling",
+      "Does using a large language model for writing create cognitive debt and reduce sense of ownership and engagement",
+      "When artificial intelligence takes over the core task and humans only supervise, what happens to engagement, intrinsic motivation and flow",
+      "Flow theory implications for designing AI assistants: challenge-skill balance, clear goals and feedback in human-AI collaboration"
+    ],
+    "question": "research gaps related to AI based cognitive offloading and flow at work",
+    "topics": [
+      "Neuroscience",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/research-gaps-related-to-ai-fd6dff7a"
+  },
   "/retrospective-transcriptomics-plants-6c5dbcc1": {
     "answered_at_utc": "2026-12-19T06:02:14.333Z",
     "first_seen_utc": "2026-12-19T06:06:37Z",
@@ -2969,6 +3058,39 @@
       "History"
     ],
     "url": "https://sci-bot.ru/thoughts-and-thinkers-most-recent-6403feed"
+  },
+  "/verify-4-verbatim-citing-claims-70531e49": {
+    "answered_at_utc": "2026-12-19T07:04:13.204Z",
+    "first_seen_utc": "2026-12-19T07:18:11Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.yjmcc.2011.11.012",
+        "title": "The human phospholamban Arg14-deletion mutant localizes to plasma membrane and interacts with the Na/K-ATPase",
+        "year": 2012
+      },
+      {
+        "doi": "10.1038/nchembio.452",
+        "title": "Dynamics connect substrate recognition to catalysis in protein kinase A",
+        "year": 2010
+      },
+      {
+        "doi": "10.1074/jbc.271.17.10175",
+        "title": "Functional Malleability of the Carboxyl-terminal Tail in Protein Kinase A",
+        "year": 1996
+      },
+      {
+        "doi": "10.1016/j.str.2009.01.005",
+        "title": "Dynamic Dysfunction in Dihydrofolate Reductase Results from Antifolate Drug Binding: Modulation of Dynamics within a Structural State",
+        "year": 2009
+      }
+    ],
+    "queries": [],
+    "question": "Verify 4 verbatim citing claims from Kim et al. (2015), PNAS 112(12):3716-3721 (DOI: 10.1073/pnas.1502299112) against ONLY the 4 cited DOIs below. Do NOT search for or read 10.1073/pnas.1502299112 itself. For each, give concisely: (a) verdict (Supported, Partially supported, Contradicted, or Misattributed), (b) verbatim quotes with section/page, and (c) what the source reports. If unavailable, state UNREADABLE IN FULL.\n\n1. Introduction (p. 3716): \"Recent studies, however, show that PLN phosphorylation by PKA-C is significantly hindered in R14del transgenic mice (7% of WT levels), causing Ca2+ mishandling and progression of DCM (13).\" Ref. 13: Haghighi et al. (2012), DOI: 10.1016/j.yjmcc.2011.11.012.\n\n2. Introduction (p. 3716): \"The side chain of R14 (P-2 site) points toward the large lobe and interacts with Y204, E230, and E203, whereas the side chain of R13 (P-3 site) interacts with S51, the ribose ring, and hydroxyl group of Y330, clamping on the small lobe (Fig. 1 A and B) (14).\" Ref. 14: Masterson et al. (2010), DOI: 10.1038/nchembio.452.\n\n3. Discussion (p. 3720): \"The role of these interactions in catalysis is also supported by steady-state phosphorylation kinetic measurements, which show that the PKA-CY330F mutant decreased kcat by approximately 60% and increased KM for Kemptide approximately fivefold (34).\" Ref. 34: Chestukhin et al. (1996), DOI: 10.1074/jbc.271.17.10175.\n\n4. Discussion (p. 3720): \"Case studies on dihydrofolate reductase using artificial mutations have predicted that dysfunctional dynamics (37) or a dynamic KO (38, 39) dramatically reduce enzymatic activity and have been exemplified in other systems as well (40-45).\" Ref. 37: Mauldin et al. (2009), DOI: 10.1016/j.str.2009.01.005.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-citing-claims-70531e49"
   },
   "/verify-4-verbatim-citing-claims-a598427f": {
     "answered_at_utc": "2026-12-19T04:53:04.492Z",
