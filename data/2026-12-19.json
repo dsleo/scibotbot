@@ -3644,6 +3644,90 @@
     ],
     "url": "https://sci-bot.ru/if-my-loaded-drug-on-befcd630"
   },
+  "/im-researching-the-incidence-rate-5979c4c9": {
+    "answered_at_utc": "2026-12-19T14:49:28.676Z",
+    "first_seen_utc": "2026-12-19T14:59:37Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1186/s12889-019-6820-3",
+        "title": "Calculating incidence rates and prevalence proportions: not as simple as it seems",
+        "year": 2019
+      },
+      {
+        "doi": "10.1093/ije/9.1.97",
+        "title": "Measures of Disease Incidence Used in Epidemiologic Research",
+        "year": 1980
+      },
+      {
+        "doi": "10.1002/sim.3525",
+        "title": "Events per person‐time (incidence rate): A misleading statistic?",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.ajodo.2017.04.012",
+        "title": "Introduction to incidence rates and time-changing variables for cohort studies",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/s0895-4356(97)00105-4",
+        "title": "On the terminology and dimensions of incidence",
+        "year": 1997
+      },
+      {
+        "doi": "10.1097/ede.0000000000000188",
+        "title": "Time at Risk and Intention-to-treat Analyses",
+        "year": 2015
+      },
+      {
+        "doi": "10.1002/jbmr.2920",
+        "title": "Fracture Rates and Fracture Sites in Patients With Osteogenesis Imperfecta: A Nationwide Register-Based Cohort Study",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s11657-023-01213-1",
+        "title": "Risk of osteoporotic fracture and refracture: the importance of index fracture site",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.bone.2025.117607",
+        "title": "Mortality and fracture risk in children with osteogenesis imperfecta: Results from the French nationwide hospital discharge database",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.bone.2021.116177",
+        "title": "Fractures following pregnancy in Osteogenesis imperfecta – A self-controlled case series using Danish Health Registers",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.bone.2025.117762",
+        "title": "Craniofacial and whole-skeleton fracture patterns in osteogenesis imperfecta: Findings from a nationwide U.S. insurance claims database",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s00198-023-06870-z",
+        "title": "Previous fracture and subsequent fracture risk: a meta-analysis to update FRAX",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00198-022-06663-w",
+        "title": "Are there specific clinical risk factors for the occurrence of multiple fractures? The FRISBEE study",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "person-years as denominator in incidence rate calculation and interpretation of person-time at risk",
+      "fracture incidence rate per person-years in patients with osteogenesis imperfecta cohort study",
+      "Poisson regression with person-time offset to estimate incidence rate ratios and confidence intervals for count data",
+      "natural history of symptomatic fractures in children and adolescents with osteogenesis imperfecta type I cohort study fracture incidence rate",
+      "statistical analysis of recurrent fracture events multiple fractures per person in osteoporosis cohort studies"
+    ],
+    "question": "i'm researching the incidence rate of subsequent fracture in OI patients in a single medical centre within 7 years. from what i read, the unit i should use to analyze the data is person-years, but i still don't understand what it is and what it communicates. explain to me?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/im-researching-the-incidence-rate-5979c4c9"
+  },
   "/in-adults-with-thalamic-stroke-d06acb68": {
     "answered_at_utc": "2026-12-19T14:13:52.303Z",
     "first_seen_utc": "2026-12-19T14:19:22Z",
