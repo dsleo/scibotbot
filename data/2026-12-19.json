@@ -2712,6 +2712,80 @@
     ],
     "url": "https://sci-bot.ru/in-under-1200-words-recompute-5b96de8e"
   },
+  "/isoiec-270022022-2adb50ea": {
+    "answered_at_utc": "2026-12-19T09:32:13.209Z",
+    "first_seen_utc": "2026-12-19T09:38:05Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/cymaen57228.2023.10051114",
+        "title": "Management of enterprise cyber security: A review of ISO/IEC 27001:2022",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/infotech49733.2020.9211066",
+        "title": "Organisational Information Security Maturity Assessment Based on ISO 27001 and ISO 27002",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s11623-022-1607-6",
+        "title": "ISO 27002 revisited",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/infotech67177.2025.11175963",
+        "title": "Approaches for Implementing and Operationalising Information Security Controls",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icocics68032.2025.11383852",
+        "title": "Analyzing the Implementation Gaps in ISO/IEC 27001:2022 Controls: Insights from PDPC Singapore's Cybersecurity Breaches",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/confluence60223.2024.10463392",
+        "title": "Implementation of an ISMS Based on ISO/IEC 27001:2022 to Improve Information Security in the Internet Services Sector",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.cose.2021.102306",
+        "title": "Maturity level assessments of information security controls: An empirical analysis of practitioners assessment capabilities",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/19393555.2023.2270984",
+        "title": "Information security failures identified and measured – ISO/IEC 27001:2013 controls ranked based on GDPR penalty case analysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/icimcis63449.2024.10957330",
+        "title": "Design of IT Risk Control in the Computer Laboratory of the Faculty of Computer Science, University Pembangunan Nasional Veteran Jakarta Using the ISO 27001: 2022 Framework",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/bigdatasecurity62737.2024.00013",
+        "title": "A Survey of Major Cybersecurity Compliance Frameworks",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/ice3is62977.2024.10775428",
+        "title": "Information Security Risk Management Design Based on ISO/IEC 27005:2022, ISO/IEC 27001:2022, and NIST SP 800-53 Revision 5 (A Case Study at ABC Agency)",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "What are the changes and structure of the ISO/IEC 27002:2022 information security controls standard compared to the 2013 version?",
+      "The four new thematic attributes of ISO/IEC 27002:2022 controls organization of information security controls",
+      "mapping ISO/IEC 27002:2022 controls to NIS2 directive or NIST CSF 2.0 requirements analysis",
+      "critical analysis of ISO/IEC 27002:2022 control attributes and limitations for practitioners",
+      "threat intelligence and cloud services security controls introduced in ISO/IEC 27002:2022 implementation in organizations"
+    ],
+    "question": "ISO/IEC 27002:2022",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/isoiec-270022022-2adb50ea"
+  },
   "/lightweight-post-quantum-cryptography-pqc-95cdc13e": {
     "answered_at_utc": "2026-12-19T03:28:29.678Z",
     "first_seen_utc": "2026-12-19T03:45:42Z",
