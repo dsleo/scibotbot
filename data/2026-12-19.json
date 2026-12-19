@@ -804,6 +804,81 @@
     ],
     "url": "https://sci-bot.ru/commutativity-of-nonderogatory-matrices-with-e1753d93"
   },
+  "/comonadic-functors-from-a-game-19c66ad1": {
+    "answered_at_utc": "2026-12-19T10:52:30.620Z",
+    "first_seen_utc": "2026-12-19T11:08:38Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.tcs.2018.05.026",
+        "title": "A compositional treatment of iterated open games",
+        "year": 2018
+      },
+      {
+        "doi": "10.1093/logcom/exab048",
+        "title": "Relating structure and power: Comonadic semantics for computational resources",
+        "year": 2021
+      },
+      {
+        "doi": "10.1145/3209108.3209165",
+        "title": "Compositional Game Theory",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.tcs.2015.07.020",
+        "title": "Multigames and strategies, coalgebraically",
+        "year": 2015
+      },
+      {
+        "doi": "10.3233/fi-2014-1107",
+        "title": "Categories of Coalgebraic Games with Selective Sum",
+        "year": 2014
+      },
+      {
+        "doi": "10.1109/lics.2019.8785830",
+        "title": "Template games and differential linear logic",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/lics.2007.14",
+        "title": "Categorical Combinatorics for Innocent Strategies",
+        "year": 2007
+      },
+      {
+        "doi": "10.1145/2948896.2948902",
+        "title": "An invitation to game semantics",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.entcs.2018.11.008",
+        "title": "Morphisms of Open Games",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "Comonadic functors and game theory: categorical semantics of games and coalgebras",
+      "How are comonads used in categorical game theory and the semantics of games?",
+      "Comonads and coalgebras for extensive-form games and strategic equilibria",
+      "Category theory of open games and compositional game theory",
+      "Game comonads and coKleisli categories for logical equivalences in finite model theory",
+      "Coalgebraic and coinductive methods in game theory and strategic reasoning",
+      "Comonadic semantics for combinatorial game values and disjunctive sums",
+      "Comonadic game semantics and categorical models of linear logic",
+      "Coalgebras for games and bisimulation in infinite games",
+      "Game comonads and modal logic bisimulation games as comonadic constructions",
+      "A categorical approach to finite model theory using game comonads",
+      "Evaluation games and comonads for extensive-form strategic games",
+      "Comonad game theory categorical foundations of games and decisions",
+      "Exponential comonad and monad for pointer-free games and strategies",
+      "Comonadic structures in open games and categorical game theory"
+    ],
+    "question": "comonadic functors from a game-theoretic perspective",
+    "topics": [
+      "Mathematics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/comonadic-functors-from-a-game-19c66ad1"
+  },
   "/conduct-an-evidence-based-literature-f12f8db7": {
     "answered_at_utc": "2026-12-19T08:48:47.589Z",
     "first_seen_utc": "2026-12-19T08:57:42Z",
@@ -3698,6 +3773,88 @@
       "Economics"
     ],
     "url": "https://sci-bot.ru/process-mining-74017b99"
+  },
+  "/quelle-est-la-dmarche-pour-32aa2d0d": {
+    "answered_at_utc": "2026-12-19T11:04:21.253Z",
+    "first_seen_utc": "2026-12-19T11:08:38Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1111/j.1468-2427.2011.01042.x",
+        "title": "The Dynamics of Multifaceted Gentrification: A Comparative Analysis of the Trajectories of Six Neighbourhoods in the Île‐de‐France Region",
+        "year": 2011
+      },
+      {
+        "doi": "10.1111/j.1468-2427.2010.00995.x",
+        "title": "Social Mix Policies in Paris: Discourses, Policies and Social Effects",
+        "year": 2010
+      },
+      {
+        "doi": "10.7202/044147ar",
+        "title": "Effets sociaux et spatiaux de la politique de rénovation urbaine dans les quartiers en difficulté des villes françaises",
+        "year": 2010
+      },
+      {
+        "doi": "10.1080/09654313.2013.820098",
+        "title": "Residential Attractiveness as a Public Policy Goal for Declining Industrial Cities: Housing Renewal Strategies in Mulhouse, Roubaix and Saint-Etienne (France)",
+        "year": 2013
+      },
+      {
+        "doi": "10.1111/j.1468-2427.2009.00889.x",
+        "title": "Re‐imaging the City Centre for the Middle Classes: Regeneration, Gentrification and Symbolic Policies in ‘Loser Cities’",
+        "year": 2009
+      },
+      {
+        "doi": "10.1080/13604813.2025.2465109",
+        "title": "From the right to the city to the right to the village? French perspectives on the urban-rural divide",
+        "year": 2025
+      },
+      {
+        "doi": "10.1177/2043820617752001",
+        "title": "Gentrification between urban and rural",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/21582041.2025.2585103",
+        "title": "Understanding ‘tiers-lieux’: framing and policy support of third places in France",
+        "year": 2025
+      },
+      {
+        "doi": "10.1002/psp.2280",
+        "title": "Socio‐spatial inequalities and dynamics of rich and poor enclaves in three French cities: A policy of social mixing under test",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.cities.2025.106037",
+        "title": "Assessing the link between COVID-19-induced telework adoption and residential relocation in France, the UK, and the US",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/07352166.2018.1527659",
+        "title": "Just revitalization in shrinking and shrunken cities? Observations on gentrification from New Orleans and Cincinnati",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/1461671042000215479",
+        "title": "The evidence on the impact of gentrification: new lessons for the urban renaissance?",
+        "year": 2004
+      }
+    ],
+    "queries": [
+      "Comment la gentrification se développe-t-elle dans les quartiers populaires français et quelles politiques publiques la favorisent ?",
+      "Renouvellement urbain et politique de la ville en France : la mixité sociale dans les quartiers prioritaires et ses effets sur les populations",
+      "Comment les politiques de revitalisation des centres-bourgs et des petites villes en France attirent de nouveaux habitants et équipements",
+      "La gentrification rurale en France : l'arrivée de nouveaux habitants dans les campagnes et les bourgs dévitalisés",
+      "Les dispositifs nationaux de revitalisation des centres-villes et bourgs en France : Action Cœur de Ville et Opérations de Revitalisation de Territoire",
+      "Les inégalités territoriales d'accès aux services et équipements publics dans les territoires ruraux et périurbains français",
+      "Les tiers-lieux comme nouvel équipement des territoires ruraux peu dotés en services en France",
+      "L'exode urbain après la crise du Covid-19 en France : quelles mobilités résidentielles vers les villes moyennes et les campagnes ?"
+    ],
+    "question": "quelle est la démarche pour gentrifier un territoire français sous-doté ?",
+    "topics": [
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/quelle-est-la-dmarche-pour-32aa2d0d"
   },
   "/recent-transcriptomics-studies-in-plants-3559ef9f": {
     "answered_at_utc": "2026-12-19T10:01:30.455Z",
