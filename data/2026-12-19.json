@@ -1097,6 +1097,91 @@
     ],
     "url": "https://sci-bot.ru/could-you-please-summarise-use-f5ae17d0"
   },
+  "/critical-infrastructure-resilience-547107f6": {
+    "answered_at_utc": "2026-12-19T15:53:28.116Z",
+    "first_seen_utc": "2026-12-19T15:59:56Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/risa.13166",
+        "title": "Resilience of Critical Infrastructures: Review and Analysis of Current Approaches",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.ijdrr.2023.103893",
+        "title": "A resilience glossary shaped by context: Reviewing resilience-related terms for critical infrastructures",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/23789689.2024.2403885",
+        "title": "Redefining ‘dependencies/interdependencies’ of critical infrastructure: a systematic review of the existing knowledgebase",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ress.2025.110815",
+        "title": "A dynamic Bayesian network approach to characterize multi-hazard risks and resilience in interconnected critical infrastructures",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ress.2021.107926",
+        "title": "Infrastructure resilience curves: Performance measures and summary metrics",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.ress.2016.08.013",
+        "title": "A quantitative method for assessing resilience of interdependent infrastructures",
+        "year": 2017
+      },
+      {
+        "doi": "10.1111/jcms.13681",
+        "title": "Examination of the Critical Infrastructure Resilience Directive From the Maritime Point of View",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.scs.2023.104510",
+        "title": "Resilience and risk-based restoration strategies for critical infrastructure under uncertain disaster scenarios",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/23789689.2025.2500899",
+        "title": "Indicator-based framework to evaluate the resilience of transport infrastructure systems",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.rcns.2026.02.003",
+        "title": "Criticality, resilience and prioritization of components in interdependent infrastructure systems: An overview of definitions and quantitative modelling approaches",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.ress.2023.109797",
+        "title": "Risk assessment of critical infrastructures: A methodology based on criticality of infrastructure elements",
+        "year": 2024
+      },
+      {
+        "doi": "10.1365/s43439-025-00154-4",
+        "title": "Cybersecurity of critical infrastructure in europe: the NIS2 directive in focus",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.techfore.2015.11.005",
+        "title": "A holistic framework for building critical infrastructure resilience",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "Critical infrastructure resilience: conceptual frameworks, definitions and assessment approaches",
+      "Modeling interdependencies and cascading failures between critical infrastructure systems",
+      "performance-based quantitative resilience metrics for infrastructure systems using resilience curves and recovery",
+      "European policy and governance of critical infrastructure resilience CER Directive risk management obligations for operators",
+      "Composite indicators and multi-criteria approaches for measuring critical infrastructure resilience at national and urban scale",
+      "Cyber-physical threats and cyber resilience of critical infrastructure in the digital age"
+    ],
+    "question": "critical infrastructure resilience",
+    "topics": [
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/critical-infrastructure-resilience-547107f6"
+  },
   "/design-of-a-robust-coordinated-4b9c3508": {
     "answered_at_utc": "2026-12-19T12:31:32.612Z",
     "first_seen_utc": "2026-12-19T12:38:56Z",
