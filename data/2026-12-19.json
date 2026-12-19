@@ -182,6 +182,91 @@
     ],
     "url": "https://sci-bot.ru/all-predators-of-velella-velella-bdfab366"
   },
+  "/analyze-recent-cyberattacs-in-ue-40d870af": {
+    "answered_at_utc": "2026-12-19T08:58:33.774Z",
+    "first_seen_utc": "2026-12-19T09:08:40Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/mipro65660.2025.11132012",
+        "title": "Cyber Incident Landscape and Profiling: Exploring Patterns, Motives, and Impacts Through EuRepoC Data",
+        "year": 2025
+      },
+      {
+        "doi": "10.1365/s43439-025-00154-4",
+        "title": "Cybersecurity of critical infrastructure in europe: the NIS2 directive in focus",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10207-025-01185-y",
+        "title": "From threat to trust: assessing security risks of agentic AI systems",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.iotcps.2026.03.001",
+        "title": "Securing LLM agents: From prompt sanitization to autonomous red teaming and beyond",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10462-025-11285-9",
+        "title": "Generative AI: a double-edged sword in the cyber threat landscape",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/wf-iot64238.2025.11270640",
+        "title": "Democratizing Cybercrime: Risks and Countermeasures of AI-Enabled Attacks",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/mc.2025.3572173",
+        "title": "Governing Agentic AI: Security, Identity, and Oversight in the Age of Autonomous Intelligent Systems",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/13523260.2025.2612518",
+        "title": "Towards agentic security in the emerging European Union AI policy",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.compeleceng.2026.111184",
+        "title": "Secure autonomous cyber defense with LLM agents: A systematic review of autonomy, tool-augmented reasoning, and governance constraints",
+        "year": 2026
+      },
+      {
+        "doi": "10.1109/msec.2024.3427640",
+        "title": "The Path to Autonomous Cyberdefense",
+        "year": 2025
+      },
+      {
+        "doi": "10.1365/s43439-025-00152-6",
+        "title": "Ransomware extortion in Europe: legal responses and mitigation strategies",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/bigdata62323.2024.10825242",
+        "title": "The Role of Threat Intelligence Sharing Platforms in Companies, Public Authorities, and Universities: Insights from an Exploratory Global Survey",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/iccbdai66607.2025.11388601",
+        "title": "AI Agent Security: Vulnerability Analysis, Protective Measures and Challenges",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Recent cyberattacks against European Union countries: patterns, targeted sectors, and threat actors in the threat landscape",
+      "Security risks of LLM-based autonomous AI agents: prompt injection, tool misuse, and defenses",
+      "How adversaries use generative AI and large language models to conduct more scalable cyberattacks such as AI-assisted phishing and deepfake fraud",
+      "Defending enterprise systems against autonomous AI agents: non-human identity management, least privilege, and runtime guardrails",
+      "Autonomous cyber defense with LLM agents in security operations centres: automated threat detection, triage and response tooling",
+      "Recent ransomware and supply chain attacks on European hospitals, energy utilities and public administration: trends and threat intelligence lessons"
+    ],
+    "question": "analyze recent cyberattacs in UE countries - what are the patterns - best possible way to secure the systems for AI agent attacks? describe process and tools",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/analyze-recent-cyberattacs-in-ue-40d870af"
+  },
   "/aquaculture-economics-in-small-and-5eef2829": {
     "answered_at_utc": "2026-12-19T05:10:52.193Z",
     "first_seen_utc": "2026-12-19T05:16:18Z",
@@ -3520,6 +3605,97 @@
       "Earth science"
     ],
     "url": "https://sci-bot.ru/retrospective-transcriptomics-plants-6c5dbcc1"
+  },
+  "/secondary-progressive-multiple-sclerosis-56d01c54": {
+    "answered_at_utc": "2026-12-19T09:04:21.532Z",
+    "first_seen_utc": "2026-12-19T09:08:40Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1212/nxi.0000000000200064",
+        "title": "Secondary Progressive Multiple Sclerosis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41582-024-01006-1",
+        "title": "Assessing disease progression and treatment response in progressive multiple sclerosis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/s0140-6736(18)30475-6",
+        "title": "Siponimod versus placebo in secondary progressive multiple sclerosis (EXPAND): a double-blind, randomised, phase 3 study",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s00415-022-11166-z",
+        "title": "Siponimod vs placebo in active secondary progressive multiple sclerosis: a post hoc analysis from the phase 3 EXPAND study",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.neurot.2025.e00602",
+        "title": "Beyond relapses: How BTK inhibitors are shaping the future of progressive MS treatment",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41582-023-00800-7",
+        "title": "Bruton tyrosine kinase inhibitors for multiple sclerosis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1056/nejmoa2415988",
+        "title": "Tolebrutinib in Nonrelapsing Secondary Progressive Multiple Sclerosis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.lanepe.2025.101359",
+        "title": "Targeting smouldering neuroinflammation in multiple sclerosis: insights from tolebrutinib clinical trials",
+        "year": 2025
+      },
+      {
+        "doi": "10.1001/jamaneurol.2023.3331",
+        "title": "Harmonizing Definitions for Progression Independent of Relapse Activity in Multiple Sclerosis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.tins.2023.11.005",
+        "title": "Toward identifying key mechanisms of progression in multiple sclerosis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/b978-0-323-90887-0.00021-3",
+        "title": "Immunotherapies in progressive multiple sclerosis",
+        "year": 2026
+      },
+      {
+        "doi": "10.3390/biomedicines7030056",
+        "title": "Diagnosis and Management of Progressive Multiple Sclerosis",
+        "year": 2019
+      },
+      {
+        "doi": "10.2217/nmt-2019-0024",
+        "title": "Diagnosis and Management of Secondary-Progressive Multiple Sclerosis: Time for Change",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.ncl.2023.07.002",
+        "title": "Pathophysiology, Diagnosis, Treatment and Emerging Neurotherapeutic Targets for Progressive Multiple Sclerosis",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Secondary progressive multiple sclerosis: pathophysiology, diagnosis and treatment",
+      "Siponimod efficacy in secondary progressive multiple sclerosis EXPAND trial results",
+      "Bruton's tyrosine kinase inhibitors for progressive multiple sclerosis tolebrutinib fenebrutinib smouldering inflammation",
+      "Tolebrutinib in non-relapsing secondary progressive multiple sclerosis HERCULEUS randomised trial",
+      "Progression independent of relapse activity PIRA in multiple sclerosis diagnosis and classification framework",
+      "Is ocrelizumab or cladribine effective in secondary progressive multiple sclerosis with active disease",
+      "Rehabilitation exercise and symptomatic management of fatigue spasticity in progressive multiple sclerosis"
+    ],
+    "question": "secondary progressive multiple sclerosis",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/secondary-progressive-multiple-sclerosis-56d01c54"
   },
   "/segmentation-of-a-symbol-stream-4ae10c5e": {
     "answered_at_utc": "2026-12-19T05:28:56.181Z",
