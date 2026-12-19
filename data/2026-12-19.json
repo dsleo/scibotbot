@@ -2078,6 +2078,107 @@
     ],
     "url": "https://sci-bot.ru/operational-art-27d58d49"
   },
+  "/retrospective-transcriptomics-plants-6c5dbcc1": {
+    "answered_at_utc": "2026-12-19T06:02:14.333Z",
+    "first_seen_utc": "2026-12-19T06:06:37Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.tplants.2024.11.004",
+        "title": "Sequencing historical RNA: unrealized potential to increase understanding of the plant tree of life",
+        "year": 2025
+      },
+      {
+        "doi": "10.3732/apps.1600128",
+        "title": "An efficient field and laboratory workflow for plant phylotranscriptomic projects",
+        "year": 2017
+      },
+      {
+        "doi": "10.1093/aob/mcy217",
+        "title": "The kinetics of ageing in dry-stored seeds: a comparison of viability loss and RNA degradation in unique legacy seed collections",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41580-024-00726-y",
+        "title": "How ancient RNA survives and what we can learn from it",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/nph.70454",
+        "title": "Using herbarium collections to study genetic responses to global change",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s44358-025-00071-8",
+        "title": "Unlocking historical plant interactions in herbarium collections",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.cell.2024.09.001",
+        "title": "Spatially exploring RNA biology in archival formalin-fixed paraffin-embedded tissues",
+        "year": 2024
+      },
+      {
+        "doi": "10.1093/plcell/koac183",
+        "title": "From junk to treasure: Identification of Brassicaceae lincRNAs from publicly available RNA-seq data",
+        "year": 2022
+      },
+      {
+        "doi": "10.1371/journal.pone.0183555",
+        "title": "A non-destructive DNA sampling technique for herbarium specimens",
+        "year": 2017
+      },
+      {
+        "doi": "10.1371/journal.pone.0175943",
+        "title": "Transcriptome and proteome responses in RNAlater preserved tissue of Arabidopsis thaliana",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/s41598-024-85030-7",
+        "title": "Long-term preserved bean seeds exhibit high RNA integrity and high germination potential",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00299-024-03248-1",
+        "title": "Transcriptomics is essential but not sufficient to unravel complex plant–pathogen interactions",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41559-023-02279-3",
+        "title": "Thylacine transcriptome",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.cell.2025.10.025",
+        "title": "Ancient RNA expression profiles from the extinct woolly mammoth",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s11262-022-01931-7",
+        "title": "Analysis of public domain plant transcriptomes expands the phylogenetic diversity of the family Secoviridae",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "Can RNA sequencing be performed on historical herbarium specimens to retrospectively study plant gene expression?",
+      "Reanalysis of publicly available plant RNA-seq datasets to retrospectively study gene expression responses to environment",
+      "RNA quality and transcriptome sequencing from silica-dried plant tissue compared with flash-frozen samples",
+      "Recovering RNA from dried herbarium specimens to reconstruct the historical evolution of plant RNA viruses",
+      "How long does RNA remain intact in dried plant tissue stored at room temperature and in seeds?",
+      "paleotranscriptomics ancient RNA degradation and the reconstruction of past gene expression",
+      "Using herbarium specimens to reconstruct historical gene expression and genetic responses to environmental change over centuries",
+      "Optimizing RNA extraction and library preparation for degraded RNA from pressed herbarium specimens",
+      "Inferring past demographic history and selection from transcriptome data in nonmodel plants phylotranscriptomics",
+      "RNA sequencing from a century-old desiccated museum specimen reveals tissue-specific gene expression in the extinct thylacine",
+      "Transcriptome assemblies generated from dried herbarium specimens demonstrate phylogenetic utility of historical plant RNA"
+    ],
+    "question": "retrospective transcriptomics plants",
+    "topics": [
+      "Biomedicine",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/retrospective-transcriptomics-plants-6c5dbcc1"
+  },
   "/segmentation-of-a-symbol-stream-4ae10c5e": {
     "answered_at_utc": "2026-12-19T05:28:56.181Z",
     "first_seen_utc": "2026-12-19T05:37:03Z",
