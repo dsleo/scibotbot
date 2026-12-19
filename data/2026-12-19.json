@@ -87,6 +87,90 @@
     ],
     "url": "https://sci-bot.ru/academic-report-on-prisons-in-984cefa6"
   },
+  "/can-you-check-my-slr-e3a7652a": {
+    "answered_at_utc": "2026-12-19T04:08:03.257Z",
+    "first_seen_utc": "2026-12-19T04:17:00Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1136/bmj.n71",
+        "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+        "year": 2021
+      },
+      {
+        "doi": "10.1136/bmj.j4008",
+        "title": "AMSTAR 2: a critical appraisal tool for systematic reviews that include randomised or non-randomised studies of healthcare interventions, or both",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.jclinepi.2015.06.005",
+        "title": "ROBIS: A new tool to assess risk of bias in systematic reviews was developed",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.infsof.2019.04.006",
+        "title": "A critical appraisal tool for systematic literature reviews in software engineering",
+        "year": 2019
+      },
+      {
+        "doi": "10.1186/s13643-020-01542-z",
+        "title": "PRISMA-S: an extension to the PRISMA Statement for Reporting Literature Searches in Systematic Reviews",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jclinepi.2023.111229",
+        "title": "Systematic review search strategies are poorly reported and not reproducible: a cross-sectional metaresearch study",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.fertnstert.2024.01.034",
+        "title": "Some common, fatal flaws in systematic reviews of observational studies",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jclinepi.2017.10.012",
+        "title": "Association between prospective registration and overall reporting and methodological quality of systematic reviews: a meta-epidemiological study",
+        "year": 2018
+      },
+      {
+        "doi": "10.1136/bmj.l6890",
+        "title": "Synthesis without meta-analysis (SWiM) in systematic reviews: reporting guideline",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jclinepi.2016.01.020",
+        "title": "A new classification of spin in systematic reviews and meta-analyses was developed and ranked according to the severity",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s11301-021-00228-7",
+        "title": "Reviewing systematic literature reviews: ten key questions and criteria for reviewers",
+        "year": 2021
+      },
+      {
+        "doi": "10.1186/2046-4053-4-1",
+        "title": "Preferred reporting items for systematic review and meta-analysis protocols (PRISMA-P) 2015 statement",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "The PRISMA 2020 statement updated guideline for reporting systematic reviews",
+      "AMSTAR 2 critical appraisal tool for systematic reviews of randomised and non-randomised studies of healthcare interventions",
+      "ROBIS tool to assess risk of bias in systematic reviews was developed",
+      "guidelines for conducting and reporting systematic literature reviews in software engineering and information systems research",
+      "PRISMA-S extension to the PRISMA statement for reporting literature searches in systematic reviews",
+      "methodological flaws and inadequate reporting commonly found in published systematic reviews cross-sectional meta-research study",
+      "registration of systematic review protocols in PROSPERO and association with review quality and reporting",
+      "Synthesis Without Meta-analysis SWiM reporting guideline for systematic reviews of interventions",
+      "spin and overinterpretation of results in systematic reviews and meta-analyses of clinical trials",
+      "how to critically appraise and read a systematic review practical guidance for readers and peer reviewers"
+    ],
+    "question": "can you check my SLR?",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/can-you-check-my-slr-e3a7652a"
+  },
   "/does-islam-promote-socialism-19f3ea1b": {
     "answered_at_utc": "2026-12-19T02:36:48.777Z",
     "first_seen_utc": "2026-12-19T02:45:55Z",
