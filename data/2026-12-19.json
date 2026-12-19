@@ -5824,6 +5824,109 @@
     ],
     "url": "https://sci-bot.ru/thoughts-and-thinkers-most-recent-6403feed"
   },
+  "/ui-design-and-psychology-0daa4fa6": {
+    "answered_at_utc": "2026-12-19T14:43:37.365Z",
+    "first_seen_utc": "2026-12-19T14:50:10Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s10339-024-01253-6",
+        "title": "The baby duck syndrome as cognitive bias in user-interface interaction",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.paid.2019.109709",
+        "title": "Incorporating personality in user interface design: A review",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/mipro60963.2024.10569827",
+        "title": "Exploring the Impact of Gestalt Laws of Human Perception in Business Information Visualization Context: An Eye-Tracking Study",
+        "year": 2024
+      },
+      {
+        "doi": "10.1088/1757-899x/392/6/062054",
+        "title": "Application of Gestalt psychology in product human-machine Interface design",
+        "year": 2018
+      },
+      {
+        "doi": "10.1145/3313831.3376849",
+        "title": "Keep it Simple: How Visual Complexity and Preferences Impact Search Efficiency on Websites",
+        "year": 2020
+      },
+      {
+        "doi": "10.1145/3313831.3376602",
+        "title": "Relationship Between Visual Complexity and Aesthetics of Webpages",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s11571-023-10051-3",
+        "title": "Cognitive workload estimation using physiological measures: a review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s12193-022-00398-y",
+        "title": "Theory-based approach for assessing cognitive load during time-critical resource-managing human–computer interactions: an eye-tracking study",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/10447318.2023.2261727",
+        "title": "The Effects of Emotions on Trust in Human-Computer Interaction: A Survey and Prospect",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/10447318.2025.2575897",
+        "title": "The Influence of Perceived Anthropomorphism and Social Presence on AI Interface User Experience: A Systematic Review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1145/3411764.3445610",
+        "title": "What Makes a Dark Pattern... Dark?",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.clsr.2024.106031",
+        "title": "Who is vulnerable to deceptive design patterns? A transdisciplinary perspective on the multi-dimensional nature of digital vulnerability",
+        "year": 2024
+      },
+      {
+        "doi": "10.1207/s15327051hci0701_3",
+        "title": "Fitts' Law as a Research and Design Tool in Human-Computer Interaction",
+        "year": 1992
+      },
+      {
+        "doi": "10.1080/1463922x.2022.2114034",
+        "title": "Applicability of Fitts’ law to interaction with touchscreen: review of experimental results",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/01449290500330448",
+        "title": "Attention web designers: You have 50 milliseconds to make a good first impression!",
+        "year": 2006
+      },
+      {
+        "doi": "10.1080/0144929x.2023.2272747",
+        "title": "Cognitive abilities and visual complexity impact first impressions in five-second testing",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "How do psychological principles of perception and cognition inform user interface design?",
+      "Gestalt principles of visual perception applied to graphical interface layout design",
+      "How do visual complexity and aesthetic appeal affect perceived usability and user attention in website design?",
+      "How can cognitive load and mental workload during human-computer interaction be measured using eye tracking and EEG?",
+      "How do emotions, affect and anthropomorphism shape user experience and trust in human-computer interaction?",
+      "How do deceptive design patterns and dark patterns exploit cognitive biases in digital user interfaces?",
+      "Fitts's law and human motor control in pointing tasks: implications for interface design",
+      "How quickly are first impressions of website visual appeal formed and how durable are they?"
+    ],
+    "question": "UI Design and psychology",
+    "topics": [
+      "Psychology",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/ui-design-and-psychology-0daa4fa6"
+  },
   "/use-relevant-journal-articles-all-6bfa28b2": {
     "answered_at_utc": "2026-12-19T09:10:34.006Z",
     "first_seen_utc": "2026-12-19T09:17:56Z",
