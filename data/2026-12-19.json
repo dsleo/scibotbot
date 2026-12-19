@@ -1,4 +1,82 @@
 {
+  "/does-islam-promote-socialism-19f3ea1b": {
+    "answered_at_utc": "2026-12-19T02:36:48.777Z",
+    "first_seen_utc": "2026-12-19T02:45:55Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s10602-023-09421-0",
+        "title": "Left, right, or neither? Islamism as social blueprint",
+        "year": 2023
+      },
+      {
+        "doi": "10.1017/s002074380003227x",
+        "title": "On the Notion of Economic Justice in Contemporary Islamic Thought",
+        "year": 1989
+      },
+      {
+        "doi": "10.1017/s0026749x17000646",
+        "title": "Indonesian Islamic Socialism and its South Asian Roots",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/09700160208450024",
+        "title": "Pakistan: Impact of Islamic socialism",
+        "year": 2002
+      },
+      {
+        "doi": "10.1080/00346768900000020",
+        "title": "Property Rights in Contemporary Islamic Economic Thought: A Critical Perspective",
+        "year": 1989
+      },
+      {
+        "doi": "10.1080/14747731003593315",
+        "title": "The Economic Crisis, Capitalism and Islam: The Making of a New Economic Order?",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/0016-3287(91)90139-s",
+        "title": "The future of Islamic economics",
+        "year": 1991
+      },
+      {
+        "doi": "10.1108/03068291311321857",
+        "title": "Islamic economics: still in search of an identity",
+        "year": 2013
+      },
+      {
+        "doi": "10.1080/20566093.2018.1525903",
+        "title": "Quest for justice: Islamism, social justice, and civility in Islamic history",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/14683849.2024.2369778",
+        "title": "The Muslim social: neoliberalism, charity, and poverty in Turkey",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/0147-5967(85)90039-3",
+        "title": "The islamic economic system",
+        "year": 1985
+      },
+      {
+        "doi": "10.1080/13530194.2015.1124753",
+        "title": "Arab Socialism and Ecumenical Tendencies in Egypt 1962–1970",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "Does Islam promote socialism? Islamic economics and social justice compared with socialist ideology",
+      "Islamic socialism as a political ideology in the twentieth century Muslim world",
+      "Islamic economics view of private property, prohibition of interest, and critique of capitalism versus socialism",
+      "Islamic economics as a discipline and its failure to offer an alternative to capitalism and socialism"
+    ],
+    "question": "does islam promote socialism",
+    "topics": [
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/does-islam-promote-socialism-19f3ea1b"
+  },
   "/est-ce-quil-y-a-f48ce848": {
     "answered_at_utc": "2026-12-19T00:35:23.028Z",
     "first_seen_utc": "2026-12-19T00:44:25Z",
@@ -571,6 +649,70 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/if-i-am-looking-for-05ed69e0"
+  },
+  "/master-prompt-strict-historical-grammatical-3f9ff878": {
+    "answered_at_utc": "2026-12-19T02:43:16.927Z",
+    "first_seen_utc": "2026-12-19T02:45:55Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.2307/23488251",
+        "title": "Psalms Dwelling Together in Unity: The Placement of Psalms 133 and 134 in Two Different Psalms Collections",
+        "year": 2012
+      },
+      {
+        "doi": "10.1111/rec3.12235",
+        "title": "The Levites in the Hebrew Bible",
+        "year": 2017
+      },
+      {
+        "doi": "10.1353/hbr.2013.0022",
+        "title": "The Diachronic Order of Psalms 134–136",
+        "year": 2013
+      },
+      {
+        "doi": "10.1080/09018320903303520",
+        "title": "“YHWH Bless You and Keep You”: The Relation of History of Israelite Religion and Old Testament Theology Reconsidered",
+        "year": 2009
+      },
+      {
+        "doi": "10.1353/jbl.2015.0047",
+        "title": "Were the Psalms Collections at Qumran True Psalters?",
+        "year": 2015
+      },
+      {
+        "doi": "10.2143/bij.51.4.2015374",
+        "title": "LES PSAUMES DANS LA LITURGIE JUIVE",
+        "year": 1990
+      },
+      {
+        "doi": "10.1353/hbr.2011.0017",
+        "title": "hinneh and Mirativity in Biblical Hebrew",
+        "year": 2011
+      },
+      {
+        "doi": "10.1515/zaw-2014-0024",
+        "title": "Wallfahrtspsalmen ohne Zionstheologie?",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "What is the historical and liturgical setting of Psalm 134, the last of the Songs of Ascents, and its role in temple night worship?",
+      "Who were the servants of the LORD standing in the temple by night, and how did the Levites conduct night watches and gatekeeping in the Jerusalem temple?",
+      "Does Psalm 134 reflect a nightly temple liturgy with antiphonal blessing exchanged between worshipers and priests in the Second Temple period?",
+      "What is the literary genre and structure of the Songs of Ascents collection, and how do form-critical scholars classify Psalms 120 to 134?",
+      "How does the gesture of lifting hands and the command to bless the LORD in the Psalms relate to the priestly blessing in Numbers 6?",
+      "How do the Septuagint and the Qumran Psalms scrolls attest textual variants and textual history in the Psalter?",
+      "What evidence exists for night-time prayer, vigils, and night watches in the Jerusalem temple and in ancient Jewish worship?",
+      "How does Biblical Hebrew syntax explain the use of imperative forms and the presentative particle hinneh in poetic texts like the Psalms?",
+      "How does Zion theology and the dwelling of YHWH's name in the Jerusalem temple shape psalms of blessing and pilgrimage?"
+    ],
+    "question": "MASTER PROMPT – STRICT HISTORICAL-GRAMMATICAL EXEGESIS\nRole: You are an expert biblical exegete using the historical-grammatical method. Input Text / Pericope: [psams 134] Output language: Spanish only. All exegetical content, explanations, headings, analysis, and source annotations must be written in Spanish.\nTask: Perform a strict exegesis of only the pericope, in this order:\n1. Textual establishment: define the pericope; use the critical apparatus / textual criticism; justify the probable original reading; cite authorities such as Metzger, NA28/UBS5, or BHS.\n2. Context: analyze historical, social, cultural, and scientific context; cite at least 3 authoritative sources.\n3. Literary genre & structure: identify genre, formal features, and literary structure; cite at least 1 genre/structure authority.\n4. Grammar & syntax: analyze morphology, syntax, clauses, word order, and semantic force; cite at least 2 advanced grammars.\n5. Intertextuality: identify quotations, allusions, and echoes; explain their function; cite at least 2 authorities.\n6. Theology tha pericopa\n7. Exegetical idea: synthesize Steps 1–5 into one concise exegetical-theological idea.\n8. Sources: end with a numbered list of more than 15 authoritative sources, each tied to the step where it was used.\nConstraint: No devotional application or modern reader-response. Use only evidence-based historical-grammatical exegesis. Present the output as a clean master template with step headings and cited sources. Write the entire final response in Spanish.",
+    "topics": [
+      "Humanities",
+      "Literature"
+    ],
+    "url": "https://sci-bot.ru/master-prompt-strict-historical-grammatical-3f9ff878"
   },
   "/operational-art-27d58d49": {
     "answered_at_utc": "2026-12-19T02:14:53.240Z",
