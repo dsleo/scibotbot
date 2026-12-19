@@ -3820,6 +3820,143 @@
     ],
     "url": "https://sci-bot.ru/give-me-an-overview-about-7cc9d68b"
   },
+  "/has-published-research-systematically-examined-7feab8cd": {
+    "answered_at_utc": "2026-12-19T21:03:47.017Z",
+    "first_seen_utc": "2026-12-19T21:13:21Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41591-023-02656-2",
+        "title": "Reporting standards for the use of large language model-linked chatbots for health advice",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/17843286.2026.2613903",
+        "title": "Effective prompt design for large language models in clinical practice",
+        "year": 2026
+      },
+      {
+        "doi": "10.1080/14992027.2025.2606193",
+        "title": "Evaluation of AI chatbots in hearing health: model timeliness and prompt design matter",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00345-025-05449-z",
+        "title": "Chatbot’s performance in answering medical questions: the effects of prompt design, customization settings, and session context",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ijmedinf.2025.106250",
+        "title": "Large language models versus healthcare professionals in providing medical information to patient questions: A systematic review",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/s2589-7500(24)00060-8",
+        "title": "The effect of using a large language model to respond to patient messages",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/0144929x.2025.2567989",
+        "title": "The role of communication in health-focused conversational AI: a review of systematic reviews examining conversational features, design characteristics, and interaction functions",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41591-024-03328-5",
+        "title": "An evaluation framework for clinical use of large language models in patient interaction tasks",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s43856-024-00717-2",
+        "title": "Current applications and challenges in large language models for patient care: a systematic review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41572-023-00482-x",
+        "title": "Potential and pitfalls of conversational agents in health care",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s13755-025-00403-0",
+        "title": "Reasoning with large language models in medicine: a systematic review of techniques, challenges and clinical integration",
+        "year": 2025
+      },
+      {
+        "doi": "10.2196/43803",
+        "title": "Triage and Diagnostic Accuracy of Online Symptom Checkers: Systematic Review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41591-026-04297-7",
+        "title": "ChatGPT Health performance in a structured test of triage recommendations",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/s41586-026-10687-1",
+        "title": "Safety and security of large language models in healthcare",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/s41591-025-03626-6",
+        "title": "Sociodemographic biases in medical decision making by large language models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41591-024-03425-5",
+        "title": "The TRIPOD-LLM reporting guideline for studies using large language models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/jamia/ocaf233",
+        "title": "Testing and evaluation of generative large language models in electronic health record applications: a systematic review",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/s41591-026-04501-8",
+        "title": "Evaluating the robustness and readiness of large frontier models in health AI applications",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/s41746-025-01963-x",
+        "title": "The evaluation illusion of large language models in medicine",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/joes.12696",
+        "title": "Tell Me How to Prompt! Healthcare Chatbots Response to Emotional Prompts for Enhanced Services. Review and Propositions",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "systematic review of prompts and instructions used in patient-facing conversational AI chatbots for health",
+      "prompt engineering and prompt disclosure in patient-facing large language model healthcare applications",
+      "evaluation of system prompts in patient-facing chatbots for symptom assessment and triage",
+      "scoping review of prompt reporting in studies evaluating large language models for health",
+      "systematic assessment of prompt reporting and reproducibility in medical large language model research",
+      "how often are prompts disclosed in studies of large language models for patient communication",
+      "scoping review of design features and conversational instructions in patient-facing healthcare chatbots",
+      "effect of prompt engineering on safety and triage performance of patient-facing large language model chatbots",
+      "systematic review of prompt engineering techniques in medical and health applications of large language models",
+      "audit of system prompts and guardrail instructions in commercial health chatbots",
+      "prompt design and patient-facing chatbot communication for older adults and low health literacy populations",
+      "scoping review of patient-facing large language model chatbots for symptom assessment and healthcare triage",
+      "content analysis of prompts used in studies of large language models for patient education and advice",
+      "systematic review of symptom checkers and chatbots for patient triage accuracy and safety",
+      "guardrails and system-level instructions for patient-facing medical chatbots to prevent harm",
+      "prompt sensitivity and variation in large language model health advice to patients",
+      "TRIPOD-LLM reporting guideline prompt transparency in large language model health research",
+      "adherence to prompt reporting guidelines in large language model healthcare studies",
+      "prompt components and prompt engineering in healthcare chatbots a scoping review",
+      "systematic review of large language model conversational agents in healthcare design evaluation and safety",
+      "prompt transparency and reproducibility in health large language model evaluations",
+      "systematic analysis of instruction prompts used in consumer-facing health chatbots"
+    ],
+    "question": "Has published research systematically examined the prompts or instructions used in patient-facing conversational healthcare AI—for example, systems that ask patients questions, assess symptoms, provide health information, or support triage?\n\nPlease prioritize systematic reviews, scoping reviews, comparative analyses, and empirical studies that examine:\n- What kinds of instructions or prompt components these systems use, and whether researchers disclose them.\n- How instructions relate to observed system behavior, clinical performance, safety, or suitability for different patient populations and settings.\n- Whether instructions can be meaningfully evaluated on their own, or need to be considered alongside the model, available information and tools, workflow, and real-world testing.\nFor each relevant paper, provide the title, authors, year, link or DOI, and a brief explanation of what it actually studied. Distinguish studies that analyze prompts across systems or papers from studies that merely report the prompt used in one experiment. Flag paywalls, incomplete prompt disclosure, and important limitations.\n\nI am looking for an initial map of existing work, not a ranking of the “best” prompts. If no close match exists, say so and identify the nearest related research.",
+    "topics": [
+      "Biomedicine",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/has-published-research-systematically-examined-7feab8cd"
+  },
   "/how-can-i-self-study-e7395caf": {
     "answered_at_utc": "2026-12-19T01:46:09.235Z",
     "first_seen_utc": "2026-12-19T01:55:33Z",
