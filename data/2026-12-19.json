@@ -3904,6 +3904,125 @@
     ],
     "url": "https://sci-bot.ru/space-charge-limited-current-asymptotic-e7d24f15"
   },
+  "/the-meet-of-two-equitable-5e02019e": {
+    "answered_at_utc": "2026-12-19T09:18:42.004Z",
+    "first_seen_utc": "2026-12-19T09:27:58Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1002/jcd.21634",
+        "title": "Equitable partitions of Latin‐square graphs",
+        "year": 2018
+      },
+      {
+        "doi": "10.1017/s0021900200012018",
+        "title": "Lumpings of Markov Chains, Entropy Rate Preservation, and Higher-Order Lumpability",
+        "year": 2014
+      },
+      {
+        "doi": "10.1017/s0021900200107338",
+        "title": "Exact and ordinary lumpability in finite Markov chains",
+        "year": 1994
+      },
+      {
+        "doi": "10.1016/j.cosrev.2025.100802",
+        "title": "Information-theoretic reduction of Markov chains",
+        "year": 2026
+      },
+      {
+        "doi": "10.1017/s0021900200038055",
+        "title": "On weak lumpability in Markov chains",
+        "year": 1989
+      },
+      {
+        "doi": "10.1016/0024-3795(82)90104-5",
+        "title": "The walk partition and colorations of a graph",
+        "year": 1982
+      },
+      {
+        "doi": "10.1016/j.ejc.2005.03.006",
+        "title": "Laplacian eigenvectors and eigenvalues and almost equitable partitions",
+        "year": 2007
+      },
+      {
+        "doi": "10.1214/aos/1176343857",
+        "title": "A Note on Orthogonal Partitions and Some Well-Known Structures in Design of Experiments",
+        "year": 1977
+      },
+      {
+        "doi": "10.1017/s0305004107000345",
+        "title": "The lattice of balanced equivalence relations of a coupled cell network",
+        "year": 2007
+      },
+      {
+        "doi": "10.1137/100819795",
+        "title": "Computation of Balanced Equivalence Relations and Their Lattice for a Coupled Cell Network",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.laa.2021.05.019",
+        "title": "Fourier decompositions of graphs with symmetries and equitable partitions",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.entcs.2005.12.078",
+        "title": "Bisimulation and Simulation Relations for Markov Chains",
+        "year": 2006
+      },
+      {
+        "doi": "10.1017/s0021900200044272",
+        "title": "Lumpability and marginalisability for continuous-time Markov chains",
+        "year": 1993
+      },
+      {
+        "doi": "10.1006/aama.2000.0717",
+        "title": "Equivalence Relations on Finite Dynamical Systems",
+        "year": 2001
+      },
+      {
+        "doi": "10.1007/s00332-023-09924-y",
+        "title": "Invariant Synchrony and Anti-synchrony Subspaces of Weighted Networks",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/15326348908807099",
+        "title": "Lumpability and time reversibility in the aggregation-disaggregation method for large markov chains",
+        "year": 1989
+      }
+    ],
+    "queries": [
+      "Is the intersection (meet) of two equitable partitions of a graph necessarily equitable?",
+      "equitable partitions of a graph are closed under the join of partitions but the common refinement need not be equitable",
+      "Lumping of finite Markov chains: the set of lumpable partitions forms a lattice and the coarsest lumping is the join",
+      "counterexample showing that the common refinement of two equitable partitions of a graph need not be equitable",
+      "Gurvits Ledoux lumpability hidden Markov models invariant subspace characterization nowhere dense",
+      "color refinement computing the coarsest equitable partition, relation to bisimulation and lumpability of Markov chains",
+      "Abiad Hojny Zeijlemaker equitable partitions of graphs lattice of equitable partitions and orbit partitions",
+      "perfect colorings of a graph equitable partitions Fon-Der-Flaass Krotov number of perfect colorings computational enumeration",
+      "We characterize the graphs whose equitable partitions form a sublattice of the partition lattice, showing that the meet of two equitable partitions need not be equitable",
+      "equitable partitions and network reduction in complex networks, quotient graphs, twin vertices and graph fibration",
+      "quotient matrix of an equitable partition of a graph, its eigenvalues interlace the adjacency spectrum, distance-regular graphs and walk-regularity",
+      "the intersection of two strongly lumpable partitions of a Markov chain is not necessarily lumpable, while the join is lumpable",
+      "orthogonal block structures for designed experiments, a set of orthogonal partitions of experimental units closed under join and meet",
+      "symmetry reduction for probabilistic model checking: automorphism orbits give lumpable partitions and refinement yields the coarsest lumping",
+      "balanced colourings of coupled cell networks, lattice of balanced equivalence relations and synchrony subspaces",
+      "partition refinement algorithms for lumping Markov chains and bisimulation minimization, coarsest stable partition computation",
+      "equitable partition of a graph, equitable decomposition of the adjacency matrix, quotient matrix, Haemers, Godsil Royle algebraic graph theory",
+      "bisimulation for Markov chains is closed under union but not under intersection, coarsest bisimulation, probabilistic bisimulation partition refinement",
+      "Markov functions: when is a function of a Markov chain again a Markov chain, Rogers Pitman weak lumpability",
+      "perfect 2-colorings of the hypercube and equitable partitions of graphs, Fon-Der-Flaass, Krotov, classification",
+      "reduction of Boolean networks and finite dynamical systems using equitable partitions and forward equivalence of states",
+      "A-invariant subspaces spanned by indicator vectors of a partition, equitable partitions of a matrix, lattice of invariant subspaces",
+      "lumping algorithms for large Markov chains, ordinary lumpability, exact lumpability, closed under common coarsening, unique coarsest lumping",
+      "algorithm for enumerating all equitable partitions of a graph and their lattice structure, partition refinement"
+    ],
+    "question": "The meet of two equitable partitions of a graph, and of two lumpable partitions of a Markov chain\nAlready have: B. D. McKay, thesis (1976); C. D. Godsil, W. J. Martin (1995); I. Stewart (2007); M. A. D. Aguiar, A. P. S. Dias (2014, 2018); M. G. Everett, S. P. Borgatti (1994, 1996); S. Derisavi, H. Hermanns, W. H. Sanders (2003); J. M. Neuberger, N. Sieben, J. W. Swift (2020); A. Abiad, C. Hojny, S. Zeijlemaker (2021).\n(1) Which printed works after McKay 1976 discuss the meet (intersection) of two equitable partitions of a graph?\n(2) The same for two (strongly or weakly) lumpable partitions of a finite Markov chain.\n(3) Is there a characterisation of the graphs (or matrices) whose equitable partitions form a sublattice of the partition lattice?\nCounts as an answer: a statement with its page, or a printed counterexample.\nOutput rules: (A) answer each sub-question FOUND (exact citation + theorem/section/page + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 30 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English; (F) search arXiv preprints as well as journals, and name the databases you searched.",
+    "topics": [
+      "Mathematics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/the-meet-of-two-equitable-5e02019e"
+  },
   "/thoughts-and-thinkers-most-recent-6403feed": {
     "answered_at_utc": "2026-12-19T01:51:29.553Z",
     "first_seen_utc": "2026-12-19T02:05:14Z",
