@@ -165,6 +165,144 @@
     ],
     "url": "https://sci-bot.ru/does-islam-promote-socialism-19f3ea1b"
   },
+  "/emp-pulses-how-to-make-d609e475": {
+    "answered_at_utc": "2026-12-19T03:53:59.408Z",
+    "first_seen_utc": "2026-12-19T03:55:48Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1017/s0263034615000725",
+        "title": "Radiation of high-power ultrawideband pulses with elliptical polarization by four-element array of cylindrical helical antennas",
+        "year": 2015
+      },
+      {
+        "doi": "10.1017/s0263034614000299",
+        "title": "Generation and radiation of ultra-wideband electromagnetic pulses with high stability and effective potential",
+        "year": 2014
+      },
+      {
+        "doi": "10.1103/physrevb.97.201409",
+        "title": "Pulse generation scheme for flying electromagnetic doughnuts",
+        "year": 2018
+      },
+      {
+        "doi": "10.1103/physreva.102.063512",
+        "title": "Space-time nonseparable pulses: Constructing isodiffracting donut pulses from plane waves and single-cycle pulses",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/tps.2018.2794761",
+        "title": "A Compact Explosive-Driven Flux Compression Generator for Reproducibly Generating Multimegagauss Fields",
+        "year": 2018
+      },
+      {
+        "doi": "10.1126/sciadv.adl1803",
+        "title": "Quantum control of flying doughnut terahertz pulses",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/ap-s/inc-usnc-ursi52054.2024.10686698",
+        "title": "Generation of Microwave Toroidal Pulses",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/radioelek.2013.6530898",
+        "title": "TEM horn antenna for high energy pulse emission",
+        "year": 2013
+      },
+      {
+        "doi": "10.1109/modsym.2006.365205",
+        "title": "Experiments and Simulations of a Compact UWB Pulse Generator Coupled to an Exponential Flared TEM-Horn Antenna",
+        "year": 2006
+      },
+      {
+        "doi": "10.1109/piers-fall48861.2019.9021365",
+        "title": "Research Status of the High-power Microwave Sources Based on Gyromagnetic Nonlinear Transmission Lines",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/temc.2004.831842",
+        "title": "Susceptibility of Some Electronic Equipment to HPEM Threats",
+        "year": 2004
+      },
+      {
+        "doi": "10.1109/isape.2010.5696680",
+        "title": "Novel switch-type exploding electromagnetic pulse generator",
+        "year": 2010
+      },
+      {
+        "doi": "10.1109/ppc.2013.6627542",
+        "title": "Inductive-energy-storage pulsed power source based on electro-exploding wire opening switch",
+        "year": 2013
+      },
+      {
+        "doi": "10.1088/0957-0233/12/10/316",
+        "title": "Design and performance of high voltage pulse generators for ultra-wideband applications",
+        "year": 2001
+      },
+      {
+        "doi": "10.1088/1361-6463/aad351",
+        "title": "A high-voltage subnanosecond sharpener based on a combination of ‘open’ and capillary discharges",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/ursi-emts.2016.7571328",
+        "title": "Pulsed helical antenna for high-power applications",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/array.2013.6731816",
+        "title": "On the use of spiral antenna arrays for short-pulse ultra-wideband applications",
+        "year": 2013
+      },
+      {
+        "doi": "10.1063/1.4999368",
+        "title": "Exciting dynamic anapoles with electromagnetic doughnut pulses",
+        "year": 2017
+      },
+      {
+        "doi": "10.1364/oe.24.003150",
+        "title": "Focused electromagnetic doughnut pulses and their interaction with interfaces and nanostructures",
+        "year": 2016
+      },
+      {
+        "doi": "10.1063/1.340384",
+        "title": "Short-pulse high-power microwave propagation in the atmosphere",
+        "year": 1988
+      },
+      {
+        "doi": "10.1126/science.1185718",
+        "title": "Optimally Interacting Minds",
+        "year": 2010
+      },
+      {
+        "doi": "10.1038/nmat4563",
+        "title": "Electromagnetic toroidal excitations in matter and free space",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "Directed electromagnetic pulse generation and radiation from pulsed power driven antennas for long-range emission",
+      "Toroidal electromagnetic pulses flying doughnut light pulses with transverse photonic spin angular momentum",
+      "Explosively driven magnetic flux compression generator for high-power electromagnetic pulse production",
+      "Experimental generation and detection of toroidal flying doughnut pulses in the terahertz or microwave regime using antenna arrays",
+      "TEM horn antenna design for high fidelity ultrawideband pulse radiation and directivity",
+      "High-power microwave sources vircator magnetically insulated line oscillator review of directed electromagnetic pulse generation",
+      "Spatiotemporal optical vortex pulse generation with a pulse shaper and its propagation dynamics",
+      "Intentional electromagnetic interference susceptibility of electronic systems to high-power electromagnetic pulses",
+      "Electrically exploded wire and plasma opening switch as pulsed power source of electromagnetic radiation",
+      "subnanosecond high-voltage pulse sharpening with high-pressure gas peaking spark gap for ultrawideband radiation generators",
+      "spiral and helical antenna types for high-power ultrawideband radiation circular polarization patterns comparison",
+      "Nonlinear propagation and air breakdown of high-power microwave and ultrawideband pulses in the atmosphere",
+      "Toroidal dipole moment radiation from a toroidal solenoid metamaterial dynamic toroidal excitation",
+      "Toroidal electrodynamics review of toroidal dipole and anapole excitations in metamaterials and nanophotonics"
+    ],
+    "question": "EMP pulses, how to make them for long-range controlled and aimed emmission? What kinds of options are there, which materials are optimal, how to assemble the copper coil and pointer structure, what kinds of coil structures can be made for the prototypes? What kind of aimed pulses can be emmited this way? What are their shape and structure and dynamics of motion and propagation? Are there ways to develop toroidal pulses, and if so how? Please read as many sources as possible, and cite them and the ones that you didn't read that are worth reading for follow-up",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/emp-pulses-how-to-make-d609e475"
+  },
   "/est-ce-quil-y-a-f48ce848": {
     "answered_at_utc": "2026-12-19T00:35:23.028Z",
     "first_seen_utc": "2026-12-19T00:44:25Z",
