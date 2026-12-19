@@ -1185,6 +1185,112 @@
     ],
     "url": "https://sci-bot.ru/can-you-check-my-slr-e3a7652a"
   },
+  "/caratheodory-formalism-has-long-been-87fa3903": {
+    "answered_at_utc": "2026-12-19T22:12:28.445Z",
+    "first_seen_utc": "2026-12-19T22:13:50Z",
+    "lang": "el",
+    "papers": [
+      {
+        "doi": "10.1098/rspa.1972.0100",
+        "title": "An axiomatic approach to classical thermodynamics",
+        "year": 1972
+      },
+      {
+        "doi": "10.1007/s10955-006-9222-8",
+        "title": "Status of the Fundamental Laws of Thermodynamics",
+        "year": 2006
+      },
+      {
+        "doi": "10.1088/1751-8113/46/35/355003",
+        "title": "Microscopic approach to entropy production",
+        "year": 2013
+      },
+      {
+        "doi": "10.1080/00107514.2024.2351562",
+        "title": "Stochastic thermodynamics: an introduction",
+        "year": 2023
+      },
+      {
+        "doi": "10.1143/ptps.130.17",
+        "title": "Langevin Equation and Thermodynamics",
+        "year": 1998
+      },
+      {
+        "doi": "10.1016/j.fmre.2020.11.003",
+        "title": "The uniqueness of the integration factor associated with the exchanged heat in thermodynamics",
+        "year": 2021
+      },
+      {
+        "doi": "10.1119/1.2190685",
+        "title": "The uniqueness of Clausius’s integrating factor",
+        "year": 2006
+      },
+      {
+        "doi": "10.1103/physreve.57.1416",
+        "title": "General projection operator formalism for the dynamics and thermodynamics of complex fluids",
+        "year": 1998
+      },
+      {
+        "doi": "10.1088/1361-6404/ab8e28",
+        "title": "Projection operators in statistical mechanics: a pedagogical approach",
+        "year": 2020
+      },
+      {
+        "doi": "10.1088/1367-2630/ab29c0",
+        "title": "Entropy production for coarse-grained dynamics",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/s0034-4877(19)30024-2",
+        "title": "Macroscopic Observables, Thermodynamic Completeness and the Differentiability of Entropy",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/s0370-1573(98)00082-9",
+        "title": "The physics and mathematics of the second law of thermodynamics",
+        "year": 1999
+      },
+      {
+        "doi": "10.1007/s10955-018-2162-2",
+        "title": "Entropy Anomaly in Langevin–Kramers Dynamics with a Temperature Gradient, Matrix Drag, and Magnetic Field",
+        "year": 2018
+      },
+      {
+        "doi": "10.1088/1742-5468/2010/10/p10009",
+        "title": "The many faces of the second law",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/s0167-2789(97)00093-6",
+        "title": "Free energy and the Fokker-Planck equation",
+        "year": 1997
+      },
+      {
+        "doi": "10.1007/s41884-023-00102-3",
+        "title": "Geometric thermodynamics for the Fokker–Planck equation: stochastic thermodynamic links between information geometry and optimal transport",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Deriving Carathéodory's thermodynamic formalism from microscopic statistical mechanics first principles",
+      "Mori-Zwanzig projection operator formalism derivation of nonequilibrium thermodynamics and entropy production from microscopic dynamics",
+      "Deriving entropy and the second law from the Langevin and Fokker-Planck equation in stochastic thermodynamics",
+      "Integrability of the heat one-form, integrating factor temperature, and adiabatic inaccessibility in thermodynamics",
+      "GENERIC formalism derived from the Mori-Zwanzig projection operator formalism for nonequilibrium thermodynamics",
+      "Coarse graining in stochastic thermodynamics and the emergence of macroscopic entropy as a state function in the quasistatic limit",
+      "Existence of a Lyapunov functional and potential conditions for the Fokker-Planck equation, detailed balance, entropy as state function",
+      "Adiabatic accessibility and the second law of thermodynamics derived from microscopic statistical mechanics",
+      "Anomalous entropy production in the overdamped Smoluchowski limit of Langevin dynamics compared to the full underdamped description",
+      "Stochastic thermodynamics fluctuation theorems and molecular machines review of the microscopic foundations of the second law",
+      "Smoluchowski equation as a gradient flow of the free energy functional entropy dissipation and Wasserstein geometry",
+      "Geometric thermodynamics for the Fokker-Planck equation information geometry and optimal transport links to stochastic thermodynamics"
+    ],
+    "question": "Caratheodory formalism has long been proposed but not widely addapted. i was wondering whether the Caratheodory axiom or theorem can be derived rom first princibles using Smolukowski or Mori-Zwanzig methodology",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/caratheodory-formalism-has-long-been-87fa3903"
+  },
   "/charles-taylor-a-secular-age-63e04d3c": {
     "answered_at_utc": "2026-12-19T19:51:09.608Z",
     "first_seen_utc": "2026-12-19T19:53:23Z",
@@ -9201,6 +9307,39 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-citing-claims-38ca00bc"
+  },
+  "/verify-4-verbatim-citing-claims-481c353e": {
+    "answered_at_utc": "2026-12-19T22:04:35.618Z",
+    "first_seen_utc": "2026-12-19T22:13:50Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/j.1749-6632.1978.tb41979.x",
+        "title": "CALCIUM‐INDUCED RELEASE OF CALCIUM FROM THE SARCOPLASMIC RETICULUM OF SKINNED CELLS FROM ADULT HUMAN, DOG, CAT, RABBIT, RAT, AND FROG HEARTS AND FROM FETAL AND NEW‐BORN RAT VENTRICLES*",
+        "year": 1978
+      },
+      {
+        "doi": "10.1021/bi051075o",
+        "title": "Essential Role for Pro21 in Phospholamban for Optimal Inhibition of the Ca-ATPase",
+        "year": 2005
+      },
+      {
+        "doi": "10.1074/jbc.273.23.14238",
+        "title": "Phospholamban Domain Ib Mutations Influence Functional Interactions with the Ca2+-ATPase Isoform of Cardiac Sarcoplasmic Reticulum",
+        "year": 1998
+      },
+      {
+        "doi": "10.1016/j.ahj.2011.07.028",
+        "title": "Mutations in the human phospholamban gene in patients with heart failure",
+        "year": 2011
+      }
+    ],
+    "queries": [],
+    "question": "Verify 4 verbatim citing claims from Ha et al. (2012), J. Muscle Res. Cell Motil. 33(6):485-492 (DOI: 10.1007/s10974-012-9319-4) against ONLY the 4 cited DOIs below. Do NOT search for or read 10.1007/s10974-012-9319-4 itself. For each, give concisely: (a) verdict (Supported, Partially supported, Contradicted, or Misattributed), (b) verbatim quotes with section/page, and (c) what the source reports. If unavailable, state UNREADABLE IN FULL.\n\n1. Materials and Methods (\"Protein Preparations and ATPase Activity Assays\"): \"The degree of SERCA inhibition by PLN analogs was determined using a coupled enzyme assay correlating the depletion in NADH absorbance to ATPase activity as previously described (Fabiato et al. 1978; Ha et al. 2007).\" — Fabiato & Fabiato (1978), DOI: 10.1111/j.1749-6632.1978.tb41979.x.\n\n2. Introduction: \"Squier and co-workers reported that mutation of Pro21 to Ala in a monomeric cysteine-null background led to partial inhibition of SERCA, increase in overall helicity, decreased dynamics at the C-terminus, and local structural changes at the loop leading to diminished solvent accessibility (Li et al. 2005).\" — Li et al. (2005), DOI: 10.1021/bi051075o.\n\n3. Discussion: \"Remarkably, similar alanine mutations at M20 and Q22 did not show appreciable differences in SERCA inhibition (Kimura et al. 1998; MacLennan et al. 1998), demonstrating the sensitivity of SERCA activity on the PLN sequence.\" — Kimura et al. (1998), DOI: 10.1074/jbc.273.23.14238.\n\n4. Discussion: \"a PLN null genotype is found in humans to result in heart failure (Haghighi et al. 2003; Medeiros et al. 2011a).\" — Medeiros et al. (2011), DOI: 10.1016/j.ahj.2011.07.028.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-citing-claims-481c353e"
   },
   "/verify-4-verbatim-citing-claims-4ebb918b": {
     "answered_at_utc": "2026-12-19T16:57:41.097Z",
