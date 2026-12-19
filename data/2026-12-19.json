@@ -4895,6 +4895,94 @@
     ],
     "url": "https://sci-bot.ru/segmentation-of-a-symbol-stream-4ae10c5e"
   },
+  "/sever-disease-or-severs-disease-14a469a0": {
+    "answered_at_utc": "2026-12-19T13:10:02.816Z",
+    "first_seen_utc": "2026-12-19T13:12:02Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1186/1757-1146-6-16",
+        "title": "Effectiveness of interventions in reducing pain and maintaining physical activity in children and adolescents with calcaneal apophysitis (Sever's disease): a systematic review",
+        "year": 2013
+      },
+      {
+        "doi": "10.1097/tme.0000000000000219",
+        "title": "Sever's Disease (Calcaneal Apophysitis)",
+        "year": 2019
+      },
+      {
+        "doi": "10.1136/bjsports-2015-094986",
+        "title": "Effectiveness of footwear and foot orthoses for calcaneal apophysitis: a 12-month factorial randomised trial",
+        "year": 2016
+      },
+      {
+        "doi": "10.1097/bpo.0000000000000417",
+        "title": "Treatment of Calcaneal Apophysitis",
+        "year": 2016
+      },
+      {
+        "doi": "10.1111/j.1600-0838.2010.01140.x",
+        "title": "Sever's injury; treat it with a heel cup: a randomized, crossover study with two insole alternatives",
+        "year": 2011
+      },
+      {
+        "doi": "10.1111/j.1600-0838.2010.01266.x",
+        "title": "A heel cup improves the function of the heel pad in Sever's injury: effects on heel pad thickness, peak pressure and pain",
+        "year": 2011
+      },
+      {
+        "doi": "10.1186/s13018-017-0637-5",
+        "title": "Assessment of the kinesiotherapy’s efficacy in male athletes with calcaneal apophysitis",
+        "year": 2017
+      },
+      {
+        "doi": "10.1123/ijatt.2014-0012",
+        "title": "Heel Pain in Youth: A Guide to Potential Management Strategies",
+        "year": 2014
+      },
+      {
+        "doi": "10.1097/01241398-198701000-00007",
+        "title": "Prevention and Management of Calcaneal Apophysitis in Children",
+        "year": 1987
+      },
+      {
+        "doi": "10.1186/s12955-016-0497-4",
+        "title": "Health related quality of life of children with calcaneal apophysitis: child & parent perceptions",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.jpeds.2015.04.053",
+        "title": "Factors Associated with Pain Severity in Children with Calcaneal Apophysitis (Sever Disease)",
+        "year": 2015
+      },
+      {
+        "doi": "10.7547/17-105",
+        "title": "Prevalence and Associated Factors of Sever's Disease in an Athletic Population",
+        "year": 2019
+      },
+      {
+        "doi": "10.1186/s13018-022-02979-9",
+        "title": "Incidence of calcaneal apophysitis (Sever’s disease) and return-to-play in adolescent athletes of a German youth soccer academy: a retrospective study of 10 years",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "What are the effective treatment and management options for Sever's disease (calcaneal apophysitis) in children?",
+      "Randomized controlled trial comparing wait-and-see, heel raise and heel cup in children with calcaneal apophysitis",
+      "Recent systematic review of conservative treatment outcomes for calcaneal apophysitis in children and adolescents",
+      "Sever's injury treated with heel cup insole crossover randomized study heel pad thickness peak pressure",
+      "Sever's disease diagnosis and management narrative review for clinicians paediatric heel pain 2021",
+      "kinesiology taping or extracorporeal shockwave therapy for calcaneal apophysitis in children pain relief",
+      "Impact of calcaneal apophysitis on quality of life and physical activity of affected children",
+      "Long-term outcome and prognosis of calcaneal apophysitis in children does pain resolve with skeletal maturity",
+      "Recent evidence on management of calcaneal apophysitis in young athletes activity modification versus continued sport participation"
+    ],
+    "question": "(\"Sever disease\" OR \"Sever's disease\" OR \"Severs disease\" OR \"Sever's injury\" OR \"Sever injury\" OR \"calcaneal apophysitis\" OR \"calcaneal apophysis\" OR \"apophysitis calcanei\" OR \"calcaneal osteochondrosis\" OR \"apophysitis of the calcaneus\"):ti,ab,kw AND (treat* OR therap* OR manag* OR orthos* OR orthotic* OR insole* OR \"heel cup*\" OR \"heel lift*\" OR \"heel raise*\" OR \"heel wedge*\" OR stretch* OR exercis* OR physiotherap* OR \"physical therap*\" OR rehabilitat* OR \"activity modification\"):ti,ab,kw",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/sever-disease-or-severs-disease-14a469a0"
+  },
   "/space-charge-limited-current-asymptotic-e7d24f15": {
     "answered_at_utc": "2026-12-19T00:06:37.259Z",
     "first_seen_utc": "2026-12-19T00:14:20Z",
