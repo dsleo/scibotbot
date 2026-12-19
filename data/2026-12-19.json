@@ -4467,6 +4467,101 @@
     ],
     "url": "https://sci-bot.ru/how-to-remove-boron-carbide-f8f078d7"
   },
+  "/i-am-interested-in-looking-4be59722": {
+    "answered_at_utc": "2026-12-19T19:16:19.699Z",
+    "first_seen_utc": "2026-12-19T19:24:01Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s10489-025-07021-z",
+        "title": "AlignNet: spatiotemporal alignment and multi-scale feature fusion for enhanced LiDAR semantic segmentation",
+        "year": 2026
+      },
+      {
+        "doi": "10.1109/itsc57777.2023.10422461",
+        "title": "A Spatiotemporal Correspondence Approach to Unsupervised LiDAR Segmentation with Traffic Applications",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/cac59555.2023.10450486",
+        "title": "FlowDSnet: An End-to-End Scene Flow Based LiDAR De-Skewing Network",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/phor.12516",
+        "title": "Registration‐based point cloud deskewing and dynamic lidar simulation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/vcip49819.2020.9301857",
+        "title": "Spatiotemporal Guided Self-Supervised Depth Completion from LiDAR and Monocular Camera",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s11063-023-11325-x",
+        "title": "Joint Self-supervised Depth and Optical Flow Estimation towards Dynamic Objects",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/iros58592.2024.10802675",
+        "title": "Cross-Modal Self-Supervised Learning with Effective Contrastive Units for LiDAR Point Clouds",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/icra57147.2024.10610376",
+        "title": "CrossVideo: Self-supervised Cross-modal Contrastive Learning for Point Cloud Video Understanding",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/lra.2023.3341768",
+        "title": "Online Calibration Between Camera and LiDAR With Spatial-Temporal Photometric Consistency",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/rtas61025.2024.00018",
+        "title": "Sync or Sink? The Robustness of Sensor Fusion Against Temporal Misalignment",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/wacv56688.2023.00169",
+        "title": "Unsupervised 4D LiDAR Moving Object Segmentation in Stationary Settings with Multivariate Occupancy Time Series",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/icra40945.2020.9196716",
+        "title": "Any Motion Detector: Learning Class-agnostic Scene Dynamics from a Sequence of LiDAR Point Clouds",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/lra.2021.3060407",
+        "title": "Unsupervised Learning of Lidar Features for Use ina Probabilistic Trajectory Estimator",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s11263-024-02149-w",
+        "title": "Learning Temporal Variations for 4D Point Cloud Segmentation",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "self-supervised learning on LiDAR point clouds and images with temporal alignment for dynamic objects",
+      "LiDAR intra-frame motion distortion compensation and deskewing of point clouds using per-point timestamps",
+      "self-supervised camera-LiDAR depth estimation with temporal consistency and handling of moving objects",
+      "self-supervised point cloud pretraining using point correspondences tracked across frames as supervision signal",
+      "self-supervised scene flow estimation for LiDAR point clouds of dynamic traffic scenes",
+      "cross-modal self-supervised pretraining of LiDAR point cloud networks using camera images as supervision",
+      "temporal calibration and time offset estimation between LiDAR and camera sensors for accurate fusion",
+      "4D LiDAR point cloud sequences with per-point timestamps motion compensation for dynamic object perception",
+      "self-supervised pretraining on aggregated multi-sweep LiDAR point clouds for 3D perception",
+      "self-supervised LiDAR odometry learning from cross-frame point cloud consistency without ground truth"
+    ],
+    "question": "I am interested in  looking for some potential solutions for self supervised training on lidar and cameras for temporally alignment problem. i studied sonata/utonia/concerto papers and based on their work. I want to know if there are some potential papers that could help me to link their articles to the idea of temporally alignment, namely correcting the intra-frame and inter-frame motion distortion caused by dynamic objects.",
+    "topics": [
+      "Computer science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/i-am-interested-in-looking-4be59722"
+  },
   "/i-am-looking-for-an-950d78d0": {
     "answered_at_utc": "2026-12-19T17:17:45.386Z",
     "first_seen_utc": "2026-12-19T17:21:17Z",
