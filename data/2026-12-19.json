@@ -1097,6 +1097,85 @@
     ],
     "url": "https://sci-bot.ru/could-you-please-summarise-use-f5ae17d0"
   },
+  "/design-of-a-robust-coordinated-4b9c3508": {
+    "answered_at_utc": "2026-12-19T12:31:32.612Z",
+    "first_seen_utc": "2026-12-19T12:38:56Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.3390/en10040565",
+        "title": "Simultaneous Robust Coordinated Damping Control of Power System Stabilizers (PSSs), Static Var Compensator (SVC) and Doubly-Fed Induction Generator Power Oscillation Dampers (DFIG PODs) in Multimachine Power Systems",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/ieecon.2014.6925868",
+        "title": "Robust stabilization of multimachine power system by DFIG wind turbine equipped with power oscillation damper",
+        "year": 2014
+      },
+      {
+        "doi": "10.5370/jeet.2015.10.2.487",
+        "title": "Power System Oscillations Damping by Robust Decentralized DFIG Wind Turbines",
+        "year": 2015
+      },
+      {
+        "doi": "10.1049/iet-rpg.2008.0066",
+        "title": "Robust tuning of power system stabilisers to install in wind energy conversion systems",
+        "year": 2009
+      },
+      {
+        "doi": "10.1186/s41601-020-00170-y",
+        "title": "A robust composite wide area control of a DFIG wind energy system for damping inter-area oscillations",
+        "year": 2020
+      },
+      {
+        "doi": "10.1049/iet-gtd.2018.6433",
+        "title": "mixed‐sensitivity robust control design for damping low‐frequency oscillations with DFIG wind power generation",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/tpwrs.2013.2289970",
+        "title": "Power Oscillation Damping Improvement by Adding Multiple Wind Farms to Wide-Area Coordinating Controls",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.ifacol.2019.08.174",
+        "title": "Robust Centralized Fixed Order Wide Area Damping Controller for wind integrated power system",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/tste.2015.2508558",
+        "title": "Hierarchical Co-Ordinated Wide Area and Local Controls of DFIG Wind Turbine and PSS for Robust Power Oscillation Damping",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/tpwrs.2016.2514520",
+        "title": "Design of Probabilistically-Robust Wide-Area Power System Stabilizers to Suppress Inter-Area Oscillations of Wind Integrated Power Systems",
+        "year": 2016
+      },
+      {
+        "doi": "10.1049/iet-rpg.2011.0145",
+        "title": "Non‐linear power oscillation damping controllers for doubly fed induction generators in wind farms",
+        "year": 2013
+      },
+      {
+        "doi": "10.1109/ei259745.2023.10512577",
+        "title": "Robust Damping Controller Design in Renewable- integrated Power System Considering Communication Resilience",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Robust coordinated design of power oscillation damper for large-scale wind energy system connected to a multimachine power system",
+      "H-infinity robust wide-area damping controller design for DFIG wind farms considering signal transmission delay and operating uncertainties",
+      "wide-area power oscillation damping controller for large wind farms using PMU signals and modal residue phase compensation in multimachine power systems",
+      "coordinated tuning of power system stabilizers and wind farm supplementary damping controllers in large wind-thermal systems with eigenvalue optimization over multiple operating conditions"
+    ],
+    "question": "Design of a Robust Coordinated Power Oscillation Damper for Use with Large-Scale Wind Energy System Connected to a Multimachine Power System",
+    "topics": [
+      "Physics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/design-of-a-robust-coordinated-4b9c3508"
+  },
   "/does-islam-promote-socialism-19f3ea1b": {
     "answered_at_utc": "2026-12-19T02:36:48.777Z",
     "first_seen_utc": "2026-12-19T02:45:55Z",
@@ -1982,6 +2061,98 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/exact-algebraic-structure-in-learned-914a6c3d"
+  },
+  "/flash-ir-industry-3f0cc2dc": {
+    "answered_at_utc": "2026-12-19T12:30:33.214Z",
+    "first_seen_utc": "2026-12-19T12:38:56Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/b978-0-12-822107-5.00003-9",
+        "title": "Applications of infrared processing in the food industry",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/tencon.1995.496395",
+        "title": "Technology of infrared rapid thermal annealing and its application in VLSI",
+        "year": null
+      },
+      {
+        "doi": "10.1016/j.mssp.2016.10.040",
+        "title": "Doping by flash lamp annealing",
+        "year": 2017
+      },
+      {
+        "doi": "10.1021/acs.cgd.9b01083",
+        "title": "Flash Infrared Pulse Time Control of Perovskite Crystal Nucleation and Growth from Solution",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.fpsl.2015.04.002",
+        "title": "Pulsed light sterilization of packaging materials",
+        "year": 2015
+      },
+      {
+        "doi": "10.3390/app10103606",
+        "title": "Applications of Pulsed Light Decontamination Technology in Food Processing: An Overview",
+        "year": 2020
+      },
+      {
+        "doi": "10.1021/acsami.8b04157",
+        "title": "Photonic Curing of Low-Cost Aqueous Silver Flake Inks for Printed Conductors with Increased Yield",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.promfg.2015.09.043",
+        "title": "Potential for Multi-functional Additive Manufacturing Using Pulsed Photonic Sintering",
+        "year": 2015
+      },
+      {
+        "doi": "10.1002/adem.202201870",
+        "title": "A Perspective on Emerging and Future Sintering Technologies of Ceramic Materials",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.scriptamat.2020.05.065",
+        "title": "Beyond flash sintering: How the flash event could change ceramics and glass processing",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41557-024-01645-3",
+        "title": "Ultrafast and scalable materials synthesis with flash-within-flash Joule heating",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41893-024-01301-1",
+        "title": "Flash upcycling of glass fibre-reinforced plastics waste",
+        "year": 2024
+      },
+      {
+        "doi": "10.1116/1.2151903",
+        "title": "Implementation of flash technology for ultra shallow junction formation: Challenges in process integration",
+        "year": 2006
+      },
+      {
+        "doi": "10.1109/rtp.2004.1441940",
+        "title": "Optimal design of pulse forming networks and flashlamps for thermal flash processes",
+        "year": null
+      }
+    ],
+    "queries": [
+      "How is flash infrared radiation used for rapid thermal processing and annealing of materials in industry?",
+      "Flash lamp annealing with millisecond xenon flash pulses for dopant activation and crystallization in semiconductor and photovoltaic manufacturing",
+      "Pulsed light treatment with xenon flash lamps for microbial decontamination of food surfaces and packaging materials",
+      "Photonic curing of printed electronics with intense pulsed xenon flash light on flexible and temperature-sensitive substrates",
+      "Flash sintering and ultrafast high-temperature sintering of ceramics: scalability and industrial manufacturing prospects",
+      "Flash Joule heating for rapid synthesis of materials and recovery of critical metals from waste at scalable industrial level",
+      "Industrial implementation of flash lamp annealing on 300 mm wafers and roll-to-roll lines: throughput, cost and process integration"
+    ],
+    "question": "flash IR industry",
+    "topics": [
+      "Physics",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/flash-ir-industry-3f0cc2dc"
   },
   "/flat-foot-in-pediatrics-vs-c3a31e5e": {
     "answered_at_utc": "2026-12-19T03:11:58.242Z",
