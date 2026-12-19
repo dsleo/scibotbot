@@ -4479,6 +4479,85 @@
     ],
     "url": "https://sci-bot.ru/recent-transcriptomics-studies-in-plants-3559ef9f"
   },
+  "/research-gaps-in-agentic-ai-2e8f1c54": {
+    "answered_at_utc": "2026-12-19T13:16:09.845Z",
+    "first_seen_utc": "2026-12-19T13:19:13Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/00207543.2025.2604311",
+        "title": "Agentic LLMs in the supply chain: towards autonomous multi-agent consensus-seeking",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41598-025-10371-w",
+        "title": "Optimizing on-demand food delivery with BDI-based multi-agent systems and Monte Carlo tree search scheduling",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.tre.2025.104075",
+        "title": "Joint estimation and prediction of city-wide delivery demand: A large language model empowered graph-based learning approach",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.cie.2024.110039",
+        "title": "The restaurant delivery problem with uncertain cooking time and travel time",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/23249935.2026.2631152",
+        "title": "A survey of large language models in transportation planning: modelling, design and decision-making",
+        "year": 2026
+      },
+      {
+        "doi": "10.1109/icar65334.2025.11338680",
+        "title": "Can LLM Agents Solve Collaborative Tasks? A Study on Urgency-Aware Planning and Coordination",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.artint.2025.104389",
+        "title": "Fair distribution of delivery orders",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.tre.2025.104653",
+        "title": "Discriminatory order assignment and payment-setting of on-demand food-delivery platforms: A multi-action and multi-agent reinforcement learning framework",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.ait.2025.100001",
+        "title": "Toward LLM-agent-based modeling of transportation systems: A conceptual framework",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10489-026-07340-9",
+        "title": "LLM-based agent systems: a systematic literature review and position on hybrid architectures and evaluation frameworks",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.ijhm.2024.103804",
+        "title": "Autonomous delivery robots on the rise: How can I cut carbon footprint for restaurant food deliveries?",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/wsc68292.2025.11339016",
+        "title": "Self-Organization in Crowd-Sourced Food Delivery Systems",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "How can agentic AI and large language model agents be used to coordinate restaurant food delivery logistics and dispatch?",
+      "Do large language model agents outperform reinforcement learning for dynamic vehicle routing and courier dispatching decisions in last-mile delivery?",
+      "How does algorithmic management by delivery platforms affect couriers and restaurants, and what fairness and transparency concerns arise from automated order assignment?",
+      "What benchmarks and evaluation frameworks exist for testing LLM-based agents in operational logistics decision making under uncertainty?"
+    ],
+    "question": "Research gaps in agentic AI for restaurant delivery logistics",
+    "topics": [
+      "Computer science",
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/research-gaps-in-agentic-ai-2e8f1c54"
+  },
   "/research-gaps-related-to-ai-fd6dff7a": {
     "answered_at_utc": "2026-12-19T07:10:41.358Z",
     "first_seen_utc": "2026-12-19T07:18:11Z",
