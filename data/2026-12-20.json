@@ -1964,6 +1964,81 @@
     ],
     "url": "https://sci-bot.ru/connect-each-of-these-with-82b4ff3d"
   },
+  "/covid-65be7009": {
+    "answered_at_utc": "2026-12-20T13:47:01.475Z",
+    "first_seen_utc": "2026-12-20T13:54:19Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41579-025-01255-x",
+        "title": "SARS-CoV-2 variants: biology, pathogenicity, immunity and control",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41579-022-00841-7",
+        "title": "SARS-CoV-2 variant biology: immune escape, transmission and fitness",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.cell.2024.07.054",
+        "title": "Mechanisms of long COVID and the path toward therapeutics",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41579-022-00846-2",
+        "title": "Long COVID: major findings, mechanisms and recommendations",
+        "year": 2023
+      },
+      {
+        "doi": "10.1093/immadv/ltae011",
+        "title": "Systematic review and meta-analysis of COVID-19 mRNA vaccine effectiveness against hospitalizations in adults",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/s1473-3099(23)00373-0",
+        "title": "Effectiveness of bivalent mRNA vaccines against medically attended symptomatic SARS-CoV-2 infection and COVID-19-related hospital admission among SARS-CoV-2-naive and previously infected individuals: a retrospective cohort study",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/s1473-3099(23)00118-4",
+        "title": "Effectiveness of nirmatrelvir–ritonavir in preventing hospital admissions and deaths in people with COVID-19: a cohort study in a large US health-care system",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/14787210.2026.2636175",
+        "title": "Impact of nirmatrelvir/ritonavir on the risk of long COVID in outpatients: a systematic review and meta-analysis",
+        "year": 2026
+      },
+      {
+        "doi": "10.1093/cid/ciab039",
+        "title": "Airborne Transmission of Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2): What We Know",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41579-023-01001-1",
+        "title": "Clinical course and management of COVID-19 in the era of widespread population immunity",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41590-024-02053-y",
+        "title": "Evasion of T cell responses by newly emerging SARS-CoV-2 variants",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "SARS-CoV-2 Omicron subvariants immune escape and evolution of variant antigenicity",
+      "Post-acute sequelae of SARS-CoV-2 infection (long COVID): mechanisms, epidemiology and management",
+      "COVID-19 vaccine effectiveness of updated mRNA vaccines against hospitalization and severe disease",
+      "Nirmatrelvir-ritonavir for high-risk outpatients with COVID-19 clinical trial evidence",
+      "Airborne transmission of SARS-CoV-2 and role of aerosols in indoor environments",
+      "Clinical management and treatment of hospitalized adults with COVID-19 guidelines review"
+    ],
+    "question": "covid",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/covid-65be7009"
+  },
   "/creatinine-accumulates-in-human-body-ee6dea34": {
     "answered_at_utc": "2026-12-20T00:53:13.324Z",
     "first_seen_utc": "2026-12-20T02:17:40Z",
