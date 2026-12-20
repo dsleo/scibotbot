@@ -1578,6 +1578,88 @@
     ],
     "url": "https://sci-bot.ru/give-me-a-list-of-ca4b44e2"
   },
+  "/given-the-following-medical-history-5fad200f": {
+    "answered_at_utc": "2026-12-20T07:39:38.678Z",
+    "first_seen_utc": "2026-12-20T07:47:25Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s11695-023-06920-9",
+        "title": "Peripheral and Cardiovascular Autonomic Neuropathy After Roux-en-Y Gastric Bypass Surgery: a Pilot Study",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00415-018-9123-1",
+        "title": "Alcohol-related peripheral neuropathy: a systematic review and meta-analysis",
+        "year": 2018
+      },
+      {
+        "doi": "10.1111/jns.12242",
+        "title": "Maintenance IV immunoglobulin treatment in chronic inflammatory demyelinating polyradiculoneuropathy",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.ncl.2025.05.015",
+        "title": "Chronic Inflammatory Demyelinating Polyneuropathy and Variants",
+        "year": 2025
+      },
+      {
+        "doi": "10.1002/mus.25652",
+        "title": "Resistance training and aerobic training improve muscle strength and aerobic capacity in chronic inflammatory demyelinating polyneuropathy",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.jht.2024.12.005",
+        "title": "The effect of wrist position sense and tactile recognition on manual skills in patients with upper extremity neuropathy",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.hcl.2013.04.012",
+        "title": "Evidence and Techniques in Rehabilitation Following Nerve Injuries",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.soard.2025.01.005",
+        "title": "American Society for Metabolic and Bariatric Surgery: postoperative care pathway guidelines for Roux-en-Y gastric bypass",
+        "year": 2025
+      },
+      {
+        "doi": "10.1503/cmaj.190168",
+        "title": "Copper deficiency myeloneuropathy in a patient with previous bariatric surgery",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s41574-024-01057-w",
+        "title": "Polycystic ovary syndrome as a metabolic disease",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11695-025-08043-9",
+        "title": "Muscle Mass and Strength, Physical Function, and Health-Related Quality of Life After Roux-en-Y Gastric Bypass",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "micronutrient deficiencies and peripheral neuropathy after Roux-en-Y gastric bypass surgery",
+      "alcoholic peripheral neuropathy recovery after alcohol abstinence and nutritional supplementation",
+      "intravenous immunoglobulin maintenance treatment and recovery in chronic inflammatory demyelinating polyneuropathy",
+      "exercise rehabilitation and physical therapy for chronic inflammatory demyelinating polyneuropathy",
+      "resistance training and aerobic exercise improve strength and function in patients with chronic inflammatory demyelinating polyradiculoneuropathy",
+      "hand dexterity training and sensory re-education for peripheral neuropathy",
+      "sensory re-education and task-specific hand training improve manual dexterity in neuropathy randomized trial",
+      "sensorimotor retraining and graded functional exercises after peripheral nerve injury improve dexterity",
+      "lifelong micronutrient supplementation and monitoring guidelines after Roux-en-Y gastric bypass",
+      "copper deficiency myeloneuropathy after gastric bypass surgery and treatment outcomes",
+      "thiamine deficiency Wernicke encephalopathy after bariatric surgery and alcohol use",
+      "polycystic ovary syndrome and peripheral neuropathy risk metabolic health",
+      "protein intake and muscle mass preservation after Roux-en-Y gastric bypass"
+    ],
+    "question": "Given the following medical history and diagnosis history please develop a way to help speed the recovery process. Roux en Y gastric bypass over 10 years ago still with very reduced stomach capacity. PCOS since childhood. Prolonged vitamin deficiency (recieved continued treatment for the last year). 3 years moderate alcoholism (stopped entirely within the past 3 months). Over the last 2 years developed what has been diagnosed as CIDP and been recieving IVIG treatment for several months with positive results. Nerve and deterity function is the thing mainly looking for. Give results and recommendations in a way that a layman would be able to understand and act on.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/given-the-following-medical-history-5fad200f"
+  },
   "/gold-nanoparticles-uv-vis-absorbance-c1d86873": {
     "answered_at_utc": "2026-12-20T06:59:57.851Z",
     "first_seen_utc": "2026-12-20T07:07:12Z",
