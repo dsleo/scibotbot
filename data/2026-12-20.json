@@ -4903,6 +4903,81 @@
     ],
     "url": "https://sci-bot.ru/how-to-really-lose-weight-ee13db9e"
   },
+  "/human-computer-interaction-and-cognitive-b4da8cda": {
+    "answered_at_utc": "2026-12-20T19:39:58.778Z",
+    "first_seen_utc": "2026-12-20T19:42:07Z",
+    "lang": "el",
+    "papers": [
+      {
+        "doi": "10.1016/j.chb.2010.05.031",
+        "title": "Integrating cognitive load theory and concepts of human–computer interaction",
+        "year": 2010
+      },
+      {
+        "doi": "10.1145/1180639.1180831",
+        "title": "Human-centered design meets cognitive load theory",
+        "year": 2006
+      },
+      {
+        "doi": "10.1007/s11571-023-10051-3",
+        "title": "Cognitive workload estimation using physiological measures: a review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.procs.2016.04.068",
+        "title": "Measurement of Cognitive Load in HCI Systems Using EEG Power Spectrum: An Experimental Study",
+        "year": 2016
+      },
+      {
+        "doi": "10.1145/1978942.1978997",
+        "title": "Sensing cognitive multitasking for a brain-based adaptive user interface",
+        "year": 2011
+      },
+      {
+        "doi": "10.1145/2636240.2636844",
+        "title": "Adaptive Visualization Interface That Manages User's Cognitive Load Based on Interaction Characteristics",
+        "year": 2014
+      },
+      {
+        "doi": "10.1109/access.2024.3383142",
+        "title": "Effect of Interruptions and Cognitive Demand on Mental Workload: A Critical Review",
+        "year": 2024
+      },
+      {
+        "doi": "10.3390/app8101780",
+        "title": "Interruption Cost Evaluation by Cognitive Workload and Task Performance in Interruption Coordination Modes for Human–Computer Interaction Tasks",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/tvcg.2017.2735098",
+        "title": "Cognitive Cost of Using Augmented Reality Displays",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/10447318.2025.2545460",
+        "title": "Optimizing AR Pedestrian Navigation Interface Design: Factors Influencing Cognitive Load in Elderly Users",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10639-025-13654-x",
+        "title": "AI versus human-generated voices and avatars: rethinking user engagement and cognitive load",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "How does cognitive load theory apply to human-computer interaction and user interface design?",
+      "Measuring cognitive load objectively with eye tracking and EEG during human-computer interaction",
+      "adaptive user interfaces that adapt in real time to the user's mental workload",
+      "How do interruptions and notifications affect cognitive load and task performance in digital work environments?",
+      "Cognitive load in virtual reality and augmented reality interfaces: effects on performance and user experience",
+      "How do explainable AI explanations and conversational assistants affect users' cognitive load and trust?"
+    ],
+    "question": "human computer interaction and cognitive load",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/human-computer-interaction-and-cognitive-b4da8cda"
+  },
   "/i-am-building-an-offline-dc80e4f5": {
     "answered_at_utc": "2026-12-20T18:17:00.229Z",
     "first_seen_utc": "2026-12-20T18:21:11Z",
@@ -8747,6 +8822,87 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/quelles-sont-les-grandes-classes-e9be78ff"
+  },
+  "/research-tinkercad-c5c2d962": {
+    "answered_at_utc": "2026-12-20T19:32:42.353Z",
+    "first_seen_utc": "2026-12-20T19:42:07Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s40751-023-00129-2",
+        "title": "Action-based Embodied Design: Spatial-mathematical Learning Experiences with Tinkercad 3D Modeling for Elementary Students",
+        "year": 2023
+      },
+      {
+        "doi": "10.1145/3459990.3460717",
+        "title": "3DnST: A Framework Towards Understanding Children’s Interaction with Tinkercad and Enhancing Spatial Thinking Skills",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s10956-025-10276-3",
+        "title": "A STEM-Driven 3D Modeling Experiment with Tinkercad and Tangible Materials: A Comparison of TPACK and Engineering Design in Terms of Self-Efficacy",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/02635143.2025.2491073",
+        "title": "Tangible versus graphical user interfaces in teaching microcontrollers’ circuits to engineering students",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icest62335.2024.10639688",
+        "title": "Empowering IoT Education Utilizing Free Online Arduino Simulators",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/02635143.2023.2223134",
+        "title": "The effect of 3D modeling performed using Tinkercad or concrete materials in the context of the flipped classroom on pre-service teachers’ spatial abilities",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10798-025-10054-7",
+        "title": "Creativity levels of engineering graphics and design students in conventional and digital modelling",
+        "year": 2026
+      },
+      {
+        "doi": "10.1109/bb48857.2019.8941211",
+        "title": "Tinkercad and Codeblocks in a Summer Course: an Attempt to Explain Observed Engagement and Enthusiasm",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s10639-022-11475-w",
+        "title": "Teachers as makers: How K-12 teachers design 3D making lessons for classroom teaching",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/tssa51342.2020.9310842",
+        "title": "Digital Logic Design Laboratory using Autodesk Tinkercad and Google Classroom",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/codit66093.2025.11321595",
+        "title": "Integrating TinkerCad in the Flipped Classroom Method*",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s40670-021-01262-6",
+        "title": "A Novel Approach to Design 3D Models in Medical Education",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "Tinkercad as a tool for teaching 3D modelling and design in engineering education",
+      "Tinkercad Circuits for simulating Arduino microcontrollers in electronics and programming education",
+      "effects of 3D modeling with Tinkercad on students' spatial ability and creativity measured with pre-test post-test",
+      "usability and learnability of beginner CAD tools Tinkercad versus professional CAD software for novice designers",
+      "Tinkercad used for remote online laboratory work during COVID-19 pandemic and for inclusive special education students",
+      "Tinkercad 3D printing in medical and healthcare education for producing anatomical models and assistive devices"
+    ],
+    "question": "research tinkercad",
+    "topics": [
+      "Education",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/research-tinkercad-c5c2d962"
   },
   "/role-research-librarian-process-chemistry-8207138b": {
     "answered_at_utc": "2026-12-20T03:00:35.222Z",
