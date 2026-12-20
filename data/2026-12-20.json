@@ -3065,6 +3065,123 @@
     ],
     "url": "https://sci-bot.ru/find-published-studies-on-the-3cbb9a44"
   },
+  "/find-research-with-confirmed-results-784c1c08": {
+    "answered_at_utc": "2026-12-20T17:17:01.706Z",
+    "first_seen_utc": "2026-12-20T17:20:31Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.3389/fvets.2018.00168",
+        "title": "Effects of Edible Treats Containing Ascophyllum nodosum on the Oral Health of Dogs: A Double-Blind, Randomized, Placebo-Controlled Single-Center Study",
+        "year": 2018
+      },
+      {
+        "doi": "10.2527/jas2001.79e-supple21x",
+        "title": "Tasco: Influence of a brown seaweed on antioxidants in forages and livestock—A review",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/j.jfms.2010.07.011",
+        "title": "Feline Hyperthyroidism: Potential Relationship with Iodine Supplement Requirements of Commercial Cat Foods",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.jafr.2025.101830",
+        "title": "Heavy metals in seaweed: Implications for health benefits, risks, and safety regulations",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/jas/skac247.100",
+        "title": "105 Effect of a Yeast Product on Palatability, Fecal Microbiota, and Blood Values of Adult Cats",
+        "year": 2022
+      },
+      {
+        "doi": "10.1111/jpn.12918",
+        "title": "Effects of dietary yeast cell wall on faecal bacteria and fermentation products in adult cats",
+        "year": 2018
+      },
+      {
+        "doi": "10.1177/089875641002700202",
+        "title": "Effect of Kibble Size, Shape, and Additives on Plaque in Cats",
+        "year": 2010
+      },
+      {
+        "doi": "10.1111/j.1439-0396.2011.01227.x",
+        "title": "Intact brown seaweed (Ascophyllum nodosum) in diets of weaned piglets: effects on performance, gut bacteria and morphology and plasma oxidative status",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.psj.2024.103978",
+        "title": "Feed supplementation with the seaweed (Ascophllum Nodosum) extract reduces fat deposition in broiler chickens",
+        "year": 2024
+      },
+      {
+        "doi": "10.5539/ijb.v8n1p1",
+        "title": "Evaluation of Raw Yeast Extract (Saccharomyces cerevisiae) as an Ingredient, Additive or Palatability Agent in Wet Diet for Cats",
+        "year": 2015
+      },
+      {
+        "doi": "10.3390/md18010062",
+        "title": "Fucus vesiculosus and Ascophyllum nodosum Ameliorate Liver Function by Reducing Diet-Induced Steatosis in Rats",
+        "year": 2020
+      },
+      {
+        "doi": "10.1053/tvjl.2000.0523",
+        "title": "Changes in Thyroid Function in Puppies Fed a High Iodine Commercial Diet",
+        "year": 2001
+      },
+      {
+        "doi": "10.1080/00480169.1994.35796",
+        "title": "Serum free thyroxine levels in cats maintained on diets relatively high or low in iodine",
+        "year": 1994
+      },
+      {
+        "doi": "10.1093/jas/skad281.127",
+        "title": "188 Optimal Dose and Functional Properties of Yeast Supplementation in Adult Cats",
+        "year": 2023
+      },
+      {
+        "doi": "10.1093/af/vfae009",
+        "title": "Herbal paw-sibilities: potential use and challenges of Astragalus membranaceus and Panax species (ginseng) in diets intended for cats and dogs",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/asj.12166",
+        "title": "Acidifying and yeast extract in diets for adults cats",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "Ascophyllum nodosum seaweed extract effects on cats",
+      "Ascophyllum nodosum supplementation in cats palatability and safety",
+      "Ascophyllum nodosum brown seaweed extract dietary supplement weight loss body condition dogs",
+      "Ascophyllum nodosum iodine thyroid hormone disruption dogs cats safety",
+      "Ascophyllum nodosum supplementation alters plasma thyroxine concentrations in dogs",
+      "brown seaweed Ascophyllum nodosum plaque calculus dental dogs",
+      "Ascophyllum nodosum extract reduces body fat mass in dogs randomized trial",
+      "Ascophyllum nodosum cats oral health calculus halitosis study",
+      "seaweed Ascophyllum nodosum and Saccharomyces cerevisiae blend supplementation cats",
+      "kelp Ascophyllum nodosum supplement hyperthyroidism dog case report iodine excess",
+      "Tasco Ascophyllum nodosum extract immune function antioxidant livestock",
+      "influence of seaweed Ascophyllum nodosum on oral health of cats and dogs clinical study Gawor",
+      "brown algae Ascophyllum nodosum reduces food intake body weight obese cats hairball",
+      "seaweed supplement for dogs and cats plaque reduction 42 days clinical evaluation oral health index",
+      "heavy metals arsenic cadmium iodine content of seaweed supplements for pets safety risk",
+      "dietary seaweed supplementation plasma thyroid hormone concentrations dogs cats thyroxine iodine intake study",
+      "hyperthyroidism in dogs associated with commercial seaweed supplement elevated thyroxine case",
+      "Saccharomyces cerevisiae supplementation cats digestibility immune fecal microbiota safety",
+      "Ascophyllum nodosum extract included in weight loss diet overweight dogs body composition trial",
+      "Ascophyllum nodosum supplementation dogs clinical trial blood parameters tolerance safety adverse effects",
+      "fucoidan phlorotannins brown algae anti-inflammatory antioxidant gut health companion animals",
+      "Ascophyllum nodosum cats calculus index reduction oral supplement study cats fed",
+      "Gawor effects of Ascophyllum nodosum supplementation on oral health in dogs and cats 42 days"
+    ],
+    "question": "find research with confirmed results for Ascophyllum nodosum (tested substance might additionally contain Saccharomyces cerevisiae, but no more than 10% in total blend). Focus on good and bad effects - especially for cats.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/find-research-with-confirmed-results-784c1c08"
+  },
   "/give-me-a-list-of-ca4b44e2": {
     "answered_at_utc": "2026-12-20T07:17:44.542Z",
     "first_seen_utc": "2026-12-20T07:27:21Z",
@@ -6373,6 +6490,123 @@
       "Humanities"
     ],
     "url": "https://sci-bot.ru/practice-theory-15-minute-city-ff08f3c9"
+  },
+  "/propose-potentially-viable-methods-for-9e2acba1": {
+    "answered_at_utc": "2026-12-20T17:13:16.312Z",
+    "first_seen_utc": "2026-12-20T17:20:31Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1128/aem.01251-20",
+        "title": "Genetic Reprogramming of the Ergot Alkaloid Pathway of Metarhizium brunneum",
+        "year": 2020
+      },
+      {
+        "doi": "10.1128/aem.00373-20",
+        "title": "Several Metarhizium Species Produce Ergot Alkaloids in a Condition-Specific Manner",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41598-017-09107-2",
+        "title": "Ergot alkaloids contribute to virulence in an insect model of invasive aspergillosis",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.funeco.2018.04.001",
+        "title": "The secretome and chemistry of Metarhizium; a genus of entomopathogenic fungi",
+        "year": 2019
+      },
+      {
+        "doi": "10.1263/jbb.105.476",
+        "title": "Identification of novel derivative of helvolic acid from Metarhizium anisopliae grown in medium with insect component",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.biotechadv.2012.01.005",
+        "title": "Parasitic fungus Claviceps as a source for biotechnological production of ergot alkaloids",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/s10529-024-03478-z",
+        "title": "Epigenetic modifiers as inducer of bioactive secondary metabolites in fungi",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.phytochem.2020.112338",
+        "title": "Recent advances in inducing endophytic fungal specialized metabolites using small molecule elicitors including epigenetic modifiers",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.procbio.2004.06.029",
+        "title": "Influence of nutrient, pH and dissolved oxygen on the production of Metarhizium flavoviride Mf189 blastospores in submerged batch culture",
+        "year": 2005
+      },
+      {
+        "doi": "10.1038/sj.jim.2900426",
+        "title": "Optimizing nutritional conditions for the liquid culture production of effective fungal biological control agents",
+        "year": 1997
+      },
+      {
+        "doi": "10.1016/j.funbio.2017.10.003",
+        "title": "Molecular interactions between entomopathogenic fungi (Hypocreales) and their insect host: Perspectives from stressful cuticle and hemolymph battlefields and the potential of dual RNA sequencing for future studies",
+        "year": 2018
+      },
+      {
+        "doi": "10.1371/journal.ppat.1004009",
+        "title": "Host-to-Pathogen Gene Transfer Facilitated Infection of Insects by a Pathogenic Fungus",
+        "year": 2014
+      },
+      {
+        "doi": "10.1080/21505594.2025.2591402",
+        "title": "Glutamate dehydrogenase 2 is required for virulence by facilitating fungal growth in the host hemocoel",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.cub.2025.06.002",
+        "title": "Fungal pathogen promotes caterpillar feeding and weight gain using a host-like trehalase",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11274-023-03649-6",
+        "title": "Molecular regulation of fungal secondary metabolism",
+        "year": 2023
+      },
+      {
+        "doi": "10.1002/jobm.200800332",
+        "title": "Destruxin production of Metarhizium anisopliae under carbon and nitrogen exhaustion",
+        "year": 2009
+      },
+      {
+        "doi": "10.1021/bp000087s",
+        "title": "Production of Cyclodepsipeptides Destruxin A and B from Metarhizium anisopliae",
+        "year": 2000
+      }
+    ],
+    "queries": [
+      "What regulates expression of the ergot alkaloid biosynthesis gene cluster in Metarhizium species?",
+      "How do culture medium composition and carbon source affect ergot alkaloid production by Metarhizium in submerged liquid fermentation?",
+      "Metarhizium ergot alkaloids lysergic acid amides role in insect infection and virulence",
+      "Ergot alkaloid biosynthesis in Claviceps and Neosartorya: tryptophan precursor supply, compartmentalization and pathway regulation",
+      "Does the insect host environment or haemolymph induce secondary metabolite and ergot alkaloid production in entomopathogenic fungi such as Metarhizium?",
+      "How does insect hemolymph composition, including trehalose, amino acids and sterols, support Metarhizium growth and induce blastospores and virulence genes in vitro?",
+      "Do conserved global regulators such as LaeA, VeA and CreA control secondary metabolite gene clusters and ergot alkaloid biosynthesis in Metarhizium?",
+      "How can ergot alkaloid production by Metarhizium brunneum be increased in liquid culture by optimizing media components and fermentation conditions?",
+      "Ergot alkaloid fermentation with Claviceps species: effect of sucrose, tryptophan feeding and phosphate limitation on alkaloid yield",
+      "Dual transcriptome analysis of Metarhizium infecting Galleria mellonella larvae shows upregulation of secondary metabolite gene clusters in the hemocoel",
+      "Panaccione ergot alkaloid biosynthesis Metarhizium gene expression induction during insect colonization and attempts to induce alkaloids in culture",
+      "Liquid culture production of Metarhizium microsclerotia: media composition, carbon to nitrogen ratio and dissolved oxygen effects on yield",
+      "Chemical epigenetic modifiers such as histone deacetylase inhibitors and DNA methyltransferase inhibitors activate silent fungal secondary metabolite gene clusters",
+      "Dimorphic transition of Metarhizium from hyphae to blastospores in insect hemolymph and how liquid culture conditions and nutrients control it",
+      "Metarhizium acquires sterols from the insect host using an NPC2 protein and sterol limitation restricts fungal growth in the hemolymph",
+      "Carbon catabolite repression by CreA and nitrogen metabolite repression regulate secondary metabolism and virulence in Metarhizium",
+      "Destruxin production by Metarhizium in liquid culture is influenced by carbon and nitrogen sources, amino acids and pH"
+    ],
+    "question": "Propose potentially viable methods for maximizing ergot alkaloid yields from Metarhizium brunneum in liquid culture. Use doi:10.1128/AEM.01251-20 and doi:10.1128/AEM.00373-20 as reference starting points. Prioritize production methods that don't require genetic modification or insect colonization, and instead rely on liquid media composition or other logistically and practically simpler options to achieve the same goal - but do include genetic modification options as a last resort and for the sake of completeness. While insect colonization isn't a desired route for actual production, the reference papers do mention drastically higher yields in colonized living insects compared to dead insects and liquid culture, so *do* research the biosynethetic pathways of M. brunneum and how they might interact with the biology of Galleria mellonella and other insects during infection, to find metabolic clues that might point to the underlying mechanism that causes increased yields in inflected living insects, as those might allow you to replicate the mechanism in liquid culture or via other methods.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/propose-potentially-viable-methods-for-9e2acba1"
   },
   "/publication-en-relation-avec-des-f98c6d21": {
     "answered_at_utc": "2026-12-20T15:14:45.421Z",
