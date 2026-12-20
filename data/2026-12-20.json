@@ -935,6 +935,112 @@
     ],
     "url": "https://sci-bot.ru/comprehensive-list-of-all-the-908ef73a"
   },
+  "/conduct-a-critical-evidence-based-05217660": {
+    "answered_at_utc": "2026-12-20T10:08:46.787Z",
+    "first_seen_utc": "2026-12-20T10:18:56Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.neucom.2024.128073",
+        "title": "Managing the unknown in machine learning: Definitions, related areas, recent advances, and prospects",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.artint.2024.104237",
+        "title": "Open-world continual learning: Unifying novelty detection and continual learning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/tops.12310",
+        "title": "A Contrast‐Based Computational Model of Surprise and Its Applications",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.tins.2023.10.002",
+        "title": "Curiosity-driven exploration: foundations in neuroscience and computational modeling",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/cogs.12356",
+        "title": "When Absence of Evidence Is Evidence of Absence: Rational Inferences From Absent Data",
+        "year": 2016
+      },
+      {
+        "doi": "10.3390/e21111081",
+        "title": "The Connection between Bayesian Inference and Information Theory for Model Selection, Information Gain and Experimental Design",
+        "year": 2019
+      },
+      {
+        "doi": "10.3390/e22020258",
+        "title": "Gaussian Process Based Expected Information Gain Computation for Bayesian Optimal Design",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s42256-025-01110-x",
+        "title": "Towards agentic science for advancing scientific discovery",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/rfs/hhy131",
+        "title": "Replicating Anomalies",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41598-024-56673-3",
+        "title": "Prioritized experience replay based on dynamics priority",
+        "year": 2024
+      },
+      {
+        "doi": "10.1145/3306618.3314288",
+        "title": "Degenerate Feedback Loops in Recommender Systems",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s41551-022-00988-x",
+        "title": "Tackling prediction uncertainty in machine learning for healthcare",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s13042-025-02955-9",
+        "title": "Pair matching and neighborhood-aware classifier for generalized category discovery",
+        "year": 2026
+      },
+      {
+        "doi": "10.1287/mnsc.1080.0952",
+        "title": "Active Feature-Value Acquisition",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.patrec.2013.02.005",
+        "title": "RCD: A recurring concept drift framework",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "How can a machine learning system detect that it does not know something, identifying knowledge gaps and unknown unknowns in open-world learning?",
+      "Bayesian surprise and prediction error as drivers of curiosity and information seeking in computational agents",
+      "Learning from absent evidence: how agents detect that an expected event failed to occur and reason about omission",
+      "Bayesian optimal experimental design and expected information gain for selecting the most informative next query",
+      "Autonomous scientific hypothesis generation and discovery of causal relationships by machine learning agents with falsification",
+      "Adaptive question selection in conversational information elicitation: choosing informative and non-leading questions for a dialogue agent",
+      "Clarifying question generation to resolve ambiguity and elicit missing information in task-oriented dialogue systems",
+      "How question phrasing and leading questions bias answers elicited by conversational agents and surveys",
+      "Deep Bayesian active learning with mutual information and model uncertainty for batch acquisition of data",
+      "Multiple testing and false discoveries in the published finance anomaly literature",
+      "Memory retrieval for autonomous agents: recency versus relevance and reactivation of dormant knowledge when conditions recur",
+      "Prioritized experience replay sampling by prediction error rather than recency improves reinforcement learning",
+      "Confirmation bias and self-reinforcing hypotheses in machine learning systems and recommender feedback loops",
+      "Selective prediction with abstention and calibrated uncertainty: when should a model decline to answer",
+      "Novel class discovery and automatic expansion of ontologies and taxonomies for emerging categories",
+      "Active feature acquisition: deciding which additional information to request at prediction time to maximise information gain",
+      "Recurring concept drift detection and reuse of previously learned concepts in data streams"
+    ],
+    "question": "Conduct a critical, evidence-based literature review on computational\ncuriosity, autonomous knowledge acquisition and the discovery of\nunknown relationships in evolving intelligence systems.\n\nInvestigate how a computational system can identify what it does\nnot know, determine what information would be most valuable to\nacquire next, and improve its understanding without continuous\nretraining of a foundational language model.\n\nFocus on:\n\n1. Knowledge gap detection, unknown unknowns and open-world learning.\n\n2. Expectation formation, prediction errors, Bayesian surprise,\nnegative evidence and detection of expected events that fail to occur.\n\n3. Active learning, Bayesian experimental design, expected information\ngain and value of information.\n\n4. Autonomous hypothesis generation, competing explanations,\nfalsification and discriminating evidence.\n\n5. Adaptive questioning, conversational information elicitation\nand non-leading question selection.\n\n6. Discovery of previously unclassified relationships, emerging\ncategories and ontology expansion.\n\n7. Reactivation of dormant knowledge when historical conditions\nrecur, compared against recency-based memory retrieval.\n\n8. Investigation prioritisation, stopping criteria, uncertainty\ncalibration and abstention.\n\n9. Failure modes including confirmation bias, self-reinforcing\nhypotheses, false discoveries, circular evidence, excessive\nexploration and computational cost.\n\nEvaluate applicability to financial anomaly research and voluntary\nconversational self-discovery.\n\nPrioritise experimentally validated algorithms, foundational\nresearch, reproducible implementations and open-source software.\n\nFor each approach, identify its mathematical foundation, required\ninputs, outputs, computational complexity, experimental results,\nlimitations and implementation feasibility.\n\nCompare against simple deterministic rules and random exploration.\n\nIdentify which capabilities can be implemented on consumer hardware\nwithout GPUs or continuous LLM inference.\n\nDistinguish experimentally demonstrat",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/conduct-a-critical-evidence-based-05217660"
+  },
   "/conduct-a-critical-evidence-based-72404166": {
     "answered_at_utc": "2026-12-20T06:43:52.734Z",
     "first_seen_utc": "2026-12-20T06:47:42Z",
@@ -2861,6 +2967,69 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/in-under-1200-words-in-f6116ada"
+  },
+  "/ive-read-10-articles-now-f62a57a9": {
+    "answered_at_utc": "2026-12-20T10:10:48.893Z",
+    "first_seen_utc": "2026-12-20T10:18:56Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1177/1359104517716214",
+        "title": "Gifts from Mary Ainsworth and John Bowlby",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/14616734.2014.883636",
+        "title": "The significance of attachment security for children’s social competence with peers: a meta-analytic study",
+        "year": 2014
+      },
+      {
+        "doi": "10.1111/cdep.12213",
+        "title": "Attachment in the Early Life Course: Meta-Analytic Evidence for Its Role in Socioemotional Development",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s10567-019-00299-9",
+        "title": "The Relation Between Attachment and Depression in Children and Adolescents: A Multilevel Meta-Analysis",
+        "year": 2020
+      },
+      {
+        "doi": "10.1017/s0954579499002035",
+        "title": "Disorganized attachment in early childhood: Meta-analysis of precursors, concomitants, and\nsequelae",
+        "year": 1999
+      },
+      {
+        "doi": "10.1037/0033-2909.129.2.195",
+        "title": "Less is more: Meta-analyses of sensitivity and attachment interventions in early childhood.",
+        "year": 2003
+      },
+      {
+        "doi": "10.1192/apt.12.6.440",
+        "title": "Attachment theory in adult psychiatry. Part 1: Conceptualisations, measurement and clinical research findings",
+        "year": 2006
+      },
+      {
+        "doi": "10.1080/14616734.2020.1800769",
+        "title": "Early childhood attachment stability and change: a meta-analysis",
+        "year": 2021
+      },
+      {
+        "doi": "10.1177/1745691610362349",
+        "title": "The Attachment Paradox",
+        "year": 2010
+      },
+      {
+        "doi": "10.1192/bjp.2018.104",
+        "title": "Security of mind: 20 years of attachment theory and its relevance to psychiatry",
+        "year": 2018
+      }
+    ],
+    "queries": [],
+    "question": "I've read 10 articles. Now let me get citation formatting for the references I'll use. I'll pick ~9-10 references:\n\n1. Crittenden (2017) Gifts from Mary Ainsworth and John Bowlby — 10.1177/1359104517716214\n2. Groh et al. (2014) — 10.1080/14616734.2014.883636\n3. Groh et al. (2017) — 10.1111/cdep.12213\n4. Spruit et al. (2020) — 10.1007/s10567-019-00299-9\n5. Van IJzendoorn, Schuengel & Bakermans-Kranenburg (1999) — 10.1017/s0954579499002035\n6. Bakermans-Kranenburg, van IJzendoorn & Juffer (2003) — 10.1037/0033-2909.129.2.195\n7. Ma (2006) — 10.1192/apt.12.6.440\n8. Opie et al. (2020) — 10.1080/14616734.2020.1800769\n9. Ein-Dor, Mikulincer, Doron & Shaver (2010) The Attachment Paradox — 10.1177/1745691610362349\n10. Royal College of Psychiatrists editorial — 10.1192/bjp.2018.104 (author? Possibly Gwen Adshead or \"Security of mind: 20 years of attachment theory\" — likely by Jeremy Holmes? Actually likely by \"Sarah Huline-Dickens\"? Let me get citations via cite tool.)\n\n\n𝐿\n𝑒\n𝑡\n𝑚\n𝑒\n𝑐\n𝑎\n𝑙\n𝑙\n𝑐\n𝑖\n𝑡\n𝑒\n𝑎\n𝑟\n𝑡\n𝑖\n𝑐\n𝑙\n𝑒\n𝑠\nLetmecallcite\na\n\t​\n\nrticles.\nNow write the essay of ~2000 words. Structure per the task: Introduction (200), Attachment Theory (400), then typical vs atypical trajectories, attachment in mental health, methodology, conclusion. I'll write comprehensive, critical evaluation.\n\nWord count target: 2000 words. Let me write ~2000-2200 words.\n\nLet me plan:\n\n1. Introduction (~220 words)\n- Social-emotional development definition; importance\n- Link to mental health\n- Attachment theory introduced\n- Aim and structure\n\n2. Attachment Theory: origins and core concepts (~450 words)\n- Bowlby: ethology, evolutionary, attachment behavioural system, secure base, 44 juvenile thieves, maternal deprivation\n- Ainsworth: Uganda/Baltimore, Strange Situation, ABC patterns, sensitivity\n- Internal working models\n- Main & Solomon: disorganized (D)\n- Adult tradition: AAI, self-report; two traditions (Ma)\n- Critique: ABC+D dominance, DMM alternative (Crittenden)\n- Attachment as dyadic not individual trait\n\n3. Typical and atypical developmental trajectories (~500 words)\n- Distribution: 62% sec",
+    "topics": [
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/ive-read-10-articles-now-f62a57a9"
   },
   "/je-cherche-des-references-bibliographique-83edd6b8": {
     "answered_at_utc": "2026-12-20T09:21:42.679Z",
