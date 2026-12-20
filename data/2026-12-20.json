@@ -653,6 +653,109 @@
     ],
     "url": "https://sci-bot.ru/best-method-to-design-synthetic-b95b1301"
   },
+  "/bisimulation-equivalences-closed-under-intersection-c317f20c": {
+    "answered_at_utc": "2026-12-20T12:08:59.613Z",
+    "first_seen_utc": "2026-12-20T12:09:16Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1017/s0960129510000204",
+        "title": "Weak bisimulations for the Giry monad",
+        "year": 2010
+      },
+      {
+        "doi": "10.1109/lics65433.2025.00064",
+        "title": "Relators and Notions of Simulation Revisited",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ic.2020.104649",
+        "title": "Bisimulation metrics and norms for real-weighted automata",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.tcs.2007.11.018",
+        "title": "Bisimulation relations for weighted automata",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.tcs.2014.02.032",
+        "title": "Bisimulations for weighted automata over an additively idempotent semiring",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/s0378-8733(99)00006-4",
+        "title": "Relations, residuals, regular interiors, and relative regular equivalence",
+        "year": 1999
+      },
+      {
+        "doi": "10.1016/s1571-0661(05)80346-9",
+        "title": "Coalgebraic structure from weak limit preserving functors",
+        "year": 2000
+      },
+      {
+        "doi": "10.1007/s41109-025-00726-7",
+        "title": "Approximate regular equivalence by partition refinement",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ic.2013.04.001",
+        "title": "Structural operational semantics for stochastic and weighted transition systems",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/s00012-005-1888-2",
+        "title": "Types and coalgebraic structure",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/s0304-3975(99)00206-6",
+        "title": "Specification and proof in membership equational logic",
+        "year": 2000
+      },
+      {
+        "doi": "10.1016/0378-8733(89)90018-x",
+        "title": "The class of all regular equivalences: Algebraic structure and computation",
+        "year": 1989
+      },
+      {
+        "doi": "10.1016/0378-8733(93)90007-8",
+        "title": "An extension of regular colouring of graphs to digraphs, networks and hypergraphs",
+        "year": 1993
+      },
+      {
+        "doi": "10.1016/s1571-0661(04)80908-3",
+        "title": "Monoid-labeled transition systems",
+        "year": 2001
+      }
+    ],
+    "queries": [
+      "For which Set functors is the intersection of two bisimulation equivalences again a bisimulation",
+      "Bisimilarity is an equivalence relation if the functor preserves weak pullbacks Gumm Schröder",
+      "Bisimulation for weighted transition systems over a semiring, cancellative and idempotent semirings",
+      "Bisimilarity of weighted automata is an equivalence relation when the semiring is cancellative or idempotent",
+      "Regular equivalences of a graph form a lattice, intersection of two regular equivalences",
+      "The set of bisimulation equivalences of a coalgebra forms a lattice closed under intersection of equivalences",
+      "Universal coalgebra survey: bisimulation, weak pullback preserving functors, bisimilarity is an equivalence relation",
+      "Functors preserving weak pullbacks of jointly monic families and preservation of intersections of equivalence relations",
+      "Congruences of coalgebras: is the intersection of two congruences again a congruence?",
+      "Lumpability of Markov chains and the lattice of lumpable partitions closed under intersection",
+      "Regular equivalence role assignment in networks: equitable partitions, lattice of regular equivalences, recent algorithms",
+      "Structural operational semantics for weighted transition systems over a monoid, bisimulation",
+      "Valmari Franceschinis simple O(m log n) time Markov chain lumping, lattice of lumpable partitions, meet and join",
+      "Preservation of weak pullbacks of jointly monic families by set functors, characterization of weak pullback preserving functors",
+      "Rutten Universal coalgebra a theory of systems survey bisimulation final coalgebra",
+      "Equitable partitions of a graph form a lattice under refinement, the coarsest equitable refinement",
+      "bisimulations not closed under intersections counterexample functor preserving products coalgebraic congruence lattice",
+      "monoid-labeled transition systems bisimulation does not preserve weak pullbacks Gumm Schröder"
+    ],
+    "question": "Bisimulation equivalences closed under intersection: which Set functors, and which weighted systems\nAlready have: E. P. de Vink, J. J. M. M. Rutten, \"Bisimulation for probabilistic transition systems: a coalgebraic approach\", Theor. Comput. Sci. 221 (1999); S. Derisavi, H. Hermanns, W. H. Sanders, \"Optimal state-space lumping in Markov chains\", Inf. Process. Lett. 87 (2003); S. P. Borgatti, M. G. Everett, \"The class of all regular equivalences: algebraic structure and computation\", Social Networks (1993).\n(1) For which Set functors is the intersection of two bisimulation equivalences again a bisimulation (so that they form a sublattice of the partition lattice)? Is a criterion stated in terms of the functor preserving some class of pullbacks or jointly monic families?\n(2) For weighted transition systems over a monoid or semiring, is closure under intersection tied to cancellativity or idempotence?\n(3) Is the intersection of two regular equivalences of a graph a regular equivalence? Theorem or counterexample.\nCounts as an answer: a theorem with its number, or a printed counterexample.\nOutput rules: (A) answer each sub-question FOUND (exact citation + theorem/section/page + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 30 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English; (F) search arXiv preprints as well as journals, and name the databases you searched.",
+    "topics": [
+      "Mathematics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/bisimulation-equivalences-closed-under-intersection-c317f20c"
+  },
   "/can-pain-in-the-temporal-c138fa2c": {
     "answered_at_utc": "2026-12-20T02:03:13.469Z",
     "first_seen_utc": "2026-12-20T02:17:40Z",
