@@ -3690,6 +3690,124 @@
     ],
     "url": "https://sci-bot.ru/structure-a-termpaper-about-haunting-85d0c5e0"
   },
+  "/the-meet-of-two-equitable-786880b6": {
+    "answered_at_utc": "2026-12-20T08:57:36.271Z",
+    "first_seen_utc": "2026-12-20T08:59:09Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.disc.2013.12.012",
+        "title": "Unique square property, equitable partitions, and product-like graphs",
+        "year": 2014
+      },
+      {
+        "doi": "10.1017/s0021900200038055",
+        "title": "On weak lumpability in Markov chains",
+        "year": 1989
+      },
+      {
+        "doi": "10.3390/app9010117",
+        "title": "Regular Equivalence for Social Networks",
+        "year": 2018
+      },
+      {
+        "doi": "10.1017/s0021900200107338",
+        "title": "Exact and ordinary lumpability in finite Markov chains",
+        "year": 1994
+      },
+      {
+        "doi": "10.1002/jcd.21634",
+        "title": "Equitable partitions of Latin‐square graphs",
+        "year": 2018
+      },
+      {
+        "doi": "10.1017/s0021900200012018",
+        "title": "Lumpings of Markov Chains, Entropy Rate Preservation, and Higher-Order Lumpability",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.aam.2013.04.007",
+        "title": "The lumpability property for a family of Markov chains on poset block structures",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.laa.2019.04.013",
+        "title": "On the spectrum of an equitable quotient matrix and its application",
+        "year": 2019
+      },
+      {
+        "doi": "10.1137/0216062",
+        "title": "Three Partition Refinement Algorithms",
+        "year": 1987
+      },
+      {
+        "doi": "10.1080/03081087.2024.2435407",
+        "title": "Perfect colourings of hypergraphs",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.tcs.2021.09.033",
+        "title": "The Weisfeiler-Leman algorithm and recognition of graph properties",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/0378-8733(89)90018-x",
+        "title": "The class of all regular equivalences: Algebraic structure and computation",
+        "year": 1989
+      },
+      {
+        "doi": "10.1017/s002190020002876x",
+        "title": "Lumpability for non-irreducible finite markov chains",
+        "year": 1984
+      },
+      {
+        "doi": "10.1016/j.cosrev.2025.100802",
+        "title": "Information-theoretic reduction of Markov chains",
+        "year": 2026
+      },
+      {
+        "doi": "10.1080/07362990600632045",
+        "title": "Lumpability and Commutativity of Markov Processes",
+        "year": 2006
+      },
+      {
+        "doi": "10.1142/s0219749911007472",
+        "title": "PERFECT STATE TRANSFER, GRAPH PRODUCTS AND EQUITABLE PARTITIONS",
+        "year": 2011
+      }
+    ],
+    "queries": [
+      "meet of two equitable partitions of a graph is not equitable partition lattice sublattice",
+      "lumpable partitions of a Markov chain closure under intersection common refinement lattice of lumpings",
+      "regular equivalence relations on graphs closed under join but not meet regular interior social network",
+      "counterexample showing the common refinement intersection of two equitable partitions of a graph need not be equitable",
+      "equitable partitions of a matrix invariant subspace partition lattice meet join existence",
+      "exact lumpability and ordinary lumpability in finite Markov chains comparison of lumping algorithms",
+      "simple fast algorithm Markov chain lumping partition refinement coarsest lumpable partition Valmari",
+      "strong lumpability of a finite Markov chain coarsest lumping necessary and sufficient condition Kemeny Snell",
+      "Gurvits Ledoux lumpings of Markov chains linear algebraic characterization invariant subspaces",
+      "equitable partitions of graphs spectral theory quotient matrix interlacing eigenvalues survey",
+      "unique coarsest equitable partition refining a given partition exists partition refinement equitable closure",
+      "perfect colorings of graphs equitable partitions Fon-Der-Flaass Krotov",
+      "poset of equitable partitions of a graph under refinement lattice operations characterization",
+      "equivalence between lumpability of Markov chains and equitable partitions of graphs quotient matrix",
+      "Weisfeiler-Leman colour refinement coarsest equitable partition graph isomorphism",
+      "the class of all regular equivalences algebraic structure and computation lattice of regular equivalence relations",
+      "the set of lumpable partitions of a Markov chain forms a lattice join of two lumpable partitions is lumpable",
+      "coarsening of a lumpable partition is again lumpable refinement order partial order of lumpings",
+      "lattice of equitable partitions of a graph recent results meet intersection equitable partition not equitable",
+      "survey of state space reduction by lumping Markov chains strong weak exact lumpability aggregation techniques",
+      "is lumpability preserved under refinement of the partition of the state space Markov chain",
+      "equitable partitions of graphs survey Abiad spectral graph theory walk-regularity perfect state transfer",
+      "equitable partitions are closed under join coarsest equitable partition coarser than a given partition exists"
+    ],
+    "question": "The meet of two equitable partitions of a graph, and of two lumpable partitions of a Markov chain\nAlready have: B. D. McKay, thesis (1976); C. D. Godsil, W. J. Martin (1995); I. Stewart (2007); M. A. D. Aguiar, A. P. S. Dias (2014, 2018); M. G. Everett, S. P. Borgatti (1994, 1996); S. Derisavi, H. Hermanns, W. H. Sanders (2003); J. M. Neuberger, N. Sieben, J. W. Swift (2020); A. Abiad, C. Hojny, S. Zeijlemaker (2021).\n(1) Which printed works after McKay 1976 discuss the meet (intersection) of two equitable partitions of a graph?\n(2) The same for two (strongly or weakly) lumpable partitions of a finite Markov chain.\n(3) Is there a characterisation of the graphs (or matrices) whose equitable partitions form a sublattice of the partition lattice?\nCounts as an answer: a statement with its page, or a printed counterexample.\nOutput rules: (A) answer each sub-question FOUND (exact citation + theorem/section/page + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 30 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English; (F) search arXiv preprints as well as journals, and name the databases you searched.",
+    "topics": [
+      "Mathematics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/the-meet-of-two-equitable-786880b6"
+  },
   "/verify-4-verbatim-citing-claims-a25eb4a5": {
     "answered_at_utc": "2026-12-20T01:55:44.991Z",
     "first_seen_utc": "2026-12-20T02:17:40Z",
