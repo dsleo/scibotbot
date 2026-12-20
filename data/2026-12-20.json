@@ -1641,6 +1641,83 @@
     ],
     "url": "https://sci-bot.ru/creatinine-accumulates-in-human-body-ee6dea34"
   },
+  "/derive-everything-step-by-step-054c2dc9": {
+    "answered_at_utc": "2026-12-20T12:16:43.949Z",
+    "first_seen_utc": "2026-12-20T12:18:47Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1002/fld.679",
+        "title": "Reference values for drag and lift of a two‐dimensional time‐dependent flow around a cylinder",
+        "year": 2004
+      },
+      {
+        "doi": "10.1007/s00021-021-00652-5",
+        "title": "More on Convergence of Chorin’s Projection Method for Incompressible Navier–Stokes Equations",
+        "year": 2022
+      },
+      {
+        "doi": "10.1137/120875508",
+        "title": "A Generalized MAC Scheme on Curvilinear Domains",
+        "year": 2013
+      },
+      {
+        "doi": "10.1080/10407790.2016.1257221",
+        "title": "A staggered grid arrangement for solving incompressible flows with hybrid unstructured meshes",
+        "year": 2017
+      },
+      {
+        "doi": "10.1002/fld.1650110706",
+        "title": "Transient flow past a circular cylinder: A benchmark solution",
+        "year": 1990
+      },
+      {
+        "doi": "10.1002/(sici)1097-0363(19980515)26:9<1039::aid-fld675>3.0.co;2-u",
+        "title": "On stability and convergence of projection methods based on pressure Poisson equation",
+        "year": 1998
+      },
+      {
+        "doi": "10.1016/j.apm.2008.01.017",
+        "title": "Numerical simulation of laminar flow past a circular cylinder",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/0021-9991(89)90151-4",
+        "title": "A second-order projection method for the incompressible navier-stokes equations",
+        "year": 1989
+      },
+      {
+        "doi": "10.1016/s0168-9274(97)00004-4",
+        "title": "On extrapolation procedures at artificial outflow boundaries for the time-dependent Navier-Stokes equations",
+        "year": 1997
+      },
+      {
+        "doi": "10.1137/07069609x",
+        "title": "On Pressure Approximation via Projection Methods for Nonstationary Incompressible Navier–Stokes Equations",
+        "year": 2009
+      },
+      {
+        "doi": "10.1007/s00211-022-01323-x",
+        "title": "A projection method for Navier–Stokes equations with a boundary condition including the total pressure",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "Chorin projection method for incompressible Navier-Stokes equations fractional step pressure Poisson",
+      "DFG benchmark flow around a cylinder Schäfer Turek 2D-2 unsteady drag lift coefficients",
+      "staggered MAC grid finite difference discretization of incompressible flow avoids checkerboard pressure decoupling",
+      "flow past a circular cylinder Reynolds number 100 vortex shedding Strouhal number numerical simulation",
+      "artificial boundary condition for pressure in projection methods outflow Neumann pressure Poisson equation accuracy",
+      "benchmark computations of laminar flow around a cylinder Schäfer Turek drag coefficient 5.579535",
+      "validation of incompressible Navier-Stokes solver channel flow around cylinder drag lift coefficient grid convergence time step"
+    ],
+    "question": "derive everything step by step imagine I knew nothing starting without karman vortex street simulation why choose chorin what is the overall setup including the taps and probe inflow outflow and bcs what I am trying to solve and understand is that I am trying to compare against a DFG benchmark what is the spatial and time grid why staggered in this manner explain mac grid and what is the level I am trying to understand",
+    "topics": [
+      "Physics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/derive-everything-step-by-step-054c2dc9"
+  },
   "/diet-and-preys-of-thalassoma-fe391198": {
     "answered_at_utc": "2026-12-20T08:19:07.540Z",
     "first_seen_utc": "2026-12-20T08:26:18Z",
@@ -1762,6 +1839,99 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/diet-and-preys-of-thalassoma-fe391198"
+  },
+  "/ecology-fisheries-value-and-conservation-5b13878e": {
+    "answered_at_utc": "2026-12-20T12:10:34.193Z",
+    "first_seen_utc": "2026-12-20T12:18:47Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.marpolbul.2018.05.014",
+        "title": "Tropical sea cucumber fisheries: Changes during the last decade",
+        "year": 2018
+      },
+      {
+        "doi": "10.1111/j.1467-2979.2010.00384.x",
+        "title": "Management of sea cucumber stocks: patterns of vulnerability and recovery of sea cucumber stocks impacted by fishing",
+        "year": 2010
+      },
+      {
+        "doi": "10.1093/ismejo/wraf088",
+        "title": "Sea cucumber grazing linked to enrichment of anaerobic microbial metabolisms in coral reef sediments",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41467-024-45730-0",
+        "title": "Removal of detritivore sea cucumbers from reefs increases coral disease",
+        "year": 2024
+      },
+      {
+        "doi": "10.1371/journal.pone.0095075",
+        "title": "Value, Market Preferences and Trade of Beche-De-Mer from Pacific Island Sea Cucumbers",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.marpol.2018.02.005",
+        "title": "Chinese market prices of beche-de-mer: Implications for fisheries and aquaculture",
+        "year": 2018
+      },
+      {
+        "doi": "10.1098/rspb.2013.3296",
+        "title": "The cost of being valuable: predictors of extinction risk in marine invertebrates exploited as luxury seafood",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.marenvres.2024.106915",
+        "title": "Status of coral, giant clam and sea cucumber communities including CITES listed species on a remote Australian coral reef atoll and the potential impact of illegal fishing",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.aquaculture.2012.08.053",
+        "title": "Sea cucumber culture, farming and sea ranching in the tropics: Progress, problems and opportunities",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.ocecoaman.2025.107829",
+        "title": "From boom to decline: Spatio-temporal evolution and management of New Caledonia's sea cucumber fisheries",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/j.1467-2979.2011.00443.x",
+        "title": "Sea cucumber fisheries: global analysis of stocks, management measures and drivers of overfishing",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.marpol.2024.106450",
+        "title": "Decadal changes in value of dried sea cucumbers (bêche-de-mer) in Hong Kong markets",
+        "year": 2025
+      },
+      {
+        "doi": "10.5751/es-11150-240435",
+        "title": "Sea cucumbers in a pickle: the economic geography of the serial exploitation of sea cucumbers",
+        "year": 2019
+      },
+      {
+        "doi": "10.1371/journal.pone.0165633",
+        "title": "Multiple Factors Affect Socioeconomics and Wellbeing of Artisanal Sea Cucumber Fishers",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "Sea cucumber ecology, fisheries value and conservation status",
+      "Ecological roles and ecosystem services of sea cucumbers bioturbation nutrient recycling in coral reefs",
+      "Overfishing of sea cucumbers impairs reef ecosystem function and water quality nutrient cycling",
+      "Global trade and market value of beche-de-mer sea cucumber fisheries economics",
+      "IUCN Red List extinction risk of commercially exploited sea cucumbers and CITES listings",
+      "Sea cucumber aquaculture and restocking sandfish Holothuria scabra sea ranching for stock enhancement",
+      "Global analysis of sea cucumber fisheries stocks management measures and drivers of overfishing",
+      "Sea cucumber fishery livelihoods income for coastal communities small-scale fisheries poverty"
+    ],
+    "question": "Ecology, Fisheries Value, and Conservation of Sea Cucumbers",
+    "topics": [
+      "Earth science",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/ecology-fisheries-value-and-conservation-5b13878e"
   },
   "/ecology-fisheries-value-and-conservation-d97db860": {
     "answered_at_utc": "2026-12-20T09:52:22.775Z",
