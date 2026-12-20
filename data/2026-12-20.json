@@ -4018,6 +4018,59 @@
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-6cef6c85"
   },
+  "/verify-4-verbatim-claims-from-c1d13d54": {
+    "answered_at_utc": "2026-12-20T09:04:43.650Z",
+    "first_seen_utc": "2026-12-20T09:08:34Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/ja312237q",
+        "title": "Phosphoryl Transfer by Protein Kinase A Is Captured in a Crystal Lattice",
+        "year": 2013
+      },
+      {
+        "doi": "10.1073/pnas.92.19.8851",
+        "title": "Hippocampal long-term depression and depotentiation are defective in mice carrying a targeted disruption of the gene encoding the RI beta subunit of cAMP-dependent protein kinase.",
+        "year": 1995
+      },
+      {
+        "doi": "10.1016/0896-6273(89)90116-5",
+        "title": "Distinct patterns of cAMP-dependent protein kinase gene expression in mouse brain",
+        "year": 1989
+      },
+      {
+        "doi": "10.1002/(sici)1097-4547(19980801)53:3<269::aid-jnr1>3.0.co;2-8",
+        "title": "Endogenous protein kinase A inhibitor (PKI?) modulates synaptic activity",
+        "year": 1998
+      },
+      {
+        "doi": "10.1021/ja312237q",
+        "title": "Phosphoryl Transfer by Protein Kinase A Is Captured in a Crystal Lattice",
+        "year": 2013
+      },
+      {
+        "doi": "10.1073/pnas.92.19.8851",
+        "title": "Hippocampal long-term depression and depotentiation are defective in mice carrying a targeted disruption of the gene encoding the RI beta subunit of cAMP-dependent protein kinase.",
+        "year": 1995
+      },
+      {
+        "doi": "10.1016/0896-6273(89)90116-5",
+        "title": "Distinct patterns of cAMP-dependent protein kinase gene expression in mouse brain",
+        "year": 1989
+      },
+      {
+        "doi": "10.1002/(sici)1097-4547(19980801)53:3<269::aid-jnr1>3.0.co;2-8",
+        "title": "Endogenous protein kinase A inhibitor (PKI?) modulates synaptic activity",
+        "year": 1998
+      }
+    ],
+    "queries": [],
+    "question": "Verify 4 verbatim claims from Taylor et al. (2023), IUBMB Life 75(4):311-323 against ONLY the 4 DOIs below. Do NOT search or read 10.1002/iub.2714. For each, give: (a) verdict (Supported, Partially supported, Contradicted, Misattributed), (b) verbatim quotes + section/page, (c) what source reports (or UNREADABLE IN FULL).\n\n1. Bastidas et al. (2013), 10.1021/ja312237q — p. 316: \"after 2 months ... substrate complexes AMP-PNP and PKS ... accounted for only 45% of the crystals. The other 55% corresponded to the product complex - ADP and pPKS. After 6 months ... no substrate complexes were left, only product.53\"\n\n2. Brandon et al. (1995), 10.1073/pnas.92.19.8851 — p. 320: \"RIβ and RIIβ were linked specifically to disruptions in neuronal function.80–82 Depletion of RIβ, in particular, led to learning deficiencies and a loss of long term potentiation (LTP).\"\n\n3. Cadd & McKnight (1989), 10.1016/0896-6273(89)90116-5 — p. 320: \"Using the retina as a window into the brain we showed with isoform-specific antibodies that Cα and Cβ localized differently and that Cβ selectively localized to mitochondria.80\"\n\n4. de Lecea et al. (1998), 10.1002/(SICI)1097-4547(19980801)53:3<269::AID-JNR1>3.0.CO;2-8 — p. 320: \"electrolyte stimulation and stimulation with kainic acid, showed a marked decrease in PKI in the dentate granule cells, which was tracked both by mRNA hybridization and immunochemistry.77\"",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-c1d13d54"
+  },
   "/verify-4-verbatim-claims-from-e289f14b": {
     "answered_at_utc": "2026-12-20T07:55:19.642Z",
     "first_seen_utc": "2026-12-20T07:57:31Z",
