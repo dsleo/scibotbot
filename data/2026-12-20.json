@@ -1702,6 +1702,83 @@
     ],
     "url": "https://sci-bot.ru/exact-algebraic-structure-in-learned-15812e6d"
   },
+  "/find-any-solid-math-proofs-0c2b598f": {
+    "answered_at_utc": "2026-12-20T10:21:47.149Z",
+    "first_seen_utc": "2026-12-20T10:29:35Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s11227-023-05321-0",
+        "title": "Mathematical modeling and performance evaluation of BeRAN for 6G wireless networks",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11432-022-3636-1",
+        "title": "Coverage enhancement for 6G satellite-terrestrial integrated networks: performance metrics, constellation configuration and resource allocation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11432-022-3664-x",
+        "title": "Full-spectrum cell-free RAN for 6G systems: system design and experimental results",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/vtc2023-fall60731.2023.10333792",
+        "title": "6G Hyper Reliable and Low-latency Communication – Requirement Analysis and Proof of Concept",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/meditcom61057.2024.10621242",
+        "title": "Unified Modeling and Performance Comparison for Cellular and Cell-Free Massive MIMO",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/iwqos65803.2025.11143485",
+        "title": "Analyzing the Delay Bound for Network Slicing",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.adhoc.2022.103043",
+        "title": "Bandwidth partitioning in random-access Poisson networks: Stability, throughput and delay",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/spawc.2019.8815488",
+        "title": "Cell-Free versus Cellular Massive MIMO: What Processing is Needed for Cell-Free to Win?",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/mnet.2025.3557403",
+        "title": "Evaluating Radio Interfaces Toward 6G: What’s New and What’s Different",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/i4c57141.2022.10057812",
+        "title": "Transforming towards 6G: Critical Review of Key Performance Indicators",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/icc.2017.7996416",
+        "title": "Optimizing pilot overhead for ultra-reliable short-packet transmission",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "Mathematical analysis and performance bounds for 6G wireless networks quality of service guarantees",
+      "Finite blocklength coding bounds for ultra-reliable low-latency communication in 6G",
+      "rigorous scaling laws for spectral efficiency of cell-free massive MIMO with many antennas and users",
+      "network calculus delay and backlog bound guarantees for ultra-reliable low-latency traffic in network slicing",
+      "fundamental limits and capacity scaling laws of reconfigurable intelligent surfaces compared to relays",
+      "proof that cell-free massive MIMO gives more uniform user data rates and better worst-case user performance than cellular",
+      "critical assessment of 6G key performance indicator targets feasibility and lack of rigorous evidence",
+      "achievable rate and error probability trade-off in the finite blocklength regime applied to ultra-reliable short packet transmission"
+    ],
+    "question": "Find any solid math proofs that 6G will actually improve QoS in any metrics",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/find-any-solid-math-proofs-0c2b598f"
+  },
   "/find-peer-reviewed-empirical-studies-9e87ea8d": {
     "answered_at_utc": "2026-12-20T02:48:30.977Z",
     "first_seen_utc": "2026-12-20T06:28:14Z",
@@ -4629,6 +4706,77 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-e289f14b"
+  },
+  "/was-tibet-a-independent-country-771f6807": {
+    "answered_at_utc": "2026-12-20T10:27:06.008Z",
+    "first_seen_utc": "2026-12-20T10:29:35Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1093/chinesejil/jmq003",
+        "title": "Tibet's Putative Statehood and International Law",
+        "year": 2010
+      },
+      {
+        "doi": "10.2307/2194374",
+        "title": "The Legal Position of Tibet",
+        "year": 1954
+      },
+      {
+        "doi": "10.1017/s0305741000032136",
+        "title": "The Position of Tibet in International Law",
+        "year": 1968
+      },
+      {
+        "doi": "10.1080/10670564.2017.1305490",
+        "title": "Tibet Lost in Translation: Sovereignty, Suzerainty and International Order Transformation, 1904–1906",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/00905992.2013.801946",
+        "title": "The “Tibet question”: Tibetan, Chinese and Western perspectives",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.polgeo.2009.04.001",
+        "title": "De facto, displaced, tacit: The sovereign articulations of the Tibetan Government-in-Exile",
+        "year": 2009
+      },
+      {
+        "doi": "10.1007/s11462-010-0113-9",
+        "title": "The Historical Changes of the U.S. Policy toward Tibet in the 1940s and 1950s",
+        "year": 2010
+      },
+      {
+        "doi": "10.1017/s0305741019000419",
+        "title": "The Origins of the 17-Point Agreement of 23 May 1951 between the Chinese Central Government and the Tibetan “Local Government”",
+        "year": 2019
+      },
+      {
+        "doi": "10.1017/s0731126500008738",
+        "title": "The Sovereignty of Tibet under International Law A Guide for Legal Research",
+        "year": 1999
+      },
+      {
+        "doi": "10.1162/jcws.2006.8.3.34",
+        "title": "Tibet and Chinese-British-American Relations in the Early 1950s",
+        "year": 2006
+      },
+      {
+        "doi": "10.2753/csh0009-463330038",
+        "title": "Independence: The Tibetan People's Right",
+        "year": 1997
+      }
+    ],
+    "queries": [
+      "Was Tibet an independent sovereign state in international law before 1951?",
+      "Tibetan government-in-exile claim of independence and why no state recognizes Tibetan sovereignty"
+    ],
+    "question": "was tibet a independent country",
+    "topics": [
+      "History"
+    ],
+    "url": "https://sci-bot.ru/was-tibet-a-independent-country-771f6807"
   },
   "/what-are-the-physical-chemical-eb2bb46d": {
     "answered_at_utc": "2026-12-19T23:37:29.152Z",
