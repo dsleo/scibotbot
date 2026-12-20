@@ -1289,6 +1289,85 @@
     ],
     "url": "https://sci-bot.ru/can-pain-in-the-temporal-c138fa2c"
   },
+  "/can-you-explain-how-the-240e24e6": {
+    "answered_at_utc": "2026-12-20T17:54:11.878Z",
+    "first_seen_utc": "2026-12-20T18:00:19Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41580-023-00697-6",
+        "title": "CRISPR technologies for genome, epigenome and transcriptome editing",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.molcel.2023.07.004",
+        "title": "FACS-based genome-wide CRISPR screens define key regulators of DNA damage signaling pathways",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41588-019-0538-0",
+        "title": "Activity-by-contact model of enhancer–promoter regulation from thousands of CRISPR perturbations",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s41408-024-00986-z",
+        "title": "Genome-wide CRISPR/Cas9 screen identifies regulators of BCMA expression on multiple myeloma cells",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41586-025-08795-5",
+        "title": "Genome-wide CRISPR screen in human T cells reveals regulators of FOXP3",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41596-024-01075-y",
+        "title": "Design, performance, processing, and validation of a pooled CRISPR perturbation screen for bacterial toxins",
+        "year": 2024
+      },
+      {
+        "doi": "10.1186/s12864-016-2533-5",
+        "title": "Sort-seq under the hood: implications of design choices on large-scale characterization of sequence-function relations",
+        "year": 2016
+      },
+      {
+        "doi": "10.1038/s41588-023-01450-7",
+        "title": "Dynamic network-guided CRISPRi screen identifies CTCF-loop-constrained nonlinear enhancer gene regulatory activity during cell state transitions",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41588-025-02432-7",
+        "title": "Regulators of androgen receptor activity revealed by CRISPR interference screens",
+        "year": 2025
+      },
+      {
+        "doi": "10.7554/elife.19760",
+        "title": "Compact and highly active next-generation libraries for CRISPR-mediated gene repression and activation",
+        "year": 2016
+      },
+      {
+        "doi": "10.1038/s41588-021-00900-4",
+        "title": "Direct characterization of cis-regulatory elements and functional dissection of complex genetic associations using HCR–FlowFISH",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "CRISPRi combined with FACS and sequencing to measure gene expression knockdown effects",
+      "CRISPRi-FlowFISH sorting cells by fluorescence to map enhancer-gene linkages",
+      "pooled CRISPRi screen with fluorescence activated cell sorting and sequencing of integrated guide RNAs to identify genes controlling expression of a fluorescent reporter",
+      "CRISPRi-FACS-seq method combining CRISPR interference with fluorescence-activated cell sorting and high-throughput sequencing",
+      "quantifying how each genetic perturbation shifts the distribution of reporter expression by sorting into fluorescence bins and sequencing barcoded guides",
+      "Activity-by-contact model of enhancer-promoter regulation from thousands of CRISPR perturbations FlowFISH",
+      "Sort-seq measuring expression of a promoter library by FACS sorting into bins followed by sequencing and maximum likelihood estimation of mean expression",
+      "genome-wide CRISPRi screen using FACS sorting of cells with high and low reporter expression to identify upstream transcriptional regulators",
+      "CRISPRi pooled screening guide RNA design rules targeting transcription start site knockdown efficiency dCas9-KRAB",
+      "inferring activity of thousands of designed regulatory sequences from fluorescence-activated cell sorting bins and deep sequencing sort-seq analysis",
+      "genome-scale Perturb-seq with CRISPRi perturbations mapping genotype-phenotype landscapes at single-cell resolution",
+      "compact and highly active next-generation libraries for CRISPR-mediated gene repression and activation CRISPRi-v2 knockdown efficiency guide position"
+    ],
+    "question": "Can you explain how the CRISPRi-FACS-seq technique works in details. Then, how the data are analysed and interpreted.",
+    "topics": [],
+    "url": "https://sci-bot.ru/can-you-explain-how-the-240e24e6"
+  },
   "/can-you-search-about-what-9bac7f3d": {
     "answered_at_utc": "2026-12-20T04:11:13.888Z",
     "first_seen_utc": "2026-12-20T06:28:14Z",
@@ -9485,6 +9564,93 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/write-a-spoof-scientific-paper-2ef66995"
+  },
+  "/write-an-4000-paper-analyzing-3026ca25": {
+    "answered_at_utc": "2026-12-20T17:56:59.639Z",
+    "first_seen_utc": "2026-12-20T18:00:19Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/aspp.70001",
+        "title": "Articulating populism in the Philippines: The rhetorical strategies of Joseph Estrada and Rodrigo Duterte",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/13510347.2021.1981868",
+        "title": "The politics of presidential impeachment",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/00927678.2025.2461822",
+        "title": "Electing the dictator’s son: the 2022 Philippine election in an era of authoritarian nostalgia and democratic decline",
+        "year": 2025
+      },
+      {
+        "doi": "10.1163/2165025x-12340004",
+        "title": "The Philippines in 2018: a Year of Disruption and Consolidation",
+        "year": 2019
+      },
+      {
+        "doi": "10.1163/156913311x590646",
+        "title": "Framing Superiority and Closeness: Bridging the Class Gap in Philippine Electoral Politics",
+        "year": 2011
+      },
+      {
+        "doi": "10.1163/2165025x-12340014",
+        "title": "‘Does the upper house have the upper hand?’",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/12259276.2024.2367809",
+        "title": "Sarcasm or sexism? Media framing of Duterte’s misogynistic speeches",
+        "year": 2024
+      },
+      {
+        "doi": "10.1093/fpa/oraf012",
+        "title": "Injustices and Insecurities: Victimhood in Rodrigo Duterte's Populist Script of Philippine Foreign Policy",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/1462317x.2025.2591983",
+        "title": "Myths of Gold and Glory in Philippine Politics",
+        "year": 2026
+      },
+      {
+        "doi": "10.1080/00472336.2016.1239751",
+        "title": "Flirting with Authoritarian Fantasies? Rodrigo Duterte and the New Terms of Philippine Populism",
+        "year": 2016
+      },
+      {
+        "doi": "10.1177/0169796x16654594",
+        "title": "Weak State, Strong Presidents: Situating the Duterte Presidency in Philippine Political Time",
+        "year": 2016
+      },
+      {
+        "doi": "10.1177/1329878x20985960",
+        "title": "Entertainment publics in the Philippines",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "Populist rhetoric and political discourse in the Philippines under Rodrigo Duterte",
+      "Impeachment as political spectacle: discourse analysis of impeachment proceedings and senatorial rhetoric",
+      "Duterte political dynasty and the vice presidency of Sara Duterte in Philippine national politics",
+      "The Philippine Congress, impeachment of Vice President Sara Duterte and the Senate trial in 2025",
+      "Melodrama, affect and performance in Philippine political culture and electoral campaigns",
+      "Senate public hearings as political performance and spectacle in Philippine legislative oversight",
+      "Gendered political rhetoric and the representation of women leaders in Philippine politics",
+      "Victimhood narratives and moral innocence in political legitimation discourse",
+      "Filipino cultural values of reciprocity, debt of gratitude and shame in politics and governance",
+      "Performative authenticity and the strongman persona in Duterte's political style",
+      "Collapse of the Marcos-Duterte alliance and democratic accountability crisis in the Philippines in 2025",
+      "Popular culture, memes and teleserye in Philippine political communication and everyday life"
+    ],
+    "question": "WRITE AN 4,000 PAPER ANALYZING THE SPEECHES OF SENATORS IN SARA DUTERTE IMPEACHMENT USING literary and CULTURAL STUDIES",
+    "topics": [
+      "Humanities",
+      "Literature"
+    ],
+    "url": "https://sci-bot.ru/write-an-4000-paper-analyzing-3026ca25"
   },
   "/you-are-an-expert-academic-1a97a5c5": {
     "answered_at_utc": "2026-12-20T11:21:46.277Z",
