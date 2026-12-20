@@ -4652,6 +4652,81 @@
     ],
     "url": "https://sci-bot.ru/hot-but-not-cold-water-14b2dda2"
   },
+  "/how-can-i-estimate-silt-6682d043": {
+    "answered_at_utc": "2026-12-20T20:16:41.108Z",
+    "first_seen_utc": "2026-12-20T20:41:49Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.ecss.2019.01.005",
+        "title": "Sedimentation in a shallow brackish water lagoon influenced by wind-induced waves - A methodical study",
+        "year": 2019
+      },
+      {
+        "doi": "10.1071/mf10028",
+        "title": "A novel application of radionuclides for dating sediment cores from sandy, anthropogenically disturbed estuaries",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.margeo.2019.106082",
+        "title": "Processes controlling river-mouth lagoon dynamics on high-energy mixed sand and gravel coasts",
+        "year": 2020
+      },
+      {
+        "doi": "10.1146/annurev-marine-010816-060535",
+        "title": "Sediment Trapping in Estuaries",
+        "year": 2018
+      },
+      {
+        "doi": "10.1002/esp.1886",
+        "title": "Accounting for uncertainty in DEMs from repeat topographic surveys: improved sediment budgets",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.eve.2025.100078",
+        "title": "Using estuarine cores to assess changes in terrestrial-sediment loss and eutrophication in New River Estuary, Southland, New Zealand",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.geomorph.2004.07.012",
+        "title": "Measuring flow velocity and sediment transport with an acoustic Doppler current profiler",
+        "year": 2005
+      },
+      {
+        "doi": "10.1002/esp.4754",
+        "title": "Reach‐scale changes in channel geometry and dynamics due to the coastal backwater effect: the lower Trinity River, Texas",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s12237-020-00712-5",
+        "title": "Beryllium-7 Elucidate Sediment Dynamics of the Branford River Estuary, Connecticut, USA",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/0022-1694(89)90016-4",
+        "title": "Gravel transport in the braided Waimakariri River: Mechanisms, measurements and predictions",
+        "year": 1989
+      }
+    ],
+    "queries": [
+      "sedimentation rates in tidal backwater lagoons at the mouth of braided rivers",
+      "lead-210 and caesium-137 dating of salt marsh and estuarine sediment accretion rates in New Zealand",
+      "hapua coastal lagoon at braided river mouth morphodynamics New Zealand gravel beach",
+      "estuarine turbidity maximum trapping of fine sediment in tidal channels and sediment flux convergence",
+      "quantifying sediment deposition from repeat topographic surveys DEM of difference and sediment budget uncertainty",
+      "Waimakariri River mouth estuary Kairaki Creek sediment and water quality Canterbury New Zealand",
+      "measuring suspended sediment flux in a tidal channel using acoustic Doppler current profiler and optical backscatter calibrated turbidity",
+      "suspended sediment yield and sediment budget of braided rivers in Canterbury New Zealand Waimakariri",
+      "backwater zone in rivers causes focused deposition and channel avulsion near the coast",
+      "beryllium-7 as a tracer of short-term sediment deposition and resuspension in estuarine and river environments",
+      "suspended load and sand fraction delivered to the coast by a braided gravel-bed river measured at the river mouth"
+    ],
+    "question": "how can i estimate silt sedimentation rate in a tidal, alluvial backwater at the mouth of a braided river (Kairaki Creek on the Waimakariri)",
+    "topics": [
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/how-can-i-estimate-silt-6682d043"
+  },
   "/how-can-spxb-create-h2o2-31ea76ae": {
     "answered_at_utc": "2026-12-20T19:57:56.892Z",
     "first_seen_utc": "2026-12-20T20:02:05Z",
@@ -5164,6 +5239,95 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/how-slam-navigation-work-on-a73248c9"
+  },
+  "/how-to-increase-inductive-load-346a2cdc": {
+    "answered_at_utc": "2026-12-20T20:28:03.272Z",
+    "first_seen_utc": "2026-12-20T20:41:49Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/icma57826.2023.10216070",
+        "title": "Research on Composite Control Strategy of Off-Grid PV Inverter under Nonlinear Asymmetric Load",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s42835-023-01554-4",
+        "title": "Intelligent Virtual Impedance Based Control to Enhance the Stability of Islanded Microgrid",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/tpel.2024.3430316",
+        "title": "Overcurrent Limiting in Grid-Forming Inverters: A Comprehensive Review and Discussion",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/ipemc-ecceasia60879.2024.10567787",
+        "title": "Multiple Loops of Current-Limiting Control for Grid-forming Inverters in the Overload Conditions",
+        "year": 2024
+      },
+      {
+        "doi": "10.1049/iet-pel.2017.0124",
+        "title": "Improved control strategy for power quality enhancement in standalone systems based on four‐leg voltage source inverters",
+        "year": 2018
+      },
+      {
+        "doi": "10.23919/epe.2019.8915479",
+        "title": "Model Predictive Control for Three-Phase Four-Wire Voltage Source Converters in Standalone Mode",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/apec48143.2025.10977258",
+        "title": "A Novel Current Control Technique for Off-Grid Single-Phase Inverters",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/acpee64358.2025.11040589",
+        "title": "Voltage and Frequency Control of Off-Grid Inverters Based on Adaptive Droop Control",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/npec.2017.8310461",
+        "title": "Investigation of induction motor support in weak microgrids using virtual synchronous generator",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/ipemc-ecceasia48364.2020.9367735",
+        "title": "Analysis and Improvement of Transient Load Sharing between Synchronous Generator and Virtual Synchronous Generator in Islanded Microgrid",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/00207217.2025.2544250",
+        "title": "A new voltage-boosting inverter topology for uninterruptible power supply applications",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00202-025-03400-4",
+        "title": "A high-gain robust voltage control strategy for Andronov-Hopf Oscillator based inverter in the islanded operation mode",
+        "year": 2026
+      },
+      {
+        "doi": "10.1109/tdc.2018.8440318",
+        "title": "A Study of Physical Limitation of Reactive Power Output Capability of Modern PV Inverters",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "Improving the inductive and nonlinear load capability of an off-grid hybrid inverter with voltage control",
+      "Virtual impedance control to improve voltage regulation and reactive power sharing for inductive loads in islanded microgrid inverters",
+      "Starting of induction motor loads from an inverter in islanded mode with overload current limiting control",
+      "Grid-forming inverter current limiting and overload capability during large disturbances in islanded operation",
+      "Reducing output impedance of a stand-alone voltage source inverter to improve voltage quality with nonlinear and inductive loads using sliding mode or model predictive control",
+      "Increasing the maximum output power capability of a droop-controlled off-grid inverter feeding large loads through adaptive voltage reference and virtual impedance",
+      "Virtual synchronous generator control improves transient response and large-signal stability when starting induction motors in an islanded microgrid",
+      "Maximizing the output voltage and reactive power capability of a battery energy storage inverter using overmodulation and DC link voltage utilization",
+      "Reactive power capability limits of a PV battery hybrid inverter and its effect on voltage support in weak islanded networks"
+    ],
+    "question": "how to increase inductive load capability in hybrid inverter in off grid mode",
+    "topics": [
+      "Computer science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/how-to-increase-inductive-load-346a2cdc"
   },
   "/how-to-really-lose-weight-ee13db9e": {
     "answered_at_utc": "2026-12-20T14:30:02.980Z",
@@ -8361,6 +8525,100 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/make-a-comprehensive-review-regarding-c0f020d6"
+  },
+  "/make-a-literature-review-of-bb35db1f": {
+    "answered_at_utc": "2026-12-20T20:36:23.322Z",
+    "first_seen_utc": "2026-12-20T20:41:49Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/jcc4.12163",
+        "title": "An Extended Privacy Calculus Model for SNSs: Analyzing Self-Disclosure and Self-Withdrawal in a Representative U.S. Sample",
+        "year": 2016
+      },
+      {
+        "doi": "10.1057/jit.2010.6",
+        "title": "Online Social Networks: Why We Disclose",
+        "year": 2010
+      },
+      {
+        "doi": "10.1007/s10639-022-11459-w",
+        "title": "Privacy calculus model for online social networks: a study of Facebook users in a Malaysian university",
+        "year": 2022
+      },
+      {
+        "doi": "10.1108/jeim-05-2019-0121",
+        "title": "Privacy calculus or heuristic cues? The dual process of privacy decision making on Chinese social media",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.jsis.2014.09.001",
+        "title": "Handle with care: How online social network providers’ privacy policies impact users’ information sharing behavior",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.chb.2022.107638",
+        "title": "Cynicism as strength: Privacy cynicism, satisfaction and trust among social media users",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/0144929x.2018.1470671",
+        "title": "Interplay between trust, information privacy concerns and behavioural intention of users on online social networks",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.ipm.2019.102128",
+        "title": "Voluntary sharing and mandatory provision: Private information disclosure on social networking sites",
+        "year": 2020
+      },
+      {
+        "doi": "10.1111/joca.12111",
+        "title": "Information Sensitivity Typology: Mapping the Degree and Type of Risk Consumers Perceive in Personal Data Sharing",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.techsoc.2025.102974",
+        "title": "Willingness to share personal data online: The role of social influence and sustainability",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/jcom.12276",
+        "title": "Online Privacy Concerns and Privacy Management: A Meta-Analytical Review",
+        "year": 2017
+      },
+      {
+        "doi": "10.1111/jcc4.12052",
+        "title": "The ‘Privacy Paradox’ in the Social Web: The Impact of Privacy Concerns, Individual Characteristics, and the Perceived Social Relevance on Different Forms of Self-Disclosure",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/s10796-025-10617-y",
+        "title": "Unraveling the Privacy Paradox: a Comprehensive Review of Factors Behind the Discrepancy in Online Concerns and Disclosure Behavior",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.chb.2025.108665",
+        "title": "“Their privacy matters too!” A self-other calculus perspective on disclosure of others’ information on social media: The influence of relationship closeness and affect",
+        "year": 2025
+      },
+      {
+        "doi": "10.5817/cp2012-1-3",
+        "title": "Connecting and protecting? Comparing predictors of self-disclosure and privacy settings use between adolescents and adults",
+        "year": 2012
+      }
+    ],
+    "queries": [
+      "factors influencing intention to disclose personal information on social media privacy calculus",
+      "the role of trust and privacy concerns in users' willingness to share personal information with social networking sites",
+      "how the type and sensitivity of personal information affects users' willingness to share data with social media platforms and third parties",
+      "systematic review of antecedents of self-disclosure on social networking sites privacy paradox meta-analysis",
+      "sharing other people's personal information on social media networked privacy and willingness to disclose others' data"
+    ],
+    "question": "make a literature review of factors impacting intention and willingness to share personal data and information on social media or with social media",
+    "topics": [
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/make-a-literature-review-of-bb35db1f"
   },
   "/make-me-a-presentation-slide-757cb0f4": {
     "answered_at_utc": "2026-12-20T15:32:41.954Z",
