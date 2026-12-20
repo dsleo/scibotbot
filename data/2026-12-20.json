@@ -1,4 +1,88 @@
 {
+  "/act-as-a-senior-editor-9b688548": {
+    "answered_at_utc": "2026-12-20T04:41:21.534Z",
+    "first_seen_utc": "2026-12-20T06:28:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/j.1467-9701.2010.01259.x",
+        "title": "Financial Constraints and Firm Export Behaviour",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.euroecorev.2015.02.006",
+        "title": "Learning versus sunk costs explanations of export persistence",
+        "year": 2015
+      },
+      {
+        "doi": "10.1111/ecca.12080",
+        "title": "Financial Health, Exports and Firm Survival: Evidence from UK and French Firms",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.euroecorev.2014.05.001",
+        "title": "Export growth and credit constraints",
+        "year": 2014
+      },
+      {
+        "doi": "10.1093/wber/lht035",
+        "title": "Exchange Rate Volatility, Financial Constraints, and Trade: Empirical Evidence from Chinese Firms",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.jimonfin.2021.102386",
+        "title": "Access to finance and the exchange rate elasticity of exports",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jbankfin.2017.08.004",
+        "title": "Export market exit and financial health in crises periods",
+        "year": 2018
+      },
+      {
+        "doi": "10.1111/twec.12596",
+        "title": "Financial vulnerability and export dynamics",
+        "year": 2017
+      },
+      {
+        "doi": "10.1093/qje/qjr033",
+        "title": "Exports and Financial Shocks",
+        "year": 2011
+      },
+      {
+        "doi": "10.1080/1540496x.2016.1274258",
+        "title": "Financial Health and the Intensive Margin of Trade",
+        "year": 2018
+      },
+      {
+        "doi": "10.1093/icc/dtu037",
+        "title": "Credit constraints and exports: a survey of empirical studies using firm-level data",
+        "year": 2014
+      },
+      {
+        "doi": "10.1080/1540496x.2025.2474718",
+        "title": "The Role of Export Incentives and Bank Credit on the Export Survival of Firms in India During COVID-19",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Financial constraints and export participation: credit constraints reduce firms' ability to enter and sustain exports",
+      "Sunk costs, hysteresis and export market persistence of firms",
+      "Trade credit and working capital financing of exporters during financial crises",
+      "Export survival and financial constraints in emerging market firms empirical evidence",
+      "Non-linear threshold effects of export intensity on firm performance and survival",
+      "Exchange rate volatility and firms' export decisions under credit constraints in emerging markets",
+      "COVID-19 shock and export survival: the role of firm liquidity and financial buffers",
+      "Export intensity and firm financial distress risk in emerging market firms",
+      "Pecking order theory internal funds versus external debt in financing export activities of firms",
+      "Financial health and the intensive margin of trade export share of sales"
+    ],
+    "question": "Act as a Senior Editor for top International Business and Corporate Finance journals (JBR, IMR, MIR, Emerging Markets Review). Reframe an empirical paper rejected by JIBS and JWB because my old theoretical framing (Uppsala/capabilities/signaling) did not match my purely financial data.\nEmpirical Design & Findings:\n* Data & Window: Colombian firms from EMIS, tracked continuously over 8 years (2016–2023) in an emerging market marked by financial frictions, exchange-rate volatility, and the COVID-19 shock.\n* Method: I ran 41 consecutive binary Logit models, sweeping export-intensity thresholds from 0.10 to 0.50 in 0.01 increments to predict continuous 8-year persistence (≥ threshold) using 10 financial ratios.\n* 4 Endogenous Regimes: Plotting β-trajectories across 0.10–0.50 revealed:\n    1. 0.10–0.15: Stable baseline persistence.\n    2. 0.15–0.20 & 0.20–0.24: A critical transition zone exhibiting strong mathematical non-linearities (structural breaks and sign reversals in β).\n    3. 0.24–0.50: High-commitment persistence beyond the 24% threshold.\nConstraints: Rely strictly on corporate and trade-finance mechanisms (e.g., Financial Constraints [Manova/Chaney], Sunk Costs & Working Capital Friction, Pecking Order, or Financial Resilience). Do NOT use Uppsala, learning, capabilities, or signaling.\nDeliverables:\n1. Theoretical Mechanism: Explain why the 0.15–0.24 band acts as a non-linear financial bottleneck for 8-year persistence in an emerging economy, stabilizing below 0.15 and above 0.24.\n2. 3 Falsifiable Hypotheses (H1–H3): Draft three hypotheses capturing the regime shifts, the 0.15–0.24 non-linear zone, and the 0.24 structural threshold using strictly financial logic.\n3. Title & Abstract Hook: Provide an academic title and a 4-sentence abstract opening centered on this discovery.",
+    "topics": [
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/act-as-a-senior-editor-9b688548"
+  },
   "/all-predators-of-stenopus-spinosus-c3a1ac5d": {
     "answered_at_utc": "2026-12-20T01:38:49.561Z",
     "first_seen_utc": "2026-12-20T02:17:40Z",
@@ -134,6 +218,174 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/all-predators-of-stenopus-spinosus-c3a1ac5d"
+  },
+  "/all-predators-of-thalassoma-pavo-05927d12": {
+    "answered_at_utc": "2026-12-20T04:19:13.639Z",
+    "first_seen_utc": "2026-12-20T06:28:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1017/s0025315405011057h",
+        "title": "Mating behaviour of the newly-established ornate wrasse Thalassomapavo (Osteichthyes: Labridae) in the Ligurian Sea (north-western Mediterranean)",
+        "year": 2005
+      },
+      {
+        "doi": "10.1163/156854299x00065",
+        "title": "Suction Feeding Strategies of Two Species of Mediterranean Serranidae (Serranus Cabrilla and Serranus Scriba)",
+        "year": 1999
+      },
+      {
+        "doi": "10.1111/j.1095-8649.1989.tb03352.x",
+        "title": "Food partitioning among scorpaenid fishes in Mediterranean seagrass beds",
+        "year": 1989
+      },
+      {
+        "doi": "10.1080/09397140.2017.1375196",
+        "title": "The diet of native and invasive fish species along the eastern Mediterranean coast (Osteichthyes)",
+        "year": 2017
+      },
+      {
+        "doi": "10.1111/j.1095-8649.2002.tb01741.x",
+        "title": "Size related dietary shifts of Epinephelus marginatus in a western Mediterranean littoral ecosystem: an isotope and stomach content analysis",
+        "year": 2002
+      },
+      {
+        "doi": "10.1111/jfb.14340",
+        "title": "They are here to stay: the biology and ecology of lionfish (Pterois miles) in the Mediterranean Sea",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.marenvres.2019.104792",
+        "title": "Patterns of predation on native and invasive alien fish in Mediterranean protected and unprotected areas",
+        "year": 2019
+      },
+      {
+        "doi": "10.1371/journal.pone.0098206",
+        "title": "Response of Rocky Reef Top Predators (Serranidae: Epinephelinae) in and Around Marine Protected Areas in the Western Mediterranean Sea",
+        "year": 2014
+      },
+      {
+        "doi": "10.1017/s0025315400015356",
+        "title": "The Food of Seriola Dumerili (Pisces: Carangidae) in the Catalan Sea (Western Mediterranean)",
+        "year": 1995
+      },
+      {
+        "doi": "10.1111/j.1439-0485.1983.tb00299.x",
+        "title": "Predation by Octopus vulgaris in the Mediterranean",
+        "year": 1983
+      },
+      {
+        "doi": "10.1080/17451000.2013.863351",
+        "title": "Food preferences of the Mediterranean moray eel,Muraena helena(Pisces: Muraenidae), in the southern Adriatic Sea",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s10530-022-02972-7",
+        "title": "The invasive silver-cheeked toadfish (Lagocephalus sceleratus) predominantly impacts the behavior of other non-indigenous species in the Eastern Mediterranean",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s11160-014-9363-9",
+        "title": "A review of biology, fisheries and population structure of Dentex dentex (Sparidae)",
+        "year": 2014
+      },
+      {
+        "doi": "10.1017/s0025315415001770",
+        "title": "Feeding behaviour of greater amberjackSeriola dumerili(Risso, 1810) from Central Mediterranean (Gulf of Gabes, Tunisia)",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/11250000109356386",
+        "title": "Population dynamics and post‐settlement mortality of the ornate wrasse,Thalassoma pavo,in the Tyrrhenian Sea (western Mediterranean)",
+        "year": 2001
+      },
+      {
+        "doi": "10.1007/s12526-024-01441-9",
+        "title": "Opportunistic feeding behaviour of Trachurus mediterraneus",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/s0165-7836(00)00189-2",
+        "title": "Feeding habits, seasonal and ontogenetic diet shift of blacktail comber, Serranus atricauda (Pisces: Serranidae), from the Azores, north-eastern Atlantic",
+        "year": 2000
+      },
+      {
+        "doi": "10.1111/j.1439-0426.2008.01202.x",
+        "title": "Diet composition of the Lessepsian bluespotted cornetfishFistularia commersoniiin the eastern Mediterranean",
+        "year": 2009
+      },
+      {
+        "doi": "10.1163/156854201x00206",
+        "title": "Description of the Feeding Morphology and the Food Habits of Four Sympatric Labrids (Perciformes, Labridae) From South-Eastern Aegean Sea, Turkey",
+        "year": 2001
+      }
+    ],
+    "queries": [
+      "What fish species prey on the ornate wrasse Thalassoma pavo in the Mediterranean Sea?",
+      "Predation on Thalassoma pavo by piscivorous fish in rocky Mediterranean reefs",
+      "Diet of Serranus cabrilla and Serranus scriba in the Mediterranean with Thalassoma pavo as prey",
+      "Trophic ecology and diet composition of Serranus scriba in Mediterranean coastal waters",
+      "Thalassoma pavo found in stomach contents of predatory fishes",
+      "Diet of Epinephelus marginatus and other Mediterranean groupers includes Thalassoma pavo",
+      "Diet of scorpionfish Scorpaena porcus and Scorpaena scrofa in Mediterranean rocky reefs",
+      "Natural predators and antipredator behaviour of the ornate wrasse Thalassoma pavo",
+      "Thalassoma pavo prey species",
+      "Invasive lionfish Pterois miles diet in the Mediterranean Sea includes native wrasses",
+      "Predation events observed on Thalassoma pavo in the Mediterranean",
+      "Feeding habits of the comber Serranus cabrilla in the Mediterranean Sea",
+      "Ornate wrasse Thalassoma pavo as prey of groupers and sea basses",
+      "Trophic role and ecology of the ornate wrasse Thalassoma pavo on Mediterranean rocky reefs",
+      "Thalassoma pavo predator avoidance and reef fish predation pressure",
+      "Labridae in the diet of Mediterranean piscivorous fishes stomach content analysis",
+      "Biology and ecology of Thalassoma pavo review",
+      "Trophic habits of the dusky grouper Epinephelus marginatus in the Mediterranean",
+      "Tethering experiments with Thalassoma pavo to measure predation rates on Mediterranean reefs",
+      "Predator-prey relationships among Mediterranean rocky reef fishes piscivores and labrid prey",
+      "Serranus scriba diet composition crustaceans fishes",
+      "Thalassoma pavo consumed by native Mediterranean predatory fish",
+      "Thalassoma pavo is preyed upon by what species",
+      "Predators of labrid fishes on Mediterranean rocky reefs",
+      "Feeding habits of Seriola dumerili in the Mediterranean Sea",
+      "Diet of the Mediterranean barracuda Sphyraena viridensis",
+      "Diet of Octopus vulgaris in the Mediterranean includes fish prey",
+      "Food preferences of the Mediterranean moray eel Muraena helena",
+      "Diet composition of Serranus cabrilla in the western Mediterranean",
+      "Predators of Thalassoma pavo in the Canary Islands rocky reefs",
+      "Feeding habits of the lizardfish Synodus saurus in the Mediterranean",
+      "Diet of the invasive silver-cheeked toadfish Lagocephalus sceleratus in the Mediterranean",
+      "Diet of the common dentex Dentex dentex in Mediterranean rocky reefs",
+      "Feeding ecology of Epinephelus costae and Mycteroperca rubra in the Mediterranean",
+      "Serranus scriba predation on labrid fishes Thalassoma",
+      "Thalassoma pavo predation Serranus",
+      "Thalassoma pavo eaten by predator stomach",
+      "Predation by Synodus saurus on reef fishes in the Mediterranean",
+      "Piscivorous fish predation pressure on Thalassoma pavo populations in marine protected areas",
+      "Thalassoma pavo cleaning behaviour and predation risk on Mediterranean reefs",
+      "Diet of Pomatomus saltatrix in the Mediterranean Sea",
+      "Thalassoma pavo predator list FishBase",
+      "Diet of the painted comber Serranus scriba",
+      "Arculeo diet Serranus scriba Gulf of Palermo",
+      "Pterois miles stomach contents Thalassoma pavo",
+      "Food habits of Serranus scriba in the Gulf of Palermo Italy",
+      "Feeding ecology of Serranus scriba in the Adriatic Sea",
+      "Remains of Thalassoma pavo in stomachs of Mediterranean predators",
+      "Piscivory of Serranus scriba on juvenile reef fishes",
+      "Juvenile Thalassoma pavo mortality caused by predation",
+      "Thalassoma pavo prey of Serranus scriba or Serranus cabrilla",
+      "Diet of the Lessepsian cornetfish Fistularia commersonii in the Mediterranean",
+      "Diet of the Lessepsian barracuda Sphyraena chrysotaenia in the Mediterranean",
+      "Feeding habits of Sphyraena viridensis in the Mediterranean Sea",
+      "Diet of the Lessepsian lizardfish Saurida lessepsianus in the Mediterranean",
+      "Thallassoma pavo in diet of predatory fish",
+      "Ecopath food web model Mediterranean rocky reef Thalassoma pavo predators",
+      "Predators of small wrasses in Mediterranean rocky habitats"
+    ],
+    "question": "All predators of Thalassoma pavo",
+    "topics": [
+      "Biomedicine",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/all-predators-of-thalassoma-pavo-05927d12"
   },
   "/avantages-inconvnients-et-risque-dune-c36b70a7": {
     "answered_at_utc": "2026-12-20T01:06:06.987Z",
@@ -346,6 +598,87 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/can-pain-in-the-temporal-c138fa2c"
+  },
+  "/can-you-search-about-what-9bac7f3d": {
+    "answered_at_utc": "2026-12-20T04:11:13.888Z",
+    "first_seen_utc": "2026-12-20T06:28:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.ssaho.2023.100527",
+        "title": "Role, play, and games: Comparison between role-playing games and role-play in education",
+        "year": 2023
+      },
+      {
+        "doi": "10.1177/1046878116650765",
+        "title": "The Transformative Potential of Role-Playing Games—: From Play Skills to Human Skills",
+        "year": 2016
+      },
+      {
+        "doi": "10.1177/1555412015591900",
+        "title": "Why Video Game Genres Fail",
+        "year": 2015
+      },
+      {
+        "doi": "10.1177/1555412017751803",
+        "title": "Making Sense of Genre: The Logic of Video Game Genre Organization",
+        "year": 2018
+      },
+      {
+        "doi": "10.1155/2013/464685",
+        "title": "Impact of Multiplayer Online Role-Playing Games upon the Psychosocial Well-Being of Adolescents and Young Adults: Reviewing the Evidence",
+        "year": 2013
+      },
+      {
+        "doi": "10.1080/15401383.2023.2239703",
+        "title": "Therapeutically Applied RPGs to Support Adolescent Social Connection and Growth During the COVID-19 Pandemic",
+        "year": 2023
+      },
+      {
+        "doi": "10.1177/1555412006290445",
+        "title": "Live Action Role-Playing Games",
+        "year": 2006
+      },
+      {
+        "doi": "10.3138/ctr.178.006",
+        "title": "Performing the Game: Demystifying Live Action Role-Play (LARP)",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/02614367.2025.2528760",
+        "title": "Monster manuals, Nat 20s, and expression: serious leisure as portrayed in Dungeons and Dragons",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.compcom.2015.09.003",
+        "title": "Identity Performance in Roleplaying Games",
+        "year": 2015
+      },
+      {
+        "doi": "10.1525/si.2004.27.3.333",
+        "title": "Role‐Playing and Playing Roles: The Person, Player, and Persona in Fantasy Role‐Playing",
+        "year": 2004
+      },
+      {
+        "doi": "10.1007/s10209-024-01161-8",
+        "title": "The effect of game playability on avatar identification for mobile role-playing games",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "What is a role-playing game: definition, characteristics, and genres of RPGs",
+      "Origins and history of tabletop role-playing games from wargames to Dungeons and Dragons",
+      "Classification of video game genres and role-playing video game mechanics and narrative",
+      "Psychological effects of playing role-playing games on well-being, identity and social skills",
+      "Live action role-playing LARP as a form of role-playing game characteristics and research",
+      "The emergence and cultural impact of Dungeons and Dragons and the tabletop role-playing game industry",
+      "Defining role-playing games in game studies: what makes an RPG, avatars, character progression and narrative choice"
+    ],
+    "question": "can you search about what is rpg game",
+    "topics": [
+      "Arts"
+    ],
+    "url": "https://sci-bot.ru/can-you-search-about-what-9bac7f3d"
   },
   "/comprehensive-list-of-all-the-908ef73a": {
     "answered_at_utc": "2026-12-20T01:50:07.236Z",
@@ -661,6 +994,123 @@
     ],
     "url": "https://sci-bot.ru/creatinine-accumulates-in-human-body-ee6dea34"
   },
+  "/find-peer-reviewed-empirical-studies-9e87ea8d": {
+    "answered_at_utc": "2026-12-20T02:48:30.977Z",
+    "first_seen_utc": "2026-12-20T06:28:14Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1080/10438599.2025.2464589",
+        "title": "Fueling firm productivity: the role of institutional quality and innovation in a developing economy",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/2157930x.2020.1750143",
+        "title": "The impact of regional institutional quality on firm innovation: evidence from Africa",
+        "year": 2020
+      },
+      {
+        "doi": "10.1093/icc/dty061",
+        "title": "The effects of innovation on employment in developing countries: evidence from enterprise surveys",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/2157930x.2026.2645478",
+        "title": "Unpacking the employment effects of innovation: firm-level evidence from a transitional economy",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s40821-016-0062-4",
+        "title": "Corruption, innovation and firm growth: firm-level evidence from Egypt and Tunisia",
+        "year": 2016
+      },
+      {
+        "doi": "10.1002/gsj.1479",
+        "title": "The role of institutional quality and industry dynamism in explaining firm performance in emerging economies",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/14479338.2020.1758564",
+        "title": "Implications for new product introductions: the moderating impact of institutional development",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.respol.2016.11.008",
+        "title": "Institutions, resources and innovation in East Africa: A firm level approach",
+        "year": 2017
+      },
+      {
+        "doi": "10.1093/icc/dtac006",
+        "title": "Firm innovation in Africa and Latin America: Heterogeneity and country context",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s40812-025-00364-1",
+        "title": "The heterogeneous impact of local institutions on firms. Evidence from the World Bank Enterprise Survey",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.techfore.2023.123027",
+        "title": "Unravelling the innovation puzzle: The interplay between uncertainty, economic institutions, and innovation performance in advanced and developing economies",
+        "year": 2024
+      },
+      {
+        "doi": "10.1108/17422041311299923",
+        "title": "Institutional environment, innovation capacity and firm performance in Russia",
+        "year": 2013
+      },
+      {
+        "doi": "10.1080/14479338.2025.2490566",
+        "title": "The context-dependent role of innovation as a mediator between firm capabilities and performance",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.techfore.2014.09.002",
+        "title": "Do good institutions enhance the effect of technological spillovers on productivity? Comparative evidence from developed and transition economies",
+        "year": 2015
+      },
+      {
+        "doi": "10.1186/s13731-019-0102-2",
+        "title": "Innovation and employment growth: evidence from manufacturing firms in Africa",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s11365-023-00878-x",
+        "title": "Institutions, innovation and performance in Guangdong firms: The role of entrepreneurial orientation and environmental turbulence",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10961-024-10159-6",
+        "title": "Is adversity the mother of innovation? International evidence at the firm level",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "How does institutional quality moderate the relationship between firm innovation and firm growth in developing countries using World Bank Enterprise Surveys?",
+      "Does institutional quality moderate the effect of product and process innovation on firm sales and employment growth in emerging economies? Interaction term evidence from enterprise surveys",
+      "Moderating role of institutional quality and corruption in the relationship between innovation and firm performance: BEEPS firm-level evidence from transition economies",
+      "Does better rule of law and lower corruption strengthen the effect of firm innovation on labour productivity growth? Cross-country firm-level evidence on complementarity between innovation and institutions",
+      "Interaction between innovation and institutional quality indicators on firm-level sales growth estimated with World Bank Enterprise Survey data from developing countries",
+      "When institutions are weak firm innovation becomes a substitute for institutional quality and has a stronger effect on firm growth in emerging economies",
+      "The positive effect of innovation on firm productivity growth is conditional on the quality of institutions evidence from firm-level data in Latin America and the Caribbean",
+      "Innovation and firm growth nexus in Sub-Saharan African manufacturing firms: the moderating effect of corruption, access to finance and business environment obstacles",
+      "Two-stage CDM model with predicted innovation and regional rule of law interaction estimating firm sales growth in developing economies",
+      "Can firm-level innovation substitute for weak formal institutions? Substitutive effect of innovation for institutional voids on firm performance in emerging markets",
+      "Do innovative firms grow faster where governance is better? Interaction effect between firm innovation and country governance quality on firm growth in emerging markets",
+      "Moderating role of institutional quality and government support in the relationship between firm innovation and firm performance in Vietnam SMEs",
+      "Institutional environment, innovation capacity and firm performance in Russia Chadee Roxas",
+      "Goedhuys Srholec technological capabilities institutions and firm productivity developing countries",
+      "Product and process innovation, employment growth and the business environment: evidence from firm-level surveys in developing countries with interaction effects",
+      "Corruption and informality as moderators of the relationship between firm innovation and firm performance in Sub-Saharan Africa firm-level evidence",
+      "Do institutional obstacles moderate the link between innovation and productivity? Heckman selection estimates using Business Environment and Enterprise Performance Survey",
+      "Innovation premium on firm performance is larger in countries with stronger institutional quality: cross-country firm-level evidence from enterprise surveys in emerging economies"
+    ],
+    "question": "Find peer-reviewed empirical studies (journals ranked Q1 or Q2 in SJR; exclude theses, books, and working papers), published 2010–2026, that estimate how institutional quality (rule of law, regulatory quality, control of corruption, or composite or perceived institutional indices) moderates the relationship between firm-level product or process innovation and (a) sales growth, (b) employment growth, or (c) labor productivity growth, using firm-level survey data from developing or emerging economies (preferably World Bank Enterprise Surveys or BEEPS). Prioritize studies that use multi-stage models (CDM, Heckman selection) or predicted innovation. For each study report: authors, year, journal, DOI, sample (countries, waves, N), institutional measure, outcome, estimator, the sign and significance of the innovation × institutions interaction, whether it supports substitution or complementarity, and the exact sentence of the paper stating that result and any call for future research. Flag studies whose findings contradict substitution.",
+    "topics": [
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/find-peer-reviewed-empirical-studies-9e87ea8d"
+  },
   "/find-published-studies-on-the-3cbb9a44": {
     "answered_at_utc": "2026-12-20T02:15:54.470Z",
     "first_seen_utc": "2026-12-20T02:17:40Z",
@@ -741,6 +1191,302 @@
     ],
     "url": "https://sci-bot.ru/find-published-studies-on-the-3cbb9a44"
   },
+  "/igfbp1-expression-and-hepatoma-8abcf936": {
+    "answered_at_utc": "2026-12-20T03:06:12.553Z",
+    "first_seen_utc": "2026-12-20T06:28:14Z",
+    "lang": "zh",
+    "papers": [
+      {
+        "doi": "10.2217/bmm.14.23",
+        "title": "IGFBP1\n            in Epithelial Circulating Tumor Cells as a Potential Response Marker to Selective Internal Radiation Therapy in Hepatocellular Carcinoma",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.tranon.2024.102095",
+        "title": "IGFBP1 promotes the proliferation and migration of lung adenocarcinoma cells through the PPARα pathway",
+        "year": 2024
+      },
+      {
+        "doi": "10.1158/1078-0432.ccr-10-2774",
+        "title": "Insulin-like Growth Factor–Binding Protein-7 Functions as a Potential Tumor Suppressor in Hepatocellular Carcinoma",
+        "year": 2011
+      },
+      {
+        "doi": "10.1038/s41598-018-30047-y",
+        "title": "High-density single cell mRNA sequencing to characterize circulating tumor cells in hepatocellular carcinoma",
+        "year": 2018
+      },
+      {
+        "doi": "10.2147/ott.s249527",
+        "title": "<p>Insulin-Like Growth Factor Binding Protein-2 Promotes Proliferation and Predicts Poor Prognosis in Hepatocellular Carcinoma</p>",
+        "year": 2020
+      },
+      {
+        "doi": "10.3892/ol.2017.5934",
+        "title": "Low expression levels of insulin-like growth factor binding protein-3 are correlated with poor prognosis for patients with hepatocellular carcinoma",
+        "year": 2017
+      },
+      {
+        "doi": "10.1186/1477-7819-12-231",
+        "title": "Expression levels of insulin-like growth factors and receptors in hepatocellular carcinoma: a retrospective study",
+        "year": 2014
+      },
+      {
+        "doi": "10.1038/sj.bjc.6605842",
+        "title": "Insulin-like growth factors and liver cancer risk in male smokers",
+        "year": 2010
+      },
+      {
+        "doi": "10.1002/hep.26997",
+        "title": "Insulin-Like Growth Factor 2 mRNA-Binding Protein 1 (IGF2BP1) Is an Important Protumorigenic Factor in Hepatocellular Carcinoma",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.cellsig.2024.111378",
+        "title": "Cancer-associated fibroblasts promote the progression and chemoresistance of HCC by inducing IGF-1",
+        "year": 2024
+      },
+      {
+        "doi": "10.1002/ijc.25994",
+        "title": "IGFBP7 downregulation is associated with tumor progression and clinical outcome in hepatocellular carcinoma",
+        "year": 2011
+      },
+      {
+        "doi": "10.1111/j.1749-6632.2011.06100.x",
+        "title": "Growth hormone–STAT5 regulation of growth, hepatocellular carcinoma, and liver metabolism",
+        "year": 2011
+      },
+      {
+        "doi": "10.1002/hep.24509",
+        "title": "Impairment of hepatic growth hormone and glucocorticoid receptor signaling causes steatosis and hepatocellular carcinoma in mice",
+        "year": 2011
+      },
+      {
+        "doi": "10.1111/j.1349-7006.2006.00322.x",
+        "title": "High expression of insulin‐like growth factor binding protein‐3 is correlated with lower portal invasion and better prognosis in human hepatocellular carcinoma",
+        "year": 2006
+      },
+      {
+        "doi": "10.1097/md.0000000000017680",
+        "title": "Increased expression of insulin-like growth factor-1 receptor predicts poor prognosis in patients with hepatocellular carcinoma",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "IGFBP1 expression in hepatocellular carcinoma and its prognostic significance",
+      "IGFBP1 downregulated tumor suppressor hepatocellular carcinoma promoter methylation",
+      "Insulin-like growth factor binding protein 1 as a serum biomarker for liver cancer progression and metabolic liver disease",
+      "IGFBP1 inhibits proliferation and migration of hepatocellular carcinoma cells in vitro and suppresses tumor growth in mice",
+      "IGFBP1 expression patterns in liver cancer single-cell RNA sequencing hepatocyte zonation and tumor microenvironment",
+      "insulin-like growth factor binding protein 1 expression is decreased in hepatocellular carcinoma tissue and correlates with patient survival",
+      "IGFBP1 as a hepatokine linking hepatic insulin resistance and metabolic dysfunction to liver cancer risk",
+      "IGFBP1 pan-cancer prognostic biomarker tumor immune infiltration bioinformatics analysis liver hepatocellular carcinoma",
+      "IGFBP1 and response to systemic therapy sorafenib or immunotherapy in hepatocellular carcinoma",
+      "Igfbp1 knockout mice liver tumor development hepatocyte proliferation growth hormone STAT5",
+      "loss of hepatocyte differentiation markers including IGFBP1 in poorly differentiated hepatocellular carcinoma and dedifferentiation",
+      "IGFBP1 gene polymorphism and susceptibility to hepatocellular carcinoma"
+    ],
+    "question": "IGFBP1 expression and hepatoma",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/igfbp1-expression-and-hepatoma-8abcf936"
+  },
+  "/igfbp1-expression-in-ah130-hepatoma-70a566aa": {
+    "answered_at_utc": "2026-12-20T05:00:07.861Z",
+    "first_seen_utc": "2026-12-20T06:28:14Z",
+    "lang": "zh",
+    "papers": [
+      {
+        "doi": "10.1016/j.yexcr.2018.07.002",
+        "title": "Hepatitis B virus suppresses the secretion of insulin-like growth factor binding protein 1 to facilitate anti-apoptotic IGF-1 effects in HepG2 cells",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/0304-3835(95)03858-t",
+        "title": "Interleukin-1 receptor antagonist (IL-1ra) is unable to reverse cachexia in rats bearing an ascites hepatoma (Yoshida AH-130)",
+        "year": 1995
+      },
+      {
+        "doi": "10.1016/0014-5793(91)81102-e",
+        "title": "Remarkably enhanced expression of the type II hexokinase in rat hepatoma cell line AH130",
+        "year": 1991
+      },
+      {
+        "doi": "10.1210/endo-128-6-2693",
+        "title": "Multihormonal Regulation of Insulin-Like Growth Factor-Binding Protein-1 in Rat H4IIE Hepatoma Cells: The Dominant Role of Insulin*",
+        "year": 1991
+      },
+      {
+        "doi": "10.1073/pnas.90.1.272",
+        "title": "Liver-specific expression of human insulin-like growth factor binding protein 1: functional role of transcription factor HNF1 in vivo.",
+        "year": 1993
+      },
+      {
+        "doi": "10.1128/mcb.11.3.1393",
+        "title": "The gene encoding rat insulinlike growth factor-binding protein 1 is rapidly and highly induced in regenerating liver.",
+        "year": 1991
+      },
+      {
+        "doi": "10.1210/endo.132.3.7679969",
+        "title": "Induction of insulin-like growth factor binding protein-1 gene expression in liver of protein-restricted rats and in rat hepatoma cells limited for a single amino acid.",
+        "year": 1993
+      },
+      {
+        "doi": "10.1002/hep.510300520",
+        "title": "Liver-specific and proliferation-induced deoxyribonuclease I hypersensitive sites in the mouse insulin-like growth factor binding protein-1 gene",
+        "year": 1999
+      },
+      {
+        "doi": "10.1016/0304-3835(93)90124-r",
+        "title": "A flow cytometric study of the rat Yoshida AH-130 ascites hepatoma",
+        "year": 1993
+      },
+      {
+        "doi": "10.1111/jog.12078",
+        "title": "Hypoxia alters phosphorylation status of insulin‐like growth factor (<scp>IGF</scp>)‐binding protein‐1 and attenuates biological activities of <scp>IGF</scp>‐<scp>I</scp> in <scp>H</scp>ep<scp>G</scp>2 cell cultures",
+        "year": 2013
+      },
+      {
+        "doi": "10.1210/endo-127-2-789",
+        "title": "Production of the Rat Type 1 Insulin-Like Growth Factor-Binding Protein by Well Differentiated H4EIIC3 Hepatoma Cells: Identification, Purification, and N-Terminal Amino Acid Analysis*",
+        "year": 1990
+      }
+    ],
+    "queries": [
+      "IGFBP1 expression in AH130 hepatoma cell line",
+      "Yoshida AH-130 ascites hepatoma rat cachexia insulin-like growth factor binding protein expression",
+      "insulin-like growth factor binding protein 1 gene silencing and promoter methylation in hepatocellular carcinoma cell lines",
+      "rat ascites hepatoma AH-130 cell line characteristics gene expression alpha-fetoprotein",
+      "hypoxia represses insulin-like growth factor binding protein 1 expression in hepatoma cells via HIF-1",
+      "IGFBP1 downregulation in hepatocellular carcinoma tumor suppressor growth inhibition of hepatoma cells",
+      "hepatic insulin-like growth factor axis gene expression in tumour-bearing cachectic rats liver IGFBP-1",
+      "insulin and glucocorticoid regulation of IGFBP-1 gene transcription in HepG2 human hepatoma cells",
+      "insulin-like growth factor II overexpression hypoglycemia in rats bearing AH-130 hepatoma",
+      "IGFBP-1 gene expression depends on hepatocyte nuclear factor 4 alpha and differentiation status in liver cells",
+      "dedifferentiated rat ascites hepatoma AH-130 lacks liver-specific gene expression albumin HNF4",
+      "low IGFBP1 expression in hepatocellular carcinoma tissue predicts poor prognosis and IGFBP1 inhibits hepatoma cell growth",
+      "amino acid deprivation induces IGFBP-1 expression in hepatoma cells through ATF4 and GCN2",
+      "IGFBP-1 gene expression in rat ascites hepatoma AH-130 cells cultured in vitro Northern blot analysis"
+    ],
+    "question": "igfbp1 expression in ah130 hepatoma cell line",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/igfbp1-expression-in-ah130-hepatoma-70a566aa"
+  },
+  "/in-the-second-year-of-dafc1e29": {
+    "answered_at_utc": "2026-12-20T03:48:20.347Z",
+    "first_seen_utc": "2026-12-20T06:28:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1177/00030651070550030601",
+        "title": "The Anatomy of a Symptom: Concept Development and Symptom Formation in a Four-Year-Old Boy",
+        "year": 2007
+      },
+      {
+        "doi": "10.1080/0803706x.2016.1195516",
+        "title": "Maternal intrusion: Its roots and consequences",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/01062301.2007.10592800",
+        "title": "Sibling rivalry and the structuring of the mind",
+        "year": 2007
+      },
+      {
+        "doi": "10.1017/s1092852900012372",
+        "title": "Psychoanalytic Treatment of a Woman With Anxiety Attacks and Conversion",
+        "year": 1999
+      },
+      {
+        "doi": "10.1080/15228878.2023.2198650",
+        "title": "Working Psychoanalytically with the Family as an Adjunct to Individual Treatment",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/1745-8315.12651",
+        "title": "From somatic pain to psychic pain: The body in the psychoanalytic field",
+        "year": 2018
+      },
+      {
+        "doi": "10.1521/jaap.32.1.91.28332",
+        "title": "Adult Mother–Daughter Relationships: A Review of the Theoretical and Research Literature",
+        "year": 2004
+      },
+      {
+        "doi": "10.1080/02650530802099775",
+        "title": "A MOTHER'S INVESTMENT IN MAINTAINING ILLNESS IN HER CHILD: A PERVERSION OF MOTHERING AND OF WOMEN'S ROLE OF ‘CARING’?",
+        "year": 2008
+      },
+      {
+        "doi": "10.1111/j.2044-8341.1980.tb02555.x",
+        "title": "The sibling and psychotherapy: A review with clinical examples",
+        "year": 1980
+      },
+      {
+        "doi": "10.1521/jaap.2008.36.1.49",
+        "title": "The Challenge of Chronic Pain: A Psychoanalytic Approach",
+        "year": 2008
+      },
+      {
+        "doi": "10.1080/0803706x.2024.2305749",
+        "title": "The poetics of the symptom",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/j.1745-8315.2008.00066.x",
+        "title": "Transference symptom",
+        "year": 2008
+      }
+    ],
+    "queries": [
+      "Can a bodily symptom be developmental in nature, serving a psychic organizing function in psychoanalytic treatment?",
+      "How does psychoanalytic theory understand a mother who insists her ill adult daughter come home instead of supporting her separation and individuation?",
+      "Why does a well sibling feel resentment and blame the ill sibling for upsetting the mother, in psychoanalytic accounts of sibling relations?",
+      "Why does a new somatic symptom emerge in the second year of psychoanalytic treatment as the transference neurosis develops?",
+      "How does unconscious separation guilt or guilt over surpassing the parents produce psychosomatic symptoms and failure to thrive in adulthood?",
+      "How does psychoanalytic family therapy understand the family's need to keep one member in the sick role as an identified patient?",
+      "How do transference interpretation and dream analysis make unconscious fantasy conscious and relieve symptoms?",
+      "How does psychoanalytic literature describe parentification and the adult daughter's burden of protecting her mother's feelings?",
+      "How does the unconscious fantasy of self-sacrifice for the mother keep a patient ill and loyal to family suffering?",
+      "Case report of successful psychoanalytic psychotherapy of an adult woman with chronic bodily pain and enmeshment with her mother",
+      "Does the symptom function as an appeal to the other, a message that must be received and recognised rather than treated?"
+    ],
+    "question": "In the second year of her analysis, a 40-year-old patient developed a new symptom. Her family is intolerant of separation. The symptom manifests as pain and an illness that no one knows how to treat—a condition stemming from neglect by her family, followed by errors made by various physicians. She needs to find a doctor, but her mother tells her, \"If things are that bad, just come home.\" The patient insists that this is not what she needs. Her family offers no help in finding a doctor; instead, they want her to return home so they can \"take care of her\" there—all while providing no assistance in securing medical care. They merely tell her they are \"keeping their fingers crossed\" that she finds someone. Meanwhile, her sister blames the patient for upsetting their mother with her illness. Could this symptom be developmental in nature? Are you aware of any similar cases that had a positive outcome? What can this patient do? What might help her unconscious? And why does her sister harbor such grievances? (Please draw upon psychoanalytic literature.)",
+    "topics": [
+      "Psychology",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/in-the-second-year-of-dafc1e29"
+  },
+  "/in-under-1200-words-compare-562bdd4e": {
+    "answered_at_utc": "2026-12-20T05:32:54.489Z",
+    "first_seen_utc": "2026-12-20T06:28:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jmb.2025.169466",
+        "title": "Protein Kinase A Phosphorylates a Conformationally High-energy State of Raf Kinase Inhibitory Protein",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jmb.2025.169466",
+        "title": "Protein Kinase A Phosphorylates a Conformationally High-energy State of Raf Kinase Inhibitory Protein",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Journal of Molecular Biology 2025 article 169466 with a 2026 corrigendum",
+      "What is the Journal of Molecular Biology article with DOI 10.1016/j.jmb.2025.169466 about?"
+    ],
+    "question": "In under 1,200 words: compare 10.1016/j.jmb.2025.169466 with corrigendum 10.1016/j.jmb.2026.170016. What exactly did the corrigendum change (quote both versions)? In the corrected version, check residue numbering against sequence length, CEST table vs profiles, ModelFree table completeness, stated concentrations, and PDB codes. Distinguish typographical from conclusion-affecting issues. If either version is not retrievable, say which and stop rather than inferring.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/in-under-1200-words-compare-562bdd4e"
+  },
   "/in-under-1200-words-in-a6709074": {
     "answered_at_utc": "2026-12-19T23:49:55.382Z",
     "first_seen_utc": "2026-12-20T02:17:40Z",
@@ -807,6 +1553,265 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/in-under-1200-words-in-a6709074"
+  },
+  "/in-under-1200-words-in-f6116ada": {
+    "answered_at_utc": "2026-12-20T02:22:03.156Z",
+    "first_seen_utc": "2026-12-20T06:28:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.bpc.2025.107411",
+        "title": "Unbiased clustering of residues undergoing synchronous motions in proteins using NMR spin relaxation data",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.bpc.2025.107411",
+        "title": "Unbiased clustering of residues undergoing synchronous motions in proteins using NMR spin relaxation data",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.bpc.2025.107411",
+        "title": "Unbiased clustering of residues undergoing synchronous motions in proteins using NMR spin relaxation data",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s12104-024-10202-5",
+        "title": "The backbone NMR resonance assignments of the stabilized E. coli β clamp",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s12104-024-10196-0",
+        "title": "Solution NMR backbone resonance assignment of the full-length resistance-related calcium-binding protein Sorcin",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.pnmrs.2013.12.001",
+        "title": "Practical aspects of NMR signal assignment in larger and challenging proteins",
+        "year": 2014
+      },
+      {
+        "doi": "10.1515/jib-2007-53",
+        "title": "Duplicate detection of 2D-NMR Spectra",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.str.2013.07.021",
+        "title": "Recommendations of the wwPDB NMR Validation Task Force",
+        "year": 2013
+      },
+      {
+        "doi": "10.1504/ijbra.2006.009765",
+        "title": "Statistical evaluation of NMR backbone resonance assignment",
+        "year": 2006
+      },
+      {
+        "doi": "10.1007/s10858-017-0126-5",
+        "title": "Detecting and accounting for multiple sources of positional variance in peak list registration analysis and spin system grouping",
+        "year": 2017
+      },
+      {
+        "doi": "10.1002/mrc.2347",
+        "title": "Automated compound verification using 2D‐NMR HSQC data in an open‐access environment",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.bpc.2025.107411",
+        "title": "Unbiased clustering of residues undergoing synchronous motions in proteins using NMR spin relaxation data",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Biophysical Chemistry 2025 NMR amide peaks backbone amide assignments protein construct",
+      "Biophysical Chemistry 2025 article 107411 NMR spectroscopy protein construct",
+      "amide peak list of 2D proton-nitrogen correlation spectrum with number of assigned backbone amides per residue in a designed protein construct",
+      "Biophysical Chemistry journal 2025 solid-state NMR chemical shift assignment table of amide resonances in a peptide or protein",
+      "What research articles in Biophysical Chemistry 2025 list amide peaks versus number of residues in the construct?",
+      "completeness of backbone NMR resonance assignments versus number of residues in protein constructs",
+      "automated peak picking artifacts in 2D HSQC spectra duplicate peaks with identical chemical shifts",
+      "BioMagResBank deposition standards validation and reporting of NMR chemical shift assignments completeness",
+      "automated validation and detection of errors in NMR resonance assignment and peak lists",
+      "Biophysical Chemistry 2025 NMR study reporting amide cross-peaks in a two-dimensional correlation spectrum of a protein with supplementary tables"
+    ],
+    "question": "In under 1,200 words: in 10.1016/j.bpc.2025.107411 and its SI, how many amide peaks are listed vs how many residues/expected backbone amides for the construct? In SI Fig. S7a and any peak/correlation tables, are there peak pairs with identical chemical shifts and heights, or identical correlation rows? Quote exact values and counts with locations. If the SI is not retrievable, say so explicitly.",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/in-under-1200-words-in-f6116ada"
+  },
+  "/make-a-comprehensive-review-regarding-c0f020d6": {
+    "answered_at_utc": "2026-12-20T06:04:41.829Z",
+    "first_seen_utc": "2026-12-20T06:28:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1098/rsta.2010.0317",
+        "title": "Are there pre-Quaternary geological analogues for a future greenhouse warming?",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.sedgeo.2010.04.015",
+        "title": "Can humans force a return to a ‘Cretaceous’ climate?",
+        "year": 2011
+      },
+      {
+        "doi": "10.1111/1365-2745.12337",
+        "title": "Forest resilience and tipping points at different spatio‐temporal scales: approaches and challenges",
+        "year": 2015
+      },
+      {
+        "doi": "10.1098/rstb.2013.0263",
+        "title": "Resilience indicators: prospects and limitations for early warnings of regime shifts",
+        "year": 2015
+      },
+      {
+        "doi": "10.1038/ncomms12643",
+        "title": "Ecological constraints increase the climatic debt in forests",
+        "year": 2016
+      },
+      {
+        "doi": "10.1111/geb.13312",
+        "title": "The climatic debt is growing in the understorey of temperate forests: Stand characteristics matter",
+        "year": 2021
+      },
+      {
+        "doi": "10.1002/2017gl072955",
+        "title": "Deforestation effects on Amazon forest resilience",
+        "year": 2017
+      },
+      {
+        "doi": "10.1029/2018pa003379",
+        "title": "Temporal Scaling of Carbon Emission and Accumulation Rates: Modern Anthropogenic Emissions Compared to Estimates of PETM Onset Accumulation",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.earscirev.2013.11.001",
+        "title": "Paleo-CO2 variation trends and the Cretaceous greenhouse climate",
+        "year": 2014
+      },
+      {
+        "doi": "10.1038/s41586-024-07876-1",
+        "title": "A climate threshold for ocean deoxygenation during the Early Cretaceous",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.tree.2013.04.003",
+        "title": "Will plant movements keep up with climate change?",
+        "year": 2013
+      },
+      {
+        "doi": "10.1038/s41559-024-02374-z",
+        "title": "Extinction drives the climate-change-induced reshuffling of forest plant communities",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41558-025-02328-8",
+        "title": "Ambiguity of early warning signals for climate tipping points",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11676-025-01850-x",
+        "title": "Nature’s wake-up call: forest adaptation cannot keep pace with climate change",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10712-020-09604-6",
+        "title": "Early Warning from Space for a Few Key Tipping Points in Physical, Biological, and Social-Ecological Systems",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "How does the rate and magnitude of present-day anthropogenic global warming compare with Cretaceous greenhouse climate warming?",
+      "Declining forest resilience and climatic debt: which early warning indicators can detect an approaching ecosystem tipping point?",
+      "Climatic debt of forest plant communities: thermophilization lags behind climate warming because of dispersal limitation",
+      "Pronounced loss of Amazon rainforest resilience since the early 2000s revealed by critical slowing down in satellite data",
+      "What were atmospheric CO2 concentrations and equatorial sea surface temperatures during the mid-Cretaceous thermal maximum?",
+      "What limits the speed of tree species migration and range shifts under rapid climate change, and can forests keep pace?"
+    ],
+    "question": "Make a comprehensive review regarding this two topic.\n1. What are the main differences between present-day global warming and Cretaceous global warming?\n2. Based on recent declines in forest resilience and slow plant migration (\"climatic debt\"), what indicators would be most effective as an \"early warning system\" before an ecosystem reaches a tipping point?",
+    "topics": [
+      "Earth science",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/make-a-comprehensive-review-regarding-c0f020d6"
+  },
+  "/organizational-change-resistance-power-politics-f3506489": {
+    "answered_at_utc": "2026-12-20T03:11:55.579Z",
+    "first_seen_utc": "2026-12-20T06:28:14Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.5465/amp.2016.0073",
+        "title": "What is Resistance to Change? A Habitus-Oriented Approach",
+        "year": 2017
+      },
+      {
+        "doi": "10.2307/3069434",
+        "title": "POWER DYNAMICS WITHIN TOP MANAGEMENT AND THEIR IMPACTS ON CEO DISMISSAL FOLLOWED BY INSIDE SUCCESSION.",
+        "year": 2002
+      },
+      {
+        "doi": "10.1108/dlo-09-2013-0072",
+        "title": "Nonprofit founders and succession: how to ensure an effective leadership handover",
+        "year": 2013
+      },
+      {
+        "doi": "10.1002/nml.21436",
+        "title": "No room for failure: Investigating board leadership in nonprofit executive transitions",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jvb.2010.05.011",
+        "title": "What keeps people in mentoring relationships when bad things happen? A field study from the protégé's perspective",
+        "year": 2010
+      },
+      {
+        "doi": "10.1177/001872679504800802",
+        "title": "Power and Influence in and Around the Boardroom",
+        "year": 1995
+      },
+      {
+        "doi": "10.1080/135943298398871",
+        "title": "Sources and Uses of Power in the Boardroom",
+        "year": 1998
+      },
+      {
+        "doi": "10.5465/amp.2015.0183",
+        "title": "A Review of the CEO Succession Literature and a Future Research Program",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.leaqua.2012.06.005",
+        "title": "How new leaders affect strategic change following a succession event: A critical review of the literature",
+        "year": 2012
+      },
+      {
+        "doi": "10.1002/smj.1945",
+        "title": "When the former ceo stays on as board chair: effects on successor discretion, strategic change, and performance",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.bushor.2022.09.001",
+        "title": "Revisiting resistance to change and how to manage it: What has been learned and what organizations need to do",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "How do power and organizational politics shape employee resistance to organizational change?",
+      "CEO succession and power dynamics in the top management team after leadership transition",
+      "Founder transition and executive succession in nonprofit organizations",
+      "Negative mentoring experiences and the separation phase of mentoring relationships",
+      "How do non-executive directors exercise power and influence on boards of directors?",
+      "A review of the CEO succession literature and a future research program power contests",
+      "How do newly appointed leaders consolidate power and build coalitions to overcome resistance during post-succession strategic change?",
+      "When the former CEO stays on as board chair effects on successor discretion and strategic change"
+    ],
+    "question": "organizational change resistance power politics leadership succession power top management team nonprofit founder transition executive succession mentoring negative experiences separation phase protégé board of directors power influence non-executive directors",
+    "topics": [
+      "Humanities",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/organizational-change-resistance-power-politics-f3506489"
   },
   "/puis-je-rgler-des-problmes-b4bd165f": {
     "answered_at_utc": "2026-12-20T02:14:41.222Z",
@@ -900,6 +1905,312 @@
     "question": "puis-je régler des problèmes de santé (fibrose, maladie de lapeyronie, sarcoidose cardiaque, dépression...) en réalisant une cure de jus de fruits et légumes (juice fast) pendant plusieurs mois voire un an ?",
     "topics": [],
     "url": "https://sci-bot.ru/puis-je-rgler-des-problmes-b4bd165f"
+  },
+  "/quantum-computational-advantage-conditioned-on-d6c7d998": {
+    "answered_at_utc": "2026-12-20T05:47:27.462Z",
+    "first_seen_utc": "2026-12-20T06:28:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s11704-023-3130-9",
+        "title": "Quantum speedup and limitations on matroid property problems",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11128-025-04689-7",
+        "title": "Exponential speedup of quantum algorithms for the pathfinding problem",
+        "year": 2025
+      },
+      {
+        "doi": "10.1063/1.3567462",
+        "title": "Efficient Quantum Algorithm for NPC and EXPTIME Problems",
+        "year": 2011
+      },
+      {
+        "doi": "10.1145/3188745.3188938",
+        "title": "More consequences of falsifying SETH and the orthogonal vectors conjecture",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s00453-022-01066-z",
+        "title": "Quantum Meets Fine-Grained Complexity: Sublinear Time Quantum Algorithms for String Problems",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s11128-023-03889-3",
+        "title": "Quantum advantage in deciding NP-complete problems",
+        "year": 2023
+      },
+      {
+        "doi": "10.1145/3456807",
+        "title": "Approximating Edit Distance in Truly Subquadratic Time: Quantum and MapReduce",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/focs.2004.54",
+        "title": "Quantum Walk Algorithm for Element Distinctness",
+        "year": null
+      },
+      {
+        "doi": "10.1145/2422436.2422474",
+        "title": "Adversary lower bound for the k-sum problem",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/s00453-016-0267-z",
+        "title": "Quantum Algorithm for Triangle Finding in Sparse Graphs",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s00453-022-01092-x",
+        "title": "Near-Optimal Quantum Algorithms for String Problems",
+        "year": 2023
+      },
+      {
+        "doi": "10.1142/s0219749909005572",
+        "title": "TIGHT QUANTUM BOUNDS FOR COMPUTATIONAL GEOMETRY PROBLEMS",
+        "year": 2009
+      },
+      {
+        "doi": "10.1145/1806689.1806772",
+        "title": "Towards polynomial lower bounds for dynamic problems",
+        "year": 2010
+      },
+      {
+        "doi": "10.1145/3442352",
+        "title": "Fine-Grained Reductions from Approximate Counting to Decision",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "Quantum speedup conditional on the Strong Exponential Time Hypothesis for problems like Orthogonal Vectors",
+      "The Quantum Strong Exponential Time Hypothesis and its implications for quantum algorithms",
+      "Fine-grained complexity conditional lower bounds based on SETH and the Orthogonal Vectors conjecture",
+      "Quantum algorithms cannot overcome SETH-based fine-grained lower bounds for string problems",
+      "Sublinear time quantum algorithms for string problems beating SETH based lower bounds",
+      "On the quantum complexity of closest pair and related problems",
+      "A framework of quantum strong exponential time hypotheses quantum orthogonal vectors conjecture",
+      "We show that under the Strong Exponential Time Hypothesis no quantum algorithm can solve edit distance faster than quadratic time",
+      "quantum algorithm for the 3SUM problem faster than the 3SUM conjecture",
+      "bichromatic closest pair problem quantum algorithm element distinctness quantum walk lower bound",
+      "We define a quantum analogue of the strong exponential time hypothesis and prove quantum lower bounds for k-SAT and orthogonal vectors",
+      "Fine-grained complexity theory survey of conditional lower bounds under SETH APSP and 3SUM conjectures",
+      "how quantum computing affects fine-grained complexity conjectures based on SETH",
+      "We prove a quantum lower bound for the closest pair problem assuming the orthogonal vectors conjecture",
+      "quantum algorithm for all-pairs shortest paths and negative triangle fine-grained complexity speedup",
+      "doctoral thesis on fine-grained complexity and quantum algorithms conditional lower bounds",
+      "whether fine-grained complexity lower bounds are robust in the quantum setting and can be circumvented by quantum algorithms",
+      "optimal quantum algorithm for the longest common substring problem sublinear time",
+      "Quantum 3SUM hypothesis and conditional optimality of quantum quadratic speedups for computational geometry problems",
+      "quantum fine-grained complexity survey of quantum time lower bounds for problems in P"
+    ],
+    "question": "Quantum computational advantage conditioned on fine-grained hypotheses (SETH, Orthogonal Vectors, 3SUM)\nAlready have: none listed.\n(1) Which quantum-advantage or supremacy statements are proved conditional on the Strong Exponential Time Hypothesis, the Orthogonal Vectors conjecture or the 3SUM conjecture?\n(2) Which such statements would fail if one of these hypotheses failed, according to the papers themselves?\nCounts as an answer: a theorem with its hypothesis named.\nOutput rules: (A) answer each sub-question FOUND (exact citation + theorem/section/page + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 530 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English; (F) search arXiv preprints as well as journals, and name the databases you searched.",
+    "topics": [
+      "Computer science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/quantum-computational-advantage-conditioned-on-d6c7d998"
+  },
+  "/role-research-librarian-process-chemistry-8207138b": {
+    "answered_at_utc": "2026-12-20T03:00:35.222Z",
+    "first_seen_utc": "2026-12-20T06:28:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1271/bbb1961.52.589",
+        "title": "Single-step synthesis of 5-(.BETA.-methylthioethyl)hydantoin from acrolein cyanohydrin and acrolein.",
+        "year": 1988
+      },
+      {
+        "doi": "10.1016/s0022-0248(98)01015-x",
+        "title": "Polymorphism, morphologies and bulk densities of DL-methionine agglomerate crystals",
+        "year": 1999
+      },
+      {
+        "doi": "10.1039/c9ce00009g",
+        "title": "Tuning crystallization and stability of the metastable polymorph of <scp>dl</scp>-methionine by a structurally similar additive",
+        "year": 2019
+      },
+      {
+        "doi": "10.1039/d3gc03826b",
+        "title": "Methionine and its hydroxy analogues: the paths toward their sustainable chemical synthesis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1021/ie902032n",
+        "title": "Solubility of CO2 in Aqueous Solutions of Methionine and in Aqueous Solutions of (K2CO3 and Methionine)",
+        "year": 2010
+      },
+      {
+        "doi": "10.1002/aic.16270",
+        "title": "Determination and correlation of temperature and <scp>pH</scp> value dependent solubility of <scp>dl</scp>‐methionine",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/08927022.2024.2399149",
+        "title": "DFT Study on Bucherer–Bergs multicomponent synthesis of hydantoins",
+        "year": 2024
+      },
+      {
+        "doi": "10.1039/p29780000493",
+        "title": "Kinetics and mechanism of hydantoic ring opening. The alkaline hydrolysis of 3-arylimidazolidine-2,4-diones to 5-arylhydantoic acids",
+        "year": 1978
+      },
+      {
+        "doi": "10.1007/s00253-014-6156-y",
+        "title": "Methionine production—a critical review",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.biotechadv.2004.08.005",
+        "title": "Methionine production by fermentation",
+        "year": 2005
+      },
+      {
+        "doi": "10.1021/je700699u",
+        "title": "Physiochemical Properties of Several Aqueous Potassium Amino Acid Salts",
+        "year": 2008
+      },
+      {
+        "doi": "10.1021/ie0206002",
+        "title": "Equilibrium Solubility of CO2 in Aqueous Potassium Taurate Solutions:  Part 1. Crystallization in Carbon Dioxide Loaded Aqueous Salt Solutions of Amino Acids",
+        "year": 2003
+      },
+      {
+        "doi": "10.1021/je9001834",
+        "title": "Solubility and Metastable Zone Width of the Methionine Enantiomers and Their Mixtures in Water",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/s0016-0032(31)90008-2",
+        "title": "Synthetic methionine",
+        "year": 1931
+      }
+    ],
+    "queries": [
+      "DL-methionine synthesis via 5-(2-methylthioethyl)hydantoin hydrolysis with potassium carbonate",
+      "Bucherer-Bergs reaction methional methylthiopropanal hydantoin methionine industrial process",
+      "Willke methionine production by fermentation and chemical synthesis review amino acids",
+      "crystallization of DL-methionine polymorphs alpha beta form bulk density foaming suppression additives",
+      "potassium methioninate carbon dioxide neutralization precipitation methionine potassium bicarbonate recovery",
+      "methionine production critical review industrial chemical routes hydantoin potassium carbonate process",
+      "hydrolysis kinetics of 5-substituted hydantoin to amino acid in alkaline carbonate solution",
+      "Kalnik methionine enzymatic synthesis hydantoinase carbon dioxide ammonia",
+      "solubility of DL-methionine in aqueous potassium carbonate and potassium bicarbonate salt solutions for process design",
+      "Kalnik hydantoinase production of methionine from 5-(2-methylthioethyl)hydantoin biocatalysis",
+      "Ullmann's Encyclopedia industrial chemistry methionine production hydantoin process Degussa",
+      "patent process for preparing methionine by hydrolyzing 5-(2-methylthioethyl)hydantoin with potassium carbonate and recycling potassium bicarbonate",
+      "Bucherer-Bergs reaction mechanism kinetics hydantoin formation aldehyde hydrogen cyanide ammonium carbonate",
+      "alkaline hydrolysis of hydantoin ring to amino acid salt mechanism kinetics ammonia evolution",
+      "Willke methionine production a critical review Applied Microbiology Biotechnology 2014",
+      "reaction crystallization of DL-methionine by CO2 neutralization of potassium methioninate in a bubble column",
+      "salt-free methionine process potassium carbonate cycle avoiding sulfate byproduct hydantoin hydrolysis ammonia carbon dioxide stripping",
+      "techno-economic and environmental assessment of DL-methionine production processes carbon footprint",
+      "carbon dioxide as acidulant for reaction crystallization of amino acids from their potassium salts avoiding sulfate",
+      "ammonia and carbon dioxide removal by stripping during alkaline hydantoin hydrolysis to amino acid salt process design",
+      "carbonate mediated hydrolysis of hydantoin to amino acid in water green chemistry avoiding sodium hydroxide",
+      "5-(2-methylthioethyl)hydantoin MTEH solubility crystal structure DL-methionine hydantoin intermediate properties",
+      "process simulation and design of a methionine plant hydantoin route with recycle of potassium carbonate and bicarbonate"
+    ],
+    "question": "ROLE: Research librarian + process-chemistry analyst. Never invent references.\n\nROUTE (only this): DL-methionine via MMP + HCN + NH3/CO2 -> 5-(2-methylthioethyl)hydantoin (Bucherer-Bergs) -> hydrolysis in aqueous K2CO3/KHCO3 (NH3, CO2 released) -> potassium methioninate -> CO2 neutralization/crystallization -> KHCO3-rich mother liquor recycled with purge (\"potassium carbonate cycle\", Degussa/Evonik).\nEXCLUDE: NaOH/H2SO4 hydrolysis, HMTBA/MHA, Strecker/aminonitrile, amidocarbonylation, fermentation (comparison only).\n\nON-ROUTE = paper matches >=2 markers: (1) MMP/methional or MTEH/\"methionine hydantoin\"; (2) K2CO3/KHCO3 hydrolysis; (3) CO2 liberation of methionine from methioninate; (4) mother-liquor recycle/purge/NH3-CO2 loops; (5) crystallization issues of this stream (foaming, bulk density, additives, alpha/beta polymorphs). One marker = \"adjacent\".\n\nSEARCH: Scopus, Web of Science, ACS, RSC, Wiley, ScienceDirect, Springer, MDPI, Google Scholar; patents for leads only.\nStrings:\n- methionine AND hydantoin AND (hydrolysis OR saponification)\n- \"methionine hydantoin\" OR MTEH\n- \"potassium carbonate process\" AND methionine\n- methioninate AND (carbonation OR CO2 OR neutralization)\n- methionine AND (crystallization OR polymorph OR \"bulk density\" OR foaming) AND potassium\n- \"Bucherer-Bergs\" AND (methional OR \"methylthiopropanal\")\n- methionine AND potassium AND (solubility OR equilibria)\n- hydantoin hydrolysis kinetics carbonate\nAlso chain citations from Willke (2014), Calderon-Ardila et al. (2024), Kalnik et al. (2021).\n\nTIERS: T1 journal article, T2 review, T3 reference work/chapter, T4 patent (never \"peer-reviewed\"), T5 other (exclude).\nVERIFY each T1/T2 via DOI/publisher page: authors, title, journal, year, vol/pages, DOI. If unopened, mark \"unverified\" and don't describe contents.\n\nOUTPUT:(1) table: Tier | APA reference | Markers met | Stage (A hydantoin, B hydrolysis, C carbonation, D recycle) | Key data | Verified?(2) coverage map: peer-reviewed vs patent-only stages;(3) gaps + 5 follow-up strings;(4) patent lead",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/role-research-librarian-process-chemistry-8207138b"
+  },
+  "/solketeal-and-solketacetin-as-fuel-97423316": {
+    "answered_at_utc": "2026-12-20T03:37:03.226Z",
+    "first_seen_utc": "2026-12-20T06:28:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/ef9015735",
+        "title": "Glycerin Derivatives as Fuel Additives: The Addition of Glycerol/Acetone Ketal (Solketal) in Gasolines",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.fuel.2019.02.098",
+        "title": "Glycerol to renewable fuel oxygenates. Part I: Comparison between solketal and its methyl ether",
+        "year": 2019
+      },
+      {
+        "doi": "10.21577/0103-5053.20170217",
+        "title": "Continuous Synthesis of a Green Fuel Additive Mixture with Highest Quantities of Solketalacetin and Solketal and Lowest Amount of Diacetin from Biodiesel-Derived Glycerol",
+        "year": 2017
+      },
+      {
+        "doi": "10.1021/ef800477m",
+        "title": "New Class of Acetal Derived from Glycerin as a Biodiesel Fuel Component",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.fuproc.2012.12.017",
+        "title": "Synthesis and testing of glycerol ketals as components for diesel fuel",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.applthermaleng.2017.06.064",
+        "title": "Performance and emission characteristics of solketal-gasoline fuel blend in a vehicle with spark ignition engine",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s42452-020-04073-3",
+        "title": "Study of performance parameters and emissions of four stroke CI engine using solketal-biodiesel blends",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/01932691.2025.2488445",
+        "title": "Solketal-diesel nanoemulsion as fuel for diesel engine: a study on the emulsion stability, engine performance, and emission characteristics",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.fuproc.2014.05.027",
+        "title": "Performance and emission characteristics of diesel engine powered with diesel–glycerol derivatives blends",
+        "year": 2014
+      },
+      {
+        "doi": "10.3390/catal8120595",
+        "title": "Acetalization Catalysts for Synthesis of Valuable Oxygenated Fuel Additives from Glycerol",
+        "year": 2018
+      },
+      {
+        "doi": "10.1021/acs.energyfuels.6b01992",
+        "title": "Measuring the Density, Viscosity, Surface Tension, and Refractive Index of Binary Mixtures of Cetane with Solketal, a Novel Fuel Additive",
+        "year": 2016
+      },
+      {
+        "doi": "10.1021/acsomega.5c12056",
+        "title": "Drop-In Capability of Solketal in Diesel and Gasoline Fuels Containing Biodiesel, HVO, Fossil Diesel, and Gasoline Based on Standard Physical and Chemical Fuel Properties",
+        "year": 2026
+      },
+      {
+        "doi": "10.1021/ef100406b",
+        "title": "Effects of Triacetin on Biodiesel Quality",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.rser.2016.05.013",
+        "title": "Glycerol acetals and ketals as possible diesel additives. A review of their synthesis protocols",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "Solketal as a biofuel additive for diesel and gasoline improving octane number and reducing emissions",
+      "Solketacetin glycerol derivative additive for diesel fuel properties",
+      "What is solketacetin and how does it perform as an oxygenated fuel additive in blends?",
+      "Solketal and triacetin as oxygenated additives in biodiesel and diesel blends improving cold flow properties and reducing emissions",
+      "Acetylation of solketal to solketal acetate as oxygenated diesel fuel bioadditive improving cetane and lubricity",
+      "Solketalacetin derived from glycerin as biodiesel fuel component properties viscosity density cold flow",
+      "Recent review of glycerol-derived oxygenated fuel additives solketal triacetin and their effect on diesel blending properties cetane number and emissions",
+      "Solketal has a low cetane number which limits its blending ratio in diesel fuel and requires emulsification",
+      "Solketalacetin as biodiesel additive improves viscosity pour point oxidation stability compared to triacetin",
+      "Simultaneous acetylation and ketalization of glycerol to produce solketalacetin and solketal fuel additives over solid acid catalysts"
+    ],
+    "question": "solketeal and solketacetin as fuel additive",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/solketeal-and-solketacetin-as-fuel-97423316"
   },
   "/structure-a-termpaper-about-haunting-85d0c5e0": {
     "answered_at_utc": "2026-12-20T00:46:34.469Z",
@@ -1058,6 +2369,141 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-citing-claims-a25eb4a5"
+  },
+  "/verify-4-verbatim-claims-from-0236a666": {
+    "answered_at_utc": "2026-12-20T05:51:16.200Z",
+    "first_seen_utc": "2026-12-20T06:28:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/bi00186a037",
+        "title": "Structure and Orientation of the Transmembrane Domain of Glycophorin A in Lipid Bilayers",
+        "year": 1994
+      },
+      {
+        "doi": "10.1016/s0006-3495(97)78279-1",
+        "title": "Transmembrane four-helix bundle of influenza A M2 protein channel: structural implications from helix tilt and orientation",
+        "year": 1997
+      },
+      {
+        "doi": "10.1021/bi982062w",
+        "title": "Assembly of G Protein-Coupled Receptors from Fragments:  Identification of Functional Receptors with Discontinuities in Each of the Loops Connecting Transmembrane Segments",
+        "year": 1999
+      },
+      {
+        "doi": "10.1002/(sici)1097-0282(199811)46:6<343::aid-bip1>3.0.co;2-l",
+        "title": "Structure of segments of a G protein-coupled receptor: CD and NMR analysis of thesaccharomyces cerevisiae tridecapeptide pheromone receptor",
+        "year": 1998
+      },
+      {
+        "doi": "10.1016/s0006-3495(97)78279-1",
+        "title": "Transmembrane four-helix bundle of influenza A M2 protein channel: structural implications from helix tilt and orientation",
+        "year": 1997
+      }
+    ],
+    "queries": [],
+    "question": "Verify 4 verbatim claims from Valentine et al. (2001) (10.1002/1097-0282(20011005)59:4<243::AID-BIP1021>3.0.CO;2-H) against ONLY the 4 DOIs below. Do NOT search or read 10.1002/1097-0282(20011005)59:4<243::AID-BIP1021>3.0.CO;2-H. For each: (a) verdict (Supported, Partially supported, Contradicted, Misattributed), (b) verbatim quotes + section/page, (c) what source reports (or UNREADABLE IN FULL).\n\n1. p.244 — Smith et al. (1994), 10.1021/bi00186a037:\n\"Structural details of several membrane proteins have been elucidated by solid state NMR experiments on oriented lipid bilayer samples. These include ... mellitin, a pore forming peptide,11\"\n\n2. p.244 — Kovacs & Cross (1997), 10.1016/S0006-3495(97)78279-1:\n\"The orientation of the four helical bundle of the M2 protein channel of influenza A was found to have a 30° tilt relative to the bilayer.6\"\n\n3. p.244 — Martin et al. (1999), 10.1021/bi982062w:\n\"The naturally occurring Cys in position 252 has been changed to Ala to eliminate disulfide formation during biophysical studies. The intact mutant receptor with the Cys to Ala replacement is functional in signal transduction.14\"\n\n4. p.251 & p.252 — Arshava et al. (1998), 10.1002/(SICI)1097-0282(199811)46:6<343::AID-BIP1>3.0.CO;2-L:\np.251: \"The solution NMR structure of the M6(252–269, C252A) peptide has been solved in a TFE/water (80%:20%) solvent system.39\" vs p.252: \"in 20% aqueous TFE\".",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-0236a666"
+  },
+  "/verify-4-verbatim-claims-from-38dd2df0": {
+    "answered_at_utc": "2026-12-20T03:41:39.847Z",
+    "first_seen_utc": "2026-12-20T06:28:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1006/jmbi.1998.1640",
+        "title": "Folding of β-sheet membrane proteins: a hydrophobic hexapeptide model",
+        "year": 1998
+      },
+      {
+        "doi": "10.1073/pnas.95.25.14664",
+        "title": "Fractionation factors and activation energies for exchange of the low barrier hydrogen bonding proton in peptidyl trifluoromethyl ketone complexes of chymotrypsin",
+        "year": 1998
+      },
+      {
+        "doi": "10.1021/bi972039v",
+        "title": "NMR Studies of the Role of Hydrogen Bonding in the Mechanism of Triosephosphate Isomerase",
+        "year": 1997
+      },
+      {
+        "doi": "10.1038/nsb0696-522",
+        "title": "Hydrogen bonding and equilibrium isotope enrichment in histidine-containing proteins",
+        "year": 1996
+      },
+      {
+        "doi": "10.1038/nsb0696-522",
+        "title": "Hydrogen bonding and equilibrium isotope enrichment in histidine-containing proteins",
+        "year": 1996
+      },
+      {
+        "doi": "10.1038/nsb0696-522",
+        "title": "Hydrogen bonding and equilibrium isotope enrichment in histidine-containing proteins",
+        "year": 1996
+      }
+    ],
+    "queries": [],
+    "question": "Verify 4 verbatim claims from Veglia et al. (2002) (10.1016/s0006-3495(02)75564-1) against ONLY the 4 DOIs below. Do NOT search or read 10.1016/s0006-3495(02)75564-1. For each: (a) verdict (Supported, Partially supported, Contradicted, Misattributed), (b) verbatim quotes + section/page, (c) what source reports (or UNREADABLE IN FULL).\n\n1. p.2181 — Wimley et al. (1998), 10.1006/jmbi.1998.1640:\n\"Our finding that there are 16 residues in the transmembrane helix is in agreement with those of Wimley and others (1998) who report 16 as a critical number for the formation of a transmembrane α-helix.\"\n\n2. p.2179 — Lin et al. (1998), 10.1073/pnas.95.25.14664:\n\"As with the fractionation factors (Lin et al., 1998), upon increasing the temperature over a range from 35°C to 65°C, the values for the exchange factors first decrease and then increase.\"\n\n3. p.2180 — Harris et al. (1997), 10.1021/bi972039v:\n\"The inverse temperature dependence is biphasic. To determine the calorimetric enthalpy, the same approximation used in the determination of the activation energy for kinetic exchange is used (Harris et al., 1997; Harris and Mildvan, 1999).\"\n\n4. p.2179 — Bowers & Klevit (1996), 10.1038/nsb0696-522:\n\"The mean value of χ ranges from 0.75 at 35°C to 1.4 at 55°C, which is significantly larger than the fractionation factors measured for random coil polypeptides (Bowers and Klevit, 1996).\"",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-38dd2df0"
+  },
+  "/verify-4-verbatim-claims-from-6cef6c85": {
+    "answered_at_utc": "2026-12-20T06:09:05.478Z",
+    "first_seen_utc": "2026-12-20T06:28:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/acs.analchem.7b04922",
+        "title": "Expanding the Coverage of the Metabolome with Nitrogen-Based NMR",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s12104-021-10050-7",
+        "title": "NMR 1H, 13C, 15N backbone resonance assignments of the T35S and oncogenic T35S/Q61L mutants of human KRAS4b in the active, GppNHp-bound conformation",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.jmr.2021.107002",
+        "title": "Chirp pulse sequences for broadband\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" altimg=\"si37.svg\">\n                      <mml:mrow>\n                        <mml:mi>π</mml:mi>\n                      </mml:mrow>\n                    </mml:math>\n                    rotation",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.copbio.2016.08.001",
+        "title": "The future of NMR-based metabolomics",
+        "year": 2017
+      },
+      {
+        "doi": "10.1021/acs.analchem.7b04922",
+        "title": "Expanding the Coverage of the Metabolome with Nitrogen-Based NMR",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s12104-021-10050-7",
+        "title": "NMR 1H, 13C, 15N backbone resonance assignments of the T35S and oncogenic T35S/Q61L mutants of human KRAS4b in the active, GppNHp-bound conformation",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.jmr.2021.107002",
+        "title": "Chirp pulse sequences for broadband\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" altimg=\"si37.svg\">\n                      <mml:mrow>\n                        <mml:mi>π</mml:mi>\n                      </mml:mrow>\n                    </mml:math>\n                    rotation",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.copbio.2016.08.001",
+        "title": "The future of NMR-based metabolomics",
+        "year": 2017
+      }
+    ],
+    "queries": [],
+    "question": "Verify 4 verbatim claims from Manu et al. (2025) (10.1039/d5an00074b) against ONLY the 4 DOIs below. Do NOT search or read 10.1039/d5an00074b. For each: (a) verdict (Supported, Partially supported, Contradicted, Misattributed), (b) verbatim quotes + section/page, (c) what source reports (or UNREADABLE IN FULL).\n\n1. p.1856 — Bhinderwala et al. (2018), 10.1021/acs.analchem.7b04922:\n\"It has been estimated that more than 40% of metabolites contain nitrogen-bearing chemical moieties.5\"\n\n2. p.1857 — Sharma et al. (2022), 10.1007/s12104-021-10050-7:\n\"Cloning, overexpression, and purification of the recombinant NRAS(1–169)Q61R were conducted as previously reported.9–11\"\n\n3. p.1857–1860 — Sarkar et al. (2021), 10.1016/j.jmr.2021.107002:\np.1857–1858: \"a CHIRP pulse (Crp20,1,40.1),17 a composite CHIRP pulse (Crp60comp.4),17\"; p.1860: \"Although adiabatic or CHIRP pulses can perform high-fidelity inversion, they are generally less suitable for spin refocusing.17\"\n\n4. p.1859 — Markley et al. (2017), 10.1016/j.copbio.2016.08.001:\n\"The library of metabolites detectable through NMR spectroscopy is continually growing, now containing over 1500 identifiable analytes, with many more yet identified.18\"",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-6cef6c85"
   },
   "/what-are-the-physical-chemical-eb2bb46d": {
     "answered_at_utc": "2026-12-19T23:37:29.152Z",
@@ -1399,5 +2845,319 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/what-helps-women-clear-hpv-56a21089"
+  },
+  "/what-is-local-guide-64be0f89": {
+    "answered_at_utc": "2026-12-20T05:16:15.057Z",
+    "first_seen_utc": "2026-12-20T06:28:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1093/ccc/tcad018",
+        "title": "Support local: Google Maps’ local guides platform, spatial power and constructions of “the local”",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/00343404.2021.1910229",
+        "title": "Powering the local review engine at Yelp and Google: intensive and extensive approaches to crowdsourcing spatial data",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/09669581003615590",
+        "title": "Social mediation in remote developing world tourism locations – the significance of social ties between local guides and host communities in sustainable tourism development",
+        "year": 2010
+      },
+      {
+        "doi": "10.1080/13683500408667996",
+        "title": "Including the Outsiders: The Contribution of Guides to Integrated Heritage Tourism Management in Cusco, Southern Peru",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/j.chb.2021.107042",
+        "title": "Engaging voluntary contributions in online review platforms: The effects of a hierarchical badges system",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/978-3-031-76365-6_12",
+        "title": "Content-And-Review Platform Engagement of End-Users and Local Businesses – An Explorative Analysis Based on Google Maps Data",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/13683500.2024.2376889",
+        "title": "The post-pandemic era tourist guiding: evidence from professional tourist guides",
+        "year": 2024
+      },
+      {
+        "doi": "10.1145/3173574.3173839",
+        "title": "Defining and Predicting the Localness of Volunteered Geographic Information using Ground Truth Data",
+        "year": 2018
+      },
+      {
+        "doi": "10.1145/2141512.2141541",
+        "title": "Local experts and online review sites",
+        "year": 2012
+      },
+      {
+        "doi": "10.1177/13548565231200827",
+        "title": "‘Come support the locals!’: mediating peripheral spaces on Google maps via user-generated content",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "What is a local guide and how do local guides contribute reviews and local knowledge in crowdsourced mapping platforms?",
+      "What role do local tour guides play in tourism experiences, place interpretation and sustainable destinations?",
+      "What motivates Google Local Guides to contribute unpaid reviews and how does the level and badge gamification system work?"
+    ],
+    "question": "What is local guide?",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/what-is-local-guide-64be0f89"
+  },
+  "/when-insecticides-stop-working-the-563030ab": {
+    "answered_at_utc": "2026-12-20T05:57:43.967Z",
+    "first_seen_utc": "2026-12-20T06:28:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s10340-025-01895-1",
+        "title": "Insecticide resistance in mosquitoes: molecular mechanisms, management, and alternatives",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11356-023-29271-5",
+        "title": "Recent insights into pesticide resistance mechanisms in Plutella xylostella and possible management strategies",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.pestbp.2025.106832",
+        "title": "Challenges in insecticide resistance management: Implications of alternating selection in the yellow fever mosquito, Aedes aegypti",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.pestbp.2021.104925",
+        "title": "Insecticide resistance in the Cydia pomonella (L): Global status, mechanisms, and research directions",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.cub.2025.09.022",
+        "title": "Symbiotic bacteria mediate chemical-insecticide resistance but enhance the efficacy of a biological insecticide in diamondback moth",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jare.2025.02.027",
+        "title": "Cuticle thickening mediates insecticide penetration resistance in Spodoptera litura",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/s2542-5196(24)00232-8",
+        "title": "The effect of next-generation, dual-active-ingredient, long-lasting insecticidal net deployment on insecticide resistance in malaria vectors in Benin: results of a 3-year, three-arm, cluster-randomised, controlled trial",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41598-025-34493-3",
+        "title": "Chlorfenapyr bednets effectively overcome pyrethroid resistance escalation in highly resistant Anopheles malaria vectors in Uganda",
+        "year": 2026
+      },
+      {
+        "doi": "10.1093/jee/toac183",
+        "title": "Global Patterns of Insect Resistance to Transgenic Bt Crops: The First 25 Years",
+        "year": 2023
+      },
+      {
+        "doi": "10.1603/ec13458",
+        "title": "Defining Terms for Proactive Management of Resistance to Bt Crops and Pesticides",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/b978-0-12-823787-8.00008-8",
+        "title": "Major issues in insect resistance management",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Insecticide resistance mechanisms and management strategies in insect pests",
+      "Symbiotic bacteria mediate chemical insecticide resistance in diamondback moth",
+      "Malaria vector resistance to new insecticide classes clothianidin chlorfenapyr broflanilide dual active ingredient bed nets",
+      "Global status of resistance to Bt transgenic crops in field populations of insect pests and refuge strategy",
+      "Economic and global burden of insecticide resistance and its impact on crop protection and public health"
+    ],
+    "question": "When Insecticides Stop Working: The Growing Challenge of Insecticide Resistance",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/when-insecticides-stop-working-the-563030ab"
+  },
+  "/world-making-with-malay-indonesian-519bc1ce": {
+    "answered_at_utc": "2026-12-20T05:22:49.392Z",
+    "first_seen_utc": "2026-12-20T06:28:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1163/24519197-00000013",
+        "title": "Cultural Geographies of the Malay World",
+        "year": 2016
+      },
+      {
+        "doi": "10.1163/22134379-90003313",
+        "title": "Access to Malay manuscripts",
+        "year": 1987
+      },
+      {
+        "doi": "10.1017/s0022463420000260",
+        "title": "Recent publications on Indonesian manuscripts",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/13639810500282417",
+        "title": "The spirit of Langkasuka? Illuminated manuscripts from the East Coast of the Malay Peninsula",
+        "year": 2005
+      },
+      {
+        "doi": "10.1080/2331186x.2025.2556891",
+        "title": "Cultural transformation: religious moderation from manuscripts heritage to living tradition in Indonesia and Malaysia",
+        "year": 2025
+      },
+      {
+        "doi": "10.1177/0340035205054881",
+        "title": "The Manuscript and the Internet: digital repatriation of cultural heritage",
+        "year": 2005
+      },
+      {
+        "doi": "10.1355/sj27-1a",
+        "title": "“Mine, Yours or Ours?”:The Indonesia-Malaysia Disputes over Shared Cultural Heritage",
+        "year": 2012
+      },
+      {
+        "doi": "10.1080/13639811.2013.804979",
+        "title": "THE POLITICS OF HERITAGE",
+        "year": 2013
+      },
+      {
+        "doi": "10.1080/13639811.2013.795299",
+        "title": "THE BAY OF BENGAL AND THE MALAY WORLD",
+        "year": 2013
+      },
+      {
+        "doi": "10.1017/s0026749x11000916",
+        "title": "Citing as a Site: Translation and circulation in Muslim South and Southeast Asia",
+        "year": 2012
+      },
+      {
+        "doi": "10.1080/13639811.2021.1857988",
+        "title": "Indonesian manuscripts in Iran",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/0967828x.2021.1895674",
+        "title": "Qur’an manuscripts from Mindanao: collecting histories, art and materiality",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "Malay-Indonesian manuscripts circulation and transmission across the Malay world",
+      "Islamic manuscript culture in Indonesia philology and the study of kitab in the Malay archipelago",
+      "digitisation of manuscripts and access to cultural heritage in Indonesia and Malaysia",
+      "Sejarah Melayu manuscripts and contestation over Malay identity and national heritage between Malaysia and Indonesia",
+      "circulation of Islamic texts and translation across the Indian Ocean and the Malay world manuscript networks"
+    ],
+    "question": "World Making with Malay-Indonesian Manuscripts: Circulation, Contestation and Connection",
+    "topics": [
+      "Humanities",
+      "History"
+    ],
+    "url": "https://sci-bot.ru/world-making-with-malay-indonesian-519bc1ce"
+  },
+  "/zero-point-energy-harvesters-beb2ddfb": {
+    "answered_at_utc": "2026-12-20T03:23:46.493Z",
+    "first_seen_utc": "2026-12-20T06:28:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.3390/atoms7020051",
+        "title": "Extraction of Zero-Point Energy from the Vacuum: Assessment of Stochastic Electrodynamics-Based Approach as Compared to Other Methods",
+        "year": 2019
+      },
+      {
+        "doi": "10.1103/physreve.48.1562",
+        "title": "Extracting energy and heat from the vacuum",
+        "year": 1993
+      },
+      {
+        "doi": "10.1038/nature10561",
+        "title": "Observation of the dynamical Casimir effect in a superconducting circuit",
+        "year": 2011
+      },
+      {
+        "doi": "10.1063/1.2169324",
+        "title": "Review of Experimental Concepts for Studying the Quantum Vacuum Field",
+        "year": 2006
+      },
+      {
+        "doi": "10.1103/physreve.48.1562",
+        "title": "Extracting energy and heat from the vacuum",
+        "year": 1993
+      },
+      {
+        "doi": "10.1016/j.phpro.2012.08.007",
+        "title": "Test of Zero-point Energy Emission from Gases Flowing Through Casimir Cavities",
+        "year": 2012
+      },
+      {
+        "doi": "10.1088/0953-8984/9/47/001",
+        "title": "Shearing the vacuum - quantum friction",
+        "year": 1997
+      },
+      {
+        "doi": "10.1016/s0370-2693(01)00482-8",
+        "title": "Possible vacuum-energy releasing",
+        "year": 2001
+      },
+      {
+        "doi": "10.1063/1.3131351",
+        "title": "Quantum Energy Teleportation",
+        "year": 2009
+      },
+      {
+        "doi": "10.1103/physrevd.96.025014",
+        "title": "Engineering negative stress-energy densities with quantum energy teleportation",
+        "year": 2017
+      },
+      {
+        "doi": "10.1103/cvyg-94f8",
+        "title": "Propelling force from asymmetrically excited quantum vacuum with conventional mirrors",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11128-024-04267-3",
+        "title": "Dynamical Casimir effect in a hybrid cavity optomechanical system",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.aop.2017.05.013",
+        "title": "Is zero-point energy physical? A toy model for Casimir-like effect",
+        "year": 2017
+      },
+      {
+        "doi": "10.1103/physrevd.92.064042",
+        "title": "Harvesting correlations from the quantum vacuum",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "Can zero-point vacuum energy be extracted or harvested using Casimir effect devices",
+      "Dynamical Casimir effect converting vacuum fluctuations into real photons with superconducting circuits moving mirrors",
+      "Is the Casimir force conservative? Critique of cyclic energy extraction engines using switchable mirrors",
+      "Critical assessment of vacuum energy as an energy source thermodynamic limits on extracting usable work from quantum vacuum fluctuations",
+      "Quantum energy inequalities bound negative energy density and constrain exotic energy extraction from the vacuum",
+      "Quantum vacuum friction and dissipation from bodies moving through the electromagnetic vacuum",
+      "Experimental search for a Casimir-Lamb shift of atomic ground state energy inside a nanoscale Casimir cavity",
+      "Quantum energy teleportation extracting energy from the quantum vacuum using local measurements",
+      "Entanglement harvesting from the quantum vacuum with particle detectors as a resource"
+    ],
+    "question": "Zero point energy harvesters",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/zero-point-energy-harvesters-beb2ddfb"
   }
 }
