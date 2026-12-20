@@ -10717,6 +10717,111 @@
     ],
     "url": "https://sci-bot.ru/quest-ce-que-lunivers-fb93421b"
   },
+  "/radar-level-monitoring-grain-silos-2a314ad7": {
+    "answered_at_utc": "2026-12-20T22:59:29.616Z",
+    "first_seen_utc": "2026-12-20T23:01:50Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/idaacs.2015.7340699",
+        "title": "PLC based system for remote liquids level control with radar sensor",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/ebbt.2019.8742047",
+        "title": "Level Measurement in Grain Silos with Extreme Learning Machine Algorithm",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/aqtr61889.2024.10554103",
+        "title": "New Trends in Automation Applied to Monitor and Control Grain Quality in Silos",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/icadee51157.2020.9368954",
+        "title": "PLC Based Smart Farming System with Scada",
+        "year": 2020
+      },
+      {
+        "doi": "10.5194/ars-8-7-2010",
+        "title": "Implementation and evaluation of coherent synthetic aperture radar processing for level measurements of bulk goods with an FMCW-system",
+        "year": 2010
+      },
+      {
+        "doi": "10.1007/s12541-022-00742-y",
+        "title": "Autonomous System of TMR (Total Mixed Ration) Feed Feeding Robot for Smart Cattle Farm",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.compag.2017.12.041",
+        "title": "A novel compressed sensing based quantity measurement method for grain silos",
+        "year": 2018
+      },
+      {
+        "doi": "10.4028/www.scientific.net/amm.722.266",
+        "title": "The Control System Design for a Feeding Machine in Farms",
+        "year": 2014
+      },
+      {
+        "doi": "10.1109/ebbt.2018.8391450",
+        "title": "3D level measurement design by using multi static X-band radar",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.measen.2022.100472",
+        "title": "Automated food grain monitoring system for warehouse using IOT",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/iccae.2010.5451799",
+        "title": "Three-layer PLC/SCADA system Architecture in process automation and data monitoring",
+        "year": 2010
+      },
+      {
+        "doi": "10.1109/carpathiancc.2018.8399615",
+        "title": "A distributed control system for processes in food industry: Architecture and implementation",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/gemic.2015.7107793",
+        "title": "A two-dimensional radar simulator for level measurement of bulk material in silos",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.sbsr.2024.100683",
+        "title": "Sensors driven system coupled with artificial intelligence for quality monitoring and HACCP in dairy production",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/wsc63780.2024.10838932",
+        "title": "Smart Management of Dairy Farms Based on Simulation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/cafe58535.2023.10291580",
+        "title": "Efficient Monitoring of Livestock Feed Inventories",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/iccc62069.2024.10569373",
+        "title": "Design and Development of a Livestock Food Monitoring System",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Radar level sensor monitoring of grain level in storage silos with PLC and SCADA automation",
+      "Automated feed management system on dairy farms using PLC and SCADA for silo inventory control",
+      "FMCW radar level measurement of bulk solids in silos accuracy dust uneven surface",
+      "automated dairy farm concentrate feed dispensing system PLC control feed intake monitoring",
+      "SCADA system architecture for monitoring silo farm feed mill with industrial communication protocols",
+      "measuring bulk solid level in feed silos with radar sensor and inventory management on livestock farms"
+    ],
+    "question": "Radar level monitoring grain silos dairy farm PLC SCADA automation",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/radar-level-monitoring-grain-silos-2a314ad7"
+  },
   "/rectourethral-fistula-f8ff221b": {
     "answered_at_utc": "2026-12-20T22:37:55.091Z",
     "first_seen_utc": "2026-12-20T22:51:56Z",
