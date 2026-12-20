@@ -483,6 +483,95 @@
     ],
     "url": "https://sci-bot.ru/avantages-inconvnients-et-risque-dune-c36b70a7"
   },
+  "/best-method-to-design-synthetic-b95b1301": {
+    "answered_at_utc": "2026-12-20T10:42:43.772Z",
+    "first_seen_utc": "2026-12-20T10:49:07Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1039/d5dd00465a",
+        "title": "Data augmentation in a triple transformer loop retrosynthesis model",
+        "year": 2026
+      },
+      {
+        "doi": "10.1021/acs.jcim.0c00403",
+        "title": "Data Augmentation and Pretraining for Template-Based Retrosynthetic Prediction in Computer-Aided Synthesis Planning",
+        "year": 2020
+      },
+      {
+        "doi": "10.1039/d5dd00358j",
+        "title": "An exploration of dataset bias in single-step retrosynthesis prediction",
+        "year": 2026
+      },
+      {
+        "doi": "10.1002/minf.202100119",
+        "title": "Reaction Data Curation I: Chemical Structures and Transformations Standardization",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s42256-023-00764-9",
+        "title": "Bridging the gap between chemical reaction pretraining and conditional molecule generation with a unified model",
+        "year": 2023
+      },
+      {
+        "doi": "10.1039/d0qo01636e",
+        "title": "Data augmentation and transfer learning strategies for reaction prediction in low chemical data regimes",
+        "year": 2021
+      },
+      {
+        "doi": "10.1039/d4dd00412d",
+        "title": "Improving reaction prediction through chemically aware transfer learning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s44222-024-00245-7",
+        "title": "Synthetic data in biomedicine via generative artificial intelligence",
+        "year": 2024
+      },
+      {
+        "doi": "10.1039/d6dd00425c",
+        "title": "RXNMapper-v2: updated validation and evaluation on expanded chemical space",
+        "year": 2026
+      },
+      {
+        "doi": "10.1021/acscentsci.3c01163",
+        "title": "Dataset Design for Building Models of Chemical Reactivity",
+        "year": 2023
+      },
+      {
+        "doi": "10.1039/c9sc02298h",
+        "title": "A quantitative uncertainty metric controls error in neural network-driven chemical discovery",
+        "year": 2019
+      },
+      {
+        "doi": "10.1021/acscentsci.9b00576",
+        "title": "Molecular Transformer: A Model for Uncertainty-Calibrated Chemical Reaction Prediction",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "synthetic reaction data generation for retrosynthesis model training",
+      "data augmentation for retrosynthesis prediction with limited reaction data",
+      "quality issues, errors and noise in publicly available USPTO reaction datasets used for machine learning",
+      "learning with noisy labels in chemical reaction prediction robustness to incorrect data",
+      "Open Reaction Database curation standardization protocol for filtering and cleaning reaction data for machine learning",
+      "generative model generates novel feasible reactions to augment scarce training data for retrosynthesis",
+      "pretraining and transfer learning improve retrosynthesis prediction when only small reaction datasets are available",
+      "benchmarking atom-to-atom mapping tools and identifying mapping errors in reaction datasets",
+      "The Open Reaction Database: a standardized open schema for sharing and aggregating chemical reaction data",
+      "design principles for synthetic data generation: fidelity, diversity, privacy and utility trade-offs in machine learning",
+      "how erroneous reaction records and label noise in training data degrade reaction prediction model accuracy",
+      "self-training with pseudo-labelled reactions and confidence filtering to expand reaction training data",
+      "Chemformer pre-trained BART transformer with denoising pretraining on SMILES and reaction data",
+      "proportion of synthetic versus real data in training mixtures and its effect on model performance"
+    ],
+    "question": "best method to design synthetic data of chemical corpus to use for retrosynthesis predictions where real chemical data is limited to open-source data, and might contain outliers and errors.",
+    "topics": [
+      "Chemistry",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/best-method-to-design-synthetic-b95b1301"
+  },
   "/can-pain-in-the-temporal-c138fa2c": {
     "answered_at_utc": "2026-12-20T02:03:13.469Z",
     "first_seen_utc": "2026-12-20T02:17:40Z",
@@ -2288,6 +2377,96 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/how-do-i-fid-the-fc7964a3"
+  },
+  "/how-slam-navigation-work-on-a73248c9": {
+    "answered_at_utc": "2026-12-20T10:46:44.021Z",
+    "first_seen_utc": "2026-12-20T10:49:07Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s00138-025-01673-0",
+        "title": "A comprehensive survey on SLAM and machine learning approaches for indoor autonomous navigation of mobile robots",
+        "year": 2025
+      },
+      {
+        "doi": "10.1088/1742-6596/1748/2/022038",
+        "title": "Slam and navigation of indoor robot based on ROS and lidar",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/icarcv.2018.8581131",
+        "title": "Map Comparison of Lidar-based 2D SLAM Algorithms Using Precise Ground Truth",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/icce-asia53811.2021.9641901",
+        "title": "Comparison and Analysis of LIDAR-based SLAM Frameworks in Dynamic Environments with Moving Objects",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/ur65550.2025.11078076",
+        "title": "Robust and Precise Autonomous Mobile Robot System for Misplaced Rack Center Navigation in Small to Medium-Sized Warehouses",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/rusautocon61949.2024.10694125",
+        "title": "Local Navigation for an Industrial Warehouse Robot",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10846-023-01858-7",
+        "title": "An Enhanced Adaptive Monte Carlo Localization for Service Robots in Dynamic and Featureless Environments",
+        "year": 2023
+      },
+      {
+        "doi": "10.23919/iccas47443.2019.8971555",
+        "title": "Particle Filter-based Localization of a Mobile Robot by Using a Single Lidar Sensor under SLAM in ROS Environment",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/icrai62391.2024.10894622",
+        "title": "Navigating the Maze Environment in ROS-2: An Experimental Comparison of Global and Local Planners for Dynamic Trajectory Planning in Mobile Robots",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/compas67506.2025.11381826",
+        "title": "Implementation of a ROS 2 Framework for Mobile Robot Localization and Navigation Using AMCL and Nav2",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/iceaai64185.2025.10957165",
+        "title": "Mobile Robot Navigation Using ORB-SLAM3: A Multi-Modal Autonomous System",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ins.2020.12.019",
+        "title": "DP-SLAM: A visual SLAM with moving probability towards dynamic environments",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/atee66006.2025.11299880",
+        "title": "Self-Recovery Algorithm for Autonomous Mobile Robots in Industrial Environments",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/ice63309.2025.10984011",
+        "title": "Comparison of 2D & 3D LiDAR SLAM Algorithms Based on Performance Metrics",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "How does SLAM navigation work on autonomous mobile robots in indoor environments",
+      "Comparison of 2D LiDAR SLAM algorithms GMapping Cartographer Hector SLAM accuracy and mapping quality",
+      "Industrial autonomous mobile robots in warehouses: SLAM-based natural navigation versus reflector-based navigation and fleet coordination",
+      "Adaptive Monte Carlo localization particle filter accuracy and failure in ROS navigation for mobile robots",
+      "ROS 2 Nav2 navigation stack behavior tree global and local planner performance evaluation for autonomous mobile robots",
+      "Visual SLAM with semantic segmentation for dynamic indoor environments ORB-SLAM3 RGB-D camera robot"
+    ],
+    "question": "How Slam Navigation Work on AMR ( Autonomous Mobile Robot)",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/how-slam-navigation-work-on-a73248c9"
   },
   "/i-need-papers-about-drosophila-0b72b247": {
     "answered_at_utc": "2026-12-20T08:40:14.477Z",
