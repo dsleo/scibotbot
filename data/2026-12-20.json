@@ -3891,6 +3891,75 @@
     ],
     "url": "https://sci-bot.ru/in-under-1200-words-in-f6116ada"
   },
+  "/in-under-1200-words-in-ff735404": {
+    "answered_at_utc": "2026-12-20T13:03:15.219Z",
+    "first_seen_utc": "2026-12-20T13:09:38Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1126/sciadv.aaw9298",
+        "title": "Cushing’s syndrome driver mutation disrupts protein kinase A allosteric network, altering both regulation and substrate specificity",
+        "year": 2019
+      },
+      {
+        "doi": "10.1002/2211-5463.12396",
+        "title": "Kinetics and inhibition studies of the L205R mutant of <scp>cAMP</scp>‐dependent protein kinase involved in Cushing's syndrome",
+        "year": 2018
+      },
+      {
+        "doi": "10.1002/1873-3468.12562",
+        "title": "Cushing's syndrome mutant\n                    <scp>\n                      PKA\n                      L\n                    </scp>\n                    205R\n                    exhibits altered substrate specificity",
+        "year": 2017
+      },
+      {
+        "doi": "10.1073/pnas.1424206112",
+        "title": "Structural insights into mis-regulation of protein kinase A in human tumors",
+        "year": 2015
+      },
+      {
+        "doi": "10.1210/en.2018-00775",
+        "title": "Alterations in Protein Kinase A Substrate Specificity as a Potential Cause of Cushing Syndrome",
+        "year": 2019
+      },
+      {
+        "doi": "10.1126/sciadv.aaw9298",
+        "title": "Cushing’s syndrome driver mutation disrupts protein kinase A allosteric network, altering both regulation and substrate specificity",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/ncomms6680",
+        "title": "PKA catalytic subunit mutations in adrenocortical Cushing’s adenoma impair association with the regulatory subunit",
+        "year": 2014
+      },
+      {
+        "doi": "10.1126/science.1249480",
+        "title": "Activating hotspot L205R mutation in\n            PRKACA\n            and adrenal Cushing’s syndrome",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s12104-009-9154-8",
+        "title": "Backbone NMR resonance assignment of the catalytic subunit of cAMP-dependent protein kinase A in complex with AMP-PNP",
+        "year": 2009
+      },
+      {
+        "doi": "10.1055/s-0042-112817",
+        "title": "Mechanisms of Aberrant PKA Activation by Cα Subunit\n                    Mutations",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "PKA catalytic subunit L205R mutation Cushing syndrome substrate binding affinity",
+      "NMR backbone resonance assignments of PKA catalytic subunit L205R deposited in Biological Magnetic Resonance Data Bank",
+      "chemical shift assignments deposited in the BioMagResBank under accession codes for PKA catalytic subunit wild type and L205R apo nucleotide bound PKI bound",
+      "PKA-C L205R VPS36 peptide steady-state kinetics kcat KM catalytic efficiency Kemptide compared with wild type"
+    ],
+    "question": "In under 1,200 words: in 10.1126/sciadv.aaw9298, quote all reported Kd/affinity values for PKA-C L205R interactions (ligand, method, conditions, n, error), and state what NMR assignments/data were deposited (accession codes quoted verbatim). Check Fig. 3A values against Table S2. Flag any value stated inconsistently or without error/n.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/in-under-1200-words-in-ff735404"
+  },
   "/is-a-plant-based-vegan-fae3cb98": {
     "answered_at_utc": "2026-12-20T10:51:08.706Z",
     "first_seen_utc": "2026-12-20T10:59:26Z",
