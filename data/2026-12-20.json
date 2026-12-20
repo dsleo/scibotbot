@@ -1092,6 +1092,131 @@
     ],
     "url": "https://sci-bot.ru/creatinine-accumulates-in-human-body-ee6dea34"
   },
+  "/exact-algebraic-structure-in-learned-15812e6d": {
+    "answered_at_utc": "2026-12-20T06:50:31.978Z",
+    "first_seen_utc": "2026-12-20T06:57:45Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1109/tsmcb.2005.859079",
+        "title": "Neighborhood detection using mutual information for the identification of cellular automata",
+        "year": 2006
+      },
+      {
+        "doi": "10.1109/tsmcb.2010.2091271",
+        "title": "Fast Rule Identification and Neighborhood Selection for Cellular Automata",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/s0304-3975(97)00259-4",
+        "title": "On quasi orders of words and the confluence property",
+        "year": 1998
+      },
+      {
+        "doi": "10.1017/s1351324920000145",
+        "title": "Emerging trends: Subwords, seriously?",
+        "year": 2020
+      },
+      {
+        "doi": "10.1145/128749.128751",
+        "title": "An analysis of the longest match and the greedy heuristics in text encoding",
+        "year": 1992
+      },
+      {
+        "doi": "10.1162/isal_a_00175",
+        "title": "Convolutional Neural Networks for Cellular Automata Classification",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/s0304-3975(96)00053-9",
+        "title": "The “magic” rule spaces of neural-like elementary cellular automata",
+        "year": 1997
+      },
+      {
+        "doi": "10.1016/j.neunet.2020.03.024",
+        "title": "Extracting boolean and probabilistic rules from trained neural networks",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s10994-022-06163-2",
+        "title": "Extracting automata from recurrent neural networks using queries and counterexamples (extended version)",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/tcbb.2015.2505310",
+        "title": "Exact Identification of the Structure of a Probabilistic Boolean Network from Samples",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.sigpro.2016.07.021",
+        "title": "Uniqueness theorem for quaternionic neural networks",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s00006-023-01279-7",
+        "title": "Clifford Algebras, Quantum Neural Networks and Generalized Quantum Fourier Transform",
+        "year": 2023
+      },
+      {
+        "doi": "10.1142/s0218202599000634",
+        "title": "P-ADIC DYNAMICAL SYSTEMS AND NEURAL NETWORKS",
+        "year": 1999
+      },
+      {
+        "doi": "10.1016/j.neunet.2023.01.042",
+        "title": "A feedforward unitary equivariant neural network",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/ijcnn.2009.5178977",
+        "title": "New properties of 2D Cellular Automata found through Polynomial Cellular Neural Networks",
+        "year": 2009
+      },
+      {
+        "doi": "10.1109/tsmcb.2003.810438",
+        "title": "Identification of the neighborhood and CA rules from spatio-temporal CA patterns",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/j.tcs.2003.08.011",
+        "title": "Two-dimensional cellular automata and their neighborhoods",
+        "year": 2004
+      },
+      {
+        "doi": "10.1007/s41060-025-00994-7",
+        "title": "Symmetry group equivariant convolutions for representation learning: a survey",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "learning the local rule of a cellular automaton from data with provable exact recovery of the neighborhood radius",
+      "tokenizer as a monoid homomorphism byte-pair encoding confluent merge rules theorem",
+      "neural network trained on cellular automaton trajectories recovers the exact update rule with proved guarantee",
+      "interpretable sparse regression discovers the exact governing local rule of a cellular automaton with theoretical guarantee",
+      "p-adic neural networks approximation theorem weights with p-adic numbers expressivity",
+      "Clifford algebra equivariant neural network layers expressivity theorem rotation equivariance",
+      "p-adic numbers in machine learning and deep learning: ultrametric neural networks theoretical results",
+      "formal analysis of subword tokenization algorithms merge order dependence and greedy merging equivalence",
+      "byte pair encoding subword tokenization formal properties segmentation equivalence to greedy longest prefix matching",
+      "cellular automata as convolutional neural networks representation theorem local rule radius channels",
+      "extracting the truth table of elementary cellular automata rule from a trained neural network symbolic rule recovery",
+      "transformers learn cellular automata theoretical analysis of learned mechanisms for simulating local update rules",
+      "identifiability of Boolean network local functions from observed trajectories number of samples needed exact reconstruction",
+      "quaternion and geometric algebra valued neural networks universal approximation theorem expressivity proof",
+      "p-adic ultrametric embedding of hierarchical data and p-adic neural network models with proved properties",
+      "Clifford group equivariant neural networks steerable filters theorem",
+      "unique decipherability of variable length codes Sardinas-Patterson algorithm and morphism injectivity on free monoid",
+      "does byte-pair-encoding segmentation depend on the order of merge operations and is the greedy left-to-right application deterministic",
+      "formal theory of tokenization in natural language processing properties of the tokenizer function on strings",
+      "sample complexity guarantees for learning a cellular automaton local rule from a single trajectory with high probability",
+      "Clifford algebra valued neural network convolutional layer expressivity and universal approximation proof"
+    ],
+    "question": "Exact algebraic structure in learned models: rule recovery for neural cellular automata, and subword tokenizers as maps on strings\nAlready have: A. Mordvintsev, E. Randazzo, E. Niklasson, M. Levin, \"Growing neural cellular automata\", Distill 5(2) (2020).\n(1) Papers that train a network on cellular-automaton data and prove exact recovery of the local rule (with its neighbourhood radius).\n(2) Networks with p-adic or Clifford-algebra weights that come with theorems (expressivity, equivariance, exactness).\n(3) For byte-pair encoding or other merge-list tokenizers: a theorem characterising when the tokenizer is a monoid homomorphism on strings, or when a merge list is confluent.\nCounts as an answer: a theorem or proposition with its number.\nOutput rules: (A) answer each sub-question FOUND (exact citation + theorem/section/page + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 30 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English; (F) search arXiv preprints as well as journals, and name the databases you searched.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/exact-algebraic-structure-in-learned-15812e6d"
+  },
   "/find-peer-reviewed-empirical-studies-9e87ea8d": {
     "answered_at_utc": "2026-12-20T02:48:30.977Z",
     "first_seen_utc": "2026-12-20T06:28:14Z",
@@ -3304,6 +3429,194 @@
       "History"
     ],
     "url": "https://sci-bot.ru/world-making-with-malay-indonesian-519bc1ce"
+  },
+  "/you-have-access-to-a-8bcb4020": {
+    "answered_at_utc": "2026-12-20T06:56:45.296Z",
+    "first_seen_utc": "2026-12-20T06:57:45Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1053/joms.2002.35753",
+        "title": "Alteration of chin sensibility due to damage of the cutaneous branch of the mylohyoid nerve during genioplasty",
+        "year": 2002
+      },
+      {
+        "doi": "10.1016/j.ijom.2017.02.526",
+        "title": "Mandibular orthognathic surgery neurosensory recovery: a longitudinal study",
+        "year": 2017
+      },
+      {
+        "doi": "10.1034/j.1399-0020.2000.290303.x",
+        "title": "Extended genioplasty: long-term cephalometric, morphometric and sensory results",
+        "year": 2000
+      },
+      {
+        "doi": "10.1053/joms.2002.35753",
+        "title": "Alteration of chin sensibility due to damage of the cutaneous branch of the mylohyoid nerve during genioplasty",
+        "year": 2002
+      },
+      {
+        "doi": "10.1097/prs.0000000000007160",
+        "title": "Avoiding Inferior Alveolar Nerve Injury during Osseous Genioplasty: A Guide for the Safe Zone by Three-Dimensional Virtual Imaging",
+        "year": 2020
+      },
+      {
+        "doi": "10.1097/gox.0000000000000536",
+        "title": "A Practical Surgical Technique to Expose the Mental Nerve in Narrowing Genioplasty",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/s00330-023-10363-2",
+        "title": "Accuracy of MR neurography as a diagnostic tool in detecting injuries to the lingual and inferior alveolar nerve in patients with iatrogenic post-traumatic trigeminal neuropathy",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00330-025-12167-y",
+        "title": "Association between MR neurography-based objective quantitative parameters in inferior alveolar nerve and lingual nerve injuries",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/s0278-2391(98)90904-1",
+        "title": "The accuracy of clinical neurosensory testing for nerve injury diagnosis",
+        "year": 1998
+      },
+      {
+        "doi": "10.1016/j.joms.2017.07.052",
+        "title": "Classification of Post-Traumatic Trigeminal Nerve Injuries Comparing MR Neurography with Clinical Neurosensory Tests and Surgical Findings",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.joms.2010.06.040",
+        "title": "A Retrospective Review of Microsurgical Repair of 186 Inferior Alveolar Nerve Injuries",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/s0094-1298(20)31042-7",
+        "title": "Problems Following Genioplasty",
+        "year": 1997
+      },
+      {
+        "doi": "10.1097/prs.0000000000008969",
+        "title": "Facial Gender Confirmation Surgery: The Lower Jaw. Description of Surgical Techniques and Presentation of Results",
+        "year": 2022
+      },
+      {
+        "doi": "10.1093/asj/sjab032",
+        "title": "Three-Dimensional Custom-Made Surgical Guides in Facial Feminization Surgery: Prospective Study on Safety and Accuracy",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s12663-024-02378-z",
+        "title": "Postsurgical Paraesthesia in BSSO of the Mandible Following Preoperative Assessment of Position of Inferior Alveolar Nerve: A 5-year Follow-Up Study",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.oooo.2021.02.007",
+        "title": "Evaluation of recovery period in lower lip hypoesthesia after bilateral sagittal split osteotomy using trigeminal somatosensory evoked potential",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.oooo.2015.04.011",
+        "title": "Ultrasonographic pilot study of mental foramen size, with and without postoperative neurosensory dysfunction",
+        "year": 2015
+      },
+      {
+        "doi": "10.1054/ijom.2002.0334",
+        "title": "An anatomical study of the cutaneous branches of the mental nerve",
+        "year": 2003
+      },
+      {
+        "doi": "10.1097/scs.0000000000002473",
+        "title": "The Use of Piezosurgery in Genioplasty",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.bjoms.2015.08.233",
+        "title": "Conventional versus piezosurgery for orthognathic surgery: a comparative study",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/s1042-3699(20)30386-1",
+        "title": "Guidelines for Diagnosis and Treatment of Peripheral Trigeminal Nerve Injuries",
+        "year": 2001
+      },
+      {
+        "doi": "10.1038/s41415-025-9295-x",
+        "title": "Endo-related post-traumatic trigeminal neuropathy",
+        "year": 2025
+      },
+      {
+        "doi": "10.1001/archneur.1971.00480360108016",
+        "title": "The Sign of \"Tingling\" in Lesions of the Peripheral Nerves",
+        "year": 1971
+      },
+      {
+        "doi": "10.1016/j.joms.2006.06.021",
+        "title": "Physiology of Nerve Healing",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.cjprs.2024.11.001",
+        "title": "Inferior alveolar nerve injury after sagittal split osteotomy of the mandible: A literature review",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.cpsurg.2025.101723",
+        "title": "Management of secondary or residual deformities after orthognathic and OSA-related surgery: Case reports and review of literature",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s12663-024-02356-5",
+        "title": "Stealth incision: A Novel Incision Design For Large Advancement Genioplasty",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/0266-4356(94)90139-2",
+        "title": "Mechanism of transient mental nerve paraesthesia in sagittal split mandibular ramus osteotomy",
+        "year": 1994
+      },
+      {
+        "doi": "10.1016/j.joms.2005.11.111",
+        "title": "Outcome Assessment of Inferior Alveolar Nerve Microsurgery: A Retrospective Review",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.ijom.2017.02.137",
+        "title": "Trigeminal nerve repair — update 2017",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.jormas.2023.101575",
+        "title": "Combined genioplasty, chondrolaryngoplasty, and glottoplasty: A novel scarless procedure in facial feminization surgery",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Recovery of mental nerve neurosensory deficit after genioplasty: incidence and time course of recovery",
+      "Chin reduction genioplasty in facial feminization surgery: lower lip and chin neurosensory disturbance outcomes",
+      "Anterior loop of the mental nerve and safe osteotomy distance in genioplasty: cone beam CT anatomy study",
+      "Magnetic resonance neurography and high-resolution ultrasound of the inferior alveolar nerve in trigeminal neuropathy",
+      "Neurosensory testing reliability and trigeminal somatosensory evoked potentials in inferior alveolar nerve injury diagnosis",
+      "Microneurosurgical repair of inferior alveolar nerve neuroma-in-continuity: outcomes of neurolysis, neurorrhaphy and grafting",
+      "Secondary or revision genioplasty after previous chin osteotomy: outcomes and complications",
+      "Facial feminization surgery mandibular contouring chin reduction complications mental nerve injury outcomes",
+      "Incidence of inferior alveolar nerve injury after genioplasty systematic review meta-analysis",
+      "Long-term recovery of lower lip sensation after genioplasty: follow-up beyond one year and predictors of persistent deficit",
+      "High-resolution ultrasound visualization of the mental nerve and inferior alveolar nerve injury diagnosis",
+      "Ultrasonography of the mental nerve at the mental foramen in patients with lower lip paresthesia after mandibular surgery",
+      "Piezoelectric surgery versus oscillating saw in genioplasty: nerve injury and outcomes comparison",
+      "Diagnostic local anesthetic nerve block in post-traumatic trigeminal neuropathy diagnosis and management",
+      "Tinel sign and neuroma in continuity: mechanism of radiating electric sensation on percussion of injured peripheral nerve",
+      "Reoperation after mandibular osteotomy: increased risk of inferior alveolar nerve injury with scar tissue and hardware removal",
+      "Secondary genioplasty for residual chin deformity after previous sliding osteotomy: technical challenges and nerve risk",
+      "Outcomes of repeat trigeminal nerve repair after failed previous microneurosurgery in inferior alveolar nerve",
+      "Secondary mandibular contouring after facial feminization surgery: revision rates and complications"
+    ],
+    "question": "You have access to a large corpus of scientific papers. Run a structured literature search and evidence synthesis for the case below. Report only what the papers support. Never invent or guess citations; if a question has no good evidence, say so.\n\nCASE\n- 31-year-old, chin reduction (osseous genioplasty / mandibular contouring) as part of facial feminization surgery, 18 months ago, intraoral vestibular approach, uniform reduction of the whole chin.\n- Persistent left-sided sensory change in chin and lower lip: partial sensation, muted and tingly to touch (hypoesthesia/paresthesia). No pain.\n- Trigger point: pressure on the inferior mandibular border, slightly left of midline, produces a sensation radiating to the left lower lip (Tinel-like sign).\n- Planned: revision surgery by the same team to reduce the chin further, same approach.\n\nQUESTIONS\n1. Prognosis: natural course of mental / inferior alveolar nerve deficits after genioplasty, chin reduction or mandibular contouring, including FFS series. How often does recovery continue after 12, 18 and 24 months?\n2. The trigger point: causes of a Tinel-like point on the inferior border near the midline. Cover neuroma-in-continuity, scar tethering, hardware or bone-edge compression, the mental nerve's chin branches, the incisive nerve, the cutaneous branch of the mylohyoid nerve, and misdirected reinnervation with referred sensation.\n3. Diagnostics: accuracy and usefulness of neurosensory testing / QST, MR neurography, high-resolution ultrasound, CBCT and diagnostic nerve blocks for trigeminal branch injuries.\n4. Revision risk: neurosensory outcomes of secondary or repeat genioplasty / mandibular osteotomy, especially with a pre-existing deficit. Effects of repeat traction and scar dissection on an already injured nerve.\n5. Intraoperative mitigation: safe osteotomy distances and anterior loop anatomy; piezoelectric vs saw vs burr; virtual planning, cutting guides, navigation; retraction and traction limits; incision design sparing mental nerve branches; neurolysis; nerve",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/you-have-access-to-a-8bcb4020"
   },
   "/zero-point-energy-harvesters-beb2ddfb": {
     "answered_at_utc": "2026-12-20T03:23:46.493Z",
