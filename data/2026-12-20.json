@@ -2844,6 +2844,107 @@
     "topics": [],
     "url": "https://sci-bot.ru/puis-je-rgler-des-problmes-b4bd165f"
   },
+  "/quantum-computational-advantage-conditioned-on-1d54811e": {
+    "answered_at_utc": "2026-12-20T07:52:38.483Z",
+    "first_seen_utc": "2026-12-20T07:57:31Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1145/3188745.3188938",
+        "title": "More consequences of falsifying SETH and the orthogonal vectors conjecture",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s11704-023-3130-9",
+        "title": "Quantum speedup and limitations on matroid property problems",
+        "year": 2023
+      },
+      {
+        "doi": "10.1145/1107523.1107524",
+        "title": "On quantum versions of record-breaking algorithms for SAT",
+        "year": 2005
+      },
+      {
+        "doi": "10.1145/3456807",
+        "title": "Approximating Edit Distance in Truly Subquadratic Time: Quantum and MapReduce",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s00453-022-01066-z",
+        "title": "Quantum Meets Fine-Grained Complexity: Sublinear Time Quantum Algorithms for String Problems",
+        "year": 2022
+      },
+      {
+        "doi": "10.1137/050644719",
+        "title": "Quantum Query Complexity of Some Graph Problems",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.tcs.2025.115716",
+        "title": "Quantum algorithms for longest common and palindromic substrings in the circuit model",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s11128-023-03910-9",
+        "title": "Quantum bounds for 2D-grid and Dyck language",
+        "year": 2023
+      },
+      {
+        "doi": "10.1145/2746539.2746594",
+        "title": "Matching Triangles and Basing Hardness on an Extremely Popular Conjecture",
+        "year": 2015
+      },
+      {
+        "doi": "10.1088/1367-2630/18/7/073003",
+        "title": "Faster than classical quantum algorithm for dense formulas of exact satisfiability and occupation problems",
+        "year": 2016
+      },
+      {
+        "doi": "10.1117/12.661591",
+        "title": "Quantum query complexity in computational geometry revisited",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.tcs.2025.115120",
+        "title": "A note on quantum divide and conquer for minimal string rotation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s42254-024-00770-9",
+        "title": "Challenges and opportunities in quantum optimization",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Quantum speedup conditional on SETH, Orthogonal Vectors conjecture, or 3SUM conjecture",
+      "Fine-grained complexity lower bounds for quantum algorithms",
+      "Quantum algorithms cannot beat SETH-based lower bounds: fine-grained quantum complexity of string and graph problems",
+      "The quantum strong exponential time hypothesis QSETH and its implications for quantum algorithms",
+      "Quantum speedups for exponential-time dynamic programming algorithms and k-SAT",
+      "Quantum algorithms for the 3SUM problem and its fine-grained hardness conjecture",
+      "Quantum algorithm for the min-plus matrix product and all-pairs shortest paths using Grover search",
+      "Quantum query complexity of the orthogonal vectors problem and related conjectures",
+      "A survey of fine-grained complexity conjectures SETH APSP 3SUM and conditional lower bounds",
+      "Quantum lower bounds for the edit distance and longest common subsequence problems",
+      "Quantum algorithms for shortest paths problems in structured instances and APSP fine-grained reduction",
+      "Quantum algorithms faster than classical for the traveling salesman, set cover, and k-SAT problems via amplitude amplification",
+      "The 3SUM conjecture and conditional lower bounds for polynomial-time solvable problems",
+      "Limits of quantum speedups for computational genomics string comparison problems conditional lower bounds",
+      "On the quantum complexity of closest pair and related problems",
+      "Quantum algorithms for dynamic time warping and Fréchet distance with conditional lower bounds",
+      "quantum fine-grained complexity: open questions on whether quantum algorithms can overcome classical conditional lower bounds",
+      "Optimal quantum algorithm for the longest common subsequence problem in sublinear time",
+      "Can Grover search give a quantum speedup for edit distance and other SETH-hard problems",
+      "Subquadratic quantum algorithms for polynomial-time problems conjectured to require quadratic or cubic time",
+      "Quantum algorithms and lower bounds for bichromatic closest pair and orthogonal vectors problems"
+    ],
+    "question": "Quantum computational advantage conditioned on fine-grained hypotheses (SETH, Orthogonal Vectors, 3SUM)\nAlready have: none listed.\n(1) Which quantum-advantage or supremacy statements are proved conditional on the Strong Exponential Time Hypothesis, the Orthogonal Vectors conjecture or the 3SUM conjecture?\n(2) Which such statements would fail if one of these hypotheses failed, according to the papers themselves?\nCounts as an answer: a theorem with its hypothesis named.\nOutput rules: (A) answer each sub-question FOUND (exact citation + theorem/section/page + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 30 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English; (F) search arXiv preprints as well as journals, and name the databases you searched.",
+    "topics": [
+      "Computer science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/quantum-computational-advantage-conditioned-on-1d54811e"
+  },
   "/quantum-computational-advantage-conditioned-on-d6c7d998": {
     "answered_at_utc": "2026-12-20T05:47:27.462Z",
     "first_seen_utc": "2026-12-20T06:28:14Z",
@@ -3442,6 +3543,40 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-6cef6c85"
+  },
+  "/verify-4-verbatim-claims-from-e289f14b": {
+    "answered_at_utc": "2026-12-20T07:55:19.642Z",
+    "first_seen_utc": "2026-12-20T07:57:31Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jmr.2007.09.016",
+        "title": "Pre-SAT180, a simple and effective method for residual water suppression",
+        "year": 2008
+      },
+      {
+        "doi": "10.1039/c2an15780b",
+        "title": "Quantitative analysis of urea in human urine and serum by1H nuclear magnetic resonance",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.jmr.2018.01.008",
+        "title": "Jump-and-return sandwiches: A new family of binomial-like selective inversion sequences with improved performance",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.cmet.2023.06.004",
+        "title": "Tryptophan metabolism in health and disease",
+        "year": 2023
+      }
+    ],
+    "queries": [],
+    "question": "Verify 4 verbatim claims from Veliparambil Subrahmanian et al. (2025), Anal. Chem. 97:3412-3417 against ONLY the 4 DOIs below. Do NOT search or read 10.1021/acs.analchem.4c05530. For each, give: (a) verdict (Supported, Partially supported, Contradicted, Misattributed), (b) verbatim quotes + section/page, (c) what source reports (or UNREADABLE IN FULL).\n\n1. Mo & Raftery (2008), 10.1016/j.jmr.2007.09.016 — p. 3412: \"presaturation schemes are often implemented into the 1D 1H NOESY pulse sequence to reduce the effects of sample inhomogeneity arising from the sample volume at the edges of the coil.10,11\"\n\n2. Liu et al. (2012), 10.1039/c2an15780b — p. 3416: \"In 2012, Raftery and his colleagues developed an elegant NMR method for the quantitative analysis of urea in human urine and serum.12 However, this approach requires users to conduct additional experiments.\"\n\n3. Brenner et al. (2018), 10.1016/j.jmr.2018.01.008 — p. 3412: \"gradient-based solvent suppression techniques such as water suppression by gradient-tailored excitation (WATERGATE),13−15 jump-and-return,16 and excitation sculpting.17\"\n\n4. Xue et al. (2023), 10.1016/j.cmet.2023.06.004 — p. 3416: \"Also, tryptophan is involved in four major metabolic pathways, and its imbalance is linked to metabolic, behavioral, and psychiatric disorders.28\"",
+    "topics": [
+      "Chemistry",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-e289f14b"
   },
   "/what-are-the-physical-chemical-eb2bb46d": {
     "answered_at_utc": "2026-12-19T23:37:29.152Z",
