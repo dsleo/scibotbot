@@ -2960,6 +2960,93 @@
     ],
     "url": "https://sci-bot.ru/in-under-1200-words-in-d30386ec"
   },
+  "/in-under-1200-words-in-e5f5afc4": {
+    "answered_at_utc": "2026-12-20T10:31:48.529Z",
+    "first_seen_utc": "2026-12-20T10:38:17Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1073/pnas.2121867119",
+        "title": "Raf Kinase Inhibitory Protein regulates the cAMP-dependent protein kinase signaling pathway through a positive feedback loop",
+        "year": 2022
+      },
+      {
+        "doi": "10.1073/pnas.2121867119",
+        "title": "Raf Kinase Inhibitory Protein regulates the cAMP-dependent protein kinase signaling pathway through a positive feedback loop",
+        "year": 2022
+      },
+      {
+        "doi": "10.1038/s41596-024-01079-8",
+        "title": "Biolayer interferometry for measuring the kinetics of protein–protein interactions and nanobody binding",
+        "year": 2024
+      },
+      {
+        "doi": "10.1371/journal.pone.0036187",
+        "title": "Ligand Binding Study of Human PEBP1/RKIP: Interaction with Nucleotides and Raf-1 Peptides Evidenced by NMR and Mass Spectrometry",
+        "year": 2012
+      },
+      {
+        "doi": "10.1021/acs.jmedchem.6b01110",
+        "title": "Measurement of Ligand–Target Residence Times by\n                    1\n                    H Relaxation Dispersion NMR Spectroscopy",
+        "year": 2016
+      },
+      {
+        "doi": "10.1021/ja065894n",
+        "title": "“Kinetic NMR Titration”:  Including Chemical Shift Information in the Kinetic Analysis of Supramolecular Reaction Systems such as Organic Replicators",
+        "year": 2006
+      },
+      {
+        "doi": "10.1074/jbc.m112.363812",
+        "title": "Raf Kinase Inhibitor Protein (RKIP) Dimer Formation Controls Its Target Switch from Raf1 to G Protein-coupled Receptor Kinase (GRK) 2",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.febslet.2006.10.054",
+        "title": "Regulation of RKIP binding to the N‐region of the Raf‐1 kinase",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.bbrc.2013.07.039",
+        "title": "Solution structure and backbone dynamics of human Raf-1 kinase inhibitor protein",
+        "year": 2013
+      },
+      {
+        "doi": "10.1073/pnas.1102701108",
+        "title": "Dynamically committed, uncommitted, and quenched states encoded in protein kinase A revealed by NMR spectroscopy",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.mrl.2025.200195",
+        "title": "NMR methods for investigating functionally relevant biomolecular dynamics",
+        "year": 2025
+      },
+      {
+        "doi": "10.1128/mcb.01271-08",
+        "title": "Raf Kinase Inhibitory Protein Function Is Regulated via a Flexible Pocket and Novel Phosphorylation-Dependent Mechanism",
+        "year": 2009
+      }
+    ],
+    "queries": [
+      "RKIP PKA interaction binding kinetics affinity NMR chemical shift perturbation",
+      "Raf kinase inhibitor protein RKIP is a phosphorylation-dependent scaffold of PKA and Raf-1",
+      "RKIP PEBP1 binds PKA catalytic subunit biolayer interferometry NMR titration defines interaction interface",
+      "PEBP1 RKIP phosphorylation Ser153 by protein kinase A crystal structure of complex with catalytic subunit",
+      "RKIP scaffolds PKA to Raf-1 to promote inhibitory phosphorylation PKA interaction kinetics",
+      "RKIP binding to PKA catalytic subunit weak affinity fast off-rate millisecond timescale NMR relaxation dispersion",
+      "PEBP1 RKIP regulates PKA signaling 2022 PNAS article",
+      "RKIP dimerization regulates its switch between Raf1 kinase and GRK2 inhibition",
+      "combined chemical shift perturbation equation weighted averaging of 1H and 15N shifts scaling factor for protein titration",
+      "PEBP1 directly binds the catalytic subunit of PKA and modulates kinase activity",
+      "how tightly does RKIP bind the catalytic subunit of protein kinase A and how fast does the complex dissociate",
+      "protein kinase A phosphorylates RKIP and their direct interaction is characterised by NMR chemical shift perturbations and interferometry"
+    ],
+    "question": "In under 1,200 words: in 10.1073/pnas.2121867119, quote every Km, Kd, koff/exchange rate for the RKIP–PKA interaction with method, construct, conditions, n and error; check whether BLI koff and NMR exchange rates are quantitatively compatible. Also quote the chemical-shift perturbation equation (Eq. 1) exactly and check its dimensional/mathematical form, including any weighting factor. Flag inconsistencies with locations.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/in-under-1200-words-in-e5f5afc4"
+  },
   "/in-under-1200-words-in-f6116ada": {
     "answered_at_utc": "2026-12-20T02:22:03.156Z",
     "first_seen_utc": "2026-12-20T06:28:14Z",
