@@ -83,6 +83,87 @@
     ],
     "url": "https://sci-bot.ru/act-as-a-senior-editor-9b688548"
   },
+  "/algorithems-de-la-mthodes-bases-4be9e855": {
+    "answered_at_utc": "2026-12-20T11:12:58.835Z",
+    "first_seen_utc": "2026-12-20T11:18:33Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.3390/app10072266",
+        "title": "Review of GIS-Based Applications for Mining: Planning, Operation, and Environmental Management",
+        "year": 2020
+      },
+      {
+        "doi": "10.3390/app7070747",
+        "title": "A New Method for Haul Road Design in Open-Pit Mines to Support Efficient Truck Haulage Operations",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.gexplo.2021.106839",
+        "title": "Data analysis methods for prospectivity modelling as applied to mineral exploration targeting: State-of-the-art and outlook",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s10661-023-11795-5",
+        "title": "Landfill site selection in a mining dominated area using a fuzzy AHP and DRASTIC vulnerability based multicriteria decision analysis: a case study of Dhanbad, India",
+        "year": 2023
+      },
+      {
+        "doi": "10.3390/rs70606635",
+        "title": "Integration of UAV-Based Photogrammetry and Terrestrial Laser Scanning for the Three-Dimensional Mapping and Monitoring of Open-Pit Mine Areas",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/17480930902731935",
+        "title": "A spatial decision support system for the optimal environmental reclamation of open-pit coal mines in Greece",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.cageo.2010.12.006",
+        "title": "Slope orientation assessment for open-pit mines, using GIS-based algorithms",
+        "year": 2011
+      },
+      {
+        "doi": "10.3390/resources9030024",
+        "title": "Cousins, Siblings and Twins: A Review of the Geological Model’s Place in the Digital Mine",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s42461-025-01346-6",
+        "title": "Mine Planning Optimization Under Circular Reference Loop Characteristics: A Workflow Combining Grid Search and Mixed Integer Programming",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11004-025-10266-6",
+        "title": "A Spatially Aware Evidential Deep Learning Framework for Mineral Prospectivity Mapping and Uncertainty Evaluation",
+        "year": 2026
+      },
+      {
+        "doi": "10.1080/17480930.2017.1331083",
+        "title": "Implementation and comparison of four stope boundary optimization algorithms in an existing underground mine",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "Comment les méthodes basées sur les systèmes d'information géographique sont-elles intégrées dans le processus de conception et de planification minière ?",
+      "Optimisation des limites de fosse et algorithmes de planification minière à ciel ouvert sur modèles de blocs",
+      "Analyse multicritère spatiale et hiérarchie analytique pour la localisation optimale des infrastructures et verses à stériles d'une mine",
+      "Conception automatique des routes de halage minières par analyse du chemin de moindre coût dans un SIG",
+      "Modélisation géologique tridimensionnelle et intégration dans un SIG pour la conception de mines souterraines",
+      "Sélection du site d'un parc à résidus miniers par analyse multicritère spatiale et méthodes de décision dans un SIG",
+      "Photogrammétrie par drone et données LiDAR intégrées dans un SIG pour la mise à jour topographique et le suivi volumétrique des stocks en mine à ciel ouvert",
+      "Système d'aide à la décision spatiale pour la planification de la réhabilitation et de l'usage futur des terrains miniers post-exploitation",
+      "Analyse de stabilité des talus de mine à ciel ouvert à partir d'un modèle numérique de terrain et d'algorithmes géospatiaux de calcul d'orientation des pentes",
+      "Jumeau numérique et plateforme intégrée SIG pour la planification et la gestion minière en temps réel",
+      "Cartographie de la vulnérabilité et des aléas liés à l'exploitation minière par logique floue et apprentissage automatique dans un environnement SIG"
+    ],
+    "question": "Algorithems de la Méthodes basées sur les SIG dans le workflow de conception minière",
+    "topics": [
+      "Earth science",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/algorithems-de-la-mthodes-bases-4be9e855"
+  },
   "/all-predators-of-stenopus-spinosus-c3a1ac5d": {
     "answered_at_utc": "2026-12-20T01:38:49.561Z",
     "first_seen_utc": "2026-12-20T02:17:40Z",
