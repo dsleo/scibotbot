@@ -1380,6 +1380,88 @@
     ],
     "url": "https://sci-bot.ru/catalytic-cracking-of-fuel-oil-0cda54f7"
   },
+  "/civa-transient-fem-validation-529ed4d2": {
+    "answered_at_utc": "2026-12-20T13:37:40.764Z",
+    "first_seen_utc": "2026-12-20T13:43:44Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1016/j.ndteint.2024.103177",
+        "title": "Comparisons of ray and finite element simulations of ultrasonic wave fields in smoothly inhomogeneous austenitic welds of thick-walled components",
+        "year": 2024
+      },
+      {
+        "doi": "10.1063/1.3362393",
+        "title": "AN OVERVIEW OF ULTRASONIC BEAM PROPAGATION AND FLAW SCATTERING MODELS IN THE CIVA SOFTWARE",
+        "year": 2010
+      },
+      {
+        "doi": "10.1063/1.4789162",
+        "title": "Evaluation of ray-based methods for the simulation of UT welds inspection",
+        "year": 2013
+      },
+      {
+        "doi": "10.1088/1742-6596/498/1/012008",
+        "title": "Simulation of ultrasonic wave propagation in welds using ray-based methods",
+        "year": 2014
+      },
+      {
+        "doi": "10.1063/1.4865069",
+        "title": "A fast ultrasonic simulation tool based on massively parallel implementations",
+        "year": 2014
+      },
+      {
+        "doi": "10.1063/1.5099854",
+        "title": "Smart numerical tools for the modelling of ultrasonic testing on curved composite structures",
+        "year": 2019
+      },
+      {
+        "doi": "10.1063/1.4940627",
+        "title": "Experimental validation of ultrasonic NDE simulation software",
+        "year": 2016
+      },
+      {
+        "doi": "10.1784/insi.2009.51.2.78",
+        "title": "Recent advances and current trends of ultrasonic modelling in CIVA",
+        "year": 2009
+      },
+      {
+        "doi": "10.1002/nme.6080",
+        "title": "A macro‐element strategy based upon spectral finite elements and mortar elements for transient wave propagation modeling. Application to ultrasonic testing of laminate composite materials",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.ultras.2006.05.218",
+        "title": "CIVA: An expertise platform for simulation and processing NDT data",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.ultras.2023.107049",
+        "title": "A multi-GPU and CUDA-aware MPI-based spectral element formulation for ultrasonic wave propagation in solid media",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/10589759.2025.2480837",
+        "title": "Numerical simulation and experimental verification of ultrasonic wave radiation and diffraction by crack-like flaws",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "CIVA simulation platform transient finite element method validation for ultrasonic non-destructive testing",
+      "hybrid ray spectral element transient finite element method simulation of ultrasonic inspection in anisotropic welds validation against experiment",
+      "hybrid finite element and Kirchhoff flaw scattering model for ultrasonic crack echo simulation validation with experiments",
+      "transient spectral element method simulation of ultrasonic testing of composite materials with damping and attenuation validation",
+      "validation of CIVA ultrasonic simulation against experimental measurements on thick nuclear components with realistic defects",
+      "high order spectral finite element transient solver for ultrasonic wave propagation in complex industrial component with fluid solid coupling and perfectly matched layers",
+      "simulation of the ultrasonic echographic response of flaws using transient finite element method and reciprocity principle"
+    ],
+    "question": "civa transient fem validation",
+    "topics": [
+      "Computer science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/civa-transient-fem-validation-529ed4d2"
+  },
   "/comprehensive-list-of-all-aromatic-e4666085": {
     "answered_at_utc": "2026-12-20T07:24:16.621Z",
     "first_seen_utc": "2026-12-20T07:27:21Z",
