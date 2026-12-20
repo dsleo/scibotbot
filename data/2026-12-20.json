@@ -765,6 +765,104 @@
     ],
     "url": "https://sci-bot.ru/comprehensive-list-of-all-the-908ef73a"
   },
+  "/conduct-a-critical-evidence-based-72404166": {
+    "answered_at_utc": "2026-12-20T06:43:52.734Z",
+    "first_seen_utc": "2026-12-20T06:47:42Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.knosys.2020.105508",
+        "title": "Construction and exploitation of an historical knowledge graph to deal with the evolution of ontologies",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.knosys.2024.112454",
+        "title": "A survey on temporal knowledge graph embedding: Models and applications",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.cogsys.2011.10.002",
+        "title": "Enhancing intelligent agents with episodic memory",
+        "year": 2012
+      },
+      {
+        "doi": "10.1109/ijcnn64981.2025.11229266",
+        "title": "Position Paper: Large Language Models need Episodic Memory",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.cosrev.2026.100925",
+        "title": "From vectors to knowledge graphs: A comprehensive analysis of modern retrieval-augmented generation architectures",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.websem.2011.04.003",
+        "title": "Guiding the representation of n-ary relations in ontologies through aggregation, generalisation and participation",
+        "year": 2011
+      },
+      {
+        "doi": "10.1109/tetci.2025.3540429",
+        "title": "Harnessing the Power of Knowledge Graphs to Improve Causal Discovery",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.artint.2004.09.005",
+        "title": "On the revision of probabilistic beliefs using uncertain evidence",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.aiopen.2025.11.004",
+        "title": "Symbolic learning enables self-evolving agents",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/metroxraine66377.2025.11340339",
+        "title": "Development of a Human-inspired Long-Term Memory for Interactive Conversational Agents",
+        "year": 2025
+      },
+      {
+        "doi": "10.3233/fi-2018-1699",
+        "title": "Revision of Ontologies to Accommodate Exceptions: a Typicality-based Approach*",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/icest66328.2025.11098208",
+        "title": "Adaptive Memory for Autonomous Agents",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10844-023-00780-6",
+        "title": "Modeling and querying temporal RDF knowledge graphs with relational databases",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/icrcicn68210.2025.11364909",
+        "title": "Semantic Memory Synthesis: Hierarchical Knowledge Integration and Temporal Reasoning for Autonomous Agents",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "ontology evolution and temporal knowledge graph representation of events and relationships",
+      "event calculus and situation calculus for representing actions and change in knowledge bases",
+      "memory architecture for large language model agents episodic semantic memory retrieval augmented generation",
+      "case-based reasoning and schema-based learning from experience in cognitive architectures",
+      "GraphRAG knowledge graph based retrieval augmented generation versus vector similarity retrieval for large language models",
+      "representing n-ary relations, uncertainty and provenance in knowledge graphs using reification and named graphs",
+      "causal versus correlational knowledge representation in knowledge graphs and causal discovery from observational data",
+      "belief revision and handling contradictory evidence and uncertainty in knowledge bases",
+      "self-organizing agentic memory with interconnected notes for LLM agents that evolves without retraining",
+      "expectation violation surprise prediction error as a learning signal in knowledge representation and anomaly detection",
+      "tree of hierarchical summaries for retrieval augmented generation with recursive clustering of text chunks",
+      "contextual chunk retrieval improves retrieval accuracy by prepending context to chunks before embedding",
+      "non-monotonic reasoning with defaults and exceptions in description logic knowledge bases",
+      "confidence calibration and abstention under uncertainty for retrieval augmented language model question answering"
+    ],
+    "question": "Conduct a critical, evidence-based literature review on the design\nof a reusable, domain-independent computational intelligence\narchitecture capable of accumulating, organising, retrieving,\nchallenging and evolving knowledge over time.\n\nThe objective is to investigate whether an intelligence system\ncan develop increasingly useful contextual understanding from\naccumulated observations without requiring continuous retraining\nof a foundational large language model.\n\nInvestigate the following research questions.\n\n1. KNOWLEDGE REPRESENTATION\n\nHow should atomic observations, entities, events, relationships,\nconditions, assumptions, hypotheses and conclusions be represented?\n\nInvestigate:\n- Ontology engineering and ontology evolution.\n- N-ary and conditional relationships.\n- Temporal and bitemporal knowledge graphs.\n- Event calculus and situation calculus.\n- Context-dependent semantics.\n- Causal versus correlational relationships.\n- Representation of uncertainty and incomplete information.\n- Emergent classifications and overlapping taxonomies.\n\n2. ASSOCIATIVE AND CONTEXTUAL MEMORY\n\nInvestigate computational approaches inspired by human associative\nmemory, semantic memory, episodic memory and schema formation.\n\nEvaluate whether knowledge can be organised into reusable,\ninterconnected contextual units containing:\n\n- Original observations.\n- Applicable conditions.\n- Associated entities and relationships.\n- Supporting and contradictory evidence.\n- Expected behaviours.\n- Historical outcomes.\n- Confidence and uncertainty.\n- Exceptions and boundary conditions.\n- Temporal validity.\n- Provenance and derivation history.\n\nCompare this proposed representation against conventional\nknowledge graphs, vector embeddings, hierarchical summarisation,\ncase-based reasoning, cognitive architectures and RAG.\n\nDetermine whether grouping related knowledge into reusable\ncontextual units improves retrieval accuracy, computational\nefficiency, reasoning quality or token consumption.\n\n3. EXPECTATION AND NEGATIVE EVIDENCE\n\nInvestigate how computation",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/conduct-a-critical-evidence-based-72404166"
+  },
   "/connect-each-of-these-with-82b4ff3d": {
     "answered_at_utc": "2026-12-20T02:09:04.245Z",
     "first_seen_utc": "2026-12-20T02:17:40Z",
