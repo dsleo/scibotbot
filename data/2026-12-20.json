@@ -5034,6 +5034,96 @@
     ],
     "url": "https://sci-bot.ru/the-working-of-llm-algorithms-423ed5d2"
   },
+  "/treatment-for-chronic-cellulitis-da98d1e9": {
+    "answered_at_utc": "2026-12-20T11:35:29.236Z",
+    "first_seen_utc": "2026-12-20T11:39:17Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.2147/ijgm.s326459",
+        "title": "Recurrent Cellulitis: Who is at Risk and How Effective is Antibiotic Prophylaxis?",
+        "year": 2022
+      },
+      {
+        "doi": "10.1002/14651858.cd009758.pub2",
+        "title": "Interventions for the prevention of recurrent erysipelas and cellulitis",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.jinf.2014.02.011",
+        "title": "Antibiotic prophylaxis for preventing recurrent cellulitis: A systematic review and meta-analysis",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.jinf.2020.07.030",
+        "title": "Route and duration of antibiotic therapy in acute cellulitis: A systematic review and meta-analysis of the effectiveness and harms of antibiotic treatment",
+        "year": 2020
+      },
+      {
+        "doi": "10.1001/jamadermatol.2019.0884",
+        "title": "Assessment of Antibiotic Treatment of Cellulitis and Erysipelas",
+        "year": 2019
+      },
+      {
+        "doi": "10.1111/ced.14398",
+        "title": "Clinical response to antibiotic regimens in lower limb cellulitis: a systematic review",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s11606-023-08229-w",
+        "title": "Misdiagnosis of Uncomplicated Cellulitis: a Systematic Review and Meta-analysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.idc.2020.10.001",
+        "title": "Distinguishing Cellulitis from Its Noninfectious Mimics",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jaad.2012.03.023",
+        "title": "Lower limb cellulitis and its mimics",
+        "year": 2012
+      },
+      {
+        "doi": "10.1056/nejmoa1917197",
+        "title": "Compression Therapy to Prevent Recurrent Cellulitis of the Leg",
+        "year": 2020
+      },
+      {
+        "doi": "10.1111/bjd.19803",
+        "title": "Cellulitis in chronic oedema of the lower leg: an international cross‐sectional study",
+        "year": 2021
+      },
+      {
+        "doi": "10.1111/jdv.13706",
+        "title": "Treatment of eosinophilic cellulitis (Wells syndrome) – a systematic review",
+        "year": 2016
+      },
+      {
+        "doi": "10.1002/micr.30115",
+        "title": "Do surgical interventions for limb lymphoedema reduce cellulitis attack frequency?",
+        "year": 2016
+      },
+      {
+        "doi": "10.7861/clinmedicine.18-2-160",
+        "title": "Diagnosis and management of cellulitis",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "What is the recommended antibiotic treatment for recurrent chronic cellulitis?",
+      "Which oral antibiotic and duration is recommended for treating acute bacterial cellulitis in adults?",
+      "How often is cellulitis misdiagnosed and which conditions mimic lower limb redness such as stasis dermatitis?",
+      "Does compression therapy or lymphatic decongestive treatment reduce recurrence of cellulitis in patients with chronic leg oedema?",
+      "What is eosinophilic cellulitis (Wells syndrome) and how is it treated?",
+      "Which patients with cellulitis can be treated orally as outpatients and when is hospital admission needed?"
+    ],
+    "question": "treatment for chronic cellulitis",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/treatment-for-chronic-cellulitis-da98d1e9"
+  },
   "/verify-4-verbatim-citing-claims-a25eb4a5": {
     "answered_at_utc": "2026-12-20T01:55:44.991Z",
     "first_seen_utc": "2026-12-20T02:17:40Z",
