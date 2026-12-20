@@ -2969,6 +2969,82 @@
     ],
     "url": "https://sci-bot.ru/derive-everything-step-by-step-054c2dc9"
   },
+  "/development-length-for-fully-developed-043b0c31": {
+    "answered_at_utc": "2026-12-20T21:55:23.983Z",
+    "first_seen_utc": "2026-12-20T22:11:15Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1115/1.2063088",
+        "title": "The Development Lengths of Laminar Pipe and Channel Flows",
+        "year": 2005
+      },
+      {
+        "doi": "10.1115/1.3241726",
+        "title": "Review: Turbulent Developing Pipe Flow",
+        "year": 1981
+      },
+      {
+        "doi": "10.1115/1.4038668",
+        "title": "Entry Lengths of Laminar Pipe and Channel Flows",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.jnnfm.2023.105056",
+        "title": "Entrance length estimates for flows of power-law fluids in pipes and channels",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/0142-727x(86)90002-0",
+        "title": "An investigation of turbulent developing flow at the entrance to a smooth pipe",
+        "year": 1986
+      },
+      {
+        "doi": "10.1016/j.expthermflusci.2020.110153",
+        "title": "Laminar hydrodynamic and thermal entrance lengths for simultaneously hydrodynamically and thermally developing forced and mixed convective flows in horizontal tubes",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.flowmeasinst.2011.01.005",
+        "title": "Laminar flow control via utilization of pipe entrance inserts (a comment on entrance length concept)",
+        "year": 2011
+      },
+      {
+        "doi": "10.1115/1.3609713",
+        "title": "Hydrodynamic Entrance Lengths for Ducts of Arbitrary Cross Section",
+        "year": 1967
+      },
+      {
+        "doi": "10.1002/cjce.22177",
+        "title": "Entry length effects for momentum, heat and mass transfer in circular ducts with laminar flow",
+        "year": 2015
+      },
+      {
+        "doi": "10.1115/1.3656521",
+        "title": "Turbulent Flow in the Inlet Region of a Smooth Pipe",
+        "year": 1963
+      },
+      {
+        "doi": "10.1115/1.3167606",
+        "title": "Hydrodynamical Entrance Length Effects for Duct Flows With Arbitrary Inlet Velocity Profiles",
+        "year": 1984
+      }
+    ],
+    "queries": [
+      "hydrodynamic entrance length for fully developed laminar flow in a pipe",
+      "turbulent boundary layer development entrance length in pipe flow mean velocity profile",
+      "entrance length correlation for turbulent pipe flow as function of Reynolds number",
+      "thermal entrance length for laminar flow in a circular tube with constant wall temperature",
+      "hydrodynamic entrance length in concentric annulus and non-circular ducts laminar flow",
+      "spatial development of turbulent pipe flow from a uniform inlet versus pre-conditioned inflow length effect",
+      "required upstream straight pipe length before orifice plate flow meter to ensure fully developed velocity profile"
+    ],
+    "question": "development length for fully developed pipe flow",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/development-length-for-fully-developed-043b0c31"
+  },
   "/diet-and-preys-of-thalassoma-fe391198": {
     "answered_at_utc": "2026-12-20T08:19:07.540Z",
     "first_seen_utc": "2026-12-20T08:26:18Z",
@@ -13609,6 +13685,86 @@
       "History"
     ],
     "url": "https://sci-bot.ru/world-making-with-malay-indonesian-519bc1ce"
+  },
+  "/write-a-file-on-lipid-cdb7df8a": {
+    "answered_at_utc": "2026-12-20T22:08:21.968Z",
+    "first_seen_utc": "2026-12-20T22:11:15Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41583-025-00908-3",
+        "title": "Lipid metabolism, remodelling and intercellular transfer in the CNS",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41556-026-01880-5",
+        "title": "Cellular mechanisms of brain lipid metabolism in health and disease",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/s41586-024-07185-7",
+        "title": "APOE4/4 is linked to damaging lipid droplets in Alzheimer’s disease microglia",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s43587-022-00256-2",
+        "title": "APOE4 dysregulates cholesterol homeostasis in human microglia and astrocytes",
+        "year": 2022
+      },
+      {
+        "doi": "10.1126/scitranslmed.aay3069",
+        "title": "APOE\n                    genotype regulates pathology and disease progression in synucleinopathy",
+        "year": 2020
+      },
+      {
+        "doi": "10.1126/scitranslmed.aay1809",
+        "title": "APOE4 exacerbates α-synuclein pathology and related toxicity independent of amyloid",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.nbd.2014.08.025",
+        "title": "Apolipoprotein E: Structure and function in lipid metabolism, neurobiology, and Alzheimer's diseases",
+        "year": 2014
+      },
+      {
+        "doi": "10.1038/s41586-022-05439-w",
+        "title": "APOE4 impairs myelination via cholesterol dysregulation in oligodendrocytes",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.jlr.2025.100955",
+        "title": "Dysregulated metabolism of ceramides and glycosphingolipids in Parkinson’s disease",
+        "year": 2026
+      },
+      {
+        "doi": "10.1083/jcb.202305003",
+        "title": "APOE traffics to astrocyte lipid droplets and modulates triglyceride saturation and droplet size",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.celrep.2020.108572",
+        "title": "ApoE4 Impairs Neuron-Astrocyte Coupling of Fatty Acid Metabolism",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.celrep.2022.110435",
+        "title": "Isoform- and cell-state-specific lipidation of ApoE in astrocytes",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "Apolipoprotein E and lipid transport in the brain under physiological conditions",
+      "APOE4 disrupts lipid homeostasis in human iPSC-derived glia and microglia lipid droplets Alzheimer's disease",
+      "APOE genotype and Parkinson's disease risk lipid metabolism alpha-synuclein",
+      "Apolipoprotein E structure and function in lipid metabolism and neurobiology: receptor binding, lipidation, isoforms",
+      "Dysregulated lipid metabolism in Parkinson's disease brain: sphingolipids, ceramides and glucocerebrosidase",
+      "neuron-astrocyte lipid transfer mediated by APOE protects against activity-induced fatty acid toxicity"
+    ],
+    "question": "write a file on lipid funtion and metabolism both under physiological condition as well as in diseases such as AD and PD specifiacally connected to APOE",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/write-a-file-on-lipid-cdb7df8a"
   },
   "/write-a-spoof-scientific-paper-2ef66995": {
     "answered_at_utc": "2026-12-20T16:53:20.583Z",
