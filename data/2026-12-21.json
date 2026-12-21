@@ -2388,6 +2388,57 @@
     ],
     "url": "https://sci-bot.ru/sytox-green-membrene-disruption-assay-8d43159e"
   },
+  "/verify-4-verbatim-claims-from-3379b238": {
+    "answered_at_utc": "2026-12-21T04:44:01.023Z",
+    "first_seen_utc": "2026-12-21T04:44:21Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1073/pnas.0306077101",
+        "title": "The evolution of transmembrane helix kinks and the structural diversity of G protein-coupled receptors",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/j.jmb.2003.08.048",
+        "title": "Three-dimensional Structure of the Channel-forming Trans-membrane Domain of Virus Protein “u” (Vpu) from HIV-1",
+        "year": 2003
+      },
+      {
+        "doi": "10.7554/elife.65545",
+        "title": "Dwarf open reading frame (DWORF) is a direct activator of the sarcoplasmic reticulum calcium pump SERCA",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jbc.2021.100412",
+        "title": "The transmembrane peptide DWORF activates SERCA2a via dual mechanisms",
+        "year": 2021
+      },
+      {
+        "doi": "10.7554/elife.65545",
+        "title": "Dwarf open reading frame (DWORF) is a direct activator of the sarcoplasmic reticulum calcium pump SERCA",
+        "year": 2021
+      },
+      {
+        "doi": "10.7554/elife.65545",
+        "title": "Dwarf open reading frame (DWORF) is a direct activator of the sarcoplasmic reticulum calcium pump SERCA",
+        "year": 2021
+      },
+      {
+        "doi": "10.7554/elife.65545.sa1",
+        "title": "Decision letter: Dwarf open reading frame (DWORF) is a direct activator of the sarcoplasmic reticulum calcium pump SERCA",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "What did Fisher and colleagues report about the peptide DWORF activating SERCA in a reconstituted assay system, including effects on maximal velocity and calcium affinity?",
+      "Does DWORF displace phospholamban and stimulate the maximal rate of SERCA calcium transport in a purified reconstituted membrane assay?"
+    ],
+    "question": "Verify 4 verbatim claims from Reddy et al. (2022, Structure, 10.1016/j.str.2021.11.003) against ONLY the 4 cited DOIs below. Do NOT search/read 10.1016/j.str.2021.11.003. For each, give: (a) verdict (Supported, Partially supported, Contradicted, Misattributed), (b) verbatim quotes + section/page, (c) what source reports (or UNREADABLE IN FULL).\n\n1. Claim: \"a kink, albeit far less pronounced, was still observed for the DWORFP15A mutant, suggesting that the interactions between the cytoplasmic amphipathic helix and the lipid membrane contribute to the distortion of the helical structure\"\nCited: Yohannan et al. (2004), 10.1073/pnas.0306077101\n\n2. Claim: \"Proline has been observed in other membrane proteins studied by OS-ssNMR, including PLN, the bacteriophage fd coat protein, cytochrome b5, HIV-1 Virus Protein “u” (Vpu)\"\nCited: Park et al. (2003), 10.1016/j.jmb.2003.08.048\n\n3. Claim: \"A similar increase in Vmax was recently reported by Fisher et al., also using a reconstituted assay system, but an inhibitory effect on pKCa was not observed and competitive displacement of PLN was not determined\"\nCited: Fisher et al. (2021), 10.7554/eLife.65545\n\n4. Claim: \"this was recently challenged by Li et al., who observed that DWORF directly activates SERCA’s pKCa without PLN being present\"\nCited: Li et al. (2021), 10.1016/j.jbc.2021.100412",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-3379b238"
+  },
   "/verify-4-verbatim-claims-from-3ba069a9": {
     "answered_at_utc": "2026-12-21T04:04:03.576Z",
     "first_seen_utc": "2026-12-21T04:14:25Z",
