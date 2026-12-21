@@ -6080,6 +6080,87 @@
     ],
     "url": "https://sci-bot.ru/methods-for-determining-the-potential-95046a03"
   },
+  "/molecular-docking-tutorial-37f2198a": {
+    "answered_at_utc": "2026-12-21T20:10:01.712Z",
+    "first_seen_utc": "2026-12-21T20:11:23Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/nprot.2016.051",
+        "title": "Computational protein–ligand docking and virtual drug screening with the AutoDock suite",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s10822-010-9352-6",
+        "title": "Ligand docking and binding site analysis with PyMOL and Autodock/Vina",
+        "year": 2010
+      },
+      {
+        "doi": "10.1007/s00894-023-05637-x",
+        "title": "Effect of preprocessing and simulation parameters on the performance of molecular docking studies",
+        "year": 2023
+      },
+      {
+        "doi": "10.3390/molecules201018732",
+        "title": "Charting a Path to Success in Virtual Screening",
+        "year": 2015
+      },
+      {
+        "doi": "10.1002/jcc.21334",
+        "title": "AutoDock Vina: Improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading",
+        "year": 2009
+      },
+      {
+        "doi": "10.1093/nar/gkac394",
+        "title": "CB-Dock2: improved protein–ligand blind docking by integrating cavity detection, docking and homologous template fitting",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/978-1-0716-3441-7_6",
+        "title": "Protein–Ligand Blind Docking Using CB-Dock2",
+        "year": 2023
+      },
+      {
+        "doi": "10.1002/0471250953.bi0814s24",
+        "title": "Using AutoDock for Ligand‐Receptor Docking",
+        "year": 2008
+      },
+      {
+        "doi": "10.1039/d5sc05395a",
+        "title": "Decoding the limits of deep learning in molecular docking for drug discovery",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ailsci.2023.100062",
+        "title": "Deep graph learning in molecular docking: Advances and opportunities",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00706-023-03076-1",
+        "title": "Molecular docking in organic, inorganic, and hybrid systems: a tutorial review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.xpro.2025.104161",
+        "title": "Protocol for an automated virtual screening pipeline including library generation and docking evaluation",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "molecular docking tutorial for beginners step-by-step protocol using AutoDock Vina",
+      "pitfalls and best practices in protein-ligand docking validation redocking RMSD protocol",
+      "AutoDock Vina 1.2 new scoring function and batch docking improvements",
+      "CB-Dock2 blind docking web server with automatic cavity detection for protein-ligand docking",
+      "deep learning based molecular docking methods DiffDock blind pose prediction benchmark evaluation",
+      "practical step-by-step guide for setting up and running a molecular docking study with free software for non-experts"
+    ],
+    "question": "molecular docking tutorial",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/molecular-docking-tutorial-37f2198a"
+  },
   "/most-recent-papers-on-trading-2fdc3653": {
     "answered_at_utc": "2026-12-21T02:50:30.822Z",
     "first_seen_utc": "2026-12-21T02:53:21Z",
@@ -11913,6 +11994,93 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/which-amount-of-h2o2-s-ebf9cf5f"
+  },
+  "/why-is-cptsd-confused-for-4c30a631": {
+    "answered_at_utc": "2026-12-21T20:02:49.365Z",
+    "first_seen_utc": "2026-12-21T20:11:23Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1002/cpp.2504",
+        "title": "Differentiating the symptoms of posttraumatic stress disorder and bipolar disorders in adults: Utilizing a trauma‐informed assessment approach",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jad.2025.120101",
+        "title": "Exploring early traumatic experiences as differential diagnostic factors between bipolar disorder and borderline personality disorder",
+        "year": 2026
+      },
+      {
+        "doi": "10.1192/bja.2019.48",
+        "title": "Complex post-traumatic stress disorder: a new diagnosis in ICD-11",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/13651501.2022.2158109",
+        "title": "Questions arising from the application of the ICD-11 diagnoses of complex post traumatic stress disorder and personality disorder",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.pnpbp.2025.111337",
+        "title": "Impact of sex and complex PTSD comorbidity on pharmacological treatment response in bipolar disorder patients",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/09638237.2025.2585203",
+        "title": "Complex PTSD among persons with serious mental illness receiving community mental health services",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jpsychires.2009.09.011",
+        "title": "Borderline personality disorder and the misdiagnosis of bipolar disorder",
+        "year": 2010
+      },
+      {
+        "doi": "10.1155/2013/297087",
+        "title": "Overdiagnosis of Bipolar Disorder: A Critical Analysis of the Literature",
+        "year": 2013
+      },
+      {
+        "doi": "10.1192/bjo.2022.529",
+        "title": "Childhood trauma in bipolar disorder: new targets for future interventions",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/10926771.2024.2410739",
+        "title": "Subtypes of Childhood Trauma Exposure Associated with Earlier Onset and Delayed Treatment in Rapid Cycling Bipolar Disorder: A CaseControl Study",
+        "year": 2024
+      },
+      {
+        "doi": "10.1002/da.22707",
+        "title": "Trauma exposure and undetected posttraumatic stress disorder among adults with a mental disorder",
+        "year": 2017
+      },
+      {
+        "doi": "10.1590/1516-4446-2017-0025",
+        "title": "PTSD in mental health outpatient settings: highly prevalent and under-recognized",
+        "year": 2019
+      },
+      {
+        "doi": "10.3402/ejpt.v5.25097",
+        "title": "Distinguishing PTSD, Complex PTSD, and Borderline Personality Disorder: A latent class analysis",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "Distinguishing complex PTSD from bipolar disorder: overlapping symptoms and differential diagnosis",
+      "ICD-11 complex PTSD differential diagnosis with bipolar disorder affective dysregulation misdiagnosis",
+      "comorbidity and diagnostic overlap between complex PTSD and bipolar disorder in clinical samples",
+      "overdiagnosis of bipolar disorder and mislabelling trauma-related mood instability in clinical practice",
+      "PTSD hyperarousal sleep disturbance irritability mistaken for hypomania in differential diagnosis of mania",
+      "childhood trauma in bipolar disorder associated with earlier onset more episodes and psychotic symptoms",
+      "under-recognition and diagnostic overshadowing of trauma disorders in people diagnosed with severe mental illness",
+      "affective instability and mood swings in complex PTSD compared with episodic mood episodes distinguishing features"
+    ],
+    "question": "why is cptsd confused for bipolar",
+    "topics": [
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/why-is-cptsd-confused-for-4c30a631"
   },
   "/why-the-need-to-research-bf46e58f": {
     "answered_at_utc": "2026-12-21T11:51:10.221Z",
