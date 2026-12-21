@@ -4359,6 +4359,125 @@
     ],
     "url": "https://sci-bot.ru/we-are-reseachers-of-chemistry-51fc7d93"
   },
+  "/weak-lumpability-of-finite-markov-1919118c": {
+    "answered_at_utc": "2026-12-21T09:14:24.597Z",
+    "first_seen_utc": "2026-12-21T09:16:19Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/0167-7152(95)00091-7",
+        "title": "On weak lumpability of a finite Markov chain",
+        "year": 1996
+      },
+      {
+        "doi": "10.1017/s0021900200101561",
+        "title": "A geometric invariant in weak lumpability of finite Markov chains",
+        "year": 1997
+      },
+      {
+        "doi": "10.1017/s002190020002876x",
+        "title": "Lumpability for non-irreducible finite markov chains",
+        "year": 1984
+      },
+      {
+        "doi": "10.1239/jap/1421763331",
+        "title": "Lumpings of Markov Chains, Entropy Rate Preservation, and Higher-Order Lumpability",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.cosrev.2025.100802",
+        "title": "Information-theoretic reduction of Markov chains",
+        "year": 2026
+      },
+      {
+        "doi": "10.1017/s0021900200107338",
+        "title": "Exact and ordinary lumpability in finite Markov chains",
+        "year": 1994
+      },
+      {
+        "doi": "10.1016/0167-7152(94)00238-5",
+        "title": "On weak lumpability of denumerable Markov chains",
+        "year": 1995
+      },
+      {
+        "doi": "10.1016/j.entcs.2005.12.078",
+        "title": "Bisimulation and Simulation Relations for Markov Chains",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.entcs.2005.12.079",
+        "title": "Markovian Testing and Trace Equivalences Exactly Lump More Than Markovian Bisimilarity",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.aam.2013.04.007",
+        "title": "The lumpability property for a family of Markov chains on poset block structures",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/0304-4149(94)90124-4",
+        "title": "Lumping in Markov set-chains",
+        "year": 1994
+      },
+      {
+        "doi": "10.1016/s0020-0190(03)00343-0",
+        "title": "Optimal state-space lumping in Markov chains",
+        "year": 2003
+      },
+      {
+        "doi": "10.1002/jgt.3190020104",
+        "title": "Graphs with unique maximal clumpings",
+        "year": 1978
+      },
+      {
+        "doi": "10.1016/s0006-3495(93)81375-4",
+        "title": "Single ion channel models incorporating aggregation and time interval omission",
+        "year": 1993
+      },
+      {
+        "doi": "10.2307/1426808",
+        "title": "Properties of aggregated Markov chains",
+        "year": 1979
+      },
+      {
+        "doi": "10.1080/07362990600632045",
+        "title": "Lumpability and Commutativity of Markov Processes",
+        "year": 2006
+      },
+      {
+        "doi": "10.1007/s10959-018-0834-0",
+        "title": "Lumpings of Algebraic Markov Chains Arise from Subquotients",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "Weak lumpability of finite Markov chains at a fixed initial distribution: is the family of weakly lumpable partitions closed under join or meet?",
+      "The set of lumpable partitions of a Markov chain forms a lattice closed under join and meet",
+      "probabilistic bisimulation equivalence relations closed under union and intersection coarsest lumpable partition algorithm",
+      "lumpings of Markov chains entropy rate preservation higher-order lumpability lattice of partitions",
+      "counterexample two weakly lumpable partitions common coarsening is not weakly lumpable Markov chain",
+      "Larsen Skou probabilistic bisimulation composition and union of bisimulation relations coarsest partition",
+      "is strong lumpability preserved under common coarsening and common refinement of partitions equitable partition lattice Markov chain aggregation",
+      "union of two probabilistic bisimulations is again a bisimulation coarsest bisimulation exists Markov chain minimisation",
+      "closure properties of the family of partitions with respect to which a Markov chain is lumpable join meet semilattice theorem",
+      "two lumpable partitions whose common coarsening or common refinement is not lumpable example Markov chain initial distribution",
+      "space of lumpable equivalence relations forms a lattice with respect to refinement and coarsening Markov chain reduction",
+      "survey of lumpability and state space aggregation methods for Markov chains exact ordinary weak quasi lumpability review",
+      "optimal state-space lumping in Markov chains coarsest lumping bisimulation algorithm Derisavi Hermanns Sanders",
+      "the join of two lumpable partitions is again lumpable while the meet need not be",
+      "enumerating all lumpings of a Markov chain algorithm to find all lumpable partitions",
+      "sufficient partitions of Markov chains lumpability lattice of sufficient statistics functions of a Markov process that are Markovian",
+      "aggregated Markov chain models of ion channels lumpability open channel sojourn time distributions",
+      "recent advances in lumpability and exact aggregation of Markov chains 2023 2024 2025 new results",
+      "does the composition of two successive lumpings give a lumping coarser partition transitive property Markov chain aggregation",
+      "equitable partitions of a graph perfect partitions coarsest equitable partition refinement not closed under intersection counterexample"
+    ],
+    "question": "Weak lumpability of finite Markov chains at a fixed initial distribution: is the family of weakly lumpable partitions closed under join or meet?\nAlready have: J. G. Kemeny, J. L. Snell, Finite Markov Chains (1960; 1976), §6.3–6.4; G. Rubino, B. Sericola, \"On weak lumpability in Markov chains\", J. Appl. Probab. 26 (1989) 446–457; G. Rubino, B. Sericola, \"A finite characterization of weak lumpable Markov processes. Part I\", Stoch. Proc. Appl. 38 (1991) 195–204.\n(1) For a finite chain and one fixed initial distribution, is the set of partitions for which the aggregated process is Markov closed under the join (common coarsening) of partitions? Under the meet (common refinement)? A theorem or an explicit counterexample, either way.\n(2) The same for the set of partitions that are weakly lumpable for at least one initial distribution.\nCounts as an answer: a theorem with its number, or a printed counterexample with its page.\nOutput rules: (A) answer each sub-question FOUND (exact citation + theorem/section/page + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 30 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English",
+    "topics": [
+      "Mathematics"
+    ],
+    "url": "https://sci-bot.ru/weak-lumpability-of-finite-markov-1919118c"
+  },
   "/what-can-reverse-degenerative-disc-05545c01": {
     "answered_at_utc": "2026-12-21T05:45:58.075Z",
     "first_seen_utc": "2026-12-21T05:55:25Z",
