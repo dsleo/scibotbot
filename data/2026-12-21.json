@@ -1,4 +1,115 @@
 {
+  "/1-transition-metal-complexes-in-66782f16": {
+    "answered_at_utc": "2026-12-21T14:14:30.029Z",
+    "first_seen_utc": "2026-12-21T14:19:11Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/17568919.2024.2383166",
+        "title": "Transition metal complexes: a new generation of anticancer drugs",
+        "year": 2024
+      },
+      {
+        "doi": "10.4155/fmc-2016-0153",
+        "title": "A Survey of the Mechanisms of Action of Anticancer Transition Metal Complexes",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.jinorgbio.2016.02.039",
+        "title": "Cationic Pd(II) complexes acting as topoisomerase II inhibitors: Synthesis, characterization, DNA interaction and cytotoxicity",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.inoche.2019.107708",
+        "title": "Palladium(II) complexes bearing thiosemicarbazone and phosphines as inhibitors of DNA-Topoisomerase II enzyme: Synthesis, characterizations and biological studies",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.bioorg.2025.108148",
+        "title": "Triphenylphosphine-modified cyclometalated iridiumIII complexes as mitochondria-targeting anticancer agents with enhanced selectivity",
+        "year": 2025
+      },
+      {
+        "doi": "10.1039/c7cc08406d",
+        "title": "Selective targeting of PARP-1 zinc finger recognition domains with Au(<scp>iii</scp>) organometallics",
+        "year": 2018
+      },
+      {
+        "doi": "10.1021/jm2000135",
+        "title": "Metal-Based Inhibition of Poly(ADP-ribose) Polymerase − The Guardian Angel of DNA",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.bioorg.2023.106548",
+        "title": "Topoisomerase II inhibitors design: Early studies and new perspectives",
+        "year": 2023
+      },
+      {
+        "doi": "10.1002/chem.201800981",
+        "title": "Gold(III) Complexes for Antitumor Applications: An Overview",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.ccr.2015.11.004",
+        "title": "New trends in platinum and palladium complexes as antineoplastic agents",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.ejmech.2013.07.039",
+        "title": "Synthesis, characterization and biological activity of three square-planar complexes of Ni(II) with ethyl (2E)-2-[2-(diphenylphosphino)benzylidene]hydrazinecarboxylate and monodentate pseudohalides",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/s11696-021-02005-y",
+        "title": "New trinuclear nickel(II) complexes as potential topoisomerase I/IIα inhibitors: in vitro DNA binding, cleavage and cytotoxicity against human cancer cell lines",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.xcrp.2021.100446",
+        "title": "A critical review of palladium organometallic anticancer agents",
+        "year": 2021
+      },
+      {
+        "doi": "10.1039/d0dt02608e",
+        "title": "DNA topoisomerases as additional targets for anticancer monofunctional platinum(<scp>ii</scp>) complexes",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.bioorg.2024.107924",
+        "title": "Synergy trap for guardian angels of DNA: Unraveling the anticancer potential of phthalazinone-thiosemicarbazone hybrids through dual PARP-1 and TOPO-I inhibition",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.dnarep.2025.103866",
+        "title": "DNA topoisomerase IIß inhibition blocks DNA end resection and synergizes with PARPi in BRCA1-deficient models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1039/c2dt11913g",
+        "title": "Cytotoxic gold compounds: synthesis, biological characterization and investigation of their inhibition properties of the zinc finger protein PARP-1",
+        "year": 2012
+      }
+    ],
+    "queries": [
+      "Transition metal complexes as anticancer drug scaffolds: coordination of metals with organic ligands",
+      "Square-planar palladium(II) and platinum(II) complexes with bidentate ligands as anticancer agents and topoisomerase II inhibitors",
+      "Gold(III) square-planar complexes as anticancer agents thioredoxin reductase inhibition and cytotoxicity",
+      "Nickel(II) square-planar Schiff base complexes anticancer activity and enzyme inhibition",
+      "PARP-1 inhibition by metal complexes zinc finger displacement anticancer",
+      "dual targeting topoisomerase II and PARP-1 inhibitors anticancer drug design",
+      "gold(III) complexes as anticancer agents mechanisms of action and stability in biological media",
+      "Palladium(II) complexes as anticancer agents compared with platinum drugs: synthesis, stability and cytotoxicity review",
+      "molecular docking of square planar metal complexes into topoisomerase II and PARP-1 binding sites",
+      "combining PARP inhibition with topoisomerase II targeting to overcome drug resistance in cancer therapy",
+      "palladium(II) complexes inhibiting PARP-1 zinc finger protein"
+    ],
+    "question": "1. Transition Metal Complexes in Medicinal Chemistry\n•\tIntroduce transition metal complexes as drug scaffolds in cancer therapy.\n•\tExplain the ability of transition metals to coordinate with organic ligands.\n•\tDiscuss how metal centres, oxidation states and ligand properties influence chemical stability, biological interactions and anticancer activity.\n•\tExplain their applications and advantages in developing anticancer agents.\n2. Significance of Square-Planar Geometry in Anticancer Drug Design\n•\tExplain the structural and electronic characteristics of square-planar complexes.\n•\tDiscuss why Pd(II), Pt(II), Au(III) and selected Ni(II) complexes can adopt this geometry.\n•\tExamine how geometry influences ligand orientation, stability, protein binding and biological activity.\n•\tInvestigate experimental evidence linking square-planar geometry to enzyme inhibition and anticancer activity.\n•\tCritically assess whether geometry itself contributes to biological activity or whether activity depends on the combined effects of the metal and coordinated ligands.\n3. Palladium, platinum, nickel, gold Complexes in Cancer Therapy\nReview their anticancer complexes, ligand systems, mechanisms of action, cytotoxicity, reported inhibition of cancer-associated enzymes\n8. Knowledge Gap and Justification for the Present Study\nSynthesize the literature to establish:\n•\tThe established potential of transition metal complexes in cancer therapy.\n•\tThe significance of square-planar coordination in medicinal inorganic chemistry.\n•\tThe anticancer and enzyme-inhibitory properties reported for Pd, Pt, Au and Ni complexes. Existing research on individual and simultaneous inhibition of these targets.\n•\tWhether square-planar complexes of the four metals have been investigated as dual Topoisomerase II/PARP-1 inhibitors.\nConclude by identifying the specific knowledge gap motivating the present study and linking it to the proposed computational evaluation and subsequent in-vitro cell-line confirmation",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/1-transition-metal-complexes-in-66782f16"
+  },
   "/a-phylogenetic-and-proteomic-reconstruction-ee5ecab6": {
     "answered_at_utc": "2026-12-21T06:21:59.003Z",
     "first_seen_utc": "2026-12-21T06:25:20Z",
@@ -5109,6 +5220,101 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/reduction-of-clematis-dingjunshanica-ranunculaceae-23f6d6f9"
+  },
+  "/research-question-the-actual-human-d36f8612": {
+    "answered_at_utc": "2026-12-21T14:18:29.504Z",
+    "first_seen_utc": "2026-12-21T14:19:11Z",
+    "lang": "de",
+    "papers": [
+      {
+        "doi": "10.1038/s41558-020-00965-9",
+        "title": "Constraining human contributions to observed warming since the pre-industrial period",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41467-020-17683-7",
+        "title": "A joint role for forced and internally-driven variability in the decadal modulation of global warming",
+        "year": 2020
+      },
+      {
+        "doi": "10.1098/rspa.2007.1880",
+        "title": "Recent oppositely directed trends in solar climate forcings and the global mean surface air temperature",
+        "year": 2007
+      },
+      {
+        "doi": "10.1038/s41558-022-01517-z",
+        "title": "The path to 1.5 °C requires ratcheting of climate pledges",
+        "year": 2022
+      },
+      {
+        "doi": "10.1002/2016gl069563",
+        "title": "What would it take to achieve the Paris temperature targets?",
+        "year": 2016
+      },
+      {
+        "doi": "10.1038/s41467-020-15414-6",
+        "title": "Taking stock of national climate policies to evaluate implementation of the Paris Agreement",
+        "year": 2020
+      },
+      {
+        "doi": "10.1126/science.adl6547",
+        "title": "Climate policies that achieved major emission reductions: Global evidence from two decades",
+        "year": 2024
+      },
+      {
+        "doi": "10.1029/2019gl085782",
+        "title": "Causes of Higher Climate Sensitivity in CMIP6 Models",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41467-018-05938-3",
+        "title": "Evaluating climate geoengineering proposals in the context of the Paris Agreement temperature goals",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s43247-024-01456-x",
+        "title": "Prudent carbon dioxide removal strategies hedge against high climate sensitivity",
+        "year": 2024
+      },
+      {
+        "doi": "10.1175/jcli-d-16-0628.1",
+        "title": "Sensitivity of Attribution of Anthropogenic Near-Surface Warming to Observational Uncertainty",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/s41561-024-01580-5",
+        "title": "Estimated human-induced warming from a linear temperature and atmospheric CO2 relationship",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41558-025-02246-9",
+        "title": "A year above 1.5 °C signals that Earth is most probably within the 20-year period that will reach the Paris Agreement limit",
+        "year": 2025
+      },
+      {
+        "doi": "10.1029/2018gl079033",
+        "title": "Contributions of Internal Variability and External Forcing to the Recent Pacific Decadal Variations",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "What fraction of observed global warming since 1850–1900 is attributable to anthropogenic greenhouse gas emissions versus natural climate variability?",
+      "How large are the contributions of solar variability, volcanic eruptions, ocean cycles and clouds to multidecadal global temperature change?",
+      "What is the quantitative effect of solar activity variations on global mean temperature over the industrial era?",
+      "Can existing and emerging mitigation technologies realistically limit global warming to 1.5 or 2 degrees Celsius?",
+      "What does the latest IPCC assessment conclude about the technical and economic feasibility of reducing greenhouse gas emissions enough to meet the Paris temperature goals?",
+      "Which climate mitigation policies and technologies have measurable emissions reductions and what are their global impacts?",
+      "How do changes in cloud cover and cloud feedbacks affect global warming and climate sensitivity uncertainty?",
+      "Could solar geoengineering or carbon dioxide removal reverse global warming and what are the risks and feasibility limits?",
+      "How much human-induced warming has occurred by 2024 and what is the remaining carbon budget for 1.5 degrees Celsius?",
+      "Can ocean internal variability such as the Interdecadal Pacific Oscillation explain the observed global warming slowdown and multidecadal temperature trends?"
+    ],
+    "question": "**Research question: The actual human contribution to climate change and the feasibility of mitigation**\n\n1. What proportion of the observed global warming since the pre-industrial period (1850–1900) is attributable to human activities, and what proportion can be explained by natural climate variability and external natural factors?\n\n2. What is the scientific evidence supporting or challenging the current attribution of global warming to anthropogenic greenhouse gas emissions?\n\n3. How significant are natural influences such as solar activity, ocean cycles, volcanic activity and changes in cloud cover?\n\n4. Is there a realistic scientific, technological and economic possibility of substantially limiting or reversing anthropogenic climate change?\n\n5. Which mitigation measures have demonstrably measurable effects, and what are their actual global impacts?\n\n6. What are the limitations, uncertainties and disagreements within the scientific literature?\n\nPlease base the answer on peer-reviewed research, prioritize quantitative evidence, distinguish established findings from uncertainties, and provide references to the original scientific publications.",
+    "topics": [
+      "Earth science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/research-question-the-actual-human-d36f8612"
   },
   "/revision-sequences-of-circular-definitions-0181b6a9": {
     "answered_at_utc": "2026-12-21T10:14:54.140Z",
