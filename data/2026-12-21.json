@@ -2145,6 +2145,81 @@
     ],
     "url": "https://sci-bot.ru/do-you-have-books-b437fe23"
   },
+  "/does-ai-pollute-significantly-1ba20bdd": {
+    "answered_at_utc": "2026-12-21T17:48:18.044Z",
+    "first_seen_utc": "2026-12-21T17:50:24Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/j.joule.2023.09.004",
+        "title": "The growing energy footprint of artificial intelligence",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s42256-025-00979-y",
+        "title": "Why the carbon footprint of generative large language models alone will not help us assess their sustainability",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41893-025-01681-y",
+        "title": "Environmental impact and net-zero pathways for sustainable artificial intelligence servers in the USA",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.patter.2025.101430",
+        "title": "The carbon and water footprints of data centers and what this could mean for artificial intelligence",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/s43588-024-00712-6",
+        "title": "E-waste challenges of generative artificial intelligence",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/d41586-025-00616-z",
+        "title": "How much energy will AI really consume? The good, the bad and the unknown",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41893-026-01985-7",
+        "title": "Assessing the carbon emissions and energy consumption of US hyperscale data centres",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.xinn.2025.100866",
+        "title": "Tracking the carbon footprint of global generative artificial intelligence",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/d41586-024-01137-x",
+        "title": "Will AI accelerate or delay the race to net-zero emissions?",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s44359-025-00062-0",
+        "title": "Designing and regulating clean energy data centres",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s44284-026-00487-z",
+        "title": "Urban infrastructure and fossil fuel industrial legacy drive US data center siting",
+        "year": 2026
+      }
+    ],
+    "queries": [
+      "What is the energy consumption and carbon footprint of large language models and AI systems?",
+      "How much water do data centers and AI models consume for cooling and electricity generation?",
+      "Electronic waste from data center and AI hardware expansion and its environmental toxicity",
+      "Do data centers cause local air pollution and health damages from fossil fuel power plants?",
+      "Does efficiency improvement in AI computing lead to rebound effect and higher total energy demand?"
+    ],
+    "question": "does ai pollute significantly?",
+    "topics": [
+      "Earth science",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/does-ai-pollute-significantly-1ba20bdd"
+  },
   "/effectiveness-of-educational-technology-e61242de": {
     "answered_at_utc": "2026-12-21T16:58:53.226Z",
     "first_seen_utc": "2026-12-21T17:00:01Z",
@@ -2937,6 +3012,87 @@
       "Humanities"
     ],
     "url": "https://sci-bot.ru/give-me-papers-bibliography-regarding-229c7671"
+  },
+  "/give-research-ideas-in-applied-618513c0": {
+    "answered_at_utc": "2026-12-21T17:31:07.759Z",
+    "first_seen_utc": "2026-12-21T17:50:24Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/bmsp.12378",
+        "title": "Assessment of fit of item response theory models: A critical review of the status quo and some future directions",
+        "year": 2025
+      },
+      {
+        "doi": "10.1177/1073191110374797",
+        "title": "The Value of Item Response Theory in Clinical Assessment: A Review",
+        "year": 2010
+      },
+      {
+        "doi": "10.1080/08957347.2025.2580612",
+        "title": "The Efficacy of Using a Large-Language Model as an Item Writing Assistant",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/08957347.2024.2345592",
+        "title": "Combining Nonparametric and Parametric Item Response Theory to Explore Data Quality: Illustrations and a Simulation Study",
+        "year": 2024
+      },
+      {
+        "doi": "10.3102/10769986231173607",
+        "title": "Using Response Times for Joint Modeling of Careless Responding and Attentive Response Styles",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.stueduc.2025.101519",
+        "title": "A critical evaluation of alignment optimization for improving cross- national comparability in international large-scale assessments",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/10705511.2017.1304822",
+        "title": "Measurement Invariance Testing with Many Groups: A Comparison of Five Approaches",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/15366367.2018.1437305",
+        "title": "Careful with Those Priors: A Note on Bayesian Estimation in Two-Parameter Logistic Item Response Theory Models",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/00273171.2023.2248979",
+        "title": "Contributions to Constructing Forced-Choice Questionnaires Using the Thurstonian IRT Model",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10869-023-09911-w",
+        "title": "Detecting Careless Respondents in Multidimensional Forced Choice Data: An Application of lz Person-Fit Statistic to the TIRT Model",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/00273171.2024.2310411",
+        "title": "Intensive Longitudinal Adaptive Assessment: Item Selection and Stopping Rules in Highly Multidimensional Computerized Adaptive Tests",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11136-018-1821-8",
+        "title": "Some recommendations for developing multidimensional computerized adaptive tests for patient-reported outcomes",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "recent advances in item response theory models for applied psychometric assessment",
+      "using large language models to generate test items and evaluate them with item response theory",
+      "joint modeling of response times and response accuracy in item response theory with process data",
+      "alignment optimization for approximate measurement invariance in cross-cultural large-scale assessment",
+      "Bayesian estimation with informative priors and regularization for item response theory models with small sample sizes",
+      "Thurstonian item response theory models for multidimensional forced choice questionnaires",
+      "computerized adaptive testing with multidimensional item banks for patient-reported outcomes measurement precision"
+    ],
+    "question": "give research ideas in applied psychometrics and IRT",
+    "topics": [
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/give-research-ideas-in-applied-618513c0"
   },
   "/how-are-gender-roles-stereotypes-1a8bf4a6": {
     "answered_at_utc": "2026-12-21T01:41:39.283Z",
@@ -5325,6 +5481,75 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/most-recent-papers-on-trading-2fdc3653"
+  },
+  "/multi-piston-hydraulic-actuator-8e5d5598": {
+    "answered_at_utc": "2026-12-21T17:44:28.650Z",
+    "first_seen_utc": "2026-12-21T17:50:24Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1177/0959651817754035",
+        "title": "Model-based force and position tracking control of a multi-pressure hydraulic cylinder",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/14399776.2017.1302775",
+        "title": "Digital hydraulic multi-pressure actuator – the concept, simulation study and first experimental results",
+        "year": 2017
+      },
+      {
+        "doi": "10.1177/0954406215575414",
+        "title": "Friction characteristics of a multi-chamber cylinder for digital hydraulics",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/aus.2016.7748139",
+        "title": "The four-chamber hydraulic cylinder",
+        "year": 2016
+      },
+      {
+        "doi": "10.1115/1.4033105",
+        "title": "A Combined Variable Displacement–Digital Cylinder Hydraulic Drive for Large Presses With High Operating Frequencies",
+        "year": 2016
+      },
+      {
+        "doi": "10.3390/en8032230",
+        "title": "Modeling Innovative Power Take-Off Based on Double-Acting Hydraulic Cylinders Array for Wave Energy Conversion",
+        "year": 2015
+      },
+      {
+        "doi": "10.3390/en6084001",
+        "title": "Discrete Displacement Hydraulic Power Take-Off System for the Wavestar Wave Energy Converter",
+        "year": 2013
+      },
+      {
+        "doi": "10.1115/fpmc2014-7833",
+        "title": "Control of a 420 kN Discrete Displacement Cylinder Drive for the Wavestar Wave Energy Converter",
+        "year": 2014
+      },
+      {
+        "doi": "10.3390/en12091737",
+        "title": "Dynamic Response of a Digital Displacement Motor Operating with Various Displacement Strategies",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/14399776.2010.10781011",
+        "title": "Energy Efficiency of Three-Chamber Cylinder with Digital Valve System",
+        "year": 2010
+      }
+    ],
+    "queries": [
+      "multi-piston hydraulic actuator design and modeling for high force density applications",
+      "digital hydraulic multi-chamber cylinder with independent chamber control for energy efficient actuator",
+      "linear hydraulic actuator with several pistons on a common rod to increase force output and redundancy",
+      "digital hydraulic pump with multiple pistons where each piston chamber can be individually connected to high or low pressure",
+      "multi-piston hydraulic actuator wave energy converter power take-off force control",
+      "discrete displacement hydraulic power take-off with multi-chamber cylinder for Wavestar wave energy converter",
+      "digital displacement machine with individually switchable piston chambers for efficient part load operation"
+    ],
+    "question": "multi-piston hydraulic actuator",
+    "topics": [],
+    "url": "https://sci-bot.ru/multi-piston-hydraulic-actuator-8e5d5598"
   },
   "/multi-year-assessment-of-genotype-e00c6f99": {
     "answered_at_utc": "2026-12-21T14:32:38.870Z",
