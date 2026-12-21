@@ -9708,6 +9708,83 @@
     ],
     "url": "https://sci-bot.ru/robespierre-tait-il-un-dictateur-4726a030"
   },
+  "/sensor-orand-actuator-1573f08e": {
+    "answered_at_utc": "2026-12-21T21:57:29.009Z",
+    "first_seen_utc": "2026-12-21T22:02:55Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1002/advs.202302775",
+        "title": "Recent Advances in Sensor–Actuator Hybrid Soft Systems: Core Advantages, Intelligent Applications, and Future Perspectives",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.device.2025.100717",
+        "title": "Sensor-actuator integration for intelligent devices",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/0924-4247(96)01288-5",
+        "title": "The future of sensor and actuator systems",
+        "year": 1996
+      },
+      {
+        "doi": "10.1016/j.sna.2004.05.003",
+        "title": "Self-sensing applications for electromagnetic actuators",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/0957-4158(95)00082-8",
+        "title": "New actuators from the point of view of mechatronics",
+        "year": 1996
+      },
+      {
+        "doi": "10.1016/0924-4247(94)80062-6",
+        "title": "Hierarchy of structures of intelligent transducers",
+        "year": 1994
+      },
+      {
+        "doi": "10.1524/teme.72.4.189.62926",
+        "title": "Sensoreigenschaften von Aktoren (Characteristics of Self-Sensing Actuator Systems)",
+        "year": 2005
+      },
+      {
+        "doi": "10.1007/s11431-023-2518-x",
+        "title": "Investigation of mechanical and electrical characteristics of self-sensing pneumatic torsional actuators",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s40684-023-00549-w",
+        "title": "Mechanical Metamaterials for Sensor and Actuator Applications",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/aicai.2019.8701227",
+        "title": "Displacement Sensors for Linear Electrical, Hydraulic and Pneumatic Actuators",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/kes.1998.726006",
+        "title": "Interfacing intelligent systems to the natural world: micro-sensors and micro-actuators",
+        "year": null
+      },
+      {
+        "doi": "10.1002/aisy.202200329",
+        "title": "Recent Advances in Perceptive Intelligence for Soft Robotics",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "What is the difference between a sensor and an actuator, and how are they integrated into self-sensing actuators?",
+      "How are sensors and actuators defined as transducers in mechatronic systems and smart structures?",
+      "Why do soft robots need both proprioceptive sensing and actuation for closed-loop control?"
+    ],
+    "question": "sensor or/and actuator",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/sensor-orand-actuator-1573f08e"
+  },
   "/show-me-interviews-with-childrens-304d0df1": {
     "answered_at_utc": "2026-12-21T12:18:04.630Z",
     "first_seen_utc": "2026-12-21T12:28:34Z",
