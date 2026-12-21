@@ -4130,6 +4130,129 @@
     ],
     "url": "https://sci-bot.ru/je-veux-une-revue-de-f2ac1700"
   },
+  "/je-voudrais-des-donnees-sur-91339c53": {
+    "answered_at_utc": "2026-12-21T16:11:38.492Z",
+    "first_seen_utc": "2026-12-21T16:19:46Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1051/matecconf/20130701014",
+        "title": "Fragilisation par le zinc liquide des aciers haute résistance pour l'automobile",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/s40430-024-04920-z",
+        "title": "Influence of zinc ethyl silicate primer with different fluoride concentrations on FCAW overlayer weld",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.matchar.2020.110390",
+        "title": "Microstructure characteristics and properties of fusion boundary in 9%Ni steel joint filled with Ni-based alloy",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s11665-023-08449-5",
+        "title": "Low-Temperature Toughness Enhancement of 9% Ni Steel Girth Welds in LNG Storage Tanks via a TIP–TIG Welding Process",
+        "year": 2023
+      },
+      {
+        "doi": "10.4028/www.scientific.net/msf.782.172",
+        "title": "Case Studies of Steel and their Welded Joint Failures Caused by LME",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/0010-938x(82)90010-5",
+        "title": "Welding cracks of Zn-contaminated stainless steel pipe",
+        "year": 1982
+      },
+      {
+        "doi": "10.1016/j.msea.2022.143762",
+        "title": "Liquid metal embrittlement susceptibility of zinc-coated martensitic sheet steels",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/02670836.2018.1461595",
+        "title": "Liquid metal embrittlement during resistance spot welding of Zn-coated high-strength steels",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/09507116.2016.1157334",
+        "title": "Formation of lack of fusion defects and hot cracks in welding steel structures with a corrosion-resisting zinc coating",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.msea.2020.140229",
+        "title": "Formation mechanism of liquid metal embrittlement in laser lap welding of zinc-coated GEN3 steels",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.engfailanal.2025.109858",
+        "title": "Effect of multiple welding thermal cycles on microstructure and stress corrosion crack susceptibility of the 9 % Ni steel",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11665-023-08688-6",
+        "title": "The Influence of Microstructure Evolution in Thick Plate 9%Ni Steel Submerged Arc Welding Joint on Fracture Toughness Properties",
+        "year": 2023
+      },
+      {
+        "doi": "10.1051/metal/2019040",
+        "title": "Zinc diffusion induced precipitation of σ-phase in austenitic stainless steel",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.matchar.2012.12.011",
+        "title": "Interaction of liquid tin and zinc with AISI 304 stainless steel after passivation in air and nitric acid",
+        "year": 2013
+      },
+      {
+        "doi": "10.5006/2904",
+        "title": "A Review of Recent Advances in the Understanding of Liquid Metal Embrittlement",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s10853-023-08963-w",
+        "title": "Investigating the mechanism of zinc-induced liquid metal embrittlement crack initiation in austenitic microstructure",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jmatprotec.2021.117127",
+        "title": "Weld quality improvement and porosity reduction mechanism of zinc coated steel using tandem gas metal arc welding (GMAW)",
+        "year": 2021
+      },
+      {
+        "doi": "10.4139/sfj1950.23.386",
+        "title": "Weldability of Steel Coated with Shop Primer",
+        "year": 1972
+      },
+      {
+        "doi": "10.1080/09507116.2025.2527746",
+        "title": "Liquid metal embrittlement in coated advanced high-strength steel and its prevention using electroplated Ni interlayers",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.scriptamat.2025.116723",
+        "title": "On the preference of liquid-metal embrittlement along high-angle grain-boundaries in galvanized steels",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "risque de fragilisation par les métaux liquides lors du soudage d'un acier 9%Ni recouvert d'un primaire riche en zinc",
+      "effet d'un primaire de silicate de zinc sur la fissuration et la porosité des soudures d'aciers épais de construction",
+      "comment la nuance d'acier 9%Ni se comporte lors du soudage TIG avec métal d'apport en nickel et quels sont les risques de fissuration",
+      "fissuration par fragilisation au zinc liquide dans la zone affectée thermiquement lors du soudage à l'arc de tôles zinguées",
+      "influence de la chaleur absorbée et des cycles thermiques sur la microstructure et la ténacité de la zone affectée thermiquement de l'acier 9%Ni soudé",
+      "fragilisation d'alliages à base de nickel et d'aciers inoxydables austénitiques par le zinc liquide, formation d'intermétalliques Ni-Zn aux joints de grains",
+      "revue générale des mécanismes de fragilisation par les métaux liquides des aciers et des alliages de nickel, couples embrittlants et prévention industrielle",
+      "porosité et défauts de soudage causés par un primaire d'atelier riche en zinc lors du soudage à l'arc et recommandations d'épaisseur maximale"
+    ],
+    "question": "je voudrais des donnees sur le risque de fragilisation par les métaux liquides lors du soudage de la nuance 9%Ni avec un primaire de protectio anticorrosion riche en zinc (sigmaweld)",
+    "topics": [
+      "Chemistry",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/je-voudrais-des-donnees-sur-91339c53"
+  },
   "/knee-osteoarthritis-latest-treatment-b2a99da7": {
     "answered_at_utc": "2026-12-21T02:37:54.235Z",
     "first_seen_utc": "2026-12-21T02:53:21Z",
