@@ -3299,6 +3299,106 @@
     ],
     "url": "https://sci-bot.ru/java-seismic-velocity-models-7cde8d49"
   },
+  "/je-veux-une-revue-de-f2ac1700": {
+    "answered_at_utc": "2026-12-21T13:46:25.940Z",
+    "first_seen_utc": "2026-12-21T13:59:05Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1038/s44287-023-00003-8",
+        "title": "Resilience of renewable power systems under climate risks",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41560-024-01652-1",
+        "title": "Impacts of renewable energy resources on the weather vulnerability of power systems",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.mex.2018.05.005",
+        "title": "Wavelet regression: An approach for undertaking multi-time scale analyses of hydro-climate relationships",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s11356-022-23542-3",
+        "title": "Investigating the energy-environmental Kuznets curve under panel quantile regression: a global perspective",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.eneco.2008.02.003",
+        "title": "The non-linear link between electricity consumption and temperature in Europe: A threshold panel approach",
+        "year": 2008
+      },
+      {
+        "doi": "10.1007/s11069-019-03653-w",
+        "title": "Climate impacts: temperature and electricity consumption",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/13504509.2025.2513257",
+        "title": "Do renewable energy, economic globalization, and financial development foster green growth in France? Evidence from a wavelet-quantile approach",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/00036846.2024.2305611",
+        "title": "Revisit energy consumption, economic growth and carbon dioxide emissions links in transition countries using a new developed Quantile_on_Quantile approach",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s44221-025-00408-9",
+        "title": "Quantifying the impact of extreme weather on China’s hydropower–wind–solar renewable energy system",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s43247-023-01147-z",
+        "title": "Reliance on fossil fuels increases during extreme temperature events in the continental United States",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.rser.2022.112987",
+        "title": "Extreme events in the European renewable power system: Validation of a modeling framework to estimate renewable electricity production and demand from meteorological data",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.eneco.2025.108611",
+        "title": "A seasonal two-factor model for solar energy production: A climate extreme events analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.3390/en14144189",
+        "title": "Heterogeneous Impacts of Extreme Climate Risks on Global Energy Consumption Transition: An International Comparative Study",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/00036846.2025.2590632",
+        "title": "Unpacking policy ambiguities in residential and commercial renewable energy adoption: a novel multivariate wavelet quantile regression analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10668-023-03965-9",
+        "title": "Does uncertainty in climate policy play a role in shaping renewable energy use? Evidence from the USA",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.energy.2025.137558",
+        "title": "The impact of climate change and energy transition on production: Are the results sensitive to spillover effects?",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Comment les extrêmes climatiques affectent-ils la production d'électricité renouvelable et la transition énergétique ?",
+      "La régression quantile par ondelettes permet d'analyser les relations non linéaires et multiscalaires entre les variables énergétiques et climatiques",
+      "Comment la cohérence par ondelettes et la régression quantile révèlent-elles l'effet des températures extrêmes sur la consommation d'électricité ?",
+      "Comment la régression quantile-on-quantile et l'analyse par ondelettes permettent-elles d'étudier la relation entre énergies renouvelables, émissions de CO2 et croissance économique ?",
+      "L'incertitude des politiques climatiques affecte-t-elle les énergies renouvelables et les prix de l'électricité selon une approche par ondelettes et régression quantile ?"
+    ],
+    "question": "je veux une revue de la littérature sur CLIMATE EXTREMES AND ELECTRICITY TRANSITION . en francais dans mon cas j'utlise comme technique le wavelet quantile regression",
+    "topics": [
+      "Earth science",
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/je-veux-une-revue-de-f2ac1700"
+  },
   "/knee-osteoarthritis-latest-treatment-b2a99da7": {
     "answered_at_utc": "2026-12-21T02:37:54.235Z",
     "first_seen_utc": "2026-12-21T02:53:21Z",
@@ -3936,6 +4036,92 @@
       "Earth science"
     ],
     "url": "https://sci-bot.ru/litterature-review-and-cntroverse-the-7232e2c5"
+  },
+  "/methods-for-determining-the-potential-95046a03": {
+    "answered_at_utc": "2026-12-21T13:50:53.948Z",
+    "first_seen_utc": "2026-12-21T13:59:05Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1038/s41563-023-01474-8",
+        "title": "Optical method for quantifying the potential of zero charge at the platinum–water electrochemical interface",
+        "year": 2023
+      },
+      {
+        "doi": "10.1039/tf9676300418",
+        "title": "Non-equilibrium method for the direct determination of potentials of zero charge",
+        "year": 1967
+      },
+      {
+        "doi": "10.1016/0022-0728(96)04646-3",
+        "title": "A new method for rapid determination of the potential of zero charge for gold",
+        "year": 1996
+      },
+      {
+        "doi": "10.1016/j.cis.2019.102064",
+        "title": "The pH dependent surface charging and points of zero charge. VIII. Update",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/0368-1874(69)80083-3",
+        "title": "Immersion-electrode method for the determination of the point of zero charge of solid metals",
+        "year": 1969
+      },
+      {
+        "doi": "10.1021/la9801054",
+        "title": "Potentials of Zero Charge for Platinum(111)−Aqueous Interfaces:  A Combined Assessment from In-Situ and Ultrahigh-Vacuum Measurements",
+        "year": 1998
+      },
+      {
+        "doi": "10.1016/0368-1874(71)80045-x",
+        "title": "Work function, electronegativity, and electrochemical behaviour of metals II. Potentials of zero charge and “electrochemical” work functions",
+        "year": 1971
+      },
+      {
+        "doi": "10.1021/jp020054q",
+        "title": "Laser-Induced Potential Transients on a Au(111) Single-Crystal Electrode. Determination of the Potential of Maximum Entropy of Double-Layer Formation",
+        "year": 2002
+      },
+      {
+        "doi": "10.1016/j.coelec.2023.101208",
+        "title": "The potential of zero charge of a metal electrode and the surface potential of water from simulations",
+        "year": 2023
+      },
+      {
+        "doi": "10.1149/1.2401873",
+        "title": "A Comparison of the Immersion and Open-Circuit Scrape Methods for Determining the Potential of Zero Charge of Metal Electrodes",
+        "year": 1974
+      },
+      {
+        "doi": "10.1016/s0022-0728(73)80125-1",
+        "title": "Determination of the potentials of zero charge of solid metals by means of differential capacity measurements",
+        "year": 1973
+      },
+      {
+        "doi": "10.1016/j.electacta.2009.10.040",
+        "title": "Relationship between the isoelectric point (pHpzc) and the potential of zero charge (Epzc) for passive metals",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.susc.2004.08.014",
+        "title": "Measurement of the surface charge density of CO-saturated Pt(111) electrodes as a function of potential: the potential of zero charge of Pt(111)",
+        "year": 2004
+      }
+    ],
+    "queries": [
+      "methods for determining the potential of zero charge of electrodes in electrolyte solutions",
+      "potential of zero charge of metal electrodes review of experimental determination and values in different electrolytes",
+      "CO charge displacement method determination of potential of zero free charge platinum single crystal electrodes",
+      "correlation between potential of zero charge and work function of metals table of values for polycrystalline electrodes",
+      "laser-induced temperature jump method determination of potential of maximum entropy of single crystal electrodes",
+      "compilation of potential of zero charge values for metal electrodes in aqueous electrolytes and comparison of experimental methods"
+    ],
+    "question": "Methods for determining the potential of zero charge, and a table of potential of zero charge values ​​for various electrodes and electrolytes.",
+    "topics": [
+      "Chemistry",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/methods-for-determining-the-potential-95046a03"
   },
   "/most-recent-papers-on-trading-2fdc3653": {
     "answered_at_utc": "2026-12-21T02:50:30.822Z",
