@@ -5965,6 +5965,101 @@
     ],
     "url": "https://sci-bot.ru/in-urban-utility-field-service-4291455c"
   },
+  "/in-urban-water-and-electricity-c108003a": {
+    "answered_at_utc": "2026-12-21T23:19:07.953Z",
+    "first_seen_utc": "2026-12-21T23:22:57Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1080/17457300.2021.1925924",
+        "title": "GIS-based crash hotspot identification: a comparison among mapping clusters and spatial analysis techniques",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s11749-018-0599-x",
+        "title": "Comparing implementations of global and local indicators of spatial association",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.apgeog.2018.08.001",
+        "title": "A spatio-temporal kernel density estimation framework for predictive crime hotspot mapping and evaluation",
+        "year": 2018
+      },
+      {
+        "doi": "10.1002/sim.3342",
+        "title": "Evaluating spatial methods for investigating global clustering and cluster detection of cancer cases",
+        "year": 2008
+      },
+      {
+        "doi": "10.1080/13658816.2019.1616741",
+        "title": "Sensitivity of disease cluster detection to spatial scales: an analysis with the spatial scan statistic method",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.epsr.2026.112769",
+        "title": "A geospatial approach to detect and prioritize regularization of hook-based non-technical losses",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s10618-018-00607-x",
+        "title": "The spatial leave-pair-out cross-validation method for reliable AUC estimation of spatial classifiers",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/13658816.2017.1346255",
+        "title": "Estimating the prediction performance of spatial models via spatial k-fold cross validation",
+        "year": 2017
+      },
+      {
+        "doi": "10.1108/pijpsm-04-2013-0039",
+        "title": "Kernel density estimation and hotspot mapping",
+        "year": 2014
+      },
+      {
+        "doi": "10.1080/13658816.2018.1541177",
+        "title": "A density-based approach for detecting network-constrained clusters in spatial point events",
+        "year": 2018
+      },
+      {
+        "doi": "10.1111/j.0016-7363.2006.00682.x",
+        "title": "Controlling the False Discovery Rate: A New Application to Account for Multiple and Dependent Tests in Local Statistics of Spatial Association",
+        "year": 2006
+      },
+      {
+        "doi": "10.1097/00001648-199411000-00010",
+        "title": "Empirical Bayes Methods for Stabilizing Incidence Rates before Mapping",
+        "year": 1994
+      },
+      {
+        "doi": "10.1191/0962280205sm388oa",
+        "title": "A comparison of Bayesian spatial models for disease mapping",
+        "year": 2005
+      },
+      {
+        "doi": "10.3390/ijgi7070257",
+        "title": "Hexagon-Based Adaptive Crystal Growth Voronoi Diagrams Based on Weighted Planes for Service Area Delimitation",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "Comparing spatial cluster detection methods for disease hotspots: kernel density estimation, Getis-Ord Gi*, spatial scan statistics and local Moran's I performance",
+      "dual kernel density estimation ratio of event density to background density for crime hotspot detection with denominator correction",
+      "spatial clustering and geographic information system analysis of electricity theft and non-technical losses to prioritize inspections",
+      "empirical Bayes smoothing of small area rates to stabilise local spatial autocorrelation hotspot detection with small numbers",
+      "spatial scan statistic Bernoulli space-time model compared with Bayesian smoothing for detecting clusters in sparse count data",
+      "spatial cross-validation for spatially autocorrelated data prevents data leakage and optimistic performance estimates in machine learning",
+      "hexagonal grid tessellation reduces modifiable areal unit problem bias compared with administrative polygons for spatial rate mapping",
+      "kernel density estimation controlling for ambient population or opportunity denominator to avoid spurious crime hotspots in high-activity areas",
+      "multiple testing and false discovery rate correction for local spatial autocorrelation statistics identifying false hotspot locations",
+      "empirical Bayes shrinkage of local rates reduces small-number noise and improves identification of high-risk areas in spatial epidemiology"
+    ],
+    "question": "In urban water and electricity utility field operations (5,000–75,000 geo-referenced work orders over 3–12 months across ~600,000 service accounts, with rare/imbalanced field outcomes such as illegal connection tampering/fraud, crew safety/conflict incidents, and failed/non-executed visits), what spatial and spatio-temporal data science methods best detect statistically significant hotspots and delineate operational priority/risk polygons while controlling for uneven background visit density (denominator bias / small-number instability)? Compare practical approaches—such as Dual Kernel Density Estimation (ratio KDE), Getis-Ord Gi* and Local Moran's I with Empirical Bayes smoothing on hexagonal grids (e.g., Uber H3), Kulldorff spatial/space-time scan statistics (Bernoulli/Poisson), density-based clustering (DBSCAN/HDBSCAN), and spatially-aware machine learning with spatial cross-validation—in terms of: (1) statistical reliability on small-to-medium, imbalanced datasets (2–10% event rate), (2) mitigating MAUP and false-positive risk zones when generating actionable dispatch polygons, and (3) implementation trade-offs in a PostgreSQL/PostGIS + Python (PySAL/esda) stack. Cite specific comparative studies and empirical benchmarks.",
+    "topics": [
+      "Computer science",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/in-urban-water-and-electricity-c108003a"
+  },
   "/influence-of-effects-of-electron-c6f80ab0": {
     "answered_at_utc": "2026-12-21T19:16:42.731Z",
     "first_seen_utc": "2026-12-21T19:21:21Z",
@@ -7474,6 +7569,95 @@
       "Earth science"
     ],
     "url": "https://sci-bot.ru/litterature-review-and-cntroverse-the-7232e2c5"
+  },
+  "/mci-subtypes-chart-comparison-mci-b47a4967": {
+    "answered_at_utc": "2026-12-21T23:13:52.055Z",
+    "first_seen_utc": "2026-12-21T23:22:57Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1192/bjb.2019.77",
+        "title": "Mild cognitive impairment: narrative review of taxonomies and systematic review of their prediction of incident Alzheimer's disease dementia",
+        "year": 2019
+      },
+      {
+        "doi": "10.1097/yco.0b013e328344696b",
+        "title": "Should mild cognitive impairment be subtyped?",
+        "year": 2011
+      },
+      {
+        "doi": "10.1080/13803395.2014.890699",
+        "title": "Exploring the validity of mild cognitive impairment (MCI) subtypes: Multiple-domain amnestic MCI is the only identifiable subtype at longitudinal follow-up",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.inpsyc.2025.100080",
+        "title": "Mild cognitive impairment and dementia: Recent findings on assessment, diagnosis, risk factors and predictors",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jns.2017.08.1904",
+        "title": "Predictors of clinical progression in patients with non-amnestic mild cognitive impairment: A longitudinal study",
+        "year": 2017
+      },
+      {
+        "doi": "10.1055/s-0039-1678585",
+        "title": "A Multifactor Approach to Mild Cognitive Impairment",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s00702-023-02670-1",
+        "title": "Mild cognitive impairment in dementia with Lewy bodies: an update and outlook",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.arr.2024.102335",
+        "title": "Overlooked cases of mild cognitive impairment: Implications to early Alzheimer’s disease",
+        "year": 2024
+      },
+      {
+        "doi": "10.1159/000110800",
+        "title": "Importance of Subtle Amnestic and Nonamnestic Deficits in Mild Cognitive Impairment: Prognosis and Conversion to Dementia",
+        "year": 2007
+      },
+      {
+        "doi": "10.1159/000089515",
+        "title": "Conversion of Mild Cognitive Impairment to Dementia: Predictive Role of Mild Cognitive Impairment Subtypes and Vascular Risk Factors",
+        "year": 2005
+      },
+      {
+        "doi": "10.1038/s41591-024-02988-7",
+        "title": "Revised criteria for the diagnosis and staging of Alzheimer’s disease",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jalz.2011.03.008",
+        "title": "The diagnosis of mild cognitive impairment due to Alzheimer's disease: Recommendations from the National Institute on Aging‐Alzheimer's Association workgroups on diagnostic guidelines for Alzheimer's disease",
+        "year": 2011
+      },
+      {
+        "doi": "10.1001/jamanetworkopen.2020.0413",
+        "title": "Distilling Heterogeneity of Mild Cognitive Impairment in the National Alzheimer Coordinating Center Database Using Latent Profile Analysis",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jalz.2019.03.014",
+        "title": "Neuropsychological subtypes of incident mild cognitive impairment in the Mayo Clinic Study of Aging",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "Mild cognitive impairment subtypes amnestic and non-amnestic: definitions, clinical comparison and progression to dementia",
+      "prevalence of amnestic and non-amnestic mild cognitive impairment subtypes in population-based studies and annual conversion rate to dementia",
+      "Revised criteria for diagnosis and staging of Alzheimer's disease 2024 biological staging core biomarkers mild cognitive impairment",
+      "data-driven latent profile analysis identifies neuropsychological subtypes of mild cognitive impairment beyond amnestic non-amnestic classification"
+    ],
+    "question": "MCI subtypes chart comparison \nMCI subtypes explanation",
+    "topics": [
+      "Neuroscience",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/mci-subtypes-chart-comparison-mci-b47a4967"
   },
   "/methods-for-determining-the-potential-95046a03": {
     "answered_at_utc": "2026-12-21T13:50:53.948Z",
