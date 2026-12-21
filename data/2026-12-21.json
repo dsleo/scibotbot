@@ -3818,6 +3818,117 @@
     ],
     "url": "https://sci-bot.ru/reduction-of-clematis-dingjunshanica-ranunculaceae-23f6d6f9"
   },
+  "/revision-sequences-of-circular-definitions-0181b6a9": {
+    "answered_at_utc": "2026-12-21T10:14:54.140Z",
+    "first_seen_utc": "2026-12-21T10:15:58Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.2178/jsl/1052669071",
+        "title": "On revision operators",
+        "year": 2003
+      },
+      {
+        "doi": "10.1017/s1755020314000458",
+        "title": "SOLOVAY-TYPE THEOREMS FOR CIRCULAR DEFINITIONS",
+        "year": 2015
+      },
+      {
+        "doi": "10.1529/biophysj.107.125021",
+        "title": "The Effect of Negative Feedback Loops on the Dynamics of Boolean Networks",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.dam.2017.01.001",
+        "title": "Negative local feedbacks in Boolean networks",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.tcs.2015.09.014",
+        "title": "PSPACE-completeness of majority automata networks",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s11098-022-01901-7",
+        "title": "The iterative solution to paradoxes for propositions",
+        "year": 2022
+      },
+      {
+        "doi": "10.1103/physreve.67.066104",
+        "title": "Solving satisfiability problems by fluctuations: The dynamics of stochastic local search algorithms",
+        "year": 2003
+      },
+      {
+        "doi": "10.2307/2274021",
+        "title": "The truth is never simple",
+        "year": 1986
+      },
+      {
+        "doi": "10.2307/2687753",
+        "title": "On Gupta-Belnap Revision Theories of Truth, Kripkean Fixed Points, and The Next Stable Set",
+        "year": 2001
+      },
+      {
+        "doi": "10.1007/s11098-005-8541-y",
+        "title": "Truth, Meaning, and Circularity",
+        "year": 2006
+      },
+      {
+        "doi": "10.1007/s10992-018-9482-1",
+        "title": "Rethinking Revision",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s10992-018-9477-y",
+        "title": "Limits in the Revision Theory",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.jtbi.2018.11.028",
+        "title": "Positive and negative cycles in Boolean networks",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.artint.2015.05.003",
+        "title": "Analyzing the computational complexity of abstract dialectical frameworks via approximation fixpoint theory",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/s10992-018-9474-1",
+        "title": "Revision Without Revision Sequences: Self-Referential Truth",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s00224-022-10111-x",
+        "title": "Synchronous Boolean Finite Dynamical Systems on Directed Graphs over XOR Functions",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "revision sequences of circular definitions revision theory of truth revision operator",
+      "finite definitions revision theory of truth periodic revision process Gupta Martinez",
+      "cycle lengths of Boolean networks with negative feedback loops dynamical systems",
+      "computational complexity of deciding stability for circular definitions in revision theory of truth",
+      "computational complexity of Kripke grounded truth fixed point grounded sentences",
+      "predicting the dynamics of Boolean networks is computationally hard PSPACE-complete",
+      "revision theory of truth and logic programming stable model semantics circular definitions connection",
+      "finite definitions revision theory Gupta characterization validity S0 and S sharp coincide",
+      "self-reference paradox liar cycles dynamics iteration finite state space eventual periodicity Boolean network",
+      "stochastic local search for Boolean satisfiability as a dynamical system attractors and cycles in configuration space",
+      "antimonotone revision operator fixed points stable model semantics Gelfond-Lifschitz complexity NP-complete",
+      "Kripke theory of truth grounded sentences complexity arithmetical hierarchy undecidable",
+      "Gupta finite definitions revision theory of truth self-reference volume chapter",
+      "simulation of self-referential truth networks revision dynamics liar paradox computational model",
+      "propositional revision theory of truth finite circular definitions decidability stable truth decidable",
+      "revision process reaches a repeating cycle after finitely many steps finite definitions self-reference Gupta",
+      "new developments in the revision theory of truth circular definitions categorical truth recent work"
+    ],
+    "question": "Revision sequences of circular definitions and finite dynamical systems\nAlready have: Gupta 1993, The revision theory of truth (part). Horsten 2012, Revision revisited. Campbell-Moore 2018, Probability for the revision theory of truth. Welch 2008, Ultimate truth vis-a-vis stable truth.\nKnown but not held: Welch 2001, On Gupta-Belnap revision theories of truth, Kripkean fixed points, and the next stable set.\n(1) Is there a printed link between revision sequences of circular definitions and orbits of finite Boolean dynamical systems, for example the periods of revision cycles against cycle lengths of Boolean networks with negative feedback?\n(2) Finite revision theory: fixed points and cycle structure of the revision operator on finite domains, and the complexity of deciding stability.\n(3) Is there a printed link between stability under revision and Boolean satisfiability, or the dynamics of local-search satisfiability solvers?\nCounts as an answer: the theorem or section with a short quote, per sub-question, or NOT FOUND.\nOutput rules: (A) answer each sub-question FOUND (exact citation + theorem/section + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 30 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English.",
+    "topics": [
+      "Philosophy"
+    ],
+    "url": "https://sci-bot.ru/revision-sequences-of-circular-definitions-0181b6a9"
+  },
   "/sleep-is-multidimensional-encompassing-duration-97b0b7d0": {
     "answered_at_utc": "2026-12-21T07:23:37.216Z",
     "first_seen_utc": "2026-12-21T07:25:21Z",
