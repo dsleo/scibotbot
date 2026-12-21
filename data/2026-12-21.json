@@ -1678,6 +1678,71 @@
     ],
     "url": "https://sci-bot.ru/i-want-to-know-about-b8a7b6ba"
   },
+  "/in-under-1200-words-from-38752830": {
+    "answered_at_utc": "2026-12-21T06:48:37.698Z",
+    "first_seen_utc": "2026-12-21T06:55:31Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.npep.2018.06.003",
+        "title": "Clearance kinetics of the VGF-derived neuropeptide TLQP-21",
+        "year": 2018
+      },
+      {
+        "doi": "10.1002/jps.2600770213",
+        "title": "Definitions and Applications of Mean Transit and Residence Times in Reference to the Two-Compartment Mammillary Plasma Clearance Model",
+        "year": 1988
+      },
+      {
+        "doi": "10.1007/bf01959874",
+        "title": "The plasma volume of the Wistar rat in relation to the body weight",
+        "year": 1981
+      },
+      {
+        "doi": "10.1007/s13139-018-0515-z",
+        "title": "Survey Result of the Counting Efficiency of Gamma Counter by Certified Reference Materials",
+        "year": 2018
+      },
+      {
+        "doi": "10.1002/jps.23396",
+        "title": "Prediction of Drug Terminal Half-Life and Terminal Volume of Distribution After Intravenous Dosing Based on Drug Clearance, Steady-State Volume of Distribution, and Physiological Parameters of the Body",
+        "year": 2013
+      },
+      {
+        "doi": "10.1111/j.1365-2885.2004.00602.x",
+        "title": "Volumes of distribution",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/0020-708x(80)90140-4",
+        "title": "The variation of γ-counting efficiency for 125I with sample composition",
+        "year": 1980
+      },
+      {
+        "doi": "10.1111/j.1365-2885.2004.00600.x",
+        "title": "Plasma terminal half‐life",
+        "year": 2004
+      },
+      {
+        "doi": "10.1093/clinchem/21.3.370",
+        "title": "Standardizing 125I Sources and Determining 125I Counting Efficiencies of Well-Type Gamma Counting Systems",
+        "year": 1975
+      }
+    ],
+    "queries": [
+      "Relationship between mean residence time, clearance and terminal volume of distribution for a one-compartment model in pharmacokinetics",
+      "Physiological parameters for laboratory animals and humans: blood and plasma volume as percent of body weight in rat and mouse",
+      "Counting efficiency of iodine-125 in gamma counter automated versus manual and conversion of counts per minute to disintegrations per minute",
+      "Terminal volume of distribution calculated as clearance divided by the terminal elimination rate constant and its relation to steady-state volume",
+      "Variation of gamma counting efficiency for iodine-125 with sample volume and composition in well-type sodium iodide detectors",
+      "Plasma terminal half-life and the time required to eliminate 99 percent of a dose measured in numbers of half-lives"
+    ],
+    "question": "In under 1,200 words: from 10.1016/j.npep.2018.06.003 alone, extract the injected dose (µCi and µg), AUC, clearance, volume of distribution, MRT and rate constants with locations. Recompute clearance as dose/AUC (convert µCi to DPM/CPM, state counting-efficiency assumption) and Vt = CL/kt, and check MRT against the fitted model form. Report whether reported and recomputed values agree within rounding, showing arithmetic. Do not assume any error exists.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/in-under-1200-words-from-38752830"
+  },
   "/knee-osteoarthritis-latest-treatment-b2a99da7": {
     "answered_at_utc": "2026-12-21T02:37:54.235Z",
     "first_seen_utc": "2026-12-21T02:53:21Z",
@@ -3176,6 +3241,44 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-3ba069a9"
+  },
+  "/verify-4-verbatim-claims-from-43236485": {
+    "answered_at_utc": "2026-12-21T06:51:41.674Z",
+    "first_seen_utc": "2026-12-21T06:55:31Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1210/en.2018-00775",
+        "title": "Alterations in Protein Kinase A Substrate Specificity as a Potential Cause of Cushing Syndrome",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/ncomms6680",
+        "title": "PKA catalytic subunit mutations in adrenocortical Cushing’s adenoma impair association with the regulatory subunit",
+        "year": 2014
+      },
+      {
+        "doi": "10.1002/pro.5560060306",
+        "title": "Importance of the A-helix of the catalytic subunit of cAMP-dependent protein kinase for stability and for orienting subdomains at the cleft interface",
+        "year": 1997
+      },
+      {
+        "doi": "10.1016/j.tibs.2010.09.006",
+        "title": "Protein kinases: evolution of dynamic regulatory proteins",
+        "year": 2011
+      },
+      {
+        "doi": "10.1210/en.2018-00775",
+        "title": "Alterations in Protein Kinase A Substrate Specificity as a Potential Cause of Cushing Syndrome",
+        "year": 2019
+      }
+    ],
+    "queries": [],
+    "question": "Verify 4 verbatim claims from Walker et al. (2021, J. Mol. Biol., 10.1016/j.jmb.2021.167123) against ONLY the 4 cited DOIs below. Do NOT search/read 10.1016/j.jmb.2021.167123. For each, give: (a) verdict (Supported, Partially supported, Contradicted, Misattributed), (b) verbatim quotes + section/page, (c) what source reports (or UNREADABLE IN FULL).\n\n1. Claim: \"E31V does not prevent R-subunit binding and its activity against Kemptide is identical to the wild-type kinase\"\nCited: Bathon et al. (2019), 10.1210/en.2018-00775\n\n2. Claim: \"Therefore, the mechanism of dysfunction for PKA-CE31V has remained elusive\"\nCited: Calebiro et al. (2014), 10.1038/ncomms6680\n\n3. Claim: \"PKA-CE31V displayed only a slight increase in Vmax and a slight decrease in KM, resulting in similar catalytic efficiencies... Interestingly, mutagenesis of residues adjacent to the E31 site has shown similar kinetic behavior\"\nCited: Herberg et al. (1997), 10.1002/pro.5560060306\n\n4. Claim: \"disrupting canonical cation-π interactions between W30 and R93 and R190. These structural alterations cause the N-lobe of the kinase to swing outward adopting a more open conformation and thereby disrupting a critical allosteric node responsible for conferring inter-lobe allosteric cooperativity\"\nCited: Taylor & Kornev (2011), 10.1016/j.tibs.2010.09.006",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-43236485"
   },
   "/verify-4-verbatim-claims-from-52d14ccd": {
     "answered_at_utc": "2026-12-21T05:50:37.838Z",
