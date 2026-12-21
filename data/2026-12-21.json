@@ -1,4 +1,102 @@
 {
+  "/alternatives-for-staffing-calculations-in-040fb93c": {
+    "answered_at_utc": "2026-12-21T01:48:35.311Z",
+    "first_seen_utc": "2026-12-21T01:53:16Z",
+    "lang": "ar",
+    "papers": [
+      {
+        "doi": "10.1109/wsc.2010.5678980",
+        "title": "Does the Erlang C model fit in real call centers?",
+        "year": 2010
+      },
+      {
+        "doi": "10.1287/msom.1070.0173",
+        "title": "A Simple Staffing Method for Multiskill Call Centers",
+        "year": 2008
+      },
+      {
+        "doi": "10.1109/wsc.2016.7822226",
+        "title": "Evaluating the fit of the Erlang A model in high traffic call centers",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/ieem.2017.8289839",
+        "title": "Evaluating erlang C and erlang A models for staff optimization: A case study in an airline call center",
+        "year": 2017
+      },
+      {
+        "doi": "10.1287/msom.4.3.208.7753",
+        "title": "Designing a Call Center with Impatient Customers",
+        "year": 2002
+      },
+      {
+        "doi": "10.1287/msom.1040.0052",
+        "title": "A Method for Staffing Large Call Centers Based on Stochastic Fluid Models",
+        "year": 2005
+      },
+      {
+        "doi": "10.1287/mnsc.1100.1173",
+        "title": "Staffing Call Centers with Uncertain Demand Forecasts: A Chance-Constrained Optimization Approach",
+        "year": 2010
+      },
+      {
+        "doi": "10.1007/s10100-023-00883-z",
+        "title": "A fast staffing algorithm for multistage call centers with impatient customers and time-dependent overflow",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/16843703.2024.2371715",
+        "title": "Call center data modeling: a queueing science approach based on Markovian arrival process",
+        "year": 2024
+      },
+      {
+        "doi": "10.1287/mnsc.1070.0774",
+        "title": "Optimizing Call Center Staffing Using Simulation and Analytic Center Cutting-Plane Methods",
+        "year": 2008
+      },
+      {
+        "doi": "10.1287/msom.1120.0382",
+        "title": "Service-Level Variability of Inbound Call Centers",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.ijforecast.2015.11.012",
+        "title": "Modeling and forecasting call center arrivals: A literature survey and a case study",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/wsc.2009.5429228",
+        "title": "Comparison of Call Center models",
+        "year": 2009
+      },
+      {
+        "doi": "10.1287/opre.1110.0991",
+        "title": "Refining Square-Root Safety Staffing by Expanding Erlang C",
+        "year": 2011
+      },
+      {
+        "doi": "10.1080/0740817x.2012.712241",
+        "title": "Performance indicators for call centers with impatient customers",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "Alternatives to the Erlang C model for call centre staffing calculations",
+      "Erlang A model with abandonment and patience for call centre staffing improvement over Erlang C",
+      "simulation optimization and machine learning approaches for contact centre workforce staffing and forecasting",
+      "fluid and diffusion approximations for staffing many-server queues with time-varying arrival rates",
+      "staffing call centers with uncertain arrival rates newsvendor approach",
+      "deep learning and reinforcement learning for contact center agent scheduling and staffing optimization",
+      "staffing call centers with time-varying demand using stationary backlog carryover or SIPP approximations",
+      "machine learning forecasting of call volumes integrated into workforce management in contact centres"
+    ],
+    "question": "alternatives for staffing calculations in contact centre other than Erlang c",
+    "topics": [
+      "Mathematics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/alternatives-for-staffing-calculations-in-040fb93c"
+  },
   "/are-fossil-fuel-emmissions-the-d21970e8": {
     "answered_at_utc": "2026-12-21T00:11:42.603Z",
     "first_seen_utc": "2026-12-21T00:12:26Z",
