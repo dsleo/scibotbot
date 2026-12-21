@@ -11825,6 +11825,40 @@
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-52d14ccd"
   },
+  "/verify-4-verbatim-claims-from-6604132f": {
+    "answered_at_utc": "2026-12-21T22:22:32.166Z",
+    "first_seen_utc": "2026-12-21T22:32:26Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/ja102103n",
+        "title": "Use of a Copper-Chelated Lipid Speeds Up NMR Measurements from Membrane Proteins",
+        "year": 2010
+      },
+      {
+        "doi": "10.1007/bf00198374",
+        "title": "Minimizing the effects of radio-frequency heating in multidimensional NMR experiments",
+        "year": 1993
+      },
+      {
+        "doi": "10.1016/j.ssnmr.2015.10.002",
+        "title": "Evolution of CPMAS under fast magic-angle-spinning at 100 kHz and beyond",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.jmr.2015.03.016",
+        "title": "Optimization of cross-polarization at low radiofrequency fields for sensitivity enhancement in solid-state NMR of membrane proteins reconstituted in magnetically aligned bicelles",
+        "year": 2015
+      }
+    ],
+    "queries": [],
+    "question": "Verify 4 verbatim claims from Wang, Gopinath & Veglia (2019, J. Biomol. NMR 73:617) by reading ONLY the 4 cited DOIs below. Do NOT search/read 10.1007/s10858-019-00273-1. For each, give: (a) verdict (Supported, Partially supported, Contradicted, Misattributed), (b) verbatim quotes + section/page, (c) what source reports (or UNREADABLE IN FULL).\n\n1. Ref 26 (10.1021/ja102103n, Yamamoto et al. 2010): \"In fact, Cu2+-chelated lipids increase the ionic strength and contribute to heat generation as reported by Ramamoorthy and co-workers.\"\n2. Ref 48 (10.1007/BF00198374, Wang & Bax 1993): \"As the time of t1 evolution increases, the (T-t1) period decreases accordingly and keeps the total time to constant ‘T’ for all t1 increments.\"\n3. Ref 49 (10.1016/j.ssnmr.2015.10.002, Wickramasinghe et al. 2015): \"While for ultra-fast MAS it is possible to use low RF power (~10 kHz) for heteronuclear dipolar decoupling, MAS-ssNMR at moderate speeds and OS-ssNMR experiments still require high-power decoupling in order to achieve line narrowing.\"\n4. Ref 50 (10.1016/j.jmr.2015.03.016, Koroloff & Nevzorov 2015): \"Notably, the CP scheme, which also irradiates on both 1H and 15N channels simultaneously, is another source of heat generation in the pulse sequence.\"",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-6604132f"
+  },
   "/verify-4-verbatim-claims-from-a4ca20c7": {
     "answered_at_utc": "2026-12-21T03:46:55.129Z",
     "first_seen_utc": "2026-12-21T03:53:41Z",
