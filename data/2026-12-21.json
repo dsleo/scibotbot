@@ -8872,6 +8872,99 @@
     ],
     "url": "https://sci-bot.ru/proizvonja-biodizela-723a49dc"
   },
+  "/quand-un-patient-porte-une-8bdabdc8": {
+    "answered_at_utc": "2026-12-21T21:42:40.185Z",
+    "first_seen_utc": "2026-12-21T21:52:04Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1038/s41467-025-61327-7",
+        "title": "Suppression of gut colonization by multidrug-resistant Escherichia coli clinical isolates through cooperative niche exclusion",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/19490976.2025.2488046",
+        "title": "Leveraging strain competition to address antimicrobial resistance with microbiota therapies",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/ismejo/wraf089",
+        "title": "Residence-colonization trade-off and niche differentiation enable coexistence of Escherichia coli phylogroups in healthy humans",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/19490976.2023.2223332",
+        "title": "Comparative genomics and phenotypic studies to determine site-specificity of\n            Escherichia coli\n            in the lower gastrointestinal tract of humans",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/nature20557",
+        "title": "Microcins mediate competition among Enterobacteriaceae in the inflamed gut",
+        "year": 2016
+      },
+      {
+        "doi": "10.1186/1471-2180-9-165",
+        "title": "Persistence of colicinogenic Escherichia coli in the mouse gastrointestinal tract",
+        "year": 2009
+      },
+      {
+        "doi": "10.1128/iai.00059-09",
+        "title": "Precolonized Human Commensal\n            Escherichia coli\n            Strains Serve as a Barrier to\n            E. coli\n            O157:H7 Growth in the Streptomycin-Treated Mouse Intestine",
+        "year": 2009
+      },
+      {
+        "doi": "10.1111/1462-2920.14028",
+        "title": "Within‐host evolution\n                    versus\n                    immigration as a determinant of\n                    Escherichia coli\n                    diversity in the human gastrointestinal tract",
+        "year": 2017
+      },
+      {
+        "doi": "10.1186/1471-2180-14-109",
+        "title": "Bacteriocin-encoding genes and ExPEC virulence determinants are associated in human fecal Escherichia coli strains",
+        "year": 2014
+      },
+      {
+        "doi": "10.1038/s41586-024-07960-6",
+        "title": "Commensal consortia decolonize Enterobacteriaceae via ecological control",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/1469-0691.12559",
+        "title": "Faecal carriage of extended-spectrum β-lactamase-producing Enterobacteriaceae is common 12 months after infection and is related to strain factors",
+        "year": 2014
+      },
+      {
+        "doi": "10.1371/journal.pone.0173510",
+        "title": "Fecal carriage of extended spectrum β-lactamase producing Escherichia coli and Klebsiella pneumoniae after urinary tract infection – A three year prospective cohort study",
+        "year": 2017
+      },
+      {
+        "doi": "10.1099/jmm.0.05473-0",
+        "title": "Canine model for investigating the impact of oral enrofloxacin on commensal coliforms and colonization with multidrug-resistant Escherichia coli",
+        "year": 2004
+      }
+    ],
+    "queries": [
+      "La présence d'une souche sensible d'Escherichia coli dans l'intestin avant le traitement prédit-elle la disparition de la souche résistante aux antibiotiques ?",
+      "Compétition dans l'intestin entre Escherichia coli producteur de bêta-lactamase à spectre étendu et souche sensible et gènes d'utilisation des sucres et de colicine",
+      "Décolonisation intestinale des entérobactéries productrices de BLSE et rôle des souches commensales sensibles dans la compétition in vivo",
+      "Quels gènes des souches d'Escherichia coli prédisent la persistance intestinale à long terme chez les porteurs de bactéries résistantes ?",
+      "Chez les patients porteurs d'Escherichia coli producteur de BLSE, la coexistence préalable d'une souche sensible de la même espèce est associée à la perte de la souche résistante",
+      "Facteurs génétiques de l'exclusion compétitive entre souches d'Escherichia coli co-colonisatrices de l'intestin humain : utilisation des hydrates de carbone et production de colicines",
+      "Suivi longitudinal par séquençage génomique des souches d'Escherichia coli résistantes et sensibles co-portées dans l'intestin humain et facteurs prédictifs de clairance",
+      "Analyse génomique comparée de souches d'Escherichia coli co-portées chez un même patient montrant que la souche sensible l'emporte sur la souche résistante grâce à des gènes de colicine et de consommation des sucres",
+      "Does pre-existing carriage of a susceptible Escherichia coli strain predict clearance of ESBL-producing E. coli, and which sugar utilization and colicin genes distinguish replacing from replaced strains",
+      "Dynamique intra-hôte du portage fécal d'Escherichia coli producteur de BLSE : rôle de la compétition avec des souches sensibles co-portées dans la clairance du portage",
+      "Étude d'association pangénomique identifiant des gènes associés à la persistance intestinale chez Escherichia coli : colicines et utilisation des glucides",
+      "Les souches commensales d'Escherichia coli isolées de selles humaines inhibent la croissance des souches productrices de BLSE et les gènes impliqués dans cette inhibition compétitive",
+      "Pourquoi le portage fécal d'Escherichia coli producteur de BLSE est-il transitoire chez certains patients alors que d'autres restent porteurs pendant des années : rôle de la compétition entre souches co-portées",
+      "Un modèle animal montre que la colonisation préalable par une souche sensible d'Escherichia coli empêche l'établissement d'une souche résistante productrice de BLSE dans l'intestin"
+    ],
+    "question": "Quand un patient porte une bactérie résistante (par exemple E. coli), est-ce que la présence, avant le traitement, d'une souche sensible de la même espèce dans son intestin prédit que la souche résistante disparaîtra ? Et quels gènes (sucres, colicines) distinguent la souche qui remplace de celle qui est remplacée ?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/quand-un-patient-porte-une-8bdabdc8"
+  },
   "/quantization-aware-training-for-ternary-ac549d59": {
     "answered_at_utc": "2026-12-21T14:22:48.159Z",
     "first_seen_utc": "2026-12-21T14:29:10Z",
