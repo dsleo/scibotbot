@@ -412,6 +412,79 @@
     ],
     "url": "https://sci-bot.ru/adhd-and-placebo-effectivity-0836c531"
   },
+  "/ai-security-e5253b75": {
+    "answered_at_utc": "2026-12-21T21:06:43.105Z",
+    "first_seen_utc": "2026-12-21T21:12:26Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/csr57506.2023.10224947",
+        "title": "A Survey of Attacks and Defenses for Deep Neural Networks",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10462-025-11248-0",
+        "title": "Deep learning model inversion attacks and defenses: a comprehensive survey",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/msec.2025.3622867",
+        "title": "Understanding the Adversarial Landscape of Large Language Models Through the Lens of Attack Objectives",
+        "year": 2026
+      },
+      {
+        "doi": "10.1109/msec.2023.3345568",
+        "title": "Large Language Models and Security",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/cvmi66673.2025.11337510",
+        "title": "Data Poisoning Attacks and Defenses in Machine Learning: A Survey with Focus on Computer Vision",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.inffus.2026.104155",
+        "title": "On the security and privacy of federated learning: A survey with attacks, defenses, frameworks, applications, and future directions",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s10462-025-11350-3",
+        "title": "Defending against attacks in deep learning with differential privacy: a survey",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10115-026-02736-y",
+        "title": "Large language models for cyberattack defense: a critical survey",
+        "year": 2026
+      },
+      {
+        "doi": "10.1109/tnnls.2025.3592935",
+        "title": "A Survey of Attacks on Large Vision–Language Models: Resources, Advances, and Future Trends",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/istas61960.2024.10732418",
+        "title": "Jailbreak Attacks on Large Language Models and Possible Defenses: Present Status and Future Possibilities",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10207-025-01185-y",
+        "title": "From threat to trust: assessing security risks of agentic AI systems",
+        "year": 2026
+      }
+    ],
+    "queries": [
+      "Adversarial attacks and defenses in deep learning: a survey of security threats to machine learning models",
+      "Prompt injection and jailbreak attacks against large language models: threats, evaluation and defenses",
+      "Data poisoning and backdoor attacks on machine learning models and their defenses",
+      "AI risk management frameworks and governance for trustworthy and secure artificial intelligence systems"
+    ],
+    "question": "ai security",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/ai-security-e5253b75"
+  },
   "/alternatives-for-staffing-calculations-in-040fb93c": {
     "answered_at_utc": "2026-12-21T01:48:35.311Z",
     "first_seen_utc": "2026-12-21T01:53:16Z",
