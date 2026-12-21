@@ -3006,6 +3006,82 @@
     ],
     "url": "https://sci-bot.ru/in-under-1200-words-from-38752830"
   },
+  "/in-under-1200-words-retrieve-33d54821": {
+    "answered_at_utc": "2026-12-21T14:04:24.515Z",
+    "first_seen_utc": "2026-12-21T14:09:10Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.7554/elife.66226",
+        "title": "Structural basis for allosteric control of the SERCA-Phospholamban membrane complex by Ca2+ and phosphorylation",
+        "year": 2021
+      },
+      {
+        "doi": "10.7554/elife.66226",
+        "title": "Structural basis for allosteric control of the SERCA-Phospholamban membrane complex by Ca2+ and phosphorylation",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jmr.2008.04.023",
+        "title": "Application of solid-state NMR restraint potentials in membrane protein modeling",
+        "year": 2008
+      },
+      {
+        "doi": "10.1529/biophysj.107.116004",
+        "title": "Helix Conformations in 7TM Membrane Proteins Determined Using Oriented-Sample Solid-State NMR with Multiple Residue-Specific 15N Labeling",
+        "year": 2008
+      },
+      {
+        "doi": "10.1021/ja072668k",
+        "title": "The Membrane Alignment of Helical Peptides from Non-oriented15N Chemical Shift Solid-State NMR Spectroscopy",
+        "year": 2007
+      },
+      {
+        "doi": "10.1021/ar3003442",
+        "title": "Solid State NMR Strategy for Characterizing Native Membrane Protein Structures",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/s10858-025-00467-w",
+        "title": "Membrane protein structure determination from Paramagnetic Relaxation Enhancement and internuclear distance restraints",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.pnmrs.2013.07.004",
+        "title": "Sensitivity and resolution enhancement of oriented solid-state NMR: Application to membrane proteins",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/s12551-021-00916-4",
+        "title": "Characterizing conformational ensembles of multi-domain proteins using anisotropic paramagnetic NMR restraints",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.sbi.2011.07.003",
+        "title": "A solution NMR view of protein dynamics in the biological membrane",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.bbamem.2009.06.021",
+        "title": "Solid-state NMR approaches to measure topological equilibria and dynamics of membrane polypeptides",
+        "year": 2010
+      }
+    ],
+    "queries": [
+      "KCNQ1 voltage sensing domain structure calmodulin PIP2 cryo-EM gating charge transfer center",
+      "eLife 2021 voltage sensor domain resting state structure nitroxide spin label EPR restraints",
+      "eLife 66226",
+      "NMR residual dipolar couplings determine tilt and rotation angles of a membrane-bound domain in bicelles in two functional states",
+      "membrane-bound protein structural model refined with NMR orientation restraints, paramagnetic relaxation distances and calcium-dependent activity, Rosetta calculations with cross-validation",
+      "solid-state NMR structure of a membrane protein helix in oriented lipid bilayers using 15N chemical shift and 1H-15N dipolar coupling restraints, two conformational states",
+      "eLife research article 2021 membrane protein conformational transition probed by spectroscopy and functional measurements"
+    ],
+    "question": "In under 1,200 words: retrieve the full text and SI of 10.7554/eLife.66226 (eLife/PMC open access). Count experimental restraints by type and state (orientational 15N shifts, dipolar couplings, distances, activity/pKCa data with n), quote restraint weights/force constants and any cross-validation, and quote tilt/rotation angles with errors per state. If full text or SI cannot be retrieved, state exactly which parts failed and report nothing from secondary sources.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/in-under-1200-words-retrieve-33d54821"
+  },
   "/is-there-any-data-where-4cd3fb68": {
     "answered_at_utc": "2026-12-21T07:41:35.808Z",
     "first_seen_utc": "2026-12-21T07:45:06Z",
@@ -7021,6 +7097,91 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/what-are-proms-for-a-b6b90da4"
+  },
+  "/what-are-the-applications-of-9f56a8b1": {
+    "answered_at_utc": "2026-12-21T13:59:29.234Z",
+    "first_seen_utc": "2026-12-21T14:09:10Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jenvman.2023.117467",
+        "title": "Investigation of the agroecological applications of olive mill wastewater fractions from the ultrafiltration-nanofiltration process",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jenvman.2022.115647",
+        "title": "Biorecovery of olive mill wastewater sludge from evaporation ponds",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.procbio.2013.07.010",
+        "title": "Olive mill wastes: Biochemical characterizations and valorization strategies",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/s13205-023-03808-4",
+        "title": "Exploring Bacillus amyloliquefaciens strain OM81 for the production of polyhydroxyalkanoate (PHA) bioplastic using olive mill wastewater",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00203-025-04510-0",
+        "title": "Bioconversion of olive mill wastewater into rhamnolipids with biostimulant potential",
+        "year": 2025
+      },
+      {
+        "doi": "10.1039/c5gc00076a",
+        "title": "An integrated biorefinery concept for olive mill waste management: supercritical CO2extraction and energy recovery",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.crsus.2024.100017",
+        "title": "Valorization of olive mill wastewater for Arthrospira platensis production",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s00253-023-12625-x",
+        "title": "Utilization of olive mill wastewater for selective production of lipids and carotenoids by Rhodotorula glutinis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/0032-9592(95)00035-6",
+        "title": "Anaerobic digestion of olive mill wastewaters",
+        "year": 1996
+      },
+      {
+        "doi": "10.1002/bbb.1450",
+        "title": "Potential biovalorization techniques for olive mill biorefinery wastewater",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.agee.2010.05.014",
+        "title": "Application of olive mill wastewater to a Cretan olive orchard: Effects on soil properties, plant performance and the environment",
+        "year": 2010
+      },
+      {
+        "doi": "10.1186/2251-7715-2-15",
+        "title": "Review: Effects of olive mill wastewater application on soil properties and plants growth",
+        "year": 2013
+      },
+      {
+        "doi": "10.1039/c9gc00828d",
+        "title": "Valorization of olive mill wastewater for the development of biobased polymer films with antioxidant properties using eco-friendly processes",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "Valorization and applications of olive mill wastewater",
+      "olive mill wastewater as substrate for microbial production of biopolymers enzymes and biofuels",
+      "cultivation of microalgae and oleaginous yeasts on olive mill wastewater for biomass and lipid production",
+      "anaerobic digestion and biogas production from olive mill wastewater",
+      "land application of olive mill wastewater as soil amendment effects on soil fertility and crops",
+      "recovery of hydroxytyrosol and polyphenols from olive mill wastewater for nutraceutical and cosmetic applications"
+    ],
+    "question": "what are the applications of olive mill wastewater",
+    "topics": [
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/what-are-the-applications-of-9f56a8b1"
   },
   "/what-are-the-effect-of-1810eb84": {
     "answered_at_utc": "2026-12-21T11:23:06.112Z",
