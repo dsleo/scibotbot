@@ -6128,6 +6128,94 @@
     ],
     "url": "https://sci-bot.ru/optimize-pellets-for-ptfe-carbon-e1ebea3d"
   },
+  "/papers-that-evaluate-freezethaw-stability-62a758f7": {
+    "answered_at_utc": "2026-12-21T17:54:03.364Z",
+    "first_seen_utc": "2026-12-21T18:00:29Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.ejpb.2023.07.002",
+        "title": "The ice age – A review on formulation of Adeno-associated virus therapeutics",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.ijpharm.2021.120912",
+        "title": "Development of a stable lyophilized adeno-associated virus gene therapy formulation",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.xphs.2022.03.018",
+        "title": "Mechanistic Studies and Formulation Mitigations of Adeno-associated Virus Capsid Rupture During Freezing and Thawing",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.ijpharm.2022.121464",
+        "title": "Genome DNA leakage of Adeno–Associated virus under freeze–thaw stress",
+        "year": 2022
+      },
+      {
+        "doi": "10.1038/s41434-026-00593-6",
+        "title": "Comprehensive forced degradation study revealing diverse chemical and physical degradation pathways of AAV8",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/s41598-024-79369-0",
+        "title": "Crucial aspects for maintaining rAAV stability",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ymthe.2018.09.013",
+        "title": "Deamidation of Amino Acids on the Surface of Adeno-Associated Virus Capsids Leads to Charge Heterogeneity and Altered Vector Function",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.xphs.2024.11.005",
+        "title": "Limitation of anion exchange chromatography and potential application of hydrophobic interaction chromatography for monitoring AAV9 capsid degradation upon thermal stress",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.xphs.2025.103899",
+        "title": "Impact of electrostatics on the aggregation, genome release, and self-interactions of AAV9 capsids",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.xphs.2025.104017",
+        "title": "Impact of hydrodynamic, mechanical, and interfacial stress during downstream processing on adeno-associated virus serotype 8 and 9",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s43856-022-00212-6",
+        "title": "Thermostability and in vivo performance of AAV9 in a film matrix",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.omtm.2024.101309",
+        "title": "Characterization of AAV vectors: A review of analytical techniques and critical quality attributes",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Freeze-thaw stability of AAV9 gene therapy vector formulation",
+      "Deamidation of AAV9 capsid asparagine residues during frozen storage and impact on immunogenicity",
+      "Asparagine deamidation in recombinant adeno-associated virus serotype 9 capsid proteins identified by mass spectrometry",
+      "Chemical modifications of AAV capsid deamidation increase during storage of frozen vector and affect potency",
+      "Post-translational modification landscape of AAV9 drug product stored frozen deamidation N57 N329 N542",
+      "Peptide mapping quantification of AAV9 capsid deamidation and its effect on T cell epitope immunogenicity during storage",
+      "Deamidation of amino acids on the surface of adeno-associated virus capsids leads to charge heterogeneity and altered vector function",
+      "freeze-thaw stress induced deamidation of adeno-associated virus capsid proteins quantified by mass spectrometry stability indicating",
+      "AAV9 capsid asparagine deamidation at N56 and N451 during storage and loss of transfection potency",
+      "accelerated stability study of AAV9 drug product capsid chemical degradation peptide mapping deamidation during storage",
+      "Capsid deamidation changes HLA class II epitope presentation and immunogenicity of adeno-associated virus vectors",
+      "Does capsid deamidation of AAV increase with repeated freeze-thaw cycles or with frozen storage duration and temperature",
+      "Critical quality attributes of AAV gene therapy vectors chemical modifications deamidation stability indicating assays"
+    ],
+    "question": "Papers that evaluate freeze/thaw stability of aav9. One area of particular interest is in deamidation coming from freeze/thaw.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/papers-that-evaluate-freezethaw-stability-62a758f7"
+  },
   "/personalised-learning-pathway-for-undergraduate-9e30a55b": {
     "answered_at_utc": "2026-12-21T08:49:33.085Z",
     "first_seen_utc": "2026-12-21T08:55:24Z",
