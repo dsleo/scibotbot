@@ -4310,6 +4310,97 @@
     ],
     "url": "https://sci-bot.ru/in-under-1200-words-retrieve-33d54821"
   },
+  "/in-urban-utility-field-service-4291455c": {
+    "answered_at_utc": "2026-12-21T19:32:01.812Z",
+    "first_seen_utc": "2026-12-21T19:43:14Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/j.cie.2025.111422",
+        "title": "An iterated local search based approach for a real rich vehicle routing problem with time windows",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.tre.2016.09.007",
+        "title": "The multi-period service territory design problem – An introduction, a model and a heuristic approach",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.ejor.2015.05.023",
+        "title": "A multi-criteria Police Districting Problem for the efficient and effective design of patrol sector",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.cor.2018.10.012",
+        "title": "Visual attractiveness in routing problems: A review",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.cor.2021.105507",
+        "title": "Visual attractiveness in vehicle routing via bi-objective optimization",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/cbi.2017.50",
+        "title": "Towards Managing Complexity and Uncertainty in Field Service Technician Planning",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/mipro65660.2025.11131793",
+        "title": "Clustering Approaches in Vehicle Routing Problems: A Comparative Study on Real-World Scenarios",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/imsa65733.2025.11167077",
+        "title": "Comparative Analysis of Ant Colony Optimization and Google OR-Tools for Solving the Open Capacitated Vehicle Routing Problem in Logistics",
+        "year": 2025
+      },
+      {
+        "doi": "10.1287/ijoc.2014.0600",
+        "title": "Districting for Arc Routing",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.tre.2025.104409",
+        "title": "Decompose-route-improve framework for solving large-scale vehicle routing problems with time windows",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10100-024-00944-x",
+        "title": "Solving a real case of rich vehicle routing problem with zone-dependent transportation costs",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/15472450.2025.2577742",
+        "title": "A more realistic variant of capacitated vehicle routing problem: Methodology and a case study",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ejor.2019.09.010",
+        "title": "A lexicographic minimax approach to the vehicle routing problem with route balancing",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "balanced vehicle routing problem with compactness and visual attractiveness territory constraints metaheuristic",
+      "Adaptive Large Neighborhood Search for multi-objective vehicle routing problem computational time benchmark",
+      "service territory design compactness contiguity and workload balance districting problem heuristic solution",
+      "visual attractiveness and route compactness measures in vehicle routing heuristics for territory design",
+      "field service technician routing problem with skill requirements and workload balancing of daily routes",
+      "multi-objective vehicle routing minimizing maximum route duration for workload balance among drivers Gini coefficient",
+      "comparison of open source vehicle routing solvers Google OR-Tools VROOM performance benchmark on real road network",
+      "adaptive large neighborhood search for districting and routing with compactness and workload balance compared to clustering heuristics",
+      "VROOM open-source solver vehicle routing problem with time windows benchmark solution quality computation time",
+      "multi-criteria decision territory routing for utility meter reading crews balancing workload and compactness real case study",
+      "minimizing maximum route duration to balance workload among vehicles in a balanced vehicle routing problem heuristic"
+    ],
+    "question": "In urban utility field service routing (10–20 mobile crews, 250–450 daily stops on real road networks such as OSRM), what heuristic and metaheuristic algorithms best solve the multi-criteria Balanced Vehicle Routing Problem with spatial compactness (visual attractiveness / non-overlapping territories) and crew specialization constraints? Compare practical approaches—such as cluster-first route-second (capacitated clustering + local search / 2-opt / Or-opt), Adaptive Large Neighborhood Search (ALNS), and open-source solvers (OR-Tools, VROOM)—in terms of: (1) solution quality vs. computation time in seconds, (2) concrete mathematical metrics used in the literature to quantify territorial compactness and multi-criteria workload balance (stop count, road distance, and task difficulty/service duration), and (3) implementation trade-offs for a lightweight Python backend. Cite specific comparative studies and empirical benchmarks.",
+    "topics": [
+      "Computer science",
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/in-urban-utility-field-service-4291455c"
+  },
   "/influence-of-effects-of-electron-c6f80ab0": {
     "answered_at_utc": "2026-12-21T19:16:42.731Z",
     "first_seen_utc": "2026-12-21T19:21:21Z",
@@ -6897,6 +6988,161 @@
     ],
     "url": "https://sci-bot.ru/pour-la-partie-thorique-de-d3526d3c"
   },
+  "/price-volatility-of-roundwoods-32afcaff": {
+    "answered_at_utc": "2026-12-21T19:33:57.002Z",
+    "first_seen_utc": "2026-12-21T19:43:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.forpol.2023.102975",
+        "title": "Resilient forest-based value chains? Econometric analysis of roundwood prices in five European countries in the era of natural disturbances",
+        "year": 2023
+      },
+      {
+        "doi": "10.3390/f11091007",
+        "title": "A Cointegration Analysis of the Nordic Roundwood Markets",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.biombioe.2014.03.010",
+        "title": "Analysis of woody biomass commodity price volatility in Austria",
+        "year": 2014
+      },
+      {
+        "doi": "10.1111/1467-8276.00305",
+        "title": "On Jumps and ARCH Effects in Natural Resource Prices: An Application to Pacific Northwest Stumpage Prices",
+        "year": 2002
+      },
+      {
+        "doi": "10.1016/j.jfe.2013.07.002",
+        "title": "Vertical price transmission in timber and lumber markets",
+        "year": 2014
+      },
+      {
+        "doi": "10.17221/98/2011-jfs",
+        "title": "Analysis of price changes of selected roundwood assortments in some Central Europe countries",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.forpol.2023.103123",
+        "title": "Intervention analysis of COVID-19 pandemic impact on timber price in selected markets",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s44391-024-00012-6",
+        "title": "Examining divergence in softwood lumber and timber prices in the southern United States",
+        "year": 2025
+      },
+      {
+        "doi": "10.3390/f4041158",
+        "title": "Risks, Information and Short-Run Timber Supply",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.forpol.2019.102030",
+        "title": "Impacts of forest tax under timber price uncertainty",
+        "year": 2020
+      },
+      {
+        "doi": "10.3390/f10110990",
+        "title": "The Application of Time Series Decomposition for the Identification and Analysis of Fluctuations in Timber Supply and Price: A Case Study from Poland",
+        "year": 2019
+      },
+      {
+        "doi": "10.3390/f11090902",
+        "title": "The Dynamics of Beech Roundwood Prices in Selected Central European Markets",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.forpol.2019.101998",
+        "title": "Timberland investments in the United States: A review and prospects",
+        "year": 2019
+      },
+      {
+        "doi": "10.3368/le.86.3.514",
+        "title": "Does Money Grow on Trees? The Diversification Properties of U.S. Timberland Investments",
+        "year": 2010
+      },
+      {
+        "doi": "10.3368/le.90.2.306",
+        "title": "Timber Restrictions, Financial Crisis, and Price Transmission in North American Softwood Lumber Markets",
+        "year": 2014
+      },
+      {
+        "doi": "10.1080/02827581.2016.1158309",
+        "title": "Does it take prices to make volumes move? A comparison of timber market functioning in Finland and Lithuania",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.jfe.2017.05.004",
+        "title": "Do nonrenewable-energy prices affect renewable-energy volatility? The case of wood pellets",
+        "year": 2017
+      },
+      {
+        "doi": "10.1093/forsci/fxz043",
+        "title": "Structural Changes on Pulpwood Market in the US South: Wood Pellets Investments and Price Dynamics",
+        "year": 2019
+      },
+      {
+        "doi": "10.1505/146554817821255114",
+        "title": "Stumpage prices: a review of influential factors Prix du bois sur pied coupés: examen des facteurs influents Precios de la madera en pie: Una revisión de factores influyentes",
+        "year": 2017
+      },
+      {
+        "doi": "10.1139/cjfr-2015-0231",
+        "title": "Does information help forest owners form (better) timber price forecasts?",
+        "year": 2016
+      },
+      {
+        "doi": "10.1139/x10-087",
+        "title": "Modeling and forecasting pine sawtimber stumpage prices in the US South by various time series models",
+        "year": 2010
+      },
+      {
+        "doi": "10.1139/x10-150",
+        "title": "Effects of exchange rate volatility on export volume and prices of forest products",
+        "year": 2010
+      },
+      {
+        "doi": "10.3390/f11030283",
+        "title": "The Impacts of Calamity Logging on the Development of Spruce Wood Prices in Czech Forestry",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.forpol.2020.102186",
+        "title": "Spatial and cross-product price linkages in the Brazilian pine timber markets",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/s1389-9341(02)00015-1",
+        "title": "Testing roundwood market efficiency using a multivariate cointegration estimator",
+        "year": 2003
+      },
+      {
+        "doi": "10.1080/21580103.2025.2601476",
+        "title": "Market forces or policy guidance: the dominant role of market factors in the sustainable growth of forestry investment",
+        "year": 2026
+      }
+    ],
+    "queries": [
+      "Price volatility of roundwood timber markets and its determinants",
+      "GARCH estimation of timber price volatility and its implications for forest management under risk",
+      "Volatility spillovers and price transmission between roundwood, sawnwood and forest product markets",
+      "The COVID-19 pandemic shock and volatility of timber and lumber prices",
+      "How timber price volatility and uncertainty affect optimal rotation age and forest owners' harvesting decisions",
+      "Roundwood price volatility in Poland during the pandemic and the war in Ukraine energy wood demand",
+      "Timberland investment returns, risk diversification and inflation hedging properties of timber assets",
+      "How trade policy and softwood lumber disputes affect timber price volatility and market efficiency",
+      "Wood pellet and energy wood price volatility and its linkage to sawmill by-products and pulpwood markets",
+      "Forest owners' roundwood supply response to price changes and price expectations in Europe",
+      "Time-varying volatility and price spikes of softwood sawlog and pulpwood prices in Central Europe after 2018"
+    ],
+    "question": "price volatility of roundwoods",
+    "topics": [
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/price-volatility-of-roundwoods-32afcaff"
+  },
   "/probabilistic-benchmark-for-electricity-price-b5a2c21d": {
     "answered_at_utc": "2026-12-21T03:16:24.433Z",
     "first_seen_utc": "2026-12-21T03:23:34Z",
@@ -8906,6 +9152,67 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-27990742"
+  },
+  "/verify-4-verbatim-claims-from-29a10a1a": {
+    "answered_at_utc": "2026-12-21T19:36:52.252Z",
+    "first_seen_utc": "2026-12-21T19:43:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/j.1365-3083.2009.02319.x",
+        "title": "Mucosal Immunity: Induction, Dissemination, and Effector Functions",
+        "year": 2009
+      },
+      {
+        "doi": "10.1099/mic.0.027854-0",
+        "title": "Identification of novel LPXTG-linked surface proteins from Streptococcus gordonii",
+        "year": 2009
+      },
+      {
+        "doi": "10.1126/science.aah6345",
+        "title": "Mechanism of transmembrane signaling by sensor histidine kinases",
+        "year": 2017
+      },
+      {
+        "doi": "10.1073/pnas.1512947113",
+        "title": "Type IV pilins regulate their own expression via direct intramembrane interactions with the sensor kinase PilS",
+        "year": 2016
+      },
+      {
+        "doi": "10.1038/nrmicro821",
+        "title": "Bacterial biofilms: from the Natural environment to infectious diseases",
+        "year": 2004
+      },
+      {
+        "doi": "10.1099/mic.0.2007/007252-0",
+        "title": "Consequences of a sortase A mutation in Streptococcus gordonii",
+        "year": 2007
+      },
+      {
+        "doi": "10.1146/annurev.med.59.110106.132000",
+        "title": "Bacterial and Fungal Biofilm Infections",
+        "year": 2008
+      },
+      {
+        "doi": "10.1128/mbio.01310-18",
+        "title": "The Pseudomonas aeruginosa PilSR Two-Component System Regulates Both Twitching and Swimming Motilities",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "What fraction of human bacterial infections are caused by bacterial biofilms?",
+      "C-terminal peptides that inhibit histidine kinase activity and transmembrane signaling",
+      "How does sortase A anchor LPXTG surface proteins that mediate Streptococcus gordonii adhesion to oral surfaces?",
+      "How do intramembrane-sensing histidine kinases detect signals within the lipid bilayer?",
+      "What proportion of chronic and device-related bacterial infections involve biofilms and why are biofilm infections hard to treat?",
+      "Can pilin-derived peptides inhibit type IV pilus assembly and PilS two-component signaling in Pseudomonas aeruginosa?",
+      "How is pilA transcription regulated by the PilS-PilR two-component system in Pseudomonas aeruginosa?"
+    ],
+    "question": "Verify 4 verbatim claims from Hall et al. (2019, Sci. Signal. 12:eaas9941; 10.1126/scisignal.aas9941) against ONLY the 4 cited DOIs below. Do NOT search/read 10.1126/scisignal.aas9941.\n\n1. Ref 1 (10.1111/j.1365-3083.2009.02319.x, Brandtzaeg 2009): \"Surface-attached microbial communities (biofilms) are involved in about 80% of all human bacterial infections (1-3).\"\n2. Ref 15 (10.1099/mic.0.027854-0, Davies 2009): \"In S. gordonii, many of the 26 LPXTG family proteins are adhesins (15).\"\n3. Ref 56 (10.1126/science.aah6345, Gushchin 2017): \"Thus, C-peps appear to inhibit the conformational rearrangement necessary for transmembrane signaling by the sensor HK (56).\"\n4. Ref 57 (10.1073/pnas.1512947113, Kilmury & Burrows 2016): \"The single conserved N-terminal domain of PilA interacts with and inhibits the kinase activity of the intramembrane HK PilS, controlling the abundance of PilA on the cell surface (57).\"\n\nFor each DOI, report: (a) verdict (Supported, Partially supported, Contradicted, Misattributed), (b) verbatim quotes + section/page, (c) what source reports (or UNREADABLE IN FULL).",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-29a10a1a"
   },
   "/verify-4-verbatim-claims-from-2af6c2a5": {
     "answered_at_utc": "2026-12-21T18:35:32.435Z",
