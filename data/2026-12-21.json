@@ -2167,6 +2167,55 @@
     ],
     "url": "https://sci-bot.ru/sytox-green-membrene-disruption-assay-8d43159e"
   },
+  "/verify-4-verbatim-claims-from-a4ca20c7": {
+    "answered_at_utc": "2026-12-21T03:46:55.129Z",
+    "first_seen_utc": "2026-12-21T03:53:41Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/0022-2364(76)90081-0",
+        "title": "Solvent peak saturation with single phase and quadrature fourier transformation",
+        "year": 1976
+      },
+      {
+        "doi": "10.1021/ja00079a052",
+        "title": "The importance of not saturating water in protein NMR. Application to sensitivity enhancement and NOE measurements",
+        "year": 1993
+      },
+      {
+        "doi": "10.1006/jmre.1998.1405",
+        "title": "Improved WATERGATE Pulse Sequences for Solvent Suppression in NMR Spectroscopy",
+        "year": 1998
+      },
+      {
+        "doi": "10.1016/j.jmr.2018.01.008",
+        "title": "Jump-and-return sandwiches: A new family of binomial-like selective inversion sequences with improved performance",
+        "year": 2018
+      },
+      {
+        "doi": "10.1021/ja00079a052",
+        "title": "The importance of not saturating water in protein NMR. Application to sensitivity enhancement and NOE measurements",
+        "year": 1993
+      },
+      {
+        "doi": "10.1006/jmre.1998.1405",
+        "title": "Improved WATERGATE Pulse Sequences for Solvent Suppression in NMR Spectroscopy",
+        "year": 1998
+      },
+      {
+        "doi": "10.1006/jmre.1998.1405",
+        "title": "Improved WATERGATE Pulse Sequences for Solvent Suppression in NMR Spectroscopy",
+        "year": 1998
+      }
+    ],
+    "queries": [],
+    "question": "Verify 4 verbatim claims from Manu et al. (2022) PCCP 24:18477 against ONLY these 4 DOIs. Do NOT search/read 10.1039/d2cp01744j. Give: (a) verdict (Supported, Partially supported, Contradicted, Misattributed), (b) verbatim quotes + section/page, (c) what source reports (or UNREADABLE IN FULL).\n\n1. Ref 3 (10.1016/0022-2364(76)90081-0), Intro: \"The first water suppression scheme was developed by Bax and co-workers, consisting of selective irradiation (or presaturation) of the water signal using a continuous radiofrequency (RF) field.\"\n\n2. Ref 12 (10.1021/ja00079a052), Intro: \"Among the most effective methods is the Water-suppression by GrAdient-Tailored Excitation or WATERGATE ... utilizes two selective π/2 pulses and a broadband π pulse resulting in an effective identity operation performed on the water signal, which is dephased by two flanking field gradients applied along the z-axis.\"\n\n3. Ref 14 (10.1006/jmre.1998.1405), Results: \"As with all binomial-like sequences, including jump-return, 3-9-19, W5, the WADE pulses are symmetric and have a constant amplitude with a 180° phase shift (π-shifted) symmetry in the phase shape profile.\"\n\n4. Ref 21 (10.1016/j.jmr.2018.01.008), Results: \"the jump-and-return sandwich pulse, which excites approximately 10 ppm with a higher fidelity level. However, the duration of these sequences is significantly longer than the 3-9-19 or W5.\"",
+    "topics": [
+      "Chemistry",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-a4ca20c7"
+  },
   "/verify-4-verbatim-claims-from-c1d59a2e": {
     "answered_at_utc": "2026-12-21T03:43:09.812Z",
     "first_seen_utc": "2026-12-21T03:43:38Z",
