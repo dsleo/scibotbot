@@ -695,6 +695,87 @@
     ],
     "url": "https://sci-bot.ru/cleaning-behaviour-of-canthigaster-capistrata-0dfef24d"
   },
+  "/compile-most-recent-progress-in-48905f47": {
+    "answered_at_utc": "2026-12-21T09:26:10.174Z",
+    "first_seen_utc": "2026-12-21T09:35:49Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.molliq.2023.122213",
+        "title": "A comprehensive review on thermal conductivity and viscosity of nanofluids and their application in heat exchangers",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10973-025-14909-y",
+        "title": "Recent breakthroughs in graphene oxide-based nanofluids on thermal conductivity, stability, and mechanism insights",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jics.2025.101823",
+        "title": "Effect of hybrid surfactants assisted graphene-water-propylene glycol based nanofluids with enhanced stability and thermal conductivity for heat transfer application",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00339-022-06305-2",
+        "title": "Anticorrosion and lubricating properties of an aqueous graphene-based nanofluid",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s00231-022-03276-1",
+        "title": "A review of uncertainties in the study of heat transfer properties of nanofluids",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s11356-023-30656-9",
+        "title": "Challenges, limitations, and applications of nanofluids in solar thermal collectors—a comprehensive review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11708-024-0935-7",
+        "title": "Advancing performance assessment of a spectral beam splitting hybrid PV/T system with water-based SiO2 nanofluid",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10973-023-12251-9",
+        "title": "Efficient convective heat transfer enhancement in heat exchanger tubes with water based novel hybrid nanofluids: experimental investigation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.est.2024.114733",
+        "title": "The enhanced cooling effect and critical control capability of nanofluids on suppressing thermal runaway of lithium-ion batteries",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jtice.2024.105673",
+        "title": "Artificial neural network hyperparameters optimization for predicting the thermal conductivity of MXene/graphene nanofluids",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10973-023-12372-1",
+        "title": "Low-dimensional nanomaterials for nanofluids: a review of heat transfer enhancement",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10973-023-12115-2",
+        "title": "Application of nanofluids in heat pipes",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "recent progress in water-based nanofluids for heat transfer applications",
+      "water-based MXene and graphene nanofluids thermal conductivity enhancement stability",
+      "long-term stability, corrosion and industrial scalability challenges of water-based nanofluids as heat transfer fluids",
+      "water-based nanofluids in solar thermal collectors and photovoltaic thermal systems performance enhancement",
+      "water-based nanofluid cooling for lithium-ion battery thermal management and microchannel heat sinks",
+      "machine learning and artificial neural network prediction and optimization of nanofluid thermal conductivity and viscosity"
+    ],
+    "question": "compile most recent progress in development of water based heat transfer fluids",
+    "topics": [
+      "Chemistry",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/compile-most-recent-progress-in-48905f47"
+  },
   "/could-explain-diffusion-phenomenon-in-0840defe": {
     "answered_at_utc": "2026-12-21T00:33:36.263Z",
     "first_seen_utc": "2026-12-21T00:43:11Z",
