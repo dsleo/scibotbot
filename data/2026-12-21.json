@@ -10141,6 +10141,78 @@
     ],
     "url": "https://sci-bot.ru/what-is-inner-strength-1904d873"
   },
+  "/what-is-the-best-method-989f90e4": {
+    "answered_at_utc": "2026-12-21T19:06:32.606Z",
+    "first_seen_utc": "2026-12-21T19:11:09Z",
+    "lang": "pt",
+    "papers": [
+      {
+        "doi": "10.1109/tcsvt.2025.3538018",
+        "title": "Learning Cross-View Consistent 3D Keypoints for Object 6D Pose Estimation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00371-023-03113-4",
+        "title": "6D object pose estimation based on dense convolutional object center voting with improved accuracy and efficiency",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10489-024-05942-9",
+        "title": "DFW-PVNet: data field weighting based pixel-wise voting network for effective 6D pose estimation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.displa.2025.103069",
+        "title": "From visual understanding to 6D pose reconstruction: A cutting-edge review of deep learning-based object pose estimation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/cvpr52733.2024.00924",
+        "title": "6D-Diff: A Keypoint Diffusion Framework for 6D Object Pose Estimation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.imavis.2019.103854",
+        "title": "Out-of-region keypoint localization for 6D pose estimation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s00371-025-03852-6",
+        "title": "GRPoseNet: a generalizable and robust 6D object pose estimation network using sparse RGB views",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/tpami.2024.3354997",
+        "title": "EPro-PnP: Generalized End-to-End Probabilistic Perspective-n-Points for Monocular Object Pose Estimation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icarcv50220.2020.9305322",
+        "title": "3D Point-to-Keypoint Voting Network for 6D Pose Estimation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s11042-023-17524-x",
+        "title": "Context-aware 6D pose estimation of known objects using RGB-D data",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "6D object pose estimation via keypoint detection and PnP-based pose solving",
+      "PVNet pixel-wise voting network for 6D object pose estimation with uncertainty-driven PnP",
+      "ZebraPose coarse-to-fine surface keypoints ordering for 6D pose estimation",
+      "diffusion model for recovering 2D keypoint coordinates in 6D object pose estimation",
+      "CheckerPose graph neural network keypoint matching robust 6D pose estimation",
+      "learning optimal 3D keypoint selection for instance-level 6D object pose estimation",
+      "differentiable probabilistic PnP layer end-to-end learning of 2D-3D correspondences for 6D pose",
+      "RGB-D 6D pose estimation by voting 3D keypoints in point clouds with deep Hough voting"
+    ],
+    "question": "What is the best method for 6D pose estimation via keypoint detection?",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/what-is-the-best-method-989f90e4"
+  },
   "/what-is-the-development-of-bce74bba": {
     "answered_at_utc": "2026-12-21T17:13:40.836Z",
     "first_seen_utc": "2026-12-21T17:20:11Z",
