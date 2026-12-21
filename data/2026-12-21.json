@@ -5294,6 +5294,120 @@
     ],
     "url": "https://sci-bot.ru/static-and-dynamic-strength-of-aa471567"
   },
+  "/supports-of-contingency-tables-with-966dfb2d": {
+    "answered_at_utc": "2026-12-21T13:39:09.974Z",
+    "first_seen_utc": "2026-12-21T13:49:43Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1006/eujc.1993.1021",
+        "title": "The mod p Rank of Incidence Matrices for Connected Uniform Hypergraphs",
+        "year": 1993
+      },
+      {
+        "doi": "10.1080/03081087.2025.2568155",
+        "title": "On the incidence matrices of hypergraphs",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/bf00532047",
+        "title": "Duality theorems for marginal problems",
+        "year": 1984
+      },
+      {
+        "doi": "10.1016/s0024-3795(00)00071-9",
+        "title": "Patterns that allow given row and column sums",
+        "year": 2000
+      },
+      {
+        "doi": "10.1016/j.jsc.2005.04.003",
+        "title": "Polyhedral conditions for the nonexistence of the MLE for hierarchical log-linear models",
+        "year": 2006
+      },
+      {
+        "doi": "10.1007/s10801-017-0791-1",
+        "title": "Resilience of ranks of higher inclusion matrices",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/0166-218x(86)90069-7",
+        "title": "Conditions for the existence of solutions of the three-dimensional planar transportation problem",
+        "year": 1986
+      },
+      {
+        "doi": "10.1007/s10587-011-0031-0",
+        "title": "Some algebraic properties of hypergraphs",
+        "year": 2011
+      },
+      {
+        "doi": "10.1006/eujc.1993.1021",
+        "title": "The mod p Rank of Incidence Matrices for Connected Uniform Hypergraphs",
+        "year": 1993
+      },
+      {
+        "doi": "10.1016/j.laa.2025.07.030",
+        "title": "Symmetries of hypergraphs and some invariant subspaces of matrices associated with hypergraphs",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.laa.2021.10.023",
+        "title": "Incidence hypergraphs: Injectivity, uniformity, and matrix-tree theorems",
+        "year": 2022
+      },
+      {
+        "doi": "10.1198/106186002709",
+        "title": "Constructing All Extremes of Contingency Tables With Given Marginals",
+        "year": 2002
+      },
+      {
+        "doi": "10.1214/12-aos986",
+        "title": "Maximum likelihood estimation in log-linear models",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.laa.2007.09.039",
+        "title": "On the spectra of hypertrees",
+        "year": 2008
+      },
+      {
+        "doi": "10.1007/s00373-023-02629-9",
+        "title": "A Note on the Rank of Inclusion Matrices",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/0097-3165(90)90007-j",
+        "title": "Intersection theorems and mod p rank of inclusion matrices",
+        "year": 1990
+      },
+      {
+        "doi": "10.1006/eujc.1999.0292",
+        "title": "On the Rank of Certain Incidence Matrices over GF(2)",
+        "year": 1999
+      }
+    ],
+    "queries": [
+      "Possible supports of multi-way contingency tables with given one-way margins and prescribed zero patterns",
+      "Rank of the incidence matrix of a hypergraph linear independence of edge incidence vectors",
+      "Existence of a joint distribution with given marginals supported on a prescribed set of cells, duality theorem for marginal problems",
+      "Characterization of zero patterns of nonnegative matrices with given row and column sums, Fulkerson Gale Ryser theorem for matrices with prescribed support",
+      "Polyhedral conditions for the existence of the maximum likelihood estimate for hierarchical log-linear models and the facial structure of the marginal cone",
+      "Rank of inclusion matrices of t-subsets versus k-subsets, Wilson diagonal form, incidence matrices of uniform hypergraphs over fields",
+      "Balanced hypergraphs and balanced 0-1 matrices, Berge acyclic hypergraphs, survey of structural characterizations",
+      "Nonemptiness conditions for multiway transportation polytopes and contingency tables with structural zeros and prescribed margins",
+      "Hypergraphic matroid, hyperforests, linearly independent hyperedges, rank function of hypergraphs",
+      "Linear dependence among incidence vectors of hyperedges, cycles in hypergraphs, rank of the incidence matrix and connectedness of hypergraphs",
+      "Acyclic hypergraphs, join trees, database schemes and consistency of marginal distributions in decomposable models",
+      "When is the zero pattern of a contingency table uniquely determined by its marginal totals, unique support of tables with given margins",
+      "Maximum likelihood estimation in log-linear models Fienberg Rinaldo extended exponential families existence of MLE and zero cell counts",
+      "Null space and cycle space of the incidence matrix of a hypergraph, hypergraph acyclicity and hypertrees"
+    ],
+    "question": "Supports of contingency tables with given margins; rank of the incidence matrix of a hypergraph\nAlready have: Bolker 1972, Transportation polytopes.\n(1) For a multi-way contingency table (a non-negative array), when is the set of cells with positive entries determined by its one-way margins? Which results describe the possible supports of tables with prescribed lower-order margins (for example in hierarchical log-linear models or transportation polytopes)?\n(2) For a hypergraph (a set system), when are the incidence vectors of its edges linearly independent over the reals? Which results give the rank of the incidence matrix in terms of the structure of the hypergraph (for graphs: cycles and bipartiteness; for uniform hypergraphs; for hypertrees)?\nCounts as an answer: the theorem or section with a short quote, per sub-question, or NOT FOUND.\nOutput rules: (A) answer each sub-question FOUND (exact citation + theorem/section + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 30 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English.",
+    "topics": [
+      "Mathematics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/supports-of-contingency-tables-with-966dfb2d"
+  },
   "/sytox-green-membrene-disruption-assay-8d43159e": {
     "answered_at_utc": "2026-12-21T01:32:51.830Z",
     "first_seen_utc": "2026-12-21T01:43:00Z",
