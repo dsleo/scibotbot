@@ -2296,6 +2296,49 @@
     ],
     "url": "https://sci-bot.ru/sytox-green-membrene-disruption-assay-8d43159e"
   },
+  "/verify-4-verbatim-claims-from-3ba069a9": {
+    "answered_at_utc": "2026-12-21T04:04:03.576Z",
+    "first_seen_utc": "2026-12-21T04:14:25Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1103/physreva.67.012317",
+        "title": "Robust Ising gates for practical quantum computation",
+        "year": 2003
+      },
+      {
+        "doi": "10.1007/s10858-019-00227-7",
+        "title": "Artifacts can emerge in spectra recorded with even the simplest of pulse schemes: an HMQC case study",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/0022-2364(90)90149-4",
+        "title": "Use of neural networks to design shaped radiofrequency pulses",
+        "year": 1990
+      },
+      {
+        "doi": "10.1073/pnas.1607903113",
+        "title": "Real-time 3D imaging of microstructure growth in battery cells using indirect MRI",
+        "year": 2016
+      },
+      {
+        "doi": "10.1103/physreva.67.012317",
+        "title": "Robust Ising gates for practical quantum computation",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/0022-2364(90)90149-4",
+        "title": "Use of neural networks to design shaped radiofrequency pulses",
+        "year": 1990
+      }
+    ],
+    "queries": [],
+    "question": "Verify 4 verbatim claims from Manu et al. (2022) PNAS Nexus 1:pgac133 against ONLY these 4 DOIs. Do NOT search/read 10.1093/pnasnexus/pgac133. Give: (a) verdict (Supported, Partially supported, Contradicted, Misattributed), (b) verbatim quotes + section/page, (c) what source reports (or UNREADABLE IN FULL).\n\n1. Ref 38 (10.1103/physreva.67.012317), Results: \"Additionally, the GEN-Entangler sequence is ∼62% shorter than the ΔJ compensated C-NOT gate sequence, offering an additional advantage in terms of time duration.\"\n\n2. Ref 50 (10.1007/s10858-019-00227-7), Results: \"However, even in simple NMR experiments, the current pulses and pulse sequences generate artifacts and suffer signal losses due to their low operational fidelity as well as the relaxation properties of the nuclear spin systems.\"\n\n3. Ref 61 (10.1016/0022-2364(90)90149-4), Discussion: \"The first application of artificial neural networks to pulse design was pioneered by Gezelter and Freeman, who trained a basic algorithm and generated JANUS pulses able to create antiphase × magnetization\"\n\n4. Ref 63 (10.1073/pnas.1607903113), Discussion: \"More recently, deep reinforcement learning or neural networks have been used to optimize and refine RF pulse shapes for imaging\"",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-3ba069a9"
+  },
   "/verify-4-verbatim-claims-from-a4ca20c7": {
     "answered_at_utc": "2026-12-21T03:46:55.129Z",
     "first_seen_utc": "2026-12-21T03:53:41Z",
