@@ -8382,6 +8382,65 @@
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-27990742"
   },
+  "/verify-4-verbatim-claims-from-2af6c2a5": {
+    "answered_at_utc": "2026-12-21T18:35:32.435Z",
+    "first_seen_utc": "2026-12-21T18:40:40Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s10858-012-9680-z",
+        "title": "Solid state NMR of proteins at high MAS frequencies: symmetry-based mixing and simultaneous acquisition of chemical shift correlation spectra",
+        "year": 2012
+      },
+      {
+        "doi": "10.1007/s10858-007-9179-1",
+        "title": "Four-dimensional heteronuclear correlation experiments for chemical shift assignment of solid proteins",
+        "year": 2007
+      },
+      {
+        "doi": "10.1021/jp303269m",
+        "title": "Utilizing Afterglow Magnetization from Cross-Polarization Magic-Angle-Spinning Solid-State NMR Spectroscopy to Obtain Simultaneous Heteronuclear Multidimensional Spectra",
+        "year": 2012
+      },
+      {
+        "doi": "10.1021/jz3000905",
+        "title": "Efficient and Robust Heteronuclear Cross-Polarization for High-Speed-Spinning Biological Solid-State NMR Spectroscopy",
+        "year": 2012
+      },
+      {
+        "doi": "10.1002/anie.201108132",
+        "title": "Dual Acquisition Magic‐Angle Spinning Solid‐State NMR‐Spectroscopy: Simultaneous Acquisition of Multidimensional Spectra of Biomacromolecules",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.jmr.2011.10.012",
+        "title": "A comparison of NCO and NCA transfer methods for biological solid-state NMR spectroscopy",
+        "year": 2012
+      },
+      {
+        "doi": "10.1007/s10858-020-00316-y",
+        "title": "Multi-receiver solid-state NMR using polarization optimized experiments (POE) at ultrafast magic angle spinning",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.cplett.2008.11.089",
+        "title": "Low-power cross polarization in fast magic-angle spinning NMR experiments",
+        "year": 2009
+      }
+    ],
+    "queries": [
+      "simultaneous acquisition of multiple solid-state NMR correlation spectra using residual polarization and dual receivers at fast magic angle spinning",
+      "SPECIFIC-CP band-selective 15N to 13C cross-polarization transfer efficiency limited by transverse relaxation during long contact times in fast magic angle spinning solid-state NMR",
+      "cross polarization in the tilted frame band-selective assignment between 15N and 13C in solid-state NMR SPECIFIC CP Baldus",
+      "Hartmann-Hahn matching condition for 15N to 13C cross polarization depends on spinning frequency and requires optimization of RF amplitude in protein solid-state NMR"
+    ],
+    "question": "Verify 4 verbatim claims from Gopinath et al. (2019, J. Biomol. NMR; 10.1007/s10858-019-00237-5) against ONLY the 4 cited DOIs below. Do NOT search/read 10.1007/s10858-019-00237-5.\n\n1. Ref 15 (10.1007/s10858-012-9680-z, Bellstedt 2012): \"the use of 15N residual polarization pathways have also been utilized by Ramachandran and co-workers for acquiring multiple experiments under fast MAS conditions [15].\"\n2. Ref 34 (10.1007/s10858-007-9179-1, Franks 2007): \"The RF amplitudes of 13C were set to 18.75 kHz (1.5*vr) and 43.75 kHz (3.5*vr) for NCA and NCO transfers, respectively, whereas the 15N RF amplitude was arrayed around 31.25 kHz (2.5*vr) to obtain the maximum intensity of signals [34].\"\n3. Ref 37 (10.1021/jp303269m, Banigan & Traaseth 2012): \"Similarly, the 'afterglow' pulse sequences developed by the Traaseth lab exploits the residual 15N polarization and simultaneously records NCA and NCO spectra [37].\"\n4. Ref 46 (10.1021/jz3000905, Jain 2012): \"For instance, longer transfer periods for SPECIFIC-CP (3-6 ms) may cause inefficient polarization transfer due to fast T1p relaxation and/or RF inhomogeneity [46,47].\"\n\nFor each DOI, report: (a) verdict (Supported, Partially supported, Contradicted, Misattributed), (b) verbatim quotes + section/page, (c) what source reports (or UNREADABLE IN FULL).",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-2af6c2a5"
+  },
   "/verify-4-verbatim-claims-from-3379b238": {
     "answered_at_utc": "2026-12-21T04:44:01.023Z",
     "first_seen_utc": "2026-12-21T04:44:21Z",
