@@ -5547,6 +5547,119 @@
     ],
     "url": "https://sci-bot.ru/weak-lumpability-of-finite-markov-1919118c"
   },
+  "/weak-lumpability-of-finite-markov-628112f7": {
+    "answered_at_utc": "2026-12-21T11:19:56.885Z",
+    "first_seen_utc": "2026-12-21T11:27:05Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1017/s0021900200101561",
+        "title": "A geometric invariant in weak lumpability of finite Markov chains",
+        "year": 1997
+      },
+      {
+        "doi": "10.1016/0167-7152(95)00091-7",
+        "title": "On weak lumpability of a finite Markov chain",
+        "year": 1996
+      },
+      {
+        "doi": "10.1006/inco.2001.2962",
+        "title": "Bisimulation for Labelled Markov Processes",
+        "year": 2002
+      },
+      {
+        "doi": "10.1017/s0021900200107338",
+        "title": "Exact and ordinary lumpability in finite Markov chains",
+        "year": 1994
+      },
+      {
+        "doi": "10.1239/jap/1421763331",
+        "title": "Lumpings of Markov Chains, Entropy Rate Preservation, and Higher-Order Lumpability",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/0167-7152(94)00238-5",
+        "title": "On weak lumpability of denumerable Markov chains",
+        "year": 1995
+      },
+      {
+        "doi": "10.1016/s0020-0190(03)00343-0",
+        "title": "Optimal state-space lumping in Markov chains",
+        "year": 2003
+      },
+      {
+        "doi": "10.1109/isit.2016.7541856",
+        "title": "Graph-based lossless Markov lumpings",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/fuzzy.2007.4295387",
+        "title": "Markov Chain Lumpability on Fuzzy Partitions",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/0167-6377(93)90006-3",
+        "title": "A necessary condition for weak lumpability in finite Markov processes",
+        "year": 1993
+      },
+      {
+        "doi": "10.1080/07362990600632045",
+        "title": "Lumpability and Commutativity of Markov Processes",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.aam.2013.04.007",
+        "title": "The lumpability property for a family of Markov chains on poset block structures",
+        "year": 2013
+      },
+      {
+        "doi": "10.1017/s0021900200038055",
+        "title": "On weak lumpability in Markov chains",
+        "year": 1989
+      },
+      {
+        "doi": "10.1016/0304-4149(91)90091-p",
+        "title": "A finite characterization of weak lumpable Markov processes. Part I: The discrete time case",
+        "year": 1991
+      },
+      {
+        "doi": "10.1017/s0021900200037190",
+        "title": "Weak lumpability in finite Markov chains",
+        "year": 1982
+      },
+      {
+        "doi": "10.1016/0304-4149(94)90124-4",
+        "title": "Lumping in Markov set-chains",
+        "year": 1994
+      },
+      {
+        "doi": "10.1016/j.cosrev.2025.100802",
+        "title": "Information-theoretic reduction of Markov chains",
+        "year": 2026
+      }
+    ],
+    "queries": [
+      "weak lumpability of finite Markov chains at a fixed initial distribution",
+      "the lattice of lumpable partitions of a finite Markov chain closed under join and meet",
+      "existence of the coarsest bisimulation equivalence for labelled Markov chains and closure of bisimulation relations under union",
+      "equitable partitions of a graph are closed under join of partitions and the coarsest equitable partition",
+      "survey of lumping and aggregation techniques for finite Markov chains exact lumpability strong lumpability",
+      "Valmari Franceschinis simple O(m log n) time Markov chain lumping coarsest lumpable partition",
+      "counterexample showing lumpable partitions of a Markov chain are not closed under common refinement intersection of partitions",
+      "weak lumpability does not admit a coarsest lumpable partition non-uniqueness maximal weakly lumpable partitions",
+      "Gurvits Ledoux lumpability of Markov chains linear algebra nowhere dense higher order lumpability",
+      "Ball Yeo weak lumpability of continuous time Markov chains with a countable state space",
+      "coarsening a lumpable partition preserves lumpability of the aggregated chain composition of lumpings",
+      "equitable partition coarsest equitable partition is not closed under refinement common refinement graph automorphism",
+      "quasi lumpability approximate lumping of Markov chains perturbation bounds nearly lumpable",
+      "lumping algorithm partition refinement for Markov chains probabilistic bisimulation state space reduction Valmari"
+    ],
+    "question": "Weak lumpability of finite Markov chains at a fixed initial distribution: is the family of weakly lumpable partitions closed under join or meet?\nAlready have: J. G. Kemeny, J. L. Snell, Finite Markov Chains (1960; 1976), §6.3–6.4; G. Rubino, B. Sericola, \"On weak lumpability in Markov chains\", J. Appl. Probab. 26 (1989) 446–457; G. Rubino, B. Sericola, \"A finite characterization of weak lumpable Markov processes. Part I\", Stoch. Proc. Appl. 38 (1991) 195–204.\n(1) For a finite chain and one fixed initial distribution, is the set of partitions for which the aggregated process is Markov closed under the join (common coarsening) of partitions? Under the meet (common refinement)? A theorem or an explicit counterexample, either way.\n(2) The same for the set of partitions that are weakly lumpable for at least one initial distribution.\nCounts as an answer: a theorem with its number, or a printed counterexample with its page.\nOutput rules: (A) answer each sub-question FOUND (exact citation + theorem/section/page + a quote of at most 15 words) / SIMILAR (say what differs) / NOT FOUND — never infer; (B) give at least 30 relevant sources NOT in the \"Already have\" list (other communities, theses, surveys, newer work); (C) report disagreements between sources; (D) list every source you read and those worth reading; (E) respond in English",
+    "topics": [
+      "Mathematics"
+    ],
+    "url": "https://sci-bot.ru/weak-lumpability-of-finite-markov-628112f7"
+  },
   "/what-can-reverse-degenerative-disc-05545c01": {
     "answered_at_utc": "2026-12-21T05:45:58.075Z",
     "first_seen_utc": "2026-12-21T05:55:25Z",
