@@ -2603,6 +2603,40 @@
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-c1d59a2e"
   },
+  "/verify-4-verbatim-claims-from-c2937048": {
+    "answered_at_utc": "2026-12-21T04:48:19.419Z",
+    "first_seen_utc": "2026-12-21T04:54:51Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/srep27125",
+        "title": "Structural Ensembles of Membrane-bound α-Synuclein Reveal the Molecular Determinants of Synaptic Vesicle Affinity",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.bpj.2015.06.047",
+        "title": "A Practical Implicit Membrane Potential for NMR Structure Calculations of Membrane Proteins",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.sbi.2010.10.003",
+        "title": "Membrane protein folding: how important are hydrogen bonds?",
+        "year": 2011
+      },
+      {
+        "doi": "10.1038/nature08147",
+        "title": "Emerging roles for lipids in shaping membrane-protein function",
+        "year": 2009
+      }
+    ],
+    "queries": [],
+    "question": "Verify 4 verbatim claims from Gopinath et al. (2021, Acc. Chem. Res., 10.1021/acs.accounts.0c00670) against ONLY the 4 cited DOIs below. Do NOT search/read 10.1021/acs.accounts.0c00670. For each, give: (a) verdict (Supported, Partially supported, Contradicted, Misattributed), (b) verbatim quotes + section/page, (c) what source reports (or UNREADABLE IN FULL).\n\n1. Claim: \"we were able to accurately describe the heterogeneous conformational ensembles of PLN both in its monomeric and pentameric states.\" (cited for pentameric PLN)\nCited: Fusco et al. (2016), 10.1038/srep27125\n\n2. Claim: \"A more efficient procedure was introduced by Marassi and co-workers, where the orientational restraints were treated as harmonic restraints and minimized using a simulated annealing algorithm.\"\nCited: Tian et al. (2015), 10.1016/j.bpj.2015.06.047\n\n3. Claim: \"Indeed, hydrogen bonding plays a significant role in stabilizing larger α-helical bundles\"\nCited: Bowie (2011), 10.1016/j.sbi.2010.10.003\n\n4. Claim: \"Unlike their soluble counterparts, membrane proteins are embedded in lipid bilayers where hydrophobicity is no longer a dominant force stabilizing ternary and quaternary structure.\"\nCited: Phillips et al. (2009), 10.1038/nature08147",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-c2937048"
+  },
   "/write-a-humorous-paper-on-659824d0": {
     "answered_at_utc": "2026-12-21T01:16:45.831Z",
     "first_seen_utc": "2026-12-21T01:22:50Z",
