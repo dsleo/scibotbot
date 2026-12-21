@@ -4952,6 +4952,93 @@
     ],
     "url": "https://sci-bot.ru/probabilistic-benchmark-for-electricity-price-b5a2c21d"
   },
+  "/quantization-aware-training-for-ternary-ac549d59": {
+    "answered_at_utc": "2026-12-21T14:22:48.159Z",
+    "first_seen_utc": "2026-12-21T14:29:10Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/cvpr.2019.01170",
+        "title": "Simultaneously Optimizing Weight and Quantizer of Ternary Neural Network Using Truncated Gaussian Approximation",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/icip49359.2023.10222516",
+        "title": "Designing Strong Baselines for Ternary Neural Network Quantization through Support and Mass Equalization",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/mita66017.2025.11100187",
+        "title": "Multivalued Weight Neural Networks: Quantization-aware Training for Deep Network Compression",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10915-022-02064-7",
+        "title": "Binary Quantized Network Training With Sharpness-Aware Minimization",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s11760-025-04992-x",
+        "title": "Robust ternary quantization for lightweight image denoising",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/esai62891.2024.10913902",
+        "title": "Two-Teacher Net: Dual-Distillation-Based QAT for CNN Compression",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11263-024-02250-0",
+        "title": "Learning Accurate Low-bit Quantization towards Efficient Computational Imaging",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/iccv51070.2023.01564",
+        "title": "Estimator Meets Equilibrium Perspective: A Rectified Straight Through Estimator for Binary Neural Networks Training",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/ictai.2017.00021",
+        "title": "Asymmetric Ternary Networks",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/apcc47188.2019.9026483",
+        "title": "Ternary Weighted Networks with Equal Quantization Levels",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/cvpr.2018.00460",
+        "title": "Two-Step Quantization for Low-bit Neural Networks",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/cvprw50498.2020.00362",
+        "title": "Ternary MobileNets via Per-Layer Hybrid Filter Banks",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/wacv56688.2023.00523",
+        "title": "Hyperspherical Quantization: Toward Smaller and More Accurate Models",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Quantization-aware training for ternary weight neural networks",
+      "Ternary weight networks quantization aware training gradient approximation for discrete weights",
+      "Trained ternary quantization with learned scaling factor and sparse threshold for deep neural network compression",
+      "ternary BERT quantization aware training with distillation for transformer compression",
+      "learning both weights and activations quantized to low bit width with learnable quantization step size for efficient inference",
+      "straight-through estimator gradient mismatch in training ternary and binary neural networks",
+      "adaptive ternary quantization with learnable thresholds and per-layer scaling factors for low precision neural networks",
+      "1-bit and ternary large language model quantization aware training information entropy linear layer"
+    ],
+    "question": "quantization aware training for ternary models",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/quantization-aware-training-for-ternary-ac549d59"
+  },
   "/rectourethral-fistula-from-prostatitis-infection-2f6e8761": {
     "answered_at_utc": "2026-12-21T00:41:45.765Z",
     "first_seen_utc": "2026-12-21T00:43:11Z",
