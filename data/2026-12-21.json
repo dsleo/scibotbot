@@ -310,6 +310,93 @@
     ],
     "url": "https://sci-bot.ru/are-fossil-fuel-emmissions-the-d21970e8"
   },
+  "/ciria-c779-2018-d6951bf0": {
+    "answered_at_utc": "2026-12-21T03:22:01.733Z",
+    "first_seen_utc": "2026-12-21T03:23:34Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1680/jmuen.19.00021",
+        "title": "Book review",
+        "year": 2020
+      },
+      {
+        "doi": "10.1680/muen.12.00046",
+        "title": "Water-sensitive urban design: opportunities for the UK",
+        "year": 2013
+      },
+      {
+        "doi": "10.1080/07293682.2025.2526201",
+        "title": "The trajectory of water sensitive urban design: integrating water management with urban planning and design",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.nbsj.2026.100312",
+        "title": "Nature-Water Design: Integrating biodiversity and water sensitive urban design",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.jhydrol.2025.133577",
+        "title": "A review on implementing sustainable drainage systems in sloping environments: understanding, approaches, and opportunities",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/wej.12283",
+        "title": "State of SuDS delivery in the United Kingdom",
+        "year": 2017
+      },
+      {
+        "doi": "10.1680/jurdp.18.00044",
+        "title": "Book review",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.landusepol.2025.107732",
+        "title": "Maximising urban resilience using sustainable drainage systems (SuDS): Making the case for community-led urban water management",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ufug.2024.128440",
+        "title": "What does good green and blue infrastructure policy look like: A comparative assessment of UK national planning guidance",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ufug.2019.04.001",
+        "title": "A framework for assessing the quality of green infrastructure in the built environment in the UK",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "CIRIA C779 guidance water sensitive urban design UK",
+      "CIRIA C779 2018 guidance for the design of sustainable drainage systems",
+      "CIRIA C779 2018 urban drainage guidance document citation",
+      "CIRIA guide C779 environmental good practice on site construction",
+      "CIRIA C779 2018 report title content description",
+      "Citation of CIRIA guidance C779 in reference list of journal article",
+      "Water sensitive urban design in the UK: a guide for designers, planners and engineers",
+      "book review of new CIRIA guidance published 2018",
+      "Briefing new Ciria guide published in 2018 for practitioners design and construction",
+      "CIRIA publication 2018 guidance on the design of rainwater harvesting and water reuse systems in buildings",
+      "retrofit sustainable drainage systems in UK cities implementation case studies",
+      "CIRIA C768 guidance on the construction of sustainable drainage systems",
+      "retrofit SuDS converting the urban landscape guidance developers designers local authorities",
+      "geocellular modular drainage systems structural design guidance CIRIA C737",
+      "opportunities and barriers for adopting water sensitive urban design in the United Kingdom",
+      "Ashley Gersonius water sensitive urban design UK guidebook transition urban water management",
+      "sustainable drainage systems in the UK review of policy practice and performance",
+      "practitioner survey challenges in designing and constructing sustainable drainage systems in England",
+      "comparison of urban stormwater management manuals and design guidance documents across countries review",
+      "maximising urban resilience using sustainable drainage systems community-led urban water management",
+      "Ashley 2018 water sensitive urban design guidance document UK framework practitioners",
+      "guidance notes engagement for effective urban drainage Shaffer 2024 CIRIA",
+      "review of guidance manuals and design standards available for planning green blue infrastructure and water sensitive urban design in the UK"
+    ],
+    "question": "CIRIA C779 (2018)",
+    "topics": [
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/ciria-c779-2018-d6951bf0"
+  },
   "/could-explain-diffusion-phenomenon-in-0840defe": {
     "answered_at_utc": "2026-12-21T00:33:36.263Z",
     "first_seen_utc": "2026-12-21T00:43:11Z",
@@ -1653,6 +1740,65 @@
       "Education"
     ],
     "url": "https://sci-bot.ru/pour-la-partie-thorique-de-d3526d3c"
+  },
+  "/probabilistic-benchmark-for-electricity-price-b5a2c21d": {
+    "answered_at_utc": "2026-12-21T03:16:24.433Z",
+    "first_seen_utc": "2026-12-21T03:23:34Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/eem60825.2024.10608876",
+        "title": "Novel Multimodal Data for Enhanced Electricity Spot Price Forecasting Using A CNN-LSTM Ensemble Learning Model for the Japan Electric Power eXchange (JEPX) Spot Market",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/access.2024.3387071",
+        "title": "Machine Learning-Based Japanese Spot Market Price Forecasting Considering the Solar Contribution",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/access.2025.3648056",
+        "title": "Benchmarking Time Series Foundation Models for Short-Term Household Electricity Load Forecasting",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/powertech59965.2025.11180251",
+        "title": "Comparative Analysis of Zero-Shot Capability of Time-Series Foundation Models in Short-Term Load Prediction",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.eneco.2018.10.005",
+        "title": "The value of forecasts: Quantifying the economic gains of accurate quarter-hourly electricity price forecasts",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.eneco.2024.108008",
+        "title": "Multivariate probabilistic forecasting of electricity prices with trading applications",
+        "year": 2025
+      },
+      {
+        "doi": "10.3389/frsus.2021.770045",
+        "title": "The Impact of Variable Renewable Energy Penetration on Wholesale Electricity Prices in Japan Between FY 2016 and 2019",
+        "year": 2021
+      },
+      {
+        "doi": "10.1002/aesr.202400192",
+        "title": "Forecasting Wholesale Electricity Market Prices Considering Bidding Conditions Using Price Sensitivity",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Probabilistic benchmark for electricity price forecasting on the Japan Electric Power Exchange established models zero-shot foundation models decision value",
+      "Zero-shot time series foundation models such as Chronos and TimesFM evaluated on electricity price forecasting against statistical benchmarks",
+      "Economic value of probabilistic electricity price forecasts for trading decisions and battery storage arbitrage",
+      "Japan Electric Power Exchange day-ahead spot market price spikes and solar curtailment in Kyushu region"
+    ],
+    "question": "Probabilistic benchmark for electricity price forecasting on the Japan Electric Power Exchange:established models, zero-shot foundation models anddecision value",
+    "topics": [
+      "Economics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/probabilistic-benchmark-for-electricity-price-b5a2c21d"
   },
   "/rectourethral-fistula-from-prostatitis-infection-2f6e8761": {
     "answered_at_utc": "2026-12-21T00:41:45.765Z",
