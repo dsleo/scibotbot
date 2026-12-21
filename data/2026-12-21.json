@@ -2167,6 +2167,78 @@
     ],
     "url": "https://sci-bot.ru/sytox-green-membrene-disruption-assay-8d43159e"
   },
+  "/verify-4-verbatim-claims-from-c1d59a2e": {
+    "answered_at_utc": "2026-12-21T03:43:09.812Z",
+    "first_seen_utc": "2026-12-21T03:43:38Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1126/scisignal.aaa5622",
+        "title": "The role of ciliary trafficking in Hedgehog receptor signaling",
+        "year": 2015
+      },
+      {
+        "doi": "10.1039/c7mt00204a",
+        "title": "Divalent metal ions control activity and inhibition of protein kinases",
+        "year": 2017
+      },
+      {
+        "doi": "10.1073/pnas.1602393113",
+        "title": "Cilia have high cAMP levels that are inhibited by Sonic Hedgehog-regulated calcium dynamics",
+        "year": 2016
+      },
+      {
+        "doi": "10.7554/elife.01998",
+        "title": "Structural basis of GSK-3 inhibition by N-terminal phosphorylation and by the Wnt receptor LRP6",
+        "year": 2014
+      },
+      {
+        "doi": "10.7554/elife.01998",
+        "title": "Structural basis of GSK-3 inhibition by N-terminal phosphorylation and by the Wnt receptor LRP6",
+        "year": 2014
+      },
+      {
+        "doi": "10.7554/elife.01998",
+        "title": "Structural basis of GSK-3 inhibition by N-terminal phosphorylation and by the Wnt receptor LRP6",
+        "year": 2014
+      },
+      {
+        "doi": "10.1242/jcs.091991",
+        "title": "Inhibition of GSK3 by Wnt signalling – two contrasting models",
+        "year": 2011
+      },
+      {
+        "doi": "10.1126/scisignal.2005414",
+        "title": "Hedgehog induces formation of PKA-Smoothened complexes to promote Smoothened phosphorylation and pathway activation",
+        "year": 2014
+      },
+      {
+        "doi": "10.1038/s41594-024-01223-8",
+        "title": "GPR161 structure uncovers the redundant role of sterol-regulated ciliary cAMP signaling in the Hedgehog pathway",
+        "year": 2024
+      },
+      {
+        "doi": "10.1371/journal.pone.0004046",
+        "title": "Direct Inhibition of GSK3β by the Phosphorylated Cytoplasmic Domain of LRP6 in Wnt/β-Catenin Signaling",
+        "year": 2008
+      },
+      {
+        "doi": "10.1371/journal.pone.0004926",
+        "title": "Inhibition of GSK3 Phosphorylation of β-Catenin via Phosphorylated PPPSPXS Motifs of Wnt Coreceptor LRP6",
+        "year": 2009
+      }
+    ],
+    "queries": [
+      "Structural basis of GSK-3 inhibition by N-terminal phosphorylation and by the Wnt receptor LRP6 pseudosubstrate",
+      "ciliary cAMP and PKA activity regulated by Smoothened and GPR161 in Hedgehog signaling",
+      "phosphorylated LRP6 PPPSP motif directly inhibits GSK3 pseudosubstrate and blocks beta-catenin phosphorylation"
+    ],
+    "question": "Verify 4 verbatim claims from Happ et al. (2022), Nat. Struct. Mol. Biol. 29:990-999 against ONLY the 4 DOIs below. Do NOT search or read 10.1038/s41594-022-00838-z. For each, give: (a) verdict (Supported, Partially supported, Contradicted, Misattributed), (b) verbatim quotes + section/page, (c) what source reports (or UNREADABLE IN FULL).\n\n1. Kim et al. (2015), 10.1126/scisignal.aaa5622 — p. 991: \"Consistent with this hypothesis, residues 615-637 of mouse SMO are essential for communication with GLI44, although the structure, function and interacting partner(s) of this SMO region are all undefined.\"\n\n2. Knape et al. (2017), 10.1039/c7mt00204a — p. 991: \"The above SMO PKI binding assays revealed weaker interactions with PKA-C than observed for conventional pseudosubstrates (KD=1.1nM for PKI(5-24) peptide46).\"\n\n3. Moore et al. (2016), 10.1073/pnas.1602393113 — p. 996: \"Our model is consistent with a recent report that stimulation of the Hh pathway decreased PKA-C kinase activity in cilia, as measured by a live-cell fluorescent PKA-C activity reporter79.\"\n\n4. Stamos et al. (2014), 10.7554/eLife.01998 — p. 997: \"the cytoplasmic tail of low-density lipoprotein receptor-related proteins 5/6 (LRP5/6) serves as a pseudosubstrate inhibitor of GSK-3 kinases. This blocks phosphorylation and degradation of the transcriptional coactivator beta-catenin91-94.\"",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-c1d59a2e"
+  },
   "/write-a-humorous-paper-on-659824d0": {
     "answered_at_utc": "2026-12-21T01:16:45.831Z",
     "first_seen_utc": "2026-12-21T01:22:50Z",
