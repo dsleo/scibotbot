@@ -491,6 +491,85 @@
     "topics": [],
     "url": "https://sci-bot.ru/est-ce-que-les-produits-596acb1b"
   },
+  "/free-cooling-data-center-3c82373b": {
+    "answered_at_utc": "2026-12-21T02:29:31.837Z",
+    "first_seen_utc": "2026-12-21T02:33:44Z",
+    "lang": "vi",
+    "papers": [
+      {
+        "doi": "10.1016/j.applthermaleng.2016.10.093",
+        "title": "A review of current status of free cooling in datacenters",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.rser.2014.04.017",
+        "title": "Free cooling of data centers: A review",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.enbuild.2013.04.013",
+        "title": "Analysis of energy saving potential of air-side free cooling for data centers in worldwide climate zones",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/s12273-023-1012-6",
+        "title": "Performance analysis and optimization of free cooling strategies for a liquid-cooled data center",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.enbuild.2023.113278",
+        "title": "Energy performance evaluation in a data center with water-side free cooling",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.csite.2023.103683",
+        "title": "A liquid desiccant-assisted free-cooling system for energy-efficient data centers in hot and humid climates",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.energy.2025.138389",
+        "title": "Optimization of a free cooling system integrated with cold thermal energy storage in data center based on model predictive control",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.egypro.2017.12.703",
+        "title": "Free cooling technologies for data centers: energy saving mechanism and applications",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.resconrec.2022.106194",
+        "title": "Water-energy tradeoffs in data centers: A case study in hot-arid climates",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.applthermaleng.2015.03.001",
+        "title": "Overview of direct air free cooling and thermal energy storage potential energy savings in data centres",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/01430750.2019.1694069",
+        "title": "Critical temperature of free cooling using indirect opening cooling tower in data centres: a review",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.renene.2019.05.127",
+        "title": "Optimal design of data center cooling systems concerning multi-chiller system configuration and component selection for energy-efficient operation and maximized free-cooling",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "Free cooling technologies for data centers: energy savings using outside air and evaporative cooling",
+      "Techno-economic analysis of free cooling hours and energy savings across different climate zones for data centers",
+      "Machine learning based optimal control of data center free cooling and chiller operation for minimizing power usage effectiveness",
+      "Water consumption and water-energy trade-offs of evaporative cooling towers used for data center free cooling"
+    ],
+    "question": "free cooling data center",
+    "topics": [
+      "Computer science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/free-cooling-data-center-3c82373b"
+  },
   "/how-are-gender-roles-stereotypes-1a8bf4a6": {
     "answered_at_utc": "2026-12-21T01:41:39.283Z",
     "first_seen_utc": "2026-12-21T01:43:00Z",
@@ -735,6 +814,75 @@
       "Humanities"
     ],
     "url": "https://sci-bot.ru/i-am-researching-the-fine-8a90350d"
+  },
+  "/i-want-to-know-about-b8a7b6ba": {
+    "answered_at_utc": "2026-12-21T02:16:54.803Z",
+    "first_seen_utc": "2026-12-21T02:33:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1242/jcs.01634",
+        "title": "Cadherin switching: essential for behavioral but not morphological changes during an epithelium-to-mesenchyme transition",
+        "year": 2005
+      },
+      {
+        "doi": "10.1038/s41580-024-00733-z",
+        "title": "Epithelial–mesenchymal transition in tissue repair and degeneration",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41586-019-1526-3",
+        "title": "E-cadherin is required for metastasis in multiple models of breast cancer",
+        "year": 2019
+      },
+      {
+        "doi": "10.3390/jcm10112403",
+        "title": "Epithelial-to-Mesenchymal Transition in the Light of Plasticity and Hybrid E/M States",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41556-023-01228-3",
+        "title": "A milestone in epithelial–mesenchymal transition",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41568-025-00873-0",
+        "title": "Identification, functional insights and therapeutic targeting of EMT tumour states",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41586-025-08671-2",
+        "title": "Evolutionary fingerprints of epithelial-to-mesenchymal transition",
+        "year": 2025
+      },
+      {
+        "doi": "10.3390/cells9041040",
+        "title": "E-Cadherin in Pancreatic Ductal Adenocarcinoma: A Multifaceted Actor during EMT",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.febslet.2015.05.002",
+        "title": "The relevance of EMT in breast cancer metastasis: Correlation or causality?",
+        "year": 2015
+      },
+      {
+        "doi": "10.7555/jbr.31.20160124",
+        "title": "Re-evaluating the role of epithelial-mesenchymal-transition in\ncancer progression",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "Is E-cadherin downregulation a defining hallmark of epithelial-mesenchymal transition?",
+      "Partial EMT hybrid epithelial-mesenchymal states with retained E-cadherin expression in circulating tumor cells",
+      "E-cadherin is required for metastasis and not simply a suppressor of invasion in breast cancer",
+      "Guidelines and definitions for research on epithelial-mesenchymal transition TEMTIA consensus statement",
+      "Invasive lobular carcinoma loss of E-cadherin does not activate an epithelial to mesenchymal transition programme"
+    ],
+    "question": "I want to know about the relationship of E-cadherin downregulation and EMT. Is it a defining hallmark? or not",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/i-want-to-know-about-b8a7b6ba"
   },
   "/literature-review-of-dielectric-electromagnetic-2cff3b97": {
     "answered_at_utc": "2026-12-21T00:04:01.047Z",
