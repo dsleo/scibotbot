@@ -2785,6 +2785,86 @@
     ],
     "url": "https://sci-bot.ru/eis-and-lsv-on-bipolar-b42aef10"
   },
+  "/energy-system-modelling-approaches-9675e6bc": {
+    "answered_at_utc": "2026-12-21T21:19:19.661Z",
+    "first_seen_utc": "2026-12-21T21:32:07Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.apenergy.2016.02.044",
+        "title": "A review of energy systems models in the UK: Prevalent usage and categorisation",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.rser.2018.07.045",
+        "title": "A review of current challenges and trends in energy systems modeling",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.esr.2018.06.003",
+        "title": "A review of approaches to uncertainty assessment in energy system optimization models",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.rser.2014.02.003",
+        "title": "Energy systems modeling for twenty-first century energy challenges",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.adapen.2021.100063",
+        "title": "A modeler's guide to handle complexity in energy systems optimization",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.rser.2025.115470",
+        "title": "Unraveling the spatial complexity of national energy system models: A systematic review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.apenergy.2021.116731",
+        "title": "Trends in tools and approaches for modelling the energy transition",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.rser.2022.112719",
+        "title": "Comparison methods of energy system frameworks, models and scenario results",
+        "year": 2022
+      },
+      {
+        "doi": "10.1038/s44359-025-00060-2",
+        "title": "Sector-coupled energy system models for clean energy policy",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.apenergy.2025.125512",
+        "title": "The benefits and challenges of soft-linking investment and operational energy system models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.adapen.2024.100192",
+        "title": "Reviewing the complexity of endogenous technological learning for energy system modeling",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.adapen.2025.100215",
+        "title": "A review of participatory modelling techniques for energy transition scenarios",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "A review of energy system modelling approaches and their classification",
+      "How do energy system models handle uncertainty and what methods are used for scenario analysis?",
+      "How do time series aggregation and spatial clustering reduce complexity in energy system optimization models?",
+      "What are the key differences between integrated assessment models and energy system models in representing the energy transition?",
+      "agent-based modelling and machine learning approaches as alternatives to optimization in energy system modelling"
+    ],
+    "question": "Energy system modelling approaches",
+    "topics": [
+      "Physics",
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/energy-system-modelling-approaches-9675e6bc"
+  },
   "/english-language-study-7cf946ca": {
     "answered_at_utc": "2026-12-21T09:58:37.784Z",
     "first_seen_utc": "2026-12-21T10:05:47Z",
@@ -10192,6 +10272,106 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/tell-me-more-about-the-386df39c"
+  },
+  "/the-glucuronidation-of-morphine-by-dc79d456": {
+    "answered_at_utc": "2026-12-21T21:28:51.655Z",
+    "first_seen_utc": "2026-12-21T21:32:07Z",
+    "lang": "ko",
+    "papers": [
+      {
+        "doi": "10.1248/bpb1978.14.187",
+        "title": "Species difference of site-selective glucuronidation of morphine.",
+        "year": 1991
+      },
+      {
+        "doi": "10.1006/abbi.1996.0020",
+        "title": "Purification of a Phenobarbital-Inducible UDP-Glucuronosyltransferase Isoform from Dog Liver Which Catalyzes Morphine and Testosterone Glucuronidation",
+        "year": 1996
+      },
+      {
+        "doi": "10.1002/jps.2600660921",
+        "title": "Isolation and Identification of Morphine 3- and 6-Glucuronides, Morphine 3,6-Diglucuronide, Morphine 3-Ethereal Sulfate, Normorphine, and Normorphine 6-Glucuronide as Morphine Metabolites in Humans",
+        "year": 1977
+      },
+      {
+        "doi": "10.1016/0006-2952(69)90205-6",
+        "title": "Metabolism of drugs—LXII",
+        "year": 1969
+      },
+      {
+        "doi": "10.1038/s41401-025-01658-9",
+        "title": "Species differences in the hepatobiliary disposition of morphine-6-glucuronide mediated by hepatic transporters in rats and humans",
+        "year": 2025
+      },
+      {
+        "doi": "10.3181/00379727-103-25631",
+        "title": "Glucuronide Formation of Narcotic Drugs in vitro and in vivo",
+        "year": 1960
+      },
+      {
+        "doi": "10.3109/00498258609043514",
+        "title": "Presystemic glucuronidation of morphine in humans and rhesus monkeys: subcellular distribution of the UDP-glucuronyltransferase in the liver and intestine",
+        "year": 1986
+      },
+      {
+        "doi": "10.1111/j.1365-2125.1985.tb02675.x",
+        "title": "Oral morphine in cancer patients: in vivo kinetics and in vitro hepatic glucuronidation.",
+        "year": 1985
+      },
+      {
+        "doi": "10.1016/s0006-2952(03)00064-9",
+        "title": "Cloning and characterisation of the first drug-metabolising canine UDP-glucuronosyltransferase of the 2B subfamily",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/s0006-2952(02)00921-8",
+        "title": "Tissue-specific regulation of canine intestinal and hepatic phenol and morphine UDP-glucuronosyltransferases by β-naphthoflavone in comparison with humans",
+        "year": 2002
+      },
+      {
+        "doi": "10.1016/j.jpba.2004.01.026",
+        "title": "Determination of morphine, morphine-3-glucuronide and morphine-6-glucuronide in monkey and dog plasma by high-performance liquid chromatography–electrospray ionization tandem mass spectrometry",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/0006-2952(93)90659-k",
+        "title": "Different biotransformation of morphine in isolated liver cells from guinea pig and rat",
+        "year": 1993
+      },
+      {
+        "doi": "10.1248/bpb1978.14.187",
+        "title": "Species difference of site-selective glucuronidation of morphine.",
+        "year": 1991
+      },
+      {
+        "doi": "10.1016/0006-2952(92)90311-6",
+        "title": "Differential inhibition of hepatic morphine UDP-glucuronosyltransferases by metal ions",
+        "year": 1992
+      },
+      {
+        "doi": "10.1016/0006-2952(88)90048-2",
+        "title": "In vitro evidence for the involvement of at least two forms of human liver UDP-glucuronosyltransferase in morphine 3-glucuronidation",
+        "year": 1988
+      },
+      {
+        "doi": "10.1111/j.1365-2125.2005.02573.x",
+        "title": "Differentialin vitroinhibition of M3G and M6G formation from morphine by (R)‐ and (S)‐methadone and structurally related opioids",
+        "year": 2005
+      }
+    ],
+    "queries": [
+      "Glucuronidation of morphine by dog liver microsomes identification of morphine-6-O-glucuronide",
+      "identification of morphine-6-O-glucuronide as a metabolite in dog liver microsome incubations with UDP-glucuronic acid",
+      "Species difference of site-selective glucuronidation of morphine at the 3- and 6-hydroxyl groups in liver microsomes of various mammals",
+      "regioselectivity of morphine glucuronidation in dog liver microsomes ratio morphine-3-glucuronide to morphine-6-glucuronide",
+      "canine UDP-glucuronosyltransferase isoforms glucuronidation of morphine in dog liver microsomes characterization"
+    ],
+    "question": "The Glucuronidation of Morphine by Dog Liver Microsomes: Identification of Morphine-6-O-Glucuronide",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/the-glucuronidation-of-morphine-by-dc79d456"
   },
   "/the-role-of-bacillus-spp-5b455da5": {
     "answered_at_utc": "2026-12-21T18:57:58.972Z",
