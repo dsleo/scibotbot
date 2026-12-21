@@ -2870,6 +2870,40 @@
     ],
     "url": "https://sci-bot.ru/sytox-green-membrene-disruption-assay-8d43159e"
   },
+  "/verify-4-verbatim-claims-from-27990742": {
+    "answered_at_utc": "2026-12-21T06:11:56.558Z",
+    "first_seen_utc": "2026-12-21T06:14:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1073/pnas.97.2.571",
+        "title": "Acceleration of oligomerization, not fibrillization, is a shared property of both α-synuclein mutations linked to early-onset Parkinson's disease: Implications for pathogenesis and therapy",
+        "year": 2000
+      },
+      {
+        "doi": "10.1038/nature16531",
+        "title": "Structural disorder of monomeric α-synuclein persists in mammalian cells",
+        "year": 2016
+      },
+      {
+        "doi": "10.1073/pnas.1421204112",
+        "title": "Structural characterization of toxic oligomers that are kinetically trapped during α-synuclein fibril formation",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/s0304-3940(00)01153-8",
+        "title": "Full length α-synuclein is present in cerebrospinal fluid from Parkinson's disease and normal subjects",
+        "year": 2000
+      }
+    ],
+    "queries": [],
+    "question": "Verify 4 verbatim claims from Ahmed et al. (2020, J. Am. Chem. Soc., 10.1021/jacs.0c01894) against ONLY the 4 cited DOIs below. Do NOT search/read 10.1021/jacs.0c01894. For each, give: (a) verdict (Supported, Partially supported, Contradicted, Misattributed), (b) verbatim quotes + section/page, (c) what source reports (or UNREADABLE IN FULL).\n\n1. Claim: \"genetic mutations of familial PD are observed exclusively in the αS encoding gene (SNCA), and such mutations enhance the accumulation of toxic αS oligomers.\"\nCited: Conway et al. (2000), 10.1073/pnas.97.2.571\n\n2. Claim: \"HSA is... the most potent plasma inhibitor of self-association for numerous unstructured polypeptides prone to form cytotoxic oligomers, such as the prototypical amyloidogenic peptide Aβ and more recently αS.\"\nCited: Theillet et al. (2016), 10.1038/nature16531\n\n3. Claim: \"Our working definition of 'oligomer' refers to any prefibrillar species with diameters less than 1000 nm and aggregated MW < 1 MDa.\"\nCited: Chen et al. (2015), 10.1073/pnas.1421204112\n\n4. Claim: \"monomeric and oligomeric forms of αS have been detected in blood plasma and cerebrospinal fluid (CSF).\" (cited for CSF)\nCited: Borghi et al. (2000), 10.1016/s0304-3940(00)01153-8",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-27990742"
+  },
   "/verify-4-verbatim-claims-from-3379b238": {
     "answered_at_utc": "2026-12-21T04:44:01.023Z",
     "first_seen_utc": "2026-12-21T04:44:21Z",
