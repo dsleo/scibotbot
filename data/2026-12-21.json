@@ -695,6 +695,83 @@
     ],
     "url": "https://sci-bot.ru/cleaning-behaviour-of-canthigaster-capistrata-0dfef24d"
   },
+  "/comment-rsoudre-la-dtection-dobjets-b7245b09": {
+    "answered_at_utc": "2026-12-21T12:27:23.256Z",
+    "first_seen_utc": "2026-12-21T12:28:34Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1007/s11760-024-03774-1",
+        "title": "Dynamic relevance learning for few-shot object detection",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/cvprw.2018.00143",
+        "title": "Training Deep Networks with Synthetic Data: Bridging the Reality Gap by Domain Randomization",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s11042-023-15305-0",
+        "title": "An efficient weakly semi-supervised method for object automated annotation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11042-023-16147-6",
+        "title": "Unsupervised domain adaptation for object detection through mixed-domain and co-training learning",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/wacv56688.2023.00016",
+        "title": "Towards Few-Annotation Learning for Object Detection: Are Transformer-based Models More Efficient?",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/iccv.2017.146",
+        "title": "Cut, Paste and Learn: Surprisingly Easy Synthesis for Instance Detection",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/cvpr52733.2024.02703",
+        "title": "Few-Shot Object Detection with Foundation Models",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/iv47402.2020.9304793",
+        "title": "Scalable Active Learning for Object Detection",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/iccv.2019.00617",
+        "title": "Generative Modeling for Small-Data Object Detection",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.neucom.2024.127376",
+        "title": "Label-efficient object detection via region proposal network pre-training",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s00138-023-01486-z",
+        "title": "Few-shot object detection via data augmentation and distribution calibration",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Comment détecter des objets lorsque les données réelles annotées sont extrêmement limitées ?",
+      "Les données synthétiques générées permettent-elles d'entraîner un détecteur d'objets lorsque les images réelles annotées manquent ?",
+      "apprentissage semi-supervisé pour la détection d'objets avec peu d'annotations de boîtes englobantes",
+      "adaptation de domaine non supervisée pour la détection d'objets du synthétique vers le réel",
+      "augmentation par copier-coller d'instances pour détecter des objets rares avec peu d'exemples",
+      "modèles de fondation et pré-entraînement auto-supervisé pour la détection d'objets avec peu de données annotées",
+      "apprentissage actif pour réduire le nombre d'annotations nécessaires à l'entraînement d'un détecteur d'objets",
+      "génération d'images par modèle de diffusion pour augmenter un jeu de données de détection d'objets de petite taille"
+    ],
+    "question": "Comment résoudre la détection d'objets dont les données réelles sont extremement restreintes ?",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/comment-rsoudre-la-dtection-dobjets-b7245b09"
+  },
   "/compile-most-recent-progress-in-48905f47": {
     "answered_at_utc": "2026-12-21T09:26:10.174Z",
     "first_seen_utc": "2026-12-21T09:35:49Z",
@@ -4466,6 +4543,82 @@
     ],
     "url": "https://sci-bot.ru/revision-sequences-of-circular-definitions-0181b6a9"
   },
+  "/show-me-interviews-with-childrens-304d0df1": {
+    "answered_at_utc": "2026-12-21T12:18:04.630Z",
+    "first_seen_utc": "2026-12-21T12:28:34Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1353/bkb.0.0207",
+        "title": "Her Ways with Pictures and Words: An Interview with Marie-Louise Gay",
+        "year": 2009
+      },
+      {
+        "doi": "10.1353/bkb.2020.0032",
+        "title": "Interview with Russian Illustrator Anastasia Arkhipova",
+        "year": 2020
+      },
+      {
+        "doi": "10.1353/bkb.2020.0039",
+        "title": "\"I Am an Author Who Draws\": An Interview with Albertine, Winner of the 2020 Hans Christian Andersen Award for Illustration",
+        "year": 2020
+      },
+      {
+        "doi": "10.1353/bkb.2016.0045",
+        "title": "“I am endlessly enchanted by this world”: An interview with Cornelia Funke",
+        "year": 2016
+      },
+      {
+        "doi": "10.1353/bkb.0.0300",
+        "title": "\"In The Lost Child (El Niño Perdido) I have tried to speak of the war, avoiding the rhetoric of violence:\" An Interview with Josep Antoni Tàssies",
+        "year": 2010
+      },
+      {
+        "doi": "10.1353/bkb.2020.0033",
+        "title": "Illustrated Books Yesterday, Today, and Tomorrow: A Conversation with Eight Russian Illustrators",
+        "year": 2020
+      },
+      {
+        "doi": "10.1353/bkb.2020.0059",
+        "title": "An Interview with Jacqueline Woodson: Black Childhood, Telling the Truth, and Writing as Activism",
+        "year": 2020
+      },
+      {
+        "doi": "10.1353/bkb.2016.0093",
+        "title": "On being an unofficial ambassador for children’s poetry in New Zealand",
+        "year": 2016
+      },
+      {
+        "doi": "10.1353/bkb.2020.0031",
+        "title": "Interview with Nina Dashevskaya: Changing the World through Young Readers",
+        "year": 2020
+      },
+      {
+        "doi": "10.1353/bkb.2019.0045",
+        "title": "Labyrinths, Threads, Aeolus's Bag, and Other Connected Vessels: An Interview with Maria Papayanni",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "Interview with children's book author and illustrator in Bookbird journal of international children's literature",
+      "A conversation with the author: interview published in Bookbird about writing for children and translating",
+      "Bookbird interview with Hans Christian Andersen Award winning illustrator about her picturebooks",
+      "Interview with Cornelia Funke in Bookbird about her writing process and notebooks",
+      "Interview with David Almond in Bookbird journal about his writing for young readers",
+      "Bookbird interview with picturebook artist about wordless books and visual storytelling",
+      "Bookbird interview with children's poet laureate about writing poetry for children",
+      "David Almond in conversation about Skellig, memory and the creative process, interview",
+      "Bookbird journal interview with an author about writing in a minority language and indigenous stories",
+      "Bookbird interview with the winner of the Hans Christian Andersen Award for writing about her novels for young people",
+      "Bookbird interview with Suzy Lee or Marie-Aude Murail, 2022 Hans Christian Andersen Award winners"
+    ],
+    "question": "Show me interviews with children's books writers and illustraitors in the Bookbird journal",
+    "topics": [
+      "Literature",
+      "Arts"
+    ],
+    "url": "https://sci-bot.ru/show-me-interviews-with-childrens-304d0df1"
+  },
   "/sleep-is-multidimensional-encompassing-duration-97b0b7d0": {
     "answered_at_utc": "2026-12-21T07:23:37.216Z",
     "first_seen_utc": "2026-12-21T07:25:21Z",
@@ -5210,6 +5363,65 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-43236485"
+  },
+  "/verify-4-verbatim-claims-from-49fa6dd2": {
+    "answered_at_utc": "2026-12-21T12:09:14.150Z",
+    "first_seen_utc": "2026-12-21T12:28:34Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1073/pnas.1602248113",
+        "title": "Structure of fully protonated proteins by proton-detected magic-angle spinning NMR",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.jmr.2004.11.020",
+        "title": "3D NMR spectroscopy for resonance assignment and structure elucidation of proteins under MAS: novel pulse schemes and sensitivity considerations",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.ssnmr.2013.08.001",
+        "title": "Parallelizing acquisitions of solid-state NMR spectra with multi-channel probe and multi-receivers: Applications to nanoporous solids",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.jmr.2019.07.006",
+        "title": "A suite of solid-state NMR experiments to utilize orphaned magnetization for assignment of proteins using parallel high and low gamma detection",
+        "year": 2019
+      },
+      {
+        "doi": "10.1021/ja073462m",
+        "title": "Proton-Detected Solid-State NMR Spectroscopy of Fully Protonated Proteins at 40 kHz Magic-Angle Spinning",
+        "year": 2007
+      },
+      {
+        "doi": "10.1021/jacs.7b01159",
+        "title": "3D MAS NMR Experiment Utilizing Through-Space 15N–15N Correlations",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.jmr.2014.04.008",
+        "title": "3D 15N/15N/1H chemical shift correlation experiment utilizing an RFDR-based 1H/1H mixing period at 100kHz MAS",
+        "year": 2014
+      },
+      {
+        "doi": "10.1002/anie.201108132",
+        "title": "Dual Acquisition Magic‐Angle Spinning Solid‐State NMR‐Spectroscopy: Simultaneous Acquisition of Multidimensional Spectra of Biomacromolecules",
+        "year": 2012
+      }
+    ],
+    "queries": [
+      "Homonuclear nitrogen-15 to nitrogen-15 correlation experiment in solid-state NMR achieved through protons using cross polarization and proton-proton mixing",
+      "Proton-detected NHHN 3D experiment for 15N-15N distance restraints in fully protonated proteins at fast magic-angle spinning",
+      "NHHN experiment proton-mediated 15N-15N transfer in solid-state NMR with 1H RFDR mixing between two cross-polarization steps",
+      "DUMAS dual acquisition magic angle spinning multiple receivers solid-state NMR experiments acquired simultaneously on two channels"
+    ],
+    "question": "Verify 4 verbatim claims from Gopinath, Weber & Veglia (2020, J. Biomol. NMR, 10.1007/s10858-020-00316-y) against ONLY the 4 cited DOIs below. Do NOT search/read 10.1007/s10858-020-00316-y. For each, give: (a) verdict (Supported, Partially supported, Contradicted, Misattributed), (b) verbatim quotes + section/page, (c) what source reports (or UNREADABLE IN FULL).\n\n1. Claim: \"3D (H)NHH and (H)CHH experiments were utilized successfully to measure H-H distances for GB1 protein at 1 GHz using MAS rate of 100 kHz\"\nCited: Andreas et al. (2016), 10.1073/pnas.1602248113\n\n2. Claim: \"homonuclear 15N-15N transfer is achieved through protons using the NHHN sequence, which consists of a CP transfer from 15N to 1H followed by a HH RFDR mixing and another CP from 1H to 15N\"\nCited: Heise et al. (2005), 10.1016/j.jmr.2004.11.020\n\n3. Claim: \"a recent study shown the application of triple receiver experiments (19F, 31P, and 27Al) to organometallic compounds\"\nCited: Martineau et al. (2013), 10.1016/j.ssnmr.2013.08.001\n\n4. Claim: \"Dual receiver experiments were also implemented by concatenation of a 1H-detected 3D with 13C-detected 2D experiments at fast MAS rates using CP as preparation period\"\nCited: Gallo, Franks & Lewandowski (2019), 10.1016/j.jmr.2019.07.006",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-49fa6dd2"
   },
   "/verify-4-verbatim-claims-from-52d14ccd": {
     "answered_at_utc": "2026-12-21T05:50:37.838Z",
@@ -6636,6 +6848,96 @@
     "question": "what would be a ray peat inspired t3 dosing protocol",
     "topics": [],
     "url": "https://sci-bot.ru/what-would-be-a-ray-78b5a61a"
+  },
+  "/where-are-they-all-eedc9762": {
+    "answered_at_utc": "2026-12-21T12:13:27.263Z",
+    "first_seen_utc": "2026-12-21T12:28:34Z",
+    "lang": "de",
+    "papers": [
+      {
+        "doi": "10.1038/s41550-023-02134-2",
+        "title": "Is the apparent absence of extraterrestrial technological civilizations down to the zoo hypothesis or nothing?",
+        "year": 2023
+      },
+      {
+        "doi": "10.1017/s147355042200012x",
+        "title": "Where will they be: hidden implications of solutions to the Fermi paradox",
+        "year": 2022
+      },
+      {
+        "doi": "10.1017/s1473550416000379",
+        "title": "Three explanations for extraterrestrials: sensible, unlikely, mad",
+        "year": 2016
+      },
+      {
+        "doi": "10.1089/ast.2017.1652",
+        "title": "The Impact of the Temporal Distribution of Communicating Civilizations on Their Detectability",
+        "year": 2018
+      },
+      {
+        "doi": "10.1017/s1473550408004023",
+        "title": "Five- or six-step scenario for evolution?",
+        "year": 2008
+      },
+      {
+        "doi": "10.1089/ast.2006.0115",
+        "title": "Implications of an Anthropic Model of Evolution for Emergence of Complex Life and Intelligence",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.actaastro.2023.11.036",
+        "title": "The Fermi paradox and the Drake equation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1017/s1473550413000037",
+        "title": "A joint analysis of the Drake equation and the Fermi paradox",
+        "year": 2013
+      },
+      {
+        "doi": "10.1017/s1473550420000233",
+        "title": "SETI: the argument for artefact searches",
+        "year": 2020
+      },
+      {
+        "doi": "10.1017/s1473550424000089",
+        "title": "The social science perspective on the Fermi paradox",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.nls.2025.100092",
+        "title": "A stochastic framework for the dark forest hypothesis: Modeling silence and survival in the cosmos",
+        "year": 2026
+      },
+      {
+        "doi": "10.1080/14777622.2024.2420008",
+        "title": "Discussion: Fermi’s Paradox: Collapse of Advanced Civilizations and Reason for Non-Contact by Extraterrestrials",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.newar.2023.101675",
+        "title": "Rational ignorance in the search for extra-terrestrial life",
+        "year": 2023
+      },
+      {
+        "doi": "10.1093/astrog/38.4.24",
+        "title": "How common are technological civilizations?",
+        "year": 1997
+      }
+    ],
+    "queries": [
+      "The Fermi paradox and possible explanations for the absence of extraterrestrial civilizations",
+      "grabby aliens model explains why we do not see extraterrestrial civilizations",
+      "hard steps model of evolution implies intelligent life is rare and humans emerged early",
+      "Dissolving the Fermi paradox: uncertainty in Drake equation parameters implies high probability of being alone",
+      "observational searches for technosignatures and extraterrestrial artifacts have found no evidence of alien technology",
+      "If loud aliens explain human earliness quiet aliens are also rare expanding civilizations"
+    ],
+    "question": "Where are they all?",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/where-are-they-all-eedc9762"
   },
   "/which-amount-of-h2o2-s-ebf9cf5f": {
     "answered_at_utc": "2026-12-21T12:00:00.240Z",
