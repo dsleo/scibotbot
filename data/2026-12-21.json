@@ -2542,6 +2542,84 @@
     ],
     "url": "https://sci-bot.ru/knee-osteoarthritis-latest-treatment-b2a99da7"
   },
+  "/launch-vehicle-attitude-control-b5f509eb": {
+    "answered_at_utc": "2026-12-21T10:27:03.017Z",
+    "first_seen_utc": "2026-12-21T10:35:59Z",
+    "lang": "tr",
+    "papers": [
+      {
+        "doi": "10.1016/j.ast.2008.08.003",
+        "title": "Comparative analysis of architectures for the control loop of launch vehicles during atmospheric flight",
+        "year": 2009
+      },
+      {
+        "doi": "10.1109/iccc64910.2025.11077214",
+        "title": "Continuous-Time Predictive Control based Robust Attitude Control of Launch Vehicle",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/s0967-0661(99)00087-8",
+        "title": "Control system design of flexible-body launch vehicles",
+        "year": 1999
+      },
+      {
+        "doi": "10.3182/20130703-3-fr-4038.00132",
+        "title": "Longitudinal Modeling and Preliminary Control of a Non-linear Flexible Launch Vehicle",
+        "year": 2013
+      },
+      {
+        "doi": "10.3182/20020721-6-es-1901.01249",
+        "title": "AEROSPACE LAUNCH VEHICLE CONTROL: A GAIN SCHEDULING APPROACH",
+        "year": 2002
+      },
+      {
+        "doi": "10.1243/09596518jsce202",
+        "title": "On the design of adaptive autopilots for a launch vehicle",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.actaastro.2014.01.022",
+        "title": "Thrust-vector control of a three-axis stabilized upper-stage rocket with fuel slosh dynamics",
+        "year": 2014
+      },
+      {
+        "doi": "10.1109/ddcls66240.2025.11065136",
+        "title": "Propellant-Sloshing Estimation and Suppression of Reusable Launch Vehicles Using Active Disturbance Rejection Control",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/00207721.2025.2487547",
+        "title": "Integrated control design for orbit injection of launchers via fully-actuated system approach",
+        "year": 2025
+      },
+      {
+        "doi": "10.1243/09596518jsce892",
+        "title": "Flight control of a launch vehicle using an",
+        "year": 2010
+      },
+      {
+        "doi": "10.1007/978-981-19-6613-2_424",
+        "title": "Integrated Guidance and Control Design for Orbit Injection Phase of Launch Vehicle",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "launch vehicle attitude control system design during atmospheric flight",
+      "thrust vector control actuator dynamics and flexible bending mode stabilization of launch vehicle",
+      "robust gain scheduled H-infinity attitude autopilot for symmetric launch vehicle with sloshing dynamics",
+      "propellant slosh dynamics effect on attitude control stability of liquid propellant rocket",
+      "fault-tolerant adaptive attitude control of launch vehicle with actuator faults and saturation",
+      "review of launch vehicle autopilot control design methods attitude control survey",
+      "attitude control of reusable launch vehicle during vertical landing powered descent",
+      "robust controller design stabilizing bending modes of aerodynamically unstable launcher with phase stabilization filter"
+    ],
+    "question": "Launch Vehicle Attitude Control",
+    "topics": [
+      "Physics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/launch-vehicle-attitude-control-b5f509eb"
+  },
   "/lexistence-commerciale-est-elle-egale-a6429887": {
     "answered_at_utc": "2026-12-21T06:17:12.475Z",
     "first_seen_utc": "2026-12-21T06:35:11Z",
