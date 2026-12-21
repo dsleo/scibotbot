@@ -2977,6 +2977,119 @@
     ],
     "url": "https://sci-bot.ru/find-academic-articles-books-conference-dc6679b9"
   },
+  "/find-peer-reviewed-scientific-articles-1d9534aa": {
+    "answered_at_utc": "2026-12-21T20:13:14.057Z",
+    "first_seen_utc": "2026-12-21T20:21:47Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1080/21568316.2023.2242311",
+        "title": "Influence of Economic Policy Uncertainty on Tourism SME Performance: The Spanish Case",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/0376835x.2020.1808948",
+        "title": "Determinants of tourism small and medium enterprises financial performance",
+        "year": 2020
+      },
+      {
+        "doi": "10.1504/ijtp.2018.090321",
+        "title": "Determinants of profitability in the Greek tourism sector - assessing the effect of the crisis",
+        "year": 2018
+      },
+      {
+        "doi": "10.1515/revecp-2017-0022",
+        "title": "Is profitability a good proxy for efficiency? Evidence from the subsector of tour operators",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.wds.2026.100281",
+        "title": "Profitability structure of tourist companies during and after crises",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.redeen.2016.04.002",
+        "title": "Return on capital in Spanish tourism businesses: A comparative analysis of family vs non-family businesses",
+        "year": 2016
+      },
+      {
+        "doi": "10.1177/1354816620921958",
+        "title": "The financing of SMEs in the Spanish tourism sector at the onset of the 2008 financial crisis: Lessons to learn?",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/978-981-33-4260-6_28",
+        "title": "Predicting Financial Distress in a Portuguese Tourism Business Group",
+        "year": 2020
+      },
+      {
+        "doi": "10.3390/risks9040078",
+        "title": "The Use of Discriminant Analysis to Assess the Risk of Bankruptcy of Enterprises in Crisis Conditions Using the Example of the Tourism Sector in Poland",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s11356-022-24851-3",
+        "title": "Financial impact of cost of capital on tourism-based SMEs in COVID-19: implications for tourism disruption mitigation",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.tourman.2021.104396",
+        "title": "A study of the tourism industry's cash-driven resilience capabilities for responding to the COVID-19 shock",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/00036846.2023.2289951",
+        "title": "Effects of financial restrictions on firms’ financial resilience against the COVID-19 pandemic: evidence from the European hospitality industry",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/13683500.2025.2560122",
+        "title": "Digitalisation and labour productivity in the tourism sector: a micro-enterprise level analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10614-023-10442-y",
+        "title": "The Tourism Industry’s Performance During the Years of the COVID-19 Pandemic",
+        "year": 2023
+      },
+      {
+        "doi": "10.3390/su13042026",
+        "title": "Sustainability of Spanish Tourism Start-Ups in the Face of an Economic Crisis",
+        "year": 2021
+      },
+      {
+        "doi": "10.1108/ijppm-06-2018-0210",
+        "title": "Determinants of Portuguese firms’ financial performance: panel data evidence",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "financial performance analysis of travel agencies and tour operators using financial ratios and SABI database",
+      "economic and financial performance of tourism SMEs profitability liquidity indebtedness",
+      "travel agencies and tour operators profitability determinants panel data analysis financial statements",
+      "impact of COVID-19 on solvency and liquidity of travel agencies and tourism SMEs financial ratios",
+      "determinants of profitability of tour operators and travel agencies European firms empirical study return on assets",
+      "Portuguese tourism SMEs financial autonomy indebtedness and profitability SABI database analysis",
+      "bankruptcy prediction models tourism firms financial ratios AMADEUS ORBIS database",
+      "efficiency of travel agencies data envelopment analysis Spain Portugal performance",
+      "financial performance comparison of tourism subsectors travel agencies hotels restaurants profitability crisis",
+      "Spanish travel agencies financial situation during COVID-19 pandemic liquidity solvency analysis of annual accounts",
+      "what financial characteristics predict failure of travel agencies and tour operators insolvency determinants",
+      "determinants of cash holdings and financial resilience of European tourism SMEs during pandemic panel data Orbis",
+      "tour operator working capital customer advances prepayments financial structure package travel",
+      "financial performance of travel agencies small businesses in Europe return on equity debt ratio empirical",
+      "financial analysis of travel agencies and tour operators in Croatia Serbia Romania profitability liquidity indicators",
+      "solvency and profitability of Spanish tourism companies during COVID-19 SABI ratio analysis tourism subsectors",
+      "tour operators financial characteristics low profit margins high leverage empirical analysis of their balance sheets",
+      "determinants of profitability of Portuguese tourism firms panel data financial ratios firm characteristics",
+      "disintermediation and digital platforms impact on traditional travel agency financial performance and survival"
+    ],
+    "question": "Find peer-reviewed scientific articles published between 2015 and 2026 on the economic and financial performance of small and medium-sized enterprises (SMEs) in the travel agency and tour operator sector.\n\nFocus on studies analysing financial statements and financial ratios, including liquidity, financial autonomy, indebtedness, profitability, return on assets (ROA) and return on equity (ROE).\n\nPrioritize research conducted in Portugal, Spain and other European countries, particularly studies using SABI, ORBIS or AMADEUS databases.\n\nFor each article provide:\n- Authors and year\n- Full title\n- DOI and link to the full text\n- Research objectives\n- Research hypotheses\n- Sample and period\n- Financial indicators\n- Statistical methods\n- Main findings\n- Research limitations and future research suggestions\n\nDo not invent references. Clearly distinguish travel agencies and tour operators from hotels and restaurants.",
+    "topics": [
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/find-peer-reviewed-scientific-articles-1d9534aa"
+  },
   "/fournis-moi-les-normes-et-89775b88": {
     "answered_at_utc": "2026-12-21T13:32:30.650Z",
     "first_seen_utc": "2026-12-21T13:38:53Z",
@@ -3516,6 +3629,95 @@
       "Earth science"
     ],
     "url": "https://sci-bot.ru/gnrer-une-section-introduction-pour-6a8bec38"
+  },
+  "/hepatic-tissue-alterations-in-st-e78181d8": {
+    "answered_at_utc": "2026-12-21T20:20:10.604Z",
+    "first_seen_utc": "2026-12-21T20:21:47Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jjcc.2023.05.008",
+        "title": "Hepatic steatosis evidenced by computed tomography in patients undergoing primary percutaneous coronary intervention for acute myocardial infarction",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jacl.2025.09.018",
+        "title": "Noninvasive indices of hepatic steatosis and fibrosis for the prediction of obstructive coronary artery disease",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/00015385.2025.2493977",
+        "title": "Predictive value of the FIB-4 index in ST-elevation myocardial infarction patients: from admission to follow-up",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/eurheartj/ehae666.2390",
+        "title": "Both fibrosis-4 index and fibrosis-5 index can predict the prognosis of patients after percutaneous coronary intervention",
+        "year": 2024
+      },
+      {
+        "doi": "10.1097/mca.0b013e32834e4ef1",
+        "title": "Pattern of liver enzyme elevations in acute ST-elevation myocardial infarction",
+        "year": 2012
+      },
+      {
+        "doi": "10.1111/eci.12655",
+        "title": "Liver and cholestatic parameters as prognostic biomarkers of in‐hospital <scp>MACE</scp> in patients with <scp>STEMI</scp>",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.ahjo.2025.100516",
+        "title": "Management and outcomes of patients with ST-elevation myocardial infarction and liver disease—Insights from the Nationwide Readmissions Database",
+        "year": 2025
+      },
+      {
+        "doi": "10.1371/journal.pone.0233286",
+        "title": "Prognostic impact of the combination of serum transaminase and alkaline phosphatase determined in the emergency room in patients with ST-segment elevation myocardial infarction undergoing primary percutaneous coronary intervention",
+        "year": 2020
+      },
+      {
+        "doi": "10.1186/s12872-017-0485-6",
+        "title": "Association of serum transaminases with short- and long-term outcomes in patients with ST-elevation myocardial infarction undergoing primary percutaneous coronary intervention",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.ijcard.2014.08.103",
+        "title": "Clinical and prognostic significance of increased liver enzymes in ST-elevation myocardial infarction",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.amjcard.2015.09.021",
+        "title": "Impact of Nonalcoholic Fatty Liver Disease on Myocardial Perfusion in Nondiabetic Patients Undergoing Primary Percutaneous Coronary Intervention for ST-Segment Elevation Myocardial Infarction",
+        "year": 2015
+      },
+      {
+        "doi": "10.1093/eurheartj/ehab724.1449",
+        "title": "The relationship between non-alcoholic fatty liver disease and acute coronary syndrome severity: is non-alcoholic fatty liver disease a risk marker of coronary atherosclerotic disease?",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.ijcard.2025.133869",
+        "title": "Reappraising the role of MAFLD in myocardial strain: The importance of infarct burden and fibrosis phenotype",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.ijcard.2014.09.002",
+        "title": "Serum transaminase determined in the emergency room predicts outcomes in patients with acute ST-segment elevation myocardial infarction who undergo primary percutaneous coronary intervention",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "hepatic steatosis and liver fibrosis markers in patients with ST-elevation myocardial infarction: determinants and prognostic implications",
+      "liver stiffness measurement by transient elastography in patients with ST-elevation myocardial infarction and its determinants",
+      "fibrosis-4 index predicts major adverse cardiovascular events after primary percutaneous coronary intervention for ST-segment elevation myocardial infarction",
+      "hepatic steatosis predicts in-hospital adverse outcomes and contrast-induced nephropathy in patients with acute ST-elevation myocardial infarction treated with primary angioplasty",
+      "metabolic dysfunction-associated fatty liver disease predicts no-reflow phenomenon and adverse outcomes in patients with acute myocardial infarction undergoing primary PCI"
+    ],
+    "question": "Hepatic Tissue Alterations in ST-Elevation Myocardial Infarction: Determinants and Prognostic Implications",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/hepatic-tissue-alterations-in-st-e78181d8"
   },
   "/how-are-gender-roles-stereotypes-1a8bf4a6": {
     "answered_at_utc": "2026-12-21T01:41:39.283Z",
@@ -7155,6 +7357,92 @@
     ],
     "url": "https://sci-bot.ru/personalized-path-for-data-science-f1144fbb"
   },
+  "/please-a-revision-on-hominins-fb83e56a": {
+    "answered_at_utc": "2026-12-21T20:15:06.689Z",
+    "first_seen_utc": "2026-12-21T20:21:47Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/j.quaint.2015.10.068",
+        "title": "Exploring paleo food-webs in the European Early and Middle Pleistocene: A network analysis",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.palaeo.2012.09.017",
+        "title": "Predator–prey relationships and the role of Homo in Early Pleistocene food webs in Southern Europe",
+        "year": 2012
+      },
+      {
+        "doi": "10.1126/sciadv.adt7466",
+        "title": "Neanderthals, hypercarnivores, and maggots: Insights from stable nitrogen isotopes",
+        "year": 2025
+      },
+      {
+        "doi": "10.1146/annurev-anthro-102313-025935",
+        "title": "Stable Isotope Analyses and the Evolution of Human Diets",
+        "year": 2014
+      },
+      {
+        "doi": "10.1038/s41559-022-01947-0",
+        "title": "Dietary strategies of Pleistocene Pongo sp. and Homo erectus on Java (Indonesia)",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jhevol.2025.103680",
+        "title": "The effects of carnivore diversity on scavenging opportunities and hominin range expansion during Out of Africa I",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.quascirev.2024.109148",
+        "title": "Evidence for the catalytic role of humans in the assembly and evolution of European Late Pleistocene scavenger guilds",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.qeh.2024.100004",
+        "title": "Human membership in the large carnivore guild: Was it always “tooth and claw”?",
+        "year": 2024
+      },
+      {
+        "doi": "10.1017/qua.2017.20",
+        "title": "Evaluating the impact ofHomo-carnivore competition in European human settlements during the early to middle Pleistocene",
+        "year": 2017
+      },
+      {
+        "doi": "10.1126/science.adq7315",
+        "title": "Australopithecus\n            at Sterkfontein did not consume substantial mammalian meat",
+        "year": 2025
+      },
+      {
+        "doi": "10.1073/pnas.1305827110",
+        "title": "Eating up the world’s food web and the human trophic level",
+        "year": 2013
+      },
+      {
+        "doi": "10.1038/s44358-025-00081-6",
+        "title": "Human transformation of past terrestrial ecosystems",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.quaint.2020.01.023",
+        "title": "A journey into the landscape of past feeding habits: Mapping geographic variations in the isotope (δ15N) -inferred trophic position of prehistoric human populations",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "hominin trophic level and food web structure in Pleistocene ecosystems",
+      "Neanderthal stable isotope evidence for high trophic level and carnivory in Pleistocene food webs",
+      "hominin competition with carnivore guild and its effect on food web structure and megafauna",
+      "human trophic level in global food webs and human superpredator exploitation of prey",
+      "strontium calcium barium ratios indicate animal food consumption in Australopithecus and early hominin trophic level",
+      "human hunting caused Late Pleistocene megafauna extinction and cascading changes in terrestrial food webs"
+    ],
+    "question": "Please a revision on hominins and thropic web or food webs",
+    "topics": [
+      "Earth science",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/please-a-revision-on-hominins-fb83e56a"
+  },
   "/please-finds-any-paper-that-3d719561": {
     "answered_at_utc": "2026-12-21T16:23:03.867Z",
     "first_seen_utc": "2026-12-21T16:30:37Z",
@@ -9114,6 +9402,95 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/the-role-of-bacillus-spp-5b455da5"
+  },
+  "/total-physical-response-2e390413": {
+    "answered_at_utc": "2026-12-21T20:18:25.083Z",
+    "first_seen_utc": "2026-12-21T20:21:47Z",
+    "lang": "de",
+    "papers": [
+      {
+        "doi": "10.1109/icmeim51375.2020.00025",
+        "title": "The Effects of Using Total Physical Response to Teach Foreign Languages for K-12 Students",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/09588221.2018.1540432",
+        "title": "Collaborative kinesthetic EFL learning with collaborative total physical response",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/978-3-031-69789-0_5",
+        "title": "Teaching Idioms to Young Learners: The Effectiveness of Total Physical Response",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/19463014.2024.2360412",
+        "title": "The embodied nature of students’ engagement and participation during a total physical response activity",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.sbspro.2013.10.113",
+        "title": "Using Total Physical Response Method in Early Childhood Foreign Language Teaching Environments",
+        "year": 2013
+      },
+      {
+        "doi": "10.1080/00094056.2014.872513",
+        "title": "Using “Total Physical Response” With Young Learners in Oman",
+        "year": 2013
+      },
+      {
+        "doi": "10.2989/16073614.2019.1698304",
+        "title": "The impact of audio-lingual and TPR methods in teaching Igbo to L2 learners",
+        "year": 2020
+      },
+      {
+        "doi": "10.5539/elt.v10n3p118",
+        "title": "Improving Students’ Vocabulary Mastery by Using Total Physical Response",
+        "year": 2017
+      },
+      {
+        "doi": "10.1111/j.1751-228x.2011.01129.x",
+        "title": "Body in Mind: How Gestures Empower Foreign Language Learning",
+        "year": 2011
+      },
+      {
+        "doi": "10.1007/s10648-015-9316-4",
+        "title": "Preschool Children’s Foreign Language Vocabulary Learning by Embodying Words Through Physical Activity and Gesturing",
+        "year": 2015
+      },
+      {
+        "doi": "10.1111/mbe.12047",
+        "title": "Long‐Term Effects of Gestures on Memory for Foreign Language Words Trained in the Classroom",
+        "year": 2014
+      },
+      {
+        "doi": "10.1111/j.1944-9720.1986.tb01030.x",
+        "title": "Total Physical Response: A Technique for Teaching all Skills in Spanish",
+        "year": 1986
+      },
+      {
+        "doi": "10.1080/07303084.2004.10607257",
+        "title": "Facilitating Second Language Acquisition in Elementary and Secondary Physical Education Classes",
+        "year": 2004
+      },
+      {
+        "doi": "10.1111/j.1944-9720.1982.tb00258.x",
+        "title": "Integrating Total Physical Response Strategy in a Level I Spanish Class",
+        "year": 1982
+      }
+    ],
+    "queries": [
+      "Total Physical Response method in second language teaching and its effectiveness",
+      "Does total physical response reduce foreign language speaking anxiety and improve oral proficiency?",
+      "Embodied cognition and gesture enactment improve second language vocabulary memory retention",
+      "Teachers' perceptions and challenges of implementing Total Physical Response in large classes and with older learners"
+    ],
+    "question": "total physical response",
+    "topics": [
+      "Education",
+      "Language"
+    ],
+    "url": "https://sci-bot.ru/total-physical-response-2e390413"
   },
   "/tu-est-un-expert-en-c4a9692e": {
     "answered_at_utc": "2026-12-21T18:40:35.600Z",
