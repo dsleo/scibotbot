@@ -1176,6 +1176,88 @@
     ],
     "url": "https://sci-bot.ru/comprehensive-list-of-the-possible-4b1706ee"
   },
+  "/conduct-an-in-depth-investigation-c162cb47": {
+    "answered_at_utc": "2026-12-21T17:21:53.510Z",
+    "first_seen_utc": "2026-12-21T17:30:11Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/j.heliyon.2024.e39977",
+        "title": "A comprehensive analysis of the machine learning pose estimation models used in human movement and posture analyses: A narrative review",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jbiomech.2024.112027",
+        "title": "Markerless gait analysis through a single camera and computer vision",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41746-026-02447-2",
+        "title": "Smartphone videos are a scalable tool for gait evaluation in Parkinson’s disease",
+        "year": 2026
+      },
+      {
+        "doi": "10.1109/jbhi.2025.3600227",
+        "title": "Deep Learning-Based Stride Segmentation With Wearable Sensors: Effects of Data Quantity, Sensor Location, and Task",
+        "year": 2025
+      },
+      {
+        "doi": "10.3389/fspor.2020.576655",
+        "title": "Machine Learning to Predict Lower Extremity Musculoskeletal Injury Risk in Student Athletes",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/17434440.2025.2454933",
+        "title": "Smart clothing for human movement analysis: future application in sport and clinical practice",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41586-024-07382-4",
+        "title": "Experiment-free exoskeleton assistance via learning in simulation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.gaitpost.2025.04.016",
+        "title": "Reliability and validity of current computer vision based motion capture systems in gait analysis: A systematic review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jbiomech.2025.112986",
+        "title": "Validity and reliability of monocular 3D markerless gait analysis in simulated pathological gait: A comparative study with OpenCap",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10462-022-10365-4",
+        "title": "Deep learning pipelines for recognition of gait biometrics with covariates: a comprehensive review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/wifs.2017.8267657",
+        "title": "An approach for gait anonymization using deep learning",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s00415-023-11577-6",
+        "title": "Wearable sensor-based gait analysis to discriminate early Parkinson’s disease from essential tremor",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Deep learning markerless pose estimation for human movement and gait analysis from video",
+      "Deep learning applied to wearable sensor gait data for detecting Parkinson's disease and fall risk in older adults",
+      "Transformer models and self-supervised learning for human motion capture and biomechanical analysis",
+      "Artificial intelligence for sports biomechanics and injury risk assessment in athletes using video and wearable data",
+      "Synthetic data generation and physics simulation to train machine learning models for biomechanical movement analysis",
+      "Validation of markerless video-based motion capture against marker-based systems for clinical three-dimensional gait analysis",
+      "Gait recognition as a biometric identifier using deep learning and privacy concerns"
+    ],
+    "question": "Conduct an in-depth investigation into everything related to artificial intelligence applied to the analysis of human movement.",
+    "topics": [
+      "Computer science",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/conduct-an-in-depth-investigation-c162cb47"
+  },
   "/could-explain-diffusion-phenomenon-in-0840defe": {
     "answered_at_utc": "2026-12-21T00:33:36.263Z",
     "first_seen_utc": "2026-12-21T00:43:11Z",
@@ -5328,6 +5410,90 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/multi-year-assessment-of-genotype-e00c6f99"
+  },
+  "/multispectral-imaging-and-portable-x-291044b0": {
+    "answered_at_utc": "2026-12-21T17:27:06.891Z",
+    "first_seen_utc": "2026-12-21T17:30:11Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1140/epjp/s13360-022-03639-x",
+        "title": "Novel integration of non-invasive imaging techniques for the analysis of an egg tempera painting by Pietro Lorenzetti",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/ist.2016.7738225",
+        "title": "A novel hyperspectral camera and analysis platform for the non-destructive material identification and mapping: An application in paintings by El Greco",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.culher.2022.12.004",
+        "title": "Spectroscopic study of mixtures of green copper pigments in fresh and aged model samples. Case studies on masterpieces from the Spanish Golden Age",
+        "year": 2023
+      },
+      {
+        "doi": "10.2307/j.ctvckq2bw",
+        "title": "The Pictorial Art of El Greco",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.radphyschem.2015.01.002",
+        "title": "Several approaches to the investigation of paintings with the use of portable X-ray fluorescence analysis",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.culher.2023.03.002",
+        "title": "Insights into the stratigraphy and palette of a painting by Pietro Lorenzetti through non-invasive methods",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jasrep.2024.104650",
+        "title": "The Adoration of the Magi by Artemisia Gentileschi analyzed with multispectral imaging and XRF technique",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.apradiso.2014.09.019",
+        "title": "Investigation of the panel painting of St Anne with the Virgin Mary and the Child Jesus using analytical and imaging methods",
+        "year": 2015
+      },
+      {
+        "doi": "10.1002/col.22038",
+        "title": "Noninvasive in situ study of pigments in artworks by means of VIS, IRFC image analysis, and X‐ray fluorescence spectrometry",
+        "year": 2016
+      },
+      {
+        "doi": "10.1039/c6ja00439c",
+        "title": "Real-time elemental imaging of large dimension paintings with a novel mobile macro X-ray fluorescence (MA-XRF) scanning technique",
+        "year": 2017
+      },
+      {
+        "doi": "10.1063/1.2969257",
+        "title": "A portable UV-fluorescence multispectral imaging system for the analysis of painted surfaces",
+        "year": 2008
+      }
+    ],
+    "queries": [
+      "multispectral imaging and portable X-ray fluorescence spectrometry (pXRF) study of El Greco painting Annunciation c. 1600",
+      "technical study of El Greco Annunciation painting pigments multispectral imaging X-ray fluorescence",
+      "El Greco painting materials and technique study Annunciation canvas",
+      "non-destructive analysis of the Annunciation painting by El Greco with portable XRF and multispectral imaging",
+      "El Greco Annunciation c. 1600 painting technical imaging pigments XRF conservation study",
+      "Heritage Science El Greco Annunciation technical examination pigments canvas",
+      "analysis of the painting Annunciation from around 1600 using multispectral imaging and portable X-ray fluorescence spectrometry",
+      "El Greco Annunciation",
+      "The Annunciation by El Greco examined by portable X-ray fluorescence and multispectral imaging",
+      "pigments and painting technique of El Greco technical analysis",
+      "El Greco palette pigments smalt lead white vermilion technical study",
+      "Domenikos Theotokopoulos El Greco painting materials pigments analysis",
+      "multispectral imaging portable X-ray fluorescence spectrometry El Greco painting case study",
+      "La Anunciación El Greco estudio técnico fluorescencia de rayos X imagen multiespectral"
+    ],
+    "question": "Multispectral imaging and portable X-ray fluorescence spectrometry (pXRF) for studying the painting “Annunciation” (c. 1600) by El Greco",
+    "topics": [
+      "Arts",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/multispectral-imaging-and-portable-x-291044b0"
   },
   "/new-definition-for-postoperative-spine-ba8c0757": {
     "answered_at_utc": "2026-12-21T02:04:18.417Z",
