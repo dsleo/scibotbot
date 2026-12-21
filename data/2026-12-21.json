@@ -4890,6 +4890,68 @@
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-c2937048"
   },
+  "/verify-4-verbatim-claims-from-f512b37c": {
+    "answered_at_utc": "2026-12-21T10:45:49.534Z",
+    "first_seen_utc": "2026-12-21T10:46:04Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/s0022-2836(02)01446-8",
+        "title": "Dynamic Features of cAMP-dependent Protein Kinase Revealed by Apoenzyme Crystal Structure",
+        "year": 2003
+      },
+      {
+        "doi": "10.1021/bi00536a024",
+        "title": "Salt-induced conformational changes in the catalytic subunit of adenosine 3',5'-phosphate dependent protein kinase. Use for establishing a connection between one sulfhydryl group and the .gamma.-P subsite in the ATP site of this subunit",
+        "year": 1982
+      },
+      {
+        "doi": "10.1002/prot.340170111",
+        "title": "Isotope effects in peptide group hydrogen exchange",
+        "year": 1993
+      },
+      {
+        "doi": "10.1016/j.bbapap.2013.03.007",
+        "title": "PKA: Lessons learned after twenty years",
+        "year": 2013
+      },
+      {
+        "doi": "10.1074/jbc.m111.335091",
+        "title": "Structural Basis for the Regulation of Protein Kinase A by Activation Loop Phosphorylation",
+        "year": 2012
+      },
+      {
+        "doi": "10.1074/jbc.m410242200",
+        "title": "Enhanced Dephosphorylation of cAMP-dependent Protein Kinase by Oxidation and Thiol Modification",
+        "year": 2005
+      },
+      {
+        "doi": "10.1021/acschembio.5b00271",
+        "title": "Divalent Metal Ions Mg2+ and Ca2+ Have Distinct Effects on Protein Kinase A Activity and Regulation",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/s13361-018-2021-z",
+        "title": "Reference Parameters for Protein Hydrogen Exchange Rates",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/s0021-9258(18)32826-6",
+        "title": "The pH dependence of hydrogen exchange in proteins.",
+        "year": 1983
+      }
+    ],
+    "queries": [
+      "A conserved ion pair between phospho-Thr197 in the activation loop and His87 at the tip of the C-helix stabilizes the active conformation of the protein kinase A catalytic subunit",
+      "Phosphoryl transfer in protein kinase A requires two divalent metal ions in the active site with magnesium being the physiological metal",
+      "slow-exchanging amide hydrogens in proteins require weeks of deuterium exchange at low pH because exchange rate decreases at acidic pH near the minimum"
+    ],
+    "question": "Verify 4 verbatim claims from Gerlits et al. (2020, Methods Enzymol., 10.1016/bs.mie.2019.12.003) against ONLY the 4 cited DOIs below. Do NOT search/read 10.1016/bs.mie.2019.12.003. For each, give: (a) verdict (Supported, Partially supported, Contradicted, Misattributed), (b) verbatim quotes + section/page, (c) what source reports (or UNREADABLE IN FULL).\n\n1. Claim: \"A contact between pThr197 in the activation loop and His87 at the tip of the αC-helix... This contact is always present in the structures of PKAc in the intermediate or closed conformations, but the interaction does not form in the open conformation\"\nCited: Akamine et al. (2003), 10.1016/s0022-2836(02)01446-8\n\n2. Claim: \"Cys199 (in the activation segment)... In the apo-PKAc, however, it is highly reactive and can be easily chemically modified leading to loss of the kinase activity\"\nCited: Jimenez et al. (1982), 10.1021/bi00536a024\n\n3. Claim: \"allowed to H/D exchange for several weeks... for the sites with rates of >10−6 s−1, and also taking into account that exchange rate decreases at acidic pH\"\nCited: Connelly et al. (1993), 10.1002/prot.340170111\n\n4. Claim: \"The phosphoryl transfer reaction requires binding of one or two divalent metal ions to the PKAc active site, and the physiological metal is magnesium (i.e., Mg2+)\"\nCited: Taylor et al. (2013), 10.1016/j.bbapap.2013.03.007",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-f512b37c"
+  },
   "/we-are-reseachers-of-chemistry-51fc7d93": {
     "answered_at_utc": "2026-12-21T07:19:27.415Z",
     "first_seen_utc": "2026-12-21T07:23:32Z",
