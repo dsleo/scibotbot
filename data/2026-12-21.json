@@ -2248,6 +2248,119 @@
     ],
     "url": "https://sci-bot.ru/new-definition-for-postoperative-spine-ba8c0757"
   },
+  "/optimize-pellets-for-ptfe-carbon-e1ebea3d": {
+    "answered_at_utc": "2026-12-21T05:12:52.147Z",
+    "first_seen_utc": "2026-12-21T06:05:56Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.powtec.2004.06.003",
+        "title": "Polytetrafluoroethylene paste preforming: viscosity and surface tension effects",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/s0032-5910(01)00385-0",
+        "title": "Preforming behavior of polytetrafluoroethylene paste",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/j.powtec.2005.02.007",
+        "title": "Paste extrusion of polytetrafluoroethylene (PTFE): Surface tension and viscosity effects",
+        "year": 2005
+      },
+      {
+        "doi": "10.3139/217.0028",
+        "title": "Paste Extrusion of Polytetrafluoroethylene: Temperature, Blending and Processing Aid Effects",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.wear.2010.02.022",
+        "title": "Effect of filler surface properties on structure, mechanical and tribological behavior of PTFE-carbon black composites",
+        "year": 2010
+      },
+      {
+        "doi": "10.1002/pen.11028",
+        "title": "Properties of polytetrafluoroethylene (PTFE) paste extrudates",
+        "year": 2002
+      },
+      {
+        "doi": "10.1002/pen.760180404",
+        "title": "The effect of extrusion on the mechanical properties of polytetrafluoroethylene paste",
+        "year": 1978
+      },
+      {
+        "doi": "10.1002/cjce.23816",
+        "title": "Rheology and processing of polytetrafluoroethylene (<scp>PTFE</scp>) paste",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.ces.2005.10.032",
+        "title": "Exploiting the curious characteristics of dense solid–liquid pastes",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.powtec.2013.08.023",
+        "title": "Prediction of extrusion load and liquid phase filtration during ram extrusion of high solid volume fraction pastes",
+        "year": 2013
+      },
+      {
+        "doi": "10.1080/14658011.2020.1855388",
+        "title": "Influence of mixing process on the mechanical and tribological properties of PTFE composites",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s11837-025-07325-y",
+        "title": "Investigation of Extrusion Fibrosis of PTFE Microporous Film During Extrusion Process Based on Air Permeability Experiments and Theoretical Analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.coco.2024.102030",
+        "title": "Dispersion of hydrophobic conductive carbon black (CB) in polytetrafluoroethylene (PTFE) emulsion through liquid bridges and fabrication of PTFE/CB composite film for triboelectric nanogenerators",
+        "year": 2024
+      },
+      {
+        "doi": "10.1146/annurev-chembioeng-060713-040211",
+        "title": "Factors Affecting the Rheology and Processability of Highly Filled Suspensions",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.wear.2007.03.013",
+        "title": "Effect of morphology of carbon black fillers on the tribological properties of fibrillated PTFE",
+        "year": 2008
+      },
+      {
+        "doi": "10.1179/174367609x413874",
+        "title": "Behaviour of different industrial ceramic pastes in extrusion process",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.ceramint.2014.05.145",
+        "title": "Extrusion of ceramic pastes: An alternative approach to obtain the Benbow׳s model parameters",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "paste extrusion of PTFE with isoparaffin lubricant and carbon filler: effect of lubricant content on extrusion pressure",
+      "carbon black and graphite filled PTFE paste extrusion: filler effects on extrusion pressure and mechanical properties",
+      "paste extrusion of carbon-filled PTFE fine powder: filler content effect on extrusion pressure, lubricant migration and extrudate quality",
+      "pelletizing paste of PTFE fine powder with lubricant into cylindrical pellets for ram extrusion: pellet density, flowability and preforming pressure",
+      "paste extrusion of PTFE-carbon black and graphite composites for electrically conductive tubing: filler effect on extrusion pressure and conductivity",
+      "liquid phase migration during ram extrusion of pastes: effect of particle size distribution, solids loading and extrusion rate on extrusion pressure",
+      "optimization of paste extrusion process parameters for PTFE using design of experiments: lubricant content, preforming pressure, extrusion speed",
+      "paste extrusion behaviour of PTFE fine powder compounded with carbon fibre and graphite: extrudate structure, fibrillation and properties",
+      "extrusion of PTFE and carbon black mixtures with lubricant to produce conductive porous carbon-PTFE sheets and electrodes",
+      "granulation of PTFE powder into free-flowing agglomerated pellets and the effect of pellet porosity and bulk density on lubricant uptake in paste extrusion",
+      "filler specific surface area and oil absorption determine binder demand and viscosity of highly filled particulate suspensions and pastes",
+      "how do graphite and carbon black fillers change extrusion pressure, lubricant requirement and fibril formation in PTFE paste extrusion",
+      "electrostatic dissipative carbon-filled PTFE tubing produced by paste extrusion: carbon filler percolation and processing challenges",
+      "optimization of paste formulation for extrusion using the Benbow-Bridgwater model: optimum liquid content and die entry yield stress"
+    ],
+    "question": "Optimize pellets for PTFE+ Carbon+ Isopar Paste Extrusion",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/optimize-pellets-for-ptfe-carbon-e1ebea3d"
+  },
   "/pour-la-partie-thorique-de-d3526d3c": {
     "answered_at_utc": "2026-12-21T00:37:43.136Z",
     "first_seen_utc": "2026-12-21T00:43:11Z",
@@ -2850,6 +2963,62 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-3ba069a9"
+  },
+  "/verify-4-verbatim-claims-from-52d14ccd": {
+    "answered_at_utc": "2026-12-21T05:50:37.838Z",
+    "first_seen_utc": "2026-12-21T06:05:56Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/0003-2697(89)90213-3",
+        "title": "Rapid measurement of binding constants and heats of binding using a new titration calorimeter",
+        "year": 1989
+      },
+      {
+        "doi": "10.1021/bi00266a011",
+        "title": "Adenosine cyclic 3',5'-monophosphate dependent protein kinase: kinetic mechanism for the bovine skeletal muscle catalytic subunit",
+        "year": 1982
+      },
+      {
+        "doi": "10.1021/bi401329a",
+        "title": "Structure and Function of Human DnaJ Homologue Subfamily A Member 1 (DNAJA1) and Its Relationship to Pancreatic Cancer",
+        "year": 2014
+      },
+      {
+        "doi": "10.1038/pr.2016.36",
+        "title": "Enhanced cAMP-stimulated protein kinase A activity in human fibrolamellar hepatocellular carcinoma",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.jmb.2021.167123",
+        "title": "Is Disrupted Nucleotide-Substrate Cooperativity a Common Trait for Cushing's Syndrome Driving Mutations of Protein Kinase A?",
+        "year": 2021
+      },
+      {
+        "doi": "10.1126/sciadv.aaw9298",
+        "title": "Cushing’s syndrome driver mutation disrupts protein kinase A allosteric network, altering both regulation and substrate specificity",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s41598-017-18956-w",
+        "title": "Conformational Landscape of the PRKACA-DNAJB1 Chimeric Kinase, the Driver for Fibrolamellar Hepatocellular Carcinoma",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.str.2019.03.001",
+        "title": "Structures of the PKA RIα Holoenzyme with the FLHCC Driver J-PKAcα or Wild-Type PKAcα",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "How does the L205R mutation in the PKA catalytic subunit cause Cushing's syndrome and affect kinase cooperativity and substrate binding?",
+      "Does the DNAJB1 J-domain fold autonomously and keep its structure in the DNAJB1-PRKACA fusion kinase of fibrolamellar hepatocellular carcinoma?"
+    ],
+    "question": "Verify 4 verbatim claims from Olivieri et al. (2021, Commun. Biol., 10.1038/s42003-021-01819-6) against ONLY the 4 cited DOIs below. Do NOT search/read 10.1038/s42003-021-01819-6. For each, give: (a) verdict (Supported, Partially supported, Contradicted, Misattributed), (b) verbatim quotes + section/page, (c) what source reports (or UNREADABLE IN FULL).\n\n1. Claim: \"a reduction in cooperativity is also a prominent feature of a single mutation in the P + 1 loop of the catalytic subunit (PKA-CL205R) in patients affected by Cushing’s syndrome\"\nCited: Wiseman et al. (1989), 10.1016/0003-2697(89)90213-3\n\n2. Claim: \"a reduction in cooperativity is also a prominent feature of a single mutation in the P + 1 loop of the catalytic subunit (PKA-CL205R) in patients affected by Cushing’s syndrome\"\nCited: Cook et al. (1982), 10.1021/bi00266a011\n\n3. Claim: \"As previously reported, the DNAJB11–69 domain folds autonomously, and its resonances overlay with those of the J-domain fused to PKA-CDNAJB1\"\nCited: Stark et al. (2014), 10.1021/bi401329a\n\n4. Claim: \"In vivo enzymatic assays, as well as conventional in vitro coupled assays, have shown that the kinetic parameters of PKA-CWT and PKA-CDNAJB1 are similar.\"\nCited: Riggle et al. (2016), 10.1038/pr.2016.36",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-52d14ccd"
   },
   "/verify-4-verbatim-claims-from-a4ca20c7": {
     "answered_at_utc": "2026-12-21T03:46:55.129Z",
