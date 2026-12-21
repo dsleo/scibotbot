@@ -12519,6 +12519,59 @@
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-49fa6dd2"
   },
+  "/verify-4-verbatim-claims-from-49fc0282": {
+    "answered_at_utc": "2026-12-21T23:26:06.817Z",
+    "first_seen_utc": "2026-12-21T23:33:22Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/jo971176v",
+        "title": "NMR Chemical Shifts of Common Laboratory Solvents as Trace Impurities",
+        "year": 1997
+      },
+      {
+        "doi": "10.1016/j.jmr.2017.11.011",
+        "title": "Progress in proton-detected solid-state NMR (SSNMR): Super-fast 2D SSNMR collection for nano-mole-scale proteins",
+        "year": 2018
+      },
+      {
+        "doi": "10.1111/j.1432-1033.1983.tb07080.x",
+        "title": "Mode of Interaction of Polyoxyethyleneglycol Detergents with Membrane Proteins",
+        "year": 1983
+      },
+      {
+        "doi": "10.1021/ja062347t",
+        "title": "Constant-Time Through-Bond 13C Correlation Spectroscopy for Assigning Protein Resonances with Solid-State NMR Spectroscopy",
+        "year": 2006
+      },
+      {
+        "doi": "10.1021/jo971176v",
+        "title": "NMR Chemical Shifts of Common Laboratory Solvents as Trace Impurities",
+        "year": 1997
+      },
+      {
+        "doi": "10.1016/j.jmr.2017.11.011",
+        "title": "Progress in proton-detected solid-state NMR (SSNMR): Super-fast 2D SSNMR collection for nano-mole-scale proteins",
+        "year": 2018
+      },
+      {
+        "doi": "10.1111/j.1432-1033.1983.tb07080.x",
+        "title": "Mode of Interaction of Polyoxyethyleneglycol Detergents with Membrane Proteins",
+        "year": 1983
+      },
+      {
+        "doi": "10.1021/ja062347t",
+        "title": "Constant-Time Through-Bond 13C Correlation Spectroscopy for Assigning Protein Resonances with Solid-State NMR Spectroscopy",
+        "year": 2006
+      }
+    ],
+    "queries": [],
+    "question": "Verify 4 verbatim claims from Weber et al. (2019, Methods Enzymol.) by reading ONLY the 4 cited DOIs below. Do NOT search/read 10.1016/bs.mie.2019.02.001. For each, give: (a) verdict (Supported, Partially supported, Contradicted, Misattributed), (b) verbatim quotes + section/page, (c) what source reports (or UNREADABLE IN FULL).\n\n1. Ref 17 (10.1021/jo971176v, Gottlieb et al. 1997): \"No CH3CN solvent should remain, which will produce a singlet at 2.10 ppm 1H spectra; and singlets at 116.43 ppm and 1.89 ppm in 13C spectra\" (note: sample is dissolved in CDCl3 or D2O—check which solvent matches those shifts).\n2. Ref 25 (10.1016/j.jmr.2017.11.011, Ishii et al. 2018): \"Faster MAS frequencies, however, will allow the use of low-power decoupling and recycle delays to be reduced as low as 0.1 ms for super-fast acquisition.\"\n3. Ref 34 (10.1111/j.1432-1033.1983.tb07080.x, Le Maire et al. 1983): \"C12E8 detergent is included above its critical micelle concentration (CMC) of 0.1 mM to prevent SERCA denaturation during dialysis.\"\n4. Ref 7 (10.1021/ja062347t, Chen et al. 2006): \"Furthermore, Constant-Time-DARR (CT-DARR) experiments may also be used to improve resolution in the directly-detected 13C dimension, but in our experience this experiment requires at least four times the acquisition time for sufficient signal-to-noise ratio.\"",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-49fc0282"
+  },
   "/verify-4-verbatim-claims-from-52d14ccd": {
     "answered_at_utc": "2026-12-21T05:50:37.838Z",
     "first_seen_utc": "2026-12-21T06:05:56Z",
