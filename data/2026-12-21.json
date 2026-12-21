@@ -4509,6 +4509,86 @@
     ],
     "url": "https://sci-bot.ru/how-to-adjust-linezolid-dosage-730e30a1"
   },
+  "/i-am-building-an-offline-58ed03ae": {
+    "answered_at_utc": "2026-12-21T21:03:56.773Z",
+    "first_seen_utc": "2026-12-21T21:22:56Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/es301842u",
+        "title": "Use of Household Water Treatment and Safe Storage Methods in Acute Emergency Response: Case Study Results from Nepal, Indonesia, Kenya, and Haiti",
+        "year": 2012
+      },
+      {
+        "doi": "10.3362/1756-3488.2017.002",
+        "title": "Chlorination of drinking water in emergencies: a review of knowledge to develop recommendations for implementation and research needed",
+        "year": 2017
+      },
+      {
+        "doi": "10.1002/14651858.cd004265.pub4",
+        "title": "Hand-washing promotion for preventing diarrhoea",
+        "year": 2021
+      },
+      {
+        "doi": "10.2105/ajph.2013.301219",
+        "title": "Psychological First Aid: A Consensus-Derived, Empirically Supported, Competency-Based Training Model",
+        "year": 2014
+      },
+      {
+        "doi": "10.3109/09637486.2013.866638",
+        "title": "Sensory and nutritional quality of white rice after residential storage for up to 30 years",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/s0140-6736(96)12338-2",
+        "title": "Cold exposure and winter mortality from ischaemic heart disease, cerebrovascular disease, respiratory disease, and all causes in warm and cold regions of Europe",
+        "year": 1997
+      },
+      {
+        "doi": "10.1016/j.enconman.2016.05.011",
+        "title": "A review on sizing methodologies of photovoltaic array and storage battery in a standalone photovoltaic system",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s13593-022-00859-4",
+        "title": "Food production and resource use of urban farms and gardens: a five-country study",
+        "year": 2023
+      },
+      {
+        "doi": "10.2105/ajph.2017.303877",
+        "title": "Evacuation of Pets During Disasters: A Public Health Intervention to Increase Resilience",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.scitotenv.2015.01.051",
+        "title": "Decision support system for the provision of emergency sanitation",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/s43441-026-00995-z",
+        "title": "Stability and Efficacy of Medicines Beyond Their Expiration Dates: A Systematic Review",
+        "year": 2026
+      }
+    ],
+    "queries": [
+      "water purification and safe drinking water in emergencies household methods guidance",
+      "handwashing with soap in emergencies prevents diarrhoeal and respiratory disease",
+      "psychological first aid training for lay helpers in disaster and emergency settings",
+      "long term household food storage shelf life and nutrient loss of stored grains and canned foods",
+      "indoor temperature and cold homes in winter increase cardiovascular and respiratory deaths",
+      "sizing stand-alone photovoltaic battery systems for household electricity access in northern Europe",
+      "home gardens and urban agriculture contribute to household food security and dietary diversity",
+      "companion animals and pet owners in disasters preparedness planning and evacuation",
+      "emergency sanitation latrine design and faecal sludge management in humanitarian settings",
+      "stability and storage of essential medicines in tropical and emergency settings without refrigeration"
+    ],
+    "question": "I am building an offline emergency knowledge library for a long-term blackout\n(weeks to months, no internet, limited power) in the Netherlands. A local LLM\nsearches it with retrieval (RAG) and always cites its sources.\n\nALREADY INCLUDED (do not suggest these again):\n- Full Dutch Wikipedia and ~930,000 English Wikipedia articles\n- WikiMed, MedlinePlus, UK Medicines A–Z, WikEM\n- FEMA Ready.gov guides, CDC travelers' health, US military medicine and survival manuals\n- wikiHow, iFixit, Appropedia, Stack Exchange (home repair, cooking, gardening, outdoors, ham radio)\n- Dutch first aid manual \"EHBO Leren & Doen\" (Het Oranje Kruis, 2016), Dutch foraging calendar,\n  Dutch edible plants and mushrooms guide, Dutch emergency numbers\n\nQUESTION: Which additional sources are the most authoritative and useful to add?\nCover these topics: medical care and medicines when no doctor is available;\nwater purification and sanitation; food preservation and long-term storage;\ngrowing food and foraging in a temperate North-West European climate; shelter,\nheating and insulation in a Dutch winter; basic building, repair and tools;\nsmall-scale energy (solar, batteries, 230 V); hygiene and infectious disease;\npsychological first aid; care for children, elderly and pets; communication (radio).\n\nPRIORITY: Dutch, Belgian or EU sources first (government, Red Cross, RIVM,\nVoedingscentrum, universities such as Wageningen). Then international bodies\n(WHO, FAO, UNICEF, MSF, ICRC). Mark US-specific content and name the\nDutch/EU equivalent where one exists (medicine names, regulations, emergency services).\n\nREQUIREMENTS for every source:\n- Legally free to download AND to keep offline (state the licence or terms).\n  No paywalled content, no shadow libraries (Sci-Hub, LibGen, Anna's Archive).\n- Downloadable as PDF, EPUB, HTML, plain text or Kiwix .zim (not app-only).\n- Prefer practical step-by-step protocols over general overviews.\n\nOUTPUT: one table with columns: name | publisher | why it is trustworthy |\nlanguage | format | licence | approx. size | exa",
+    "topics": [
+      "Computer science",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/i-am-building-an-offline-58ed03ae"
+  },
   "/i-am-researching-the-fine-8a90350d": {
     "answered_at_utc": "2026-12-21T00:09:21.706Z",
     "first_seen_utc": "2026-12-21T00:12:26Z",
