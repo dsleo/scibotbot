@@ -8724,6 +8724,64 @@
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-569310a4"
   },
+  "/verify-4-verbatim-claims-from-60864e0a": {
+    "answered_at_utc": "2026-12-22T20:25:30.216Z",
+    "first_seen_utc": "2026-12-22T20:30:13Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/0304-3959(77)90130-0",
+        "title": "The formalin test: A quantitative study of the analgesic effects of morphine, meperidine, and brain stem stimulation in rats and cats",
+        "year": 1977
+      },
+      {
+        "doi": "10.1016/s0006-3495(90)82501-7",
+        "title": "Three-dimensional crystals of CaATPase from sarcoplasmic reticulum. Symmetry and molecular packing",
+        "year": 1990
+      },
+      {
+        "doi": "10.1113/jphysiol.2005.096529",
+        "title": "IP3‐mediated Ca2+ increases do not involve the ryanodine receptor, but ryanodine receptor antagonists reduce IP3‐mediated Ca2+ increases in guinea‐pig colonic smooth muscle cells",
+        "year": 2005
+      },
+      {
+        "doi": "10.1152/ajpheart.00084.2014",
+        "title": "Cytosolic H2O2 mediates hypertrophy, apoptosis, and decreased SERCA activity in mice with chronic hemodynamic overload",
+        "year": 2014
+      },
+      {
+        "doi": "10.1053/rapm.2001.25926",
+        "title": "The formalin test: Effects of formalin concentration and short-term halothane inhalation",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/s0006-291x(05)80796-x",
+        "title": "The sarcoplasmic reticulum Ca2+-ATPase, SERCA1a, contains endoplasmic reticulum targeting information",
+        "year": 1992
+      },
+      {
+        "doi": "10.1161/jaha.113.000184",
+        "title": "Hydrogen Peroxide–Mediated SERCA Cysteine 674 Oxidation Contributes to Impaired Cardiac Myocyte Relaxation in Senescent Mouse Heart",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/0304-3959(93)90098-a",
+        "title": "The formalin test: a validation of the weighted-scores method of behavioural pain rating",
+        "year": 1993
+      }
+    ],
+    "queries": [
+      "How is the percentage concentration of formalin solution in the rodent formalin test related to the molar concentration of formaldehyde injected into the paw?",
+      "Which SERCA isoform is expressed in adult rabbit fast-twitch skeletal muscle sarcoplasmic reticulum Ca-ATPase SERCA1a isoform",
+      "Does dantrolene at low micromolar concentration increase cytosolic calcium while higher concentrations inhibit inositol trisphosphate receptors?",
+      "Hydrogen peroxide inhibits sarcoplasmic reticulum Ca-ATPase activity through oxidation of cysteine 674 thiol"
+    ],
+    "question": "Verify 4 verbatim claims from Fischer et al. (2015, PLOS ONE 10:e0123762) using ONLY the 4 cited sources below. Do NOT read the citing paper (10.1371/journal.pone.0123762).\n\n1. Claim (Ref 1): \"An subcutaneous injection of a 616 mM formaldehyde (5% formalin) solution into the forepaw of rats and cats induces a sustained pain-related behavior that can be scored by measuring lifting, licking, and flinching of the injected paw [1].\"\n   Source: Dubuisson & Dennis (1977) DOI 10.1016/0304-3959(77)90130-0\n\n2. Claim (Ref 19): \"SERCA1a extracted from rabbit skeletal muscle and purified by reactive red affinity chromatography as previously described [19].\"\n   Source: Stokes & Green (1990) DOI 10.1016/S0006-3495(90)82501-7\n\n3. Claim (Ref 23): \"Dantrolene 2 μM increased intracellular calcium, but at an IP3 receptor-inhibiting concentration of 20 μM [23], calcium levels were reduced (Fig 3B).\"\n   Source: MacMillan et al. (2005) DOI 10.1113/jphysiol.2005.096529\n\n4. Claim (Ref 33): \"The reactive formaldehyde might have a similar effect on SERCA as hydrogen peroxide, which has been described to inhibit SERCA activity by modification of cysteine [33].\"\n   Source: Qin et al. (2014) DOI 10.1152/ajpheart.00084.2014\n\nFor each: (a) verdict (Supported, Partially supported, Contradicted, Misattributed), (b) verbatim quotes + section/page, (c) what source reports (or UNREADABLE IN FULL).",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-60864e0a"
+  },
   "/verify-4-verbatim-claims-from-60ebd5b6": {
     "answered_at_utc": "2026-12-22T17:59:43.615Z",
     "first_seen_utc": "2026-12-22T18:07:02Z",
