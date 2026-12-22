@@ -2132,6 +2132,72 @@
     ],
     "url": "https://sci-bot.ru/the-corticopontine-pathways-that-influence-411603da"
   },
+  "/verify-4-verbatim-claims-from-019cef71": {
+    "answered_at_utc": "2026-12-22T04:33:11.048Z",
+    "first_seen_utc": "2026-12-22T04:34:37Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/s0926-2040(99)00005-3",
+        "title": "dipolar recoupling under very fast magic-angle spinning using virtual pulses",
+        "year": 1999
+      },
+      {
+        "doi": "10.1074/jbc.m114.585703",
+        "title": "Acceleration of α-Synuclein Aggregation by Exosomes",
+        "year": 2015
+      },
+      {
+        "doi": "10.1091/mbc.e07-08-0827",
+        "title": "α-Synuclein–induced Aggregation of Cytoplasmic Vesicles inSaccharomyces cerevisiae",
+        "year": 2008
+      },
+      {
+        "doi": "10.1523/jneurosci.3545-12.2012",
+        "title": "Systematic Mutagenesis of α-Synuclein Reveals Distinct Sequence Requirements for Physiological and Pathological Activities",
+        "year": 2012
+      }
+    ],
+    "queries": [],
+    "question": "Verify 4 verbatim claims from Fusco et al. (2016) against ONLY the 4 cited sources below. Do NOT search/read 10.1038/ncomms12563.\n\n1. Ref 42 — Takegoshi & Terao (1999), DOI 10.1016/s0926-2040(99)00005-3\nClaim: \"we performed 13C–13C dipolar-assisted rotational resonance (DARR) [42] measurements to detect homonuclear correlations between carbon atoms\"\n\n2. Ref 64 — Grey et al. (2015), DOI 10.1074/jbc.M114.585703\nClaim: \"CEST shows enhanced characteristics compared to standard heteronuclear correlation spectroscopy, including a significantly higher sensitivity at low lipid:protein ratios, conditions under which protein or lipid aggregation can be minimized [64].\"\n\n3. Ref 16 — Soper et al. (2008), DOI 10.1091/mbc.e07-08-0827\nClaim: \"the deletion of the segment 71–82 in the NAC region of αS or the impairment of the membrane affinity of the N-terminal anchor region severely affects in vivo vesicle clustering as shown in Saccharomyces cerevisiae [16].\"\n\n4. Ref 59 — Burré et al. (2012), DOI 10.1523/JNEUROSCI.3545-12.2012\nClaim: \"Such an interaction [αS–synaptobrevin 2] was shown to be independent of the NAC region, suggesting that this region has no direct functional role in this particular process [59].\"\n\nFor each: (a) verdict (Supported, Partially supported, Contradicted, Misattributed), (b) verbatim quotes + section/page, (c) what source reports (or UNREADABLE IN FULL).",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-019cef71"
+  },
+  "/verify-4-verbatim-claims-from-20f735ae": {
+    "answered_at_utc": "2026-12-22T04:28:40.615Z",
+    "first_seen_utc": "2026-12-22T04:34:37Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1073/pnas.1424894112",
+        "title": "Transcriptomic characterization of fibrolamellar hepatocellular carcinoma",
+        "year": 2015
+      },
+      {
+        "doi": "10.18632/oncotarget.2712",
+        "title": "The genomic landscape of fibrolamellar hepatocellular carcinoma: whole genome sequencing of ten patients",
+        "year": 2015
+      },
+      {
+        "doi": "10.1126/science.1249484",
+        "title": "Detection of a Recurrent\n                    DNAJB1-PRKACA\n                    Chimeric Transcript in Fibrolamellar Hepatocellular Carcinoma",
+        "year": 2014
+      },
+      {
+        "doi": "10.1073/pnas.1424206112",
+        "title": "Structural insights into mis-regulation of protein kinase A in human tumors",
+        "year": 2015
+      }
+    ],
+    "queries": [],
+    "question": "Verify 4 verbatim claims from Tomasini et al. (2018) against ONLY the 4 cited sources below. Do NOT search/read 10.1038/s41598-017-18956-w.\n\n1. Ref 6 — Simon et al. (2015), DOI 10.1073/pnas.1424894112\nClaim: \"There are 3500 statistically significant changes in the transcriptome and proteome when comparing the FLC to the adjacent normal tissue [6].\"\n\n2. Ref 5 — Darcy et al. (2015), DOI 10.18632/oncotarget.2712\nClaim: \"However, this chimera is the only detected structural alteration of the genome [5].\"\n\n3. Ref 4 — Honeyman et al. (2014), DOI 10.1126/science.1249484\nClaim: \"The chimeric protein encoded by DNAJB1-PRKACA comprises of the J-domain of DnaJB1 (the amino-terminal 69 residues), fused to the carboxyl-terminal 336 residues of the PKAcα, the protein encoded by PRKACA [4].\"\n\n4. Ref 17 — Cheung et al. (2015), DOI 10.1073/pnas.1424206112\nClaim: \"Indeed, the observed B-factors, an indication of the fluctuation of the atomic coordinates relative to their average positions, in the J-domain of the chimera crystal structure were larger than the rest of the protein indicating increased dynamics [17].\"\n\nFor each: (a) verdict (Supported, Partially supported, Contradicted, Misattributed), (b) verbatim quotes + section/page, (c) what source reports (or UNREADABLE IN FULL).",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-20f735ae"
+  },
   "/verify-4-verbatim-claims-from-8da3ef9a": {
     "answered_at_utc": "2026-12-22T02:38:44.336Z",
     "first_seen_utc": "2026-12-22T02:43:59Z",
