@@ -3515,6 +3515,75 @@
     ],
     "url": "https://sci-bot.ru/les-femmes-soldats-sous-habits-a6811b30"
   },
+  "/les-rseaux-de-neurones-graphiquesgnn-b96a6e57": {
+    "answered_at_utc": "2026-12-22T12:21:00.289Z",
+    "first_seen_utc": "2026-12-22T12:27:55Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1038/s43586-024-00304-8",
+        "title": "Graph neural networks",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10462-022-10321-2",
+        "title": "A survey of graph neural networks in various learning paradigms: methods, applications, and challenges",
+        "year": 2022
+      },
+      {
+        "doi": "10.1137/23m1609786",
+        "title": "Graph Neural Networks and Applied Linear Algebra",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/access.2023.3268797",
+        "title": "A Network Science Perspective of Graph Convolutional Networks: A Survey",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11704-025-41426-w",
+        "title": "A survey of geometric graph neural networks: data structures, models and applications",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.sbi.2023.102538",
+        "title": "Everything is connected: Graph neural networks",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10115-025-02548-6",
+        "title": "Oversmoothing alleviation in graph neural networks: a survey and unified view",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s43586-024-00294-7",
+        "title": "Graph neural networks",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s42979-024-03543-4",
+        "title": "A Survey on Graph Neural Networks and its Applications in Various Domains",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/978-981-16-6054-2",
+        "title": "Graph Neural Networks: Foundations, Frontiers, and Applications",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "Comment construire et concevoir un réseau de neurones pour graphes, principes du passage de messages et agrégation de voisinage",
+      "Différence entre les architectures de réseaux convolutifs sur graphes : GCN, GraphSAGE, réseau d'attention sur graphe et leurs choix de fonctions d'agrégation",
+      "Pourquoi les réseaux de neurones sur graphes souffrent de lissage excessif et de l'écrasement de l'information lorsque l'on empile trop de couches",
+      "Comment mettre en œuvre un réseau de neurones sur graphe à l'échelle : échantillonnage de voisinage, mini-lots, regroupement de graphes et fonction de lecture pour la prédiction au niveau du graphe"
+    ],
+    "question": "Les réseaux de neurones graphiques(GNN) et sa constructions",
+    "topics": [
+      "Computer science",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/les-rseaux-de-neurones-graphiquesgnn-b96a6e57"
+  },
   "/lets-research-the-state-of-96a70efe": {
     "answered_at_utc": "2026-12-22T08:27:26.710Z",
     "first_seen_utc": "2026-12-22T08:36:41Z",
