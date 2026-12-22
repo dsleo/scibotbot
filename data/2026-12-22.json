@@ -1682,6 +1682,106 @@
     ],
     "url": "https://sci-bot.ru/find-peer-reviewed-empirical-studies-a74af930"
   },
+  "/find-peer-reviewed-scientific-articles-b3aa8b64": {
+    "answered_at_utc": "2026-12-22T11:15:55.267Z",
+    "first_seen_utc": "2026-12-22T11:17:33Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1016/j.wds.2026.100281",
+        "title": "Profitability structure of tourist companies during and after crises",
+        "year": 2026
+      },
+      {
+        "doi": "10.1515/revecp-2017-0022",
+        "title": "Is profitability a good proxy for efficiency? Evidence from the subsector of tour operators",
+        "year": 2017
+      },
+      {
+        "doi": "10.1177/1354816620921958",
+        "title": "The financing of SMEs in the Spanish tourism sector at the onset of the 2008 financial crisis: Lessons to learn?",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/0376835x.2020.1808948",
+        "title": "Determinants of tourism small and medium enterprises financial performance",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.tourman.2020.104281",
+        "title": "How to survive a pandemic: The corporate resiliency of travel and leisure companies to the COVID-19 outbreak",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.tourman.2021.104396",
+        "title": "A study of the tourism industry's cash-driven resilience capabilities for responding to the COVID-19 shock",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.redeen.2016.04.002",
+        "title": "Return on capital in Spanish tourism businesses: A comparative analysis of family vs non-family businesses",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/978-981-33-4260-6_28",
+        "title": "Predicting Financial Distress in a Portuguese Tourism Business Group",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/00036846.2023.2208858",
+        "title": "Survival of the fittest: tourism exposure and firm survival",
+        "year": 2023
+      },
+      {
+        "doi": "10.3390/risks9040078",
+        "title": "The Use of Discriminant Analysis to Assess the Risk of Bankruptcy of Enterprises in Crisis Conditions Using the Example of the Tourism Sector in Poland",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s10614-023-10442-y",
+        "title": "The Tourism Industry’s Performance During the Years of the COVID-19 Pandemic",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/1331677x.2020.1860110",
+        "title": "Mapping post crises the European job growth in travel agencies and tour operator reservation services",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s11628-016-0326-1",
+        "title": "Efficiency of travel agency franchises: a study in Spain",
+        "year": 2016
+      },
+      {
+        "doi": "10.1504/ijtp.2018.090321",
+        "title": "Determinants of profitability in the Greek tourism sector - assessing the effect of the crisis",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s11356-022-24851-3",
+        "title": "Financial impact of cost of capital on tourism-based SMEs in COVID-19: implications for tourism disruption mitigation",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "financial performance of travel agencies and tour operators profitability analysis European countries",
+      "determinants of profitability and financial structure of travel agencies small and medium enterprises panel data Spain Portugal Italy",
+      "impact of COVID-19 pandemic on liquidity solvency and survival of travel agencies and tour operators in Europe financial statements",
+      "profitability and financial autonomy of Portuguese tourism firms before and after COVID-19 using SABI database",
+      "efficiency and profitability of travel agencies and tour operators empirical study using financial statements data envelopment analysis",
+      "bankruptcy risk and survival of travel agencies and tour operators during the COVID-19 pandemic empirical evidence firm level data",
+      "financial ratios analysis of travel agencies and tour operators in Italy and Spain during and after the COVID-19 pandemic recovery",
+      "earnings management reinvestment and working capital in small travel agencies and hotels during financial crisis",
+      "Spanish travel agencies profitability determinants empirical study SABI database panel data small firms",
+      "Portuguese travel agencies and tour operators during COVID-19 pandemic financial performance and recovery study",
+      "determinants of profitability of Portuguese tourism companies return on assets indebtedness and liquidity firm level analysis"
+    ],
+    "question": "Find peer-reviewed scientific articles published between 2015 and 2026 on the economic and financial performance of small and medium-sized travel agencies and tour operators.\n\nFocus specifically on:\n- NACE 79.11 – Travel agency activities;\n- NACE 79.12 – Tour operator activities;\n- Portuguese CAE 79110 and 79120.\n\nPrioritize Portugal, Spain, Italy and other European countries.\n\nSearch for empirical studies analysing:\n\n- Financial performance;\n- Financial autonomy;\n- Liquidity;\n- Indebtedness;\n- Return on assets (ROA);\n- Return on equity (ROE);\n- Financial structure;\n- Financial recovery after COVID-19.\n\nInclude studies that analyse travel agencies and tour operators together, separately or compare their financial performance.\n\nPrioritize studies using SABI, ORBIS, AMADEUS or AIDA databases and company financial statements.\n\nExclude studies focusing exclusively on hotels, restaurants, accommodation and airlines.\n\nFor each article provide:\n\n1. Authors and publication year.\n2. Full title.\n3. DOI and direct link to the full text.\n4. Country and research period.\n5. Research objectives.\n6. Original research hypotheses.\n7. Sample size.\n8. Financial indicators and formulas.\n9. Statistical methods.\n10. Main findings.\n11. Research limitations.\n12. Recommendations for future research.\n\nPay particular attention to research gaps concerning Portuguese travel agencies and tour operators.\n\nDo not invent references or hypotheses.\nClearly distinguish full-text articles from abstracts.",
+    "topics": [
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/find-peer-reviewed-scientific-articles-b3aa8b64"
+  },
   "/find-published-studies-comparing-the-1f70ecbf": {
     "answered_at_utc": "2026-12-22T10:51:06.966Z",
     "first_seen_utc": "2026-12-22T10:56:45Z",
@@ -3828,6 +3928,110 @@
       "Economics"
     ],
     "url": "https://sci-bot.ru/proposed-q1-level-review-paper-fc136b21"
+  },
+  "/research-the-most-effective-pedagogy-8e944313": {
+    "answered_at_utc": "2026-12-22T11:11:07.958Z",
+    "first_seen_utc": "2026-12-22T11:17:33Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/00131881.2025.2493255",
+        "title": "Problem-based learning in secondary school mathematics: a review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/03004279.2024.2405023",
+        "title": "How might a mastery style of teaching in mathematics lead to deeper understanding and sustained levels of attainment?",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/00220671.2025.2551600",
+        "title": "Effects of the Singapore model and worked examples methods on students’ mathematical problem solving skills",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10649-023-10219-y",
+        "title": "Conceptual and procedural teaching: does one teaching approach moderate the relationship between the other teaching approach and algebra achievement?",
+        "year": 2023
+      },
+      {
+        "doi": "10.3389/feduc.2023.1101192",
+        "title": "The effect of a formative assessment practice on student achievement in mathematics",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.learninstruc.2018.01.004",
+        "title": "Formative assessment in mathematics: Mediated by feedback's perceived usefulness and students' self-efficacy",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s10648-025-10035-1",
+        "title": "A Meta-analytic Review of the Effectiveness of Spacing and Retrieval Practice for Mathematics Learning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/2331186x.2025.2558303",
+        "title": "Concrete-Pictorial-Abstract instruction: enhancing students’ learning motivation and achievement in mathematics",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.compedu.2020.103897",
+        "title": "The potential of digital tools to enhance mathematics and science learning in secondary schools: A context-specific meta-analysis",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s10639-023-11587-x",
+        "title": "The effect of a technology-enhanced collaborative learning environment on secondary school students’ mathematical reasoning: A mixed method design",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/19345747.2016.1273411",
+        "title": "The Impact of a Professional Development Program on Teachers' Mathematical Knowledge for Teaching, Instruction, and Student Achievement",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/00313831.2021.1910563",
+        "title": "Impact and Design of a National-scale Professional Development Program for Mathematics Teachers",
+        "year": 2021
+      },
+      {
+        "doi": "10.1093/esr/jcae050",
+        "title": "Does within-school between-class ability grouping harm the educational outcomes of socio-economically disadvantaged children? International evidence",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s13384-025-00948-9",
+        "title": "Personalising pedagogy: rethinking learning spaces in secondary mathematics education",
+        "year": 2026
+      },
+      {
+        "doi": "10.1111/cogs.12107",
+        "title": "Productive Failure in Learning Math",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s11251-023-09648-2",
+        "title": "Learning from erroneous examples in the mathematics classroom: do students with different naïve ideas benefit equally?",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "What is the most effective pedagogy for teaching mathematics to high school students?",
+      "How effective are worked examples and problem-solving instruction in secondary mathematics compared with unguided discovery learning?",
+      "What is the effect of formative assessment and feedback on mathematics achievement of secondary school students?",
+      "Does retrieval practice and spaced practice improve mathematics learning in secondary school students?",
+      "What are the effects of cooperative small-group learning on mathematics achievement in secondary school classrooms?",
+      "How does dialogic teaching and whole-class discussion support mathematical reasoning in secondary classrooms?",
+      "What is the effect of digital technology and intelligent tutoring systems on secondary students' mathematics achievement?",
+      "How does teacher professional development and teachers' subject knowledge influence student achievement in secondary mathematics?",
+      "Does ability grouping or setting by attainment affect mathematics achievement and equity in secondary schools?",
+      "Does problem solving before instruction (productive failure) improve mathematics learning compared with direct instruction first?"
+    ],
+    "question": "Research the most effective pedagogy when it comes to teaching mathematics to high school learners",
+    "topics": [
+      "Education"
+    ],
+    "url": "https://sci-bot.ru/research-the-most-effective-pedagogy-8e944313"
   },
   "/resume-a-rigorous-investigation-into-7cc9c41a": {
     "answered_at_utc": "2026-12-22T07:36:33.709Z",
