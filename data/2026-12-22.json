@@ -7815,6 +7815,75 @@
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-cc028ff0"
   },
+  "/verify-4-verbatim-claims-from-ece7c048": {
+    "answered_at_utc": "2026-12-22T17:43:32.289Z",
+    "first_seen_utc": "2026-12-22T17:56:30Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/nature04051",
+        "title": "Plectasin is a peptide antibiotic with therapeutic potential from a saprophytic fungus",
+        "year": 2005
+      },
+      {
+        "doi": "10.1105/tpc.10.12.2103",
+        "title": "Concomitant Activation of Jasmonate and Ethylene Response Pathways Is Required for Induction of a Plant Defensin Gene in Arabidopsis",
+        "year": 1998
+      },
+      {
+        "doi": "10.1023/a:1008398416292",
+        "title": "13C NMR chemical shifts can predict disulfide bond formation",
+        "year": 2000
+      },
+      {
+        "doi": "10.1021/bi961100d",
+        "title": "Interactions of Monomeric Rabbit Neutrophil Defensins with Bilayers:  Comparison with Dimeric Human Defensin HNP-2",
+        "year": 1996
+      },
+      {
+        "doi": "10.1016/j.bbamem.2009.07.013",
+        "title": "Backbone dynamics of the antifungal Psd1 pea defensin and its correlation with membrane interaction by NMR spectroscopy",
+        "year": 2010
+      },
+      {
+        "doi": "10.3390/ijms21155307",
+        "title": "Plant Defensins from a Structural Perspective",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.str.2010.11.011",
+        "title": "Portrayal of Complex Dynamic Properties of Sugarcane Defensin 5 by NMR: Multiple Motions Associated with Membrane Interaction",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/s0022-2836(02)01103-8",
+        "title": "The Three-dimensional Solution Structure of NaD1, a New Floral Defensin from Nicotiana alata and its Application to a Homology Model of the Crop Defense Protein alfAFP",
+        "year": 2003
+      },
+      {
+        "doi": "10.1074/jbc.m111.331009",
+        "title": "Dimerization of Plant Defensin NaD1 Enhances Its Antifungal Activity",
+        "year": 2012
+      },
+      {
+        "doi": "10.1128/aac.01479-16",
+        "title": "Nicotiana alata Defensin Chimeras Reveal Differences in the Mechanism of Fungal and Tumor Cell Killing and an Enhanced Antifungal Variant",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "Backbone dynamics of the pea plant defensin Psd1 on picosecond to nanosecond timescale studied by 15N NMR relaxation",
+      "Conserved glycine allows the alpha-helix and beta-sheet to cross at an angle of about 45 degrees in the cysteine-stabilized alpha-beta motif of plant defensins",
+      "Solution structure of the sugar cane plant defensin Sd5 reveals conformational exchange and a metamorphic fold",
+      "Three-dimensional solution structure of NaD1 floral defensin from Nicotiana alata and comparison with other plant defensins",
+      "Backbone dynamics of a free and phosphopeptide-complexed Src homology 2 domain studied by 15N NMR relaxation Farrow Kay"
+    ],
+    "question": "Verify 4 verbatim claims from Omidvar et al. (2016) BBA 1864:1739 (DO NOT read 10.1016/j.bbapap.2016.08.017) against ONLY these 4 cited DOIs:\n\n1) Claim: \"To characterize the conformational dynamics of AtPDFL2.1 in the ps–ns regime (fast time scale), we measured 15N R1, R2, and 15N heteronuclear steady-state NOE (HX NOE) (Fig. 3) [7].\"\nCited Ref 7: 10.1038/nature04051\n\n2) Claim: \"AtPDFL2.1 adopts a fold similar to Psd1 and Sd5, two of the best studied plant defensins [33].\"\nCited Ref 33: 10.1105/tpc.10.12.2103\n\n3) Claim: \"The steric hindrance between R21 and G32 causes the secondary structure elements to cross at an angle of ~45° [68].\"\nCited Ref 68: 10.1023/a:1008398416292\n\n4) Claim: \"In spite of the high homology score, NaD1 may elicit its biological activity via a distinct molecular mechanism [79].\"\nCited Ref 79: 10.1021/bi961100d\n\nFor each claim, report: (a) verdict (Supported, Partially supported, Contradicted, Misattributed), (b) verbatim quotes + section/page, (c) what source reports (or UNREADABLE IN FULL).",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-ece7c048"
+  },
   "/verify-4-verbatim-claims-from-f4e75abb": {
     "answered_at_utc": "2026-12-22T01:28:25.218Z",
     "first_seen_utc": "2026-12-22T01:33:36Z",
