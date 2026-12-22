@@ -5680,6 +5680,107 @@
     ],
     "url": "https://sci-bot.ru/is-there-a-body-mass-a896b323"
   },
+  "/la-liste-des-publications-similaires-654e9e7f": {
+    "answered_at_utc": "2026-12-22T19:56:32.058Z",
+    "first_seen_utc": "2026-12-22T20:02:23Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1016/j.jchromb.2013.06.037",
+        "title": "Pressure-driven one-step solid phase-based on-chip sample preparation on a microfabricated plastic device and integration with flow-through polymerase chain reaction (PCR)",
+        "year": 2013
+      },
+      {
+        "doi": "10.1039/c6an00209a",
+        "title": "Microfluidic enzymatic DNA extraction on a hybrid polyester-toner-PMMA device",
+        "year": 2016
+      },
+      {
+        "doi": "10.1021/ac051449j",
+        "title": "Thermoplastic Microfluidic Device for On-Chip Purification of Nucleic Acids for Disposable Diagnostics",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.chroma.2012.12.029",
+        "title": "Single step plasmid DNA purification using methacrylate monolith bearing combination of ion-exchange and hydrophobic groups",
+        "year": 2013
+      },
+      {
+        "doi": "10.1002/jssc.200401784",
+        "title": "Characterization of methacrylate monoliths for purification of DNA molecules",
+        "year": 2004
+      },
+      {
+        "doi": "10.1039/c9lc00305c",
+        "title": "All-in-one microfluidic device for on-site diagnosis of pathogens based on an integrated continuous flow PCR and electrophoresis biochip",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.foodcont.2023.110047",
+        "title": "Development of nucleic acid extraction and real-time recombinase polymerase amplification (RPA) assay integrated microfluidic biosensor for multiplex detection of foodborne bacteria",
+        "year": 2024
+      },
+      {
+        "doi": "10.1039/c9lc00389d",
+        "title": "Integrated microfluidic systems with sample preparation and nucleic acid amplification",
+        "year": 2019
+      },
+      {
+        "doi": "10.1002/anie.201309580",
+        "title": "Microfluidic Isolation of Nucleic Acids",
+        "year": 2014
+      },
+      {
+        "doi": "10.1039/c0lc00346h",
+        "title": "Development of a real-world direct interface for integrated DNA extraction and amplification in a microfluidic device",
+        "year": 2011
+      },
+      {
+        "doi": "10.1039/c8lc00716k",
+        "title": "Microfluidic-based solid phase extraction of cell free DNA",
+        "year": 2018
+      },
+      {
+        "doi": "10.1039/c0lc00597e",
+        "title": "Solid phase extraction of DNA from biological samples in a post-based, high surface area poly(methyl methacrylate) (PMMA) microdevice",
+        "year": 2011
+      },
+      {
+        "doi": "10.3390/chromatography2020156",
+        "title": "The Evaluation of Magnetic Polymethacrylate-based Microspheres Used for Solid Phase DNA Micro-Extraction",
+        "year": 2015
+      },
+      {
+        "doi": "10.1063/1.4891100",
+        "title": "A chitosan coated monolith for nucleic acid capture in a thermoplastic microfluidic chip",
+        "year": 2014
+      },
+      {
+        "doi": "10.1039/c4lc00686k",
+        "title": "A filter paper-based microdevice for low-cost, rapid, and automated DNA extraction and amplification from diverse sample types",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "extraction d'ADN sur puce microfluidique en polyméthacrylate de méthyle avec phase solide pour préparation d'échantillon",
+      "monolithe polymère à base de méthacrylate utilisé comme phase de liaison pour la purification de l'ADN plasmidique par échange d'ions",
+      "détection de pathogènes par puce microfluidique en PMMA intégrant extraction d'ADN et PCR en flux continu",
+      "adsorption de l'ADN sur la surface du polyméthacrylate de méthyle modifié par plasma pour la purification d'acides nucléiques dans une puce en plastique",
+      "revue des méthodes de préparation d'échantillons microfluidiques pour l'extraction et la purification des acides nucléiques dans les dispositifs en plastique",
+      "isolement d'ARN messager dans des microcanaux en PMMA modifiés par des dendrimères portant des sondes oligo-dT",
+      "capture de l'ARNm par oligo-dT immobilisé sur dendrimère à l'intérieur d'un dispositif microfluidique en PMMA Hot embossed pour amplification isotherme",
+      "extraction d'ADN avec la résine Chelex intégrée dans un dispositif microfluidique jetable pour l'amplification par PCR",
+      "microsphères de polyméthacrylate de méthyle fonctionnalisées utilisées comme phase solide pour capturer et purifier l'ADN",
+      "monolithe polymère poreux synthétisé in situ dans un microcanal en plastique pour l'extraction d'ADN sur puce",
+      "puce jetable en PMMA intégrant lyse, extraction d'ADN et amplification LAMP pour le diagnostic rapide sur le lieu de soin"
+    ],
+    "question": "la liste des publications similaires à cet article 10.1016/j.jchromb.2013.06.037 est pertinente. Est-il possible de faire une analyse de cette bibliographie et rendre un document de synthèse. Porter une imporance aux procédés utilisant le PMMA comme agent de liaison à l'ADN.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/la-liste-des-publications-similaires-654e9e7f"
+  },
   "/latest-research-in-english-language-c95d3029": {
     "answered_at_utc": "2026-12-22T07:10:27.730Z",
     "first_seen_utc": "2026-12-22T07:15:30Z",
