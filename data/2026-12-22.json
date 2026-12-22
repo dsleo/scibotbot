@@ -3089,6 +3089,101 @@
     ],
     "url": "https://sci-bot.ru/find-research-on-converting-vegetable-6a54f184"
   },
+  "/find-research-on-distributive-robot-e74d5e3d": {
+    "answered_at_utc": "2026-12-22T18:17:50.134Z",
+    "first_seen_utc": "2026-12-22T18:20:10Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.mechatronics.2010.08.008",
+        "title": "Hardware design and distributed embedded control architecture of a mobile soccer robot",
+        "year": 2011
+      },
+      {
+        "doi": "10.1109/icmech.2004.1364470",
+        "title": "FPGA-based technology for modular control of anthropomorphic robotic hands",
+        "year": null
+      },
+      {
+        "doi": "10.1109/sec.2008.33",
+        "title": "Design of a Reconfigurable Robot Controller Based on FPGA",
+        "year": 2008
+      },
+      {
+        "doi": "10.1109/tie.2007.898297",
+        "title": "FPGA-Based Decentralized Control of Arrayed MEMS for Microrobotic Application",
+        "year": 2007
+      },
+      {
+        "doi": "10.1109/cec.2011.5949623",
+        "title": "A flexible decentralised communication architecture on a field programmable gate array for swarm system simulations",
+        "year": 2011
+      },
+      {
+        "doi": "10.4028/www.scientific.net/amm.541-542.1043",
+        "title": "An Optimized Design of Humanoid Robot Distributed Control System",
+        "year": 2014
+      },
+      {
+        "doi": "10.1109/tie.2008.2004671",
+        "title": "An FPGA-Based Multiple-Axis Motion Control Chip",
+        "year": 2009
+      },
+      {
+        "doi": "10.1109/iros55552.2023.10341921",
+        "title": "FPGADDS: An Intra-FPGA Data Distribution Service for ROS 2 Robotics Applications",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/reconfig48160.2019.8994719",
+        "title": "FPGA-ROS: Methodology to Augment the Robot Operating System with FPGA Designs",
+        "year": 2019
+      },
+      {
+        "doi": "10.1587/transinf.2017rcp0011",
+        "title": "FPGA Components for Integrating FPGAs into Robot Systems",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/biocas.2008.4696861",
+        "title": "A distributed I/O low-level controller for highly-dexterous snake robots",
+        "year": 2008
+      },
+      {
+        "doi": "10.1109/ctsys.2017.8109507",
+        "title": "A novel architecture for control systems of modular reconfigurable robots",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/cac51589.2020.9326991",
+        "title": "Design and Implementation of Consensus Control Protocol for First-order Linear Multi-agent Systems based on FPGA Hardware",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/icfpt51103.2020.00052",
+        "title": "Automated Integration of High-Level Synthesis FPGA Modules with ROS2 Systems",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "distributed robot control system implemented on FPGA hardware architecture",
+      "FPGA-based reconfigurable distributed control of modular robot with hardware software co-design",
+      "FPGA implementation of swarm robotics distributed multi-agent control platform",
+      "FPGA-based EtherCAT master distributed motion control for industrial robot joints",
+      "FPGA distributed embedded control system of humanoid robot with high-speed bus and real-time communication",
+      "FPGA system-on-chip parallel real-time motion controller for multi-axis robot with hardware acceleration of kinematics",
+      "hardware implementation on FPGA of distributed formation control algorithm for multiple mobile robots with wireless communication",
+      "multi-FPGA distributed computing architecture for space robot manipulator control",
+      "FPGA accelerator integrated as a node in ROS 2 robotic system for real-time perception and control",
+      "distributed control of modular snake robot where each joint module has its own FPGA-based controller over CAN bus",
+      "hardware FPGA implementation of flocking consensus algorithm for robot swarm parallel architecture multiple agents"
+    ],
+    "question": "find research on distributive robot systems implemented on fpga's",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/find-research-on-distributive-robot-e74d5e3d"
+  },
   "/find-scientometric-research-that-do-6c27dc6f": {
     "answered_at_utc": "2026-12-22T04:50:48.773Z",
     "first_seen_utc": "2026-12-22T04:55:09Z",
