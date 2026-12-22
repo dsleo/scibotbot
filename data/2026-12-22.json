@@ -3001,6 +3001,65 @@
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-6710cea3"
   },
+  "/verify-4-verbatim-claims-from-6c13dfb4": {
+    "answered_at_utc": "2026-12-22T07:27:33.838Z",
+    "first_seen_utc": "2026-12-22T07:35:27Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/bi400066a",
+        "title": "Insights into the Phosphoryl Transfer Catalyzed by cAMP-Dependent Protein Kinase: An X-ray Crystallographic Study of Complexes with Various Metals and Peptide Substrate SP20",
+        "year": 2013
+      },
+      {
+        "doi": "10.1021/ja312237q",
+        "title": "Phosphoryl Transfer by Protein Kinase A Is Captured in a Crystal Lattice",
+        "year": 2013
+      },
+      {
+        "doi": "10.1021/bi00295a042",
+        "title": "Adenosine cyclic 3',5'-monophosphate dependent protein kinase: a new fluorescence displacement titration technique for characterizing the nucleotide binding site on the catalytic subunit",
+        "year": 1983
+      },
+      {
+        "doi": "10.1038/ncomms6939",
+        "title": "A dynamically coupled allosteric network underlies binding cooperativity in Src kinase",
+        "year": 2015
+      },
+      {
+        "doi": "10.1126/science.1862342",
+        "title": "Crystal Structure of the Catalytic Subunit of Cyclic Adenosine Monophosphate-Dependent Protein Kinase",
+        "year": 1991
+      },
+      {
+        "doi": "10.1107/s0907444993000423",
+        "title": "2.2 Å refined crystal structure of the catalytic subunit of cAMP-dependent protein kinase complexed with MnATP and a peptide inhibitor",
+        "year": 1993
+      },
+      {
+        "doi": "10.1073/pnas.0607656103",
+        "title": "Surface comparison of active and inactive protein kinases identifies a conserved activation mechanism",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.bbapap.2009.10.017",
+        "title": "Defining the conserved internal architecture of a protein kinase",
+        "year": 2010
+      }
+    ],
+    "queries": [
+      "Which residues sandwich the adenine ring of ATP in the hydrophobic cleft between the N-lobe and C-lobe of the PKA catalytic subunit crystal structure",
+      "Refined crystal structure of PKA catalytic subunit with MnATP and peptide inhibitor shows adenine ring clamped between hydrophobic residues Val57 and Leu173",
+      "Catalytic spine of protein kinases clamps the adenine ring of ATP between hydrophobic residues from the N-lobe beta2 strand and C-lobe beta7 strand",
+      "What is the meaning of the ATP analogue abbreviations ATPγN (imidotriphosphate) and ATPγC (methylenetriphosphate) in kinase crystallography"
+    ],
+    "question": "Verify 4 verbatim claims from Kim et al. (2016) against ONLY the 4 cited sources below. Do NOT search/read 10.1016/j.str.2015.11.016.\n\n1. Ref 20 — Gerlits et al. (2013), DOI 10.1021/bi400066a\nClaim: \"Furthermore, in the presence of ATPγC, the second Mg2+ ion adopts a bi-pyramidal coordination geometry rather than the octahedral geometry found with both ATP and ATPγN [20].\"\n\n2. Ref 4 — Bastidas et al. (2013), DOI 10.1021/ja312237q\nClaim: \"we did not detect any hydrolysis of ATPγN, which has been detected in the crystallized PKA-C/ATPγN/SP20 complex (SP20 is a substrate peptide derived from PKI5-24 with Asn20Ala and Ala21Ser mutations [4]).\"\n\n3. Ref 5 — Bhatnagar et al. (1983), DOI 10.1021/bi00295a042\nClaim: \"As previously observed [5], the adenine moiety [...] is especially important for the binding affinity, since its ring, sandwiched between residues Val57 in the N-Lobe and Leu173 in the C-Lobe, is stabilized by hydrophobic interactions.\"\n\n4. Ref 18 — Foda et al. (2015), DOI 10.1038/ncomms6939\nClaim: \"Foda et al. show a negative binding cooperativity between ATP and substrates [18]; while a positive cooperativity was measured for ADP and phosphorylated substrate.\"\n\nFor each: (a) verdict (Supported, Partially supported, Contradicted, Misattributed), (b) verbatim quotes + section/page, (c) what source reports (or UNREADABLE IN FULL).",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-6c13dfb4"
+  },
   "/verify-4-verbatim-claims-from-8da3ef9a": {
     "answered_at_utc": "2026-12-22T02:38:44.336Z",
     "first_seen_utc": "2026-12-22T02:43:59Z",
