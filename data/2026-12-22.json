@@ -4165,6 +4165,83 @@
     ],
     "url": "https://sci-bot.ru/proposed-q1-level-review-paper-fc136b21"
   },
+  "/renal-cluster-pattern-characterized-with-733867d4": {
+    "answered_at_utc": "2026-12-22T12:08:02.636Z",
+    "first_seen_utc": "2026-12-22T12:17:13Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s43856-025-00993-6",
+        "title": "Clustering analysis of multi-site electronic health records reveals distinct subphenotypes in stage-1 acute kidney injury",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.nefro.2025.501469",
+        "title": "Data-driven phenotypes across the full AKI severity spectrum in patients admitted to the ICU",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ebiom.2023.104489",
+        "title": "Identifying subtypes of chronic kidney disease with machine learning: development, internal validation and prognostic validation using linked electronic health records in 350,067 individuals",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41598-024-81208-1",
+        "title": "Use of consensus clustering to identify distinct subtypes of chronic kidney disease and associated mortality risk",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.chest.2024.03.006",
+        "title": "Distribution of Acute and Chronic Kidney Disease Across Clinical Phenotypes for Sepsis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1093/ndt/gfw380",
+        "title": "Identifying subgroups of renal function trajectories",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/07853890.2023.2197290",
+        "title": "Unsupervised clustering identifies sub-phenotypes and reveals novel outcome predictors in patients with dialysis-requiring sepsis-associated acute kidney injury",
+        "year": 2023
+      },
+      {
+        "doi": "10.1186/s13054-020-02866-x",
+        "title": "Two subphenotypes of septic acute kidney injury are associated with different 90-day mortality and renal recovery",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/0886022x.2025.2588961",
+        "title": "Data-driven cluster analysis identifies three clinical phenotypes in hemodialysis patients",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.health.2025.100425",
+        "title": "A machine learning framework for identifying phenotypes in chronic kidney disease",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ijmedinf.2024.105553",
+        "title": "Fine-grained subphenotypes in acute kidney injury populations based on deep clustering: Derivation and interpretation",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Identification of distinct clinical phenotypes of acute kidney injury using cluster analysis with kidney failure outcomes",
+      "data-driven subphenotypes of chronic kidney disease identified by clustering, one cluster characterized by rapid progression to kidney failure",
+      "latent class trajectory clustering of eGFR decline identifies subgroups progressing to end-stage kidney disease or kidney failure",
+      "unsupervised clustering of multimorbidity identifies a renal cluster characterised by chronic kidney disease and kidney failure",
+      "latent class analysis identifies acute kidney injury subphenotypes in critically ill patients with differential mortality and renal replacement therapy need",
+      "unsupervised clustering of maintenance haemodialysis patients identifies distinct clinical phenotypes associated with mortality",
+      "machine learning cluster analysis identifies a high-risk subgroup of patients with chronic kidney disease who progress to kidney failure requiring dialysis"
+    ],
+    "question": "renal cluster pattern characterized with kidney failure",
+    "topics": [
+      "Biomedicine",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/renal-cluster-pattern-characterized-with-733867d4"
+  },
   "/research-the-most-effective-pedagogy-8e944313": {
     "answered_at_utc": "2026-12-22T11:11:07.958Z",
     "first_seen_utc": "2026-12-22T11:17:33Z",
@@ -6189,5 +6266,89 @@
       "Humanities"
     ],
     "url": "https://sci-bot.ru/what-would-be-the-catholic-169e48e4"
+  },
+  "/which-theorems-do-exist-for-d30f30b2": {
+    "answered_at_utc": "2026-12-22T12:04:16.735Z",
+    "first_seen_utc": "2026-12-22T12:17:13Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/978-3-031-21800-2_2",
+        "title": "Theorems from the Theory of Convex Bodies",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/03081088308817526",
+        "title": "A limit theorem for projections",
+        "year": 1983
+      },
+      {
+        "doi": "10.1007/s00022-023-00667-5",
+        "title": "The circumradius of planar reduced convex bodies",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/s0022-247x(62)80007-9",
+        "title": "On extreme points of convex sets",
+        "year": 1962
+      },
+      {
+        "doi": "10.1109/icpr.2006.143",
+        "title": "A novel SVM Geometric Algorithm based on Reduced Convex Hulls",
+        "year": 2006
+      },
+      {
+        "doi": "10.1109/tnn.2006.873281",
+        "title": "A geometric approach to Support Vector Machine (SVM) classification",
+        "year": 2006
+      },
+      {
+        "doi": "10.1109/ijcnn.2011.6033251",
+        "title": "Convergence of algorithms for solving the Nearest Point Problem in Reduced Convex Hulls",
+        "year": 2011
+      },
+      {
+        "doi": "10.1287/moor.23.2.433",
+        "title": "Approximating Extreme Points of Infinite Dimensional Convex Sets",
+        "year": 1998
+      },
+      {
+        "doi": "10.1109/tnn.2007.900237",
+        "title": "A Geometric Nearest Point Algorithm for the Efficient Solution of the SVM Classification Task",
+        "year": 2007
+      },
+      {
+        "doi": "10.1109/msp.2007.361610",
+        "title": "Reduced Convex Hulls: A Geometric Approach to Support Vector Machines [Lecture Notes]",
+        "year": 2007
+      },
+      {
+        "doi": "10.1109/icnc.2010.5583913",
+        "title": "Efficient geometric algorithms for support vector machine classifier",
+        "year": 2010
+      }
+    ],
+    "queries": [
+      "theorems on projections of extreme points of a reduced convex hull onto a line",
+      "reduced convex hull extreme points theorem projection onto a line",
+      "\"reduced convex hull\" extreme points",
+      "projection of extreme points of a convex hull onto a line theorem",
+      "reduced convex hull support vector machine extreme points projection",
+      "reduced convex hull with bounded convex combination coefficients extreme points theorem",
+      "\"reduced hull\" convex extreme points projection",
+      "nu-support vector machine reduced convex hull geometry nearest points",
+      "extreme points of reduced convex hull minimum projection direction theorem",
+      "nearest point problem reduced convex hulls projections extreme points theorems",
+      "Bauer maximum principle extreme points compact convex set linear functional projection theorem",
+      "extreme points of projection of compact convex set onto subspace exposed points theorem",
+      "bounded coefficient convex hull extreme points theorem projection direction",
+      "geometry in learning reduced convex hull Bennett Bredensteiner support vector machines"
+    ],
+    "question": "Which theorems do exist for the projections of extreme points of a reduced convex hull to a line?",
+    "topics": [
+      "Mathematics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/which-theorems-do-exist-for-d30f30b2"
   }
 }
