@@ -750,6 +750,134 @@
     ],
     "url": "https://sci-bot.ru/i-study-sustained-exporting-using-c989cc05"
   },
+  "/in-urban-utility-and-last-0b23364a": {
+    "answered_at_utc": "2026-12-22T02:45:06.507Z",
+    "first_seen_utc": "2026-12-22T02:54:04Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1080/17421772.2020.1769170",
+        "title": "A pre-processing and network analysis of GPS tracking data",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/icc40277.2020.9148732",
+        "title": "A Map Matching Based Framework to Reconstruct Vehicular Trajectories from GPS Datasets",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.trpro.2018.10.028",
+        "title": "Identification of activity stop locations in GPS trajectories by DBSCAN-TE method combined with support vector machines",
+        "year": 2018
+      },
+      {
+        "doi": "10.3390/su13020690",
+        "title": "Extracting Stops from Spatio-Temporal Trajectories within Dynamic Contextual Features",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.eij.2018.03.001",
+        "title": "A comparative study of similarity evaluation methods among trajectories of moving objects",
+        "year": 2018
+      },
+      {
+        "doi": "10.1145/3406096",
+        "title": "Vehicle Trajectory Similarity",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/aeect.2011.6132522",
+        "title": "A simplified method for off-line track matching for fleet managements",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.trc.2011.12.008",
+        "title": "Spatio-temporal similarity of network-constrained moving object trajectories using sequence alignment of travel locations",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.wasman.2015.09.024",
+        "title": "Estimating travel and service times for automated route planning and service certification in municipal waste management",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/15472450.2016.1154764",
+        "title": "Developing travel time estimation methods using sparse GPS data",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/bdcloud-socialcom-sustaincom.2016.23",
+        "title": "Pg-Trajectory: A PostgreSQL/PostGIS Based Data Model for Spatiotemporal Trajectories",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/icbda57405.2023.10105005",
+        "title": "Distributed or Centralized: An Experimental Study on Spatial Database Systems for Processing Big Trajectory Data",
+        "year": 2023
+      },
+      {
+        "doi": "10.1068/b130131p",
+        "title": "Road network circuity in metropolitan areas",
+        "year": 2015
+      },
+      {
+        "doi": "10.1002/net.21874",
+        "title": "An empirical validation and data‐driven extension of continuum approximation approaches for urban route distances",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.trc.2015.08.014",
+        "title": "Estimating the most likely space–time paths, dwell times and path uncertainties from vehicle trajectory data: A time geographic method",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/mdm48529.2020.00019",
+        "title": "GPS Data Analysis: Travel Time Estimation in Sparse Data Environments",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.omega.2015.07.006",
+        "title": "The technician routing problem with experience-based service times",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/00207543.2022.2131930",
+        "title": "Analytics and machine learning in scheduling and routing research",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jtrangeo.2025.104239",
+        "title": "Cross-validation between GPS-derived trajectories and activity-travel diaries for transport geography studies",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jtrangeo.2019.03.003",
+        "title": "Using GPS data to explore speed patterns and temporal fluctuations in urban logistics: The case of São Paulo, Brazil",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.tre.2020.101986",
+        "title": "Statistical estimation of freight activity analytics from Global Positioning System data of trucks",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "How can noisy urban GPS trajectories be cleaned and map-matched to detect stops and dwell times of service vehicles?",
+      "Comparison of stop detection algorithms for identifying dwell locations and activity durations from GPS tracking data",
+      "Comparing trajectory similarity measures such as Fréchet distance Haar wavelet and DTW for accuracy and computational cost on GPS trajectories",
+      "Measuring adherence of executed vehicle routes to planned routes using GPS traces and sequence similarity metrics",
+      "Estimating travel times and service durations for field service technicians and utility crews from historical work order and GPS data for vehicle routing calibration",
+      "Managing and querying large volumes of moving object trajectory data in PostgreSQL with PostGIS and MobilityDB compared to distributed systems",
+      "Estimating road network circuity factor from GPS trajectories compared with Euclidean distance for urban travel distance",
+      "Learning travel times and job service durations from historical execution data to improve technician scheduling and home service routing",
+      "Analyzing deviations between planned delivery routes and actually driven routes in urban freight distribution using GPS tracking"
+    ],
+    "question": "In urban utility and last-mile field-service fleets (10–20 vehicles reporting low-to-medium frequency GPS/AVL telemetry every 30–60 seconds, ~1–3 million pings/year, paired with planned VRP stop sequences and crew-reported work-order timestamps), what spatio-temporal data science methods best solve: (1) noisy urban GPS trajectory cleaning, map-matching, and stop/dwell-time detection (distinguishing real on-site service duration and parking/walk-to-door time from traffic stops or urban-canyon GPS drift, and reconciling GPS dwell intervals against delayed/offline crew app logs), (2) quantitative plan-vs-actual route adherence metrics (sequence similarity such as Levenshtein/Kendall-tau and geometric trajectory similarity such as Fréchet/Hausdorff distance or stem-vs-intra-zone travel split), and (3) empirical calibration of routing parameters from historical GPS data (time-of-day urban road speeds/circuity factors by zone/H3 cell and fixed-plus-variable service time models per task type)? Compare practical methods and implementation trade-offs for a lightweight PostgreSQL/PostGIS + Python backend (without Spark/Hadoop). Cite specific comparative studies and empirical benchmarks.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/in-urban-utility-and-last-0b23364a"
+  },
   "/is-there-a-body-mass-a896b323": {
     "answered_at_utc": "2026-12-22T01:11:52.042Z",
     "first_seen_utc": "2026-12-22T01:13:27Z",
