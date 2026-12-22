@@ -1314,6 +1314,65 @@
     ],
     "url": "https://sci-bot.ru/the-corticopontine-pathways-that-influence-411603da"
   },
+  "/verify-4-verbatim-claims-from-8da3ef9a": {
+    "answered_at_utc": "2026-12-22T02:38:44.336Z",
+    "first_seen_utc": "2026-12-22T02:43:59Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.bbamem.2006.03.021",
+        "title": "Alpha-helical antimicrobial peptides—Using a sequence template to guide structure–activity relationship studies",
+        "year": 2006
+      },
+      {
+        "doi": "10.1038/srep27394",
+        "title": "Design of an α-helical antimicrobial peptide with improved cell-selective and potent anti-biofilm activity",
+        "year": 2016
+      },
+      {
+        "doi": "10.1128/aac.02823-14",
+        "title": "In Vitro\n            and\n            In Vivo\n            Activities of Antimicrobial Peptides Developed Using an Amino Acid-Based Activity Prediction Method",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.idc.2009.06.008",
+        "title": "Pharmacokinetics and Pharmacodynamics of Antibacterial Agents",
+        "year": 2009
+      },
+      {
+        "doi": "10.1038/srep27394",
+        "title": "Design of an α-helical antimicrobial peptide with improved cell-selective and potent anti-biofilm activity",
+        "year": 2016
+      },
+      {
+        "doi": "10.1093/jac/48.suppl_1.5",
+        "title": "Determination of minimum inhibitory concentrations",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/j.crmicr.2023.100182",
+        "title": "Effect of charge on the antimicrobial activity of alpha-helical amphibian antimicrobial peptide",
+        "year": 2023
+      },
+      {
+        "doi": "10.3906/biy-1703-104",
+        "title": "The MTT viability assay yields strikingly false-positive viabilities although the cells are killed by some plant extracts",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "Zelezetsky Tossi 2006 alpha-helical antimicrobial peptides influence of charge on activity",
+      "Zhang 2016 design of an alpha-helical antimicrobial peptide AR-23 analogue with improved cell-selective and potent anti-biofilm activity",
+      "minimum hemolytic concentration defined as peptide concentration causing 10% lysis of human red blood cells for antimicrobial peptides",
+      "how does increasing net positive charge above an optimal value affect antimicrobial peptide activity and toxicity",
+      "MTT assay cell viability values above 100 percent of untreated control due to hormetic stimulation of cell proliferation"
+    ],
+    "question": "Verify 4 verbatim claims from Olivieri et al. (2018) against ONLY the 4 cited sources below. Do NOT search/read 10.1039/c8ra08065h.\n\n1. Ref 17 — Zelezetsky & Tossi (2006), DOI 10.1016/j.bbamem.2006.03.021\nClaim: \"Since an increase in charge beyond +7 does not increase peptides' antimicrobial activity, [17] we did not further modify these peptides.\"\n\n2. Ref 53 — Zhang et al. (2016), DOI 10.1038/srep27394\nClaim: \"we were able to evaluate the minimal hemolytic concentration (MHC), defined as the concentration of peptide that caused 10% hemolysis of human red blood cells, for the three peptides. [53]\"\n\n3. Ref 54 — Wu et al. (2014), DOI 10.1128/AAC.02823-14\nClaim: \"Note that the cell viability in this assay can be higher than the initial value (up to 150%) as previously reported in some cases for this standard assay. [54]\"\n\n4. Ref 55 — Levison & Levison (2009), DOI 10.1016/j.idc.2009.06.008\nClaim: \"Note that these peptides are considered bactericidal when their MBC is equal to or four-fold greater than their MIC. [55]\"\n\nFor each: (a) verdict (Supported, Partially supported, Contradicted, Misattributed), (b) verbatim quotes + section/page, (c) what source reports (or UNREADABLE IN FULL).",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-8da3ef9a"
+  },
   "/verify-4-verbatim-claims-from-b7babbc9": {
     "answered_at_utc": "2026-12-22T01:35:54.874Z",
     "first_seen_utc": "2026-12-22T01:43:47Z",
