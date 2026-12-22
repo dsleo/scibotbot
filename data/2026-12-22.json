@@ -2625,6 +2625,40 @@
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-019cef71"
   },
+  "/verify-4-verbatim-claims-from-1807bbd5": {
+    "answered_at_utc": "2026-12-22T06:40:13.205Z",
+    "first_seen_utc": "2026-12-22T06:45:51Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/ja073234s",
+        "title": "Combined Analysis of 15N Relaxation Data from Solid- and Solution-State NMR Spectroscopy",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.jmr.2006.11.008",
+        "title": "Using low-E resonators to reduce RF heating in biological samples for static solid-state NMR up to 900MHz",
+        "year": 2007
+      },
+      {
+        "doi": "10.1063/1.450046",
+        "title": "Spin dynamics and thermodynamics in solid-state NMR cross polarization",
+        "year": 1986
+      },
+      {
+        "doi": "10.1021/ja1080025",
+        "title": "Detecting the “Afterglow” of13C NMR in Proteins Using Multiple Receivers",
+        "year": 2010
+      }
+    ],
+    "queries": [],
+    "question": "Verify 4 verbatim claims from Gopinath & Veglia (2016) against ONLY the 4 cited sources below. Do NOT search/read 10.1016/bs.arnmr.2016.04.003.\n\n1. Ref 28 — Chevelkov et al. (2007), DOI 10.1021/ja073234s\nClaim: \"Another unique property in ssNMR is the long T1 relaxation of low-abundant nuclei, in particular 15N nuclei of solid proteins can have few hundred milliseconds of T1 relaxation [28].\"\n\n2. Ref 13 — Gor'kov et al. (2007), DOI 10.1016/j.jmr.2006.11.008\nClaim: \"These include the developments of low-E and E-free probes that increase the sensitivity of the RF coil and avoid RF heating caused by high power decoupling pulses [13–15].\"\n\n3. Ref 35 — Levitt, Suter & Ernst (1986), DOI 10.1063/1.450046\nClaim: \"In fact, during the CP between two spin baths I and S (I, S = 1H, 13C, 15N), there is always a residual magnetization that remains on I spin [35].\"\n\n4. Ref 44 — Kupče, Kay & Freeman (2010), DOI 10.1021/ja1080025\nClaim: \"More recently, the afterglow phenomenon exploited by Kay and co-workers opened up the possibility for the acquisition of multidimensional NMR spectra of proteins in parallel [44, 45].\"\n\nFor each: (a) verdict (Supported, Partially supported, Contradicted, Misattributed), (b) verbatim quotes + section/page, (c) what source reports (or UNREADABLE IN FULL).",
+    "topics": [
+      "Chemistry",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-1807bbd5"
+  },
   "/verify-4-verbatim-claims-from-20f735ae": {
     "answered_at_utc": "2026-12-22T04:28:40.615Z",
     "first_seen_utc": "2026-12-22T04:34:37Z",
