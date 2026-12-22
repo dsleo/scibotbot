@@ -2347,6 +2347,40 @@
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-8da3ef9a"
   },
+  "/verify-4-verbatim-claims-from-9ea73cb1": {
+    "answered_at_utc": "2026-12-22T05:36:54.174Z",
+    "first_seen_utc": "2026-12-22T05:45:16Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/jp503032h",
+        "title": "Solid-State NMR Shows That Dynamically Different Domains of Membrane Proteins Have Different Hydration Dependence",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.bpj.2011.06.035",
+        "title": "Site-Specific Solid-State NMR Detection of Hydrogen-Deuterium Exchange Reveals Conformational Changes in a 7-Helical Transmembrane Protein",
+        "year": 2011
+      },
+      {
+        "doi": "10.1021/ja806306e",
+        "title": "Structural Rearrangements of Membrane Proteins Probed by Water-Edited Solid-State NMR Spectroscopy",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.jmr.2014.08.007",
+        "title": "Probing membrane protein structure using water polarization transfer solid-state NMR",
+        "year": 2014
+      }
+    ],
+    "queries": [],
+    "question": "Verify 4 verbatim claims from Dicke et al. (2016) against ONLY the 4 cited sources below. Do NOT search/read 10.1021/acs.jpcb.6b08282.\n\n1. Ref 18 — Zhang et al. (2014), DOI 10.1021/jp503032h\nClaim: \"Ideal hydration levels for MAS samples were found to be between 30 and 40%, as determined for the integral membrane protein diacylglycerol kinase (DAGK). [18]\"\n\n2. Ref 28 — Wang et al. (2011), DOI 10.1016/j.bpj.2011.06.035\nClaim: \"Currently, the water–protein interactions of oriented membrane proteins require the comparison of the separated local field (SLF) spectra of protein samples reconstituted by using protonated and deuterated buffer conditions. [28]\"\n\n3. Ref 14 — Ader et al. (2009), DOI 10.1021/ja806306e\nClaim: \"WE experiments under MAS conditions have been successfully used for studying G protein-coupled receptor, potassium channel, and M2 channel membrane proteins, [14]\"\n\n4. Ref 17 — Williams & Hong (2014), DOI 10.1016/j.jmr.2014.08.007\nClaim: \"As for the integrated 1D spectrum of the WE-CP and MAS WE experiments, [17] the individual curves follow a sigmoidal behavior.\"\n\nFor each: (a) verdict (Supported, Partially supported, Contradicted, Misattributed), (b) verbatim quotes + section/page, (c) what source reports (or UNREADABLE IN FULL).",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-9ea73cb1"
+  },
   "/verify-4-verbatim-claims-from-b7babbc9": {
     "answered_at_utc": "2026-12-22T01:35:54.874Z",
     "first_seen_utc": "2026-12-22T01:43:47Z",
