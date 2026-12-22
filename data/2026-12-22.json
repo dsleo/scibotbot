@@ -1,4 +1,87 @@
 {
+  "/3d-gaussian-splatting-remote-sensing-847e9670": {
+    "answered_at_utc": "2026-12-22T21:03:57.994Z",
+    "first_seen_utc": "2026-12-22T21:11:35Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/j.isprsjprs.2025.06.008",
+        "title": "SpectralGaussians: Semantic, spectral 3D Gaussian splatting for multi-spectral scene representation, visualization and analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.isprsjprs.2026.03.020",
+        "title": "GaussianCraft: Fine-grained 3D Gaussians for efficient large-scene surface reconstruction",
+        "year": 2026
+      },
+      {
+        "doi": "10.1080/13658816.2025.2608252",
+        "title": "Enhancing 3D Gaussian splatting with semantic and geometric priors: bridging neural rendering and 3D city modeling",
+        "year": 2026
+      },
+      {
+        "doi": "10.1109/tvcg.2024.3397828",
+        "title": "3D Gaussian Splatting as a New Era: A Survey",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/20964471.2025.2595830",
+        "title": "Dynamic street scene 3D reconstruction with self-supervised Gaussian Splatting using spatiotemporal deformation field",
+        "year": 2026
+      },
+      {
+        "doi": "10.1109/access.2025.3631472",
+        "title": "Low-Altitude UAV Photogrammetry for Large-Scale Scene Reconstruction With Gaussian-Splatting Representation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/cvpr52734.2025.00086",
+        "title": "DroneSplat: 3D Gaussian Splatting for Robust 3D Reconstruction from In-the-Wild Drone Imagery",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/cvpr52734.2025.00560",
+        "title": "HyperGS: Hyperspectral 3D Gaussian Splatting",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.autcon.2025.106509",
+        "title": "From comparison to integration: A workflow evaluation of 3D Gaussian splatting and LiDAR point cloud for modern architectural heritage",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.displa.2026.103349",
+        "title": "Direct LiDAR-supervised surface-aligned 3D Gaussian Splatting for high-fidelity digital twin",
+        "year": 2026
+      },
+      {
+        "doi": "10.1109/iros60139.2025.11247350",
+        "title": "3D Gaussian Splatting for Fine-Detailed Surface Reconstruction in Large-Scale Scene",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/agers65212.2024.10932937",
+        "title": "Gaussian Splatting for Rapid and Precise 3D Modeling in Mapping Application: Literature Review",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/access.2024.3408318",
+        "title": "Gaussian Splatting: 3D Reconstruction and Novel View Synthesis: A Review",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "3D Gaussian Splatting for remote sensing scene reconstruction and novel view synthesis",
+      "3D Gaussian splatting applied to UAV aerial photogrammetry and large-scale urban mapping accuracy assessment",
+      "Gaussian splatting with LiDAR point clouds and SAR or hyperspectral remote sensing data fusion"
+    ],
+    "question": "3d gaussian splatting remote sensing",
+    "topics": [
+      "Earth science",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/3d-gaussian-splatting-remote-sensing-847e9670"
+  },
   "/ada-recommandations-2027-b507869f": {
     "answered_at_utc": "2026-12-22T10:07:30.864Z",
     "first_seen_utc": "2026-12-22T10:26:28Z",
@@ -2823,6 +2906,116 @@
       "Earth science"
     ],
     "url": "https://sci-bot.ru/find-any-examples-you-can-041a6e22"
+  },
+  "/find-any-examples-you-can-ae203d49": {
+    "answered_at_utc": "2026-12-22T21:09:57.395Z",
+    "first_seen_utc": "2026-12-22T21:11:35Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/geb.12916",
+        "title": "Climate affects the rate at which species successively flower: Capturing an emergent property of regional floras",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/s0367-2530(17)31585-2",
+        "title": "Geographic Variation of Flowering Phenology in Twenty-six Common Shrubs in SW Spain.",
+        "year": 1990
+      },
+      {
+        "doi": "10.1002/j.1537-2197.1990.tb12563.x",
+        "title": "DROUGHT AND THE EVOLUTION OF FLOWERING TIME IN DESERT ANNUALS",
+        "year": 1990
+      },
+      {
+        "doi": "10.2307/1933810",
+        "title": "Seasonal Progression of Flowering in Clarkia",
+        "year": 1971
+      },
+      {
+        "doi": "10.2307/3672006",
+        "title": "Phenological and Climatic Patterns in Three Tallgrass Prairies",
+        "year": 1987
+      },
+      {
+        "doi": "10.1002/j.1537-2197.1965.tb06757.x",
+        "title": "ECOTYPIC DIFFERENTIATION WITHIN FOUR NORTH AMERICAN PRAIRIE GRASSES. II. BEHAVIORAL VARIATION WITHIN TRANSPLANTED COMMUNITY FRACTIONS",
+        "year": 1965
+      },
+      {
+        "doi": "10.1002/j.1537-2197.1969.tb07571.x",
+        "title": "PHOTOPERIODIC ADAPTATIONS IN EUPATORIUM RUGOSUM",
+        "year": 1969
+      },
+      {
+        "doi": "10.1002/j.1537-2197.1966.tb06837.x",
+        "title": "PHOTOPERIODIC ADAPTATION TO LATITUDE IN XANTHIUM STRUMARIUM",
+        "year": 1966
+      },
+      {
+        "doi": "10.1007/s00484-019-01679-0",
+        "title": "Spring- and fall-flowering species show diverging phenological responses to climate in the Southeast USA",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s41559-023-02304-5",
+        "title": "Plasticity and not adaptation is the primary source of temperature-mediated variation in flowering phenology in North America",
+        "year": 2024
+      },
+      {
+        "doi": "10.2307/1934421",
+        "title": "Phenological Events and Their Environmental Triggers in Mojave Desert Ecosystems",
+        "year": 1974
+      },
+      {
+        "doi": "10.1017/s0043174500048281",
+        "title": "Common Ragweed Ecotypes",
+        "year": 1971
+      },
+      {
+        "doi": "10.1111/jeb.12047",
+        "title": "Evidence for rapid evolution of phenology in an invasive grass",
+        "year": 2012
+      },
+      {
+        "doi": "10.1111/ele.12135",
+        "title": "Herbarium specimens reveal the footprint of climate change on flowering trends across north‐central North America",
+        "year": 2013
+      },
+      {
+        "doi": "10.2307/1934885",
+        "title": "Photoperiodism in Froelichia Floridana (Nutt.) Moq. (Amaranthaceae)",
+        "year": 1965
+      },
+      {
+        "doi": "10.1046/j.1420-9101.2002.00457.x",
+        "title": "Latitudinal population differentiation in phenology, life history and flower morphology in the perennial herb Lythrum salicaria",
+        "year": 2002
+      },
+      {
+        "doi": "10.1111/j.1420-9101.2007.01456.x",
+        "title": "Re‐establishment of clinal variation in flowering time among introduced populations of purple loosestrife (Lythrum salicaria, Lythraceae)",
+        "year": 2007
+      }
+    ],
+    "queries": [
+      "Plant species that flower later at southern lower latitudes than at northern higher latitudes in western North America",
+      "Flowering phenology of Great Basin shrubs along a latitudinal gradient, with some species flowering later at southern than northern sites",
+      "Why do some plant species flower later at southern lower latitudes than at northern higher latitudes in western North America because of summer drought constraining the growing season",
+      "Northern populations of switchgrass and other warm-season grasses flower earlier than southern populations when grown in common gardens",
+      "Critical photoperiod for flowering increases with latitude in short-day plants so northern populations flower earlier in the season than southern ones",
+      "Tetradymia canescens gray horsebrush flowering phenology timing across its geographic range in western North America",
+      "Reversed latitudinal gradient in flowering time where late-season species flower later in southern populations than northern ones across North America",
+      "Beatley phenological events and environmental triggers in Mojave Desert ecosystems flowering dates of desert shrubs and latitude",
+      "Common garden studies show late-summer and autumn flowering North American species such as goldenrods and sunflowers from northern latitudes flower earlier than those from southern latitudes",
+      "Herbarium records show late-summer flowering species bloom earlier at northern latitudes than at southern latitudes in the western United States"
+    ],
+    "question": "find any examples you can find that detail a plant species which blooms later in the south than in the north, in the northern hemisphere. a reported example is tetradymia canescens",
+    "topics": [
+      "Biomedicine",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/find-any-examples-you-can-ae203d49"
   },
   "/find-peer-reviewed-empirical-studies-a74af930": {
     "answered_at_utc": "2026-12-22T00:35:25.939Z",
