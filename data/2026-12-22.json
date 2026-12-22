@@ -3051,6 +3051,101 @@
     ],
     "url": "https://sci-bot.ru/papers-on-tourism-and-geographical-6f5e8983"
   },
+  "/please-provide-me-with-the-ff0db0d6": {
+    "answered_at_utc": "2026-12-22T09:58:32.121Z",
+    "first_seen_utc": "2026-12-22T10:06:18Z",
+    "lang": "zh",
+    "papers": [
+      {
+        "doi": "10.1007/s11075-022-01481-x",
+        "title": "A kernel-independent uniform fast multipole method based on barycentric rational interpolation",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.jcp.2009.08.031",
+        "title": "The black-box fast multipole method",
+        "year": 2009
+      },
+      {
+        "doi": "10.4208/cicp.150215.260615sw",
+        "title": "Computational Software: Simple FMM Libraries for Electrostatics, Slow Viscous Flow, and Frequency-Domain Wave Propagation",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/s11075-025-02266-8",
+        "title": "Error analysis and accuracy improvement of the fast multipole method for the linearized Poisson-Boltzmann equation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10915-022-01999-1",
+        "title": "A Kernel-Independent Sum-of-Exponentials Method",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s10092-023-00510-y",
+        "title": "Explicit error bound of the fast multipole method for scattering problems in 2-D",
+        "year": 2023
+      },
+      {
+        "doi": "10.1017/s0962492900002725",
+        "title": "A new version of the Fast Multipole Method for the Laplace equation in three dimensions",
+        "year": 1997
+      },
+      {
+        "doi": "10.1016/j.cma.2017.10.020",
+        "title": "A fast isogeometric BEM for the three dimensional Laplace- and Helmholtz problems",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.softx.2020.100476",
+        "title": "Bembel: The fast isogeometric boundary element C++ library for Laplace, Helmholtz, and electric wave equation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1145/2590830",
+        "title": "Solving Boundary Integral Problems with BEM++",
+        "year": 2015
+      },
+      {
+        "doi": "10.4208/cicp.020215.150515sw",
+        "title": "PVFMM: A Parallel Kernel Independent FMM for Particle and Volume Potentials",
+        "year": 2015
+      },
+      {
+        "doi": "10.1103/physreve.88.063308",
+        "title": "Comparison of scalable fast methods for long-range interactions",
+        "year": 2013
+      },
+      {
+        "doi": "10.1145/3412850",
+        "title": "H2Pack",
+        "year": 2020
+      },
+      {
+        "doi": "10.1137/19m1288048",
+        "title": "hm-toolbox: MATLAB Software for HODLR and HSS Matrices",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "fast multipole method for the Laplace kernel recent advances in multipole expansion algorithms",
+      "open source software libraries implementing fast multipole methods for Laplace kernel and boundary integral equations",
+      "GPU accelerated fast multipole method recent advances for Laplace and Helmholtz kernels",
+      "hierarchical low-rank matrix compression of Laplace kernel for fast N-body summation scalable parallel implementation",
+      "kernel-independent fast multipole method using proxy surface equivalence for general elliptic kernels",
+      "fast multipole accelerated boundary element method open source implementation for Laplace potential problems",
+      "Bembel and Bempp open source boundary element libraries using hierarchical matrices and fast multipole compression of Laplace kernel",
+      "review of fast multipole method developments and software for large scale N-body simulations of the Coulomb potential",
+      "parallel kernel independent fast multipole method library for particle and volume potentials scalable to billions of particles",
+      "H2 matrix hierarchical low-rank compression library for kernel matrices open source software scientific computing"
+    ],
+    "question": "Please provide me with the latest literature on multipole expansion algorithms. There are limited papers on the Laplace kernel function, and I’d also like to know whether there are any corresponding open-source libraries.",
+    "topics": [
+      "Mathematics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/please-provide-me-with-the-ff0db0d6"
+  },
   "/proposed-q1-level-review-paper-fc136b21": {
     "answered_at_utc": "2026-12-22T09:01:27.804Z",
     "first_seen_utc": "2026-12-22T09:07:23Z",
@@ -4494,6 +4589,81 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/what-are-the-additive-used-a889caf0"
+  },
+  "/what-is-the-latest-successful-727a3db9": {
+    "answered_at_utc": "2026-12-22T10:02:27.995Z",
+    "first_seen_utc": "2026-12-22T10:06:18Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jneuroim.2020.577289",
+        "title": "Clinical features and immunotherapy outcomes of anti-glutamic acid decarboxylase 65 antibody-associated neurological disorders",
+        "year": 2020
+      },
+      {
+        "doi": "10.1212/nxi.0000000000000696",
+        "title": "Neurologic syndromes related to anti-GAD65",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/b978-0-323-90887-0.00004-3",
+        "title": "Immunotherapies on autoimmune encephalitis",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s10072-024-07933-7",
+        "title": "The limbic and extra-limbic encephalitis associated with glutamic acid decarboxylase (GAD)-65 antibodies: an observational study",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jneuroim.2023.578062",
+        "title": "The therapeutic effect of ofatumumab in autoimmune encephalitis: A case series",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.ebr.2020.100396",
+        "title": "Super refractory status epilepticus secondary to anti-GAD antibody encephalitis successfully treated with aggressive immunotherapy",
+        "year": 2020
+      },
+      {
+        "doi": "10.1111/cns.70237",
+        "title": "Clinical Features of Glutamic Acid Decarboxylase‐65 Neurological Autoimmunity: A Case Series From China",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.clineuro.2020.106082",
+        "title": "Clinical characteristics and outcomes of autoimmune encephalitis patients associated with anti-glutamate decarboxylase antibody 65",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/b978-0-323-90887-0.00012-2",
+        "title": "The future unfolded: CAR T cells and the transformation of treatment algorithms in autoimmune neurology",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/s41409-025-02686-z",
+        "title": "Autologous hematopoietic stem cell transplantation in severe, refractory stiff person syndrome: a case series",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/ane.13281",
+        "title": "Clinical characteristics of GAD 65‐associated autoimmune encephalitis",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "Treatment of GAD65 antibody-associated autoimmune encephalitis: immunotherapy outcomes",
+      "Emerging therapies for glutamic acid decarboxylase 65 autoimmune encephalitis: rituximab, bortezomib, anti-CD19 CAR T cells",
+      "Refractory anti-GAD65 encephalitis treated with natalizumab or tocilizumab as rescue therapy",
+      "Anti-CD19 CAR T-cell therapy in stiff-person syndrome with GAD65 antibodies case report",
+      "Predictors of immunotherapy response and relapse in anti-GAD65 limbic encephalitis multicentre cohort study",
+      "FcRn blockade efgartigimod or rozanolixizumab in GAD65 antibody-associated neurological disease"
+    ],
+    "question": "What is the latest successful treatment for GAD 65 autoimmune encephalitis?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/what-is-the-latest-successful-727a3db9"
   },
   "/what-is-the-most-popular-12fec65b": {
     "answered_at_utc": "2026-12-22T01:32:04.508Z",
