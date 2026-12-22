@@ -3882,6 +3882,87 @@
     ],
     "url": "https://sci-bot.ru/role-objective-act-as-an-5956d915"
   },
+  "/rseaux-de-neurones-convolutifs-cnn-45b92001": {
+    "answered_at_utc": "2026-12-22T10:40:34.516Z",
+    "first_seen_utc": "2026-12-22T10:46:26Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1038/s41592-023-01973-1",
+        "title": "Convolutional neural networks",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00521-025-11827-w",
+        "title": "A comprehensive review of convolutional neural networks: foundations, enhancements and applications",
+        "year": 2026
+      },
+      {
+        "doi": "10.1109/access.2025.3631774",
+        "title": "The Evolution of Convolutional Neural Network Architectures: A Review",
+        "year": 2025
+      },
+      {
+        "doi": "10.3389/frobt.2015.00036",
+        "title": "A Taxonomy of Deep Convolutional Neural Nets for Computer Vision",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.engappai.2025.110057",
+        "title": "Exploring the synergies of hybrid convolutional neural network and Vision Transformer architectures for computer vision: A survey",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10462-023-10595-0",
+        "title": "A survey of the vision transformers and their CNN-transformer based variants",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.ins.2024.120131",
+        "title": "L-Net: A lightweight convolutional neural network for devices with low computing power",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11265-025-01966-7",
+        "title": "Real-time and Resource-efficient Embedded Computer Vision Via Optimizing Lightweight CNNs for FPGA Acceleration",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10559-023-00568-0",
+        "title": "Increasing the Receptive Field of Neurons in Convolutional Neural Networks",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11063-023-11193-5",
+        "title": "Rethinking the Value of Local Feature Fusion in Convolutional Neural Networks",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11831-023-09898-w",
+        "title": "Convolutional Neural Network in Medical Image Analysis: A Review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jai.2023.10.002",
+        "title": "A comprehensive survey of robust deep learning in computer vision",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Les réseaux de neurones convolutifs : architecture, principes et applications en vision par ordinateur",
+      "Comment les architectures de réseaux convolutifs ont-elles évolué de LeNet et AlexNet jusqu'aux réseaux résiduels et EfficientNet",
+      "Comparaison entre réseaux convolutifs et transformers en vision par ordinateur : biais inductif et limitations",
+      "Les réseaux convolutifs légers et économes en calcul pour le déploiement sur dispositifs mobiles et embarqués",
+      "Comment augmenter le champ réceptif des neurones convolutifs et quelles sont les limites du champ réceptif local",
+      "Application des réseaux convolutifs à l'imagerie médicale : segmentation et détection des lésions",
+      "Interprétabilité et robustesse des réseaux convolutifs : cartes d'activation Grad-CAM et vulnérabilité aux attaques adversariales"
+    ],
+    "question": "Réseaux de neurones convolutifs (CNN)",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/rseaux-de-neurones-convolutifs-cnn-45b92001"
+  },
   "/running-an-llm-on-imx8mm-48075823": {
     "answered_at_utc": "2026-12-22T09:10:00.308Z",
     "first_seen_utc": "2026-12-22T09:16:43Z",
