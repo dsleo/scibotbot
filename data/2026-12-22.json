@@ -753,6 +753,96 @@
     ],
     "url": "https://sci-bot.ru/find-related-studies-on-exercise-af9c8fd3"
   },
+  "/find-scientometric-research-that-do-6c27dc6f": {
+    "answered_at_utc": "2026-12-22T04:50:48.773Z",
+    "first_seen_utc": "2026-12-22T04:55:09Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s11192-025-05244-y",
+        "title": "A large-scale semi-automated approach for assessing document-type classification errors in bibliometric databases",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11192-022-04626-w",
+        "title": "Hidden limitations of analyses via alternative bibliometric services",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s11192-013-1157-7",
+        "title": "What do university rankings by fields rank? Exploring discrepancies between the organizational structure of universities and bibliometric classifications",
+        "year": 2013
+      },
+      {
+        "doi": "10.1002/asi.22923",
+        "title": "Do universities or research institutions with a specific subject profile have an advantage or a disadvantage in institutional rankings?",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.eswa.2023.121660",
+        "title": "Sensitivity analysis in multi-criteria decision making: A state-of-the-art research perspective using bibliometric analysis",
+        "year": 2024
+      },
+      {
+        "doi": "10.3152/095820208x280916",
+        "title": "Assessment of sectoral aggregation distortion in research productivity measurements",
+        "year": 2008
+      },
+      {
+        "doi": "10.1007/s11192-023-04913-0",
+        "title": "Analyzing journal category assignment using a paper-level classification system: multidisciplinary sciences journals",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.joi.2018.12.005",
+        "title": "Comparing journal and paper level classifications of science",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s11192-022-04576-3",
+        "title": "A logical set theory approach to journal subject classification analysis: intra-system irregularities and inter-system discrepancies in Web of Science and Scopus",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.joi.2010.09.003",
+        "title": "The effects and their stability of field normalization baseline on relative performance with respect to citation impact: A case study of 20 natural science departments",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.joi.2014.11.010",
+        "title": "Field-normalized citation impact indicators using algorithmically constructed classification systems of science",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/s11192-017-2296-z",
+        "title": "Same data—different results? Towards a comparative approach to the identification of thematic structures in science",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/09645292.2018.1512560",
+        "title": "Sensitivity of university rankings: implications of stochastic dominance efficiency analysis",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "bibliometric study with sensitivity analysis comparing alternative sector classification schemes for organizations",
+      "how sensitive are bibliometric indicators to the choice of subject category or field classification scheme",
+      "sensitivity analysis of university rankings and bibliometric results when institutions are assigned to different institutional sectors",
+      "robustness check of bibliometric results when publications are reassigned to alternative thematic or sectoral categories",
+      "scientometric analysis of firms classified by industrial sector using NACE codes with robustness tests",
+      "sensitivity analysis comparing journal-level and paper-level subject classification of the same publication set",
+      "classification of research performing organisations into sectors of performance in R&D statistics and its effect on indicators",
+      "sensitivity analysis of automated classification of research publications into Sustainable Development Goals or economic sectors",
+      "sensitivity of field-normalized citation impact indicators to the choice between different field classification systems",
+      "how sensitive are bibliometric results to the search query and classification of documents into thematic sectors"
+    ],
+    "question": "find scientometric research that do sensitivity test especially in terms of sector classifications",
+    "topics": [
+      "Mathematics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/find-scientometric-research-that-do-6c27dc6f"
+  },
   "/heart-failure-treatment-and-management-f408eb91": {
     "answered_at_utc": "2026-12-22T04:11:55.112Z",
     "first_seen_utc": "2026-12-22T04:14:27Z",
