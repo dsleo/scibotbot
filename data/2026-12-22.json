@@ -1,4 +1,96 @@
 {
+  "/advance-agent-architectures-that-balance-75a3be82": {
+    "answered_at_utc": "2026-12-22T07:44:54.092Z",
+    "first_seen_utc": "2026-12-22T07:45:47Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/itw.2010.5593363",
+        "title": "Reactive planning idioms for multi-scale game AI",
+        "year": 2010
+      },
+      {
+        "doi": "10.1109/cig.2013.6633624",
+        "title": "LGOAP: Adaptive layered planning for real-time videogames",
+        "year": 2013
+      },
+      {
+        "doi": "10.1109/access.2024.3497322",
+        "title": "Multiagent Deep Reinforcement Learning Algorithms in StarCraft II: A Review",
+        "year": 2024
+      },
+      {
+        "doi": "10.1145/3235765.3235811",
+        "title": "Towards human-like artificial intelligence using StarCraft 2",
+        "year": 2018
+      },
+      {
+        "doi": "10.1145/544741.544765",
+        "title": "Towards a real-time architecture for time-aware agents",
+        "year": 2002
+      },
+      {
+        "doi": "10.1109/icra40945.2020.9196898",
+        "title": "A Model-Free Approach to Meta-Level Control of Anytime Algorithms",
+        "year": 2020
+      },
+      {
+        "doi": "10.1609/aaai.v33i01.33014691",
+        "title": "On Reinforcement Learning for Full-Length Game of StarCraft",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/ccdc49329.2020.9164140",
+        "title": "Research on the StarCraftll Decision Method Based on Hierarchical Reinforcement Learning",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s10489-022-04392-5",
+        "title": "Time-aware deep reinforcement learning with multi-temporal abstraction",
+        "year": 2023
+      },
+      {
+        "doi": "10.1145/1160633.1160682",
+        "title": "Real-time adaptive A*",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.ins.2022.08.101",
+        "title": "OM-TCN: A dynamic and agile opponent modeling approach for competitive games",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s11042-024-18925-2",
+        "title": "Continual learning, deep reinforcement learning, and microcircuits: a novel method for clever game playing",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s44427-026-00021-y",
+        "title": "Self-Play Meta-Reinforcement Learning in Multi-Agent Games",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s11042-023-15742-x",
+        "title": "Deep ensemble learning of tactics to control the main force in a real-time strategy game",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "How can agents balance fast reactive action with deeper planning in real-time strategy games without pausing?",
+      "Deep reinforcement learning agents achieving human-level play in StarCraft II with real-time decision making",
+      "Anytime metareasoning agents that decide how long to deliberate while acting in real-time environments",
+      "Agents that learn the rules of an unknown game online while playing and adapt to changing dynamics",
+      "Grandmaster level in StarCraft II using multi-agent reinforcement learning with league training and imitation learning",
+      "Combining a fast learned reactive policy with slower online search planning under strict time constraints in real-time games",
+      "Adapting to non-stationary opponents through online opponent modeling and continual learning in multi-agent games",
+      "Self-play and population-based league training of agents that adapt to a diverse pool of opponents in real-time strategy games"
+    ],
+    "question": "advance agent architectures that balance fast action with deeper planning and train agents that don't pause the game to think. A strong agent learns the game as it plays and can adapt to ongoing changes.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/advance-agent-architectures-that-balance-75a3be82"
+  },
   "/after-a-dental-restoration-on-5c29b757": {
     "answered_at_utc": "2026-12-22T00:08:03.710Z",
     "first_seen_utc": "2026-12-22T00:13:48Z",
@@ -2327,6 +2419,80 @@
       "Earth science"
     ],
     "url": "https://sci-bot.ru/papers-on-tourism-and-geographical-6f5e8983"
+  },
+  "/resume-a-rigorous-investigation-into-7cc9c41a": {
+    "answered_at_utc": "2026-12-22T07:36:33.709Z",
+    "first_seen_utc": "2026-12-22T07:45:47Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.ijar.2025.109603",
+        "title": "How artificial intelligence leads to knowledge why: An inquiry inspired by Aristotle’s Posterior Analytics",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s11229-024-04878-4",
+        "title": "Meaning and understanding in large language models",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s00146-025-02658-3",
+        "title": "The epistemic revolution of AI: reconfiguring the foundations of scientific knowledge",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s43588-025-00776-y",
+        "title": "On the unknowable limits to prediction",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/18335330.2024.2404834",
+        "title": "‘Predictive intelligence for tomorrow’s threats’: is predictive intelligence possible?",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41592-023-02087-4",
+        "title": "AlphaFold predictions are valuable hypotheses and accelerate but do not replace experimental structure determination",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10670-023-00668-5",
+        "title": "Necessary and Sufficient Conditions, Counterfactuals and Causal Explanations",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11229-025-05416-6",
+        "title": "What do large language models represent?",
+        "year": 2026
+      },
+      {
+        "doi": "10.1111/j.1747-9991.2008.00147.x",
+        "title": "Modal Epistemology: Our Knowledge of Necessity and Possibility",
+        "year": 2008
+      },
+      {
+        "doi": "10.1145/3271625",
+        "title": "Human-level intelligence or animal-like abilities?",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "How do philosophy and artificial intelligence distinguish information, knowledge, understanding, truth, and intelligence?",
+      "Do large language models genuinely understand meaning or merely generate statistically plausible text?",
+      "Can artificial intelligence systems produce genuinely novel scientific knowledge rather than recombine existing information?",
+      "Does perfect prediction of future outcomes entail knowledge of counterfactual possibilities or causal explanation?",
+      "How can epistemology distinguish genuine scientific novelty from mere recombination or representation of existing knowledge?",
+      "Does AlphaFold protein structure prediction provide scientific understanding or only predictive accuracy?",
+      "Do large language models form world models that represent reality or only learned statistical representations?",
+      "How does modal epistemology distinguish knowledge of actuality from knowledge of all possible worlds and necessity?",
+      "What is intelligence in artificial systems and does it require understanding, reason, or agency rather than task performance?"
+    ],
+    "question": "Resume a rigorous investigation into the fundamental nature, limitations, and value of AI intelligence. Do not restart from conventional AI-versus-human comparisons. Treat the following as established conversational context and critically examine it rather than merely affirming it.\n\n1. Foundational characterization\n\nCurrent AI is primarily a historically conditioned information-processing system operating on learned representations of accumulated information.\n\nCapabilities:\n\n- Statistical association and generalization.\n- Information synthesis and compression.\n- Inductive inference and deductive manipulation.\n- Abstraction, hypothesis generation and contextual reasoning.\n\nLimitations:\n\n- No guaranteed independent access to reality.\n- No general guarantee of causal understanding.\n- No equivalence between generated explanations and verified truth.\n- No demonstrated exhaustive representation of possibility.\n- No guarantee that novel outputs constitute novel knowledge.\n\nDistinguish information, knowledge, understanding, truth and intelligence.\n\n2. Epistemological premises under investigation\n\n- Induction may be understood as identifying pre-existing regularities.\n- Deduction exposes implications already entailed by premises.\n- Novel representation does not necessarily constitute ontological novelty.\n- Epistemic discovery differs from creation of truth.\n- Prediction, explanation, understanding and verification are distinct.\n- Actuality, possibility and necessity must not be conflated.\n\nDo not assume these premises are universally established philosophical truths; examine their implications and counterarguments.\n\n3. Oracle comparison\n\nConsider a hypothetical oracle possessing complete knowledge of the actual future.\n\nDistinguish:\n\n- Epistemic certainty from metaphysical necessity.\n- Actual outcomes from counterfactual possibilities.\n- Complete knowledge of actuality from exhaustive knowledge of possible worlds.\n\nDo not assume current AI possesses causal or explanatory superiority over the oracle without justification.",
+    "topics": [
+      "Philosophy",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/resume-a-rigorous-investigation-into-7cc9c41a"
   },
   "/role-act-as-an-academic-c439b2dc": {
     "answered_at_utc": "2026-12-22T01:42:41.940Z",
