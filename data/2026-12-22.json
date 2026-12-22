@@ -3303,6 +3303,86 @@
     ],
     "url": "https://sci-bot.ru/role-objective-act-as-an-5956d915"
   },
+  "/running-an-llm-on-imx8mm-48075823": {
+    "answered_at_utc": "2026-12-22T09:10:00.308Z",
+    "first_seen_utc": "2026-12-22T09:16:43Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/isocc66390.2025.11329552",
+        "title": "Comparative Study of Edge Deployment of LLM on Arm and RISC-V SBC Clusters",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/jiot.2025.3560382",
+        "title": "Latency-Critical Quantized Inference With Transformer Decoders on ARM and RISC-V CPUs",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/ipccc59868.2024.10850044",
+        "title": "Characterizing and Understanding the Performance of Small Language Models on Edge Devices",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11265-022-01814-y",
+        "title": "PipeBERT: High-throughput BERT Inference for ARM Big.LITTLE Multi-core Processors",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/icict58900.2023.00035",
+        "title": "Deployment of Proposed EfficientNeXt on NXP i.MX 8M Mini",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/iiswc63097.2024.00024",
+        "title": "Understanding Performance Implications of LLM Inference on CPUs",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/cvprw67362.2025.00634",
+        "title": "LLMPi: Optimizing LLMs for High-Throughput on Raspberry Pi",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/dsaa65442.2025.11247985",
+        "title": "Small and Fast LLMs on Commodity Hardware: Post-Training Quantization in llama. cpp",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/iccasit66611.2025.11348646",
+        "title": "Optimizing LLM Inference on Edge Devices Using SIMD Accelerations",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/iccae59995.2024.10569285",
+        "title": "A Survey on the Integration and Optimization of Large Language Models in Edge Computing Environments",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/aicas64808.2025.11173155",
+        "title": "Optimizing Inference Performance for Large Language Models on ARMv9 Architecture",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/cvmi66673.2025.11337918",
+        "title": "Bringing Llama-3 to the Edge: End-to-End Quantized Conversational AI on Raspberry Pi 5",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "running large language models on embedded ARM edge devices with limited memory",
+      "efficient LLM inference on ARM Cortex-A CPUs quantization mobile deployment",
+      "NXP i.MX 8M Plus embedded board neural network inference acceleration NPU eIQ deployment",
+      "transformer inference on Cortex-A53 single board computer with 2 GB RAM memory bandwidth bottleneck",
+      "llama.cpp low-bit weight-only quantization 4-bit K-quants optimization ARM NEON edge inference",
+      "deploying sub-1B parameter language models on Raspberry Pi class devices tokens per second evaluation"
+    ],
+    "question": "running an LLM on i.mx8mm arm board",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/running-an-llm-on-imx8mm-48075823"
+  },
   "/superoxide-solution-in-peritoneal-lavage-c0d2d37a": {
     "answered_at_utc": "2026-12-22T03:42:23.421Z",
     "first_seen_utc": "2026-12-22T03:44:18Z",
@@ -3389,6 +3469,81 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/superoxide-solution-in-peritoneal-lavage-c0d2d37a"
+  },
+  "/tapes-de-construction-dun-agent-310d9a2b": {
+    "answered_at_utc": "2026-12-22T08:57:17.056Z",
+    "first_seen_utc": "2026-12-22T09:16:43Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1109/icaibd64986.2025.11082094",
+        "title": "Development of AI Agent Based on Large Language Model Platforms",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icsa-c63560.2024.00028",
+        "title": "Towards Responsible Generative AI: A Reference Architecture for Designing Foundation Model Based Agents",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jss.2024.112278",
+        "title": "Agent design pattern catalogue: A collection of architectural patterns for foundation model based agents",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/aiiot61789.2024.10578990",
+        "title": "Enhancing AI Systems with Agentic Workflows Patterns in Large Language Model",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jss.2025.112656",
+        "title": "AgentArcEval: An architecture evaluation method for foundation model based agents",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s11704-025-50442-9",
+        "title": "Trustworthy evaluation of large language models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icecet61485.2024.10698359",
+        "title": "LLMOps: Definitions, Framework and Best Practices",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/ispds67367.2025.11390999",
+        "title": "Modular Task Decomposition and Dynamic Collaboration in Multi-Agent Systems Driven by Large Language Models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/intellisys.2017.8324315",
+        "title": "Construction of a basic intelligent agent",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.patter.2025.101370",
+        "title": "Toward large reasoning models: A survey of reinforced reasoning with large language models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/cain66642.2025.00049",
+        "title": "Task Decomposition and RAG as Design Patterns for LLM-Based Systems",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Comment construire un agent intelligent fondé sur un grand modèle de langage : étapes de conception, planification et utilisation d'outils",
+      "Les patrons de conception agentiques des grands modèles de langage : raisonnement, appel d'outils, boucles de rétroaction et évaluation",
+      "Évaluer et fiabiliser les agents fondés sur les grands modèles de langage : benchmarks, métriques et jeux de tests",
+      "LLMOps et cycle de vie de développement des applications fondées sur les grands modèles de langage, de la conception au déploiement et à la surveillance",
+      "systèmes multi-agents fondés sur les grands modèles de langage : orchestration, attribution des rôles et protocoles de communication entre agents",
+      "apprentissage par renforcement pour entraîner les agents fondés sur les grands modèles de langage à raisonner et à agir de manière autonome"
+    ],
+    "question": "étapes de construction d'un agent IA",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/tapes-de-construction-dun-agent-310d9a2b"
   },
   "/the-corticopontine-pathways-that-influence-411603da": {
     "answered_at_utc": "2026-12-22T01:44:24.312Z",
