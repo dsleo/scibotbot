@@ -9049,6 +9049,65 @@
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-9ea73cb1"
   },
+  "/verify-4-verbatim-claims-from-ab44a1b9": {
+    "answered_at_utc": "2026-12-22T20:38:26.577Z",
+    "first_seen_utc": "2026-12-22T20:42:26Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1126/science.1075762",
+        "title": "The Protein Kinase Complement of the Human Genome",
+        "year": 2002
+      },
+      {
+        "doi": "10.1006/jmre.2000.2036",
+        "title": "Three-Dimensional Solid-State NMR Spectroscopy Is Essential for Resolution of Resonances from In-Plane Residues in Uniformly 15N-Labeled Helical Membrane Proteins in Oriented Lipid Bilayers",
+        "year": 2000
+      },
+      {
+        "doi": "10.1021/ja804326b",
+        "title": "Mismatched Hartmann−Hahn Conditions Cause Proton-Mediated Intermolecular Magnetization Transfer between Dilute Low-Spin Nuclei in NMR of Static Solids",
+        "year": 2008
+      },
+      {
+        "doi": "10.1021/ja102932n",
+        "title": "A Resonance Assignment Method for Oriented-Sample Solid-State NMR of Proteins",
+        "year": 2010
+      },
+      {
+        "doi": "10.1006/jmre.1999.1896",
+        "title": "An Improved Broadband Decoupling Sequence for Liquid Crystals and Solids",
+        "year": 2000
+      },
+      {
+        "doi": "10.1016/j.jmr.2005.07.008",
+        "title": "SPINAL modulated decoupling in high field double- and triple-resonance solid-state NMR experiments on stationary samples",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.bpj.2011.11.2132",
+        "title": "NMR Spectroscopic Assignment and Structure Determination of Membrane Proteins Reconstituted in Magnetically Aligned Bicelles",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.pnmrs.2013.07.004",
+        "title": "Sensitivity and resolution enhancement of oriented solid-state NMR: Application to membrane proteins",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "SPINAL-64 improved broadband decoupling sequence for liquid crystals and solids in solid-state NMR",
+      "sequential backbone resonance assignment of fd coat protein in magnetically aligned bicelles using mismatched Hartmann-Hahn 15N-15N polarization transfer",
+      "Nevzorov Tang spectroscopic assignment technique for membrane proteins reconstituted in magnetically aligned bicelles fd coat protein",
+      "dilute spin exchange assignment of solid-state NMR spectra of oriented proteins acetylcholine receptor M2 peptide in lipid bilayers sequential assignment"
+    ],
+    "question": "Verify 4 verbatim claims from Gopinath, Mote & Veglia (2015, J. Biomol. NMR 62:53) using ONLY the 4 cited sources below. Do NOT read the citing paper (10.1007/s10858-015-9916-9).\n\n1. Claim: \"5 µs 90° pulses were used for 1H and 15N, and a 50 kHz SPINAL decoupling (Manning et al. 2002) was used on 1H during the 15N acquisition period.\"\n   Source: Manning et al. (2002) DOI 10.1126/science.1075762\n\n2. Claim: \"A first example of the sequential assignment of a membrane protein was demonstrated for M2 domain of the influenza virus by Opella and co-workers (Marassi et al. 2000).\"\n   Source: Marassi et al. (2000) DOI 10.1006/jmre.2000.2036\n\n3. Claim: \"...homonuclear 15N-15N polarization transfer via ... mismatch Hartmann-Hahn (MMHH) (Nevzorov 2008).\"\n   Source: Nevzorov (2008) DOI 10.1021/ja804326b\n\n4. Claim: \"Also, Nevzorov and co-workers proposed a 2D SLF experiment in which a 15N-15N MMHH scheme was used during the mixing period after DC evolution to sequentially assign the fd coat protein, with the assignment of the cross peaks of the SLF spectrum by comparison with the classical SLF spectrum (Knox et al. 2010; Tang et al. 2012).\"\n   Source: Knox et al. (2010) DOI 10.1021/ja102932n\n\nFor each: (a) verdict (Supported, Partially supported, Contradicted, Misattributed), (b) verbatim quotes + section/page, (c) what source reports (or UNREADABLE IN FULL).",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-ab44a1b9"
+  },
   "/verify-4-verbatim-claims-from-b799a591": {
     "answered_at_utc": "2026-12-22T08:31:47.862Z",
     "first_seen_utc": "2026-12-22T08:36:41Z",
@@ -9687,6 +9746,111 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/what-are-the-clinical-outcomes-a029b543"
+  },
+  "/what-do-we-know-about-635f694f": {
+    "answered_at_utc": "2026-12-22T20:35:14.067Z",
+    "first_seen_utc": "2026-12-22T20:42:26Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.4141/cjps84-132",
+        "title": "THE BIOLOGY OF CANADIAN WEEDS.: 64. Datura stramonium L.",
+        "year": 1984
+      },
+      {
+        "doi": "10.1046/j.1365-2699.2003.00842.x",
+        "title": "Did Native Americans influence the northward migration of plants during the Holocene?",
+        "year": 2003
+      },
+      {
+        "doi": "10.1017/s0890037x0003164x",
+        "title": "Jimsonweed",
+        "year": 1989
+      },
+      {
+        "doi": "10.1139/b81-287",
+        "title": "Use of plants for food and medicine by Native Peoples of eastern Canada",
+        "year": 1981
+      },
+      {
+        "doi": "10.1139/b85-181",
+        "title": "Variation and climatic adaptation in northern populations of Datura stramonium",
+        "year": 1985
+      },
+      {
+        "doi": "10.1093/oxfordhb/9780190842642.013.4",
+        "title": "Plant Drugs and Shamanism in the Americas",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/0378-8741(96)01393-1",
+        "title": "An analysis of the food plants and drug plants of native North America",
+        "year": 1996
+      },
+      {
+        "doi": "10.1080/14786419.2025.2457598",
+        "title": "Ethnobotany, phytochemistry, pharmacology, and toxicology of the genus\n            Datura\n            (Solanaceae)",
+        "year": 2025
+      },
+      {
+        "doi": "10.1017/aap.2018.30",
+        "title": "Absorbed Residue Evidence for PrehistoricDaturaUse in the American Southeast and Western Mexico",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/0378-8741(81)90020-9",
+        "title": "Ceramic evidence for prehistoric datura use in North America",
+        "year": 1981
+      },
+      {
+        "doi": "10.1016/j.jep.2018.03.007",
+        "title": "The genus Datura L. (Solanaceae) in Mexico and Spain – Ethnobotanical perspective at the interface of medical and illicit uses",
+        "year": 2018
+      },
+      {
+        "doi": "10.1186/1746-4269-8-7",
+        "title": "Traditional use of medicinal plants in the boreal forest of Canada: review and perspectives",
+        "year": 2012
+      },
+      {
+        "doi": "10.1080/11956860.2023.2180925",
+        "title": "Non-native plants observed in North America by 18thcentury naturalists",
+        "year": 2023
+      },
+      {
+        "doi": "10.1086/277841",
+        "title": "Plants Used by the Indians of Eastern North America",
+        "year": 1901
+      },
+      {
+        "doi": "10.1007/s00334-023-00967-5",
+        "title": "Pre-hispanic Datura ferox L. in the Southern Andes: archaeobotanical evidence from an Inca archaeological site at Salta, Argentina",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Algonquin indigenous use of Datura stramonium as a hallucinogen and medicine",
+      "Was Datura stramonium native to North America or introduced, and did Indigenous peoples disperse it northward along trade routes?",
+      "ethnobotanical use of jimsonweed Datura stramonium by Native American tribes of eastern North America and Canada",
+      "Traditional medicinal and ceremonial plants of the Algonquin Anishinaabe people of eastern Canada ethnobotany",
+      "Phylogeography and genetic diversity of Datura stramonium reveals its native range and introduction history",
+      "Was jimsonweed Datura stramonium present in pre-Columbian eastern North America or introduced from Mexico by Indigenous trade",
+      "Psychoactive plants used by Algonquian peoples of northeastern North America in ritual and shamanic practice",
+      "Did Indigenous people transport Datura stramonium northward to Canada, historical biogeography of a medicinal weed of aboriginal settlements",
+      "Algonquin traditional knowledge of jimsonweed thorn apple Datura in Quebec and Ontario medicine and magic",
+      "history of Datura stramonium as an introduced versus native species in eastern North America botanical opinion Safford Fernald",
+      "Smoking Datura stramonium leaves for asthma and the transfer of knowledge between Native Americans and European settlers",
+      "Datura stramonium in the plant use records of the Ojibwe Menominee and other Great Lakes Algonquian tribes",
+      "Datura stramonium used in initiation rites by Algonquian tribes of the Atlantic coast and Canada",
+      "Ethnographic reports of Datura stramonium use as a narcotic medicine and divinatory drug among eastern North American tribes such as Cherokee Iroquois and Delaware",
+      "Algonquin ethnobotany of southwestern Quebec and the Ottawa Valley traditional plant use inventories"
+    ],
+    "question": "what do we know about algonquin datura use and do we know if they played a role in distrubuting the plant to the east coast?",
+    "topics": [
+      "Humanities",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/what-do-we-know-about-635f694f"
   },
   "/what-do-you-know-about-3414cbeb": {
     "answered_at_utc": "2026-12-22T12:34:04.492Z",
