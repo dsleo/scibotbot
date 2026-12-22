@@ -753,6 +753,77 @@
     ],
     "url": "https://sci-bot.ru/find-related-studies-on-exercise-af9c8fd3"
   },
+  "/heart-failure-treatment-and-management-f408eb91": {
+    "answered_at_utc": "2026-12-22T04:11:55.112Z",
+    "first_seen_utc": "2026-12-22T04:14:27Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s40265-023-01887-4",
+        "title": "Guideline-Directed Medical Therapy for the Treatment of Heart Failure with Reduced Ejection Fraction",
+        "year": 2023
+      },
+      {
+        "doi": "10.1093/qjmed/hcaf060",
+        "title": "Disease modifying therapies in heart failure: an update",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41591-025-03862-w",
+        "title": "Intravenous iron therapy reduces cardiovascular events in heart failure",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jchf.2024.09.017",
+        "title": "Diuretic Potentiation Strategies in Acute Heart Failure",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41569-025-01152-z",
+        "title": "Decongestion in heart failure: medical and device therapies",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/s0140-6736(25)01851-3",
+        "title": "Heart failure with reduced ejection fraction",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/s0140-6736(22)02076-1",
+        "title": "Safety, tolerability and efficacy of up-titration of guideline-directed medical therapies for acute heart failure (STRONG-HF): a multinational, open-label, randomised, trial",
+        "year": 2022
+      },
+      {
+        "doi": "10.1093/eurheartj/ehae414",
+        "title": "Heart failure with preserved ejection fraction therapy: combining sodium-glucose co-transporter 2 inhibitors and glucagon-like peptide-1 receptor agonists",
+        "year": 2024
+      },
+      {
+        "doi": "10.1093/ejhf/xuag015",
+        "title": "Contemporary heart failure evidence in 2025: a joint summary of key trials from the European Journal of Heart Failure and ESC Heart Failure Journal",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.jchf.2025.03.041",
+        "title": "Efficacy and Safety of Finerenone in Heart Failure With Preserved Ejection Fraction",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "guideline-directed medical therapy for heart failure with reduced ejection fraction four pillars",
+      "treatment of heart failure with preserved ejection fraction SGLT2 inhibitors finerenone GLP-1 receptor agonists evidence",
+      "intravenous ferric carboxymaltose in iron-deficient patients with heart failure and reduced ejection fraction",
+      "decongestion strategies in acute decompensated heart failure: loop diuretics and sequential nephron blockade",
+      "device therapy for heart failure implantable cardioverter defibrillator cardiac resynchronization therapy indications and evidence",
+      "STRONG-HF high-intensity care rapid up-titration of guideline-directed medical therapy after acute heart failure hospitalization",
+      "heart failure with preserved ejection fraction diagnosis and management review of emerging therapies 2025"
+    ],
+    "question": "heart failure treatment and management best evidence",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/heart-failure-treatment-and-management-f408eb91"
+  },
   "/i-study-sustained-exporting-using-c989cc05": {
     "answered_at_utc": "2026-12-22T00:52:58.792Z",
     "first_seen_utc": "2026-12-22T00:53:24Z",
