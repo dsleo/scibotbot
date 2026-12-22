@@ -96,5 +96,132 @@
       "Psychology"
     ],
     "url": "https://sci-bot.ru/after-a-dental-restoration-on-5c29b757"
+  },
+  "/are-whole-fat-dairy-foods-8a5f6fab": {
+    "answered_at_utc": "2026-12-22T00:16:29.679Z",
+    "first_seen_utc": "2026-12-22T00:23:18Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1093/advances/nmz132",
+        "title": "Potential Cardiometabolic Health Benefits of Full-Fat Dairy: The Evidence Base",
+        "year": 2020
+      },
+      {
+        "doi": "10.1093/ajcn/nqab131",
+        "title": "Impact of low-fat and full-fat dairy foods on fasting lipid profile and blood pressure: exploratory endpoints of a randomized controlled trial",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/s0140-6736(18)31812-9",
+        "title": "Association of dairy intake with cardiovascular disease and mortality in 21 countries from five continents (PURE): a prospective cohort study",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/10408398.2020.1867500",
+        "title": "High vs. low-fat dairy and milk differently affects the risk of all-cause, CVD, and cancer death: A systematic review and dose-response meta-analysis of prospective cohort studies",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/10408398.2018.1564019",
+        "title": "Fermented dairy foods intake and risk of cardiovascular diseases: A meta-analysis of cohort studies",
+        "year": 2019
+      },
+      {
+        "doi": "10.1186/s12916-014-0215-1",
+        "title": "Dairy consumption and risk of type 2 diabetes: 3 cohorts of US adults and an updated meta-analysis",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.advnut.2023.03.004",
+        "title": "Effects of Dairy Intake on Markers of Cardiometabolic Health in Adults: A Systematic Review with Network Meta-Analysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.nutres.2024.03.010",
+        "title": "Whole milk dairy foods and cardiometabolic health: dairy fat and beyond",
+        "year": 2024
+      },
+      {
+        "doi": "10.1093/advances/nmab118",
+        "title": "Dairy Product Consumption and Cardiovascular Health: A Systematic Review and Meta-analysis of Prospective Cohort Studies",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "How does consumption of whole-fat versus low-fat dairy foods affect cardiometabolic health and mortality?",
+      "What do randomized controlled trials comparing full-fat and low-fat dairy show about LDL cholesterol, body weight, and blood pressure?",
+      "Are whole-fat dairy foods associated with lower or higher risk of cardiovascular disease and death in prospective cohort studies?",
+      "Does high-fat dairy consumption increase all-cause and cardiovascular mortality compared with low-fat dairy in dose-response meta-analyses?",
+      "How do fermented dairy foods such as yogurt and cheese differ from milk in their associations with cardiovascular disease and type 2 diabetes?",
+      "Is higher whole-fat dairy intake associated with risk of type 2 diabetes in prospective cohorts and meta-analyses?",
+      "What does the latest network meta-analysis of randomized trials show about the effects of different dairy products on cardiometabolic risk markers?",
+      "What is the current evidence on whole milk dairy foods and cardiometabolic health beyond dairy fat?",
+      "What is the most recent meta-analysis of prospective cohort studies on dairy product consumption and cardiovascular health?"
+    ],
+    "question": "Are whole fat dairy foods healthier than non-fat/low-fat equivalents?",
+    "topics": [
+      "Biomedicine",
+      "nutrition"
+    ],
+    "url": "https://sci-bot.ru/are-whole-fat-dairy-foods-8a5f6fab"
+  },
+  "/verify-4-verbatim-claims-from-cc028ff0": {
+    "answered_at_utc": "2026-12-22T00:12:29.860Z",
+    "first_seen_utc": "2026-12-22T00:23:18Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/0005-2736(77)90290-5",
+        "title": "NMR and ESR studies of the interactions of cytochrome c with mixed cardiolipin-phosphatidylcholine vesicles",
+        "year": 1977
+      },
+      {
+        "doi": "10.1002/pro.2232",
+        "title": "Modeling the membrane environment has implications for membrane protein structure and function: Influenza A M2 protein",
+        "year": 2013
+      },
+      {
+        "doi": "10.1074/jbc.m112.406371",
+        "title": "Role of Detergents in Conformational Exchange of a G Protein-coupled Receptor",
+        "year": 2012
+      },
+      {
+        "doi": "10.1006/abio.1998.2633",
+        "title": "Lysophosphatidylglycerol: A Novel Effective Detergent for Solubilizing and Purifying the Cystic Fibrosis Transmembrane Conductance Regulator",
+        "year": 1998
+      },
+      {
+        "doi": "10.1021/acs.jpclett.8b00269",
+        "title": "How Detergent Impacts Membrane Proteins: Atomic-Level Views of Mitochondrial Carriers in Dodecylphosphocholine",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.sbi.2011.06.009",
+        "title": "Solution NMR studies of polytopic α-helical membrane proteins",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.bpj.2012.11.004",
+        "title": "Detergent Properties Influence the Stability of the Glycophorin A Transmembrane Helix Dimer in Lysophosphatidylcholine Micelles",
+        "year": 2012
+      },
+      {
+        "doi": "10.1073/pnas.97.11.5796",
+        "title": "Internal packing of helical membrane proteins",
+        "year": 2000
+      }
+    ],
+    "queries": [
+      "How are alkyl phosphocholine detergents such as dodecylphosphocholine used in NMR structural studies of membrane proteins?",
+      "Is lysophosphatidylglycerol able to stabilize the Neurospora plasma membrane proton ATPase in an active form as a detergent complex?",
+      "Do transmembrane helices of membrane proteins contain fewer polar and charged residues than buried positions of water-soluble proteins?"
+    ],
+    "question": "Verify 4 verbatim claims from Chipot et al. (2018, Chem. Rev. 118:3559) by reading ONLY the 4 cited DOIs below. Do NOT search/read 10.1021/acs.chemrev.7b00570. For each, give: (a) verdict (Supported, Partially supported, Contradicted, Misattributed), (b) verbatim quotes + section/page, (c) what source reports (or UNREADABLE IN FULL).\n\n1. Ref 36 (10.1016/0005-2736(77)90290-5, Brown & Wüthrich 1977): \"Forty years after the first applications of alkyl phosphocholine detergents in structural biology, a large number of MPs have been studied in these micelles.\"\n2. Ref 53 (10.1002/pro.2232, Zhou & Cross 2013): \"A recent study has shown that for helical MPs the hydrophilic amino acid composition is significantly less than for the typical water-soluble protein interior.\"\n3. Ref 98 (10.1074/jbc.M112.406371, Chung et al. 2012): \"Conformational exchange dynamics in a G-protein coupled receptor has been shown to be directly related to the off-rate of detergent–protein interactions.\"\n4. Ref 111 (10.1006/abio.1998.2633, Huang, Liu & Scarborough 1998): \"To mimic lyso-phospholipids, which have been shown to preserve the activity of complex membrane proteins (LPG preserved the activity of the calcium ATPase for instance)\"",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-cc028ff0"
   }
 }
