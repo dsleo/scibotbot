@@ -3180,6 +3180,87 @@
     ],
     "url": "https://sci-bot.ru/hello-0e839462"
   },
+  "/hepatic-fibrosis-65f8f8bf": {
+    "answered_at_utc": "2026-12-22T17:21:01.304Z",
+    "first_seen_utc": "2026-12-22T17:30:18Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.mam.2018.09.002",
+        "title": "Liver fibrosis: Pathophysiology, pathogenetic targets and clinical issues",
+        "year": 2019
+      },
+      {
+        "doi": "10.3390/cells9040875",
+        "title": "Liver Fibrosis: Mechanistic Concepts and Therapeutic Perspectives",
+        "year": 2020
+      },
+      {
+        "doi": "10.1056/nejmra2403308",
+        "title": "Noninvasive Assessment of Liver Fibrosis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/gastro/goae024",
+        "title": "Noninvasive tests for liver fibrosis in 2024: are there different scales for different diseases?",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jhep.2023.03.038",
+        "title": "An integrated view of anti-inflammatory and antifibrotic targets for the treatment of NASH",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jceh.2025.102681",
+        "title": "Efruxifermin improved fibrosis due to MASH in participants with F2/F3 fibrosis or compensated cirrhosis due to MASH: results of two 96-week, randomized, double-blind, placebo-controlled, phase 2b trials",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s44355-024-00017-5",
+        "title": "Reviewing MAESTRO-NASH and the implications for hepatology and health systems in implementation/accessibility of Resmetirom",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jhep.2024.10.018",
+        "title": "Thyroid hormone receptor-β analogues for the treatment of metabolic dysfunction-associated steatohepatitis (MASH)",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jhep.2024.03.014",
+        "title": "Phenotypes and ontogeny of senescent hepatic stellate cells in metabolic dysfunction-associated steatohepatitis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/s0168-8278(22)00486-x",
+        "title": "Stellate cell dynamics in progression and regression of hepatic fibrosis",
+        "year": 2022
+      },
+      {
+        "doi": "10.1038/s41586-019-1631-3",
+        "title": "Resolving the fibrotic niche of human liver cirrhosis at single-cell level",
+        "year": 2019
+      },
+      {
+        "doi": "10.1056/nejmoa2413258",
+        "title": "Phase 3 Trial of Semaglutide in Metabolic Dysfunction–Associated Steatohepatitis",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "What are the cellular and molecular mechanisms of hepatic fibrosis progression and resolution?",
+      "How accurate are non-invasive tests such as transient elastography and serum scores for staging liver fibrosis?",
+      "Which pharmacological therapies have shown antifibrotic efficacy in clinical trials for MASH and liver fibrosis?",
+      "Resmetirom thyroid hormone receptor beta agonist MAESTRO-NASH fibrosis improvement phase 3 trial",
+      "How are activated hepatic stellate cells eliminated, senescent or reverted to quiescent cells during liver fibrosis regression?",
+      "Single-cell RNA sequencing resolves fibrotic niche scar-associated macrophages and mesenchymal cells in human cirrhotic liver",
+      "Semaglutide ESSENCE trial effect on steatohepatitis resolution and liver fibrosis in MASH"
+    ],
+    "question": "Hepatic fibrosis",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/hepatic-fibrosis-65f8f8bf"
+  },
   "/how-emergence-works-and-is-b0dc48fb": {
     "answered_at_utc": "2026-12-22T17:04:33.677Z",
     "first_seen_utc": "2026-12-22T17:09:49Z",
