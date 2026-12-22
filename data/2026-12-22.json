@@ -166,6 +166,120 @@
     ],
     "url": "https://sci-bot.ru/are-whole-fat-dairy-foods-8a5f6fab"
   },
+  "/find-peer-reviewed-empirical-studies-a74af930": {
+    "answered_at_utc": "2026-12-22T00:35:25.939Z",
+    "first_seen_utc": "2026-12-22T00:43:13Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1007/s11356-022-24851-3",
+        "title": "Financial impact of cost of capital on tourism-based SMEs in COVID-19: implications for tourism disruption mitigation",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/1331677x.2019.1642785",
+        "title": "Profitability determinants of hotel companies in selected Mediterranean countries",
+        "year": 2019
+      },
+      {
+        "doi": "10.3390/jrfm14040144",
+        "title": "Impact Factors on Portuguese Hotels’ Liquidity",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.ijhm.2022.103366",
+        "title": "The role of capital structure management in maintaining the financial stability of hotel firms during the pandemic—A global investigation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.tourman.2021.104396",
+        "title": "A study of the tourism industry's cash-driven resilience capabilities for responding to the COVID-19 shock",
+        "year": 2022
+      },
+      {
+        "doi": "10.1177/1354816620921958",
+        "title": "The financing of SMEs in the Spanish tourism sector at the onset of the 2008 financial crisis: Lessons to learn?",
+        "year": 2020
+      },
+      {
+        "doi": "10.1515/revecp-2017-0022",
+        "title": "Is profitability a good proxy for efficiency? Evidence from the subsector of tour operators",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/00036846.2023.2289951",
+        "title": "Effects of financial restrictions on firms’ financial resilience against the COVID-19 pandemic: evidence from the European hospitality industry",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.redeen.2016.04.002",
+        "title": "Return on capital in Spanish tourism businesses: A comparative analysis of family vs non-family businesses",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.ijhm.2024.104067",
+        "title": "Capital structure of hospitality and tourism-related firms: Unveiling the impact of COVID-19 pandemic on European firms with different size and ownership structure",
+        "year": 2025
+      },
+      {
+        "doi": "10.1504/ijtp.2018.090321",
+        "title": "Determinants of profitability in the Greek tourism sector - assessing the effect of the crisis",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/0376835x.2020.1808948",
+        "title": "Determinants of tourism small and medium enterprises financial performance",
+        "year": 2020
+      },
+      {
+        "doi": "10.1177/1938965518816948",
+        "title": "Financing Decisions and Performance of Italian SMEs in the Hotel Industry",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/21568316.2023.2242311",
+        "title": "Influence of Economic Policy Uncertainty on Tourism SME Performance: The Spanish Case",
+        "year": 2023
+      },
+      {
+        "doi": "10.5367/te.2015.0529",
+        "title": "Short-term debt and long-term debt determinants in small and medium-sized hospitality firms",
+        "year": 2015
+      },
+      {
+        "doi": "10.1108/ijchm-07-2014-0347",
+        "title": "Financial leverage phenomenon in hospitality industry sub-sector portfolios",
+        "year": 2015
+      },
+      {
+        "doi": "10.5367/te.2014.0441",
+        "title": "Indebtedness of the Tourism Sector in Mediterranean Countries",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "The impact of capital structure and indebtedness on profitability of tourism small and medium-sized enterprises",
+      "Determinants of profitability of Spanish hotel and tourism firms: financial autonomy, leverage and liquidity effects",
+      "Tourism firms in Portugal: capital structure, solvency and profitability evidence from SABI database",
+      "Financial autonomy ratio equity to total assets and return on assets in small tourism firms panel data",
+      "Financial performance and solvency of travel agencies and tour operators during the COVID-19 pandemic",
+      "SABI database analysis of leverage liquidity and profitability of Spanish SMEs in the tourism sector",
+      "Determinants of profitability of travel agencies and tour operators leverage regression analysis",
+      "Effect of debt ratio, liquidity and size on firm profitability in the hospitality industry before and after the COVID-19 pandemic",
+      "Determinants of financial performance of Portuguese tourism small and medium enterprises using SABI accounting data",
+      "Determinants of tourism firm profitability during the COVID-19 crisis: leverage, liquidity and size effects in European firms",
+      "Impact of capital structure on firm profitability in the hotel industry: evidence from panel data fixed effects models",
+      "Solvency ratio equity to total assets negatively affects return on assets of hotel and restaurant SMEs",
+      "Own funds to total assets ratio (financial autonomy) as a determinant of return on assets in small hospitality firms",
+      "Financial leverage has a positive effect on profitability of hospitality and tourism firms evidence",
+      "Economic and financial analysis of travel agencies and tour operators indebtedness and profitability in Spain"
+    ],
+    "question": "Find peer-reviewed empirical studies published between\n2015 and 2026 examining the relationship between\nfinancial autonomy, indebtedness, capital structure\nand profitability in tourism SMEs.\n\nPrioritize travel agencies and tour operators\n(NACE 79.11 and 79.12), followed by Portuguese,\nSpanish and European tourism SMEs.\n\nFocus specifically on the following relationships:\n\n1. Equity-to-assets ratio and return on assets (ROA).\n2. Financial autonomy and profitability.\n3. Total liabilities-to-assets ratio and ROA.\n4. Financial leverage and profitability.\n5. Current ratio and profitability.\n6. Capital structure and financial performance\nbefore and after COVID-19.\n\nIdentify studies using accounting data from\nSABI, ORBIS, AMADEUS or AIDA.\n\nFor each study provide:\n\n- Authors, year and full title.\n- DOI and accessible full-text link.\n- Original research hypotheses.\n- Theoretical justification.\n- Pecking Order Theory or Trade-Off Theory,\n  where applicable.\n- Exact formulas for financial ratios.\n- Dependent and independent variables.\n- Sample size, country and period.\n- Statistical methods.\n- Direction and statistical significance of results.\n- Limitations and future research suggestions.\n\nDistinguish total liabilities from financial debt.\n\nDistinguish financial autonomy (equity/total assets)\nfrom managerial or entrepreneurial autonomy.\n\nSeparate correlation studies from causal studies.\n\nInclude studies reporting negative, positive\nand statistically insignificant relationships.\n\nDo not invent references or research hypotheses.",
+    "topics": [
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/find-peer-reviewed-empirical-studies-a74af930"
+  },
   "/verify-4-verbatim-claims-from-cc028ff0": {
     "answered_at_utc": "2026-12-22T00:12:29.860Z",
     "first_seen_utc": "2026-12-22T00:23:18Z",
