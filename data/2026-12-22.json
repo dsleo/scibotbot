@@ -280,6 +280,96 @@
     ],
     "url": "https://sci-bot.ru/find-peer-reviewed-empirical-studies-a74af930"
   },
+  "/find-published-studies-in-english-3c7d796a": {
+    "answered_at_utc": "2026-12-22T01:07:34.802Z",
+    "first_seen_utc": "2026-12-22T01:13:27Z",
+    "lang": "pt",
+    "papers": [
+      {
+        "doi": "10.1007/s44163-025-00437-z",
+        "title": "A systematic literature review on the role of artificial intelligence in citizen science",
+        "year": 2025
+      },
+      {
+        "doi": "10.3390/su13148087",
+        "title": "The Partnership of Citizen Science and Machine Learning: Benefits, Risks, and Future Challenges for Engagement, Data Collection, and Data Quality",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41893-024-01489-2",
+        "title": "Leveraging the collaborative power of AI and citizen science for sustainable development",
+        "year": 2024
+      },
+      {
+        "doi": "10.3390/ani10010132",
+        "title": "Innovations in Camera Trapping Technology and Approaches: The Integration of Citizen Science and Artificial Intelligence",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s42256-021-00393-0",
+        "title": "Iterative human and automated identification of wildlife images",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/00219266.2020.1739114",
+        "title": "iNaturalist as an engaging tool for identifying organisms in outdoor activities",
+        "year": 2020
+      },
+      {
+        "doi": "10.1371/journal.pone.0218614",
+        "title": "Evaluating the ability of citizen scientists to identify bumblebee (Bombus) species",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.envsoft.2023.105784",
+        "title": "The PlastOPol system for marine litter monitoring by citizen scientists",
+        "year": 2023
+      },
+      {
+        "doi": "10.1145/3452118",
+        "title": "Citizen Participation and Machine Learning for a Better Democracy",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/tlt.2019.2936480",
+        "title": "Knowledge Tracing to Model Learning in Online Citizen Science Projects",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41559-024-02623-1",
+        "title": "Generative AI as a tool to accelerate the field of ecology",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.compag.2025.110096",
+        "title": "Factors affecting deep learning model performance in citizen science–based image data collection for agriculture: A case study on coffee crops",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s44358-025-00022-3",
+        "title": "Harnessing artificial intelligence to fill global shortfalls in biodiversity knowledge",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "How is artificial intelligence used in citizen science projects to assess participant learning, engagement, and project impact?",
+      "Large language models and generative AI chatbots used in citizen science projects to support volunteer learning and engagement",
+      "Does automated species identification feedback from artificial intelligence improve volunteer identification accuracy and learning in biodiversity citizen science?",
+      "Evaluating ChatGPT and large language models for classifying and validating citizen science observations and supporting volunteers",
+      "iNaturalist computer vision suggestions influence observer identification accuracy and motivation of volunteer naturalists",
+      "BeeWatch automated natural language feedback improves volunteer learning and identification accuracy in bumblebee citizen science",
+      "Integrating citizen science data and machine learning into official statistics and policy monitoring of marine litter for sustainable development goals",
+      "Using natural language processing to analyse citizen proposals and comments on a digital participatory democracy platform to improve civic engagement",
+      "Machine learning prediction of volunteer retention and engagement behaviour on online citizen science platforms",
+      "Generative artificial intelligence such as GPT-4 assisting volunteers in biodiversity citizen science identification and data annotation: evaluation study",
+      "Effect of AI suggestions on volunteer accuracy and reliance in human-machine collaborative image classification in citizen science platforms"
+    ],
+    "question": "Find published studies in English, Portuguese, or Spanish on the use of artificial intelligence in citizen science projects to assess one or more of the following: participant learning, participation or engagement, project impacts, or the use and uptake of project results. Include applications of machine learning, natural language processing, and generative AI.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/find-published-studies-in-english-3c7d796a"
+  },
   "/i-study-sustained-exporting-using-c989cc05": {
     "answered_at_utc": "2026-12-22T00:52:58.792Z",
     "first_seen_utc": "2026-12-22T00:53:24Z",
@@ -458,6 +548,81 @@
       "Economics"
     ],
     "url": "https://sci-bot.ru/i-study-sustained-exporting-using-c989cc05"
+  },
+  "/is-there-a-body-mass-a896b323": {
+    "answered_at_utc": "2026-12-22T01:11:52.042Z",
+    "first_seen_utc": "2026-12-22T01:13:27Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1163/017353710x518405",
+        "title": "Comparing three body condition indices in amphibians: a case study of yellow-bellied toad Bombina variegata",
+        "year": 2010
+      },
+      {
+        "doi": "10.1670/10-292",
+        "title": "Test of a Body Condition Index with Amphibians",
+        "year": 2012
+      },
+      {
+        "doi": "10.1111/1749-4877.12268",
+        "title": "Length–mass allometries in amphibians",
+        "year": 2018
+      },
+      {
+        "doi": "10.1163/15685381-20191135",
+        "title": "Body size and life history traits of the fire salamander Salamandra salamandra from Poland",
+        "year": 2020
+      },
+      {
+        "doi": "10.3105/1881-1019-27.2.61",
+        "title": "Growth-rate in Free-roaming Salamanders Salamandra infraimmaculata: A Long-term Study",
+        "year": 2008
+      },
+      {
+        "doi": "10.1111/j.1600-0706.2009.17643.x",
+        "title": "New perspectives for estimating body condition from mass/length data: the scaled mass index as an alternative method",
+        "year": 2009
+      },
+      {
+        "doi": "10.1111/j.1365-2435.2010.01751.x",
+        "title": "The paradigm of body condition: a critical reappraisal of current methods based on mass and length",
+        "year": 2010
+      },
+      {
+        "doi": "10.1155/2012/623730",
+        "title": "Physical Condition, Sex, and Age-Class of Eastern Red-Backed Salamanders (Plethodon cinereus) in Forested and Open Habitats of West Virginia, USA",
+        "year": 2012
+      },
+      {
+        "doi": "10.1038/s41598-018-25704-1",
+        "title": "Environmental suitability models predict population density, performance and body condition for microendemic salamanders",
+        "year": 2018
+      },
+      {
+        "doi": "10.1655/herpetologica-d-14-00011r1",
+        "title": "The Effect of Water Temperature on the Growth of Captive Chinese Giant Salamanders (Andrias davidianus) Reared for Reintroduction: A Comparison With Wild Salamander Body Condition",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "Is there a body mass index BMI or body condition index used for the fire salamander Salamandra salamandra?",
+      "Body mass index calculated as mass divided by length squared has been applied to salamanders or caudates as an index of body condition.",
+      "Body condition index body mass and snout-vent length in the fire salamander Salamandra salamandra",
+      "Body mass index BMI in amphibians is allometrically invalid because body proportions differ among taxa and body condition should use scaled mass index",
+      "body mass index BMI is used as a health or condition measure in salamanders and newts",
+      "The body mass index BMI has been measured in newts and salamanders in toxicology or ecology studies",
+      "body condition scoring and body condition indices in captive and wild salamanders include length-weight relationships and scaled mass index",
+      "Body condition and body mass index of fire salamanders in relation to habitat quality, chytrid infection, or climate",
+      "Allometric body mass index for amphibians and reptiles based on scaling exponent and reference population healthy range",
+      "Salamandridae newts and salamanders body condition indices length-mass allometry family specific",
+      "Body condition index values 80 to 120 percent of predicted mass used as healthy range in amphibians or reptiles"
+    ],
+    "question": "Is there a body mass index (BMI) for Salamandra salamandra ? If not, check within the genus Salamandra. If that yields nothing, try looking within the family Salamandridae. If that also fails, please provide the formula and the theoretical healthy range for a valid BMI in urodeles.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/is-there-a-body-mass-a896b323"
   },
   "/verify-4-verbatim-claims-from-cc028ff0": {
     "answered_at_utc": "2026-12-22T00:12:29.860Z",
