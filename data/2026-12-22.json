@@ -4021,6 +4021,112 @@
     ],
     "url": "https://sci-bot.ru/if-there-would-be-an-5fe28d68"
   },
+  "/image-demoiring-with-image-classification-68c467dc": {
+    "answered_at_utc": "2026-12-22T15:57:26.293Z",
+    "first_seen_utc": "2026-12-22T15:58:37Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s11760-023-02673-1",
+        "title": "Multi-channel deep image prior for image denoising",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/ic3it66137.2025.11341528",
+        "title": "Low Light Image Enhancement using Deep Learning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/tcsvt.2023.3237810",
+        "title": "Progressive Moire Removal and Texture Complementation for Image Demoireing",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11760-023-02779-6",
+        "title": "Hir-net: a simple and effective heterogeneous image restoration network",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00138-023-01421-2",
+        "title": "When dual contrastive learning meets disentangled features for unpaired image deraining",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11042-022-13489-5",
+        "title": "HDRD-Net: High-resolution detail-recovering image deraining network",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/iccv.2019.00251",
+        "title": "Mop Moiré Patterns Using MopNet",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.patcog.2021.107970",
+        "title": "Improved multi-scale dynamic feature encoding network for image demoiréing",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/tcsvt.2020.2969984",
+        "title": "Recaptured Screen Image Demoiréing",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s11042-023-16724-9",
+        "title": "Mutually guided learning of global semantics and local representations for image restoration",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.ins.2019.12.001",
+        "title": "Removing moiré patterns from single images",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s11760-023-02649-1",
+        "title": "Dual-task complementary networks for single-image deraining",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/icme51207.2021.9428091",
+        "title": "Image Demoiréing with a Dual-Domain Distilling Network",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/icip49359.2023.10222647",
+        "title": "A Contrastive Learning Approach for Screenshot Demoiréing",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/tip.2022.3232232",
+        "title": "Doing More With Moiré Pattern Detection in Digital Photos",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/tfuzz.2024.3512864",
+        "title": "Adaptive Fuzzy Degradation Perception Based on CLIP Prior for All-in-One Image Restoration",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Image demoiréing with image classification priors",
+      "Demoiréing of camera-captured images using deep learning",
+      "Moiré pattern removal from display-captured photographs with convolutional neural network",
+      "semantic classification priors to guide image demoiréing restoration network",
+      "how can classification priors improve demoiréing by distinguishing image content categories",
+      "ultra-high-definition image demoiréing benchmark dataset and baseline network",
+      "high-resolution moiré pattern removal network FHDe2Net hierarchical",
+      "content-aware image restoration guided by high-level semantic features from a pretrained classifier",
+      "joint classification and moiré removal multi-task network sharing features between recognition and restoration",
+      "moiré pattern removal exploiting scene content recognition prior knowledge to separate moiré from textures",
+      "towards ultra-high-definition image demoiréing efficient network ESDNet",
+      "all-in-one image restoration with a degradation classifier that identifies the degradation type as a prior"
+    ],
+    "question": "Image Demoiréing With Image Classification Priors",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/image-demoiring-with-image-classification-68c467dc"
+  },
   "/in-urban-utility-and-last-0b23364a": {
     "answered_at_utc": "2026-12-22T02:45:06.507Z",
     "first_seen_utc": "2026-12-22T02:54:04Z",
