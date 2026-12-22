@@ -6865,6 +6865,80 @@
     ],
     "url": "https://sci-bot.ru/list-the-neanderthal-and-pre-fb1ac98b"
   },
+  "/magnetocalorics-861aea68": {
+    "answered_at_utc": "2026-12-22T22:11:10.907Z",
+    "first_seen_utc": "2026-12-22T22:32:23Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.pmatsci.2017.10.005",
+        "title": "Magnetocaloric effect: From materials research to refrigeration devices",
+        "year": 2018
+      },
+      {
+        "doi": "10.1088/1361-6463/50/5/053002",
+        "title": "Magnetocaloric materials for energy efficient cooling",
+        "year": 2017
+      },
+      {
+        "doi": "10.1146/annurev-matsci-062910-100356",
+        "title": "The Magnetocaloric Effect and Magnetic Refrigeration Near Room Temperature: Materials and Models",
+        "year": 2012
+      },
+      {
+        "doi": "10.1002/aenm.201903741",
+        "title": "Energy Applications of Magnetocaloric Materials",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s44189-023-00021-z",
+        "title": "Introduction to magnetic refrigeration: magnetocaloric materials",
+        "year": 2023
+      },
+      {
+        "doi": "10.1002/aenm.202470086",
+        "title": "Advanced Magnetocaloric Materials for Energy Conversion: Recent Progress, Opportunities, and Perspective (Adv. Energy Mater. 21/2024)",
+        "year": 2024
+      },
+      {
+        "doi": "10.1557/jmr.2018.352",
+        "title": "Magnetocaloric materials: From micro- to nanoscale",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.rser.2020.110247",
+        "title": "Review on the developments of active magnetic regenerator refrigerators – Evaluated by performance",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.ijrefrig.2020.11.015",
+        "title": "A magnetic wine cooler prototype",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41467-021-21234-z",
+        "title": "High-efficiency magnetic refrigeration using holmium",
+        "year": 2021
+      },
+      {
+        "doi": "10.1002/adfm.202402513",
+        "title": "Exploring Magnetocaloric Materials for Sustainable Refrigeration near Hydrogen Gas Liquefaction Temperature",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "magnetocaloric effect and magnetic refrigeration materials review",
+      "recent advances in magnetocaloric materials and magnetic cooling devices 2024",
+      "magnetic refrigerator prototype active magnetic regenerator cooling power coefficient of performance record",
+      "magnetocaloric materials for hydrogen liquefaction cooling applications"
+    ],
+    "question": "magnetocalorics",
+    "topics": [
+      "Physics",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/magnetocalorics-861aea68"
+  },
   "/make-a-introduction-for-essay-bd818255": {
     "answered_at_utc": "2026-12-22T13:07:37.286Z",
     "first_seen_utc": "2026-12-22T13:18:36Z",
@@ -8324,6 +8398,121 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/review-the-peer-reviewed-literature-0904e719"
+  },
+  "/risks-posed-by-ai-generated-d544308c": {
+    "answered_at_utc": "2026-12-22T22:20:09.015Z",
+    "first_seen_utc": "2026-12-22T22:32:23Z",
+    "lang": "pt",
+    "papers": [
+      {
+        "doi": "10.1016/j.ecoinf.2025.103443",
+        "title": "Balancing accessibility and security: Safeguarding citizen-sourced biodiversity data in the age of AI and open-sourced software",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/ele.14397",
+        "title": "How widespread use of generative\n                    <scp>AI</scp>\n                    for images and video can affect the environment and the science of ecology",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s42256-023-00690-w",
+        "title": "Addressing the harms of AI-generated inauthentic content",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/d41586-024-03542-8",
+        "title": "AI-generated images threaten science — here’s how researchers hope to spot them",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.patter.2020.100116",
+        "title": "AI Naturalists Might Hold the Key to Unlocking Biodiversity Data in Social Media Imagery",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41559-024-02623-1",
+        "title": "Generative AI as a tool to accelerate the field of ecology",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s44358-025-00022-3",
+        "title": "Harnessing artificial intelligence to fill global shortfalls in biodiversity knowledge",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/10508422.2025.2518270",
+        "title": "Bots, scammers, and fraudulent responders: a year of disrupted data collection",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/d41586-024-02355-z",
+        "title": "AI produces gibberish when trained on too much AI-generated data",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/d41586-025-01661-4",
+        "title": "Web-scraping AI bots cause disruption for scientific databases and journals",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.patter.2022.100509",
+        "title": "Deepfakes: A new threat to image fabrication in scientific publications?",
+        "year": 2022
+      },
+      {
+        "doi": "10.1145/2818048.2820063",
+        "title": "Community-based Data Validation Practices in Citizen Science",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.ecoinf.2025.103278",
+        "title": "Challenges of passive citizen science in ecology within a shifting social media landscape",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/ele.14311",
+        "title": "Conserve the open media ecosystem! Legal and ethical considerations when using online repositories for\n                    <scp>AI</scp>\n                    training in ecological research",
+        "year": 2023
+      },
+      {
+        "doi": "10.3390/su13148087",
+        "title": "The Partnership of Citizen Science and Machine Learning: Benefits, Risks, and Future Challenges for Engagement, Data Collection, and Data Quality",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41565-025-02009-9",
+        "title": "The rising danger of AI-generated images in nanomaterials science and what we can do about it",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/lsp.2020.2988199",
+        "title": "Amphibian Sounds Generating Network Based on Adversarial Learning",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s42256-026-01178-z",
+        "title": "On the troubling rise of generative AI suspicion in academic publishing",
+        "year": 2026
+      }
+    ],
+    "queries": [
+      "Risks of AI-generated images and deepfakes for citizen science biodiversity data repositories",
+      "AI-generated synthetic bird sounds and audio deepfakes threaten acoustic biodiversity monitoring and citizen science",
+      "Data quality and verification of iNaturalist observations flagged as captive or AI-generated and implications for GBIF species distribution modelling",
+      "Content authenticity provenance watermarking standards to detect AI-generated wildlife photographs in ecological research",
+      "Data poisoning and fraudulent submissions of fabricated species observations to crowdsourced biodiversity databases",
+      "Synthetic animal vocalizations generated by AI can contaminate passive acoustic monitoring datasets and deceive bird sound classifiers",
+      "How community identifiers verify photographic evidence on iNaturalist and the vulnerability of research-grade data to fabricated images",
+      "Large language models hallucinate non-existent species names and fabricated biodiversity records",
+      "iEcology risks and threats of using digital data from online sources for ecological research including misinformation and data misuse",
+      "Generative models synthesize realistic bird songs and frog calls raising concerns for acoustic archives and soundscape monitoring"
+    ],
+    "question": "Risks posed by AI-generated and AI-manipulated images, audio, and video to citizen science platforms and open biodiversity data repositories",
+    "topics": [
+      "Computer science",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/risks-posed-by-ai-generated-d544308c"
   },
   "/role-act-as-an-academic-c439b2dc": {
     "answered_at_utc": "2026-12-22T01:42:41.940Z",
@@ -10741,6 +10930,97 @@
       "Economics"
     ],
     "url": "https://sci-bot.ru/what-do-you-know-about-3414cbeb"
+  },
+  "/what-human-ailments-have-now-5a861f8f": {
+    "answered_at_utc": "2026-12-22T22:24:14.267Z",
+    "first_seen_utc": "2026-12-22T22:32:23Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.7326/0003-4819-125-10-199611150-00010",
+        "title": "Are All Diseases Infectious?",
+        "year": 1996
+      },
+      {
+        "doi": "10.1038/s41582-023-00775-5",
+        "title": "Epstein–Barr virus as a leading cause of multiple sclerosis: mechanisms and implications",
+        "year": 2023
+      },
+      {
+        "doi": "10.1126/sciadv.aau3333",
+        "title": "Porphyromonas gingivalis\n                    in Alzheimer’s disease brains: Evidence for disease causation and treatment with small-molecule inhibitors",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.tim.2022.08.010",
+        "title": "Fusobacterium nucleatum, a key pathogenic factor and microbial biomarker for colorectal cancer",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/cei.13223",
+        "title": "Enterovirus infection and type 1 diabetes: unraveling the crime scene",
+        "year": 2018
+      },
+      {
+        "doi": "10.1093/jnci/djae185",
+        "title": "Expanding the list of cancers recognized to be caused by infectious agents",
+        "year": 2024
+      },
+      {
+        "doi": "10.1002/trc2.12119",
+        "title": "Herpesvirus infections, antiviral treatment, and the risk of dementia—a registry‐based cohort study in Sweden",
+        "year": 2021
+      },
+      {
+        "doi": "10.3390/jcm8091309",
+        "title": "Rheumatoid Arthritis-Associated Mechanisms of Porphyromonas gingivalis and Aggregatibacter actinomycetemcomitans",
+        "year": 2019
+      },
+      {
+        "doi": "10.1093/schbul/sby082",
+        "title": "Toxoplasma gondii: Biological Parameters of the Connection to Schizophrenia",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41568-023-00594-2",
+        "title": "Bacteria in cancer initiation, promotion and progression",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41366-021-00805-6",
+        "title": "Adenovirus 36 prevalence and association with human obesity: a systematic review",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/s2213-8587(22)00324-2",
+        "title": "Diabetes after SARS-CoV-2 infection",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Which human diseases previously considered non-infectious have now been shown to be caused by bacteria or viruses?",
+      "Epstein-Barr virus infection as a cause of multiple sclerosis",
+      "Porphyromonas gingivalis gingipains and Alzheimer's disease pathogenesis",
+      "Fusobacterium nucleatum role in colorectal cancer development and progression",
+      "Merkel cell polyomavirus causes Merkel cell carcinoma discovery of human tumor virus",
+      "group A streptococcal infection and PANDAS pediatric autoimmune neuropsychiatric disorders tics OCD",
+      "enterovirus infection triggers type 1 diabetes beta cell destruction evidence",
+      "Chlamydia pneumoniae infection and atherosclerosis cardiovascular disease causality evidence",
+      "proportion of human cancers attributable to infectious agents oncogenic viruses bacteria",
+      "herpes simplex virus type 1 infection and risk of Alzheimer's disease antiviral treatment",
+      "periodontal pathogen Porphyromonas gingivalis citrullination and rheumatoid arthritis etiology",
+      "infectious agents as causes of chronic non-communicable diseases neurodegeneration autoimmunity review",
+      "human tumor microbiome composed of tumor-type specific intracellular bacteria",
+      "Zika virus infection causes congenital microcephaly and Guillain-Barre syndrome newly recognized",
+      "Toxoplasma gondii infection and risk of schizophrenia and psychiatric disorders",
+      "human adenovirus 36 infection associated with obesity in humans",
+      "SARS-CoV-2 infection and new onset diabetes mellitus and long COVID sequelae"
+    ],
+    "question": "what human ailments have now been attributed to bacteria or viruses that were not before",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/what-human-ailments-have-now-5a861f8f"
   },
   "/what-is-the-latest-successful-727a3db9": {
     "answered_at_utc": "2026-12-22T10:02:27.995Z",
