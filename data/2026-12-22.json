@@ -1719,6 +1719,117 @@
     ],
     "url": "https://sci-bot.ru/if-i-want-to-make-2f545783"
   },
+  "/if-there-would-be-an-5fe28d68": {
+    "answered_at_utc": "2026-12-22T08:07:08.399Z",
+    "first_seen_utc": "2026-12-22T08:16:16Z",
+    "lang": "tr",
+    "papers": [
+      {
+        "doi": "10.4028/www.scientific.net/amm.698.478",
+        "title": "Relationship between Quenching Deformations and Machining Allowance",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s00170-023-11272-w",
+        "title": "Optimization method for rough-finish milling allowance based on depth control of milling affected layer",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/0278-6125(90)90054-l",
+        "title": "Tolerance control in the machining of discrete components",
+        "year": 1990
+      },
+      {
+        "doi": "10.1016/j.proeng.2013.08.175",
+        "title": "Fostering in-process Inspection During Process Planning Using Tolerance Charting",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.procir.2016.10.099",
+        "title": "Research on Machining Allowance Distribution Optimization based on Processing Defect Risk",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s00170-022-10480-0",
+        "title": "Non-uniform machining allowance planning method of thin-walled parts based on the workpiece deformation constraint",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/s0924-0136(00)00782-2",
+        "title": "Interaction of the workpiece material’s technological past and machining parameters on the desired quality of the product surface roughness",
+        "year": 2001
+      },
+      {
+        "doi": "10.2507/ijsimm11(1)1.194",
+        "title": "Evaluation of manufacturing tolerance using a statistical method and experimentation",
+        "year": 2012
+      },
+      {
+        "doi": "10.1080/00207540500050063",
+        "title": "An integrated approach to tolerance synthesis, process selection and machining parameter optimization problems",
+        "year": 2005
+      },
+      {
+        "doi": "10.1179/174951509x466940",
+        "title": "Reducing distortion due to heat treatment by modifying part geometry",
+        "year": 2009
+      },
+      {
+        "doi": "10.1179/030716977803292385",
+        "title": "Heat-treatment distortion in case-carburizing steels",
+        "year": 1977
+      },
+      {
+        "doi": "10.1016/s0007-8506(07)62387-7",
+        "title": "Turning versus Grinding – A Comparison of Surface Integrity Aspects and Attainable Accuracies",
+        "year": 1993
+      },
+      {
+        "doi": "10.1016/s0924-0136(96)02551-4",
+        "title": "Structural alterations in the surface layer during hard machining",
+        "year": 1997
+      },
+      {
+        "doi": "10.1088/1757-899x/709/3/033006",
+        "title": "Model of processing accuracy prediction with consideration of multi-stage process of circular grinding with axial feed",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/00207549308956832",
+        "title": "Development of a framework to automate process planning functions and to determine machining parameters",
+        "year": 1993
+      },
+      {
+        "doi": "10.1016/s0007-8506(07)62733-4",
+        "title": "Operational Dimensions and Tolerances Calculation in CAPP Systems for Precision Manufacturing",
+        "year": 1989
+      },
+      {
+        "doi": "10.1016/s0166-3615(98)00084-0",
+        "title": "CAPP and its integration with tolerance charts for machining of aircraft components",
+        "year": 1999
+      }
+    ],
+    "queries": [
+      "How should machining tolerances and stock allowance be allocated between rough and finish machining when a heat treatment operation is inserted between them?",
+      "Economic accuracy grades IT tolerance values for rough machining, semi-finishing and finishing operations in process planning",
+      "Allowance for grinding after carburizing and heat treatment to remove decarburized layer and distortion in gear manufacturing process",
+      "Calculation of machining allowance taking into account heat treatment deformation distortion and decarburized layer depth before finishing",
+      "Designing a machining process route where heat treatment is placed between rough machining and finish machining, and how this changes the precision grade assigned to roughing",
+      "Typical achievable tolerance grades and surface roughness for turning milling grinding operations used for tolerance selection in process planning",
+      "Heat treatment distortion of steel parts and how much machining stock must be left to correct distortion during subsequent finishing",
+      "What accuracy grades in IT system and roughness values can be economically achieved by rough turning, semi-finish turning, finish turning and grinding",
+      "Calculation of minimum intermediate machining allowance from surface layer defects depth, spatial deviation and previous operation tolerance",
+      "Decarburized and oxidized surface layer depth after annealing and hardening that must be removed by subsequent machining",
+      "Decision rules for selecting the number of machining stages (rough, semi-finish, finish) and the accuracy grade of each stage in process planning",
+      "Typical process capability data table for machining operations giving tolerance grade and roughness used in computer-aided process planning"
+    ],
+    "question": "if there would be an aditional treatement operation before finish operation, what would be the right tolerances for rough machining operation",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/if-there-would-be-an-5fe28d68"
+  },
   "/in-urban-utility-and-last-0b23364a": {
     "answered_at_utc": "2026-12-22T02:45:06.507Z",
     "first_seen_utc": "2026-12-22T02:54:04Z",
