@@ -909,6 +909,100 @@
     ],
     "url": "https://sci-bot.ru/biography-of-the-consul-william-e248a3c8"
   },
+  "/calculate-greens-function-and-local-3020f663": {
+    "answered_at_utc": "2026-12-22T23:34:29.842Z",
+    "first_seen_utc": "2026-12-22T23:41:55Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1103/physrevb.84.235303",
+        "title": "Topological insulator ribbon: Surface states and dynamical response",
+        "year": 2011
+      },
+      {
+        "doi": "10.1088/1367-2630/16/6/063022",
+        "title": "Probing the wavefunction of the surface states in Bi2Se3topological insulator: a realistic tight-binding approach",
+        "year": 2014
+      },
+      {
+        "doi": "10.1088/2399-6528/aad9ec",
+        "title": "Bi2Se3 topological insulator quantum wires",
+        "year": 2018
+      },
+      {
+        "doi": "10.1103/physrevb.101.115405",
+        "title": "Surface Green's functions and boundary modes using impurities: Weyl semimetals and topological insulators",
+        "year": 2020
+      },
+      {
+        "doi": "10.1103/physrevb.110.085301",
+        "title": "Local density of state oscillations in laterally heterostructured topological insulator–semiconductor systems",
+        "year": 2024
+      },
+      {
+        "doi": "10.1103/physrevmaterials.8.084204",
+        "title": "Low-energy modeling of three-dimensional topological insulator nanostructures",
+        "year": 2024
+      },
+      {
+        "doi": "10.1002/pssb.202000066",
+        "title": "Quantum Transport in Nanostructures of 3D Topological Insulators",
+        "year": 2020
+      },
+      {
+        "doi": "10.1103/physrevb.84.195425",
+        "title": "Low-velocity anisotropic Dirac fermions on the side surface of topological insulators",
+        "year": 2011
+      },
+      {
+        "doi": "10.1007/s10825-013-0458-7",
+        "title": "The recursive Green’s function method for graphene",
+        "year": 2013
+      },
+      {
+        "doi": "10.1103/physrevb.83.075439",
+        "title": "Scattering from surface step edges in strong topological insulators",
+        "year": 2011
+      },
+      {
+        "doi": "10.1103/physrevb.95.155403",
+        "title": "Experimental search for one-dimensional edge states at surface steps of the topological insulator \n<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><mml:mrow><mml:msub><mml:mi>Bi</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:msub><mml:mi>Se</mml:mi><mml:mn>3</mml:mn></mml:msub></mml:mrow></mml:math>\n: Distinguishing between effects and artifacts",
+        "year": 2017
+      },
+      {
+        "doi": "10.1103/physrevb.82.045122",
+        "title": "Model Hamiltonian for topological insulators",
+        "year": 2010
+      },
+      {
+        "doi": "10.1103/physrevb.86.081303",
+        "title": "Surface states of topological insulators",
+        "year": 2012
+      }
+    ],
+    "queries": [
+      "Green's function calculation of local density of states at the surface and edges of a Bi2Te3 topological insulator ribbon",
+      "recursive Green's function method for local density of states of topological insulator nanoribbon edge states",
+      "tight-binding model calculation of edge states and local density of states in Bi2Te3 nanoribbons",
+      "surface state Dirac cone and local density of states of Bi2Se3 and Bi2Te3 topological insulator thin films",
+      "quantized conductance through topological surface states of a Bi2Se3 nanoribbon computed with the Landauer-Büttiker Green's function formalism",
+      "scanning tunneling spectroscopy of local density of states at the edges and corners of topological insulator nanostructures",
+      "surface Green's function approach for semiconducting slab and the local density of states on the lateral surfaces of a topological insulator",
+      "model Hamiltonian for Bi2Te3 and Bi2Se3 topological insulators with parameters for the surface Dirac cone",
+      "helical edge states of a Bi2Te3 thin film quantum spin Hall insulator and their local density of states",
+      "spectral function and local density of states of a Bi2Te3 slab and ribbon from a discretized tight-binding Hamiltonian",
+      "quantum transport and local density of states in topological insulator nanowires with surface disorder using Green function methods",
+      "spatial distribution of the local density of states on the facets and corners of a rectangular topological insulator nanowire",
+      "iterative decimation algorithm for computing surface Green's function and surface density of states of a semi-infinite layered crystal",
+      "observation of one-dimensional topological edge channels in Bi2Te3 and Bi2Se3 nanostructures by tunneling spectroscopy"
+    ],
+    "question": "calculate Green's function and local density of states at the surface and edges of the Bi2Te3 ribbon",
+    "topics": [
+      "Physics",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/calculate-greens-function-and-local-3020f663"
+  },
   "/cardiometabolic-cluster-pattern-7f0857f7": {
     "answered_at_utc": "2026-12-22T10:27:42.883Z",
     "first_seen_utc": "2026-12-22T10:36:30Z",
@@ -9305,6 +9399,101 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/running-an-llm-on-imx8mm-48075823"
+  },
+  "/stefan-one-phase-problem-fuzzy-901ef8fd": {
+    "answered_at_utc": "2026-12-22T23:38:10.392Z",
+    "first_seen_utc": "2026-12-22T23:41:55Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1007/s10559-023-00560-8",
+        "title": "Identification of the Boundary Mode in one Thermal Problem Based on the Single-Phase Stefan Model",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s40314-024-02852-x",
+        "title": "A numerical approach to fuzzy partial differential equations with interactive fuzzy values: application to the heat equation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/104077999275956",
+        "title": "NUMERICAL SOLUTION OF SINGLE-PHASE STEFAN PROBLEM USING A FICTITIOUS MATERIAL",
+        "year": 1999
+      },
+      {
+        "doi": "10.2991/jnmp.2002.9.4.5",
+        "title": "On a One-Phase Stefan Problem in Nonlinear Conduction",
+        "year": 2002
+      },
+      {
+        "doi": "10.1155/2015/874931",
+        "title": "On Fuzzy Solutions for Diffusion Equation",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.ins.2025.122423",
+        "title": "Solutions to the fuzzy heat equation and the fuzzy wave equation in the space of strongly linearly correlated fuzzy numbers",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.nonrwa.2022.103591",
+        "title": "Determination of unknown thermal coefficients in a non-classical Stefan problem",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.finel.2025.104474",
+        "title": "Temperature response bounds analysis for heat conduction problems with spatial uncertainties",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.aej.2020.05.003",
+        "title": "Evaluation of one dimensional fuzzy fractional partial differential equations",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.cnsns.2011.07.005",
+        "title": "Solving fuzzy fractional differential equations by fuzzy Laplace transforms",
+        "year": 2012
+      },
+      {
+        "doi": "10.1137/110852474",
+        "title": "Two Phase Stefan Problem with Boundary Temperature Conditions: An Analytical Approach",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.cam.2023.115270",
+        "title": "Analytic and numeric solutions of moving boundary problems",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10700-023-09418-2",
+        "title": "On uncertain partial differential equations",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s40819-023-01494-7",
+        "title": "Fuzzy Parametric Behavior for the Flow of MHD Williamson Nanofluid with Melting Heat Transfer Boundary Condition",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "fuzzy one-phase Stefan problem solution with fuzzy boundary conditions",
+      "fuzzy fractional Stefan problem numerical solution moving boundary",
+      "solving the Stefan problem with fuzzy parameters uncertain latent heat fuzzy numbers",
+      "fuzzy free boundary problem phase change fuzzy similarity solution Neumann",
+      "inverse Stefan problem estimating unknown boundary heat flux using fuzzy inference system",
+      "uncertain thermophysical properties moving boundary heat conduction alpha-cut interval approach melting",
+      "fuzzy Stefan problem solution using fuzzy numbers for the interface position and temperature",
+      "uncertainty quantification of the Stefan phase change problem with random thermophysical parameters",
+      "fuzzy logic control of the moving interface position in a phase change melting process",
+      "fuzzy fractional diffusion equation with fuzzy initial condition solved by fuzzy Laplace transform"
+    ],
+    "question": "stefan one phase problem fuzzy",
+    "topics": [
+      "Mathematics",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/stefan-one-phase-problem-fuzzy-901ef8fd"
   },
   "/superoxide-solution-in-peritoneal-lavage-c0d2d37a": {
     "answered_at_utc": "2026-12-22T03:42:23.421Z",
