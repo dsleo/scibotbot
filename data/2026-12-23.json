@@ -1047,6 +1047,85 @@
     ],
     "url": "https://sci-bot.ru/all-predators-of-myliobatis-aquila-a7b774e8"
   },
+  "/analyze-existing-peer-reviewed-research-3a2e05f5": {
+    "answered_at_utc": "2026-12-23T10:04:13.646Z",
+    "first_seen_utc": "2026-12-23T10:54:39Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41577-023-00904-7",
+        "title": "The immunology of long COVID",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s15010-024-02386-8",
+        "title": "Towards an understanding of physical activity-induced post-exertional malaise: Insights into microvascular alterations and immunometabolic interactions in post-COVID condition and myalgic encephalomyelitis/chronic fatigue syndrome",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.lanepe.2024.101161",
+        "title": "Efficacy of repeated immunoadsorption in patients with post-COVID myalgic encephalomyelitis/chronic fatigue syndrome and elevated β2-adrenergic receptor autoantibodies: a prospective cohort study",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.molmed.2024.02.003",
+        "title": "Unravelling shared mechanisms: insights from recent ME/CFS research to illuminate long COVID pathologies",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.cell.2023.09.013",
+        "title": "Serotonin reduction in post-acute sequelae of viral infection",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/21641846.2025.2455876",
+        "title": "Stellate Ganglion Block reduces symptoms of SARS-CoV-2-induced ME/CFS: A prospective cohort pilot study",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.chest.2023.03.049",
+        "title": "Exercise Pathophysiology in Myalgic Encephalomyelitis/Chronic Fatigue Syndrome and Postacute Sequelae of SARS-CoV-2",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41598-024-53091-3",
+        "title": "Long term outcomes of hyperbaric oxygen therapy in post covid condition: longitudinal follow-up of a randomized controlled trial",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.clinthera.2023.12.009",
+        "title": "Low-dose Naltrexone Improves post–COVID-19 condition Symptoms",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.bbih.2026.101187",
+        "title": "Immunoglobulin G complexes from post-infectious ME/CFS, including post-COVID ME/CFS disrupt cellular energetics and alter inflammatory marker secretion",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/s41590-024-01759-3",
+        "title": "Alterations of iron homeostasis as a potential druggable driver of long COVID",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Pathophysiological mechanisms of Long COVID: persistent inflammation, microclots, autoantibodies and mitochondrial dysfunction",
+      "Myalgic encephalomyelitis chronic fatigue syndrome metabolic and mitochondrial dysfunction mechanisms of exercise intolerance",
+      "Autoantibodies against G-protein coupled receptors in ME/CFS and post-COVID syndrome and the effect of immunoadsorption",
+      "Itaconate shunt hypothesis and metabolic trap of tryptophan metabolism in ME/CFS and long COVID",
+      "Serotonin reduction in post-acute sequelae of viral infection through interferon-induced inflammation and vagal dysfunction",
+      "Stellate ganglion block and transcutaneous vagus nerve stimulation for autonomic dysfunction in long COVID and ME/CFS",
+      "Pyridostigmine neurovascular dysregulation and exercise intolerance in ME/CFS and long COVID randomized controlled trial",
+      "Hyperbaric oxygen therapy for long COVID fatigue and cognitive symptoms randomized sham-controlled trial",
+      "Low-dose naltrexone for long COVID and ME/CFS clinical trials targeting neuroinflammation and microglia",
+      "Fibrinaloid microclots and anticoagulation or fibrinolytic therapy in long COVID: evidence and therapeutic implications"
+    ],
+    "question": "Analyze existing peer-reviewed research on post-infectious syndromes—specifically Long COVID, ME/CFS, and post-viral fatigue. Identify shared underlying biological bottlenecks across different organ systems. Based on this cross-condition synthesis, what would a previously unexplored, multimodal treatment protocol look like that integrates targeted pharmacotherapy with physiological, metabolic, or neuromodulatory interventions?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/analyze-existing-peer-reviewed-research-3a2e05f5"
+  },
   "/are-pyrazine-25-bisolates-a-7341f83a": {
     "answered_at_utc": "2026-12-23T09:18:41.928Z",
     "first_seen_utc": "2026-12-23T10:02:45Z",
@@ -1305,6 +1384,89 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/can-proton-intercalation-andor-proton-14c2e8b6"
+  },
+  "/can-you-do-potentiometric-titrations-1956381e": {
+    "answered_at_utc": "2026-12-23T10:50:52.987Z",
+    "first_seen_utc": "2026-12-23T10:54:39Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/cb400340k",
+        "title": "Reduction of Human Defensin 5 Affords a High-Affinity Zinc-Chelating Peptide",
+        "year": 2013
+      },
+      {
+        "doi": "10.1074/jbc.m112.367995",
+        "title": "Functional Determinants of Human Enteric α-Defensin HD5",
+        "year": 2012
+      },
+      {
+        "doi": "10.1002/jmr.2398",
+        "title": "Zinc(II) complexation by some biologically relevant pH buffers",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/s0003-2697(03)00281-1",
+        "title": "Spectropotentiometric analysis of metal binding to structural zinc-binding sites: accounting quantitatively for pH and metal ion buffering effects",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/s0006-3495(01)75980-2",
+        "title": "pH Corrections and Protein Ionization in Water/Guanidinium Chloride",
+        "year": 2001
+      },
+      {
+        "doi": "10.1271/bbb1961.54.2157",
+        "title": "Evidence of a urea-induced sulfhydryl oxidation reaction in proteins.",
+        "year": 1990
+      },
+      {
+        "doi": "10.1016/s0277-5387(00)80977-8",
+        "title": "Potentiometric investigation of sparingly soluble metal-ligand systems using metal-ion buffers",
+        "year": 1982
+      },
+      {
+        "doi": "10.1093/mtomcs/mfad061",
+        "title": "Differentiated Zn(II) binding affinities in animal, plant, and bacterial metallothioneins define their zinc buffering capacity at physiological pZn",
+        "year": 2023
+      },
+      {
+        "doi": "10.1002/hlca.19930760133",
+        "title": "Zine Complexes of Cysteine, Histidine, and Derivatives Thereof: Potentiometric determination of their compositions and stabilities",
+        "year": 1993
+      },
+      {
+        "doi": "10.1016/j.febslet.2006.12.036",
+        "title": "Structure‐dependent functional properties of human defensin 5",
+        "year": 2007
+      }
+    ],
+    "queries": [
+      "potentiometric titration of human alpha-defensin in urea to determine cysteine thiol pKa values",
+      "zinc binding to human alpha-defensin HNP-1 HD5 coordination",
+      "human defensin HD5 zinc binding site histidine cysteine metal coordination innate immunity",
+      "potentiometric pH titration of metallothionein in urea denaturing conditions thiol deprotonation zinc binding constants",
+      "effect of urea on the pKa values of cysteine thiols and histidine in proteins cosolvent perturbation of ionization constants",
+      "potentiometric titration stability constants zinc cysteine-rich peptide competing ligand buffer pH titration methodology",
+      "human neutrophil peptide HNP1 reduced form metal binding zinc coordination Nolan defensin",
+      "potentiometric titration apometallothionein thiol pKa zinc binding constants pH titration cysteine clusters",
+      "reduced human defensin thiolate zinc cluster stoichiometry ESI-MS metal binding redox host defense peptide",
+      "potentiometric pH titration protein in guanidine hydrochloride or urea to measure buried ionizable groups pKa determination",
+      "potentiometric determination of zinc binding constants of cysteine-rich peptides using competing ligands at low concentration",
+      "determining very high stability constants of metal complexes by pH-metric titration with auxiliary competing ligand metal ion buffer",
+      "cyanate formation from aqueous urea solutions carbamylation of proteins thiols artefact alkaline pH",
+      "thermodynamic stability constants of zinc cysteine and histidine model complexes potentiometric titration log beta Zn-thiolate",
+      "zinc binding affinity of cysteine-rich protein domains determined by potentiometric titration and competition zinc buffering capacity",
+      "thiol ionization pKa of cysteine in aqueous urea mixtures solvent effect",
+      "metal binding by human defensins host defense peptides zinc sequestration review Nolan",
+      "reduced linear defensin analogue aggregation poor solubility disulfide bond deletion unfolding"
+    ],
+    "question": "can you do potentiometric titrations of alfa defensines (human) that are unbridged and not soluble in water (maybe in urea)? Can you maseure their zinc(ii) complexes that way?",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/can-you-do-potentiometric-titrations-1956381e"
   },
   "/can-you-provide-me-with-3921629e": {
     "answered_at_utc": "2026-12-23T03:53:38.710Z",
@@ -3094,6 +3256,70 @@
     ],
     "url": "https://sci-bot.ru/is-there-any-paper-study-b8e7bbe3"
   },
+  "/la-reproduction-fusionnelle-chez-les-3560d58d": {
+    "answered_at_utc": "2026-12-23T10:08:02.943Z",
+    "first_seen_utc": "2026-12-23T10:54:39Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1643/ci-13-035",
+        "title": "Sexual Parasitism in the Deep-sea Ceratioid Anglerfish Centrophryne spinulosa Regan and Trewavas (Lophiiformes: Centrophrynidae)",
+        "year": 2013
+      },
+      {
+        "doi": "10.2307/1443462",
+        "title": "Dimorphism, Parasitism and Sex: Reproductive Strategies among Deepsea Ceratioid Anglerfishes",
+        "year": 1976
+      },
+      {
+        "doi": "10.1016/j.cub.2024.04.077",
+        "title": "Deep sea evolution: Glowing lures, parasitic males and rapid speciation in anglerfishes",
+        "year": 2024
+      },
+      {
+        "doi": "10.1643/0045-8511(2007)7[1:prodao]2.0.co;2",
+        "title": "Phylogenetic Relationships of Deep-sea Anglerfishes of the Suborder Ceratioidei (Teleostei: Lophiiformes) Based on Morphology",
+        "year": 2007
+      },
+      {
+        "doi": "10.1038/s41559-024-02586-3",
+        "title": "Reduced evolutionary constraint accompanies ongoing radiation in deep-sea anglerfishes",
+        "year": 2024
+      },
+      {
+        "doi": "10.1126/science.aaz9445",
+        "title": "The immunogenetics of sexual parasitism",
+        "year": 2020
+      },
+      {
+        "doi": "10.1046/j.1463-6395.2000.00062.x",
+        "title": "Histology of the fusion area between the parasitic male and the female in the deep‐sea anglerfish Neoceratias spinifer Pappenheim, 1914 (Teleostei, Ceratioidei)",
+        "year": 2000
+      },
+      {
+        "doi": "10.1007/s10228-005-0286-2",
+        "title": "Dimorphism, parasitism, and sex revisited: modes of reproduction among deep-sea ceratioid anglerfishes (Teleostei: Lophiiformes)",
+        "year": 2005
+      }
+    ],
+    "queries": [
+      "le parasitisme sexuel et la fusion des mâles chez les poissons abyssaux Lophiiformes Ceratioidea",
+      "comment les baudroies des grands fonds tolèrent immunitairement les tissus du mâle fusionné à la femelle",
+      "génomique de l'immunité et perte des gènes de l'immunité adaptative chez les baudroies abyssales parasites sexuels",
+      "histoire évolutive du parasitisme sexuel chez les poissons Lophiiformes et évolution des familles de Ceratioidei",
+      "les innovations génomiques et la dégradation du système immunitaire ont permis la radiation des baudroies dans l'océan profond",
+      "perte de gènes de l'immunité adaptative RAG1 et MHC chez les baudroies à parasitisme sexuel",
+      "immunogénétique du parasitisme sexuel chez les baudroies des profondeurs chromosomes MHC et recombinaison V(D)J",
+      "les innovations synergiques ont permis la radiation adaptative des baudroies Ceratioidei dans l'océan profond ouvert",
+      "comment les mâles nains des baudroies abyssales localisent les femelles grâce aux organes olfactifs et aux phéromones",
+      "histologie du site d'attache du mâle parasite et fusion des tissus épidermiques chez la baudroie des profondeurs"
+    ],
+    "question": "la reproduction fusionnelle chez les lophiiforme (shortnote) et bibliographie",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/la-reproduction-fusionnelle-chez-les-3560d58d"
+  },
   "/learning-strategies-that-integrate-themes-b76035e8": {
     "answered_at_utc": "2026-12-23T05:46:50.066Z",
     "first_seen_utc": "2026-12-23T05:53:22Z",
@@ -4866,6 +5092,109 @@
     ],
     "url": "https://sci-bot.ru/slr-synthesis-on-classroom-discussion-8382f823"
   },
+  "/summarize-current-status-of-proposed-49498d9a": {
+    "answered_at_utc": "2026-12-23T10:13:09.689Z",
+    "first_seen_utc": "2026-12-23T10:54:39Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/s2214-109x(24)00213-4",
+        "title": "Aligning meta-regression analyses of cost-effectiveness evidence to policy makers' needs",
+        "year": 2024
+      },
+      {
+        "doi": "10.1186/s13643-020-01536-x",
+        "title": "Challenges in synthesising cost-effectiveness estimates",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.healthpol.2022.03.001",
+        "title": "Incremental net benefit of whole genome sequencing for newborns and children with suspected genetic disorders: Systematic review and meta-analysis of cost-effectiveness evidence",
+        "year": 2022
+      },
+      {
+        "doi": "10.1111/j.1524-4733.2008.00489.x",
+        "title": "Transferability of Economic Evaluations Across Jurisdictions: ISPOR Good Research Practices Task Force Report",
+        "year": 2009
+      },
+      {
+        "doi": "10.1186/s12913-022-07595-1",
+        "title": "Meta-analysis of economic evaluation studies: data harmonisation and methodological issues",
+        "year": 2022
+      },
+      {
+        "doi": "10.1186/s12913-015-1230-4",
+        "title": "Using meta-regression analyses in addition to conventional systematic review methods to examine the variation in cost-effectiveness results – a case study",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/s2214-109x(24)00181-5",
+        "title": "Cost-effectiveness of interventions for HIV/AIDS, malaria, syphilis, and tuberculosis in 128 countries: a meta-regression analysis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1186/1471-2288-14-139",
+        "title": "Comparative efficiency research (COMER): meta-analysis of cost-effectiveness studies",
+        "year": 2014
+      },
+      {
+        "doi": "10.1136/bmj.322.7302.1596",
+        "title": "Summarising economic evaluations in systematic reviews: a new approach",
+        "year": 2001
+      },
+      {
+        "doi": "10.1177/0272989x13487257",
+        "title": "Evidence Synthesis for Decision Making 6",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/s40258-025-00963-y",
+        "title": "Machine Learning-Assisted Health Economics and Policy Reviews: A Comparative Assessment",
+        "year": 2025
+      },
+      {
+        "doi": "10.1002/jrsm.1342",
+        "title": "Systematic reviews of health economic evaluations: A structured analysis of characteristics and methods applied",
+        "year": 2019
+      },
+      {
+        "doi": "10.1002/hec.678",
+        "title": "Something old, something new, something borrowed, something blue: a framework for the marriage of health econometrics and cost‐effectiveness analysis",
+        "year": 2002
+      },
+      {
+        "doi": "10.1007/s40273-022-01229-4",
+        "title": "Living Health Technology Assessment: Issues, Challenges and Opportunities",
+        "year": 2023
+      },
+      {
+        "doi": "10.5694/j.1326-5377.1990.tb136983.x",
+        "title": "Meta‐analysis: its importance in cost‐effectiveness studies",
+        "year": 1990
+      }
+    ],
+    "queries": [
+      "Methodological approaches for meta-analysis of cost-effectiveness analyses",
+      "Bayesian hierarchical meta-analysis of costs and effects from economic evaluations using net monetary benefit",
+      "How can incremental cost-effectiveness ratios from multiple studies be statistically pooled in a meta-analysis?",
+      "Methods for synthesising evidence on cost-effectiveness in systematic reviews of health technologies",
+      "Extending network meta-analysis to incorporate cost-effectiveness and costs of alternative treatments",
+      "ISPOR good practices task force critical appraisal of systematic reviews reporting costs and cost-effectiveness outcomes",
+      "Meta-regression of published cost-effectiveness studies to estimate country-specific incremental cost-effectiveness ratios",
+      "Comparative efficiency research COMER meta-analysis of cost-effectiveness studies incremental net benefit",
+      "Summarising economic evaluations in systematic reviews a new approach using a standardised matrix of cost and effect directions",
+      "Bayesian methods for evidence synthesis in cost-effectiveness analysis combining meta-analysis of effectiveness with cost data",
+      "automated extraction and machine learning for systematic reviews and meta-analysis of health economic evaluations",
+      "Net benefit regression framework for cost-effectiveness analysis of patient-level data and its advantages over incremental cost-effectiveness ratios",
+      "living systematic review and living health technology assessment approaches for continuously updating cost-effectiveness evidence",
+      "estimating cost-effectiveness of multiple competing treatments by combining network meta-analysis of effectiveness with costs and utilities"
+    ],
+    "question": "Summarize current status of proposed methodological approaches for meta-analysis of cost-effectiveness. The results need to update to 2026. Describe each method shortly in chronological order and show how these methods are connected",
+    "topics": [
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/summarize-current-status-of-proposed-49498d9a"
+  },
   "/systme-de-classification-rock-mass-e22d4ddb": {
     "answered_at_utc": "2026-12-23T08:38:56.037Z",
     "first_seen_utc": "2026-12-23T08:44:56Z",
@@ -5319,6 +5648,75 @@
     ],
     "url": "https://sci-bot.ru/typhimurium-fermentation-process-b2f3a9aa"
   },
+  "/ultra-thin-film-from-bioplastic-4f84bde2": {
+    "answered_at_utc": "2026-12-23T10:45:27.795Z",
+    "first_seen_utc": "2026-12-23T10:54:39Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1016/j.rinma.2025.100662",
+        "title": "Fabrication and characterization of corn starch based bioplastic for packaging applications",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.foodhyd.2023.108934",
+        "title": "Biobased ternary films of thermoplastic starch, bacterial nanocellulose and gallic acid for active food packaging",
+        "year": 2023
+      },
+      {
+        "doi": "10.1039/d0sm00876a",
+        "title": "Enzymatically degradable, starch-based layer-by-layer films: application to cytocompatible single-cell nanoencapsulation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.carbpol.2005.09.018",
+        "title": "A novel method for the preparation of starch films and coatings",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.carbpol.2004.03.019",
+        "title": "Influence of thickness on the mechanical properties for starch films",
+        "year": 2004
+      },
+      {
+        "doi": "10.1007/s00289-024-05345-3",
+        "title": "Modulation of starch-based film properties for potential application as coating systems",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ijbiomac.2021.10.206",
+        "title": "Cationized high amylose maize starch films reinforced with borax cross-linked nanocellulose",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jics.2025.101797",
+        "title": "Green starch-based nanocomposite films with improved wetting, water vapor permeability, and stretchable properties",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11694-023-02198-8",
+        "title": "Development and characterization of biodegradable bilayer packaging films based on corn starch-polylactic acid as raw material",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.fbio.2025.107652",
+        "title": "Development of a bilayer starch/chitosan film for food packaging applications",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "ultra-thin bioplastic films prepared from starch and biodegradable polymers for packaging applications",
+      "ultra-thin starch nanofilms with nanometer thickness prepared by spin coating or layer-by-layer assembly",
+      "effect of film thickness on mechanical and barrier properties of starch based films",
+      "starch nanocrystal reinforced biopolymer thin films transparency and oxygen barrier for sustainable coating"
+    ],
+    "question": "ultra-thin film from bioplastic ans starch",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/ultra-thin-film-from-bioplastic-4f84bde2"
+  },
   "/ultracold-atoms-in-traps-fb540996": {
     "answered_at_utc": "2026-12-23T07:20:27.582Z",
     "first_seen_utc": "2026-12-23T07:23:47Z",
@@ -5394,6 +5792,91 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/ultracold-atoms-in-traps-fb540996"
+  },
+  "/what-can-you-tell-me-0febe610": {
+    "answered_at_utc": "2026-12-23T10:20:28.458Z",
+    "first_seen_utc": "2026-12-23T10:54:39Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/compel52896.2023.10220982",
+        "title": "Wideband Push-Pull Class E Amplifier for RF Power Delivery",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00034-024-02798-9",
+        "title": "Analysis of Highly Efficient Broadband Push–Pull Class-E Power Amplifier",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/compel57542.2024.10614016",
+        "title": "High-Speed Power Modulation of a Series-Stacked $\\Phi_{2}$ RF Power Amplifier",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/iaeac47372.2019.8997919",
+        "title": "Analysis of Class E Push-Pull Power Amplifier for Low Power Wireless Energy Transmission",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/iecon.2018.8592487",
+        "title": "Analysis and Design of the Class-<tex>$\\Phi_{2}$</tex> Inverter",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/pesc.2007.4342446",
+        "title": "A High-Frequency Resonant Inverter Topology with Low Voltage Stress",
+        "year": 2007
+      },
+      {
+        "doi": "10.1109/compel57542.2024.10613998",
+        "title": "A Wideband Push-Pull $\\Phi_{2}$ Amplifier with PCB Inductors and Rogowski Coils for RF Plasma Generators",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/apec48139.2024.10509059",
+        "title": "1 kW 6.78 MHz Push-Pull Φ2 Amplifier for Induction Heating",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/tpel.2020.2981312",
+        "title": "Push–Pull Class $\\Phi _{\\text{2}}$ RF Power Amplifier",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/powermems63147.2024.10814556",
+        "title": "Comparative Analysis of Class-E and Class-Φ2 Inverters for 13.56 MHZ Wireless Power Transfer Systems",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/dmc62632.2024.10812176",
+        "title": "A Direct and Systematic Design Methodology for Sizing Class $\\Phi_{2}$ Inverter",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/compel57542.2024.10614016",
+        "title": "High-Speed Power Modulation of a Series-Stacked $\\Phi_{2}$ RF Power Amplifier",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/compel52896.2023.10221014",
+        "title": "Wide-Range Switched-Mode Power Amplifier Architecture",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Class Phi2 push-pull RF power amplifier design",
+      "Push-pull class Phi2 RF power amplifier Rivas-Davila multi-resonant output network",
+      "class Phi2 resonant inverter multi-resonant output network low switch voltage stress megahertz operation",
+      "push-pull class Phi2 RF power amplifier plasma 13.56 MHz kilowatt SiC implementation",
+      "wideband PPT class Phi2 inverter using phase-switched impedance modulation and reactance compensation",
+      "wideband resonant RF power amplifier with phase-switched impedance modulation for plasma generation across frequency band"
+    ],
+    "question": "what can you tell me about phi2 push-pull RF amplifiers",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/what-can-you-tell-me-0febe610"
   },
   "/what-contemporary-studies-on-social-8db827fa": {
     "answered_at_utc": "2026-12-22T23:59:26.701Z",
@@ -5961,5 +6444,94 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/why-we-need-to-inhitit-08ddd324"
+  },
+  "/write-a-literature-review-on-f684e3f3": {
+    "answered_at_utc": "2026-12-23T10:25:09.639Z",
+    "first_seen_utc": "2026-12-23T10:54:39Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1177/00030651050530010901",
+        "title": "Rethinking Desire: The Objet Petit A in Lacanian Theory",
+        "year": 2005
+      },
+      {
+        "doi": "10.3366/e0264833408000308",
+        "title": "Lacan's ‘Of the Gaze as Objet Petit a’ as Anamorphic Discourse",
+        "year": 2008
+      },
+      {
+        "doi": "10.1177/1534650102239088",
+        "title": "The Use of Lacanian Psychoanalysis in a Case of Fetishism",
+        "year": 2003
+      },
+      {
+        "doi": "10.1080/13569310120053858",
+        "title": "The grip of ideology: A Lacanian approach to the theory of ideology",
+        "year": 2001
+      },
+      {
+        "doi": "10.1521/prev.2018.105.3.303",
+        "title": "Transgender Embodiment: A Lacanian Approach",
+        "year": 2018
+      },
+      {
+        "doi": "10.1353/cj.2003.0009",
+        "title": "Looking for the Gaze: Lacanian Film Theory and Its Vicissitudes",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/j.inan.2024.100474",
+        "title": "Capitalist discourse: Marx, Lacan and the neoliberal jouissance of capital",
+        "year": 2024
+      },
+      {
+        "doi": "10.1177/00030651060540022401",
+        "title": "“Nothing Could Be Further From the Truth”: The Role of Lack in the Analytic Process",
+        "year": 2006
+      },
+      {
+        "doi": "10.1080/10481885.2018.1411714",
+        "title": "Revisiting the Psychoanalytic Object: Introduction",
+        "year": 2018
+      },
+      {
+        "doi": "10.1057/palgrave.pcs.2100019",
+        "title": "Lacan's Concept of the Real of Jouissance: Clinical Illustrations and Implications",
+        "year": 2004
+      },
+      {
+        "doi": "10.1080/23311983.2017.1299565",
+        "title": "Subjectivity, desire and theory: Reading Lacan",
+        "year": 2017
+      },
+      {
+        "doi": "10.1590/s1516-14982005000100005",
+        "title": "A falta conceituada por Lacan: da coisa ao objeto a",
+        "year": 2005
+      },
+      {
+        "doi": "10.1080/13569317.2025.2462308",
+        "title": "The collective subject beyond neurosis: a Lacanian perspective",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Lacan's concept of the objet petit a in psychoanalytic theory",
+      "the partial objects breast feces gaze voice and the drive in Lacan's Seminar XI",
+      "objet petit a and ideology in Žižek's Lacanian political theory",
+      "objet a and feminine sexuality in Lacan's Seminar XX Encore and the formulas of sexuation",
+      "from das Ding to objet a: ethics of psychoanalysis and sublimation in Lacan's Seminar VII",
+      "the end of analysis, subjective destitution and the analyst's desire in Lacanian psychoanalysis",
+      "the reception and critique of Lacan's concept of the object a in Anglo-American psychoanalysis and relational theory",
+      "objet a, the drive and the real in Lacan's later teaching on the sinthome and the body event",
+      "sublimation and the work of art as elevating the object to the dignity of the Thing in Lacanian aesthetics"
+    ],
+    "question": "Write a literature review on Lacan's concept of the petit objet a.",
+    "topics": [
+      "Philosophy",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/write-a-literature-review-on-f684e3f3"
   }
 }
