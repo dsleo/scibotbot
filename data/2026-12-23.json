@@ -3217,6 +3217,126 @@
     ],
     "url": "https://sci-bot.ru/which-compounds-including-tanhalogen-emerged-1c28ac6e"
   },
+  "/why-does-few-shot-domain-834bf372": {
+    "answered_at_utc": "2026-12-23T05:56:56.121Z",
+    "first_seen_utc": "2026-12-23T06:03:17Z",
+    "lang": "zh",
+    "papers": [
+      {
+        "doi": "10.1007/s00138-023-01486-z",
+        "title": "Few-shot object detection via data augmentation and distribution calibration",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11263-025-02479-3",
+        "title": "Rethinking Open-Set Object Detection: Issues, A New Formulation, and Taxonomy",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11263-023-01895-7",
+        "title": "How Does Fine-Tuning Impact Out-of-Distribution Detection for Vision-Language Models?",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/978-3-031-25072-9_30",
+        "title": "Parametric and Multivariate Uncertainty Calibration for Regression and Object Detection",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11227-025-07750-5",
+        "title": "Uncertainty-guided alignment optimization and pseudo-label refinement for cross-domain few-shot object detection",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00371-025-03815-x",
+        "title": "Adaptive objectness learning for enhanced unknown object detection",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/lgrs.2025.3557816",
+        "title": "Source-Free Domain Adaptation for Remote Sensing Object Detection Using Low-Confidence Pseudolabels",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.patcog.2024.111243",
+        "title": "A comparative attention framework for better few-shot object detection on aerial images",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/tgrs.2025.3569569",
+        "title": "Dataset and Benchmark for Fine-Grained Ship Recognition in Complex Optical Remote Sensing Scenarios",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/cvprw63382.2024.00265",
+        "title": "Uncertainty-based Forgetting Mitigation for Generalized Few-Shot Object Detection",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/cvpr52733.2024.02703",
+        "title": "Few-Shot Object Detection with Foundation Models",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/wacv57701.2024.00064",
+        "title": "Beyond Classification: Definition and Density-based Estimation of Calibration in Object Detection",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/wacv45572.2020.9093355",
+        "title": "The Overlooked Elephant of Object Detection: Open Set",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s11263-024-02219-z",
+        "title": "Systematic Evaluation of Uncertainty Calibration in Pretrained Object Detectors",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11760-025-04689-1",
+        "title": "Enhancing Few-Shot object detection via decoupled classifier and score refinement network",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/cvpr.2019.00759",
+        "title": "Exploring the Bounds of the Utility of Context for Object Detection",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s00371-025-04306-9",
+        "title": "Enhancing few-shot object detection via visual–semantic calibration and dual-localization refinement",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "How does few-shot domain adaptation affect out-of-distribution robustness and confidence calibration of object detectors?",
+      "Confidence calibration and out-of-distribution detection for transformer-based object detection in remote sensing images",
+      "Are modern object detectors well calibrated under distribution shift and open-set conditions?",
+      "Open-set object detection: false positives on unknown objects and rejection of out-of-distribution classes",
+      "Why does few-shot fine-tuning cause confident false positives and overfitting to background shortcuts in object detection?",
+      "Are object detectors calibrated? A study of confidence calibration for one-stage and transformer detectors",
+      "Predictive uncertainty and calibration of object detection models: a benchmark on misclassified and out-of-distribution objects",
+      "Confidence calibration for object detection under domain shift and class imbalance",
+      "How robust are DETR and Deformable DETR object detectors to distribution shift and unknown objects?",
+      "Benchmarking out-of-distribution detection for object detection models with unknown foreground objects",
+      "Few-shot domain adaptation for aerial and remote sensing object detection with limited target labels",
+      "Semantic confusion between ships and cars in aerial object detection: context bias and false positives",
+      "Ship and car confusion in optical remote sensing object detection caused by similar shape and harbor context",
+      "Few-shot object detection overfits novel classes and degrades base class localization due to catastrophic forgetting",
+      "Few-shot open-set object detection with unknown classes: confidence thresholding and false positives",
+      "Object detection confidence scores are poorly calibrated and overconfident on false positives",
+      "Recall-matched evaluation of open-set object detection false positives and wilderness impact",
+      "Uncertainty quantification and calibration of detection transformers compared with convolutional object detectors",
+      "Does few-shot fine-tuning inflate confidence and narrow decision boundaries in object detection?",
+      "Background shortcut learning causes false positives in object detection when context is spurious",
+      "Recent few-shot object detection calibration and open-set robustness in 2026"
+    ],
+    "question": "Why Does Few-Shot Domain Adaptation Increase High-Confidence False Positives in Object Detection?\n\nInvestigate how few-shot domain adaptation affects the out-of-distribution (OOD) robustness, confidence calibration, and open-set reliability of object detectors, particularly Transformer-based detectors in UAV and remote sensing applications.\n\nOur experiments show that few-shot adaptation improves known-class detection accuracy but increases high-confidence false positives in unknown-object scenes, especially car predictions in aerial images containing ships.\n\nExplore the underlying mechanisms, including confidence inflation, feature distortion, decision boundary shifts, overfitting, background shortcuts, and semantic confusion. Investigate whether these effects persist under matched-recall evaluation.\n\nIdentify unresolved research gaps and suggest experiments that could distinguish competing explanations. Prioritize recent Q1/Q2 journal publications, especially those published within the last two months, and leading computer vision conferences. Provide verified DOIs and references.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/why-does-few-shot-domain-834bf372"
+  },
   "/why-is-it-critical-to-05c51401": {
     "answered_at_utc": "2026-12-23T01:15:42.203Z",
     "first_seen_utc": "2026-12-23T01:22:45Z",
