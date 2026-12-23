@@ -1346,5 +1346,81 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/why-is-it-critical-to-05c51401"
+  },
+  "/why-we-need-to-inhitit-08ddd324": {
+    "answered_at_utc": "2026-12-23T01:47:01.174Z",
+    "first_seen_utc": "2026-12-23T02:02:09Z",
+    "lang": "zh",
+    "papers": [
+      {
+        "doi": "10.1038/s43018-024-00893-z",
+        "title": "Resistance mechanisms and therapeutic strategies of CDK4 and CDK6 kinase targeting in cancer",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ccell.2020.03.010",
+        "title": "Mechanisms of Sensitivity and Resistance to CDK4/6 Inhibition",
+        "year": 2020
+      },
+      {
+        "doi": "10.1158/1078-0432.ccr-21-2947",
+        "title": "Mechanisms of Resistance to CDK4/6 Blockade in Advanced Hormone Receptor–positive, HER2-negative Breast Cancer and Emerging Therapeutic Opportunities",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.cell.2023.05.013",
+        "title": "Rapid adaptation to CDK2 inhibition exposes intrinsic cell-cycle plasticity",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.ccell.2021.08.007",
+        "title": "Restoring order at the cell cycle border: Co-targeting CDK4/6 and CDK2",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41467-021-23612-z",
+        "title": "Clinical CDK4/6 inhibitors induce selective and immediate dissociation of p21 from cyclin D-CDK4 to inhibit CDK2",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.ccell.2021.08.009",
+        "title": "Expanding control of the tumor cell cycle with a CDK2/4/6 inhibitor",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41467-025-56674-4",
+        "title": "Discrete vulnerability to pharmacological CDK2 inhibition is governed by heterogeneity of the cancer cell cycle",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ccell.2025.02.007",
+        "title": "A CDK4-selective inhibitor puts the brakes on cancer cells",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ccell.2025.02.006",
+        "title": "CDK4 selective inhibition improves preclinical anti-tumor efficacy and safety",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Mechanisms of resistance to CDK4/6 inhibitors and therapeutic strategies to overcome resistance in breast cancer",
+      "Rationale for combined inhibition of CDK4 and CDK2 to overcome CDK4/6 inhibitor resistance",
+      "INX-315 selective CDK2 inhibitor overcomes resistance to CDK4/6 inhibitors by inducing cell cycle arrest and senescence",
+      "CDK4 remains active and contributes to RB phosphorylation in tumors resistant to CDK4/6 inhibitors",
+      "Expanding control of the tumor cell cycle with a CDK2/4/6 inhibitor PF-06873600",
+      "cyclin D activates CDK2 by sequestering p27 and p21 so CDK4/6 inhibitors act through releasing p27 to inhibit CDK2",
+      "INX-315 CDK2 inhibitor preclinical activity in CCNE1 amplified and CDK4/6 inhibitor resistant breast cancer",
+      "INX-315 a potent and selective CDK2 inhibitor induces senescence and tumor regression in CCNE1-amplified cancers",
+      "INX-315 selective CDK2 inhibitor induces cell cycle arrest and senescence in solid tumors Cancer Discovery",
+      "PF-07220060 selective CDK4 inhibitor sparing CDK6 reduces neutropenia and overcomes CDK4/6 inhibitor resistance",
+      "atirmociclib PF-07220060 CDK4-selective inhibitor clinical activity after progression on CDK4/6 inhibitor breast cancer"
+    ],
+    "question": "why we need to  inhitit CDK4 after CDK4/6 inhititor resistance, what's the rational to inhibit  CDK4 and CDK2 simultaneously",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/why-we-need-to-inhitit-08ddd324"
   }
 }
