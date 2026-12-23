@@ -6571,6 +6571,95 @@
     ],
     "url": "https://sci-bot.ru/is-there-a-database-compiling-49bc2255"
   },
+  "/is-there-any-laptop-without-fcb5311f": {
+    "answered_at_utc": "2026-12-23T23:48:52.502Z",
+    "first_seen_utc": "2026-12-23T23:55:48Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/inmic60434.2023.10465851",
+        "title": "Security Challenges Faced by RISC-V open-source Processors and its Security Features: A Survey",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/s1353-4858(20)30024-6",
+        "title": "Worrying vulnerabilities found in Intel, AMD, Cypress and Broadcom chips",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/samos.2017.8344637",
+        "title": "Survey of secure processors",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/secdev.2017.18",
+        "title": "A Software Solution for Hardware Vulnerabilities",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/mspec.2024.10491400",
+        "title": "News: Open-Source Hardware Secures a Win > sprung From Risc-v's Roots, the First Open Security Chip Hits the Market",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/access.2023.3298833",
+        "title": "Firmware Integrity Protection: A Survey",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/syssec.2011.10",
+        "title": "I/O Attacks in Intel PC-based Architectures and Countermeasures",
+        "year": 2011
+      },
+      {
+        "doi": "10.1109/icet61945.2024.10673073",
+        "title": "A survey of Out-of-band Management Vulnerability Analysis based on BMC",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/msec.2020.2994978",
+        "title": "With Great Complexity Comes Great Vulnerability: From Stand-Alone Fixes to Reconfigurable Security",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/hcs61935.2024.10664993",
+        "title": "A Trusted Execution Environment RISC-V System on Chip",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.istr.2005.05.005",
+        "title": "Compatibility, competition, and control in trusted computing environments",
+        "year": 2005
+      },
+      {
+        "doi": "10.1109/mc.2020.3011080",
+        "title": "The Promises and Challenges of Open Source Hardware",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "Security analysis of Intel Management Engine and its disablement in laptops",
+      "AMD Platform Security Processor reverse engineering analysis of the secure processor",
+      "Intel Management Engine firmware vulnerabilities and remote exploitation of the out-of-band processor",
+      "coreboot open source firmware laptops with management engine disabled HAP bit",
+      "Hidden proprietary co-processor in x86 chipsets and the risk it poses to user freedom and privacy",
+      "RISC-V based laptop with fully open-source firmware and no proprietary security co-processor",
+      "Microsoft Pluton security processor integrated into CPU and implications for platform trust and user control",
+      "Security analysis of open-source system firmware coreboot and reduced privileged firmware blobs on modern x86 laptops",
+      "vulnerabilities in firmware-based trusted platform module fTPM implemented inside the secure processor",
+      "me_cleaner tool that disables the Intel Management Engine by setting the HAP bit and removing firmware partitions",
+      "survey of platform firmware security and the boot chain of trust on commodity x86 computers",
+      "AMD Secure Processor PSP ARM core running proprietary firmware and its role in platform security",
+      "Intel Active Management Technology out-of-band remote management security risks and firmware exploitation",
+      "critique of trusted computing remote attestation and user control over their own hardware",
+      "design of an open hardware RISC-V laptop or notebook with open source firmware"
+    ],
+    "question": "is there any laptop without the Intel management engine (IME), AMD's PSS or any other secure OS chip?",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/is-there-any-laptop-without-fcb5311f"
+  },
   "/is-there-any-paper-study-b8e7bbe3": {
     "answered_at_utc": "2026-12-23T00:17:48.985Z",
     "first_seen_utc": "2026-12-23T00:22:22Z",
@@ -10713,6 +10802,101 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/reconstitution-of-detergent-solubilized-membrane-2a79faa6"
+  },
+  "/sea-urchin-in-diet-of-bbcf3dfa": {
+    "answered_at_utc": "2026-12-23T23:52:51.478Z",
+    "first_seen_utc": "2026-12-23T23:55:48Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s12526-024-01441-9",
+        "title": "Opportunistic feeding behaviour of Trachurus mediterraneus",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10152-004-0176-4",
+        "title": "Consumers of sea urchins, Paracentrotus lividus and Arbacia lixula, in shallow Mediterranean rocky reefs",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/j.marenvres.2006.08.002",
+        "title": "Relationships among predatory fish, sea urchins and barrens in Mediterranean rocky reefs across a latitudinal gradient",
+        "year": 2007
+      },
+      {
+        "doi": "10.1890/1051-0761(2006)016[0963:mrrlpi]2.0.co;2",
+        "title": "Marine Reserves Reestablish Lost Predatory Interactions And Cause Community Changes In Rocky Reefs",
+        "year": 2006
+      },
+      {
+        "doi": "10.1007/s002270050193",
+        "title": "Effect of modified magnetic field on the ocean migration of maturing chum salmon, Oncorhynchus keta",
+        "year": 1997
+      },
+      {
+        "doi": "10.1016/j.seares.2012.06.003",
+        "title": "Micropredation on sea urchins as a potential stabilizing process for rocky reefs",
+        "year": 2012
+      },
+      {
+        "doi": "10.1080/11250000109356386",
+        "title": "Population dynamics and post‐settlement mortality of the ornate wrasse,Thalassoma pavo,in the Tyrrhenian Sea (western Mediterranean)",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/j.marenvres.2016.07.007",
+        "title": "Warming-related shifts in the distribution of two competing coastal wrasses",
+        "year": 2016
+      },
+      {
+        "doi": "10.1038/srep12409",
+        "title": "Fish-seastar facilitation leads to algal forest restoration on protected rocky reefs",
+        "year": 2015
+      },
+      {
+        "doi": "10.1017/s0025315402005775",
+        "title": "Abundance and size structure of Thalassoma pavo (Pisces: Labridae) in the western Mediterranean Sea: variability at different spatial scales",
+        "year": 2002
+      },
+      {
+        "doi": "10.1163/156854201x00206",
+        "title": "Description of the Feeding Morphology and the Food Habits of Four Sympatric Labrids (Perciformes, Labridae) From South-Eastern Aegean Sea, Turkey",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/j.marenvres.2020.105194",
+        "title": "Decreased pH impairs sea urchin resistance to predatory fish: A combined laboratory-field study to understand the fate of top-down processes in future oceans",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.ecss.2011.06.004",
+        "title": "Relationships between fish, sea urchins and macroalgae: The structure of shallow rocky sublittoral communities in the Cyclades, Eastern Mediterranean",
+        "year": 2012
+      }
+    ],
+    "queries": [
+      "Diet composition of the ornate wrasse Thalassoma pavo and its predation on sea urchins",
+      "predation by fishes on sea urchins Paracentrotus lividus in Mediterranean rocky reefs and the role of predatory fish in controlling urchin populations",
+      "Feeding habits and diet of the ornate wrasse Thalassoma pavo in the Mediterranean Sea",
+      "Fish predators and scavengers of the sea urchin Paracentrotus lividus in protected areas of the north-western Mediterranean Sea",
+      "Marine reserves reestablish lost predatory interactions and cause community changes in rocky reefs",
+      "Sala fish predators and scavengers of Paracentrotus lividus in protected areas north-west Mediterranean ornamental wrasse predation rates",
+      "Which fish species prey upon and scavenge the sea urchin Paracentrotus lividus in north-west Mediterranean marine reserves Cabrera Medes Scandola",
+      "What does the ornate wrasse Thalassoma pavo feed on and how does its diet vary with fish size and habitat",
+      "Effects of predator abundance and habitat structural complexity on survival of juvenile sea urchins Paracentrotus lividus",
+      "Northward range expansion of the thermophilic ornate wrasse Thalassoma pavo in the western Mediterranean driven by sea water warming",
+      "Fish-seastar facilitation leads to algal forest restoration on protected rocky reefs kleptoparasitism sea urchins",
+      "Predator diversity and density affect predation levels upon strongly interactive species in temperate rocky reefs",
+      "Description of the feeding morphology and food habits of four sympatric labrids from the south-eastern Aegean Sea Turkey",
+      "How do ocean acidification and warming affect predation by fish on sea urchins and urchin resistance to predators",
+      "Sea urchin barrens persistence and the role of wrasses and other fish predators in Mediterranean rocky reef community shifts"
+    ],
+    "question": "Sea urchin in diet of Thalassoma pavo",
+    "topics": [
+      "Biomedicine",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/sea-urchin-in-diet-of-bbcf3dfa"
   },
   "/slr-synthesis-on-classroom-discussion-8382f823": {
     "answered_at_utc": "2026-12-23T03:23:57.179Z",
