@@ -2013,6 +2013,178 @@
     ],
     "url": "https://sci-bot.ru/original-wording-different-designs-of-58a873eb"
   },
+  "/prep-pep-a1cb6780": {
+    "answered_at_utc": "2026-12-23T04:06:52.486Z",
+    "first_seen_utc": "2026-12-23T04:12:47Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1503/cmaj.170494",
+        "title": "Canadian guideline on HIV pre-exposure prophylaxis and nonoccupational postexposure prophylaxis",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/14787210.2025.2569052",
+        "title": "What do the new CDC HIV non-occupational post-exposure prophylaxis guidelines mean for clinical practice?",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11606-025-09437-2",
+        "title": "Pre-exposure Prophylaxis (PrEP) For Prevention of Human Immunodeficiency Virus: A Primary Practice Approach",
+        "year": 2025
+      },
+      {
+        "doi": "10.1186/s40794-016-0042-9",
+        "title": "Are you PEPped and PrEPped for travel? Risk mitigation of HIV infection for travelers",
+        "year": 2016
+      },
+      {
+        "doi": "10.1056/nejmoa2407001",
+        "title": "Twice-Yearly Lenacapavir or Daily F/TAF for HIV Prevention in Cisgender Women",
+        "year": 2024
+      },
+      {
+        "doi": "10.1056/nejmoa2411858",
+        "title": "Twice-Yearly Lenacapavir for HIV Prevention in Men and Gender-Diverse Persons",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/s2352-3018(23)00261-8",
+        "title": "Efficacy and safety of long-acting cabotegravir compared with daily oral tenofovir disoproxil fumarate plus emtricitabine to prevent HIV infection in cisgender men and transgender women who have sex with men 1 year after study unblinding: a secondary analysis of the phase 2b and 3 HPTN 083 randomised controlled trial",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s40121-025-01172-9",
+        "title": "Indirect Treatment Comparison of Long-Acting Injectable Cabotegravir as Pre-exposure Prophylaxis When Compared with no Pre-exposure Prophylaxis for HIV Prevention",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10461-013-0567-0",
+        "title": "Adherence to Post-Exposure Prophylaxis for Non-forcible Sexual Exposure to HIV: A Systematic Review and Meta-Analysis",
+        "year": 2013
+      },
+      {
+        "doi": "10.1093/cid/civ069",
+        "title": "Efficacy of HIV Postexposure Prophylaxis: Systematic Review and Meta-analysis of Nonhuman Primate Studies",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/s2352-3018(24)00300-x",
+        "title": "Event-driven PrEP beyond cisgender men who have sex with men",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/s2352-3018(17)30089-9",
+        "title": "Efficacy, safety, and effect on sexual behaviour of on-demand pre-exposure prophylaxis for HIV in men who have sex with men: an observational cohort study",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s40265-023-01963-9",
+        "title": "HIV Pre-Exposure Prophylaxis: New and Upcoming Drugs to Address the HIV Epidemic",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "HIV pre-exposure prophylaxis and post-exposure prophylaxis: current guidelines, efficacy and implementation",
+      "twice-yearly subcutaneous lenacapavir for HIV prevention PURPOSE 1 and PURPOSE 2 trials",
+      "long-acting injectable cabotegravir versus daily oral tenofovir for HIV pre-exposure prophylaxis HPTN 083 and HPTN 084",
+      "efficacy of HIV post-exposure prophylaxis after sexual exposure systematic review and meta-analysis",
+      "event-driven on-demand oral PrEP with tenofovir emtricitabine for men who have sex with men IPERGAY and ANRS PREVENIR"
+    ],
+    "question": "prep pep",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/prep-pep-a1cb6780"
+  },
+  "/recall-preserving-outlier-exposure-and-a17f62b7": {
+    "answered_at_utc": "2026-12-23T04:11:59.277Z",
+    "first_seen_utc": "2026-12-23T04:12:47Z",
+    "lang": "zh",
+    "papers": [
+      {
+        "doi": "10.1007/s00371-025-03815-x",
+        "title": "Adaptive objectness learning for enhanced unknown object detection",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/cvpr52729.2023.00499",
+        "title": "Normalizing Flow based Feature Synthesis for Outlier-Aware Object Detection",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10586-025-05161-y",
+        "title": "Region-aware unknown information enhancement for open world object detection",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10489-023-05082-6",
+        "title": "A broader study of cross-domain few-shot object detection",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11227-025-08148-z",
+        "title": "A lightweight small-object detection algorithm for drone images with optimized feature fusion and knowledge distillation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.neunet.2025.108377",
+        "title": "Mean teacher based on class prototype contrast for domain adaptive object detection",
+        "year": 2026
+      },
+      {
+        "doi": "10.1109/icassp49660.2025.10890109",
+        "title": "Confusion-Aware Prototypical Contrastive Learning for Open-Vocabulary Object Detection",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11227-024-06910-3",
+        "title": "Enhancing open-world object detection with AIGC-generated datasets and elastic weight consolidation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10489-025-06633-9",
+        "title": "Focal weighting strategy with multi-label multi-scale granularity-aware for out-of-distribution detection",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11227-025-07750-5",
+        "title": "Uncertainty-guided alignment optimization and pseudo-label refinement for cross-domain few-shot object detection",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/iccvw60793.2023.00493",
+        "title": "Exploring Inlier and Outlier Specification for Improved Medical OOD Detection",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.imavis.2024.105379",
+        "title": "Enhancing few-shot object detection through pseudo-label mining",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "unknown-aware object detection training with outlier exposure to suppress high-confidence false positives on unknown objects",
+      "open-set object detection with energy-based scoring and selective outlier exposure preserving known class recall",
+      "selective outlier exposure with adaptive loss weighting that avoids over-suppression of in-distribution classes",
+      "hard negative mining of background patches to reduce false positives in aerial object detection without hurting recall",
+      "unknown-aware training for DETR-based detectors using negative supervision on unlabeled background regions to reduce false positives",
+      "constrained optimization and adaptive loss weighting to balance outlier rejection against inlier recall degradation in open-set detection",
+      "few-shot cross-domain UAV aerial image object detection with limited labeled data and lightweight transfer learning",
+      "instance-level contrastive learning and prototype calibration for open-set object detection separating unknown objects from background",
+      "gradient-based sample selection of informative outlier negatives and avoiding gradient conflict with inlier classification in deep detection training",
+      "negative energy suppression and generalized objectness score for unknown object detection in transformer-based detectors",
+      "reducing false alarms in UAV aerial detection using hard negative background images while preserving detection recall",
+      "open world object detection survey of unknown object detection methods challenges and future directions",
+      "uncertainty-guided alignment optimization and pseudo-label refinement for cross-domain few-shot object detection",
+      "synthesizing virtual outlier features near the decision boundary for unknown-aware object detection with energy regularization"
+    ],
+    "question": "Recall-Preserving Outlier Exposure and Unknown-Aware Training for Reliable Object Detection\n\nInvestigate recent training-time methods for suppressing high-confidence false positives on unknown objects while preserving known-class detection accuracy and recall.\n\nIn our UAV detection experiments, fine-tuning RF-DETR with OOD aerial images containing ships, aircraft, and storage tanks as negative background samples substantially reduces false positives but causes excessive recall degradation.\n\nExplore alternatives to conventional background suppression, particularly selective outlier exposure, hard negative mining, contrastive learning, knowledge distillation, adaptive loss weighting, region-level negative supervision, and constrained optimization.\n\nAnalyze how these methods prevent excessive suppression of visually similar known objects. Identify promising approaches that could be adapted to few-shot cross-domain UAV detection with limited computational resources and labeled data.\n\nPrioritize recent Q1/Q2 journal publications, especially those published within the last two months, and leading computer vision conferences. Provide verified DOIs, methodological details, and available source code.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/recall-preserving-outlier-exposure-and-a17f62b7"
+  },
   "/slr-synthesis-on-classroom-discussion-8382f823": {
     "answered_at_utc": "2026-12-23T03:23:57.179Z",
     "first_seen_utc": "2026-12-23T03:32:28Z",
