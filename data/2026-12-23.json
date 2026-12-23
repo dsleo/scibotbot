@@ -807,6 +807,94 @@
     ],
     "url": "https://sci-bot.ru/history-of-making-of-domestic-bd1d0c4e"
   },
+  "/how-can-we-improve-the-3b677ce3": {
+    "answered_at_utc": "2026-12-23T02:10:00.625Z",
+    "first_seen_utc": "2026-12-23T02:12:57Z",
+    "lang": "zh",
+    "papers": [
+      {
+        "doi": "10.1109/tgrs.2025.3574245",
+        "title": "FSDA-DETR: Few-Shot Domain-Adaptive Object Detection Transformer in Remote Sensing Imagery",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/tgrs.2024.3423305",
+        "title": "Balanced Orthogonal Subspace Separation Detector for Few-Shot Object Detection in Aerial Imagery",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.mlwa.2025.100664",
+        "title": "Classification with reject option: Distribution-free error guarantees via conformal prediction",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11227-025-07750-5",
+        "title": "Uncertainty-guided alignment optimization and pseudo-label refinement for cross-domain few-shot object detection",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/cvpr52729.2023.00499",
+        "title": "Normalizing Flow based Feature Synthesis for Outlier-Aware Object Detection",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11263-023-01895-7",
+        "title": "How Does Fine-Tuning Impact Out-of-Distribution Detection for Vision-Language Models?",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/tgrs.2025.3546062",
+        "title": "Global-Integrated and Drift-Rectified Imprinting for Few-Shot Remote Sensing Object Detection",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00371-025-03815-x",
+        "title": "Adaptive objectness learning for enhanced unknown object detection",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/lgrs.2025.3557816",
+        "title": "Source-Free Domain Adaptation for Remote Sensing Object Detection Using Low-Confidence Pseudolabels",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00138-023-01486-z",
+        "title": "Few-shot object detection via data augmentation and distribution calibration",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/01431161.2024.2388868",
+        "title": "Few-shot remote sensing image segmentation based on label propagation and open-set domain adaptation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/mgrs.2024.3382510",
+        "title": "Open-World Recognition in Remote Sensing: Concepts, challenges, and opportunities",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/tits.2024.3413813",
+        "title": "Uncertainty-Aware and Class-Balanced Domain Adaptation for Object Detection in Driving Scenes",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "few-shot domain adaptive object detection with out-of-distribution false positives suppression in aerial imagery",
+      "open-set object detection unknown objects energy-based out-of-distribution score for DETR detectors",
+      "selective prediction and conformal calibration for object detection risk-coverage trade-off under distribution shift",
+      "virtual outlier synthesis and outlier exposure for out-of-distribution detection in object detectors",
+      "confidence calibration of deep object detectors overconfident false positives temperature scaling analysis",
+      "DroneVehicle RGB infrared drone captured vehicle detection benchmark and cross-modality fusion detector",
+      "fine-tuning distorts pretrained features and degrades out-of-distribution robustness in transfer learning",
+      "survey of open-set recognition and out-of-distribution detection for remote sensing image interpretation unknown objects",
+      "uncertainty-aware confidence recalibration to suppress false positives of aerial object detectors in unseen scenes"
+    ],
+    "question": "How can we improve the reliability of few-shot cross-domain UAV object detection by reducing high-confidence false positives on out-of-distribution (OOD) objects while preserving detection accuracy and recall?\n\nOur research investigates few-shot adaptation of real-time Transformer-based object detectors (RF-DETR) from VisDrone to DroneVehicle RGB, infrared, and HIT-UAV datasets. Our experiments indicate that few-shot adaptation improves detection accuracy but may amplify high-confidence false positives on unknown objects, particularly car predictions in ship-containing aerial images. Existing approaches, including target-domain prototype-based calibration, Mahalanobis distance, isotonic regression, and OOD background suppression, have not achieved a satisfactory balance between detection accuracy, recall, and OOD false-positive reduction.\n\nPlease conduct a comprehensive literature review covering few-shot domain-adaptive object detection, UAV perception reliability, open-set and OOD object detection, detector hallucination mitigation, confidence calibration, prototype-based learning, and accuracy–recall–risk trade-offs. Prioritize recent peer-reviewed publications in high-impact Q1 and Q2 journals, particularly those published online within the past two months, alongside leading computer vision conferences.\n\nIdentify the closest existing studies, unresolved research gaps, promising lightweight algorithms, transferable techniques from adjacent research fields, and feasible methodological improvements. Investigate whether the observed increase in OOD false positives persists under matched-recall conditions. Propose concrete research directions, mathematical formulations, experimental protocols, baseline comparisons, and ablation studies that could support a scientifically meaningful and publishable contribution targeting an SCI Q3 or Q4 journal. Provide verifiable references, DOIs, publication dates, and available source code repositories. Clearly distinguish established findings from speculative research hypothese",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/how-can-we-improve-the-3b677ce3"
+  },
   "/is-there-any-paper-study-b8e7bbe3": {
     "answered_at_utc": "2026-12-23T00:17:48.985Z",
     "first_seen_utc": "2026-12-23T00:22:22Z",
