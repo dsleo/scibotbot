@@ -3073,6 +3073,101 @@
     ],
     "url": "https://sci-bot.ru/original-wording-different-designs-of-58a873eb"
   },
+  "/pasat-in-meg-research-b7370047": {
+    "answered_at_utc": "2026-12-23T07:25:53.253Z",
+    "first_seen_utc": "2026-12-23T07:35:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1017/s1355617704101045",
+        "title": "Mapping the neural systems that mediate the Paced Auditory Serial \nAddition Task (PASAT)",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/j.neuroimage.2010.10.074",
+        "title": "Changes in brain network activity during working memory tasks: A magnetoencephalography study",
+        "year": 2011
+      },
+      {
+        "doi": "10.1002/hbm.21142",
+        "title": "Altered functional adaptation to attention and working memory tasks with increasing complexity in relapsing‐remitting multiple sclerosis patients",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.nicl.2013.05.003",
+        "title": "Cognition in MS correlates with resting-state oscillatory brain activity: An explorative MEG source-space study",
+        "year": 2013
+      },
+      {
+        "doi": "10.3390/brainsci11040481",
+        "title": "Magnetoencephalography and High-Density Electroencephalography Study of Acoustic Event Related Potentials in Early Stage of Multiple Sclerosis: A Pilot Study on Cognitive Impairment and Fatigue",
+        "year": 2021
+      },
+      {
+        "doi": "10.3389/fnhum.2014.00406",
+        "title": "Frontal midline theta rhythm and gamma power changes during focused attention on mental calculation: an MEG beamformer analysis",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/s0022-510x(03)00144-8",
+        "title": "A paced visual serial addition test for fMRI",
+        "year": 2003
+      },
+      {
+        "doi": "10.1080/13803395.2010.481620",
+        "title": "Anatomical and functional differences between the Paced Auditory Serial Addition Test and the Symbol Digit Modalities Test",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.cortex.2018.07.018",
+        "title": "Decoding the processing stages of mental arithmetic with magnetoencephalography",
+        "year": 2019
+      },
+      {
+        "doi": "10.1093/cercor/bhy075",
+        "title": "MEG Working Memory N-Back Task Reveals Functional Deficits in Combat-Related Mild Traumatic Brain Injury",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.eplepsyres.2013.08.008",
+        "title": "To speak, or not to speak? The feasibility of imaging overt speech in children with epilepsy",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/s11760-023-02547-6",
+        "title": "EEG-based mental workload estimation of multiple sclerosis patients",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Paced Auditory Serial Addition Test (PASAT) used during magnetoencephalography recording",
+      "MEG oscillatory activity during working memory PASAT in multiple sclerosis patients",
+      "magnetoencephalography auditory working memory serial addition task cortical oscillatory dynamics",
+      "MEG study of cognitive fatigue and information processing speed in multiple sclerosis",
+      "magnetoencephalography event-related fields during a serial addition task in patients with multiple sclerosis",
+      "PASAT auditory evoked magnetic fields attention working memory healthy volunteers",
+      "resting state magnetoencephalography correlates of PASAT cognitive performance in multiple sclerosis",
+      "neuromagnetic gamma band activity during paced auditory serial addition test schizophrenia",
+      "PASAT-induced mental fatigue measured with magnetoencephalography theta alpha power changes",
+      "magnetoencephalography auditory-verbal working memory task performance in healthy older adults and patients with cognitive impairment",
+      "task-related oscillatory activity measured with magnetoencephalography in multiple sclerosis patients with cognitive impairment",
+      "overt verbal responses cause artifacts in magnetoencephalography and EEG during cognitive tasks adaptation for silent responding",
+      "magnetoencephalography study of cognitive fatigability in multiple sclerosis during a demanding auditory attention task",
+      "paced serial addition test compared with n-back and symbol digit modalities test neural correlates working memory multiple sclerosis review",
+      "magnetoencephalography during mental arithmetic addition of heard numbers induced oscillatory responses",
+      "MEG cognitive evoked fields in traumatic brain injury patients performing attention and working memory tests",
+      "Tecchio magnetoencephalography multiple sclerosis cognitive processing speed neuronal synchronization",
+      "beamformer magnetoencephalography frontal midline theta gamma power during focused attention on mental calculation",
+      "How has the Paced Auditory Serial Addition Test been implemented and analysed in magnetoencephalography experiments?",
+      "EEG mental workload estimation of multiple sclerosis patients during PASAT cognitive task"
+    ],
+    "question": "PASAT in MEG research?",
+    "topics": [
+      "Neuroscience",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/pasat-in-meg-research-b7370047"
+  },
   "/prep-pep-a1cb6780": {
     "answered_at_utc": "2026-12-23T04:06:52.486Z",
     "first_seen_utc": "2026-12-23T04:12:47Z",
