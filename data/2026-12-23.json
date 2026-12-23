@@ -1650,6 +1650,161 @@
     ],
     "url": "https://sci-bot.ru/can-you-do-potentiometric-titrations-1956381e"
   },
+  "/can-you-give-some-detaills-098c00fc": {
+    "answered_at_utc": "2026-12-23T15:07:34.307Z",
+    "first_seen_utc": "2026-12-23T16:11:57Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/tgcn.2025.3565632",
+        "title": "Performance Analysis and Power Allocation for Downlink Cell-Free Massive MIMO System With Nonlinear Power Amplifier",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/tcsii.2014.2368351",
+        "title": "An Analysis of the Tradeoff Between the Energy and Spectrum Efficiencies in an Uplink Massive MIMO-OFDM System",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/tvt.2024.3448478",
+        "title": "Towards High Energy Efficiency for Cell-Free Massive MIMO: A Low-Complexity Approach",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/vtc2025-fall65116.2025.11310428",
+        "title": "What is the Most Efficient Technique for Uplink Cell-Free Massive MIMO?",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.phycom.2025.102743",
+        "title": "A survey on cell-free massive MIMO system with hardware impairments",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/smartnets65254.2025.11106871",
+        "title": "Impact of Phase Noise and Power Amplifier Non-Linearities on Downlink Cell-Free Massive MIMO-OFDM Systems",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/access.2020.2969815",
+        "title": "Access Point Switch ON/OFF Strategies for Green Cell-Free Massive MIMO Networking",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/pimrc59610.2024.10817316",
+        "title": "Cost-Effectiveness Analysis and Design of Cost-Efficient Cell-Free Massive MIMO Systems",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/access.2018.2872715",
+        "title": "Performance Analysis and Power Control of Cell-Free Massive MIMO Systems With Hardware Impairments",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/wcsp.2017.8171057",
+        "title": "Spectral and energy efficiency of cell-free massive MIMO systems with hardware impairments",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/lcomm.2021.3085965",
+        "title": "Cell-Free Massive MIMO-OFDM Transmission Over Frequency-Selective Fading Channels",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "Energy efficiency and spectral efficiency trade-off in cell-free massive MIMO uplink with power amplifier distortion",
+      "How does the number of active access points affect energy efficiency of cell-free massive MIMO uplink",
+      "Impact of nonlinear power amplifier distortion on uplink OFDM cell-free massive MIMO spectral efficiency",
+      "Access point switch on/off and activation strategies to maximize energy efficiency in cell-free massive MIMO networks",
+      "wideband OFDM uplink cell-free massive MIMO with hardware impairments phase noise distortion spectral efficiency analysis",
+      "Impact of phase noise on uplink cell-free massive MIMO OFDM with distortion-aware channel estimation and combining",
+      "Cell-free massive MIMO-OFDM transmission over frequency-selective fading channels uplink combining"
+    ],
+    "question": "Can you give some detaills about energy efficiency and spectral efficiency in cell-free uplink systems (OFDM) considering power amplifier distortion? Can you include the densification problem, the number of active access points, the implementation cost. Any useful references?",
+    "topics": [
+      "Computer science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/can-you-give-some-detaills-098c00fc"
+  },
+  "/can-you-give-some-research-5cd2b899": {
+    "answered_at_utc": "2026-12-23T15:40:17.205Z",
+    "first_seen_utc": "2026-12-23T16:11:57Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s10846-022-01621-4",
+        "title": "A Distributed Optimal Control Framework for Multi-Robot Cooperative Manipulation in Dynamic Environments",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/asicon66040.2025.11326382",
+        "title": "A Data-Efficient Deep Reinforcement Learning Algorithm and FPGA Accelerator for Real-Time Robot Motion Control Applications",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/tie.2007.898297",
+        "title": "FPGA-Based Decentralized Control of Arrayed MEMS for Microrobotic Application",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.mechatronics.2022.102848",
+        "title": "Distributed supervisory control for multiple robot autonomous navigation performing single-robot tasks",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/iscas56072.2025.11043935",
+        "title": "Real-Time ORB Accelerator with ROS Integration for Embedded FPGA SoCs",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/asap.2019.000-4",
+        "title": "A Programmable Architecture for Robot Motion Planning Acceleration",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/micro.2016.7783748",
+        "title": "The microarchitecture of a real-time robot motion planning accelerator",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/cac51589.2020.9326991",
+        "title": "Design and Implementation of Consensus Control Protocol for First-order Linear Multi-agent Systems based on FPGA Hardware",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/robio.2017.8324669",
+        "title": "Design of real-time ethernet motion controller based on FPGA",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s11071-023-09199-8",
+        "title": "Fully distributed event-triggered control for multi-robot systems based on modal space framework",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s13369-023-07655-6",
+        "title": "Hardware Design of FPGA-Based Embedded Heuristic Optimization Technique for Solving a Robotic Problem: IC-PSO",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Distributed multi-robot system architecture with decentralized coordination and communication",
+      "FPGA implementation of distributed robot controller hardware architecture",
+      "FPGA-based controller for swarm robotics decentralized agent hardware implementation",
+      "hardware implementation of distributed model predictive control for multiple robots on FPGA",
+      "FPGA hardware implementation of swarm robot aggregation self-organizing algorithm embedded",
+      "FPGA accelerator for multi-agent path planning and collision avoidance hardware architecture",
+      "FPGA hardware implementation of consensus and formation control algorithm for multi-agent systems",
+      "FPGA based networked motion controller for distributed multi-axis industrial robots real-time Ethernet",
+      "survey of distributed multi-robot systems communication architecture taxonomy challenges"
+    ],
+    "question": "can you give some research papers related to distributive robot systems and also these type of systems implemented on an fpga",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/can-you-give-some-research-5cd2b899"
+  },
   "/can-you-provide-me-with-3921629e": {
     "answered_at_utc": "2026-12-23T03:53:38.710Z",
     "first_seen_utc": "2026-12-23T04:03:32Z",
@@ -2042,6 +2197,122 @@
       "Education"
     ],
     "url": "https://sci-bot.ru/comprhension-graphique-et-construction-du-5078ce2f"
+  },
+  "/context-offline-emergency-library-for-c4701a3f": {
+    "answered_at_utc": "2026-12-23T15:36:16.584Z",
+    "first_seen_utc": "2026-12-23T16:11:57Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.puhe.2023.09.006",
+        "title": "Cold indoor temperatures and their association with health and well-being: a systematic literature review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.puhe.2016.02.007",
+        "title": "Minimum indoor temperature threshold recommendations for English homes in winter – A systematic review",
+        "year": 2016
+      },
+      {
+        "doi": "10.2105/ajph.2018.304619",
+        "title": "Predictable, Preventable, and Deadly: Epidemic Carbon Monoxide Poisoning After Storms",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.amepre.2014.01.006",
+        "title": "A Comparison of Carbon Monoxide Exposures After Snowstorms and Power Outages",
+        "year": 2014
+      },
+      {
+        "doi": "10.2166/wh.2017.012",
+        "title": "Sodium hypochlorite dosage for household and emergency water treatment: updated recommendations",
+        "year": 2017
+      },
+      {
+        "doi": "10.3362/1756-3488.2017.002",
+        "title": "Chlorination of drinking water in emergencies: a review of knowledge to develop recommendations for implementation and research needed",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.watres.2016.04.016",
+        "title": "Long-term evaluation of the performance of four point-of-use water filters",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.watres.2009.10.043",
+        "title": "Removal of virus to protozoan sized particles in point-of-use ceramic water filters",
+        "year": 2010
+      },
+      {
+        "doi": "10.3201/eid1010.040158",
+        "title": "Boiling andBacillusSpores",
+        "year": 2004
+      },
+      {
+        "doi": "10.4269/ajtmh.2010.09-0320",
+        "title": "Microbiological Effectiveness of Disinfecting Water by Boiling in Rural Guatemala",
+        "year": 2010
+      },
+      {
+        "doi": "10.3362/1756-3488.2012.004",
+        "title": "Water, sanitation, and hygiene in emergencies: summary review and recommendations for further research",
+        "year": 2012
+      },
+      {
+        "doi": "10.3362/1756-3488.2010.024",
+        "title": "The search for appropriate latrine solutions for flood-prone areas of Bangladesh",
+        "year": 2010
+      },
+      {
+        "doi": "10.1093/ajhp/zxac118",
+        "title": "Allowable room temperature excursions for refrigerated medications: A 20-year review",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/s2213-8587(21)00057-7",
+        "title": "Insulin storage without refrigeration",
+        "year": 2021
+      },
+      {
+        "doi": "10.1177/1932296819900258",
+        "title": "Insulin Storage: A Critical Reappraisal",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jpba.2019.01.016",
+        "title": "A systematic review of the stability of finished pharmaceutical products and drug substances beyond their labeled expiry dates",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s40572-020-00295-0",
+        "title": "Power Outages and Community Health: a Narrative Review",
+        "year": 2020
+      },
+      {
+        "doi": "10.3390/ijerph121113871",
+        "title": "Lactic Acid Fermentation, Urea and Lime Addition: Promising Faecal Sludge Sanitizing Methods for Emergency Sanitation",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "Indoor temperature below 18 degrees Celsius and health risks for older adults in temperate countries",
+      "Clothing insulation, electric blankets and heating only one room: measured effects on thermal comfort in cold homes",
+      "Carbon monoxide poisoning during power outages from portable generators and indoor use of charcoal or gas heaters",
+      "Household water treatment boiling time and chlorine dosing for safe drinking water in emergencies",
+      "Field performance of ceramic and hollow-fibre membrane household water filters removing bacteria, viruses and protozoa",
+      "Boiling water to a rolling boil inactivates bacteria viruses and protozoan cysts within one minute",
+      "Emergency sanitation without water: urine-diversion dry toilets, bucket toilets, lime or ash addition and safe storage of excreta in urban flooding areas",
+      "Stability of insulin and other refrigerated medicines stored at room temperature without refrigeration",
+      "Insulin stability at room temperature for 28 days without refrigeration in low-resource settings",
+      "Potency of expired medications years after expiration date stability study",
+      "Health effects and infectious disease outbreaks following large power outages in high-income countries",
+      "Adding lime, ash or urea to faeces to reduce pathogens and odour in latrines and emergency toilets"
+    ],
+    "question": "Context: offline emergency library for a long blackout (weeks to months) in the Netherlands: winter indoor temperatures can drop to 0–5 °C, high groundwater, dense urban housing, no mains power, tap water may fail. The practical manuals are already collected (WHO, IFRC, MSF, Hesperian). I now need the scientific evidence behind key decisions, so the library can state how certain each advice is.\n\nAnswer the 6 questions below. For each question:\n- Answer in at most 5 sentences, with concrete numbers (doses, times, temperatures, quantities).\n- Rate the evidence: strong (systematic review/RCT), moderate (observational), weak (lab study/expert opinion), or none found.\n- Say whether the evidence applies to a temperate high-income country like the Netherlands. If it comes from another setting, say so.\n- Cite every claim with author, year and DOI. Only cite papers you actually read. If you find no good evidence, write \"no evidence found\" instead of filling the gap.\n\nQuestions:\n1. Indoor cold: at what indoor temperatures do health risks rise for older adults and young children, and which low-energy measures (clothing, one heated room, bed insulation) have measured effects?\n2. Carbon monoxide: how often do power outages cause CO poisoning, from which sources (generators, barbecues, gas or paraffin heaters indoors), and which preventive measures work?\n3. Household water treatment when tap water fails: effective boiling time; dose and contact time for household chlorine bleach; how well ceramic and hollow-fibre filters remove bacteria, viruses and protozoa in real use.\n4. Sanitation without flushing toilets: evidence on bag or bucket toilets, adding lime or ash, and safe storage and disposal of excreta in urban areas with high groundwater.\n5. Medicines without power: stability of insulin and other refrigerated medicines at room temperature, and what is known about safety and effectiveness of common expired medicines.\n6. Infection risk during and after the outage: which outbreaks follow long outages in high-income countries (",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/context-offline-emergency-library-for-c4701a3f"
   },
   "/cure-hashimoto-681afaef": {
     "answered_at_utc": "2026-12-22T23:54:35.008Z",
@@ -3224,6 +3495,109 @@
     ],
     "url": "https://sci-bot.ru/has-any-study-calibrated-postcranial-38050f0f"
   },
+  "/have-dental-or-locomotor-ecometric-9fc30167": {
+    "answered_at_utc": "2026-12-23T15:29:01.984Z",
+    "first_seen_utc": "2026-12-23T16:11:57Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1111/jbi.13586",
+        "title": "A Humboldtian approach to life and climate of the geological past: Estimating palaeotemperature from dental traits of mammalian communities",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/11956860.2000.11682621",
+        "title": "Reconstruction of the abiotic characteristics of past biomes: An example from the last glacial-interglacial cycle in France",
+        "year": 2000
+      },
+      {
+        "doi": "10.1016/j.quascirev.2019.106026",
+        "title": "Stable isotopic and mesowear reconstructions of paleodiet and habitat of the Middle and Late Pleistocene mammals in south-western Germany",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.quaint.2020.08.038",
+        "title": "Evolution of the European regional large mammals assemblages in the end of the Middle Pleistocene – The first half of the Late Pleistocene (MIS 6–MIS 4)",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.quaint.2016.02.067",
+        "title": "Reconstructing palaeoenvironmental conditions faced by Mousterian hunters during MIS 5 to 3 in southwestern France: A multi-scale approach using data from large and small mammal communities",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.jasrep.2025.105340",
+        "title": "Small mammal assemblages used to reconstruct past environmental conditions of Neanderthal habitats in southern Europe",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.palaeo.2011.03.011",
+        "title": "Effect of simulated faunal impoverishment and mixture on the ecological structure of modern mammal faunas: Implications for the reconstruction of Mio-Pliocene African palaeoenvironments",
+        "year": 2011
+      },
+      {
+        "doi": "10.5735/086.051.0221",
+        "title": "Extinction, Extirpation, and Exotics: Effects on the Correlation between Traits and Environment at the Continental Level",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.quascirev.2009.09.004",
+        "title": "Late and middle Pleistocene ungulates dietary diversity in Western Europe indicate variations of Neanderthal paleoenvironments through time and space",
+        "year": 2009
+      },
+      {
+        "doi": "10.1007/s12520-023-01719-2",
+        "title": "Dietary traits of the ungulates from the Middle Pleistocene sequence of Lazaret Cave: palaeoecological and archaeological implications",
+        "year": 2023
+      },
+      {
+        "doi": "10.1002/ece3.7081",
+        "title": "Comparison of environmental inference approaches for ecometric analyses: Using hypsodonty to estimate precipitation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.palaeo.2019.05.006",
+        "title": "Addressing the effects of sampling on ecometric-based paleoenvironmental reconstructions",
+        "year": 2019
+      },
+      {
+        "doi": "10.1093/czoolo/57.3.269",
+        "title": "Locomotor adaptations in Plio-Pleistocene large carnivores from the Italian Peninsula: Palaeoecological implications",
+        "year": 2011
+      },
+      {
+        "doi": "10.1111/ddi.13371",
+        "title": "Geography of artiodactyl locomotor morphology as an environmental predictor",
+        "year": 2021
+      },
+      {
+        "doi": "10.1098/rspb.2015.2817",
+        "title": "Controlled comparison of species- and community-level models across novel climates and communities",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "Ecometric models applied to Middle and Late Pleistocene faunal assemblages in France and the Iberian Peninsula reconstructing climate and vegetation",
+      "Ecometric analysis of hypsodonty and mesowear in Middle Pleistocene large mammal assemblages from the Iberian Peninsula and France palaeoenvironmental reconstruction",
+      "Taphonomic and accumulator biases in reconstructing palaeoenvironment from archaeological faunal assemblages: hominin versus carnivore accumulation compared with natural traps",
+      "Reconstructing palaeoenvironmental conditions faced by Mousterian hunters using ungulate assemblages accumulated by Neanderthals and carnivores in southwestern France",
+      "Does taphonomic bias and time averaging distort ecometric reconstructions of palaeoclimate from fossil mammal communities",
+      "Effects of faunal impoverishment, faunal mixing and time-averaging on community ecometric trait structure and palaeoenvironmental inference",
+      "Mesowear and hypsodonty based palaeoenvironmental reconstruction of Middle Pleistocene ungulate assemblages from Atapuerca and Iberian sites",
+      "Late and Middle Pleistocene ungulate dietary diversity in Western Europe mesowear variations of Neanderthal palaeoenvironments through time and space",
+      "Are ecometric trait-environment relationships stable through the Pleistocene and can they be applied to non-analogue fossil communities",
+      "Addressing the effects of sampling on ecometric-based paleoenvironmental reconstructions abundance weighting",
+      "Locomotor ecometrics of carnivorans using calcaneal gear ratio applied to Pleistocene European faunas for palaeoenvironmental reconstruction",
+      "Community-level dental ecometrics applied to Pleistocene mammal assemblages of the Iberian Peninsula to reconstruct precipitation and vegetation",
+      "Comparison of ecometric reconstructions with species distribution modelling and mutual climatic range estimates of palaeoclimate from the same Pleistocene mammal localities"
+    ],
+    "question": "Have dental or locomotor ecometric models (hypsodonty, mesowear, loph traits, body mass, calcaneal gear ratio) been applied to Middle and Late Pleistocene (MIS 9–MIS 4) faunal assemblages from France or the Iberian Peninsula? Has any study compared ecometric estimates (net primary productivity, temperature, precipitation, woody cover) between assemblages accumulated by hominins, by carnivores and by natural traps of the same period or site, or compared ecometric estimates with palaeoclimate or species distribution model outputs at the same sites? Give sites, levels, periods, traits, models and references.\nWhat biases affect the application of community-level ecometric models to archaeological faunal assemblages (accumulator selection, time-averaging, taphonomy, taxonomic identification), and which studies have tested or corrected them? Include studies on the stability of trait–environment relationships during the Pleistocene and on non-analogue communities.",
+    "topics": [
+      "Earth science",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/have-dental-or-locomotor-ecometric-9fc30167"
+  },
   "/history-of-making-of-domestic-bd1d0c4e": {
     "answered_at_utc": "2026-12-22T23:52:03.222Z",
     "first_seen_utc": "2026-12-23T00:02:09Z",
@@ -3337,6 +3711,136 @@
       "Humanities"
     ],
     "url": "https://sci-bot.ru/history-of-making-of-domestic-bd1d0c4e"
+  },
+  "/how-can-theories-of-power-6ea57b60": {
+    "answered_at_utc": "2026-12-23T15:33:02.690Z",
+    "first_seen_utc": "2026-12-23T16:11:57Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1093/isr/viz022",
+        "title": "The Territorialization of Cyberspace*",
+        "year": 2019
+      },
+      {
+        "doi": "10.1093/ia/iiac226",
+        "title": "Virtual sovereignty? Private internet capital, digital platforms and infrastructural power in the United States",
+        "year": 2022
+      },
+      {
+        "doi": "10.3389/frsc.2020.00006",
+        "title": "Complex Control and the Governmentality of Digital Platforms",
+        "year": 2020
+      },
+      {
+        "doi": "10.1068/d13041p",
+        "title": "Michel Foucault and the Smart City: Power Dynamics Inherent in Contemporary Governing through Code",
+        "year": 2014
+      },
+      {
+        "doi": "10.1080/17540290903064267",
+        "title": "Three spaces of power: territory, networks, plus a topological twist in the tale of domination and authority",
+        "year": 2009
+      },
+      {
+        "doi": "10.1111/j.0435-3684.2004.00151.x",
+        "title": "The whereabouts of power: politics, government and space",
+        "year": 2004
+      },
+      {
+        "doi": "10.1080/13523260.2021.1907129",
+        "title": "Protecting hidden infrastructure: The security politics of the global submarine data cable network",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/14747731.2025.2599691",
+        "title": "Cable wars? Mapping the political economy of submarine cables in an era of geoeconomic competition",
+        "year": 2026
+      },
+      {
+        "doi": "10.1068/d20711",
+        "title": "Thinking through Territoriality: Introducing Claude Raffestin to Anglophone Sociospatial Theory",
+        "year": 2012
+      },
+      {
+        "doi": "10.1080/21622671.2016.1265464",
+        "title": "Territory as an institution: spatial ideas, practices and technologies",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/13563467.2025.2462130",
+        "title": "Introduction: power relations in the digital economy",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/1369118x.2024.2358170",
+        "title": "Bourdieu revisited: new forms of digital capital – emergence, reproduction, inequality of distribution",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/1369118x.2025.2512972",
+        "title": "A typology of platform power and its regulation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/21622671.2025.2563622",
+        "title": "Networks of resistance: material agency and political infrastructure in digitally-mediated public space",
+        "year": 2025
+      },
+      {
+        "doi": "10.1177/1942778620924017",
+        "title": "On the uses and abuses of Gramsci’s hegemony",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.polgeo.2020.102306",
+        "title": "Tracing the ‘cloud’: Emergent political geographies of global data centres",
+        "year": 2021
+      },
+      {
+        "doi": "10.1177/0309132516662147",
+        "title": "Cloud geographies",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/21622671.2023.2216737",
+        "title": "Borders, bordering and sovereignty in digital space",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/24701475.2026.2639245",
+        "title": "Assemblages of occupation: the politics of internet resource transfers in wartime Ukraine",
+        "year": 2026
+      },
+      {
+        "doi": "10.1177/0263276415607605",
+        "title": "Foucault, Weber, Neoliberalism and the Politics of Governmentality",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/1369118x.2025.2479788",
+        "title": "Gov-tech as capture: public infrastructures under data capitalism",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "territory and power in digital infrastructures: how internet infrastructure territorializes state sovereignty",
+      "Foucault governmentality and security dispositif applied to digital infrastructures and data centres as apparatuses of power",
+      "John Allen topologies of power and territory: relational accounts of reach, proximity and networked infrastructure",
+      "submarine fibre optic cables and data centres as geopolitical infrastructure: territorial politics of internet materiality",
+      "Raffestin relational territoriality and Elden genealogy of territory as political technology: implications for state space",
+      "Gramsci hegemony, common sense and Bourdieu symbolic power applied to digital platforms and data capitalism",
+      "Lukes three dimensions of power applied to search engines, algorithms and platform domination: non-decision making and shaping of preferences",
+      "Gramsci hegemony and counter-hegemony in digital capitalism: consent, organic crisis and platform infrastructure",
+      "data centres as territorial infrastructures of cloud computing: land, energy, jurisdiction and sovereign power",
+      "Weberian domination and Foucault's discipline compared: legitimacy, bureaucracy and the state monopoly of legitimate violence"
+    ],
+    "question": "How can theories of power and domination be combined in a territorial analysis of digital infrastructures? Compare Foucault (governmentality, security, dispositif), Weber, Gramsci, Bourdieu, Lukes, Mann (infrastructural power), and Raffestin, Elden and Allen on territory, power and topology. For each, explain how power differs from domination, where resistance fits, and what role space plays. Which combinations are theoretically incompatible, and why? Illustrate with empirical studies of internet routing, cables, data centres or platforms.",
+    "topics": [
+      "Humanities",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/how-can-theories-of-power-6ea57b60"
   },
   "/how-can-we-improve-the-03e94ade": {
     "answered_at_utc": "2026-12-23T03:12:59.554Z",
