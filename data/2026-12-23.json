@@ -3795,6 +3795,94 @@
     ],
     "url": "https://sci-bot.ru/find-scientific-articles-published-between-02fd9e70"
   },
+  "/find-studies-on-vulnerabilities-in-eca2650c": {
+    "answered_at_utc": "2026-12-23T23:00:03.520Z",
+    "first_seen_utc": "2026-12-23T23:05:38Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/eites66543.2025.00023",
+        "title": "Breaking the Shield: Adversarial Jailbreak Attacks and Defense Mechanisms in Large Language Models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/istas61960.2024.10732418",
+        "title": "Jailbreak Attacks on Large Language Models and Possible Defenses: Present Status and Future Possibilities",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/bigdata62323.2024.10825802",
+        "title": "Are Existing Large Language Models Robust Against Jailbreak Attacks?",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/iccbdai66607.2025.11387914",
+        "title": "A Systematic Survey of Jailbreak Attacks Against Large Language Models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/compas67506.2025.11381740",
+        "title": "Jailbreaking Large Language Models: A Red Teaming Perspective",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/nana63151.2024.00028",
+        "title": "Defending Large Language Models Against Jailbreak Attacks Through Chain of Thought Prompting",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/trustcom66490.2025.00371",
+        "title": "Detecting Multi-Turn Jailbreak Attacks in Large Language Models via Linear Probes",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icse55347.2025.00209",
+        "title": "Understanding the Effectiveness of Coverage Criteria for Large Language Models: A Special Angle from Jailbreak Attacks",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/spw67851.2025.00015",
+        "title": "Enhancing Jailbreak Resistance in Large Language Models Using Model Merge",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.iotcps.2026.03.001",
+        "title": "Securing LLM agents: From prompt sanitization to autonomous red teaming and beyond",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jnlest.2025.100301",
+        "title": "On large language models safety, security, and privacy: A survey",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41591-026-04501-8",
+        "title": "Evaluating the robustness and readiness of large frontier models in health AI applications",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.tele.2024.102211",
+        "title": "The silence of the LLMs: Cross-lingual analysis of guardrail-related political bias and false information prevalence in ChatGPT, Google Bard (Gemini), and Bing Chat",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Jailbreak vulnerabilities in Kimi large language model safety guardrails bypass",
+      "Adversarial attacks and defense mechanisms for LLM safety alignment jailbreak mitigation",
+      "Kimi K2 Moonshot AI open-source agentic model evaluation benchmark",
+      "safety evaluation of Chinese frontier reasoning models Kimi DeepSeek Qwen harmful content refusal",
+      "multi-turn jailbreak attack crescendo automated red teaming of aligned language models",
+      "how vulnerable are open-weight language models to jailbreak attacks compared with proprietary models",
+      "agentic tool-using LLM systems prompt injection guardrail bypass vulnerabilities and defenses",
+      "red teaming frontier reasoning models 2025 including Kimi K2 DeepSeek R1 refusal guardrails evaluation",
+      "how do commercial chatbots such as Kimi DeepSeek and ChatGPT respond to harmful requests in Chinese and English safety guardrail comparison"
+    ],
+    "question": "Find studies on vulnerabilities in the Kimi K3 model that bypass moral/safety guardrails, including jailbreak techniques and mitigation strategies.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/find-studies-on-vulnerabilities-in-eca2650c"
+  },
   "/flora-of-egypt-checklist-17bf73f0": {
     "answered_at_utc": "2026-12-23T12:51:28.705Z",
     "first_seen_utc": "2026-12-23T13:25:07Z",
@@ -9075,6 +9163,106 @@
       "Psychology"
     ],
     "url": "https://sci-bot.ru/pourquoicomment-le-wisc-v-rsiste-2031339a"
+  },
+  "/pregnant-and-breastfeeding-women-in-ec6fa0ce": {
+    "answered_at_utc": "2026-12-23T22:55:42.414Z",
+    "first_seen_utc": "2026-12-23T23:05:38Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.3390/jpm11010018",
+        "title": "Is It Possible to Personalize the Diagnosis and Treatment of Breast Cancer during Pregnancy?",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.ultrasmedbio.2022.04.070",
+        "title": "DIAGNOSIS OF BREAST CANCER DURING PREGNANCY AND BREASTFEEDING",
+        "year": 2022
+      },
+      {
+        "doi": "10.20892/j.issn.2095-3941.2017.0146",
+        "title": "Biology, staging, and treatment of breast cancer during pregnancy: reassessing the evidences",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41416-025-03029-x",
+        "title": "Parity, breastfeeding, and the risk of early-onset breast cancer in women with a BRCA1 pathogenic variant",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/jnci/djac009",
+        "title": "Toward Using Breast Cancer Risk Prediction Models for Guiding Screening Decisions",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.gim.2022.08.001",
+        "title": "Polygenic risk scores and risk-stratified breast cancer screening: Familiarity and perspectives of health care professionals",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s12609-023-00485-3",
+        "title": "Breast Imaging Considerations in Symptomatic Young, Pregnant, and Lactating Women",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00330-024-11201-9",
+        "title": "Breast feeding and contrast-enhanced imaging: the problem of missing data",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10549-025-07796-2",
+        "title": "Impact of timing and breastfeeding on postpartum breast cancer diagnostic patterns and outcomes",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/jbi/wby015",
+        "title": "Breast Cancer Screening in High-Risk Patients during Pregnancy and Breastfeeding: A Systematic Review of the Literature",
+        "year": 2019
+      },
+      {
+        "doi": "10.1097/aog.0000000000003600",
+        "title": "Breast Cancer Screening During Lactation",
+        "year": 2019
+      },
+      {
+        "doi": "10.1093/jbi/wbad074",
+        "title": "Pregnancy-associated Breast Cancer: Why Breast Imaging During Pregnancy and Lactation Matters",
+        "year": 2023
+      },
+      {
+        "doi": "10.7326/m18-1323",
+        "title": "Breast Cancer Risk After Recent Childbirth",
+        "year": 2019
+      },
+      {
+        "doi": "10.1001/jamanetworkopen.2018.6997",
+        "title": "Association Between Postpartum Breast Cancer Diagnosis and Metastasis and the Clinical Features Underlying Risk",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.breast.2018.02.029",
+        "title": "Are we ready for the challenge of implementing risk-based breast cancer screening and primary prevention?",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s00330-023-09805-8",
+        "title": "Ultrafast DCE-MRI for discriminating pregnancy-associated breast cancer lesions from lactation related background parenchymal enhancement",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "How should personalised breast cancer risk assessment and screening be adapted for pregnant and breastfeeding women?",
+      "How should reproductive history including parity and breastfeeding be incorporated into breast cancer risk prediction models used for risk-stratified screening?",
+      "Breast imaging and screening during lactation and the postpartum period: mammographic sensitivity, breast density, and diagnostic challenges",
+      "Should mammographic screening be deferred during pregnancy and lactation, and how accurate is screening mammography in lactating women?",
+      "Is breast cancer risk increased in the years after childbirth and how long does the postpartum risk elevation persist?",
+      "How is personalised risk-based breast cancer screening being implemented in Europe and what are the challenges for special subgroups such as pregnant and lactating women?"
+    ],
+    "question": "Pregnant and breastfeeding women in personalised breast cancer screening",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/pregnant-and-breastfeeding-women-in-ec6fa0ce"
   },
   "/prep-pep-a1cb6780": {
     "answered_at_utc": "2026-12-23T04:06:52.486Z",
