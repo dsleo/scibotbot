@@ -1596,6 +1596,78 @@
     ],
     "url": "https://sci-bot.ru/diet-and-preys-of-glaucus-64f20653"
   },
+  "/distribution-of-mammals-species-using-f7612882": {
+    "answered_at_utc": "2026-12-23T08:25:46.273Z",
+    "first_seen_utc": "2026-12-23T08:35:00Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s10144-015-0503-4",
+        "title": "Bayesian data analysis in population ecology: motivations, methods, and benefits",
+        "year": 2015
+      },
+      {
+        "doi": "10.1371/journal.pone.0148966",
+        "title": "A Variational Bayes Approach to the Analysis of Occupancy Models",
+        "year": 2016
+      },
+      {
+        "doi": "10.1111/1365-2664.12399",
+        "title": "Spatiotemporal hierarchical modelling of species richness and occupancy using camera trap data",
+        "year": 2015
+      },
+      {
+        "doi": "10.1002/ecy.2396",
+        "title": "Identifying drivers of spatial variation in occupancy with limited replication camera trap data",
+        "year": 2018
+      },
+      {
+        "doi": "10.1111/2041-210x.14123",
+        "title": "The unmarked R package: Twelve years of advances in occurrence and abundance modelling in ecology",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/2041-210x.12368",
+        "title": "Penalized likelihood methods improve parameter estimates in occupancy models",
+        "year": 2015
+      },
+      {
+        "doi": "10.1214/16-ba1014",
+        "title": "Intrinsic Bayesian Analysis for Occupancy Models",
+        "year": 2017
+      },
+      {
+        "doi": "10.7717/peerj.532",
+        "title": "Recommended survey designs for occupancy modelling using motion-activated cameras: insights from empirical wildlife data",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.ecoinf.2020.101209",
+        "title": "Bayesian and frequentist approaches to multinomial count models in ecology",
+        "year": 2021
+      },
+      {
+        "doi": "10.1002/ecs2.2092",
+        "title": "Animal movement affects interpretation of occupancy models from camera‐trap surveys of unmarked animals",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "Comparing frequentist and Bayesian approaches to occupancy modeling of mammal species distributions",
+      "Occupancy modelling of mammal communities from camera trap data comparing maximum likelihood and Bayesian estimation of occupancy and detection probabilities",
+      "unmarked R package for fitting hierarchical models of wildlife occurrence and abundance",
+      "ubms R package fitting hierarchical occupancy and N-mixture abundance models in a Bayesian framework",
+      "penalized likelihood reduces small-sample bias of occupancy model maximum likelihood estimates",
+      "spOccupancy R package single-species multi-species and integrated spatial occupancy models Bayesian",
+      "occupancy and detection probability of terrestrial mammals estimated from camera trap grid surveys with habitat covariates",
+      "comparison of occupancy model estimates obtained from maximum likelihood in unmarked and Bayesian MCMC in JAGS for wildlife detection-nondetection data"
+    ],
+    "question": "distribution of mammals species using frequentist method (unmarked) and Bayesian method (jags)",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/distribution-of-mammals-species-using-f7612882"
+  },
   "/fast-fat-loss-for-women-e83f5841": {
     "answered_at_utc": "2026-12-23T00:03:48.801Z",
     "first_seen_utc": "2026-12-23T00:11:34Z",
@@ -2144,6 +2216,100 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/how-do-the-effects-of-bb5bf437"
+  },
+  "/how-does-the-use-of-d8f9bc23": {
+    "answered_at_utc": "2026-12-23T08:29:50.399Z",
+    "first_seen_utc": "2026-12-23T08:35:00Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.apergo.2024.104393",
+        "title": "From unknown to familiar: An exploratory longitudinal field study on occupational exoskeletons adoption",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.apergo.2025.104469",
+        "title": "Effects of 24-weeks in-field use of a back-supporting exoskeleton on biomechanics, work intensity and musculoskeletal discomfort: A randomized controlled trial among logistic workers",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.apergo.2025.104469",
+        "title": "Effects of 24-weeks in-field use of a back-supporting exoskeleton on biomechanics, work intensity and musculoskeletal discomfort: A randomized controlled trial among logistic workers",
+        "year": 2025
+      },
+      {
+        "doi": "10.1002/ajim.23282",
+        "title": "Effects of an arm‐support exoskeleton on perceived work intensity and musculoskeletal discomfort: An 18‐month field study in automotive assembly",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/24725838.2025.2491485",
+        "title": "User Experiences and Adoption Factors for a Back-Support Exosuit in Automotive Logistics: Results from Field Testing up to 18 Months",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/thms.2025.3536199",
+        "title": "Introducing a Passive Shoulder Exoskeleton in a Production Plant: A Longitudinal Observation of Its Effects on Workers",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/24725838.2019.1573770",
+        "title": "Subjective Evaluation of a Passive Industrial Exoskeleton for Lower-back Support: A Field Study in the Automotive Sector",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.apergo.2025.104582",
+        "title": "Technical field-evaluation of exoskeleton-assisted overhead work among carpenters",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/24725838.2024.2359371",
+        "title": "In-Field Training of a Passive Back Exoskeleton Changes the Biomechanics of Logistic Workers",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/00140139.2024.2392785",
+        "title": "The effects of working with a passive arm-support exoskeleton on objective and self-reported measures during field tasks – a randomised cross-over study",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.apergo.2023.104104",
+        "title": "Biomechanical changes, acceptance, and usability of a passive shoulder exoskeleton in manual material handling. A field study",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/24725838.2018.1551255",
+        "title": "A Follow-Up Study of the Effects of An Arm Support Exoskeleton on Physical Demands and Task Performance During Simulated Overhead Work",
+        "year": 2019
+      },
+      {
+        "doi": "10.1097/jom.0000000000002438",
+        "title": "Usability, User Acceptance, and Health Outcomes of Arm-Support Exoskeleton Use in Automotive Assembly",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s41449-023-00381-7",
+        "title": "Long-term effects and user acceptance of back-support exoskeletons in the workplace",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/icorr58425.2023.10304781",
+        "title": "The Dynamic Adoption Journey: A Typology for Users and Non-Users of Occupational Exoskeletons",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Longitudinal field study of occupational exoskeleton use in real workplaces over weeks and months",
+      "Usability user acceptance and health outcomes of arm-support exoskeleton use in automotive assembly 18-month field study",
+      "Does accommodation to a passive exoskeleton change muscle activity and kinematics after several weeks of use in the field",
+      "Field study on the use and acceptance of an arm support exoskeleton in plastering over several weeks of real work",
+      "Why do workers stop using occupational exoskeletons after initial trials and what factors sustain long-term use"
+    ],
+    "question": "How does the use of occupational exoskeletons change over weeks or months in real workplaces?",
+    "topics": [
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/how-does-the-use-of-d8f9bc23"
   },
   "/ideas-of-journals-where-to-bc9da21b": {
     "answered_at_utc": "2026-12-23T02:17:48.306Z",
