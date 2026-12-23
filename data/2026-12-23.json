@@ -377,6 +377,101 @@
     ],
     "url": "https://sci-bot.ru/333-trifluoropropyltrimethoxysilane-tfptms-sol-gel-7f7ddb88"
   },
+  "/a-review-of-articles-addressing-c4b96167": {
+    "answered_at_utc": "2026-12-23T07:54:03.177Z",
+    "first_seen_utc": "2026-12-23T08:04:39Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1177/030631293023002004",
+        "title": "The Matthew Matilda Effect in Science",
+        "year": 1993
+      },
+      {
+        "doi": "10.1177/0306312711435830",
+        "title": "The Matilda Effect in science: Awards and prizes in the US, 1990s and 2000s",
+        "year": 2012
+      },
+      {
+        "doi": "10.1126/science.159.3810.56",
+        "title": "The Matthew Effect in Science",
+        "year": 1968
+      },
+      {
+        "doi": "10.1007/s11192-016-2192-y",
+        "title": "Are all researchers male? Gender misattributions in citations",
+        "year": 2016
+      },
+      {
+        "doi": "10.1039/c6rp00252h",
+        "title": "Approaching gender equity in academic chemistry: lessons learned from successful female chemists in the UK",
+        "year": 2018
+      },
+      {
+        "doi": "10.1177/030631293023002004",
+        "title": "The Matthew Matilda Effect in Science",
+        "year": 1993
+      },
+      {
+        "doi": "10.1080/00026980.2017.1434970",
+        "title": "The Future of the History of Chemistry",
+        "year": 2017
+      },
+      {
+        "doi": "10.1039/c9sc04090k",
+        "title": "Is there a gender gap in chemical sciences scholarly communication?",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s42254-025-00850-4",
+        "title": "Shaping the history of quantum physics to make women visible",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/09540253.2026.2628529",
+        "title": "Knowing or philosophizing? An epistemic injustice perspective on gender inequalities in academia",
+        "year": 2026
+      },
+      {
+        "doi": "10.1017/s0007087400027370",
+        "title": "British women of the nineteenth and early twentieth centuries who contributed to research in the chemical sciences",
+        "year": 1991
+      },
+      {
+        "doi": "10.1016/j.shpsa.2005.07.009",
+        "title": "The role of the Matthew effect in science",
+        "year": 2006
+      },
+      {
+        "doi": "10.1177/0093650211418339",
+        "title": "The Matilda Effect—Role Congruity Effects on Scholarly Communication",
+        "year": 2011
+      },
+      {
+        "doi": "10.1086/676567",
+        "title": "An Assemblage of Science and Home: The Gendered Lifestyle of Svante Arrhenius and Early Twentieth-Century Physical Chemistry",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "The Matilda effect: systematic under-recognition of women scientists in the history of science",
+      "The Matthew effect of cumulative advantage in scientific careers and credit allocation",
+      "eponymous effects in the sociology of science beyond the Matthew and Matilda effects: credit misattribution to supervisors and husbands",
+      "What is the Suri effect in the history of chemistry and the exact sciences?",
+      "Women in chemistry: historical exclusion, hidden contributions and underrepresentation in the chemical sciences",
+      "Historiography and methodology of the history of chemistry: how historians reconstruct the development of chemical science",
+      "Are women chemists recognized equally? Gender bias in chemistry awards, prizes and prestigious lectureships",
+      "Epistemic injustice and epistemic exclusion of women in science: testimonial and hermeneutical dimensions of knowledge production",
+      "Neglected women chemists and misattribution of their discoveries in the history of chemistry",
+      "Married scientific couples and the attribution of a wife's chemical research to her husband in the history of chemistry"
+    ],
+    "question": "A review of articles addressing the Matilda, Matthew, and Suri effects—among others—within the history of the development of the exact sciences, with a particular focus on chemistry. The information is categorized according to ontology, epistemology, methodology, and techniques.",
+    "topics": [
+      "History",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/a-review-of-articles-addressing-c4b96167"
+  },
   "/act-as-a-senior-global-001104b6": {
     "answered_at_utc": "2026-12-23T03:16:57.287Z",
     "first_seen_utc": "2026-12-23T03:22:33Z",
@@ -3578,6 +3673,76 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/pueden-aadir-este-artculo-changes-de9aac30"
+  },
+  "/quad-bit-failure-paper-e64431ef": {
+    "answered_at_utc": "2026-12-23T07:55:53.289Z",
+    "first_seen_utc": "2026-12-23T08:04:39Z",
+    "lang": "zh",
+    "papers": [
+      {
+        "doi": "10.1109/radecs.2015.7365638",
+        "title": "Multiple Cell Upset Mechanisms in SRAMs",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/date.2012.6176524",
+        "title": "Error patterns in MLC NAND flash memory: Measurement, characterization, and analysis",
+        "year": 2012
+      },
+      {
+        "doi": "10.1109/tns.2023.3240318",
+        "title": "Study of Multicell Upsets in SRAM at a 5-nm Bulk FinFET Node",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/irps.2015.7112730",
+        "title": "Multi-cell soft errors at the 16-nm FinFET technology node",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/nvmsa63038.2024.10693657",
+        "title": "Reliability Impacts Among Neighboring Wordlines on 3D QLC NAND Flash",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/edtm58488.2024.10511536",
+        "title": "Cycling Condition Impacts on 3D QLC NAND Reliability",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/radecs.1993.316526",
+        "title": "Single ion induced multiple-bit upset in IDT 256K SRAMs",
+        "year": null
+      },
+      {
+        "doi": "10.1109/tns.2018.2830781",
+        "title": "The Impact of Multiple-Cell Charge Generation on Multiple-Cell Upset in a 20-nm Bulk SRAM",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/tns.2008.2006503",
+        "title": "Device-Orientation Effects on Multiple-Bit Upset in 65 nm SRAMs",
+        "year": 2008
+      },
+      {
+        "doi": "10.1109/tns.2024.3521007",
+        "title": "Multicell Upsets in Flip-Flops in Advanced FinFET Nodes",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "quad-bit upset in SRAM from a single heavy ion strike multiple cell upsets",
+      "quad-level cell NAND flash read failure bit error mechanisms",
+      "quad-bit upset multiplicity of four cells in FinFET SRAM single event radiation",
+      "single defect causing four bits to fail simultaneously quad-bit failure in memory redundancy repair",
+      "quad-level cell QLC 3D NAND flash reliability cell bit error rate endurance retention characterization"
+    ],
+    "question": "quad bit failure paper",
+    "topics": [
+      "Computer science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/quad-bit-failure-paper-e64431ef"
   },
   "/quels-sont-les-aspects-utiliss-11105107": {
     "answered_at_utc": "2026-12-23T05:29:33.037Z",
