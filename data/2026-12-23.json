@@ -1,4 +1,93 @@
 {
+  "/can-you-provide-me-with-deb1339d": {
+    "answered_at_utc": "2026-12-23T01:25:09.234Z",
+    "first_seen_utc": "2026-12-23T01:32:41Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41576-024-00717-x",
+        "title": "How ancient genes form animal body plans",
+        "year": 2024
+      },
+      {
+        "doi": "10.1126/science.aav0692",
+        "title": "Hox\n            genes and body segmentation",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41576-025-00864-9",
+        "title": "The evolutionary foundations of transcriptional regulation in animals",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.tree.2024.07.005",
+        "title": "Beyond modular enhancers: new questions in cis-regulatory evolution",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41559-020-1156-z",
+        "title": "Deeply conserved synteny resolves early events in vertebrate evolution",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41467-018-04136-5",
+        "title": "Reconstruction of the ancestral metazoan genome reveals an increase in genomic novelty",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41576-025-00813-6",
+        "title": "Progress in understanding the vertebrate segmentation clock",
+        "year": 2025
+      },
+      {
+        "doi": "10.1242/dev.170480",
+        "title": "Arthropod segmentation",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s41467-021-24346-8",
+        "title": "Cnidarian-bilaterian comparison reveals the ancestral regulatory logic of the β-catenin dependent axial patterning",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41467-018-04184-x",
+        "title": "Hox and Wnt pattern the primary body axis of an anthozoan cnidarian before gastrulation",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.tig.2024.02.005",
+        "title": "Single-cell phylotranscriptomics of developmental and cell type evolution",
+        "year": 2024
+      },
+      {
+        "doi": "10.1101/gad.303123.117",
+        "title": "Embryonic timing, axial stem cells, chromatin dynamics, and the Hox clock",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/s41467-023-44080-7",
+        "title": "Topological structures and syntenic conservation in sea anemone genomes",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Hox genes and the genetic control of animal body plan organization",
+      "cis-regulatory element evolution and the origin of morphological novelty in animal evolution",
+      "reconstructing ancestral animal genome organisation using chromosome-scale synteny of bilaterians",
+      "evolution of the segmentation clock and somitogenesis in vertebrates and arthropods",
+      "Hox gene function in Nematostella vectensis gastric pouch formation and epithelial folding",
+      "conserved Wnt and BMP signalling establishing the primary body axis in cnidarians and bilaterians",
+      "single-cell transcriptomics reveals conserved cell types and gene regulatory programs across animal embryos",
+      "mechanisms of Hox cluster collinearity and chromatin regulation during vertebrate axial patterning",
+      "deeply conserved synteny and the evolution of metazoan chromosomes ancestral linkage groups",
+      "sea anemone genomes reveal ancestral metazoan chromosomal macrosynteny"
+    ],
+    "question": "Can you provide me with a survey of contemporary research on the genetics of body plan",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/can-you-provide-me-with-deb1339d"
+  },
   "/cure-hashimoto-681afaef": {
     "answered_at_utc": "2026-12-22T23:54:35.008Z",
     "first_seen_utc": "2026-12-23T00:11:34Z",
@@ -725,6 +814,87 @@
       "History"
     ],
     "url": "https://sci-bot.ru/is-there-any-paper-study-b8e7bbe3"
+  },
+  "/les-dernires-avances-du-jumeau-cf6f34b0": {
+    "answered_at_utc": "2026-12-23T01:21:21.357Z",
+    "first_seen_utc": "2026-12-23T01:32:41Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1016/j.bushor.2020.08.001",
+        "title": "Building an organizational digital twin",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/978-3-030-94343-1_19",
+        "title": "Digital Twin of an Organization: Are You Serious?",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.eswa.2025.127571",
+        "title": "Towards integrating process mining with agent-based modeling and simulation: State of the art and outlook",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/mitp.2023.3264209",
+        "title": "Digital Twin of a Digital World: Process, Data, and Experience Perspectives",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/icpm53251.2021.9576846",
+        "title": "Realizing A Digital Twin of An Organization Using Action-oriented Process Mining",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s41469-023-00151-z",
+        "title": "Digital twins of organization: implications for organization design",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.iot.2024.101477",
+        "title": "Digital Twins of Business Processes: A Research Manifesto",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/rcis.2019.8877028",
+        "title": "Towards Adaptive Enterprises Using Digital Twins",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/edocw.2019.00022",
+        "title": "An Agent-Based Process Mining Architecture for Emergent Behavior Analysis",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s43588-024-00603-w",
+        "title": "Advancements and challenges of digital twins in industry",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/acsos-c66519.2025.00048",
+        "title": "Towards First-Class Human Involvement in Digital Twin-Enabled Socio-Cyber-Physical Systems",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/scm62608.2024.10554073",
+        "title": "Digital Twin based Socio-Cyber-Physical Systems",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "quelles sont les dernières avancées du jumeau numérique socio-organisationnel dans les organisations ?",
+      "jumeau numérique d'une organisation combinant process mining et simulation à base d'agents pour modéliser les interactions humaines",
+      "comment le jumeau numérique d'une organisation peut-il être réalisé grâce à l'exploration de processus orientée actions et aux journaux d'événements ?",
+      "jumeau numérique des organisations une perspective socio-technique sur les défis et opportunités de recherche",
+      "comment le jumeau numérique d'une organisation peut-il intégrer le comportement humain et les facteurs sociaux dans la simulation des processus ?",
+      "quels sont les défis socio-techniques de la création d'un jumeau numérique d'organisation incluant les routines et les acteurs humains ?"
+    ],
+    "question": "les dernières avancées du jumeau numérique socio-organisationnel",
+    "topics": [
+      "Computer science",
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/les-dernires-avances-du-jumeau-cf6f34b0"
   },
   "/list-kpi-for-car-park-d24cf390": {
     "answered_at_utc": "2026-12-23T00:39:48.203Z",
