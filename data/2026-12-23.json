@@ -4692,6 +4692,93 @@
     ],
     "url": "https://sci-bot.ru/losing-weight-as-a-muslim-75d45950"
   },
+  "/mango-deseq2-9a3a3890": {
+    "answered_at_utc": "2026-12-23T14:10:09.261Z",
+    "first_seen_utc": "2026-12-23T14:19:16Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/srep32557",
+        "title": "Comparative transcriptome analysis of unripe and mid-ripe fruit of Mangifera indica (var. “Dashehari”) unravels ripening associated genes",
+        "year": 2016
+      },
+      {
+        "doi": "10.3389/fpls.2015.00062",
+        "title": "Mango (Mangifera indica L.) cv. Kent fruit mesocarp de novo transcriptome assembly identifies gene families important for ripening",
+        "year": 2015
+      },
+      {
+        "doi": "10.1186/1471-2164-15-957",
+        "title": "De-novo assembly of mango fruit peel transcriptome reveals mechanisms of mango response to hot water treatment",
+        "year": 2014
+      },
+      {
+        "doi": "10.1093/hr/uhaf007",
+        "title": "Gapless genome assembly and population genomics highlights diversity of mango germplasms",
+        "year": 2025
+      },
+      {
+        "doi": "10.1002/tpg2.20441",
+        "title": "A chromosome‐level genome of mango exclusively from long‐read sequence data",
+        "year": 2024
+      },
+      {
+        "doi": "10.3389/fpls.2016.01579",
+        "title": "Transcriptome Dynamics in Mango Fruit Peel Reveals Mechanisms of Chilling Stress",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/17429145.2023.2172226",
+        "title": "Transcriptome analyses revealed chilling response genes in mango (\n            Mangifera indica\n            L. cv. Keitt) leaf",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/nprot.2013.099",
+        "title": "Count-based differential expression analysis of RNA sequencing data using R and Bioconductor",
+        "year": 2013
+      },
+      {
+        "doi": "10.1186/1471-2105-14-91",
+        "title": "A comparison of methods for differential expression analysis of RNA-seq data",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.postharvbio.2021.111746",
+        "title": "Physiological and molecular characterization of the late ripening stages in Mangifera indica cv Keitt",
+        "year": 2022
+      },
+      {
+        "doi": "10.1093/hr/uhaf260",
+        "title": "Integrative genomics for mango genetics and breeding",
+        "year": 2025
+      },
+      {
+        "doi": "10.1186/gb-2010-11-10-r106",
+        "title": "Differential expression analysis for sequence count data",
+        "year": 2010
+      },
+      {
+        "doi": "10.1371/journal.pone.0232271",
+        "title": "Benchmarking RNA-seq differential expression analysis methods using spike-in and simulation data",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "RNA-seq transcriptome analysis of mango fruit ripening using DESeq2 differential gene expression",
+      "mango genome assembly and annotation Mangifera indica Alphonso reference genome for RNA-seq read mapping",
+      "transcriptome analysis of mango fruit chilling injury and cold storage reveals differentially expressed genes",
+      "DESeq2 differential expression analysis of RNA-seq count data using shrinkage estimation of dispersion and fold change",
+      "mango fruit ripening transcriptome differential gene expression DESeq2 ethylene 1-MCP carotenoid biosynthesis Mangifera indica",
+      "moderated estimation of fold change and dispersion for RNA-seq data with DESeq2",
+      "heavy-tailed prior adaptive shrinkage of log fold changes to improve ranking and visualization of differential expression results"
+    ],
+    "question": "mango deseq2",
+    "topics": [
+      "Biomedicine",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/mango-deseq2-9a3a3890"
+  },
   "/micropredation-of-canthigaster-capistrata-7c275b1f": {
     "answered_at_utc": "2026-12-23T00:31:53.793Z",
     "first_seen_utc": "2026-12-23T00:41:43Z",
