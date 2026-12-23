@@ -123,6 +123,102 @@
     ],
     "url": "https://sci-bot.ru/act-as-a-senior-global-001104b6"
   },
+  "/advanced-prototype-based-confidence-calibration-57956eff": {
+    "answered_at_utc": "2026-12-23T04:55:20.780Z",
+    "first_seen_utc": "2026-12-23T05:03:14Z",
+    "lang": "zh",
+    "papers": [
+      {
+        "doi": "10.1007/s00138-025-01761-1",
+        "title": "Dynamic focused prototypes distillation for few-shot object detection",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/iucc65928.2024.00103",
+        "title": "Protodetect: An Enhanced Prototype Network for Few-Shot Out-of-Distribution Detection",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11760-025-04968-x",
+        "title": "Unified multi-prototype network with pretrained swin transformer for visual and audio open set recognition",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s00371-025-03815-x",
+        "title": "Adaptive objectness learning for enhanced unknown object detection",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10586-025-05161-y",
+        "title": "Region-aware unknown information enhancement for open world object detection",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icma65362.2025.11120664",
+        "title": "Fine-Grained Open-Set Object Detection with Discrepancy Enhancement and Detector-Driven Clustering",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11263-024-02219-z",
+        "title": "Systematic Evaluation of Uncertainty Calibration in Pretrained Object Detectors",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/978-3-031-25072-9_30",
+        "title": "Parametric and Multivariate Uncertainty Calibration for Regression and Object Detection",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/978-3-031-25072-9_34",
+        "title": "Probing Contextual Diversity for Dense Out-of-Distribution Detection",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/cvpr52729.2023.00499",
+        "title": "Normalizing Flow based Feature Synthesis for Outlier-Aware Object Detection",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/jiot.2025.3591605",
+        "title": "A Few-Shot Open-Set UAV Recognition Method Based on Multidomain Prototype Learning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icip49359.2023.10222412",
+        "title": "Task-Agnostic Open-Set Prototype for Few-Shot Open-Set Recognition",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11263-024-02165-w",
+        "title": "Multi-modal Prototypes for Open-World Semantic Segmentation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.neunet.2025.108377",
+        "title": "Mean teacher based on class prototype contrast for domain adaptive object detection",
+        "year": 2026
+      }
+    ],
+    "queries": [
+      "prototype-based out-of-distribution detection for object detection transformers",
+      "adaptive multi-prototype representation for open set recognition with class-conditional Gaussian modeling",
+      "out-of-distribution detection for object detection with DETR energy score unknown objects",
+      "foreground-background aware feature prototypes for open-set object detection in aerial imagery",
+      "post-hoc confidence calibration for object detection class-conditional temperature scaling",
+      "conformal prediction sets for object detection providing calibrated uncertainty guarantees",
+      "relative Mahalanobis distance and prototype-based scoring with adaptive thresholds for out-of-distribution detection",
+      "shaping feature representations with von Mises-Fisher distribution for detecting out-of-distribution objects in detectors",
+      "object query based uncertainty scoring for DETR-style detectors to reject unknown objects in remote sensing",
+      "logit normalization and class-conditional Gaussian prototype scoring for robust out-of-distribution detection",
+      "dynamic multi-prototype with adaptive prototype number and margin-based relative distance for fine-grained open set recognition",
+      "calibrating object detection confidence under domain shift with foreground-background logit separation and prototype memory bank"
+    ],
+    "question": "Advanced Prototype-Based Confidence Calibration for Few-Shot and Out-of-Distribution Object Detection\n\nInvestigate recent advances in lightweight post-hoc confidence calibration and prototype-based OOD rejection for object detectors under limited target-domain supervision.\n\nOur research uses RF-DETR for cross-domain UAV detection. Conventional cosine similarity, Mahalanobis distance, and isotonic regression have failed to sufficiently reduce high-confidence false positives without sacrificing recall.\n\nFocus on adaptive multi-prototype learning, class-conditional calibration, foreground-background prototype separation, relative distance and confidence margins, uncertainty-aware scoring, and feature-based OOD detection.\n\nIdentify promising methods that could be adapted to aerial object detection, particularly for distinguishing visually similar known and unknown objects. Recommend technically feasible algorithmic improvements with mathematical formulations and publicly available implementations.\n\nPrioritize recent Q1/Q2 journal publications, especially those published within the last two months, alongside leading computer vision conferences. Provide verified DOIs and source code links.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/advanced-prototype-based-confidence-calibration-57956eff"
+  },
   "/can-you-provide-me-with-3921629e": {
     "answered_at_utc": "2026-12-23T03:53:38.710Z",
     "first_seen_utc": "2026-12-23T04:03:32Z",
@@ -1954,6 +2050,75 @@
       "Humanities"
     ],
     "url": "https://sci-bot.ru/most-recent-research-on-women-0b8524fc"
+  },
+  "/o2o-marketing-definition-and-strategies-73ab06db": {
+    "answered_at_utc": "2026-12-23T04:58:51.516Z",
+    "first_seen_utc": "2026-12-23T05:03:14Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1145/3447934.3447937",
+        "title": "Examining the Adoption of Onlineto- Offline (O2O)",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s11628-023-00540-0",
+        "title": "O2O switching determinants and successful drivers in omnichannel retailing services",
+        "year": 2023
+      },
+      {
+        "doi": "10.4028/www.scientific.net/amm.644-650.5586",
+        "title": "Exploration of O2O Mode in the Retail Industry",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.intmar.2010.02.007",
+        "title": "Strategic Online and Offline Retail Pricing: A Review and Research Agenda",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.jretconser.2020.102324",
+        "title": "Omnichannel retailing operations with coupon promotions",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/10864415.2024.2361397",
+        "title": "How to Retain My Consumers? Investigating Incumbents’ Promotional Strategies Upon New Business Entry in the Online-to-Offline Context",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jretai.2022.02.003",
+        "title": "The omnichannel continuum: Integrating online and offline channels along the customer journey",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/es.2016.13",
+        "title": "Customer Loyalty Enhancement of Online-to-Offline Marketing in Beauty Industry",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.ijinfomgt.2019.102046",
+        "title": "Understanding the effects of physical experience and information integration on consumer use of online to offline commerce",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/hicss.2016.270",
+        "title": "Did You LINE Today? Strategies for Creating LINE Online to Offline Customer Experiences",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "O2O online-to-offline marketing definition and strategies",
+      "O2O commerce business model typology and research framework",
+      "promotional strategies and coupons in online-to-offline retail competition",
+      "what is online-to-offline O2O e-commerce: literature review of definition, classification and research trends"
+    ],
+    "question": "o2o marketing: definition and strategies",
+    "topics": [
+      "Economics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/o2o-marketing-definition-and-strategies-73ab06db"
   },
   "/original-wording-different-designs-of-58a873eb": {
     "answered_at_utc": "2026-12-23T03:20:00.425Z",
