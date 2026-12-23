@@ -1,4 +1,84 @@
 {
+  "/can-you-provide-me-with-b0dea947": {
+    "answered_at_utc": "2026-12-23T02:39:58.867Z",
+    "first_seen_utc": "2026-12-23T02:42:20Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.ydbio.2019.05.004",
+        "title": "Full of potential: Pluripotent stem cells for the systems biology of embryonic patterning",
+        "year": 2020
+      },
+      {
+        "doi": "10.1002/wdev.314",
+        "title": "Systems biology of embryonic development: Prospects for a complete understanding of the <scp>Caenorhabditis elegans</scp> embryo",
+        "year": 2018
+      },
+      {
+        "doi": "10.1371/journal.pone.0002772",
+        "title": "Network Evolution of Body Plans",
+        "year": 2008
+      },
+      {
+        "doi": "10.1038/s41559-022-01905-w",
+        "title": "An ancestral Wnt–Brachyury feedback loop in axial patterning and recruitment of mesoderm-determining target genes",
+        "year": 2022
+      },
+      {
+        "doi": "10.1038/s41580-025-00942-0",
+        "title": "Progress in stem cell-based embryo models and their applications in developmental biology and biomedicine",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.cell.2023.07.018",
+        "title": "Modeling post-implantation stages of human development into early organogenesis with stem-cell-derived peri-gastruloids",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.gde.2012.10.005",
+        "title": "Drosophila blastoderm patterning",
+        "year": 2012
+      },
+      {
+        "doi": "10.1038/ncomms10031",
+        "title": "Temporal and spatial dynamics of scaling-specific features of a gene regulatory network in Drosophila",
+        "year": 2015
+      },
+      {
+        "doi": "10.1038/s41586-019-0933-9",
+        "title": "A single-cell molecular map of mouse gastrulation and early organogenesis",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.cell.2021.04.004",
+        "title": "A single-embryo, single-cell time-resolved model for mouse gastrulation",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41576-024-00717-x",
+        "title": "How ancient genes form animal body plans",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.gde.2018.08.004",
+        "title": "From pattern to process: studies at the interface of gene regulatory networks, morphogenesis, and evolution",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "Systems biology approaches to understanding body plan specification and embryonic axis patterning",
+      "Gene regulatory network models of anterior-posterior axis specification and Hox patterning in animal body plan evolution",
+      "Stem cell derived embryo models recapitulate post-implantation development and body axis formation",
+      "Quantitative models of morphogen gradient interpretation and gap gene network dynamics in the Drosophila embryo",
+      "Single-cell transcriptional atlas of mouse gastrulation reveals cell type diversification and body plan establishment",
+      "How do gene regulatory networks evolve to generate animal body plans comparative regulatory genomics across metazoans"
+    ],
+    "question": "Can you provide me with a survey of contemporary research on the systems biology of body plan",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/can-you-provide-me-with-b0dea947"
+  },
   "/can-you-provide-me-with-deb1339d": {
     "answered_at_utc": "2026-12-23T01:25:09.234Z",
     "first_seen_utc": "2026-12-23T01:32:41Z",
