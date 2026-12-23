@@ -123,6 +123,74 @@
     ],
     "url": "https://sci-bot.ru/act-as-a-senior-global-001104b6"
   },
+  "/can-you-provide-me-with-3921629e": {
+    "answered_at_utc": "2026-12-23T03:53:38.710Z",
+    "first_seen_utc": "2026-12-23T04:03:32Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s10758-021-09516-3",
+        "title": "A Pragmatic Approach for Evaluating and Accrediting Digital Competence of Digital Profiles: A Case Study of Entrepreneurs and Remote Workers",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s10639-023-12363-7",
+        "title": "Measuring student and educator digital competence beyond self-assessment: Developing and validating two rubric-based frameworks",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/ecai46879.2019.9042151",
+        "title": "Electronic system for assessing and analysing digital competences in the context of Knowledge Society",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/fie.2017.8190673",
+        "title": "Development of a self-efficacy scale for digital competences in schools",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s10758-025-09825-x",
+        "title": "Enhancing digital skills assessment: introducing compact tools for measuring digital competence",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/bjet.12919",
+        "title": "Development and validation of the DIGIGLO, a tool for assessing the digital competence of educators",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/21679169.2023.2298743",
+        "title": "Unravelling the digital competence of students in physiotherapy education through the European digital competence framework",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/jicv59748.2023.10565675",
+        "title": "DigComp as a reference framework for skills and competencies in digital environments",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10639-023-12251-0",
+        "title": "Short digital-competence test based on DigComp2.1: Does digital competence support research competence in undergraduate students?",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/jcal.12546",
+        "title": "Supporting digitally enhanced learning through measurement in higher education: Development and validation of a university students' digital competence scale",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "self-assessment tool for digital competence based on the European Digital Competence Framework DigComp",
+      "MyDigiSkills self-assessment tool measuring digital competences of citizens based on DigComp framework validation",
+      "short digital competence test based on DigComp 2.1 for undergraduate students validation"
+    ],
+    "question": "can you provide me with an example of self assesment tool for digital competency framework based on Digcomp",
+    "topics": [
+      "Education",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/can-you-provide-me-with-3921629e"
+  },
   "/can-you-provide-me-with-b0dea947": {
     "answered_at_utc": "2026-12-23T02:39:58.867Z",
     "first_seen_utc": "2026-12-23T02:42:20Z",
@@ -1742,6 +1810,86 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/micropredation-of-canthigaster-capistrata-7c275b1f"
+  },
+  "/most-recent-research-into-long-e8835e72": {
+    "answered_at_utc": "2026-12-23T04:02:26.213Z",
+    "first_seen_utc": "2026-12-23T04:03:32Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.cell.2024.07.054",
+        "title": "Mechanisms of long COVID and the path toward therapeutics",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jaci.2024.12.1074",
+        "title": "Long COVID: Pathophysiology, current concepts, and future directions",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10787-025-02071-8",
+        "title": "Long COVID: a review of mechanisms and treatment modalities",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41590-025-02336-y",
+        "title": "Progress on the pathway to long COVID treatments",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41590-025-02118-6",
+        "title": "Navigating the path forward for evidence-based management of long COVID",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41590-024-01795-z",
+        "title": "Immune dysregulation in long COVID",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41590-025-02372-8",
+        "title": "A role for chronic inflammation in long COVID",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/s41586-026-10740-z",
+        "title": "Virus reactivation in acute and long COVID-19",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/s41467-025-65302-0",
+        "title": "A systematic review and meta-analysis of the impact of vaccination on prevention of long COVID",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.isci.2024.109536",
+        "title": "Long COVID across SARS-CoV-2 variants, lineages, and sublineages",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41467-023-44432-3",
+        "title": "Muscle abnormalities worsen after post-exertional malaise in long COVID",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41593-024-01577-8",
+        "title": "Leaky blood–brain barrier in long-COVID-associated brain fog",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Recent advances in understanding the pathophysiology and mechanisms of long COVID",
+      "randomized clinical trials of treatments for long COVID in 2025",
+      "Evidence for SARS-CoV-2 viral persistence and immune dysregulation in patients with long COVID",
+      "how has the risk of long COVID changed with Omicron variants and vaccination in recent studies",
+      "muscle biopsy abnormalities mitochondrial dysfunction and amyloid deposits after exercise in patients with long COVID post-exertional malaise",
+      "brain imaging and neuroinflammation in long COVID cognitive impairment brain fog"
+    ],
+    "question": "most recent research into long covid",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/most-recent-research-into-long-e8835e72"
   },
   "/original-wording-different-designs-of-58a873eb": {
     "answered_at_utc": "2026-12-23T03:20:00.425Z",
