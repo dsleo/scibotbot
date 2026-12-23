@@ -288,6 +288,86 @@
     ],
     "url": "https://sci-bot.ru/1-square-planar-pdii-complexes-0341af3d"
   },
+  "/2-square-planar-auiii-complexes-724d3bf8": {
+    "answered_at_utc": "2026-12-23T09:09:06.859Z",
+    "first_seen_utc": "2026-12-23T09:15:33Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1002/chem.201800981",
+        "title": "Gold(III) Complexes for Antitumor Applications: An Overview",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.chembiol.2007.08.016",
+        "title": "Gold(III)-Dithiocarbamato Complexes Induce Cancer Cell Death Triggered by Thioredoxin Redox System Inhibition and Activation of ERK Pathway",
+        "year": 2007
+      },
+      {
+        "doi": "10.1039/c2dt11913g",
+        "title": "Cytotoxic gold compounds: synthesis, biological characterization and investigation of their inhibition properties of the zinc finger protein PARP-1",
+        "year": 2012
+      },
+      {
+        "doi": "10.1021/ic400339z",
+        "title": "Gold(III) Complexes of Pyridyl- and Isoquinolylamido Ligands: Structural, Spectroscopic, and Biological Studies of a New Class of Dual Topoisomerase I and II Inhibitors",
+        "year": 2013
+      },
+      {
+        "doi": "10.1158/0008-5472.can-06-3017",
+        "title": "A Novel Anticancer Gold(III) Dithiocarbamate Compound Inhibits the Activity of a Purified 20S Proteasome and 26S Proteasome in Human Breast Cancer Cell Cultures and Xenografts",
+        "year": 2006
+      },
+      {
+        "doi": "10.1021/acs.jmedchem.3c00238",
+        "title": "Serum-Stable Gold(III) Bisphosphine Complex Induces Mild Mitochondrial Uncoupling and In Vivo Antitumor Potency in Triple Negative Breast Cancer",
+        "year": 2023
+      },
+      {
+        "doi": "10.1002/anie.202218000",
+        "title": "Gold Complexes in Anticancer Therapy: From New Design Principles to Particle‐Based Delivery Systems",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10534-023-00545-2",
+        "title": "Some remarks on the biological application of gold(III) complexes",
+        "year": 2023
+      },
+      {
+        "doi": "10.1093/mtomcs/mfab039",
+        "title": "Dinuclear orthometallated gold(I)-gold(III) anticancer complexes with potent in vivo activity through an ROS-dependent mechanism",
+        "year": 2021
+      },
+      {
+        "doi": "10.1021/acs.inorgchem.8b01464",
+        "title": "Proteasome versus Thioredoxin Reductase Competition as Possible Biological Targets in Antitumor Mixed Thiolate-Dithiocarbamate Gold(III) Complexes",
+        "year": 2018
+      },
+      {
+        "doi": "10.1039/d1cs00933h",
+        "title": "Recent development of gold(<scp>i</scp>) and gold(<scp>iii</scp>) complexes as therapeutic agents for cancer diseases",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "Square-planar gold(III) complexes with anticancer activity: structure, stability and biological mechanisms",
+      "Gold complexes inhibit thioredoxin reductase through selenocysteine binding and trigger oxidative stress and apoptosis in cancer cells",
+      "Gold complexes as inhibitors of topoisomerase II and PARP-1: experimental evidence for direct enzyme inhibition",
+      "Gold(III) dithiocarbamate complexes inhibit the proteasome and tumour growth in vivo in mice",
+      "Gold(III) porphyrin complexes induce mitochondrial membrane depolarization, cytochrome c release and apoptosis in cancer cells and inhibit tumour growth in mice",
+      "Recent advances and challenges of gold complexes as anticancer metallodrugs: mechanisms of action and clinical translation",
+      "Speciation of gold(III) complexes with glutathione: reduction to gold(I) and ligand exchange in biological media",
+      "Gold complexes overcome cisplatin resistance and show selectivity for cancer cells over normal cells in comparative cytotoxicity studies",
+      "Which is the true biological target of anticancer gold complexes: competition between proteasome and thioredoxin reductase inhibition",
+      "Barriers to clinical translation of anticancer gold complexes: toxicity, bioavailability, formulation and lack of in vivo data"
+    ],
+    "question": "2. Square-Planar Au(III) Complexes in Medicinal Chemistry\n\nElectronic and structural characteristics of square-planar Au(III) complexes.\n\nInfluence of ligand arrangement, coordination environment and molecular geometry on biological activity.\n\nChallenges associated with Au(III) reduction and instability under physiological conditions.\n\nStrategies for improving Au(III) complex stability through ligand design.\n\n3. Anticancer Mechanisms of Gold Complexes\n\nExamine experimentally reported mechanisms, including:\n\nInteractions with proteins and thiol-containing biomolecules.\n\nInhibition of thioredoxin reductase and disruption of cellular redox balance.\n\nReactive oxygen species generation and oxidative stress.\n\nMitochondrial dysfunction and apoptosis.\n\nDNA interactions and cellular damage.\n\nProteasome inhibition and other reported enzyme-directed mechanisms.\n\n4. Anticancer Activity Against Cancer Cell Lines\n\nReview representative gold complexes investigated against cancer cell lines.\n\nDiscuss:\n\nComplex structures and coordinated ligand systems.\n\nCancer cell lines used in experimental investigations.\n\nReported IC50 values and antiproliferative activities.\n\nSelectivity between cancerous and non-cancerous cells.\n\nComparisons with established anticancer drugs, particularly cisplatin.\n\nEvidence of activity against drug-resistant cancer cell lines.\n\nRelationships between ligand structure, oxidation state and anticancer activity.\n\n5. Gold Complexes as Enzyme Inhibitors\n\nInvestigate gold-based compounds as inhibitors of cancer-associated enzymes, particularly:\n\nThioredoxin reductase.\n\nProteasomes.\n\nTopoisomerase II.\n\nPARP-1.\n\nGive particular attention to experimental evidence of direct Topoisomerase II and PARP-1 inhibition by gold complexes.\n\nDistinguish direct enzyme inhibition from protein binding, computationally predicted interactions and indirect effects on cellular pathways.\n\n6. Limitations and Challenges of gold complexes in cancer therapy",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/2-square-planar-auiii-complexes-724d3bf8"
+  },
   "/333-trifluoropropyltrimethoxysilane-tfptms-sol-gel-7f7ddb88": {
     "answered_at_utc": "2026-12-23T06:12:58.858Z",
     "first_seen_utc": "2026-12-23T06:14:19Z",
