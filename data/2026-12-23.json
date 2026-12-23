@@ -6124,6 +6124,113 @@
     ],
     "url": "https://sci-bot.ru/ideas-of-journals-where-to-bc9da21b"
   },
+  "/is-a-0th-zeroth-and-134946a6": {
+    "answered_at_utc": "2026-12-23T21:35:52.677Z",
+    "first_seen_utc": "2026-12-23T21:45:48Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1136/bmj.309.6960.996",
+        "title": "Statistics Notes: Quartiles, quintiles, centiles, and other quantiles",
+        "year": 1994
+      },
+      {
+        "doi": "10.1080/10691898.2006.11910589",
+        "title": "Quartiles in Elementary Statistics",
+        "year": 2006
+      },
+      {
+        "doi": "10.1080/00031305.1996.10473566",
+        "title": "Sample Quantiles in Statistical Packages",
+        "year": 1996
+      },
+      {
+        "doi": "10.1016/j.joi.2022.101322",
+        "title": "On some properties of medians, percentiles, baselines, and thresholds in empirical bibliometric analysis",
+        "year": 2022
+      },
+      {
+        "doi": "10.1186/1471-2288-12-21",
+        "title": "Against quantiles: categorization of continuous variables in epidemiologic research, and its discontents",
+        "year": 2012
+      },
+      {
+        "doi": "10.3390/risks5040059",
+        "title": "A Review and Some Complements on Quantile Risk Measures and Their Domain",
+        "year": 2017
+      },
+      {
+        "doi": "10.1111/test.12133",
+        "title": "Elementary methods for computation of quartiles",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/00031305.1978.10479236",
+        "title": "Variations of Box Plots",
+        "year": 1978
+      },
+      {
+        "doi": "10.1080/02664769723927",
+        "title": "Modelling with quantile distribution functions",
+        "year": 1997
+      },
+      {
+        "doi": "10.1111/1467-9639.00063",
+        "title": "Quartiles for Discrete Data",
+        "year": 2001
+      },
+      {
+        "doi": "10.1136/bmj.309.6960.996",
+        "title": "Statistics Notes: Quartiles, quintiles, centiles, and other quantiles",
+        "year": 1994
+      },
+      {
+        "doi": "10.1080/00207390701228302",
+        "title": "The remainder method for sample percentiles",
+        "year": 2007
+      },
+      {
+        "doi": "10.1177/001316448004000205",
+        "title": "Percentile Ranks and Ogives for Discrete Populations",
+        "year": 1980
+      },
+      {
+        "doi": "10.1002/asi.22752",
+        "title": "Uncertainties and ambiguities in percentiles and how to avoid them",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.earlhumdev.2018.01.012",
+        "title": "WASP (Write a Scientific Paper) using Excel –5: Quartiles and standard deviation",
+        "year": 2018
+      },
+      {
+        "doi": "10.21037/jtd.2017.05.81",
+        "title": "Basic statistics with Microsoft Excel: a review",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "How are quartiles defined and numbered in statistics: the three quartiles Q1, Q2, Q3 dividing a distribution into four parts",
+      "Sample quantiles in statistical packages Hyndman and Fan definitions of sample quantile estimators",
+      "Is the 0th percentile the minimum and the 100th percentile the maximum of a data set? Definitions of percentile endpoints",
+      "Terminology confusion between quartiles as cut points and quartiles as intervals or groups of observations in medical research reporting",
+      "Definition of the quantile function as generalized inverse of the distribution function and the values it takes at probability 0 and 1 (endpoints of support)",
+      "Microsoft Excel QUARTILE function accepts quart 0 giving the minimum value and quart 4 giving the maximum value",
+      "Five-number summary denoted Q0 minimum, Q1, Q2 median, Q3, Q4 maximum box-and-whisker plot notation",
+      "Quantile function domain closed unit interval with Q(0) equal to the lower endpoint of the support and Q(1) the upper endpoint",
+      "Vocabulary and naming conventions for dividing data into equal groups: tertiles, quartiles, quintiles, deciles and how the resulting groups themselves are named",
+      "The minimum and maximum are sometimes labelled the zeroth and fourth quartile, percentile 0 and percentile 100 conventions in describing data",
+      "Ambiguity of the term quartile meaning either the boundary value or the group of subjects between two boundaries in medical research reporting",
+      "Spreadsheet quartile function includes the minimum as the 0th quartile and the maximum as the 4th quartile whereas the exclusive variant does not",
+      "Comparison of QUARTILE.INC and QUARTILE.EXC functions in Excel for teaching statistics: the inclusive function at zero returns the smallest value"
+    ],
+    "question": "Is a 0th (zeroth) and 4th quartile acceptable, or are we only really able to describe them as 1st, 2nd and 3rd quartiles? The question about the 0th also extends to quantiles.",
+    "topics": [
+      "Mathematics"
+    ],
+    "url": "https://sci-bot.ru/is-a-0th-zeroth-and-134946a6"
+  },
   "/is-there-a-database-compiling-49bc2255": {
     "answered_at_utc": "2026-12-23T14:34:58.553Z",
     "first_seen_utc": "2026-12-23T14:43:58Z",
@@ -13035,6 +13142,100 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/which-design-features-weight-stiffness-79a1b6c4"
+  },
+  "/which-published-studies-in-english-2bff2b0c": {
+    "answered_at_utc": "2026-12-23T21:40:15.197Z",
+    "first_seen_utc": "2026-12-23T21:45:48Z",
+    "lang": "pt",
+    "papers": [
+      {
+        "doi": "10.1109/tlt.2019.2936480",
+        "title": "Knowledge Tracing to Model Learning in Online Citizen Science Projects",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/mcse.2015.86",
+        "title": "Visualization of Citizen Science Volunteers' Behaviors with Data from Usage Logs",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/mlsp55844.2023.10285941",
+        "title": "Volunteer Retention and Future Collaboration Prediction in Volunteer Crowdsourcing Platforms",
+        "year": 2023
+      },
+      {
+        "doi": "10.3390/publications7010012",
+        "title": "Scientific Landscape of Citizen Science Publications: Dynamics, Content and Presence in Social Media",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s44163-025-00437-z",
+        "title": "A systematic literature review on the role of artificial intelligence in citizen science",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/mcse.2014.4",
+        "title": "Volunteers' Engagement in Human Computation for Astronomy Projects",
+        "year": 2014
+      },
+      {
+        "doi": "10.3390/fi12120210",
+        "title": "Citizen Science on Twitter: Using Data Analytics to Understand Conversations and Networks",
+        "year": 2020
+      },
+      {
+        "doi": "10.3390/su13148087",
+        "title": "The Partnership of Citizen Science and Machine Learning: Benefits, Risks, and Future Challenges for Engagement, Data Collection, and Data Quality",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.chb.2017.04.044",
+        "title": "Profiles of engagement in online communities of citizen science participation",
+        "year": 2017
+      },
+      {
+        "doi": "10.1145/3357155.3358441",
+        "title": "Characterising volunteers' task execution patterns across projects on multi-project citizen science platforms",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s41550-023-01954-6",
+        "title": "The impact of citizen scientist observations",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41893-024-01489-2",
+        "title": "Leveraging the collaborative power of AI and citizen science for sustainable development",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "machine learning to predict volunteer engagement and retention in citizen science projects",
+      "natural language processing analysis of citizen science forum discussions to assess participant learning",
+      "predicting churn and retention of online citizen science volunteers using supervised machine learning on participation logs",
+      "text mining of citizen science project descriptions and metadata to predict project outcomes and impacts",
+      "topic modeling and bibliometric analysis of scientific publications produced by citizen science projects to measure scientific impact",
+      "analysis of Zooniverse Talk discussion forum posts with computational text analysis to measure volunteer engagement and learning",
+      "systematic review of artificial intelligence applications in citizen science projects beyond data classification",
+      "analyzing SciStarter citizen science project metadata with machine learning to characterize project goals and learning outcomes",
+      "predicting citizen science project success and participant outcomes with machine learning models built on project design features",
+      "automated text analysis of open-ended survey responses to measure learning outcomes and attitudes of citizen science participants",
+      "data mining and clustering of volunteers engagement in human computation astronomy citizen science platforms",
+      "machine learning model predicting which citizen science volunteers will become long-term contributors or drop out",
+      "text mining of scientific publications to identify and quantify the use of citizen science data in research",
+      "social media analytics with topic modeling and sentiment analysis to assess public engagement and impact of citizen science projects",
+      "large language models used to evaluate citizen science project reports and classify reported outcomes and impacts",
+      "topic modeling of online citizen science project catalogs to characterize project goals, tasks and participation modes",
+      "machine learning classification of text written by citizen scientists to detect evidence of learning or scientific literacy gains",
+      "Opportunities and risks for citizen science in the age of artificial intelligence three roles of AI",
+      "recommender system using machine learning to personalize citizen science project recommendations and increase participation"
+    ],
+    "question": "Which published studies in English, Portuguese, or Spanish use artificial intelligence, including machine learning, natural language processing, or generative AI, to assess, estimate, or predict the social or scientific impacts of citizen science projects, such as participant learning and engagement, scientific influence, or the use of project results, rather than using AI solely to classify scientific data or evaluate the effects of an AI tool?",
+    "topics": [
+      "Computer science",
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/which-published-studies-in-english-2bff2b0c"
   },
   "/which-work-tasks-and-industries-d3632b9b": {
     "answered_at_utc": "2026-12-23T16:53:34.375Z",
