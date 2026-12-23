@@ -1,4 +1,128 @@
 {
+  "/act-as-a-senior-global-001104b6": {
+    "answered_at_utc": "2026-12-23T03:16:57.287Z",
+    "first_seen_utc": "2026-12-23T03:22:33Z",
+    "lang": "vi",
+    "papers": [
+      {
+        "doi": "10.1016/j.ebiom.2024.105445",
+        "title": "Evolving vaccine discovery and development pathways for emerging pathogens",
+        "year": 2024
+      },
+      {
+        "doi": "10.1089/bio.2015.29042.ahc",
+        "title": "Addressing the Challenge of Financial Sustainability in Biobanking",
+        "year": 2015
+      },
+      {
+        "doi": "10.1089/bio.2017.0006",
+        "title": "Selecting a Laboratory Information Management System for Biorepositories in Low- and Middle-Income Countries: The H3Africa Experience and Lessons Learned",
+        "year": 2017
+      },
+      {
+        "doi": "10.1089/bio.2020.0079",
+        "title": "Opportunities and Risks for Research Biobanks in the COVID-19 Era and Beyond",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.lanmic.2026.101376",
+        "title": "Pathogen access and benefit sharing in a pandemic: working towards fair exchange?",
+        "year": 2026
+      },
+      {
+        "doi": "10.1001/amajethics.2020.156",
+        "title": "How Should Biobanking Be Governed in Low-Resource Settings?",
+        "year": 2020
+      },
+      {
+        "doi": "10.7196/samj.2017.v107i6.12099",
+        "title": "Establishing an academic biobank in a resource-challenged environment",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.vaccine.2025.128140",
+        "title": "Initiation of a coronavirus vaccine library",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/s41591-023-02266-y",
+        "title": "A pan-African pathogen genomics data sharing platform to support disease outbreaks",
+        "year": 2023
+      },
+      {
+        "doi": "10.1159/000362093",
+        "title": "Infrastructure and Facilities for Human Biobanking in Low- and Middle-Income Countries: A Situation Analysis",
+        "year": 2014
+      },
+      {
+        "doi": "10.1126/scitranslmed.3010444",
+        "title": "Public Biobanks: Calculation and Recovery of Costs",
+        "year": 2014
+      },
+      {
+        "doi": "10.1136/bmjgh-2023-013421",
+        "title": "The WHO BioHub system: experiences from the pilot phase",
+        "year": 2023
+      },
+      {
+        "doi": "10.1089/bio.2020.0119",
+        "title": "The Importance of Biobanking for Response to Pandemics Caused by Emerging Viruses: The European Virus Archive As an Observatory of the Global Response to the Zika Virus and COVID-19 Crisis",
+        "year": 2020
+      },
+      {
+        "doi": "10.1089/bio.2013.0064",
+        "title": "A Framework for Biobank Sustainability",
+        "year": 2014
+      },
+      {
+        "doi": "10.1093/cid/ciaf419",
+        "title": "Baptism in a Pandemic: Infectious Diseases Clinical Research Consortium Network Design for Readiness and Response",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41591-023-02746-1",
+        "title": "Investment in African research and development will boost health and economic growth",
+        "year": 2024
+      },
+      {
+        "doi": "10.12688/aasopenres.12844.1",
+        "title": "Model framework for governance of genomic research and biobanking in Africa – a content description",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/21645515.2017.1356495",
+        "title": "Vaccine development and trials in low and lower-middle income countries: Key issues, advances and future opportunities",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "Biobanks and biorepositories supporting vaccine research and development for emerging infectious diseases in low- and middle-income countries",
+      "Biobank sustainability challenges and financing models in Africa",
+      "H3Africa biorepositories developing biobanking capacity in Africa governance and sustainability",
+      "Rapid establishment of COVID-19 biobanks and sample sharing during outbreak response in Africa",
+      "Equitable sharing of pathogen samples and data during outbreaks access and benefit sharing Pandemic Influenza Preparedness framework",
+      "Consultations on biobanking Ebola virus samples in West Africa governance and specimen sharing recommendations",
+      "Implementing ISO 20387 biobank quality management system accreditation in resource-limited laboratories",
+      "Virus isolate repositories and reference materials supporting vaccine development and evaluation in Africa",
+      "Africa Pathogen Genomics Initiative regional hubs and specimen referral networks for genomic surveillance",
+      "Biobanking and Cohort Building Network for low- and middle-income countries capacity building and training programmes",
+      "EDCTP clinical research networks and biobanking capacity for vaccine trials in sub-Saharan Africa",
+      "Estimating operating costs and pricing biospecimen services to achieve cost recovery in research biobanks",
+      "WHO BioHub system for sharing biological samples with epidemic and pandemic potential",
+      "Outbreak readiness framework for rapid activation of specimen collection and biorepository surge capacity during epidemics",
+      "European Virus Archive distributed virus collection access and benefit sharing as a model for pathogen resource networks",
+      "Access and benefit-sharing by the European Virus Archive in response to COVID-19",
+      "PBMC processing and storage capacity for vaccine immunogenicity evaluation in resource-limited settings",
+      "Domestic investment and donor dependency in sustaining health research infrastructure and laboratories in sub-Saharan Africa",
+      "Governance of leftover clinical trial specimens for secondary research and future vaccine development in low- and middle-income countries"
+    ],
+    "question": "Act as a senior global health researcher, biobank and biorepository specialist, health economist, and research infrastructure strategist.\nConduct a comprehensive, structured landscape assessment of existing biobanks and biorepositories that preserve, manage and provide access to high-quality biological specimens and associated data for vaccine research and development (R&D), particularly for emerging and re-emerging infectious diseases.\nThe assessment should inform the development of sustainable, scalable and outbreak-ready biorepository capacity in the Global South.\n1. ULTIMATE RESEARCH QUESTION\nHow can countries in the Global South establish and sustain biorepository capacity that continuously supports vaccine R&D during normal periods and can rapidly mobilise high-quality biological resources when the next epidemic or pandemic emerges?\nThe assessment should examine existing institutional models, financing mechanisms, operational arrangements, technical capabilities, partnership structures and outbreak-response experiences to identify transferable approaches and implementation gaps.\nThe objective is not simply to describe existing biobanks. It is to generate practical evidence to inform future biorepository development, investment, governance and implementation strategies.\n2. SCOPE AND DEFINITIONS\nFocus on biobanks and biorepositories that collect, process, characterise, preserve, manage and distribute biological specimens and associated data for vaccine discovery, development, evaluation and related infectious disease research.Organise the assessment around three interconnected pillars 1. Financing (FIN) 2. Operations (OPS) 3. Rapid mobilisation (RAPID). A document may contribute to multiple pillars.",
+    "topics": [
+      "Biomedicine",
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/act-as-a-senior-global-001104b6"
+  },
   "/can-you-provide-me-with-b0dea947": {
     "answered_at_utc": "2026-12-23T02:39:58.867Z",
     "first_seen_utc": "2026-12-23T02:42:20Z",
@@ -887,6 +1011,96 @@
     ],
     "url": "https://sci-bot.ru/history-of-making-of-domestic-bd1d0c4e"
   },
+  "/how-can-we-improve-the-03e94ade": {
+    "answered_at_utc": "2026-12-23T03:12:59.554Z",
+    "first_seen_utc": "2026-12-23T03:22:33Z",
+    "lang": "zh",
+    "papers": [
+      {
+        "doi": "10.1007/s11263-025-02479-3",
+        "title": "Rethinking Open-Set Object Detection: Issues, A New Formulation, and Taxonomy",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00371-025-03815-x",
+        "title": "Adaptive objectness learning for enhanced unknown object detection",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/wacv57701.2024.00064",
+        "title": "Beyond Classification: Definition and Density-based Estimation of Calibration in Object Detection",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/cvprw50498.2020.00171",
+        "title": "Multivariate Confidence Calibration for Object Detection",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s11227-025-07750-5",
+        "title": "Uncertainty-guided alignment optimization and pseudo-label refinement for cross-domain few-shot object detection",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.neunet.2025.108377",
+        "title": "Mean teacher based on class prototype contrast for domain adaptive object detection",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.patcog.2024.111243",
+        "title": "A comparative attention framework for better few-shot object detection on aerial images",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.imavis.2023.104856",
+        "title": "RTDOD: A large-scale RGB-thermal domain-incremental object detection dataset for UAVs",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00138-023-01486-z",
+        "title": "Few-shot object detection via data augmentation and distribution calibration",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/cvpr52733.2024.01605",
+        "title": "DETRs Beat YOLOs on Real-time Object Detection",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/cvpr42600.2020.01108",
+        "title": "Don’t Judge an Object by Its Context: Learning to Overcome Contextual Bias",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.mlwa.2025.100664",
+        "title": "Classification with reject option: Distribution-free error guarantees via conformal prediction",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "few-shot domain adaptive object detection UAV aerial images false positives out-of-distribution",
+      "open-set object detection unknown objects high-confidence false positives mitigation",
+      "confidence calibration of transformer object detectors post-hoc temperature scaling expected calibration error",
+      "calibrating the predicted confidence scores of deep neural object detectors so that probabilities match empirical accuracy",
+      "unsupervised domain adaptation for UAV drone-view vehicle detection from RGB to infrared thermal imagery",
+      "prototype-based feature calibration for few-shot object detection reducing overfitting to base classes",
+      "selective prediction with abstention and risk-coverage trade-off for reliable object detection under distribution shift",
+      "out-of-distribution object detection in remote sensing aerial imagery using energy score and feature memory bank",
+      "train-time calibration loss for object detection under domain shift inaccurate confidence regularization",
+      "comparing detectors at matched recall operating point using false positives per image instead of average precision",
+      "overconfident misclassification between visually similar classes mitigated by logit adjustment with negative class prototypes in detection heads",
+      "drone-captured RGB and thermal infrared paired vehicle detection benchmark for round-the-clock surveillance",
+      "joint multiclass confidence and localization calibration for object detectors via vector scaling",
+      "conformal prediction for object detection with conformal risk control guaranteeing bounded false discovery rate",
+      "DETR-style set prediction with one-to-one matching and query selection for real-time transformer object detection",
+      "contextual bias and reliance on spurious background cues makes detectors fire on wrong object categories"
+    ],
+    "question": "How can we improve the reliability of few-shot cross-domain UAV object detection by reducing high-confidence false positives on out-of-distribution (OOD) objects while preserving detection accuracy and recall?\n\nOur research investigates few-shot adaptation of real-time Transformer-based object detectors (RF-DETR) from VisDrone to DroneVehicle RGB, infrared, and HIT-UAV datasets. Our experiments indicate that few-shot adaptation improves detection accuracy but may amplify high-confidence false positives on unknown objects, particularly car predictions in ship-containing aerial images. Existing approaches, including target-domain prototype-based calibration, Mahalanobis distance, isotonic regression, and OOD background suppression, have not achieved a satisfactory balance between detection accuracy, recall, and OOD false-positive reduction.\n\nPlease conduct a comprehensive literature review covering few-shot domain-adaptive object detection, UAV perception reliability, open-set and OOD object detection, detector hallucination mitigation, confidence calibration, prototype-based learning, and accuracy–recall–risk trade-offs. Prioritize recent peer-reviewed publications in high-impact Q1 and Q2 journals, particularly those published online within the past two months, alongside leading computer vision conferences.\n\nIdentify the closest existing studies, unresolved research gaps, promising lightweight algorithms, transferable techniques from adjacent research fields, and feasible methodological improvements. Investigate whether the observed increase in OOD false positives persists under matched-recall conditions. Propose concrete research directions, mathematical formulations, experimental protocols, baseline comparisons, and ablation studies that could support a scientifically meaningful and publishable contribution targeting an SCI Q3 or Q4 journal. Provide verifiable references, DOIs, publication dates, and available source code repositories. Clearly distinguish established findings from speculative research hypothese",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/how-can-we-improve-the-03e94ade"
+  },
   "/how-can-we-improve-the-3b677ce3": {
     "answered_at_utc": "2026-12-23T02:10:00.625Z",
     "first_seen_utc": "2026-12-23T02:12:57Z",
@@ -1428,6 +1642,128 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/micropredation-of-canthigaster-capistrata-7c275b1f"
+  },
+  "/original-wording-different-designs-of-58a873eb": {
+    "answered_at_utc": "2026-12-23T03:20:00.425Z",
+    "first_seen_utc": "2026-12-23T03:22:33Z",
+    "lang": "zh",
+    "papers": [
+      {
+        "doi": "10.1016/j.clae.2022.101755",
+        "title": "The effect of back optic zone diameter on relative corneal refractive power distribution and corneal higher-order aberrations in orthokeratology",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.clae.2024.102219",
+        "title": "A new look at the myopia control efficacy of orthokeratology",
+        "year": 2024
+      },
+      {
+        "doi": "10.1097/00006324-200312000-00009",
+        "title": "Comparison of Reverse-Geometry Lens Designs for Overnight Orthokeratology",
+        "year": 2003
+      },
+      {
+        "doi": "10.1097/icl.0000000000000495",
+        "title": "Analysis of Two Orthokeratology Lens Designs and Comparison of Their Optical Effects on the Cornea",
+        "year": 2018
+      },
+      {
+        "doi": "10.1097/icl.0000000000000190",
+        "title": "Chinese Experiences on Orthokeratology",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.clae.2019.10.031",
+        "title": "Clinical Evaluation Of Customized Ortho-K Design On Myopia Control And Axial Length Elongation",
+        "year": 2019
+      },
+      {
+        "doi": "10.1097/icl.0b013e318258789e",
+        "title": "Toric Double Tear Reservoir Contact Lens in Orthokeratology for Astigmatism",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.clae.2020.03.018",
+        "title": "Overnight orthokeratology",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/s1367-0484(01)80008-4",
+        "title": "Contemporary orthokeratology",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/j.clae.2020.12.022",
+        "title": "Comparative analysis of treatment zone diameter, location and amount of maximum defocus and pupil size with orthokeratology",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41433-023-02723-5",
+        "title": "Optical interventions for myopia control",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/s1367-0484(00)80015-6",
+        "title": "Contact lenses in myopia reduction — from orthofocus to accelerated orthokeratology",
+        "year": 2000
+      },
+      {
+        "doi": "10.1016/j.clae.2023.101875",
+        "title": "Efficacy of the Euclid orthokeratology lens in slowing axial elongation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.clae.2025.102565",
+        "title": "The change of regional relative peripheral refraction after orthokeratology and its correlation with corneal reshaping parameters",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.clae.2019.11.012",
+        "title": "Comparison of four different orthokeratology lenses in controlling myopia progression",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.ajo.2025.07.009",
+        "title": "Axial Growth and Meridian Modulation of Cornea Power in Children Wearing Orthokeratology Lenses of Different Back Optic Zone Diameters",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.clae.2021.02.003",
+        "title": "BCLA CLEAR - Orthokeratology",
+        "year": 2021
+      },
+      {
+        "doi": "10.1097/opx.0000000000001888",
+        "title": "The Effect of Lens Design on Corneal Power Distribution in Orthokeratology",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "Orthokeratology lens design reverse geometry optical zone arc zones peripheral curve myopia control",
+      "Classification of orthokeratology lens designs tangent curves and back surface design principles",
+      "reverse geometry orthokeratology lens nomenclature alignment curve relief zone compression design types",
+      "toric orthokeratology lens versus spherical design for astigmatism axial elongation comparison",
+      "novel orthokeratology lens designs with non-rotationally symmetric or quadrant-specific customized back surface for myopia control",
+      "regulatory classification and registration of orthokeratology lenses medical device China NMPA requirements",
+      "toric orthokeratology lens design with toric alignment curves for high corneal astigmatism efficacy",
+      "compression factor axial depth reverse curve orthokeratology lens design parameter effect on corneal reshaping",
+      "new generation orthokeratology lens with additional defocus ring design for enhanced myopia control randomised trial",
+      "ISO standards rigid gas permeable contact lenses classification nomenclature back optic zone radius orthokeratology",
+      "comparison of myopia control efficacy among different orthokeratology lens brands and designs meta-analysis",
+      "optical interventions for myopia control review orthokeratology multifocal contact lenses mechanisms",
+      "increased compression factor orthokeratology randomised controlled trial slowing axial elongation children",
+      "medical device registration unit division principles technical principles structural design regulatory science",
+      "effect of corneal power distribution on axial elongation in children using three different orthokeratology lens designs",
+      "comparison of two main orthokeratology lens designs in efficacy and safety for myopia control",
+      "comparison of four different orthokeratology lenses in controlling myopia progression",
+      "CLEAR Orthokeratology evidence-based contemporary guidance contact lens anterior eye 2021"
+    ],
+    "question": "**Original wording:**\n\nDifferent designs of optical zones, such as two-arc-zone, four-arc-zone, and three-arc-zone designs, should, in principle, be classified into separate registration units.\n\n**Proposed revision:**\n\nDifferent surface design principles should, in principle, be classified into separate registration units.\n\n**Rationale:**\n\nAccording to the *Guiding Principles for the Division of Medical Device Registration Units*, the division of registration units should be based on technical principles and structural design, and should not be limited to the number of optical zones.\n\nThe fundamental differences among orthokeratology lenses lie in their surface design principles, while the number and arrangement of optical zones represent one of the ways in which these surface design principles are implemented.\n\nTherefore, the classification of orthokeratology lenses into registration units should be based primarily on their surface design principles rather than solely on the number of optical zones.\n\n**Supporting basis or consensus on surface design principles should be provided.**",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/original-wording-different-designs-of-58a873eb"
   },
   "/what-contemporary-studies-on-social-8db827fa": {
     "answered_at_utc": "2026-12-22T23:59:26.701Z",
