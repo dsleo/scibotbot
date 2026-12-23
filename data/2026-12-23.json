@@ -1,4 +1,111 @@
 {
+  "/1-les-utilisations-possibles-du-d4c20b73": {
+    "answered_at_utc": "2026-12-23T05:38:59.175Z",
+    "first_seen_utc": "2026-12-23T05:53:22Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1177/1948550617709114",
+        "title": "An Introduction to Social Network Analysis for Personality and Social Psychologists",
+        "year": 2017
+      },
+      {
+        "doi": "10.1515/irsr-2013-0023",
+        "title": "An overview of Software Applications for Social Network Analysis",
+        "year": 2013
+      },
+      {
+        "doi": "10.1109/iv.2013.39",
+        "title": "Visual Analysis of Complex Networks for Business Intelligence with Gephi",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/s40647-024-00432-1",
+        "title": "Exploring the Key Aspects of Psychology on Social Networking Sites: A Bibliometric Analysis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s12144-023-05003-3",
+        "title": "Bayesian method in psychology: A bibliometric analysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.3991/ijet.v11i07.5889",
+        "title": "Visualizations of Online Course Interactions for Social Network Learning Analytics",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/15456870.2025.2453740",
+        "title": "A bibliometric map of research in media psychology",
+        "year": 2025
+      },
+      {
+        "doi": "10.3389/fpsyg.2020.01226",
+        "title": "Mental Health and Well-Being of University Students: A Bibliometric Mapping of the Literature",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/contesa57046.2022.10011387",
+        "title": "Analysis and Visualization of Social Networks",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/1743727x.2016.1205836",
+        "title": "Analysing social networks",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.psychres.2021.114351",
+        "title": "The obsessive-compulsive spectrum: A network analysis",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s11126-023-10056-5",
+        "title": "Mapping Violent Behaviors and Psychiatric Symptoms Among Male Psychiatric Inpatients from a Network Perspective",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/13561820.2018.1544550",
+        "title": "Interprofessional collaboration in mental health settings: a social network analysis",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/0144929x.2025.2484393",
+        "title": "Connecting for well-being: a role-based network analysis of online mental health communities",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11192-024-04930-7",
+        "title": "Exploring relationships among eminent psychologists using co-occurrence analysis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s12144-025-07836-6",
+        "title": "Contribution of psychology to sustainable development goals: a bibliometric analysis",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Comment le logiciel Gephi est-il utilisé pour l'analyse de réseaux en psychologie et en sciences sociales ?",
+      "Analyse de réseaux psychométriques et réseaux de symptômes en psychologie à l'aide de Gephi",
+      "Utilisation de Gephi pour l'analyse bibliométrique et la cartographie des co-occurrences de mots-clés en psychologie",
+      "Détection de communautés par l'algorithme de Louvain dans Gephi pour analyser des réseaux sociaux en ligne et la santé mentale",
+      "Analyse thématique réflexive en réseau réalisée avec le logiciel Gephi à partir d'entretiens qualitatifs",
+      "Réseaux psychométriques de symptômes dépressifs visualisés et exportés avec Gephi",
+      "Cartographie bibliométrique réalisée avec Gephi des thèmes de recherche en psychologie de la santé mentale",
+      "Analyse de réseau social des relations d'amitié entre élèves réalisée avec Gephi et mise en relation avec la personnalité",
+      "Cartographie des cooccurrences de mots dans des forums de santé mentale réalisée avec le logiciel Gephi",
+      "Cartographier les représentations sociales et les associations de mots avec Gephi en psychologie sociale",
+      "Réseau de comorbidité entre troubles mentaux construit et visualisé avec Gephi",
+      "Analyse du réseau de collaboration entre professionnels de la santé mentale à l'aide de Gephi"
+    ],
+    "question": "(1) Les utilisations possibles du logiciel GEPHI dans les études en psychologie. (2) Mettre les noms d'auteurs et les années dans le texte. (3) Mettre la bibliographie en normes APA en fin de texte",
+    "topics": [
+      "Psychology",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/1-les-utilisations-possibles-du-d4c20b73"
+  },
   "/act-as-a-senior-global-001104b6": {
     "answered_at_utc": "2026-12-23T03:16:57.287Z",
     "first_seen_utc": "2026-12-23T03:22:33Z",
@@ -1523,6 +1630,96 @@
       "History"
     ],
     "url": "https://sci-bot.ru/is-there-any-paper-study-b8e7bbe3"
+  },
+  "/learning-strategies-that-integrate-themes-b76035e8": {
+    "answered_at_utc": "2026-12-23T05:46:50.066Z",
+    "first_seen_utc": "2026-12-23T05:53:22Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/acs.jchemed.2c00771",
+        "title": "Highlighting the Contributions of Marginalized Chemists in the Chemistry Curriculum",
+        "year": 2023
+      },
+      {
+        "doi": "10.1021/acs.jchemed.1c00415",
+        "title": "Teaching Equity in Chemistry",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41557-023-01271-5",
+        "title": "Critical race theory and its relevance for chemistry",
+        "year": 2023
+      },
+      {
+        "doi": "10.1021/acs.jchemed.2c00293",
+        "title": "A Special Topic Class in Chemistry on Feminism and Science as a Tool to Disrupt the Dysconcious Racism in STEM",
+        "year": 2022
+      },
+      {
+        "doi": "10.1021/ed5005239",
+        "title": "How Did We Get Here? Teaching Chemistry with a Historical Perspective",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/s11422-022-10131-6",
+        "title": "Soul searching in science teaching: an exploration of critical teaching events through the lens of intersectionality",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/17518253.2019.1609602",
+        "title": "Integrating social and environmental justice into the chemistry classroom: a chemist’s toolbox",
+        "year": 2019
+      },
+      {
+        "doi": "10.1021/acs.jchemed.1c00382",
+        "title": "Integrating Antiracism, Social Justice, and Equity Themes in a Biochemistry Class",
+        "year": 2021
+      },
+      {
+        "doi": "10.1002/curj.97",
+        "title": "Decolonising the science curriculum in England: Bringing decolonial science and technology studies to secondary education",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41557-020-00617-7",
+        "title": "The importance of storytelling in chemical education",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s11422-016-9790-0",
+        "title": "Chemistry for whom? Gender awareness in teaching and learning chemistry",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/1046560x.2024.2430922",
+        "title": "Developing, Implementing, and Refining Approaches for Teaching Science for Social Justice: The Collaborative Work of a Secondary Science Department as Part of Their Professional Learning",
+        "year": 2024
+      },
+      {
+        "doi": "10.1039/d6su90036d",
+        "title": "Challenging heteronormativity for inclusive and sustainable chemistry education",
+        "year": 2026
+      },
+      {
+        "doi": "10.1021/acs.jchemed.6b00968",
+        "title": "Social and Environmental Justice in the Chemistry Classroom",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "Integrating intersectionality and discrimination themes into high school chemistry curricula to teach the history of chemistry",
+      "Equity and social justice in chemistry education: teaching about racism and sexism in the history of science",
+      "Decolonising the secondary school science curriculum and including stories of women and minoritized chemists to teach the history of chemistry",
+      "Historical case studies of women chemists and gender discrimination used to teach chemistry in secondary school classrooms",
+      "How does chemistry education research address diversity, equity, inclusion and epistemic injustice in the chemistry curriculum?"
+    ],
+    "question": "Learning strategies that integrate themes of intersectionality and discrimination within the field of chemical science at the high school level, as a way to address the historical evolution of chemistry.",
+    "topics": [
+      "Education",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/learning-strategies-that-integrate-themes-b76035e8"
   },
   "/les-dernires-avances-du-jumeau-cf6f34b0": {
     "answered_at_utc": "2026-12-23T01:21:21.357Z",
