@@ -8498,6 +8498,73 @@
     ],
     "url": "https://sci-bot.ru/pasat-in-meg-research-b7370047"
   },
+  "/perform-a-short-and-precise-2bb9ed7a": {
+    "answered_at_utc": "2026-12-23T21:52:19.846Z",
+    "first_seen_utc": "2026-12-23T21:55:03Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/0021-8502(82)90019-2",
+        "title": "Re-evaluation of millikan's oil drop data for the motion of small particles in air",
+        "year": 1982
+      },
+      {
+        "doi": "10.1103/physreve.101.013103",
+        "title": "Drag forces on nanoparticles in the free-molecule regime: Effect of the particle temperature",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jaerosci.2018.11.012",
+        "title": "The role of molecule-surface interaction in thermophoresis of an aerosol particle",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/027868202753504452",
+        "title": "Sizing of Aerosol in Gases Other Than Air Using a Differential Mobility Analyzer",
+        "year": 2002
+      },
+      {
+        "doi": "10.1016/0021-8502(90)90001-e",
+        "title": "Momentum slip correction factor for small particles in nine common gases",
+        "year": 1990
+      },
+      {
+        "doi": "10.1080/02786828508959055",
+        "title": "Slip Correction Measurements of Spherical Solid Aerosol Particles in an Improved Millikan Apparatus",
+        "year": 1985
+      },
+      {
+        "doi": "10.1016/s0021-8502(01)00211-7",
+        "title": "Experimental measurements on thermophoresis in the transition region",
+        "year": 2002
+      },
+      {
+        "doi": "10.1016/j.jaerosci.2010.01.010",
+        "title": "A new expression for spherical aerosol drag in slip flow regime",
+        "year": 2010
+      },
+      {
+        "doi": "10.1080/02786826.2011.569777",
+        "title": "Thermophoresis of a Spherical Particle: Reassessment, Clarification, and New Analysis",
+        "year": 2011
+      }
+    ],
+    "queries": [
+      "What is the Cunningham slip correction factor for drag force on a spherical particle in a gas and how do its empirical constants depend on gas properties and Knudsen number?",
+      "How do momentum accommodation coefficients and gas species affect the drag force and slip correction of nanoparticles in the transition regime?",
+      "How is the thermophoretic force and velocity of an aerosol particle related to gas viscosity, Knudsen number, and drag correction in the transition regime?",
+      "How does the Cunningham correction factor differ in helium, air, and argon for aerosol particles and what role does the mean free path play?",
+      "What are the momentum slip correction factors for small particles in nine common gases and how strongly do they depend on gas species?",
+      "What are the slip correction measurements of spherical solid aerosol particles in an improved Millikan apparatus?",
+      "What is the thermophoretic force on a spherical particle in the free molecular and transition regimes according to kinetic theory and how does it scale with Knudsen number?"
+    ],
+    "question": "Perform a short and precise analysis of drag forces for particles suspended in gases. I will use it for gas thermophoresis. I know that the Cunningham constants have different values ​​depending on the gas and other properties. You can also start from the Millikan model (or another one if there is one).",
+    "topics": [
+      "Physics",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/perform-a-short-and-precise-2bb9ed7a"
+  },
   "/pourquoicomment-le-wisc-v-rsiste-2031339a": {
     "answered_at_utc": "2026-12-23T14:30:46.331Z",
     "first_seen_utc": "2026-12-23T14:33:51Z",
