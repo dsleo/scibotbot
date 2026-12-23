@@ -1,4 +1,88 @@
 {
+  "/1-has-any-study-in-ca1639a3": {
+    "answered_at_utc": "2026-12-23T18:36:43.066Z",
+    "first_seen_utc": "2026-12-23T21:16:17Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/j.jas.2008.06.015",
+        "title": "Habitat preference of extant African bovids based on astragalus morphology: operationalizing ecomorphology for palaeoenvironmental reconstruction",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.jasrep.2025.105340",
+        "title": "Small mammal assemblages used to reconstruct past environmental conditions of Neanderthal habitats in southern Europe",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.quaint.2013.07.046",
+        "title": "Ungulate biomass fluctuations endured by Middle and Early Upper Paleolithic societies (SW France, MIS 5-3): The contributions of modern analogs and cave hyena paleodemography",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.quaint.2012.04.019",
+        "title": "Understanding the ancient habitats of the last-interglacial (late MIS 5) Neanderthals of central Iberia: Paleoenvironmental and taphonomic evidence from the Cueva del Camino (Spain) site",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.quaint.2020.01.008",
+        "title": "Dietary traits of ungulates in northeastern Iberian Peninsula: Did these Neanderthal preys show adaptive behaviour to local habitats during the Middle Palaeolithic?",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jasrep.2025.105457",
+        "title": "Paleoenvironmental inferences from ungulate dental microwear texture analysis during the Middle to Upper Palaeolithic transition in Covalejos (northern Iberia)",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.quaint.2016.02.067",
+        "title": "Reconstructing palaeoenvironmental conditions faced by Mousterian hunters during MIS 5 to 3 in southwestern France: A multi-scale approach using data from large and small mammal communities",
+        "year": 2017
+      },
+      {
+        "doi": "10.1002/ajpa.23482",
+        "title": "Compatible ecological niche signals between biological and archaeological datasets for late‐surviving Neandertals",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.palaeo.2016.03.015",
+        "title": "MIS 5 environmental and climatic reconstruction in northeastern Iberia using the small-vertebrate assemblage from the terrestrial sequence of Cova del Rinoceront (Castelldefels, Barcelona)",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.jas.2009.11.025",
+        "title": "The archaeology and paleoenvironment of an Upper Pleistocene hyena den: An integrated approach",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.palaeo.2024.112532",
+        "title": "Palaeoclimatic analysis of Quaternary terrestrial small mammal assemblages from the Sierra de Atapuerca (Burgos, Spain)",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jhevol.2020.102911",
+        "title": "Rodents as indicators of the climatic conditions during the Middle Pleistocene in the southwestern Mediterranean region: implications for the environment in which hominins lived",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "using ecomorphology of ungulate postcranial remains to reconstruct habitat and test whether hominin prey assemblages are environmentally selective compared with carnivore accumulations",
+      "hyena and wolf den accumulations compared with Mousterian archaeological faunas: selectivity in prey carcass transport and palaeoenvironmental signal",
+      "Pleistocene hyena den cave sites in France and Iberia dated to MIS 5 with number of identified specimens per taxon and ESR or uranium-series dating",
+      "mesowear and dental wear analyses of ungulate prey comparing human-accumulated Middle Palaeolithic bone assemblages with natural carnivore accumulations to assess hunting selectivity and palaeoenvironment",
+      "comparison of ungulate dental wear and ecometric habitat signal between Neanderthal archaeological levels and carnivore-accumulated assemblages in the same sequence",
+      "multi-method reconstruction of MIS 6 climate and environment using small vertebrate assemblages from the Lazaret cave sequence with mutual climatic range and random forest transfer functions",
+      "Bois Roche hyena den Upper Pleistocene Charente integrated approach archaeology palaeoenvironment uranium series dating ungulate assemblage",
+      "small mammal assemblages from Bolomor Cave Valencia Middle Pleistocene levels MIS 9 to MIS 5 palaeoclimatic reconstruction with minimum number of individuals per taxon",
+      "testing whether hominin hunting samples a biased subset of the available prey community by comparing ungulate assemblages accumulated by humans with those accumulated by carnivores or natural traps"
+    ],
+    "question": "1. Has any study, in any Pleistocene setting, used a habitat signal derived from prey traits (dental wear, ecometrics or postcranial ecomorphology such as metapodials, phalanges or calcanei) to test whether hominin-accumulated assemblages are environmentally \"buffered\" or selective relative to carnivore-accumulated or natural-trap assemblages of the same period, or relative to modelled prey availability? Give sites, periods, traits and references.\n\n2. Which carnivore-accumulated assemblages (hyena, wolf or bear dens) and natural traps in France and the Iberian Peninsula are dated to MIS 9–MIS 4, with published NISP or MNI by taxon? Give the dating method for each level and say which dates rely on the fauna itself.\n\n3. Which MIS 9–MIS 4 levels in France and the Iberian Peninsula have published small-mammal assemblages with MNI by taxon, and which of them have been used for quantitative climate reconstructions (bioclimatic models, mutual climatic range, machine-learning transfer functions)? Give levels, methods and references.",
+    "topics": [
+      "Humanities",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/1-has-any-study-in-ca1639a3"
+  },
   "/1-les-utilisations-possibles-du-d4c20b73": {
     "answered_at_utc": "2026-12-23T05:38:59.175Z",
     "first_seen_utc": "2026-12-23T05:53:22Z",
@@ -1211,6 +1295,72 @@
     ],
     "url": "https://sci-bot.ru/are-pyrazine-25-bisolates-a-7341f83a"
   },
+  "/ascites-52d548b4": {
+    "answered_at_utc": "2026-12-23T19:28:35.034Z",
+    "first_seen_utc": "2026-12-23T21:16:17Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s12072-024-10697-z",
+        "title": "Chinese guidelines on the management of ascites in cirrhosis",
+        "year": 2024
+      },
+      {
+        "doi": "10.4254/wjh.v5.i5.251",
+        "title": "Cirrhotic ascites review: Pathophysiology, diagnosis and management",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/s0140-6736(18)30840-7",
+        "title": "Long-term albumin administration in decompensated cirrhosis (ANSWER): an open-label randomised trial",
+        "year": 2018
+      },
+      {
+        "doi": "10.1136/gutjnl-2019-318843",
+        "title": "Albumin in decompensated cirrhosis: new concepts and perspectives",
+        "year": 2020
+      },
+      {
+        "doi": "10.1056/nejm200006083422303",
+        "title": "A Comparison of Paracentesis and Transjugular Intrahepatic Portosystemic Shunting in Patients with Ascites",
+        "year": 2000
+      },
+      {
+        "doi": "10.1007/s12072-023-10536-7",
+        "title": "Asia–Pacific association for study of liver guidelines on management of ascites in liver disease",
+        "year": 2023
+      },
+      {
+        "doi": "10.1056/nejmoa2022166",
+        "title": "A Randomized Trial of Albumin Infusions in Hospitalized Patients with Cirrhosis",
+        "year": 2021
+      },
+      {
+        "doi": "10.1002/jso.25453",
+        "title": "Palliation of malignant ascites",
+        "year": 2019
+      },
+      {
+        "doi": "10.1093/cid/ciaf047",
+        "title": "Rethinking Antibiotic Prophylaxis for Spontaneous Bacterial Peritonitis in Patients With Cirrhosis: First, Do No Harm",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Pathophysiology, diagnosis and management of ascites in cirrhosis",
+      "Long-term albumin administration in decompensated cirrhosis improves survival",
+      "Transjugular intrahepatic portosystemic shunt versus large volume paracentesis for refractory ascites meta-analysis",
+      "Albumin to prevent infection in chronic liver failure ATTIRE randomized trial targeted serum albumin",
+      "randomized trial of albumin infusions in hospitalized patients with cirrhosis China NEJM 2021",
+      "malignant ascites management palliative paracentesis indwelling catheter prognosis",
+      "spontaneous bacterial peritonitis diagnosis and management in cirrhosis antibiotic prophylaxis"
+    ],
+    "question": "Ascites",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/ascites-52d548b4"
+  },
   "/best-hairloss-management-plan-f3722b4a": {
     "answered_at_utc": "2026-12-23T06:07:42.858Z",
     "first_seen_utc": "2026-12-23T06:14:19Z",
@@ -1650,6 +1800,87 @@
     ],
     "url": "https://sci-bot.ru/can-you-do-potentiometric-titrations-1956381e"
   },
+  "/can-you-give-me-the-67df3f79": {
+    "answered_at_utc": "2026-12-23T18:06:30.665Z",
+    "first_seen_utc": "2026-12-23T21:16:17Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/19419899.2025.2596049",
+        "title": "Is it easier to explore one’s identity as a minority? Determinants of neurodivergence and queerness acceptance",
+        "year": 2025
+      },
+      {
+        "doi": "10.1089/aut.2022.29023.editorial",
+        "title": "Intersectionality on the Horizon: Exploring Autism in Adulthood from a Unique Vantage Point",
+        "year": 2022
+      },
+      {
+        "doi": "10.1111/soc4.13234",
+        "title": "Neuroqueer frontiers: Neurodiversity, gender, and the (a)social self",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/09515089.2024.2385056",
+        "title": "Autistic trans camouflaging: an early phenomenological exploration",
+        "year": 2024
+      },
+      {
+        "doi": "10.1089/aut.2021.0088",
+        "title": "Sexual Minority Identities in Autistic Adults: Diversity and Associations with Mental Health Symptoms and Subjective Quality of Life",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/josi.70024",
+        "title": "Autism Is Black Too! Intersectional Experiences With Service Provision for Black Autistic Individuals and Their Families",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/26895269.2025.2566190",
+        "title": "“I had this fear that as an autistic person, they would take me less seriously”: Trans autistic experiences of epistemic (in)justice in gender-affirming care",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.emospa.2015.09.009",
+        "title": "Autism and the ghost of gender",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s40615-024-02280-x",
+        "title": "Structural, Institutional, and Interpersonal Racism: Calling for Equity in Autism Research and Practice",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/09518398.2025.2470123",
+        "title": "Critical autism studies: methodological incursions into qualitative inquiry in education",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/15532739.2019.1594484",
+        "title": "LGBTQ + and autism spectrum disorder: Experiences and challenges",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/15299716.2023.2214134",
+        "title": "‘These Made-Up Things Mean Nothing to Me’: Exploring the Intersection of Autism and Bisexuality in the Lives of Young People",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Intersection of race, queerness, and autism: intersectional approaches to autistic LGBTQ+ and racially minoritized identities",
+      "Neuroqueer theory and queer autistic embodiment: critical autism studies meeting queer theory",
+      "Black and racially minoritized autistic LGBTQ+ adults experiences of multiple marginalization and minority stress",
+      "The intersection of autism and gender in the negotiation of identity: systematic review and metasynthesis of autistic LGBTQ experiences",
+      "Intersectionality within critical autism studies: a narrative review of theory and research",
+      "autistic LGBTQ+ people of color describe coming out twice and finding community at the intersection of marginalized identities"
+    ],
+    "question": "Can you give me the name of the articles or books more relevant to those researching the intersection between race, queerness, and autism?",
+    "topics": [
+      "Humanities",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/can-you-give-me-the-67df3f79"
+  },
   "/can-you-give-some-detaills-098c00fc": {
     "answered_at_utc": "2026-12-23T15:07:34.307Z",
     "first_seen_utc": "2026-12-23T16:11:57Z",
@@ -2042,6 +2273,106 @@
     ],
     "url": "https://sci-bot.ru/can-you-provide-me-with-deb1339d"
   },
+  "/cleaning-behaviour-of-stenopus-spinosus-b59b5184": {
+    "answered_at_utc": "2026-12-23T20:40:22.689Z",
+    "first_seen_utc": "2026-12-23T21:16:17Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/j.1469-7998.1987.tb03682.x",
+        "title": "Fish cleaning behaviour of shrimp",
+        "year": 1987
+      },
+      {
+        "doi": "10.1111/faf.12198",
+        "title": "Cleaner fishes and shrimp diversity and a re‐evaluation of cleaning symbioses",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/bf01997553",
+        "title": "Lysmata seticaudata (Decapoda, Crustacea) als Putzergarnele im Mittelmeer",
+        "year": 1982
+      },
+      {
+        "doi": "10.1007/bf02908736",
+        "title": "“Cleaner” shrimps?",
+        "year": 1998
+      },
+      {
+        "doi": "10.1038/s41598-018-32293-6",
+        "title": "Cleaner shrimp are a sustainable option to treat parasitic disease in farmed fish",
+        "year": 2018
+      },
+      {
+        "doi": "10.1163/156854098x00888",
+        "title": "Ability of Pederson Cleaner Shrimp To Remove Juveniles of the Parasitic Cymothoid Isopod, Anilocra Haemuli, From the Host",
+        "year": 1998
+      },
+      {
+        "doi": "10.1007/s10152-012-0292-5",
+        "title": "Soft-bottom crustacean assemblages in Mediterranean marine caves: the cave of Cerro Gordo (Granada, Spain) as case study",
+        "year": 2012
+      },
+      {
+        "doi": "10.1111/j.1439-0485.2009.00296.x",
+        "title": "Occurrence and distribution pattern of Palaemon spp. shrimps in a shallow submarine cave environment: a study case in South‐eastern Italy",
+        "year": 2009
+      },
+      {
+        "doi": "10.2984/70.2.5",
+        "title": "Effect of Light Intensity and Wavelength on Diurnal Activity of the Banded Coral Shrimp Stenopus hispidus (Decapoda, Stenopodidae): A Possible Adaptation for a Cleaner Shrimp in Reef Environments",
+        "year": 2016
+      },
+      {
+        "doi": "10.1098/rsos.170078",
+        "title": "Comparative behavioural observations demonstrate the ‘cleaner’ shrimp\n            Periclimenes yucatanicus\n            engages in true symbiotic cleaning interactions",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/00222939800770021",
+        "title": "Behaviour of cleaners and their client fishes at Bonaire, Netherlands Antilles",
+        "year": 1998
+      },
+      {
+        "doi": "10.1007/s101520100084",
+        "title": "Seasonal and geographical differences in cleaner fish activity in the Mediterranean Sea",
+        "year": 2001
+      },
+      {
+        "doi": "10.1002/ece3.70589",
+        "title": "Nocturnal Cleaning Interactions Between the Giant Moray (Gymnothorax javanicus) and the Clear Cleaner Shrimp (Urocaridella antonbruunii)",
+        "year": 2024
+      },
+      {
+        "doi": "10.1017/s175526721200108x",
+        "title": "Cleaning mutualism in Santa Luzia (Cape Verde Archipelago) and São Tomé Islands, Tropical Eastern Atlantic",
+        "year": 2012
+      }
+    ],
+    "queries": [
+      "Cleaning behaviour of the shrimp Stenopus spinosus in the Mediterranean Sea",
+      "Stenopus spinosus cleaning behaviour Mediterranean cave shrimp",
+      "Stenopus spinosus ecology distribution nocturnal habits in submarine caves",
+      "Does Stenopus spinosus act as a cleaner shrimp for fishes observation",
+      "Stenopus spinosus Risso 1827 biology distribution Atlantic Mediterranean review",
+      "Stenopus spinosus observed cleaning moray eel cave Mediterranean cleaning station",
+      "Stenopus spinosus population structure submarine cave Apulia Italy shrimp",
+      "cleaner shrimp do clean gut content analysis evidence that shrimp remove ectoparasites",
+      "Stenopus spinosus associations with moray eel Conger cave co-occurrence decapod crustaceans",
+      "cleaning interactions involving cardinal fish Apogon imberbis and shrimps in Mediterranean caves",
+      "Stenopus hispidus banded coral shrimp nocturnal activity cleaning behaviour light intensity",
+      "Mediterranean cleaner shrimp records Stenopus spinosus cleaning fish in aquarium and in nature review of cleaning behaviour",
+      "new records of Stenopus spinosus in the northeastern Atlantic and Azores distribution range extension",
+      "Stenopus spinosus removes parasites from fish in a cave cleaning station observation of cleaning behaviour",
+      "Stenopus spinosus feeding habits diet scavenging nocturnal foraging Mediterranean rocky reefs",
+      "cleaning associations between moray eels and shrimps in the eastern Atlantic Macaronesia"
+    ],
+    "question": "Cleaning behaviour of Stenopus spinosus",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/cleaning-behaviour-of-stenopus-spinosus-b59b5184"
+  },
   "/comment-tu-expliquerais-le-temps-77824b6b": {
     "answered_at_utc": "2026-12-23T12:27:00.791Z",
     "first_seen_utc": "2026-12-23T13:25:07Z",
@@ -2197,6 +2528,171 @@
       "Education"
     ],
     "url": "https://sci-bot.ru/comprhension-graphique-et-construction-du-5078ce2f"
+  },
+  "/context-long-winter-blackout-weeks-157f02a2": {
+    "answered_at_utc": "2026-12-23T20:03:24.736Z",
+    "first_seen_utc": "2026-12-23T21:16:17Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/acs.est.0c06357",
+        "title": "Flushing of Stagnant Premise Water Systems after the COVID-19 Shutdown Can Reduce Infection Risk by\n                    Legionella\n                    and\n                    Mycobacterium\n                    spp.",
+        "year": 2020
+      },
+      {
+        "doi": "10.1039/d3ew00038a",
+        "title": "Water quality during extended stagnation and flushing in a college residential hall",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/j.1365-2621.1991.tb08627.x",
+        "title": "Temperature, pH and Bacterial Populations of Meat as Influenced by Home Freezer Failure",
+        "year": 1991
+      },
+      {
+        "doi": "10.1016/j.egypro.2017.07.238",
+        "title": "The vulnerability of refrigerated food to unstable power supplies",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.foodcont.2018.09.036",
+        "title": "Growth and survival of Bacillus cereus from spores in cooked rice – One-step dynamic analysis and predictive modeling",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.fm.2019.103374",
+        "title": "Effect of temperature on the growth of Staphylococcus aureus in ready-to-eat cooked rice with pork floss",
+        "year": 2020
+      },
+      {
+        "doi": "10.1289/ehp.11296",
+        "title": "Following the Water: A Controlled Study of Drinking Water Storage in Northern Coastal Ecuador",
+        "year": 2008
+      },
+      {
+        "doi": "10.1039/d0ew00748j",
+        "title": "Efficacy of locally-available cleaning methods and household chlorination at inhibiting biofilm development in jerricans used to store household drinking water",
+        "year": 2021
+      },
+      {
+        "doi": "10.1580/1080-6032(1996)007[0122:iotfpm]2.3.co;2",
+        "title": "Inaccuracy of three-finger pinch method of determining salt content in homemade sugar salt solutions",
+        "year": 1996
+      },
+      {
+        "doi": "10.1542/peds.100.5.e3",
+        "title": "Safety and Effectiveness of Homemade and Reconstituted Packet Cereal-based Oral Rehydration Solutions: A Randomized Clinical Trial",
+        "year": 1997
+      },
+      {
+        "doi": "10.1002/14651858.cd003861.pub3",
+        "title": "Water for wound cleansing",
+        "year": 2012
+      },
+      {
+        "doi": "10.1111/iwj.12980",
+        "title": "Comparison of wounds’ infection rate between tap water and normal saline cleansing: A meta‐analysis of randomised control trials",
+        "year": 2018
+      },
+      {
+        "doi": "10.1136/emj.2003.007963",
+        "title": "Rewarming of healthy volunteers after induced mild hypothermia: a healthy volunteer study",
+        "year": 2005
+      },
+      {
+        "doi": "10.1186/s13049-020-00773-2",
+        "title": "Is prehospital use of active external warming dangerous for patients with accidental hypothermia: a systematic review",
+        "year": 2020
+      },
+      {
+        "doi": "10.1093/jn/121.2.170",
+        "title": "Depletion and Repletion Kinetics of Vitamin C in Humans",
+        "year": 1991
+      },
+      {
+        "doi": "10.1093/ajcn/24.4.432",
+        "title": "Clinical manifestations of ascorbic acid deficiency in man",
+        "year": 1971
+      },
+      {
+        "doi": "10.1111/nyas.14569",
+        "title": "Thiamine deficiency unrelated to alcohol consumption in high‐income countries: a literature review",
+        "year": 2021
+      },
+      {
+        "doi": "10.1001/archinte.1940.00190160002001",
+        "title": "OBSERVATIONS ON INDUCED THIAMINE (VITAMIN B1) DEFICIENCY IN MAN",
+        "year": 1940
+      },
+      {
+        "doi": "10.1093/geroni/igad055",
+        "title": "Living Alone, Environmental Hazards, and Falls Among U.S. Older Adults",
+        "year": 2023
+      },
+      {
+        "doi": "10.1159/000212954",
+        "title": "Falls, Elderly Women and the Cold",
+        "year": 1988
+      },
+      {
+        "doi": "10.1016/j.annepidem.2017.11.008",
+        "title": "Can we identify older people most vulnerable to living in cold homes during winter?",
+        "year": 2018
+      },
+      {
+        "doi": "10.1093/pubmed/fdi051",
+        "title": "Excess winter morbidity among older people at risk of cold homes: a population-based study in a London borough",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.ifset.2022.103218",
+        "title": "Recommended food supplies under conditions of natural and provoked catastrophes",
+        "year": 2023
+      },
+      {
+        "doi": "10.1177/156482651303400106",
+        "title": "Derivation of Nutrient Requirements for Disaster-Affected Populations: Sphere Project 2011",
+        "year": 2013
+      },
+      {
+        "doi": "10.1111/j.1467-7717.1996.tb01037.x",
+        "title": "Setting and Evaluating the Energy Content of Emergency Rations",
+        "year": 1996
+      },
+      {
+        "doi": "10.1016/j.ijfoodmicro.2017.08.017",
+        "title": "Occurrence and growth of Listeria monocytogenes in packaged raw milk",
+        "year": 2017
+      },
+      {
+        "doi": "10.4315/0362-028x-59.9.944",
+        "title": "Differential growth of Listeria monocytogenes at 4 and 8°C: Consequences for the Shelf Life of Chilled Products",
+        "year": 1996
+      }
+    ],
+    "queries": [
+      "Legionella growth in building water systems during stagnation and effectiveness of flushing",
+      "how long can raw meat, dairy and cooked food stay safe without refrigeration at ambient temperature",
+      "food safety during power outage: how long perishable food remains safe when refrigerator fails",
+      "predictive microbiology growth rate of Bacillus cereus and Staphylococcus aureus in cooked foods at room temperature and time to toxin production",
+      "bacterial regrowth in stored household drinking water containers over weeks of storage",
+      "home-made sugar salt oral rehydration solution versus standard ORS sachets efficacy sodium concentration",
+      "tap water versus sterile saline for cleaning acute wounds infection rates systematic review",
+      "rewarming methods for mild accidental hypothermia in older adults at home active versus passive rewarming",
+      "onset of scurvy vitamin C deficiency how many weeks without fruit and vegetables",
+      "vitamin C depletion time course in humans and required daily intake to prevent scurvy",
+      "thiamine deficiency beriberi onset time and thiamine requirements in humans on a deficient diet",
+      "older adults living alone during power outages risks falls cold missed medication and interventions",
+      "cold indoor temperatures and excess winter deaths in older adults living in cold homes",
+      "minimum daily energy intake to prevent starvation ketosis and loss of lean body mass during prolonged food restriction",
+      "recommended energy and nutrient content of emergency food rations for disaster response planning",
+      "growth of Listeria monocytogenes and spoilage bacteria in raw meat and milk during storage at 8 to 10 degrees Celsius"
+    ],
+    "question": "Context: long winter blackout (weeks) in the Netherlands; no mains power; tap water may stop and later restart. Practical manuals are collected; I need the scientific evidence behind key advice.\n\nRules for each question:\n- Max 4 sentences, with concrete numbers.\n- Evidence: strong (systematic review/RCT), moderate (observational), weak (lab/expert opinion) or none.\n- Say whether it applies to the Netherlands; name the setting if not.\n- Cite author, year and DOI. Only cite papers you read. Aim for 2 or more papers per question; if you have fewer, say so.\n- If there is no good evidence, write \"no evidence found\". No books, websites or links.\n\nQuestions:\n1. Legionella in building water systems after weeks of standstill: how fast does it grow, and which flushing or restart steps work?\n2. Food without refrigeration at 0–10 °C indoors: how long do raw meat, dairy and cooked food stay safe?\n3. Stored drinking water: how long does tap water stay safe in closed containers, and what extends this?\n4. Oral rehydration: effectiveness and correct recipe of home-made sugar-salt solution versus ORS sachets.\n5. Wounds without a doctor: is cleaning with tap or boiled water as safe as sterile saline, and which signs show an infection needs antibiotics?\n6. Mild hypothermia at home: which rewarming methods are effective and safe for older adults?\n7. Nutrition on stored food: how fast do vitamin C and thiamine deficiency develop, and what daily calorie minimum prevents harm?\n8. Older adults living alone during outages: which risks are measured (falls, cold, missed medication), and which interventions reduce harm (check-ins, warm rooms)?\n\nEnd with a short list of the questions with weak or no evidence.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/context-long-winter-blackout-weeks-157f02a2"
   },
   "/context-offline-emergency-library-for-c4701a3f": {
     "answered_at_utc": "2026-12-23T15:36:16.584Z",
@@ -3587,6 +4083,91 @@
     ],
     "url": "https://sci-bot.ru/fundamental-concepts-of-spatial-behaviour-3c703ea1"
   },
+  "/gene-to-phenotype-anthocyanin-mango-6f9ff095": {
+    "answered_at_utc": "2026-12-23T20:35:32.670Z",
+    "first_seen_utc": "2026-12-23T21:16:17Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1139/gen-2017-0205",
+        "title": "Molecular analysis of anthocyanin biosynthesis pathway genes and their differential expression in mango peel",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.scienta.2024.113617",
+        "title": "Integrated transcriptome and metabolome analyses reveal anthocyanin biosynthesis in red and green mango pericarps under light and shade conditions",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.scienta.2020.109567",
+        "title": "The R2R3-MYB transcription factor MiMYB1 regulates light dependent red coloration of ‘Irwin’ mango fruit skin",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.plaphy.2024.109315",
+        "title": "Blue light-induced MiBBX24 and MiBBX27 simultaneously promote peel anthocyanin and flesh carotenoid biosynthesis in mango",
+        "year": 2025
+      },
+      {
+        "doi": "10.1186/s13059-020-01959-8",
+        "title": "The genome evolution and domestication of tropical fruit mango",
+        "year": 2020
+      },
+      {
+        "doi": "10.1093/hr/uhaf260",
+        "title": "Integrative genomics for mango genetics and breeding",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.foodchem.2025.147663",
+        "title": "Multi-omics analyses unveil the molecular mechanism involving flavonoid-mediated color changes of different mango varieties",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.ygeno.2023.110675",
+        "title": "Combined transcriptome and metabolome analysis reveal that the white and yellow mango pulp colors are associated with carotenoid and flavonoid accumulation, and phytohormone signaling",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s13197-018-3392-7",
+        "title": "Profiling of anthocyanins and carotenoids in fruit peel of different colored mango cultivars",
+        "year": 2018
+      },
+      {
+        "doi": "10.1093/plphys/kiad160",
+        "title": "Colorful hues: insight into the mechanisms of anthocyanin pigmentation in fruit",
+        "year": 2023
+      },
+      {
+        "doi": "10.2503/hortj.utd-098",
+        "title": "Isolation of UDP:flavonoid 3-O-glycosyltransferase (UFGT)-like Genes and Expression Analysis of Genes Associated with Anthocyanin Accumulation in Mango ‘Irwin’ skin",
+        "year": 2019
+      },
+      {
+        "doi": "10.1186/s12864-015-1784-x",
+        "title": "Sequence diversity and differential expression of major phenylpropanoid-flavonoid biosynthetic genes among three mango varieties",
+        "year": 2015
+      },
+      {
+        "doi": "10.3389/fpls.2016.01310",
+        "title": "Construction of a High-Density Genetic Map Based on Large-Scale Marker Development in Mango Using Specific-Locus Amplified Fragment Sequencing (SLAF-seq)",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "Genetic and molecular basis of anthocyanin accumulation in mango fruit peel and pulp colour",
+      "R2R3-MYB transcription factor MiMYB1 regulates light-dependent red coloration of mango fruit skin",
+      "Genome-wide association study identifies loci controlling fruit color and anthocyanin traits in mango germplasm",
+      "mango genome evolution and domestication chalcone synthase gene family expansion fruit peel color",
+      "Isolation of UDP flavonoid 3-O-glycosyltransferase UFGT-like genes and expression analysis of anthocyanin accumulation in mango Irwin skin",
+      "High-density genetic linkage maps and QTL mapping for fruit peel color and pulp firmness in mango"
+    ],
+    "question": "gene to phenotype anthocyanin mango",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/gene-to-phenotype-anthocyanin-mango-6f9ff095"
+  },
   "/has-any-study-calibrated-postcranial-38050f0f": {
     "answered_at_utc": "2026-12-23T12:23:00.379Z",
     "first_seen_utc": "2026-12-23T13:25:07Z",
@@ -3675,6 +4256,111 @@
       "Earth science"
     ],
     "url": "https://sci-bot.ru/has-any-study-calibrated-postcranial-38050f0f"
+  },
+  "/has-anyone-achieved-making-kefir-6e6f4813": {
+    "answered_at_utc": "2026-12-23T19:13:37.971Z",
+    "first_seen_utc": "2026-12-23T21:16:17Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.3390/microorganisms8020192",
+        "title": "A Big World in Small Grain: A Review of Natural Milk Kefir Starters",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.fm.2012.07.001",
+        "title": "Investigation of microorganisms involved in biosynthesis of the kefir grain",
+        "year": 2012
+      },
+      {
+        "doi": "10.1155/2020/8839135",
+        "title": "Prospects of Artificial Kefir Grains Prepared by Cheese and Encapsulated Vectors to Mimic Natural Kefir Grains",
+        "year": 2020
+      },
+      {
+        "doi": "10.1111/1471-0307.12473",
+        "title": "The biofilm hypothesis: The formation mechanism of Tibetan kefir grains",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.fm.2010.03.013",
+        "title": "Identification and characterization of a glucan-producing enzyme from Lactobacillus hilgardii TMW 1.828 involved in granule formation of water kefir",
+        "year": 2010
+      },
+      {
+        "doi": "10.1111/jam.14107",
+        "title": "Kefir micro-organisms: their role in grain assembly and health properties of fermented milk",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.cofs.2024.101252",
+        "title": "Innovative approaches to kefir production, challenges, and current remarks",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ijfoodmicro.2021.109128",
+        "title": "An update on water kefir: Microbiology, composition and production",
+        "year": 2021
+      },
+      {
+        "doi": "10.1002/lemi.202359165",
+        "title": "Investigation of the water kefir grain formation and growth by image analysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.ijbiomac.2018.04.068",
+        "title": "Lactobacillus hordei dextrans induce Saccharomyces cerevisiae aggregation and network formation on hydrophilic surfaces",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.heliyon.2024.e33501",
+        "title": "Challenges in water kefir production and limitations in human consumption: A comprehensive review of current knowledge",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.idairyj.2020.104943",
+        "title": "Effect of lactic acid bacteria and yeasts on the structure and fermentation properties of Tibetan kefir grains",
+        "year": 2021
+      },
+      {
+        "doi": "10.3168/jds.2008-1669",
+        "title": "Microbiological and chemical properties of kefir manufactured by entrapped microorganisms isolated from kefir grains",
+        "year": 2009
+      },
+      {
+        "doi": "10.1046/j.1471-0307.2003.00104.x",
+        "title": "Influence of different culturing conditions on kefir grain increase",
+        "year": 2003
+      }
+    ],
+    "queries": [
+      "Has anyone formed kefir grains from scratch starting from grain-free kefir cultures?",
+      "De novo formation of kefir grains from a kefir beverage without grains, regeneration of grain biomass",
+      "formation of new kefir grains from grain-free kefir beverage using defined starter cultures in repeated fermentation",
+      "Can kefir grains be produced artificially in the laboratory from defined microbial consortia? Attempts and failures of de novo grain synthesis",
+      "de novo granulation and granule formation during kefir fermentation studied with metagenomics",
+      "water kefir tibicos grain regrowth formation from grain-free fermented liquid",
+      "mechanism of water kefir grain formation dextran aggregation of bacteria and yeast",
+      "spontaneous formation of grain-like granules during repeated back-slopping fermentation of milk with kefir beverage",
+      "artificial kefir grain substitute cheese vector subculturing stability formation of kefir grains in successive fermentations",
+      "reconstitution of kefir grain matrix from a synthetic bacterial yeast consortium exopolysaccharide kefiran granule",
+      "research gaps and future perspectives on kefir grain formation mechanisms and biomass production",
+      "co-culture of Lactobacillus kefiranofaciens with yeast produces kefiran granules mimicking kefir grains in milk",
+      "water kefir fermentation started with grain-free liquid inoculum leads to grain formation over repeated backslopping",
+      "first report of successful de novo kefir grain formation in milk inoculated with kefir beverage",
+      "recent attempts to build kefir grain biofilm in vitro from kefir-derived isolates and milk protein matrix",
+      "Bethge Henle water kefir grain growth image analysis formation from liquid",
+      "how kefir grains originate in nature and whether the granule structure can be generated artificially without pre-existing grains",
+      "development of kefir grain analogues that can grow and be propagated over successive fermentation cycles",
+      "Microbiological and chemical properties of kefir manufactured by entrapped microorganisms isolated from kefir grains",
+      "Kefir production in Iran using goat-hide bag inoculated with sheep intestinal flora to produce kefir grains",
+      "experiment testing whether kefir grains regenerate when only the fermented liquid without grains is used as starter"
+    ],
+    "question": "Has anyone achieved making kefir grains from scratch?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/has-anyone-achieved-making-kefir-6e6f4813"
   },
   "/have-dental-or-locomotor-ecometric-9fc30167": {
     "answered_at_utc": "2026-12-23T15:29:01.984Z",
@@ -4373,6 +5059,96 @@
     ],
     "url": "https://sci-bot.ru/how-do-the-effects-of-bb5bf437"
   },
+  "/how-does-ai-help-with-2c51f22e": {
+    "answered_at_utc": "2026-12-23T19:49:51.428Z",
+    "first_seen_utc": "2026-12-23T21:16:17Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/icma57826.2023.10216138",
+        "title": "Research on wind tunnel test data prediction and fault diagnosis technology based on machine learning",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s40997-023-00699-x",
+        "title": "Estimating the Aerodynamic Coefficients of Membrane Wings Using Wind Tunnel: A Machine-Learning Approach",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/icmae.2017.8038700",
+        "title": "Credit taken for simulation system used in aircraft type certification",
+        "year": 2017
+      },
+      {
+        "doi": "10.1504/ijhfms.2014.067168",
+        "title": "Certification by analysis and simulation validation",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s13272-025-00815-4",
+        "title": "Reinforcement-learning-based aircraft handling qualities testing with uncertainty modeling",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jweia.2024.105923",
+        "title": "Feasibility study of data-driven wall interference correction framework for subsonic wind tunnel",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.cja.2023.11.010",
+        "title": "Heterogeneous data-driven aerodynamic modeling based on physical feature embedding",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s00158-023-03553-5",
+        "title": "Machine learning enabled fusion of CAE data and test data for vehicle crashworthiness performance evaluation by analysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1155/2014/218710",
+        "title": "Use of Active Learning to Design Wind Tunnel Runs for Unsteady Cavity Pressure Measurements",
+        "year": 2014
+      },
+      {
+        "doi": "10.1002/iis2.13111",
+        "title": "Overcome Certification Challenges of AI Based Airborne Systems Using FAA Overarching Properties",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/access.2024.3487591",
+        "title": "Establishing Rigorous Certification Standards: A Systematic Methodology for AI Safety-Critical Systems in Military Aviation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.taml.2025.100571",
+        "title": "Deep transfer learning for three-dimensional aerodynamic pressure prediction under data scarcity",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10409-022-22302-x",
+        "title": "A practical approach to flow field reconstruction with sparse or incomplete data through physics informed neural network",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "How can artificial intelligence and machine learning support wind tunnel testing and certification by analysis in aircraft development?",
+      "Certification by analysis using validated simulation models to reduce flight and wind tunnel testing for aircraft certification",
+      "Machine learning surrogate models with uncertainty quantification for aerodynamic databases and certification of aircraft",
+      "Deep learning methods to correct wind tunnel measurements for wall interference, support interference and Reynolds number scaling effects",
+      "Data fusion of wind tunnel and CFD aerodynamic data using machine learning for flight simulator models and certification",
+      "Active learning and Bayesian optimization to design efficient wind tunnel test matrices and reduce the number of experimental runs",
+      "Trustworthy artificial intelligence certification guidance and learning assurance for safety-critical aviation systems",
+      "Deep learning reconstruction of full flow field from sparse surface pressure measurements in wind tunnel tests",
+      "Machine learning prediction of Reynolds number effects to extrapolate wind tunnel aerodynamic data to full-scale flight conditions",
+      "Digital twin of a wind tunnel facility with machine learning for real-time monitoring and test section flow quality assessment"
+    ],
+    "question": "how does ai help with wind tunnel experiments in the context of certification by analysis?",
+    "topics": [
+      "Physics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/how-does-ai-help-with-2c51f22e"
+  },
   "/how-does-the-use-of-d8f9bc23": {
     "answered_at_utc": "2026-12-23T08:29:50.399Z",
     "first_seen_utc": "2026-12-23T08:35:00Z",
@@ -4466,6 +5242,170 @@
       "Humanities"
     ],
     "url": "https://sci-bot.ru/how-does-the-use-of-d8f9bc23"
+  },
+  "/how-have-geography-and-geopolitics-18f10435": {
+    "answered_at_utc": "2026-12-23T20:48:37.637Z",
+    "first_seen_utc": "2026-12-23T21:16:17Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1177/0309132516673241",
+        "title": "‘The global assemblage of digital flow’",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/0966369x.2018.1465396",
+        "title": "Feminist digital geographies",
+        "year": 2018
+      },
+      {
+        "doi": "10.1191/0309132506ph619oa",
+        "title": "Governmentality, Geography, and the Geo-Coded World",
+        "year": 2006
+      },
+      {
+        "doi": "10.1177/1527476418796632",
+        "title": "Data Colonialism: Rethinking Big Data’s Relation to the Contemporary Subject",
+        "year": 2018
+      },
+      {
+        "doi": "10.1177/0309132520923098",
+        "title": "Geographies of infrastructure II: Concrete, cloud and layered (in)visibilities",
+        "year": 2020
+      },
+      {
+        "doi": "10.1093/ia/iiac226",
+        "title": "Virtual sovereignty? Private internet capital, digital platforms and infrastructural power in the United States",
+        "year": 2022
+      },
+      {
+        "doi": "10.1177/07255136211002055",
+        "title": "Critical theory and the question of technology: The Frankfurt School revisited",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.peg.2024.100024",
+        "title": "Towards a geographical political economy understanding of platformization",
+        "year": 2024
+      },
+      {
+        "doi": "10.1177/2056305119863146",
+        "title": "Technocolonialism: Digital Innovation and Data Practices in the Humanitarian Response to Refugee Crises",
+        "year": 2019
+      },
+      {
+        "doi": "10.1093/isr/viz022",
+        "title": "The Territorialization of Cyberspace*",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.diggeo.2024.100101",
+        "title": "From FOSS to profit: Digital spatial technologies and the mode of production",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/21622671.2023.2216737",
+        "title": "Borders, bordering and sovereignty in digital space",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "critical geopolitics of digital platforms, data and infrastructures",
+      "Marxist political economy of digital platforms and data extraction in geography",
+      "governmentality and algorithmic governance surveillance data Foucault geography",
+      "data colonialism decolonial theory of digital infrastructures and data extraction",
+      "how states and platforms produce geopolitical space in critical geopolitics of the internet",
+      "science and technology studies infrastructure studies invisibility standardization boundary objects",
+      "Frankfurt School critical theory of technology instrumental reason Adorno Marcuse critique of digital rationality",
+      "platform urbanism and the geopolitics of data sovereignty over digital infrastructure",
+      "contested spatialities of digital sovereignty geopolitics",
+      "critical geopolitics discursive practices of digital platforms and algorithms reshaping geopolitical imagination"
+    ],
+    "question": "How have geography and geopolitics studied digital infrastructures, data and platforms from critical perspectives? Distinguish (a) Critical Theory in the Frankfurt School sense, (b) critical geopolitics, (c) Marxist political economy, (d) Foucauldian approaches, (e) STS and infrastructure studies, (f) feminist and decolonial approaches. For each, give the key authors, what \"critical\" means, the object of critique, typical methods, and one major limitation. End with the main disagreements between them. Cite only works you actually retrieved, and flag weakly covered areas.",
+    "topics": [
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/how-have-geography-and-geopolitics-18f10435"
+  },
+  "/how-have-researchers-used-ethnography-b1a53b61": {
+    "answered_at_utc": "2026-12-23T19:08:25.510Z",
+    "first_seen_utc": "2026-12-23T21:16:17Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/24701475.2026.2639245",
+        "title": "Assemblages of occupation: the politics of internet resource transfers in wartime Ukraine",
+        "year": 2026
+      },
+      {
+        "doi": "10.1177/0891241619854123",
+        "title": "Digital Ethnography in an Age of Information Warfare: Notes from the Field",
+        "year": 2019
+      },
+      {
+        "doi": "10.1177/0967010620957230",
+        "title": "Governing border security infrastructures: Maintaining large-scale information systems",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/00472336.2021.1955293",
+        "title": "Reflections on Conducting Fieldwork under Digital Surveillance: Investigating Labour Politics in China’s Tech Industry",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/00167428.2019.1684197",
+        "title": "Researchers in the Panopticon? Geographies of Research, Fieldwork, and Authoritarianism",
+        "year": 2019
+      },
+      {
+        "doi": "10.1145/3555205",
+        "title": "Nationalizing the Internet to Break a Protest Movement: Internet Shutdown and Counter-Appropriation in Iran of Late 2019",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/24701475.2021.2000246",
+        "title": "Situating the Internet as infrastructure: the case of post-socialist Lithuania",
+        "year": 2021
+      },
+      {
+        "doi": "10.1145/2998181.2998237",
+        "title": "When the Internet Goes Down in Bangladesh",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/01436597.2025.2600560",
+        "title": "Repressive connectivity and digital resistance: internet shutdowns, speech and networked counterpublics in Manipur",
+        "year": 2025
+      },
+      {
+        "doi": "10.1017/dap.2023.5",
+        "title": "Is remote measurement a better assessment of internet censorship than expert analysis? Analyzing tradeoffs for international donors and advocacy organizations of current data and methodologies",
+        "year": 2023
+      },
+      {
+        "doi": "10.1177/1468794121999014",
+        "title": "Covid-19 and research in conflict-affected contexts: distanced methods and the digitalisation of suffering",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "ethnography of digital infrastructure operators and maintenance work in conflict-affected and authoritarian settings",
+      "ethnographic fieldwork with internet service providers and network engineers documenting censorship and shutdowns under authoritarian rule",
+      "combining network measurement data with ethnographic fieldwork to study internet censorship and connectivity",
+      "triangulating network measurement data with interviews and field observation when studying internet shutdowns and censorship events",
+      "ethnography of censorship circumvention tools and their developers and users in Russia and Iran",
+      "studying internet infrastructure in the Global South through interviews with engineers and technical measurement of routing and connectivity",
+      "internet infrastructure and connectivity under military occupation and in refugee camps: qualitative fieldwork among operators",
+      "critical reflection on internet censorship measurement tools and how their data are interpreted alongside local knowledge",
+      "doing ethnography remotely and at a distance during war and occupation: methodological and ethical reflections",
+      "research ethics and risk management when interviewing activists and technical staff about surveillance and censorship"
+    ],
+    "question": "How have researchers used ethnography and qualitative fieldwork to study digital infrastructures and the people who operate them, especially in conflict, occupied or authoritarian settings? Compare research designs, access strategies, ethics and reflexivity. How do these studies move from situated practices to claims about geopolitical power, and how do they combine fieldwork with network measurements?",
+    "topics": [
+      "Humanities",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/how-have-researchers-used-ethnography-b1a53b61"
   },
   "/how-much-protein-do-we-b5ebfc5a": {
     "answered_at_utc": "2026-12-23T17:33:35.199Z",
@@ -4810,6 +5750,99 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/how-to-carry-spectroscopic-zincii-9c8521fa"
+  },
+  "/i-am-writing-a-section-b64caf60": {
+    "answered_at_utc": "2026-12-23T18:51:38.283Z",
+    "first_seen_utc": "2026-12-23T21:16:17Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1108/02640470710729119",
+        "title": "RFID implementation and benefits in libraries",
+        "year": 2007
+      },
+      {
+        "doi": "10.1108/07378830710840536",
+        "title": "A primer on radio frequency identification for libraries",
+        "year": 2007
+      },
+      {
+        "doi": "10.1002/pra2.396",
+        "title": "Smart bookshelf for library book management",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/secon48991.2020.9158442",
+        "title": "HF RFID-based Book Localization via Mobile Scanning",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/icsssm.2007.4280193",
+        "title": "BLOCS: A Smart Book-Locating System Based on RFID in Libraries",
+        "year": 2007
+      },
+      {
+        "doi": "10.1109/icma61710.2024.10632963",
+        "title": "The Application of RFID Tags in Library",
+        "year": 2024
+      },
+      {
+        "doi": "10.1108/07378830810903328",
+        "title": "Implementation of an innovative RFID application in libraries",
+        "year": 2008
+      },
+      {
+        "doi": "10.1300/j114v18n02_03",
+        "title": "Radio Frequency Identification Systems for Libraries and Archives",
+        "year": 2003
+      },
+      {
+        "doi": "10.1108/10650751111135436",
+        "title": "Radio frequency identification (RFID): time to take another look",
+        "year": 2011
+      },
+      {
+        "doi": "10.1108/02640471111156713",
+        "title": "Blurring the boundaries between our physical and electronic libraries",
+        "year": 2011
+      },
+      {
+        "doi": "10.1177/0961000613518572",
+        "title": "How do libraries manage the ethical and privacy issues of RFID implementation? A qualitative investigation into the decision-making processes of ten libraries",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.lisr.2012.06.006",
+        "title": "Application of radio frequency identification technology to study library users' information-seeking behavior",
+        "year": 2013
+      },
+      {
+        "doi": "10.1109/iros.2015.7354246",
+        "title": "AuRoSS: An Autonomous Robotic Shelf Scanning system",
+        "year": 2015
+      },
+      {
+        "doi": "10.1108/lht-01-2018-0014",
+        "title": "Internet of Things and its applications in libraries: a literature review",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "RFID technology implementation in libraries for book identification, inventory and retrieval",
+      "UHF RFID based shelf localization and misplacement detection of books in smart library using mobile robot",
+      "RFID indoor localization system guiding patrons to find books in library using smartphone application",
+      "RFID tracking of physical items in digitisation workflow of archives and special collections",
+      "NFC and QR codes as low-cost alternatives to RFID for library services and discovery",
+      "privacy and ethical concerns of RFID tracking of library patrons reading behaviour",
+      "RF-Scanner robot-assisted shelf scanning RFID system for locating misplaced books",
+      "Internet of Things smart library RFID big data integration digital library services recent review"
+    ],
+    "question": "I am writing a section about alternative implementation of RFID in libraries to aid digitisation, retrieval and discovery. Could you help me substantiate with available literature.",
+    "topics": [
+      "Computer science",
+      "Education"
+    ],
+    "url": "https://sci-bot.ru/i-am-writing-a-section-b64caf60"
   },
   "/i-am-writing-an-advanced-574916bd": {
     "answered_at_utc": "2026-12-23T09:07:14.780Z",
@@ -5375,6 +6408,86 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/la-reproduction-fusionnelle-chez-les-3560d58d"
+  },
+  "/lapplication-du-cadre-de-cress-1e134eb2": {
+    "answered_at_utc": "2026-12-23T18:40:08.478Z",
+    "first_seen_utc": "2026-12-23T21:16:17Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1080/14703297.2026.2631586",
+        "title": "Knowledge construction with GenAI: The role of theory-informed prompt engineering in achieving pedagogical alignment",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.bushor.2024.04.008",
+        "title": "Game changers: A generative AI prompt protocol to enhance human-AI knowledge co-construction",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/10494820.2025.2556808",
+        "title": "Questioning the role of AI as collaborator: a systematic literature review of generative AI-supported knowledge construction",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11412-007-9035-z",
+        "title": "A systemic and cognitive view on collaborative knowledge building with wikis",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.compedu.2013.06.015",
+        "title": "Tracing knowledge co-evolution in a realistic course setting: A wiki-based field experiment",
+        "year": 2013
+      },
+      {
+        "doi": "10.3115/1599600.1599630",
+        "title": "A theoretical framework of collaborative knowledge building with wikis",
+        "year": 2007
+      },
+      {
+        "doi": "10.1007/s11412-023-09409-w",
+        "title": "Co-constructing knowledge with generative AI tools: Reflections from a CSCL perspective",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/icaie64856.2025.11158418",
+        "title": "Interdisciplinary Reading and Generative AI Co-evolution: Theoretical Model and Practical Exploration",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ijinfomgt.2026.103062",
+        "title": "How do cognitive styles affect knowledge creation in human-GenAI collaboration? The role of knowledge seeking and GenAI personalisation",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s10639-024-12775-z",
+        "title": "From ideas to ventures: building entrepreneurship knowledge with LLM, prompt engineering, and conversational agents",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/09544828.2025.2567155",
+        "title": "The study of human-AI Co-creation design under generative artificial intelligence: cognition, process, method, and outcome",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/978-3-031-99264-3_38",
+        "title": "Exploring Students’ Generative AI Usage Patterns and Knowledge Creation in Collaborative Problem Solving",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "le modèle de coévolution de la construction des connaissances cognitives et sociales de Cress et Kimmerle",
+      "coconstruction des connaissances entre humains et intelligence artificielle générative via le prompt engineering",
+      "Cress Kimmerle co-evolution model of cognitive and social knowledge construction in computer-supported collaborative learning",
+      "co-evolution of internal and external knowledge in collaborative knowledge building with wikis",
+      "how does generative AI chatbot act as a collaborative partner in knowledge construction according to the co-evolution model"
+    ],
+    "question": "l'application du cadre de Cress & Kimmerle \" Le modèle de coévolution de la construction des connaissances\" à la coconstructiondu savoir via le prompt à l'ère de l'IA",
+    "topics": [
+      "Education",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/lapplication-du-cadre-de-cress-1e134eb2"
   },
   "/lapplication-du-cadre-de-pintrich-423dac8e": {
     "answered_at_utc": "2026-12-23T17:25:49.225Z",
@@ -6092,6 +7205,101 @@
     ],
     "url": "https://sci-bot.ru/mango-deseq2-9a3a3890"
   },
+  "/media-coveerage-of-bottled-water-21f6ed37": {
+    "answered_at_utc": "2026-12-23T20:56:48.728Z",
+    "first_seen_utc": "2026-12-23T21:16:17Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/17524032.2018.1513054",
+        "title": "Media Representations of Water Issues as Health Risks",
+        "year": 2018
+      },
+      {
+        "doi": "10.3390/su11030757",
+        "title": "Why Buy Free? Exploring Perceptions of Bottled Water Consumption and Its Environmental Consequences",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/10646175.2025.2489158",
+        "title": "Water, Power, and Politics: An Analysis of Media Coverage of the Jackson Water Crisis",
+        "year": 2025
+      },
+      {
+        "doi": "10.2166/wh.2006.0023",
+        "title": "Bottled water versus tap water: understanding consumers' preferences",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.marpolbul.2021.112211",
+        "title": "Straws, seals, and supermarkets: Topics in the newspaper coverage of marine plastic pollution",
+        "year": 2021
+      },
+      {
+        "doi": "10.1126/sciadv.1700784",
+        "title": "Changes in water consumption linked to heavy news media coverage of extreme climatic events",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/07900627.2024.2441814",
+        "title": "Media discourse on drinking water before and after a major campylobacteriosis outbreak in New Zealand",
+        "year": 2025
+      },
+      {
+        "doi": "10.3390/ijerph8020565",
+        "title": "Bottled Water: United States Consumers and Their Perceptions of Water Quality",
+        "year": 2011
+      },
+      {
+        "doi": "10.1177/1524500412466075",
+        "title": "A Communication Approach to Campus Bottled Water Campaigns",
+        "year": 2012
+      },
+      {
+        "doi": "10.1017/s1068280500004639",
+        "title": "Reports of Water Quality Violations Induce Consumers to Buy Bottled Water",
+        "year": 2015
+      },
+      {
+        "doi": "10.1002/wat2.1435",
+        "title": "Making Europe go from bottles to the tap: Political and societal attempts to induce behavioral change",
+        "year": 2020
+      },
+      {
+        "doi": "10.1177/0270467614532441",
+        "title": "Consumption Conundrum of Bottled Water in India",
+        "year": 2013
+      },
+      {
+        "doi": "10.4236/jep.2012.34041",
+        "title": "News about Tap and Bottled Water: Can This Influence People’s Choices?",
+        "year": 2012
+      },
+      {
+        "doi": "10.1038/d41586-019-01828-w",
+        "title": "What a bottled-water habit means for intake of ‘microplastics’",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.appet.2017.11.090",
+        "title": "Tap versus bottled water consumption: The influence of social norms, affect and image on consumer choice",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "How do news media frame bottled water consumption and its environmental and health risks?",
+      "Content analysis of newspaper coverage of the bottled water industry and tap water campaigns",
+      "News media coverage of campaigns and bans against single-use plastic water bottles in universities and cities",
+      "How does media coverage of tap water contamination affect bottled water sales and risk perception?",
+      "Social media discourse and framing of bottled water consumption versus tap water",
+      "Can news about tap and bottled water influence people's choices? analysis of newspaper articles"
+    ],
+    "question": "media coveerage of bottled water",
+    "topics": [
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/media-coveerage-of-bottled-water-21f6ed37"
+  },
   "/micropredation-of-canthigaster-capistrata-7c275b1f": {
     "answered_at_utc": "2026-12-23T00:31:53.793Z",
     "first_seen_utc": "2026-12-23T00:41:43Z",
@@ -6569,6 +7777,85 @@
       "Humanities"
     ],
     "url": "https://sci-bot.ru/most-recent-research-on-women-0b8524fc"
+  },
+  "/my-friend-has-stage-4-e22d3575": {
+    "answered_at_utc": "2026-12-23T20:31:15.732Z",
+    "first_seen_utc": "2026-12-23T21:16:17Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.esmoop.2024.103706",
+        "title": "Evolving therapeutic landscape of advanced biliary tract cancer: from chemotherapy to molecular targets",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/14737140.2025.2570163",
+        "title": "Recent advances in the management of intrahepatic cholangiocarcinoma: the role of actionable mutations and targeted therapies",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00270-024-03872-0",
+        "title": "Prospects of TARE in the Treatment of Unresectable Intrahepatic Cholangiocarcinoma",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s00432-023-04840-w",
+        "title": "Therapeutic yield of extensive molecular profiling in cholangiocarcinoma: a retrospective single-center study",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.hpb.2024.04.029",
+        "title": "Feasibility and impact of real-time molecular profiling for patients with biliary tract cancers",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41571-023-00770-1",
+        "title": "Cholangiocarcinoma — novel biological insights and therapeutic strategies",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.critrevonc.2024.104388",
+        "title": "Emerging targeted therapies and strategies to overcome resistance in biliary tract cancers",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/s1470-2045(23)00242-5",
+        "title": "Zanidatamab for HER2-amplified, unresectable, locally advanced or metastatic biliary tract cancer (HERIZON-BTC-01): a multicentre, single-arm, phase 2b study",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jhep.2024.10.020",
+        "title": "Concordance of ctDNA and tissue genomic profiling in advanced biliary tract cancer",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11547-024-01781-3",
+        "title": "Systemic chemotherapy plus transarterial chemoembolization versus systemic chemotherapy alone for unresectable intrahepatic cholangiocarcinoma: a multicenter retrospective cohort study",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ctarc.2023.100771",
+        "title": "Clinical research progress of targeted therapy combined with immunotherapy for advanced cholangiocarcinoma",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/14656566.2025.2605200",
+        "title": "Recent advances in the treatment of FGFR-altered cholangiocarcinoma",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Molecularly targeted therapy for advanced cholangiocarcinoma with actionable genomic alterations FGFR2 fusion and IDH1 mutation",
+      "Liver-directed locoregional therapies for unresectable intrahepatic cholangiocarcinoma radioembolization TACE hepatic arterial infusion",
+      "Comprehensive genomic profiling and enrolment in matched clinical trials improves survival in advanced biliary tract cancer",
+      "Novel and emerging therapies in clinical trials for advanced cholangiocarcinoma overcoming chemotherapy resistance including antibody drug conjugates and next-generation FGFR inhibitors",
+      "Hepatic arterial infusion chemotherapy versus systemic chemotherapy in advanced intrahepatic cholangiocarcinoma with liver-limited disease"
+    ],
+    "question": "My friend has stage 4 cholangiocarcinoma and she is only 41. Is there anything she can do other than chemo and immuno therapy to extend her life?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/my-friend-has-stage-4-e22d3575"
   },
   "/o2o-marketing-definition-and-strategies-73ab06db": {
     "answered_at_utc": "2026-12-23T04:58:51.516Z",
@@ -9160,6 +10447,105 @@
     ],
     "url": "https://sci-bot.ru/the-development-of-the-term-6881b883"
   },
+  "/the-mellinte-au-ag-te-9bd13e09": {
+    "answered_at_utc": "2026-12-23T19:41:41.657Z",
+    "first_seen_utc": "2026-12-23T21:16:17Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.3390/min8120592",
+        "title": "The Jbel Saghro Au(–Ag, Cu) and Ag–Hg Metallogenetic Province: Product of a Long-Lived Ediacaran Tectono-Magmatic Evolution in the Moroccan Anti-Atlas",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/s0375-6742(00)00028-5",
+        "title": "Geotectonic significance of the textural evolution of fluid inclusions in Precambrian quartz veins from the “Boutonnière de Zenaga” (Anti-Atlas, Morocco)",
+        "year": 2000
+      },
+      {
+        "doi": "10.2113/econgeo.111.7.1753",
+        "title": "Basinal Brines at the Origin of the Imiter Ag-Hg Deposit (Anti-Atlas, Morocco): Evidence from LA-ICP-MS Data on Fluid Inclusions, Halogen Signatures, and Stable Isotopes (H, C, O)",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.jafrearsci.2022.104687",
+        "title": "Lithostratigraphy and structural framework of the Ediacaran volcano-plutonic complex of the Imiter Ag–Hg mining district (Jbel Saghro, Anti-Atlas, Morocco)",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.gexplo.2018.06.004",
+        "title": "Mineralogical characteristics of silver minerals from the Dongyang Gold deposit, China: Implications for the evolution of epithermal metallogenesis",
+        "year": 2018
+      },
+      {
+        "doi": "10.1002/gj.3303",
+        "title": "Ore‐forming physicochemical conditions of tellurium–gold deposits: A case study from the Guilaizhuang deposit, eastern North China",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.jseaes.2022.105536",
+        "title": "Mineralogy and geochemistry of tellurides, selenides and sulfides from the Zhaishang gold deposit, western Qinling, China: Implications for metallogenic processes",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00126-023-01187-7",
+        "title": "Textural characteristics of ore mineral dendrites in banded quartz veins from low-sulfidation epithermal deposits: implications for the formation of bonanza-type precious metal enrichment",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.oregeorev.2024.106296",
+        "title": "Anomalous tellurium enrichment associated with gold mineralization: A mineralogical and isotopic study of the Yongxin Te-Au deposit, northeast China",
+        "year": 2024
+      },
+      {
+        "doi": "10.1155/2017/7508484",
+        "title": "Geology and Metallogenesis of the Sediment-Hosted Cu-Ag Deposit of Tizert (Igherm Inlier, Anti-Atlas Copperbelt, Morocco)",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.jafrearsci.2004.07.039",
+        "title": "Fluid inclusions and quantitative model for gold precipitation in the Tiouit deposit (Anti-Atlas, Morocco)",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/j.oregeorev.2019.103260",
+        "title": "Gold potential of the Pan African Trans-Sahara belt and prospect for further exploration",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.precamres.2015.03.003",
+        "title": "U–Pb zircon ages from volcanic and sedimentary rocks of the Ediacaran Bas Draâ inlier (Anti-Atlas Morocco): Chronostratigraphic and provenance implications",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/s0899-5362(97)00043-2",
+        "title": "Déformation hercynienne et relation socle/couverture dans le domaine du Bas-Draˆa (Anti-Atlas occidental, Maroc)",
+        "year": 1997
+      }
+    ],
+    "queries": [
+      "Mellinte gold silver telluride ore deposit Bas Drâa inlier western Anti-Atlas Morocco",
+      "telluride mineralogy and paragenesis of gold deposits in the Anti-Atlas belt Morocco",
+      "gold mineralization in the Bas Drâa inlier of the Anti-Atlas, structure and mineralogy of quartz veins",
+      "Mellinte deposit tellurides petrography ore chemistry",
+      "gold-bearing quartz veins hosted in Neoproterozoic basement of the western Anti-Atlas inliers Morocco fluid inclusions stable isotopes",
+      "structural control of gold telluride mineralization along shear zones in Pan-African basement, Morocco",
+      "hessite petzite telluride gold-silver mineralization in Morocco Anti-Atlas deposit",
+      "geology of the Bas Drâa inlier western Anti-Atlas Ediacaran Cambrian formations structure",
+      "Mellinte prospect gold silver tellurium Bas Draa inlier mineral chemistry evolution of ore fluids",
+      "electrum fineness and sulfide telluride assemblages record physicochemical evolution of ore-forming fluids in epithermal gold-silver veins",
+      "gold occurrences in the western Anti-Atlas inliers Tagragra d'Akka Ighrem Akka Bas Drâa metallogenic review",
+      "temperatures and sulfur fugacity controls on stability of hessite petzite and electrum during gold-silver telluride deposition",
+      "Tafrent gold deposit Sirwa inlier Anti-Atlas Morocco quartz veins gold mineralization fluid inclusions",
+      "Bas Drâa inlier Anti-Atlas western Paleoproterozoic granitoids geochronology Ediacaran cover"
+    ],
+    "question": "The Mellinte Au-Ag-Te ore deposit (Bas Drâa inlier, western Anti-Atlas, Morocco): insights from structure, mineralogy and chemical evolution",
+    "topics": [
+      "Earth science",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/the-mellinte-au-ag-te-9bd13e09"
+  },
   "/the-role-of-meta-analysis-8be050b6": {
     "answered_at_utc": "2026-12-23T09:00:23.049Z",
     "first_seen_utc": "2026-12-23T09:05:03Z",
@@ -9536,6 +10922,98 @@
     ],
     "url": "https://sci-bot.ru/typhimurium-fermentation-process-b2f3a9aa"
   },
+  "/ulcerative-colitis-foods-that-reduce-4720f132": {
+    "answered_at_utc": "2026-12-23T20:10:19.971Z",
+    "first_seen_utc": "2026-12-23T21:16:17Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s10620-025-09387-z",
+        "title": "Diet in Ulcerative Colitis: A Narrative Review of Its Role in Pathogenesis and Treatment",
+        "year": 2025
+      },
+      {
+        "doi": "10.3390/nu11071498",
+        "title": "Diet in the Pathogenesis and Management of Ulcerative Colitis; A Review of Randomized Controlled Dietary Interventions",
+        "year": 2019
+      },
+      {
+        "doi": "10.1093/ecco-jcc/jjad073",
+        "title": "A Mediterranean Diet Pattern Improves Intestinal Inflammation Concomitant with Reshaping of the Bacteriome in Ulcerative Colitis: A Randomised Controlled Trial",
+        "year": 2023
+      },
+      {
+        "doi": "10.1093/ecco-jcc/jjad095",
+        "title": "Shifting the Inflammatory Balance in Ulcerative Colitis Through Diet: A Mediterranean Diet Pattern is Associated with Improvements in Dysbiosis and Disease Activity",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.cgh.2020.05.026",
+        "title": "Low-Fat, High-Fiber Diet Reduces Markers of Inflammation and Dysbiosis and Improves Quality of Life in Patients With Ulcerative Colitis",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/09637486.2025.2584313",
+        "title": "Natural polyphenols in ulcerative colitis: preclinical mechanisms of action and therapeutic potential",
+        "year": 2025
+      },
+      {
+        "doi": "10.3390/nu10111737",
+        "title": "Oral Adjuvant Curcumin Therapy for Attaining Clinical Remission in Ulcerative Colitis: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.cgh.2015.02.019",
+        "title": "Curcumin in Combination With Mesalamine Induces Remission in Patients With Mild-to-Moderate Ulcerative Colitis in a Randomized Controlled Trial",
+        "year": 2015
+      },
+      {
+        "doi": "10.1093/jn/nxac093",
+        "title": "Therapeutic Potential of the 4 Strategies to SUlfide-REduction (4-SURE) Diet in Adults with Mild to Moderately Active Ulcerative Colitis: An Open-Label Feasibility Study",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.cgh.2025.03.020",
+        "title": "A Pilot Randomized Control Trial to Assess the Adjunctive Effect of Diet on Response to Advanced Therapies in Patients With Ulcerative Colitis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/advances/nmaa145",
+        "title": "Association of Dietary Fiber, Fruit, and Vegetable Consumption with Risk of Inflammatory Bowel Disease: A Systematic Review and Meta-Analysis",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s12664-025-01893-2",
+        "title": "Relation of ultra-processed food consumption with ulcerative colitis disease activity",
+        "year": 2025
+      },
+      {
+        "doi": "10.2147/jir.s349502",
+        "title": "Adherence to the Mediterranean Diet Improved Clinical Scores and Inflammatory Markers in Children with Active Inflammatory Bowel Disease: A Randomized Trial",
+        "year": 2022
+      },
+      {
+        "doi": "10.1002/14651858.cd005986.pub2",
+        "title": "Fish oil for induction of remission in ulcerative colitis",
+        "year": 2007
+      }
+    ],
+    "queries": [
+      "Which dietary components and foods reduce intestinal inflammation in ulcerative colitis?",
+      "Mediterranean diet improves disease activity in ulcerative colitis randomized trial",
+      "low-fat high-fiber diet reduces inflammation and dysbiosis in ulcerative colitis remission",
+      "curcumin supplementation as adjuvant therapy in ulcerative colitis clinical trial remission",
+      "Ulcerative Colitis Exclusion Diet clinical and endoscopic remission randomized trial resistant starch pectin tryptophan",
+      "Higher dietary fiber and fruit intake is associated with lower risk of flare in patients with ulcerative colitis",
+      "omega-3 fatty acids fish oil and dietary fish intake in ulcerative colitis disease activity and relapse"
+    ],
+    "question": "ulcerative colitis foods that reduce inflamation",
+    "topics": [
+      "Biomedicine",
+      "nutrition"
+    ],
+    "url": "https://sci-bot.ru/ulcerative-colitis-foods-that-reduce-4720f132"
+  },
   "/ultra-thin-film-from-bioplastic-4f84bde2": {
     "answered_at_utc": "2026-12-23T10:45:27.795Z",
     "first_seen_utc": "2026-12-23T10:54:39Z",
@@ -9751,6 +11229,168 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/viscosity-of-nanofluids-83d410ff"
+  },
+  "/what-adverse-effects-of-occupational-7f40b353": {
+    "answered_at_utc": "2026-12-23T18:27:07.374Z",
+    "first_seen_utc": "2026-12-23T21:16:17Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.apergo.2023.104042",
+        "title": "Side-effects and adverse events of a shoulder- and back-support exoskeleton in workers: A systematic review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/24725838.2019.1638331",
+        "title": "Occupational Exoskeletons: Overview of Their Benefits and Limitations in Preventing Work-Related Musculoskeletal Disorders",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.apergo.2020.103194",
+        "title": "Assessing the potential for “undesired” effects of passive back-support exoskeleton use during a simulated manual assembly task: Muscle activity, posture, balance, discomfort, and usability",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jbiomech.2022.111352",
+        "title": "Wearing a back-support exoskeleton impairs single-step balance recovery performance following a forward loss of balance – An exploratory study",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.apergo.2018.04.007",
+        "title": "The effect of a passive trunk exoskeleton on functional performance in healthy individuals",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.apergo.2017.10.008",
+        "title": "Physiological consequences of using an upper limb exoskeleton during manual handling tasks",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.jbiomech.2024.112125",
+        "title": "Biomechanical analysis of different back-supporting exoskeletons regarding musculoskeletal loading during lifting and holding",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.apergo.2025.104469",
+        "title": "Effects of 24-weeks in-field use of a back-supporting exoskeleton on biomechanics, work intensity and musculoskeletal discomfort: A randomized controlled trial among logistic workers",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.apergo.2025.104469",
+        "title": "Effects of 24-weeks in-field use of a back-supporting exoskeleton on biomechanics, work intensity and musculoskeletal discomfort: A randomized controlled trial among logistic workers",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.apergo.2025.104502",
+        "title": "Kinematic effects of a back-assistance exoskeleton during human locomotion",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jsr.2024.09.010",
+        "title": "Quantifying the biomechanical effects of back-support exoskeletons on work movements using statistical parametric mapping",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/00140139.2022.2159067",
+        "title": "Field study on the use and acceptance of an arm support exoskeleton in plastering",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/24725838.2025.2491485",
+        "title": "User Experiences and Adoption Factors for a Back-Support Exosuit in Automotive Logistics: Results from Field Testing up to 18 Months",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/1463922x.2020.1850905",
+        "title": "Product ergonomics in industrial exoskeletons: potential enhancements for workforce efficiency and safety",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/24725838.2019.1684399",
+        "title": "Considerations for Industrial Use: A Systematic Review of the Impact of Active and Passive Upper Limb Exoskeletons on Physical Exposures",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "What adverse effects and negative consequences of occupational exoskeletons have been reported in the literature?",
+      "How do back-support exoskeletons affect postural balance and gait stability in workers?",
+      "Interface contact pressure and skin discomfort from exoskeleton straps and cuffs on the body",
+      "Does wearing an exoskeleton restrict range of motion and reduce freedom of movement during work tasks?",
+      "Does an exoskeleton shift mechanical load to other body regions such as the knees or ankles and increase joint loading?",
+      "What do workers report about discomfort, pressure points and skin irritation when wearing exoskeletons in field studies?",
+      "Human-machine interface problems of industrial exoskeletons including skin redness pressure marks and tissue compression in occupational settings"
+    ],
+    "question": "What adverse effects of occupational exoskeletons have been reported, including load transfer, balance, skin pressure and restricted movement?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/what-adverse-effects-of-occupational-7f40b353"
+  },
+  "/what-ancestral-traits-have-non-3d9230ce": {
+    "answered_at_utc": "2026-12-23T20:52:47.625Z",
+    "first_seen_utc": "2026-12-23T21:16:17Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1002/jez.b.22720",
+        "title": "“Holostei versus Halecostomi” Problem: Insight from Cytogenetics of Ancient Nonteleost Actinopterygian Fish, Bowfin Amia calva",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/ng.3526",
+        "title": "The spotted gar genome illuminates vertebrate evolution and facilitates human-teleost comparisons",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.cell.2021.01.046",
+        "title": "Tracing the genetic footprints of vertebrate landing in non-teleost ray-finned fishes",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41588-021-00914-y",
+        "title": "The bowfin genome illuminates the developmental evolution of ray-finned fishes",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/ncomms1502",
+        "title": "Electrosensory ampullary organs are derived from lateral line placodes in bony fishes",
+        "year": 2011
+      },
+      {
+        "doi": "10.1038/s41586-024-07830-1",
+        "title": "The genomes of all lungfish inform on genome expansion and tetrapod evolution",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41559-020-1166-x",
+        "title": "The sterlet sturgeon genome sequence and the mechanisms of segmental rediploidization",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41559-025-02642-6",
+        "title": "Origin and stepwise evolution of vertebrate lungs",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/nature12027",
+        "title": "The African coelacanth genome provides insights into tetrapod evolution",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "Ancestral morphological traits retained in non-teleost ray-finned fishes such as bichirs, sturgeons, gars and bowfin",
+      "The spotted gar genome illuminates vertebrate evolution and retains ancestral vertebrate features lost in teleosts",
+      "The bowfin genome illuminates the developmental evolution of ray-finned fishes and ancestral vertebrate traits",
+      "Ampullary electroreceptors in bichirs reveal ancestral vertebrate electroreception lost in teleosts",
+      "The genomes of all lungfish inform on genome expansion and tetrapod evolution",
+      "The sterlet sturgeon genome sequence and the mechanisms of segmental rediploidization",
+      "Homology of lungs and gas bladders in basal ray-finned fishes bichirs gars bowfin air breathing"
+    ],
+    "question": "What ancestral traits have non-teleost fish preserved?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/what-ancestral-traits-have-non-3d9230ce"
   },
   "/what-can-you-tell-me-0febe610": {
     "answered_at_utc": "2026-12-23T10:20:28.458Z",
@@ -10094,6 +11734,74 @@
     ],
     "url": "https://sci-bot.ru/what-has-been-published-since-5c3c81df"
   },
+  "/what-information-do-we-have-bca08269": {
+    "answered_at_utc": "2026-12-23T18:59:45.810Z",
+    "first_seen_utc": "2026-12-23T21:16:17Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1017/s0010417521000116",
+        "title": "Ceremony, Medicine, Caffeinated Tea: Unearthing the Forgotten Faces of the North American Stimulant Yaupon (Ilex vomitoria)",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jas.2012.02.008",
+        "title": "The persistence of caffeine in experimentally produced black drink residues",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.jas.2017.06.006",
+        "title": "Cautionary tales on the identification of caffeinated beverages in North America",
+        "year": 2017
+      },
+      {
+        "doi": "10.7183/0002-7316.79.4.170170",
+        "title": "Interior Carbonization Patterns as Evidence of Ritual Drink Preparation in Powell Plain and Ramey Incised Vessels",
+        "year": 2015
+      },
+      {
+        "doi": "10.2307/1183540",
+        "title": "Black Drink: A Native American Tea",
+        "year": 1979
+      },
+      {
+        "doi": "10.1007/s12231-009-9083-6",
+        "title": "In situ Management and Patterns of Morphological Variation of Ceiba aesculifolia subsp. parvifolia (Bombacaceae) in the Tehuacán-Cuicatlán Valley",
+        "year": 2009
+      },
+      {
+        "doi": "10.3390/nu10111682",
+        "title": "Health Benefits of Bioactive Compounds from the Genus Ilex, a Source of Traditional Caffeinated Beverages",
+        "year": 2018
+      },
+      {
+        "doi": "10.1179/sea.2013.32.1.003",
+        "title": "CERAMIC SHELL CUP EFFIGIES FROM ILLINOIS AND THEIR IMPLICATIONS",
+        "year": 2013
+      },
+      {
+        "doi": "10.1017/aap.2018.30",
+        "title": "Absorbed Residue Evidence for PrehistoricDaturaUse in the American Southeast and Western Mexico",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "The Black Drink ritual of Ilex vomitoria (yaupon holly) in the Indigenous Southeastern United States",
+      "Cahokia caffeinated beverage residues in ritual vessels yaupon black drink",
+      "Ritual black drink consumption at Cahokia residues in beaker vessels Crown Emerson",
+      "Ritual black drink consumption at Cahokia Crown Emerson Pauketat Proceedings of the National Academy of Sciences",
+      "yaupon Ilex vomitoria caffeine content antioxidant leaves Palumbo Economic Botany",
+      "Busycon whelk shell drinking cups and black drink ritual in the Mississippian Southeastern Ceremonial Complex",
+      "Was Ilex vomitoria actually an emetic? ritual vomiting as learned purgation in Southeastern Indian busk ceremonies",
+      "yaupon tea revival commercialization United States history caffeine native beverage",
+      "ethnohistory of the Creek busk Green Corn ceremony and black drink as purification and diplomacy in the colonial Southeast"
+    ],
+    "question": "what information do we have on the black tea ritual involving ilex vomitorum",
+    "topics": [
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/what-information-do-we-have-bca08269"
+  },
   "/what-is-ecological-validity-in-67462f5e": {
     "answered_at_utc": "2026-12-23T06:42:18.724Z",
     "first_seen_utc": "2026-12-23T06:53:45Z",
@@ -10426,6 +12134,169 @@
     ],
     "url": "https://sci-bot.ru/what-is-the-difference-between-f8403f1b"
   },
+  "/what-is-the-first-article-a0559f5e": {
+    "answered_at_utc": "2026-12-23T19:05:19.626Z",
+    "first_seen_utc": "2026-12-23T21:16:17Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/j.1467-9639.1991.tb00142.x",
+        "title": "Statistics at German Universities before 1810",
+        "year": 1991
+      },
+      {
+        "doi": "10.1198/000313002753631321",
+        "title": "Thoughts on the Origins, Concepts, and Pedagogy of Statistics as a “Separate Discipline”",
+        "year": 2002
+      },
+      {
+        "doi": "10.1080/00031305.1998.10480535",
+        "title": "First (?) Occurrence of Common Terms in Probability and Statistics—A Second List, with Corrections",
+        "year": 1998
+      },
+      {
+        "doi": "10.1080/07468342.2002.11921958",
+        "title": "A Very Brief History of Statistics",
+        "year": 2002
+      },
+      {
+        "doi": "10.1111/1467-9639.00080",
+        "title": "The Language of Statistics",
+        "year": 2002
+      },
+      {
+        "doi": "10.1515/jbnst-1887-0126",
+        "title": "Geschichte, Theorie und Technik der Statistik",
+        "year": null
+      },
+      {
+        "doi": "10.1080/00029890.1922.11986168",
+        "title": "“Statistics” in a Mathematical Encyclopedic Dictionary",
+        "year": 1922
+      },
+      {
+        "doi": "10.1080/01621459.1924.10502864",
+        "title": "Some Fundamental Concepts of Statistics",
+        "year": 1924
+      },
+      {
+        "doi": "10.1515/jbnst-1918-0131",
+        "title": "Die Entwicklung der Auffassung von Statistik und Soziologie in der statistischen Literatur",
+        "year": 1918
+      },
+      {
+        "doi": "10.1080/00031305.1973.10478985",
+        "title": "Statistics and Politics",
+        "year": 1973
+      },
+      {
+        "doi": "10.1080/00031305.1995.10476129",
+        "title": "First (?) Occurrence of Common Terms in Mathematical Statistics",
+        "year": 1995
+      },
+      {
+        "doi": "10.1016/c2009-0-06771-3",
+        "title": "Systematic Glossary of the Terminology of Statistical Methods",
+        "year": 1970
+      },
+      {
+        "doi": "10.1007/978-3-030-48043-1_7",
+        "title": "The Use and Misuse of Statistics",
+        "year": 2020
+      },
+      {
+        "doi": "10.2307/3620378",
+        "title": "The contributions of four Scots to the early development of statistics",
+        "year": 1992
+      },
+      {
+        "doi": "10.1093/jrssig/qmaf078",
+        "title": "Early Scottish Statisticians and their lasting legacy",
+        "year": 2025
+      },
+      {
+        "doi": "10.1515/9783112605226",
+        "title": "Etymologisches Wörterbuch der deutschen Sprache",
+        "year": 1921
+      },
+      {
+        "doi": "10.1017/s2046167400044013",
+        "title": "On Mathematical Statistics and its Application to Political Economy and Insurance",
+        "year": null
+      },
+      {
+        "doi": "10.1017/s000842392000116x",
+        "title": "Origins: Colonies and Statistics",
+        "year": 2020
+      },
+      {
+        "doi": "10.1037/14336-000",
+        "title": "APA dictionary of statistics and research methods.",
+        "year": 2014
+      },
+      {
+        "doi": "10.3233/sji-161028",
+        "title": "Celebrating the establishment, development and evolution of statistical offices worldwide: A tribute to John Koren",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/978-981-13-8429-5_2",
+        "title": "Characteristics and Development of State Statistics",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/15225437.1908.10503882",
+        "title": "The Limitations of Statistics",
+        "year": 1908
+      },
+      {
+        "doi": "10.5840/thought194217447",
+        "title": "The Contribution of Greek to English",
+        "year": 1942
+      },
+      {
+        "doi": "10.2307/1916856",
+        "title": "Statistics and the State: Changing Social thought and the Emergence of a Quantitative Mentality in America, 1790 to 1820",
+        "year": 1981
+      }
+    ],
+    "queries": [
+      "What is the origin and etymology of the word statistics, including possible Greek roots?",
+      "Which historical publication first claimed that the word statistics is derived from a Greek word?",
+      "Does any history of statistics state that the term statistics comes from the Greek word statizein meaning to arrange?",
+      "What publication discusses the Greek word statistikos as the root of statistics?",
+      "Who wrote about the Greek derivation of statistics from the Greek word for standing or state?",
+      "Which early statistical article states that statistics is derived from the Greek word for statecraft or statesman?",
+      "What is the earliest known publication that says the word statistics comes from Greek?",
+      "Where does the etymological claim that statistics derives from Greek statizein appear?",
+      "Which publication contains the phrase statistics is derived from the Greek word for a state or statesman?",
+      "Did Sir John Sinclair in the Statistical Account of Scotland trace the word statistics to Greek?",
+      "Did Zimmermann's Political Survey of the Present State of Europe discuss the etymology of statistics and Greek roots?",
+      "What dictionary or historical text first connected the English word statistics to the Greek root statos or histemi?",
+      "Did Gottfried Achenwall or his contemporaries derive the German word Statistik from a Greek term?",
+      "What does E. A. W. Zimmermann's 1787 Political Survey say about the word statistics and its Greek derivation?",
+      "Does the Oxford English Dictionary or any historical dictionary claim that statistics comes from Greek statizein meaning to arrange?",
+      "Did F. Y. Edgeworth or Karl Pearson discuss a Greek etymology for statistics?",
+      "Does John Koren's History of Statistics or another early collection discuss the Greek root of the term statistics?",
+      "Which historical source says statistics is named from the Greek word for a state, polis or politeia?",
+      "Is statistics related to the Greek word statos meaning standing or placed, and who first said so?",
+      "What is the earliest publication titled or discussing the Greek origin of the word statistics?",
+      "What does Vincenz John's Geschichte der Statistik say about the Greek origin of the word Statistik?",
+      "Vincenz John 1884 Geschichte der Statistik first volume origin of statistics etymology Greek",
+      "Did Adelung's German dictionary derive Statistik from the Greek word statistikos or statizein?",
+      "Is there an article specifically about the etymology of the word statistics and when was it published?",
+      "Is the modern Greek word statistiki a borrowing from European languages rather than the source of statistics?",
+      "Is there an old statistical account that states \"the word statistics is derived from the Greek\"?",
+      "Which nineteenth-century encyclopedia or book says statistics is derived from the Greek word for state?",
+      "What is the etymology of the Greek word statistikos and is it connected to the English statistics?"
+    ],
+    "question": "What is the first article or book to describe the Greek origin of the word \"Statistics\"?",
+    "topics": [
+      "Language",
+      "History"
+    ],
+    "url": "https://sci-bot.ru/what-is-the-first-article-a0559f5e"
+  },
   "/what-is-the-strongest-and-1ed4674b": {
     "answered_at_utc": "2026-12-23T14:14:12.305Z",
     "first_seen_utc": "2026-12-23T14:23:31Z",
@@ -10528,6 +12399,108 @@
       "Psychology"
     ],
     "url": "https://sci-bot.ru/what-is-the-strongest-and-1ed4674b"
+  },
+  "/what-medical-species-platyhelminthes-in-305c6d4d": {
+    "answered_at_utc": "2026-12-23T20:23:08.268Z",
+    "first_seen_utc": "2026-12-23T21:16:17Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/j.mpmed.2009.10.002",
+        "title": "Tropical helminths",
+        "year": 2010
+      },
+      {
+        "doi": "10.1017/s0022149x16000547",
+        "title": "Diversity of helminth parasites in aquatic invertebrate hosts in Latin America: how much do we know?",
+        "year": 2016
+      },
+      {
+        "doi": "10.1128/cmr.00050-07",
+        "title": "New Aspects of Neotropical Polycystic (\n            Echinococcus vogeli\n            ) and Unicystic (\n            Echinococcus oligarthrus\n            ) Echinococcosis",
+        "year": 2008
+      },
+      {
+        "doi": "10.1017/s0031182017002268",
+        "title": "Systematic review and meta-analysis on Schistosoma mansoni infection prevalence, and associated risk factors in Brazil",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.parint.2022.102607",
+        "title": "A putative new genus of avian schistosome transmitted by Biomphalaria straminea (Gastropoda: Planorbidae) in Brazil, with a discussion on the potential involvement in human cercarial dermatitis",
+        "year": 2022
+      },
+      {
+        "doi": "10.1079/joh2005296",
+        "title": "Epidemiology of fascioliasis in human endemic areas",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.actatropica.2011.07.002",
+        "title": "Hyperendemic human fascioliasis in Andean valleys: An altitudinal transect analysis in children of Cajamarca province, Peru",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/s0001-706x(03)00054-8",
+        "title": "Neurocysticercosis: regional status, epidemiology, impact and control measures in the Americas",
+        "year": 2003
+      },
+      {
+        "doi": "10.1179/2047773212y.0000000045",
+        "title": "Prevention and control ofTaenia soliumtaeniasis/cysticercosis in Peru",
+        "year": 2012
+      },
+      {
+        "doi": "10.1590/0074-0276140042",
+        "title": "Current status of Paragonimus and paragonimiasis in Ecuador",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/s0035-9203(00)90223-2",
+        "title": "Epidemiology of paragonimiasis in Colombia",
+        "year": 2000
+      },
+      {
+        "doi": "10.3201/eid2110.150516",
+        "title": "Pacific Broad TapewormAdenocephalus pacificusas a Causative Agent of Globally Reemerging Diphyllobothriosis",
+        "year": 2015
+      },
+      {
+        "doi": "10.3201/eid2403.172056",
+        "title": "Fishborne Zoonotic Trematodes Transmitted byMelanoides tuberculataSnails, Peru",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.parint.2005.11.048",
+        "title": "Cystic echinococcosis in the Americas",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.actatropica.2016.09.005",
+        "title": "Parasitism by larval tapeworms genus Spirometra in South American amphibians and reptiles: new records from Brazil and Uruguay, and a review of current knowledge in the region",
+        "year": 2016
+      },
+      {
+        "doi": "10.1590/s0036-46652011000100009",
+        "title": "Human ocular sparganosis in southern Brazil",
+        "year": 2011
+      }
+    ],
+    "queries": [
+      "Medically important helminth species of Platyhelminthes in the Neotropical region of South America",
+      "Echinococcus vogeli polycystic echinococcosis in humans in the Neotropical region of South America",
+      "Schistosoma mansoni transmission and epidemiology in Brazil and northern South America",
+      "human fascioliasis Fasciola hepatica hyperendemic Altiplano Bolivia Peru Andean region",
+      "Taenia solium taeniasis and neurocysticercosis burden in Latin America Peru Bolivia Ecuador",
+      "Paragonimus species causing human paragonimiasis in South America Ecuador Peru Colombia",
+      "human diphyllobothriasis Adenocephalus pacificus from raw fish in Peru and Chile",
+      "sparganosis Spirometra tapeworm larvae human infection in South America Brazil"
+    ],
+    "question": "What medical species Platyhelminthes in neotropical or South America",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/what-medical-species-platyhelminthes-in-305c6d4d"
   },
   "/when-an-online-store-adds-6eb3bc57": {
     "answered_at_utc": "2026-12-23T13:58:10.958Z",
