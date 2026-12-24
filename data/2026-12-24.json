@@ -572,6 +572,66 @@
     ],
     "url": "https://sci-bot.ru/act-as-a-medical-literature-f1e41ec0"
   },
+  "/act-as-a-senior-hydrogeologist-f999012b": {
+    "answered_at_utc": "2026-12-24T16:28:05.993Z",
+    "first_seen_utc": "2026-12-24T16:30:40Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.gsd.2022.100790",
+        "title": "Sources, spatio-temporal distribution and depth variations in groundwater salinity of the semi-arid Rohtak district, Haryana, India",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s12665-023-11022-x",
+        "title": "Assessment of inland salinity in a hard rock aquifer of south India",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10653-025-02961-4",
+        "title": "From Aravalli hills to Thar sands: assessing groundwater quality dynamics and chemical contaminant trends across Rajasthan’s hydrogeological spectrum",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s12517-024-11934-3",
+        "title": "Appraisal of hydrogeochemical and quality of groundwater in the Banas river basin in North West India",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10661-024-12533-1",
+        "title": "Geochemical processes, salinity sources and utility characterization of groundwater in a semi-arid region of Iraq through geostatistical and isotopic techniques",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.gsd.2025.101566",
+        "title": "Deep and fossil aquifers in Morocco: A multidisciplinary assessment of groundwater dynamics and salinization",
+        "year": 2026
+      },
+      {
+        "doi": "10.1002/hyp.8311",
+        "title": "Origin and dynamics of groundwater salinity in the alluvial plains of western Delhi and adjacent territories of Haryana State, India",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.scitotenv.2025.179459",
+        "title": "Alkalinity-salinity-sustainability: Decadal groundwater trends and its impact on agricultural water quality in the Indian Peninsula",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Groundwater salinization in semi-arid hard-rock aquifers of Rajasthan, India: hydrogeochemical processes and sources of salinity",
+      "Groundwater quality and salinity in the Luni river basin and Pali district of western Rajasthan with stable isotopes and hydrochemistry",
+      "Stable isotopes and chloride mass balance to identify recharge and evaporative salinization of groundwater in the Thar Desert Rajasthan",
+      "Sources of salinity in inland groundwater of arid northwestern India: evaporite dissolution, evaporative concentration and irrigation return flow",
+      "Groundwater salinity and fluoride in the Luni river basin of Rajasthan: chemical evolution along flow paths in an ephemeral river system"
+    ],
+    "question": "Act as a senior hydrogeologist, hydrogeochemist and scientific research scholar with extensive experience in groundwater salinization, hydrogeochemical modelling, isotope hydrology, semi-arid aquifer systems and publication in high-impact international journals.\n\nConduct an exhaustive, systematic and critically analytical literature review of all relevant research indexed in Scopus, with particular emphasis on studies published between 2000 and 2026. Include important foundational studies published before 2000 wherever scientifically relevant.\n\nThe purpose is to establish the current state of scientific knowledge, identify unresolved research questions, evaluate the novelty of the proposed study and develop a robust theoretical and methodological framework for a research paper on groundwater salinization in Pali District, Rajasthan, India.\n\nDo not restrict the search to studies specifically conducted in Pali. Include scientifically comparable studies from:\n\nPali District and the Bandi, Jojari and Luni river systems.\n\nRajasthan and other semi-arid regions of India.\n\nThe Thar Desert and northwestern India.\n\nSemi-arid hard-rock aquifers in India and internationally.\n\nSemi-arid alluvial aquifers in India and internationally.\n\nOther arid and semi-arid groundwater systems worldwide where comparable salinization mechanisms have been investigated.\n\nThe literature review must distinguish between established scientific knowledge, unresolved questions and genuinely novel research opportunities.",
+    "topics": [
+      "Earth science",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/act-as-a-senior-hydrogeologist-f999012b"
+  },
   "/agis-comme-chercheur-en-psychologie-a4be07f3": {
     "answered_at_utc": "2026-12-24T02:45:48.596Z",
     "first_seen_utc": "2026-12-24T02:46:21Z",
@@ -12006,6 +12066,88 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/summarize-current-landscape-of-antibodies-b6036a8b"
+  },
+  "/sustainibility-49d4e2a0": {
+    "answered_at_utc": "2026-12-24T16:22:22.396Z",
+    "first_seen_utc": "2026-12-24T16:30:40Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1017/sus.2019.1",
+        "title": "Current challenges to the concept of sustainability",
+        "year": 2019
+      },
+      {
+        "doi": "10.3390/su10051478",
+        "title": "“What Kind of a Science is Sustainability Science?” An Evidence-Based Reexamination",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/s2214-109x(24)00179-7",
+        "title": "Why are the Sustainable Development Goals failing? Overcoming the paradox of unimplementability",
+        "year": 2024
+      },
+      {
+        "doi": "10.3390/su12208424",
+        "title": "An Empirical Analysis of Synergies and Tradeoffs between Sustainable Development Goals",
+        "year": 2020
+      },
+      {
+        "doi": "10.1146/annurev-environ-012320-080337",
+        "title": "The Boundaries of the Planetary Boundary Framework: A Critical Appraisal of Approaches to Define a “Safe Operating Space” for Humanity",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/15487733.2021.1940754",
+        "title": "From planetary to societal boundaries: an argument for collectively defined self-limitation",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.cosust.2019.06.009",
+        "title": "Socio-technical transitions to sustainability: a review of criticisms and elaborations of the Multi-Level Perspective",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.eist.2024.100846",
+        "title": "Towards a socio-techno-ecological approach to sustainability transitions",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jenvman.2023.118829",
+        "title": "Environmental, social, and governance (ESG) performance and financial outcomes: Analyzing the impact of ESG on financial performance",
+        "year": 2023
+      },
+      {
+        "doi": "10.1126/science.aay0749",
+        "title": "Unraveling the claims for (and against) green growth",
+        "year": 2019
+      },
+      {
+        "doi": "10.1371/journal.pone.0164733",
+        "title": "Is Decoupling GDP Growth from Environmental Impact Possible?",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.ecolecon.2017.06.041",
+        "title": "Circular Economy: The Concept and its Limitations",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "What is sustainability and how is the concept defined and operationalized in sustainability science?",
+      "How are the Sustainable Development Goals progressing and what trade-offs and interactions exist between them?",
+      "Planetary boundaries and safe operating space for humanity: how are ecological limits quantified and integrated with social foundations?",
+      "How do sustainability transitions occur in socio-technical systems and what is the role of niche innovations and regime change?",
+      "Does corporate sustainability and ESG performance translate into financial performance and real environmental impact?",
+      "Can economic growth be decoupled from environmental impacts and resource use, or is degrowth necessary?",
+      "What are the potentials and limitations of the circular economy for achieving sustainability?"
+    ],
+    "question": "sustainibility",
+    "topics": [
+      "Earth science",
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/sustainibility-49d4e2a0"
   },
   "/the-cases-for-and-against-b078408d": {
     "answered_at_utc": "2026-12-24T14:37:47.103Z",
