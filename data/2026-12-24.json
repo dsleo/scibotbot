@@ -2585,6 +2585,78 @@
     ],
     "url": "https://sci-bot.ru/find-me-the-article-about-9d35b5b1"
   },
+  "/find-peer-reviewed-studies-on-83255a4e": {
+    "answered_at_utc": "2026-12-24T07:02:05.637Z",
+    "first_seen_utc": "2026-12-24T07:07:19Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jhydrol.2024.131832",
+        "title": "Coupling higher-order probability weighted moments with norming constants method for non-stationary annual maximum flood frequency analysis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/02626667.2025.2604258",
+        "title": "LH-moment framework for regional flood frequency analysis based on Log-Pearson Type III distribution",
+        "year": 2026
+      },
+      {
+        "doi": "10.3390/w10070819",
+        "title": "Nonstationary Flood Frequency Analysis Using Univariate and Bivariate Time-Varying Models Based on GAMLSS",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s11269-023-03435-x",
+        "title": "Trimmed L-Moments of the Pearson Type III Distribution for Flood Frequency Analysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.ejrh.2025.102282",
+        "title": "LH-moment-based regional flood frequency analysis framework to determine design floods in Krishna River basin",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/s0022-1694(96)03223-4",
+        "title": "Using higher probability weighted moments for flood frequency analysis",
+        "year": 1997
+      },
+      {
+        "doi": "10.1029/97wr02134",
+        "title": "LH moments for statistical analysis of extreme events",
+        "year": 1997
+      },
+      {
+        "doi": "10.1007/s11600-017-0072-3",
+        "title": "Around and about an application of the GAMLSS package to non-stationary flood frequency analysis",
+        "year": 2017
+      },
+      {
+        "doi": "10.1111/jfr3.12580",
+        "title": "Sensitivity of flood frequency analysis to data record, statistical model, and parameter estimation methods: An evaluation over the contiguous United States",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.advwatres.2025.105170",
+        "title": "Flooding, nonlinear scaling and Jensen’s inequality: Analyzing changes in inundation extent with river discharge nonstationarity",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Higher-order statistical moments of flood peaks skewness kurtosis in flood frequency analysis",
+      "Nonstationarity in the second and third moments skewness of annual maximum flood series affects flood frequency estimates",
+      "Modelling non-stationarity in the higher-order moments of flood peaks using GAMLSS with time-varying skewness",
+      "Detecting trends in the skewness and third moment of annual flood peaks and implications for design flood estimates",
+      "Nonstationary flood frequency model with time-varying shape parameter skewness improving tail behaviour of flood distribution",
+      "Regional skewness and kurtosis estimation for flood frequency analysis and its effect on design flood uncertainty",
+      "Higher probability weighted moments improve estimation of high quantiles and tail of flood frequency distributions",
+      "Time-varying skewness and kurtosis parameters in nonstationary hydrological extreme value modelling with GAMLSS"
+    ],
+    "question": "find peer reviewed studies on higher order statistical moments in flood risk",
+    "topics": [
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/find-peer-reviewed-studies-on-83255a4e"
+  },
   "/find-peer-reviewed-studies-preferably-4a3ab319": {
     "answered_at_utc": "2026-12-24T06:48:52.398Z",
     "first_seen_utc": "2026-12-24T06:57:19Z",
@@ -3052,6 +3124,97 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/heat-treated-pine-dynamic-moe-ba0fabb7"
+  },
+  "/high-capacity-reference-transducer-for-d8c371ae": {
+    "answered_at_utc": "2026-12-24T07:06:54.561Z",
+    "first_seen_utc": "2026-12-24T07:07:19Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1088/1742-6596/1065/4/042009",
+        "title": "New design for a precise, radially symmetric shear-beam reference sensors for compressive force",
+        "year": 2018
+      },
+      {
+        "doi": "10.1088/0026-1394/53/3/956",
+        "title": "Design and metrological evaluation of the new 5 MN hexapod-shaped multicomponent build-up system",
+        "year": 2016
+      },
+      {
+        "doi": "10.1088/1742-6596/1065/4/042018",
+        "title": "Calibration of a 30 MN Material Testing Machine According to ISO 7500-1 Using a Force-Transducer Build-Up System",
+        "year": 2018
+      },
+      {
+        "doi": "10.1088/1742-6596/1065/4/042041",
+        "title": "Design for 2 MN dead-weight and build-up hybrid force standard machine",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/s0263-2241(02)00064-7",
+        "title": "High precision force transducer with new method for online compensation of parasitic effects",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/j.measurement.2019.02.055",
+        "title": "Influence of build-up structure on the output of force transducer build-up system",
+        "year": 2019
+      },
+      {
+        "doi": "10.1088/1742-6596/1065/4/042045",
+        "title": "Development of 10 MN Hydraulic-amplification Force Standard Machine and establishment of metrological standard",
+        "year": 2018
+      },
+      {
+        "doi": "10.1243/pime_proc_1995_209_132_02",
+        "title": "Mechanical Hysteresis in Force Transducers Manufactured from Precipitation-Hardened Stainless Steel",
+        "year": 1995
+      },
+      {
+        "doi": "10.1016/j.measurement.2014.02.024",
+        "title": "Traceable measurement of mechanical parameters of double bending beam force transducers according to EN ISO 376",
+        "year": 2014
+      },
+      {
+        "doi": "10.5267/j.esm.2015.12.001",
+        "title": "Force transducers – A review of design and metrological issues",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/19315775.2013.11721662",
+        "title": "A Study of the Long Term Stability of Force Transducers",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/0263-2241(94)90023-x",
+        "title": "Rotation effects of force transducers on the output of a build-up system",
+        "year": 1994
+      },
+      {
+        "doi": "10.1088/1361-6501/aad06b",
+        "title": "Accurate force and moment measurement in spring testing machines by an integrated hexapod-shaped multicomponent force transducer",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "high capacity reference force transducer for tensile force measurement",
+      "build-up system for calibration of high capacity force transducers with several reference load cells",
+      "metrological characterisation of reference force transducers in tension up to meganewton range with ISO 376 calibration uncertainty",
+      "reference force transducer designed for tension loading high capacity 1 MN 5 MN calibration deadweight machine traceability",
+      "column type tension force transducer insensitive to bending moments and eccentric loading design optimization finite element",
+      "force traceability in the meganewton range using build-up systems of force transducers and extrapolation of calibration results",
+      "design of 20 MN column type force transducer used in 60 MN build-up force standard machine hysteresis creep performance",
+      "hysteresis caused by threaded joints and mechanical couplings in force transfer standards for tension calibration",
+      "ISO 376 class 00 force proving instrument reproducibility requirements interpolation deviation reversibility creep zero return",
+      "recent advances and review of force metrology traceability and high capacity force transducer calibration",
+      "comparison measurements between national force standard machines using high capacity transfer standard in tension mode interpretation of results",
+      "monolithic spring body design of a high capacity force transducer for tension and compression with reduced hysteresis and higher output signal"
+    ],
+    "question": "High capacity reference transducer for tensile forces",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/high-capacity-reference-transducer-for-d8c371ae"
   },
   "/hola-busco-investigaciones-en-cualquier-1f96e1aa": {
     "answered_at_utc": "2026-12-23T21:56:30.307Z",
