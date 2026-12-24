@@ -1442,6 +1442,130 @@
     ],
     "url": "https://sci-bot.ru/competencias-para-la-redaccin-cientfica-77d749df"
   },
+  "/comprehensive-list-of-all-the-1c50be41": {
+    "answered_at_utc": "2026-12-24T07:36:52.522Z",
+    "first_seen_utc": "2026-12-24T07:37:27Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1039/c7qo00671c",
+        "title": "Metal-mediated C–O bond forming reactions in natural product synthesis",
+        "year": 2017
+      },
+      {
+        "doi": "10.1070/rcr4999",
+        "title": "Metal-catalyzed reactions for the C(sp2)–N bond formation: achievements of recent years",
+        "year": 2021
+      },
+      {
+        "doi": "10.1039/d3cs00282a",
+        "title": "Transition-metal catalyzed C–H activation as a means of synthesizing complex natural products",
+        "year": 2023
+      },
+      {
+        "doi": "10.3390/catal10101199",
+        "title": "Evolution of Pauson-Khand Reaction: Strategic Applications in Total Syntheses of Architecturally Complex Natural Products (2016–2020)",
+        "year": 2020
+      },
+      {
+        "doi": "10.1021/acs.chemrev.7b00144",
+        "title": "Role of the Nozaki–Hiyama–Takai–Kishi Reaction in the Synthesis of Natural Products",
+        "year": 2017
+      },
+      {
+        "doi": "10.1002/ejoc.201201761",
+        "title": "The Construction of All‐Carbon Quaternary Stereocenters by Use of Pd‐Catalyzed Asymmetric Allylic Alkylation Reactions in Total Synthesis",
+        "year": 2013
+      },
+      {
+        "doi": "10.1039/c8np00033f",
+        "title": "Natural product syntheses via carbonylative cyclizations",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s41586-023-06677-2",
+        "title": "Complex molecule synthesis by electrocatalytic decarboxylative cross-coupling",
+        "year": 2023
+      },
+      {
+        "doi": "10.1002/ajoc.201700651",
+        "title": "The Liebeskind–Srogl Cross‐Coupling Reaction and its Synthetic Applications",
+        "year": 2018
+      },
+      {
+        "doi": "10.1039/c8np00093j",
+        "title": "Construction of sulfur-containing moieties in the total synthesis of natural products",
+        "year": 2020
+      },
+      {
+        "doi": "10.1039/c7qo00702g",
+        "title": "Metal-catalyzed enyne cycloisomerization in natural product total synthesis",
+        "year": 2017
+      },
+      {
+        "doi": "10.2174/138527206777435526",
+        "title": "Low-Valent Titanium-Mediated Reductive Coupling of Carbonyl Compounds",
+        "year": 2006
+      },
+      {
+        "doi": "10.1039/c3np70084d",
+        "title": "Efficient synthesis strategies by application of transition metal-catalyzed carbene/nitrene insertions into C–H bonds",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.ccr.2011.06.028",
+        "title": "The copper(I)-catalyzed alkyne-azide cycloaddition (CuAAC) “click” reaction and its applications. An overview",
+        "year": 2011
+      },
+      {
+        "doi": "10.1039/c5ob01153a",
+        "title": "Oxidative α,ω-diyne coupling as an approach towards novel peptidic macrocycles",
+        "year": 2015
+      },
+      {
+        "doi": "10.1002/anie.201600597",
+        "title": "Enantioconvergent Fukuyama Cross‐Coupling of Racemic Benzylic Organozinc Reagents",
+        "year": 2016
+      },
+      {
+        "doi": "10.1038/s41557-023-01333-8",
+        "title": "Carbonyl cross-metathesis via deoxygenative gem-di-metal catalysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1039/c8cs00391b",
+        "title": "Beyond olefins: new metathesis directions for synthesis",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "metal-catalyzed coupling reactions employed in total synthesis review of carbon-carbon and carbon-heteroatom bond formation methods",
+      "metal-catalyzed carbon-nitrogen bond forming cross-coupling reactions such as Buchwald-Hartwig amination applied in total synthesis",
+      "transition-metal-catalyzed C-H activation and functionalization strategies used in the total synthesis of complex natural products",
+      "Pauson-Khand reaction in the total synthesis of complex natural products",
+      "Nozaki-Hiyama-Kishi reaction applications in total synthesis of natural products",
+      "Tsuji-Trost palladium-catalyzed allylic alkylation in total synthesis of natural products",
+      "palladium-catalyzed asymmetric allylic alkylation as a strategic transformation in complex natural product total synthesis",
+      "metal-mediated reductive coupling reactions such as McMurry and pinacol coupling in natural product total synthesis",
+      "copper-catalyzed azide-alkyne cycloaddition click chemistry applications in total synthesis of natural products",
+      "bioorthogonal click reactions and metal-catalyzed azide-alkyne cycloadditions in the synthesis of complex natural products and natural product analogues",
+      "nickel-catalyzed reductive cross-electrophile coupling reactions in total synthesis of complex molecules",
+      "Liebeskind-Srogl and Fukuyama metal-catalyzed cross-coupling reactions in total synthesis of natural products",
+      "Fukuyama coupling reaction of thioesters with organozinc reagents in natural product total synthesis",
+      "metal-catalyzed carbon-sulfur bond cross-coupling reactions in the total synthesis of sulfur-containing natural products",
+      "transition-metal-catalyzed [2+2+2] cyclotrimerization and cycloaddition reactions in natural product total synthesis",
+      "applications of transition-metal-catalyzed cyclotrimerization of alkynes in the total synthesis of natural products",
+      "metal-catalyzed carbene transfer and carbenoid cyclopropanation or C-H insertion reactions in total synthesis of natural products",
+      "Glaser oxidative alkyne homocoupling reactions in the total synthesis of diyne natural products",
+      "Fukuyama cross-coupling reaction applications in synthesis of natural products and ketones from thioesters",
+      "alkyne metathesis reactions in the total synthesis of natural products using Schrock or nitride catalysts"
+    ],
+    "question": "comprehensive list of all the types of metal catalyzed coupling reaction used in total synthesis, skip over grubbs, cadit chodkiewicz, castro stephens, corey house, kumada, heck, sonogashira, negishi, stille,suzuki, murahashi, hiyama,",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/comprehensive-list-of-all-the-1c50be41"
+  },
   "/cuales-son-los-rangos-recomendados-4595ea85": {
     "answered_at_utc": "2026-12-24T02:30:12.925Z",
     "first_seen_utc": "2026-12-24T02:39:31Z",
