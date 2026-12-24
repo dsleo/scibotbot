@@ -1361,6 +1361,113 @@
     ],
     "url": "https://sci-bot.ru/analizar-la-postura-expresada-por-6df42895"
   },
+  "/applying-machine-learning-methods-machine-9474fae7": {
+    "answered_at_utc": "2026-12-24T18:38:46.757Z",
+    "first_seen_utc": "2026-12-24T18:51:37Z",
+    "lang": "vi",
+    "papers": [
+      {
+        "doi": "10.1007/s00500-023-09324-0",
+        "title": "A ML-based economic protection development level using Decision Tree and Ensemble Algorithms",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/siml65326.2025.11080715",
+        "title": "Machine Learning with Spatial Context: Comparing Bayesian Geoadditive Regression Tree, Random Forest, and Gradient Boosting Machines for Gross Domestic Regional Product in Indonesia",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/iceit.2010.5607562",
+        "title": "Coordinated development degree of county socio-economic system prediction based on support vector machine: Taking twenty-six Chinese counties as the example",
+        "year": 2010
+      },
+      {
+        "doi": "10.1177/23998083221116895",
+        "title": "Explaining a century of Swiss regional development by deep learning and SHAP values",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s12061-022-09464-0",
+        "title": "Unemployment in Rural Europe: A Machine Learning Perspective",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s00181-023-02515-6",
+        "title": "Benchmarking econometric and machine learning methodologies in nowcasting GDP",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10668-023-03415-6",
+        "title": "Regional development assessment based on POIs and Geotree: a case study in Beijing-Tianjin-Hebei region",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.aej.2025.02.049",
+        "title": "Predicting economic resilience: A machine learning approach to rural development",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11205-024-03347-2",
+        "title": "Data science for measuring regional competitiveness",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.techsoc.2025.103100",
+        "title": "Heterogeneous impact of innovation on economic development: Evidence from EU regions",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.seps.2021.101195",
+        "title": "Is poverty predictable with machine learning? A study of DHS data from Kyrgyzstan",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s10109-025-00465-4",
+        "title": "Geographical-XGBoost: a new ensemble model for spatially local regression based on gradient-boosted trees",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10668-023-04147-3",
+        "title": "Do demographic structure conditions sector contribution to economic growth? A machine learning approach",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.techfore.2023.123107",
+        "title": "Mapping green innovation with machine learning: Evidence from China",
+        "year": 2024
+      },
+      {
+        "doi": "10.3233/jifs-189575",
+        "title": "Analysis of regional economic evaluation based on machine learning",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "Machine learning methods such as Random Forest, XGBoost and Support Vector Machine for predicting regional development determinants",
+      "Predicting regional economic growth with machine learning: random forest and gradient boosting models explain determinants of GDP per capita across regions",
+      "Support vector machine and random forest classification of regional development levels and sustainable development index at regional scale",
+      "Explainable machine learning with SHAP to identify key drivers of regional economic resilience and regional development disparities",
+      "Machine learning analysis of determinants of regional innovation performance and economic resilience in European NUTS regions",
+      "Predicting rural revitalization and county development levels with interpretable XGBoost and random forest machine learning",
+      "Comparison of random forest, XGBoost and support vector regression for forecasting regional economic indicators and GDP",
+      "Identifying drivers of regional economic development in Chinese cities using gradient boosting decision trees and feature importance analysis",
+      "Machine learning classification of municipalities by level of socio-economic development using random forest and support vector machine",
+      "Predicting human development index and regional welfare with machine learning random forest and XGBoost models",
+      "Machine learning prediction of regional economic resilience to crises using tree-based ensemble models and regional characteristics",
+      "Machine learning analysis of regional competitiveness and territorial development drivers with feature importance and model interpretation",
+      "Regression tree analysis of the European Regional Competitiveness Index identifying influential indicators and grouping regions",
+      "Machine learning random forest and XGBoost models to predict multidimensional poverty and regional deprivation across provinces",
+      "Machine learning out-of-sample prediction of regional GDP growth across European regions with gradient boosting and random forest",
+      "Machine learning models for identifying lagging regions and classifying territorial development levels for cohesion policy targeting",
+      "Measuring and predicting urban-rural integration and regional coordinated development levels using machine learning models"
+    ],
+    "question": "Applying Machine Learning methods (Machine Learning algorithms, including Random Forest, XGBoost, and Support Vector Machine (SVM)) to analyze and predict the determinants of regional development.",
+    "topics": [
+      "Computer science",
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/applying-machine-learning-methods-machine-9474fae7"
+  },
   "/ayas-in-ancient-text-with-4b4786b6": {
     "answered_at_utc": "2026-12-24T09:05:10.362Z",
     "first_seen_utc": "2026-12-24T09:32:30Z",
@@ -4072,6 +4179,104 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/descontaminacin-de-rios-en-europa-5578ff45"
+  },
+  "/design-of-multidrug-resistant-plasmid-80c1b308": {
+    "answered_at_utc": "2026-12-24T18:43:49.154Z",
+    "first_seen_utc": "2026-12-24T18:51:37Z",
+    "lang": "ar",
+    "papers": [
+      {
+        "doi": "10.1038/s41579-024-01095-1",
+        "title": "Targeting the spread of antimicrobial resistance plasmids",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41564-024-01706-w",
+        "title": "Engineering plasmid copy number heterogeneity for dynamic microbial adaptation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1128/mmbr.00119-22",
+        "title": "IS\n            26\n            and the IS\n            26\n            family: versatile resistance gene movers and genome reorganizers",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s42003-024-06312-4",
+        "title": "Generation and maintenance of the circularized multimeric IS26-associated translocatable unit encoding multidrug resistance",
+        "year": 2024
+      },
+      {
+        "doi": "10.1128/mmbr.00020-10",
+        "title": "Mobility of Plasmids",
+        "year": 2010
+      },
+      {
+        "doi": "10.1038/s41579-023-00974-3",
+        "title": "Structural and functional diversity of type IV secretion systems",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41564-024-01844-1",
+        "title": "Expanding the diversity of origin of transfer-containing sequences in mobilizable plasmids",
+        "year": 2024
+      },
+      {
+        "doi": "10.1093/genetics/iyaf192",
+        "title": "Effectiveness of CRISPR-Cas in sensitizing bacterial populations with plasmid-encoded antimicrobial resistance",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/jac/dkaf442",
+        "title": "Harnessing CRISPR–Cas9 and CRISPRi systems to reverse antibiotic resistance in a clinical multidrug-resistant\n                    Escherichia coli\n                    isolate",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s44259-025-00145-9",
+        "title": "Plasmid copy number as a modulator in bacterial pathogenesis and antibiotic resistance",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41559-025-02792-7",
+        "title": "The role of plasmid copy number and mutation rate in evolutionary outcomes",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41579-025-01157-y",
+        "title": "Interactions and evolutionary relationships among bacterial mobile genetic elements",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/ismejo/wrad032",
+        "title": "Inter-plasmid transfer of antibiotic resistance genes accelerates antibiotic resistance in bacterial pathogens",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/1040841x.2025.2489463",
+        "title": "Blocking horizontal transfer of antibiotic resistance genes: an effective strategy in combating antibiotic resistance",
+        "year": 2025
+      },
+      {
+        "doi": "10.1021/acsbiomedchemau.5c00273",
+        "title": "Advancements in Technologies Targeting Horizontal Gene Transfer─Routes to Control Drug Resistance Evolution",
+        "year": 2026
+      }
+    ],
+    "queries": [
+      "Genetic architecture and design principles of multidrug resistance plasmids in bacteria",
+      "IS26 and class 1 integrons drive the assembly of multidrug resistance regions in Gram-negative plasmids",
+      "relaxase MOB type IV secretion system modules determine conjugation frequency and host range of resistance plasmids",
+      "refactoring and engineering conjugative plasmids as minimal transferable vectors for DNA delivery into bacteria",
+      "curing antibiotic resistance plasmids with CRISPR-Cas to resensitize multidrug-resistant bacteria",
+      "how plasmid backbone, copy number and resistance cargo determine fitness cost and stability of multidrug resistance plasmids",
+      "cointegration and homologous recombination between plasmids generate mosaic multidrug resistance plasmids",
+      "mobile genetic elements associated with antimicrobial resistance: plasmids, transposons, integrons and gene cassettes",
+      "conjugation inhibitors and anti-plasmid strategies to block horizontal transfer of antibiotic resistance"
+    ],
+    "question": "design of multidrug resistant plasmid",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/design-of-multidrug-resistant-plasmid-80c1b308"
   },
   "/determination-of-the-surface-form-e56b83d9": {
     "answered_at_utc": "2026-12-24T08:35:04.878Z",
