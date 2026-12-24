@@ -176,5 +176,89 @@
       "Humanities"
     ],
     "url": "https://sci-bot.ru/holy-ghost-and-judaism-513b23e5"
+  },
+  "/thermal-expansion-of-qhpc60-using-8eb740d7": {
+    "answered_at_utc": "2026-12-24T00:14:48.101Z",
+    "first_seen_utc": "2026-12-24T00:16:10Z",
+    "lang": "pt",
+    "papers": [
+      {
+        "doi": "10.1039/c6cp05447a",
+        "title": "Modelling temperature-dependent properties of polymorphic organic molecular crystals",
+        "year": 2016
+      },
+      {
+        "doi": "10.1063/1.3530517",
+        "title": "Validation Of A Reactive Force Field Included With An Open Source, Massively Parallel Code For Molecular Dynamics Simulations Of RDX",
+        "year": 2010
+      },
+      {
+        "doi": "10.1063/1.3264972",
+        "title": "A molecular dynamics simulation study of crystalline 1,3,5-triamino-2,4,6-trinitrobenzene as a function of pressure and temperature",
+        "year": 2009
+      },
+      {
+        "doi": "10.1021/jp201599t",
+        "title": "ReaxFF-lg: Correction of the ReaxFF Reactive Force Field for London Dispersion, with Applications to the Equations of State for Energetic Materials",
+        "year": 2011
+      },
+      {
+        "doi": "10.1039/d0cp02796k",
+        "title": "Chemical reactions of a CL-20 crystal under heat and shock determined by ReaxFF reactive molecular dynamics simulations",
+        "year": 2020
+      },
+      {
+        "doi": "10.1063/1.3587135",
+        "title": "Vibrational and thermodynamic properties of β-HMX: A first-principles investigation",
+        "year": 2011
+      },
+      {
+        "doi": "10.1039/d4cp00535j",
+        "title": "ReaxFF-nn: a reactive machine-learning potential in GULP/LAMMPS and its applications in the thermal conductivity calculations of carbon nanostructures",
+        "year": 2025
+      },
+      {
+        "doi": "10.1039/c9cp05222d",
+        "title": "Trends of the macroscopic behaviors of energetic compounds: insights from first-principles calculations",
+        "year": 2019
+      },
+      {
+        "doi": "10.1039/c6cp02349e",
+        "title": "On the calculation of equilibrium thermodynamic properties from molecular dynamics",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s00894-025-06489-3",
+        "title": "Predicting the detonation properties of energetic materials through phonons",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00894-024-06269-5",
+        "title": "The influence of temperature and pressure on the self-diffusion characteristics and mechanical sensitivity of DNTF: a molecular dynamics study",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "What is qHPC60 energetic material and what are its predicted properties?",
+      "Thermal expansion coefficient of energetic molecular crystal from ReaxFF molecular dynamics simulations",
+      "HPC60 high performance explosive designed molecule detonation velocity prediction",
+      "ReaxFF molecular dynamics LAMMPS thermal expansion of high energy density molecular crystal lattice parameters versus temperature",
+      "anisotropic thermal expansion of energetic molecular crystals RDX HMX TATB from molecular dynamics simulations compared with X-ray diffraction",
+      "ReaxFF force field parameterization for high-nitrogen energetic materials and validation of crystal density and thermal expansion in LAMMPS NPT simulations",
+      "thermal expansion coefficients of RDX and HMX crystals determined from molecular dynamics simulations compared with experiment",
+      "qHPC60 material thermal expansion coefficient ReaxFF LAMMPS prediction",
+      "anisotropic and negative thermal expansion of TATB crystal studied by molecular dynamics and X-ray diffraction",
+      "ReaxFF-lg London dispersion correction improves crystal density and lattice parameters of energetic materials",
+      "temperature dependent lattice parameters and volumetric thermal expansion of beta-HMX crystal from molecular dynamics simulations",
+      "ReaxFF molecular dynamics simulation of thermal expansion of graphene and carbon nanotubes in LAMMPS with temperature",
+      "how to compute reliable thermal expansion coefficients from NPT molecular dynamics simulations with statistical uncertainty and finite size effects",
+      "polymerized C60 fullerene high pressure phase structure thermal expansion and mechanical properties from atomistic simulations"
+    ],
+    "question": "Thermal Expansion of qHPC60 using ReaxFF on lammps",
+    "topics": [
+      "Chemistry",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/thermal-expansion-of-qhpc60-using-8eb740d7"
   }
 }
