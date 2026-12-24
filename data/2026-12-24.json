@@ -1,4 +1,76 @@
 {
+  "/7zip-zs-peazip-codebase-can-9e03c0d9": {
+    "answered_at_utc": "2026-12-24T06:11:16.273Z",
+    "first_seen_utc": "2026-12-24T06:18:45Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1002/cpe.6465",
+        "title": "Characterization of data compression across CPU platforms and accelerators",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/ipdps57955.2024.00040",
+        "title": "Accelerating Lossy and Lossless Compression on Emerging BlueField DPU Architectures",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/dcc50243.2021.00018",
+        "title": "ndzip: A High-Throughput Parallel Lossless Compressor for Scientific Data",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/sbac-pad.2012.29",
+        "title": "Compression Speed Enhancements to LZO for Multi-core Systems",
+        "year": 2012
+      },
+      {
+        "doi": "10.1109/dcc.1996.488325",
+        "title": "Parallel compression with cooperative dictionary construction",
+        "year": null
+      },
+      {
+        "doi": "10.1109/dcc58796.2024.00026",
+        "title": "Using Machine Learning to Predict Effective Compression Algorithms for Heterogeneous Datasets",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/sc.2016.22",
+        "title": "Real-Time Synthesis of Compression Algorithms for Scientific Data",
+        "year": 2016
+      },
+      {
+        "doi": "10.3390/a4030183",
+        "title": "Lempel–Ziv Data Compression on Parallel and Distributed Systems",
+        "year": 2011
+      },
+      {
+        "doi": "10.1109/iceee67194.2025.11262019",
+        "title": "A Compression Suite for Compressed Files",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.genrep.2025.102358",
+        "title": "A study of the cutting-edge general-purpose compressors’ performance on the normalized genome sequence",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "parallel multi-threaded lossless compression performance comparison of LZMA zstd brotli codecs",
+      "GPU accelerated lossless data compression throughput pipeline architecture",
+      "preprocessing transforms and filters applied before general-purpose compression to improve compression ratio",
+      "performance and energy evaluation of lossless compression utilities on modern multicore processors benchmark gzip bzip2 xz",
+      "block splitting chunk size trade-off between parallel compression speed and compression ratio for archive tools",
+      "automatic selection of the best compression algorithm per file based on data type classification to optimize compression ratio and speed",
+      "parallel implementation of gzip and bzip2 block-based parallel compression and decompression on multicore",
+      "lossless recompression of already compressed files to further reduce size without decompressing original format"
+    ],
+    "question": "7zip Zs, peaZIP codebase: can a new tool iterate even more efficient performance through innovative connections/stacks",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/7zip-zs-peazip-codebase-can-9e03c0d9"
+  },
   "/a-non-destructive-method-for-0dab35b7": {
     "answered_at_utc": "2026-12-24T02:00:37.505Z",
     "first_seen_utc": "2026-12-24T02:06:51Z",
@@ -103,6 +175,122 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/a-non-destructive-method-for-0dab35b7"
+  },
+  "/a-review-of-articles-addressing-7265d4c1": {
+    "answered_at_utc": "2026-12-24T05:40:15.432Z",
+    "first_seen_utc": "2026-12-24T06:18:45Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1177/030631293023002004",
+        "title": "The Matthew Matilda Effect in Science",
+        "year": 1993
+      },
+      {
+        "doi": "10.1177/0306312711435830",
+        "title": "The Matilda Effect in science: Awards and prizes in the US, 1990s and 2000s",
+        "year": 2012
+      },
+      {
+        "doi": "10.1126/science.159.3810.56",
+        "title": "The Matthew Effect in Science",
+        "year": 1968
+      },
+      {
+        "doi": "10.1177/030631293023002004",
+        "title": "The Matthew Matilda Effect in Science",
+        "year": 1993
+      },
+      {
+        "doi": "10.1016/j.shpsa.2005.07.009",
+        "title": "The role of the Matthew effect in science",
+        "year": 2006
+      },
+      {
+        "doi": "10.3389/frma.2018.00020",
+        "title": "The Sociology of Science and the Garfield Effect: Happy Accidents, Unanticipated Developments and Unexploited Potentials",
+        "year": 2018
+      },
+      {
+        "doi": "10.1126/sciadv.abd0299",
+        "title": "Peer review and gender bias: A study on 145 scholarly journals",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41557-023-01195-0",
+        "title": "The implicit bias impeding chemistry",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/s0040-4020(01)80574-3",
+        "title": "Discoveries missed, discoveries made: creativity, influence, and fame in chemistry",
+        "year": 1992
+      },
+      {
+        "doi": "10.1073/pnas.1719557115",
+        "title": "The Matthew effect in science funding",
+        "year": 2018
+      },
+      {
+        "doi": "10.1162/rest_a_00780",
+        "title": "The Reverse Matthew Effect: Consequences of Retraction in Scientific Teams",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s10698-023-09467-w",
+        "title": "Revolutions in science, revolutions in chemistry",
+        "year": 2023
+      },
+      {
+        "doi": "10.1017/s0007087400027370",
+        "title": "British women of the nineteenth and early twentieth centuries who contributed to research in the chemical sciences",
+        "year": 1991
+      },
+      {
+        "doi": "10.1177/1075547012472684",
+        "title": "The Matilda Effect in Science Communication",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/s11192-023-04874-4",
+        "title": "Magnitude decrease of the Matthew effect in citations: a study based on Nobel Prize articles",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/00026980.2022.2097980",
+        "title": "“Men Don’t Like to Work Under a Woman”: Female Chemists in the Photographic Manufacturing Industry, ca. 1918–1950",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.joi.2025.101762",
+        "title": "Sex bias in peer review and citation practices: Implications for research evaluation",
+        "year": 2026
+      },
+      {
+        "doi": "10.1039/c9sc04090k",
+        "title": "Is there a gender gap in chemical sciences scholarly communication?",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "The Matilda effect in science: systematic underestimation of women's scientific contributions",
+      "The Matthew effect in science cumulative advantage recognition and Nobel laureates",
+      "the Suri effect misattribution of scientific credit in the history of chemistry",
+      "eponyms of bias in science studies Matthew Matilda effect and other named effects of recognition and misattribution",
+      "the Suri effect hidden contributors to scientific discoveries denied credit",
+      "named effects in the sociology of science such as the Matthew effect the Matilda effect the Ortega hypothesis and obliteration by incorporation",
+      "women chemists in history whose discoveries were attributed to men Lise Meitner Ida Noddack Rosalind Franklin",
+      "experimental and bibliometric methods for detecting gender bias in peer review and citation counts",
+      "recognition and awards for women in chemistry the Matilda effect in the chemical sciences",
+      "historiography of chemistry priority disputes credit attribution to overlooked junior and female researchers",
+      "is publishing in the chemical sciences gender biased Royal Society of Chemistry study"
+    ],
+    "question": "A review of articles addressing the Matilda, Matthew, and Suri effects—among others—within the history of the development of the exact sciences, with a particular focus on chemistry. The information is categorized according to ontology, epistemology, methodology, and techniques.",
+    "topics": [
+      "History",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/a-review-of-articles-addressing-7265d4c1"
   },
   "/act-as-a-medical-literature-f1e41ec0": {
     "answered_at_utc": "2026-12-24T05:21:53.029Z",
@@ -2223,6 +2411,78 @@
     ],
     "url": "https://sci-bot.ru/exploring-the-truth-of-michael-27e637f8"
   },
+  "/find-me-the-article-about-9d35b5b1": {
+    "answered_at_utc": "2026-12-24T05:57:09.305Z",
+    "first_seen_utc": "2026-12-24T06:18:45Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/hicss.2013.67",
+        "title": "A Unified View of Electronic Invoicing Adoption: Developing a Meta-Model on the Governmental Level",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.jik.2023.100366",
+        "title": "Determinants of electronic invoicing technology adoption: Toward managing business information system transformation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jdeveco.2024.103403",
+        "title": "E-invoicing, tax audits and VAT compliance",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jclepro.2020.121291",
+        "title": "Use and intensity of electronic invoices in firms: The example of Sweden",
+        "year": 2020
+      },
+      {
+        "doi": "10.2139/ssrn.2546815",
+        "title": "The Cost Savings, Enablers and Barriers of Electronic Invoicing in Belgium",
+        "year": 2015
+      },
+      {
+        "doi": "10.1063/1.4907852",
+        "title": "Drivers and barriers to e-invoicing adoption in Greek large scale manufacturing industries",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.heliyon.2023.e13726",
+        "title": "A bibliometric review of global visibility, impact and adoption of electronic invoicing: The past and the future",
+        "year": 2023
+      },
+      {
+        "doi": "10.1108/tg-04-2020-0070",
+        "title": "Factors affecting electronic invoice adoption and tax compliance process efficiency",
+        "year": 2021
+      },
+      {
+        "doi": "10.1108/tg-09-2014-0043",
+        "title": "Constructing an integrated e-invoice system: the Taiwan experience",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.ijinfomgt.2014.10.005",
+        "title": "Critical factors for cloud based e-invoice service adoption in Taiwan: An empirical study",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "How does government support and policy influence the adoption of e-invoicing by firms?",
+      "Mandatory government e-invoicing requirements and their effect on business tax compliance and VAT gap",
+      "Government as a launching customer for e-invoicing and how public sector demand stimulates business adoption",
+      "The role of government support and subsidies in supporting small firms to adopt e-invoicing systems",
+      "Systematic literature review of electronic invoicing adoption research: what drives and inhibits e-invoicing diffusion?",
+      "Explaining organizational susceptibility to coercive pressure: results from a field experiment on e-invoicing adoption",
+      "Digitalization to improve tax compliance: evidence from VAT e-invoicing in Peru",
+      "Constructing an integrated e-invoice system and the role of government in Taiwan's e-invoice development"
+    ],
+    "question": "find me the article about government support on e-invoice",
+    "topics": [
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/find-me-the-article-about-9d35b5b1"
+  },
   "/for-energy-transition-readiness-what-1e8c3d7b": {
     "answered_at_utc": "2026-12-24T04:22:20.611Z",
     "first_seen_utc": "2026-12-24T04:37:03Z",
@@ -2730,6 +2990,73 @@
     ],
     "url": "https://sci-bot.ru/holy-ghost-and-judaism-513b23e5"
   },
+  "/if-someone-controls-51-computation-e51d555f": {
+    "answered_at_utc": "2026-12-24T05:52:46.879Z",
+    "first_seen_utc": "2026-12-24T06:18:45Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1145/3433210.3453087",
+        "title": "Fact and Fiction: Challenging the Honest Majority Assumption of Permissionless Blockchains",
+        "year": 2021
+      },
+      {
+        "doi": "10.2139/ssrn.3197300",
+        "title": "The Economic Limits of Bitcoin and the Blockchain",
+        "year": 2018
+      },
+      {
+        "doi": "10.2139/ssrn.3290016",
+        "title": "Cryptocurrency Value and 51% Attacks: Evidence from Event Studies",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/dapps49028.2020.00002",
+        "title": "Understanding and Detecting Majority Attacks",
+        "year": 2020
+      },
+      {
+        "doi": "10.3390/app9091788",
+        "title": "Assessing Blockchain Consensus and Security Mechanisms against the 51% Attack",
+        "year": 2019
+      },
+      {
+        "doi": "10.1145/3212998",
+        "title": "Majority is not enough",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/cvc65719.2025.00021",
+        "title": "User Perceptions of Cryptocurrency Attacks – Extended Abstract",
+        "year": 2025
+      },
+      {
+        "doi": "10.1145/2976749.2978408",
+        "title": "On the Instability of Bitcoin Without the Block Reward",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/eurospw.2019.00046",
+        "title": "Temporary Censorship Attacks in the Presence of Rational Miners",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "What can an attacker with a majority of Bitcoin mining hash power actually do, and what are the economic limits of such an attack?",
+      "Economic limits of Bitcoin and the blockchain: why proof-of-work systems are vulnerable to majority attacks but cannot be broken cheaply",
+      "How do 51% attacks on proof-of-work cryptocurrencies affect market prices, trust and confidence in the attacked coin?",
+      "A majority hash power attacker can censor transactions and reorg the chain but cannot forge signatures, steal coins, or change consensus rules without nodes adopting the change",
+      "Can miners unilaterally change Bitcoin's monetary policy and consensus rules, or do full nodes and users enforce the rules they choose to accept?",
+      "Selfish mining: a miner with less than half of the hash power can earn more than its fair share and destabilize the blockchain",
+      "Transaction censorship by a powerful miner or pool: excluding and delaying specific transactions while still collecting rewards"
+    ],
+    "question": "if someone controls 51% computation of bitcoin mining, can they do changes that adversaly affect the bitcoin trust?",
+    "topics": [
+      "Computer science",
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/if-someone-controls-51-computation-e51d555f"
+  },
   "/in-a-situation-of-sovereign-dcca7f44": {
     "answered_at_utc": "2026-12-24T02:34:53.756Z",
     "first_seen_utc": "2026-12-24T02:39:31Z",
@@ -3058,6 +3385,90 @@
       "Psychology"
     ],
     "url": "https://sci-bot.ru/los-derechos-humanos-mejoran-la-27fc5482"
+  },
+  "/methods-for-calculating-the-energy-42af38ca": {
+    "answered_at_utc": "2026-12-24T06:06:30.379Z",
+    "first_seen_utc": "2026-12-24T06:18:45Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1103/physrevlett.128.100401",
+        "title": "Excitation Spectrum and Superfluid Gap of an Ultracold Fermi Gas",
+        "year": 2022
+      },
+      {
+        "doi": "10.1103/physreva.96.061601",
+        "title": "Visualizing the BEC-BCS crossover in a two-dimensional Fermi gas: Pairing gaps and dynamical response functions from \nab initio\n computations",
+        "year": 2017
+      },
+      {
+        "doi": "10.1103/physreva.109.063311",
+        "title": "Spectral properties and observables in ultracold Fermi gases",
+        "year": 2024
+      },
+      {
+        "doi": "10.1103/physreva.82.043630",
+        "title": "Superfluid density of states and pseudogap phenomenon in the BCS-BEC crossover regime of a superfluid Fermi gas",
+        "year": 2010
+      },
+      {
+        "doi": "10.1103/physreva.91.043627",
+        "title": "Quasiparticle dispersions and lifetimes in the normal state of the BCS-BEC crossover",
+        "year": 2015
+      },
+      {
+        "doi": "10.1103/physreva.69.063610",
+        "title": "Nature of superfluidity in ultracold Fermi gases near Feshbach resonances",
+        "year": 2004
+      },
+      {
+        "doi": "10.1103/physreva.78.023625",
+        "title": "Quantum Monte Carlo simulations of the BCS-BEC crossover at finite temperature",
+        "year": 2008
+      },
+      {
+        "doi": "10.1103/physrevlett.125.060403",
+        "title": "Emergence of a Pseudogap in the BCS-BEC Crossover",
+        "year": 2020
+      },
+      {
+        "doi": "10.1103/physreva.81.063619",
+        "title": "Modified Fermi sphere, pairing gap, and critical temperature for the BCS-BEC crossover",
+        "year": 2010
+      },
+      {
+        "doi": "10.1103/physreva.74.013609",
+        "title": "Analytical expressions of collective excitations for trapped superfluid Fermi gases in a BCS-BEC crossover",
+        "year": 2006
+      },
+      {
+        "doi": "10.1007/s10909-019-02160-3",
+        "title": "Anderson–Bogoliubov Collective Excitations in Superfluid Fermi Gases at Nonzero Temperatures",
+        "year": 2019
+      },
+      {
+        "doi": "10.1103/physreva.109.023325",
+        "title": "Particle and pair spectra for strongly correlated Fermi gases: A real-frequency solver",
+        "year": 2024
+      },
+      {
+        "doi": "10.1103/physreva.95.043625",
+        "title": "Strong-coupling corrections to ground-state properties of a superfluid Fermi gas",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "methods for calculating the excitation energy spectrum of ultracold fermionic atoms in a superfluid paired state across the BCS-BEC crossover",
+      "pairing fluctuation theory of the BCS-BEC crossover in the superfluid phase: single-particle spectral function and quasiparticle dispersion within the Gaussian approximation",
+      "quantum Monte Carlo calculation of the pairing gap and equation of state of the unitary Fermi gas across the BCS-BEC crossover",
+      "collective excitations and Bogoliubov-Anderson sound mode of a trapped superfluid Fermi gas in the BCS-BEC crossover within hydrodynamics",
+      "real-frequency solver for the spectral function of strongly correlated Fermi gases in the superfluid phase using the Luttinger-Ward self-consistent T-matrix"
+    ],
+    "question": "methods for calculating the energy spectrum of ultracold atoms in a superconducting state",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/methods-for-calculating-the-energy-42af38ca"
   },
   "/nuclear-fusion-952bf35f": {
     "answered_at_utc": "2026-12-24T01:06:31.225Z",
@@ -4337,6 +4748,108 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/se-tiene-conocimiento-de-las-364f5836"
+  },
+  "/summarize-current-landscape-of-antibodies-b6036a8b": {
+    "answered_at_utc": "2026-12-24T05:44:02.281Z",
+    "first_seen_utc": "2026-12-24T06:18:45Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1093/abt/tbaa006",
+        "title": "Macrophage checkpoint blockade: results from initial clinical trials, binding analyses, and CD47-SIRPα structure–function",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.apsb.2022.12.016",
+        "title": "Building on the backbone of CD47-based therapy in cancer: Combination strategies, mechanisms, and future perspectives",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.intimp.2023.110255",
+        "title": "The CD47-SIRPα axis is a promising target for cancer immunotherapies",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.immuni.2023.08.003",
+        "title": "CD47 Ligation Repositions the Inhibitory Receptor SIRPA to Suppress Integrin Activation and Phagocytosis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.critrevonc.2023.103939",
+        "title": "Is the new angel better than the old devil? Challenges and opportunities in CD47- SIRPα-based cancer therapy",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.gendis.2022.12.008",
+        "title": "Targeting CD47-SIRPα axis for Hodgkin and non-Hodgkin lymphoma immunotherapy",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10238-025-01915-5",
+        "title": "Clinical outcomes and safety of CD47-targeted immunotherapies across hematologic malignancies: a systematic review of monoclonal antibodies and fusion proteins in combination strategies",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11523-025-01130-y",
+        "title": "A Phase 1b/2 Study of the Anti-CD47 Antibody Magrolimab with Cetuximab in Patients with Colorectal Cancer and Other Solid Tumors",
+        "year": 2025
+      },
+      {
+        "doi": "10.1182/blood.2024027408",
+        "title": "Magrolimab plus azacitidine vs physician’s choice for untreated TP53-mutated acute myeloid leukemia: the ENHANCE-2 study",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s43018-024-00873-3",
+        "title": "Cancer drug approvals and setbacks in 2024",
+        "year": 2024
+      },
+      {
+        "doi": "10.1186/s40425-019-0772-0",
+        "title": "Functional characterization of the selective pan-allele anti-SIRPα antibody ADU-1805 that blocks the SIRPα–CD47 innate immune checkpoint",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s41568-025-00893-w",
+        "title": "Targeting phagocytosis checkpoints for cancer immunotherapy",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41590-023-01671-2",
+        "title": "CD47 masks pro-phagocytic ligands in cis on tumor cells to suppress antitumor immunity",
+        "year": 2023
+      },
+      {
+        "doi": "10.1056/nejmoa1807315",
+        "title": "CD47 Blockade by Hu5F9-G4 and Rituximab in Non-Hodgkin’s Lymphoma",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "CD47-SIRPα axis blockade antibodies and SIRPα fusion proteins clinical trials landscape",
+      "magrolimab phase 3 failure acute myeloid leukemia myelodysplastic syndrome",
+      "ENHANCE trial magrolimab plus azacitidine randomized phase 3 results myelodysplastic syndrome discontinued",
+      "evorpacept ALX148 SIRPalpha Fc fusion protein phase 1 ASPEN-01 clinical results solid tumors",
+      "evorpacept ASPEN-01 first-in-human phase 1 dose escalation study of CD47 blocker in advanced solid tumours",
+      "anti-SIRPα antibody BI 765063 OSE-172 first-in-human phase 1 solid tumors macrophage checkpoint",
+      "lessons learned from failed CD47 blockade randomized clinical trials macrophage checkpoint future directions",
+      "CD47 bispecific antibodies clinical trials IBI322 lemzoparlimab TG-1801 results lymphoma",
+      "ASPEN-06 randomized phase 2 evorpacept trastuzumab ramucirumab paclitaxel HER2-positive gastric cancer results",
+      "magrolimab phase 3 randomized trial TP53-mutated acute myeloid leukemia azacitidine overall survival results 2024",
+      "update on clinical trials of CD47 SIRPα blocking agents results and challenges 2024 review",
+      "CD47 expression biomarker predictive of response anti-CD47 therapy TP53 mutant AML magrolimab azacitidine phase 1b",
+      "ENHANCE-3 venetoclax azacitidine magrolimab placebo untreated AML unfit intensive therapy Blood 2025",
+      "magrolimab plus azacitidine versus physician's choice untreated TP53-mutated acute myeloid leukemia ENHANCE-2 randomized",
+      "Lakhani evorpacept ASPEN-01 first-in-human phase 1 dose-escalation dose-expansion pembrolizumab trastuzumab Lancet Oncology",
+      "SIRPα-targeted antibodies ADU-1805 BI 765063 pan-allelic blockade clinical development myeloid checkpoint next generation",
+      "macrophage phagocytosis checkpoint inhibitors next generation engineering Fc silent CD47 antibodies overcoming anemia and antigen sink",
+      "evorpacept CD47 blocker HER2-positive gastric gastroesophageal cancer randomized phase 2 ASPEN-06 clinical trial efficacy results"
+    ],
+    "question": "Summarize current landscape of antibodies and fusion proteins targeting CD47-SIRPa axis and discuss where efficacy has been shown vs where it has failed.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/summarize-current-landscape-of-antibodies-b6036a8b"
   },
   "/theory-about-big-bang-being-49344d48": {
     "answered_at_utc": "2026-12-24T01:19:23.163Z",
