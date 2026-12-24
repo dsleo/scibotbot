@@ -632,6 +632,124 @@
     ],
     "url": "https://sci-bot.ru/act-as-a-senior-hydrogeologist-f999012b"
   },
+  "/act-as-a-specialist-in-8edcee18": {
+    "answered_at_utc": "2026-12-24T22:27:14.013Z",
+    "first_seen_utc": "2026-12-24T22:35:22Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1002/wdev.96",
+        "title": "The evolution of vision",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/s0168-9525(99)01776-x",
+        "title": "Pax 6: mastering eye morphogenesis and eye evolution",
+        "year": 1999
+      },
+      {
+        "doi": "10.1098/rspb.1994.0048",
+        "title": "A pessimistic estimate of the time required for an eye to evolve",
+        "year": 1994
+      },
+      {
+        "doi": "10.1098/rstb.2009.0079",
+        "title": "Eye evolution: common use and independent recruitment of genetic components",
+        "year": 2009
+      },
+      {
+        "doi": "10.1098/rspb.1994.0048",
+        "title": "A pessimistic estimate of the time required for an eye to evolve",
+        "year": 1994
+      },
+      {
+        "doi": "10.1007/s12052-008-0092-1",
+        "title": "Suboptimal Optics: Vision Problems as Scars of Evolutionary History",
+        "year": 2008
+      },
+      {
+        "doi": "10.1080/14746700309643",
+        "title": "Intelligent Design: The Original Version",
+        "year": 2003
+      },
+      {
+        "doi": "10.1086/ahr.116.2.352",
+        "title": "The Divine Optician",
+        "year": 2011
+      },
+      {
+        "doi": "10.1007/s12052-008-0082-3",
+        "title": "Misconceptions About the Evolution of Complexity",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.tree.2005.07.001",
+        "title": "New insights into the evolutionary history of photoreceptor cells",
+        "year": 2005
+      },
+      {
+        "doi": "10.1242/dev.182923",
+        "title": "Evolution and development of complex eyes: a celebration of diversity",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.cub.2023.07.049",
+        "title": "Cephalopod versus vertebrate eyes",
+        "year": 2023
+      },
+      {
+        "doi": "10.1098/rstb.2009.0083",
+        "title": "The evolution of eyes and visually guided behaviour",
+        "year": 2009
+      },
+      {
+        "doi": "10.1126/sciadv.ady2888",
+        "title": "What if eye...? Computationally recreating vision evolution",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41583-025-00932-3",
+        "title": "On analogies in vertebrate and insect visual systems",
+        "year": 2025
+      },
+      {
+        "doi": "10.1002/jez.b.22740",
+        "title": "On the Origin of Complex Adaptive Traits: Progress Since the Darwin Versus Mivart Debate",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/srep01432",
+        "title": "Loss of the six3/6 controlling pathways might have resulted in pinhole-eye evolution in Nautilus",
+        "year": 2013
+      },
+      {
+        "doi": "10.1146/annurev-ecolsys-110512-135907",
+        "title": "How Complexity Originates: The Evolution of Animal Eyes",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "Nilsson Pelger 1994 simple eye to camera eye continuous morphological transformation",
+      "deep homology Pax6 eye evolution Gehring master control gene",
+      "how many generations are needed to evolve a camera-type eye from a flat patch of photoreceptors",
+      "Nilsson eye evolution and its functional basis optics morphology stepwise sequence of eye types",
+      "critique of theoretical models of eye evolution assumptions heritability selection strength morphological variation",
+      "Darwin's argument about the eye in Origin of Species misquotation by creationists and intelligent design advocates",
+      "irreducible complexity argument against evolution of the eye and biochemical systems rebuttal co-option",
+      "Arendt deep homology of ciliary and rhabdomeric photoreceptor cells and the monophyly of animal eyes",
+      "how complexity originates the evolution of animal eyes review of eye diversity and unresolved questions",
+      "Nautilus pinhole eye lacking lens and pupil optics compared with camera eyes of fishes",
+      "the evolution of eyes and visually guided behaviour Nilsson review of eye evolution rates and optical design",
+      "Mivart objection to natural selection incipient stages of useful structures and the evolution of complex adaptive traits",
+      "evolutionary developmental genetics of the pinhole eye of Nautilus loss of lens induction pathway"
+    ],
+    "question": "Act as a specialist in evolutionary developmental biology and the history of science. I want a deep, narrative-style analysis of the evolution of the eye. Structure it in this order:\n\n1. History: Paley's watchmaker argument, Darwin's actual passage (quote it fully, not selectively), and how it is misused.\n2. Mechanism: Walk through the stepwise path from photoreceptor patch to camera eye. Use Nilsson & Pelger (1994), and state its assumptions and limits.\n3. Living intermediates: Euglena, flatworms, Nautilus, annelids, cephalopods, vertebrates.\n4. Molecular layer: opsin families (ciliary vs rhabdomeric), Pax6, deep homology (Gehring, Arendt), and the debate between monophyly and convergence.\n5. Critiques: irreducible complexity, \"half an eye,\" the inverted-retina argument (both directions), and probability arguments. For each, give the strongest version of the critique first, then the rebuttal.\n6. Unresolved problems: What do scientists still not know? Where is the model weak?\n\nRules: cite peer-reviewed sources only; flag any misattributed quote; separate established facts from hypotheses; do not simplify, and tell me if you simplify anything. Write at a high intellectual level.",
+    "topics": [
+      "Biomedicine",
+      "History"
+    ],
+    "url": "https://sci-bot.ru/act-as-a-specialist-in-8edcee18"
+  },
   "/ag2se-gas-sensing-c3e2e84a": {
     "answered_at_utc": "2026-12-24T17:37:19.496Z",
     "first_seen_utc": "2026-12-24T17:41:11Z",
@@ -15357,6 +15475,84 @@
       "Psychology"
     ],
     "url": "https://sci-bot.ru/what-cognitive-functions-trail-making-19ea4978"
+  },
+  "/what-gaps-and-developments-are-5876e3b6": {
+    "answered_at_utc": "2026-12-24T21:53:16.303Z",
+    "first_seen_utc": "2026-12-24T22:35:22Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/j.ibusrev.2025.102498",
+        "title": "Navigating turbulent waters: A literature review of socio-political risks and multinational enterprises’ nonmarket strategies",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/1467-8551.12229",
+        "title": "Reality or Illusion? The Efficacy of Non‐market Strategy in Institutional Risk Reduction",
+        "year": 2017
+      },
+      {
+        "doi": "10.1057/sj.2013.12",
+        "title": "Multiplicities of corporate security: Identifying emerging types, trends and issues",
+        "year": 2013
+      },
+      {
+        "doi": "10.5465/annals.2016.0017",
+        "title": "A Matter of Life or Death: How Extreme Context Research Matters for Management and Organization Studies",
+        "year": 2018
+      },
+      {
+        "doi": "10.1111/joms.13201",
+        "title": "Organizing and Strategizing in and for Extreme Contexts: Temporality, Emotions, and Embodiment",
+        "year": 2025
+      },
+      {
+        "doi": "10.1177/0149206316680030",
+        "title": "Crises and Crisis Management: Integration, Interpretation, and Research Development",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.jwb.2020.101129",
+        "title": "Safety risk and international investment decisions",
+        "year": 2020
+      },
+      {
+        "doi": "10.1057/s41267-025-00805-y",
+        "title": "The dual effects of geopolitical risk on MNCs’ first-tier supply base: a political economy perspective",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jwb.2014.10.003",
+        "title": "Is a global nonmarket strategy possible? Economic integration in a multipolar world order",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/09585192.2017.1322122",
+        "title": "In the line of fire: managing expatriates in hostile environments",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s10611-016-9651-5",
+        "title": "Private security beyond private military and security companies: exploring diversity within private-public collaborations and its consequences for security governance",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "How do firms use nonmarket strategy to manage political and security risks in crisis contexts?",
+      "Corporate security management as a research field in management and organization studies",
+      "Research on extreme contexts in organization and management studies a review and research agenda",
+      "Crises and crisis management: integration, interpretation, and research development across internal and external perspectives",
+      "Multinational corporations managing security risks, political violence and terrorism in host countries",
+      "Geopolitical rivalry and multinational firms' nonmarket strategies under economic nationalism and deglobalization",
+      "Corporate security as a management function: security managers, risk and business strategy in organizations",
+      "Private military and security companies and the governance of corporate security in global politics",
+      "Expatriate safety, kidnapping and terrorism risk management in multinational corporations"
+    ],
+    "question": "What gaps and developments are and could be within the intersection of corporate security, nonmarket strategy, crisis, and extreme contexts literatures?",
+    "topics": [
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/what-gaps-and-developments-are-5876e3b6"
   },
   "/what-is-a-good-way-225c9c5d": {
     "answered_at_utc": "2026-12-23T23:50:04.840Z",
