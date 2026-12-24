@@ -235,6 +235,97 @@
     ],
     "url": "https://sci-bot.ru/je-suis-dans-un-conflit-ad61b476"
   },
+  "/nuclear-fusion-952bf35f": {
+    "answered_at_utc": "2026-12-24T01:06:31.225Z",
+    "first_seen_utc": "2026-12-24T01:15:35Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s12210-025-01322-8",
+        "title": "Fusion energy: from basic research to commercialization",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.energy.2023.129150",
+        "title": "Back to the future: Revisiting the perspectives on nuclear fusion and juxtaposition to existing energy sources",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.enpol.2016.05.037",
+        "title": "Nuclear fusion: Status report and future prospects",
+        "year": 2016
+      },
+      {
+        "doi": "10.1103/physrevlett.132.065102",
+        "title": "Achievement of Target Gain Larger than Unity in an Inertial Fusion Experiment",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41567-023-02363-2",
+        "title": "Demonstration of hot-spot fuel gain exceeding unity in direct-drive inertial confinement fusion implosions",
+        "year": 2024
+      },
+      {
+        "doi": "10.1017/s0022377820001257",
+        "title": "Overview of the SPARC tokamak",
+        "year": 2020
+      },
+      {
+        "doi": "10.1098/rsta.2018.0354",
+        "title": "Small, modular and economically attractive fusion enabled by high temperature superconductors",
+        "year": 2019
+      },
+      {
+        "doi": "10.13182/fst11-a12601",
+        "title": "Tritium Breeding Ratio Required to Keep Tritium Balance in a D-T Fusion Reactor",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.fusengdes.2025.115138",
+        "title": "Plentiful Tritium generation by a FFHR to feed a fusion power plant with simplified blanket",
+        "year": 2025
+      },
+      {
+        "doi": "10.1098/rsta.2010.0060",
+        "title": "Fusion power: a challenge for materials science",
+        "year": 2010
+      },
+      {
+        "doi": "10.1088/1741-4326/aa6f71",
+        "title": "Development of advanced high heat flux and plasma-facing materials",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/tps.2016.2564919",
+        "title": "Wendelstein 7-X Program—Demonstration of a Stellarator Option for Fusion Energy",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s41614-025-00182-x",
+        "title": "Importance of the second D–T campaign at JET for future fusion tokamak devices",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.fpp.2025.100096",
+        "title": "Fusion research in a Deuterium-Tritium tokamak",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Recent progress and challenges in achieving nuclear fusion energy on Earth",
+      "Achieving ignition and target gain above unity in inertial confinement fusion at the National Ignition Facility",
+      "High-temperature superconducting magnets enabling compact tokamaks such as SPARC to reach net fusion energy gain",
+      "Tritium breeding blanket and self-sufficiency of the fuel cycle in fusion power plants",
+      "Plasma-facing materials and neutron irradiation damage in fusion reactors tungsten reduced activation steels",
+      "Stellarator optimization and Wendelstein 7-X experimental performance as alternative to tokamaks",
+      "JET deuterium-tritium experiments record fusion energy and implications for ITER and DEMO"
+    ],
+    "question": "nuclear fusion",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/nuclear-fusion-952bf35f"
+  },
   "/recent-studies-on-miocene-rodents-f2c4c170": {
     "answered_at_utc": "2026-12-24T00:41:21.600Z",
     "first_seen_utc": "2026-12-24T00:45:27Z",
