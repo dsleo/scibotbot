@@ -104,6 +104,110 @@
     ],
     "url": "https://sci-bot.ru/a-non-destructive-method-for-0dab35b7"
   },
+  "/act-as-a-medical-literature-f1e41ec0": {
+    "answered_at_utc": "2026-12-24T05:21:53.029Z",
+    "first_seen_utc": "2026-12-24T05:27:55Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1371/journal.pone.0144526",
+        "title": "Clinical Correlates of Mass Effect in Autosomal Dominant Polycystic Kidney Disease",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.xkme.2024.100821",
+        "title": "The Importance of Recognizing Pain in Patients With Autosomal Dominant Polycystic Kidney Disease",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/s0140-6736(26)00046-2",
+        "title": "Autosomal dominant polycystic kidney disease",
+        "year": 2026
+      },
+      {
+        "doi": "10.1053/j.akdh.2023.06.002",
+        "title": "Assessing the Risk of Progression to Kidney Failure in Patients With Autosomal Dominant Polycystic Kidney Disease",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/s0272-6386(99)70043-0",
+        "title": "Evaluation of colonic diverticular disease in autosomal dominant polycystic kidney disease without end-stage renal disease",
+        "year": 1999
+      },
+      {
+        "doi": "10.2967/jnumed.117.199448",
+        "title": "18F-FDG PET/CT in Autosomal Dominant Polycystic Kidney Disease Patients with Suspected Cyst Infection",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s00384-023-04524-4",
+        "title": "The role of colonoscopy in young patients with rectal bleeding: a systematic review and meta-analysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1186/s13017-016-0112-3",
+        "title": "Lower gastrointestinal bleeding—Computed Tomographic Angiography, Colonoscopy or both?",
+        "year": 2017
+      },
+      {
+        "doi": "10.1093/bjs/znaa132",
+        "title": "Faecal immunochemical testing in symptomatic patients to prioritize investigation: diagnostic accuracy from NICE FIT Study",
+        "year": 2021
+      },
+      {
+        "doi": "10.1093/ndt/gfu073",
+        "title": "A stepwise approach for effective management of chronic pain in autosomal-dominant polycystic kidney disease",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s12325-023-02481-6",
+        "title": "Non-steroidal Anti-inflammatory Drugs: Clinical Implications, Renal Impairment Risks, and AKI",
+        "year": 2023
+      },
+      {
+        "doi": "10.1053/j.ajkd.2016.08.039",
+        "title": "Pain Management in CKD: A Guide for Nephrology Providers",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.cgh.2016.06.017",
+        "title": "Gastrointestinal Manifestations of Autosomal-Dominant Polycystic Kidney Disease",
+        "year": 2017
+      },
+      {
+        "doi": "10.1093/ndt/gfab312",
+        "title": "An update on the use of tolvaptan for autosomal dominant polycystic kidney disease: consensus statement on behalf of the ERA Working Group on Inherited Kidney Disorders, the European Rare Kidney Disease Reference Network and Polycystic Kidney Disease International",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/s1470-2045(16)30250-9",
+        "title": "Risk of cancer in patients with polycystic kidney disease: a propensity-score matched analysis of a nationwide, population-based cohort study",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "Massively enlarged polycystic kidneys causing abdominal fullness, early satiety and nausea in ADPKD: prevalence and management",
+      "Pain management in autosomal dominant polycystic kidney disease: safety of NSAIDs, opioids and paracetamol",
+      "Autosomal dominant polycystic kidney disease and colonic diverticulosis diverticular disease association",
+      "Mayo imaging classification and PROPKD score for predicting rapid progression of autosomal dominant polycystic kidney disease",
+      "colonic diverticulosis prevalence in patients with autosomal dominant polycystic kidney disease compared to controls",
+      "Diagnosis and management of kidney cyst infection and cyst hemorrhage in autosomal dominant polycystic kidney disease",
+      "18F-FDG PET/CT versus MRI for diagnosing cyst infection in polycystic kidney disease",
+      "Diagnostic yield of colonoscopy and CT imaging in patients presenting with rectal bleeding under age 50",
+      "CT angiography sensitivity for detecting active lower gastrointestinal bleeding and limitations compared with colonoscopy",
+      "Faecal immunochemical test diagnostic accuracy for colorectal cancer in symptomatic patients referred with rectal bleeding",
+      "stepwise approach for management of chronic pain in autosomal dominant polycystic kidney disease avoiding NSAIDs",
+      "Nonsteroidal anti-inflammatory drug use and risk of kidney function decline in chronic kidney disease",
+      "combined total kidney and liver volume associated with pain and gastrointestinal symptoms in later stage ADPKD",
+      "ERA-EDTA Working Group position statement on tolvaptan use in autosomal dominant polycystic kidney disease eligibility criteria",
+      "risk of colorectal cancer and gastrointestinal malignancy in patients with autosomal dominant polycystic kidney disease cohort study"
+    ],
+    "question": "Act as a medical literature assistant. Use peer-reviewed studies and clinical guidelines (KDIGO, NICE, ERA), prioritising the most recent. Do not diagnose me.\n\nCASE\n- 48-year-old woman with bilateral ADPKD; father had a kidney transplant for ADPKD.\n- Past few weeks: bloating, abdominal fullness, nausea.\n- Left upper abdominal pain, worse on pressing, currently stable.\n- Two episodes of bright red blood on wiping, with mucus.\n- One very soft, thin, very dark green stool while taking oral iron.\n- CT abdomen/pelvis with contrast: large polycystic kidneys; no obstruction, collection or mass.\n- Creatinine 88 µmol/L, eGFR 67, urea 8.1 mmol/L, Hb 117 g/L, CRP 6.4 mg/L, WBC 6.6. Slightly raised blood pressure.\n\nQUESTIONS\n1. How often do enlarged polycystic kidneys cause these abdominal symptoms, and how are they managed?\n2. What features distinguish kidney compression from cyst bleeding, cyst infection, stones or a bowel cause?\n3. Is ADPKD associated with diverticular disease or other bowel problems?\n4. What can a contrast CT miss when investigating rectal bleeding? What are the roles of FIT and colonoscopy at this age?\n5. Which factors predict ADPKD progression, and when is tolvaptan considered?\n6. Which painkillers are safest or best avoided in ADPKD?\n\nFORMAT\n- Give a short, plain-English answer to each question.\n- For each claim, cite authors, year, journal and DOI, and state the strength of evidence.\n- Separate established facts from hypotheses, and say when evidence is lacking.\n- Never invent a reference.\n- End with warning signs needing urgent care and 5 questions for my nephrologist.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/act-as-a-medical-literature-f1e41ec0"
+  },
   "/agis-comme-chercheur-en-psychologie-a4be07f3": {
     "answered_at_utc": "2026-12-24T02:45:48.596Z",
     "first_seen_utc": "2026-12-24T02:46:21Z",
