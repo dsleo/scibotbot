@@ -2064,6 +2064,88 @@
     ],
     "url": "https://sci-bot.ru/ayudame-a-definir-un-tema-6bc7cf8c"
   },
+  "/based-on-the-latest-scientific-5771759c": {
+    "answered_at_utc": "2026-12-24T23:55:46.309Z",
+    "first_seen_utc": "2026-12-24T23:56:10Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.joca.2019.06.011",
+        "title": "OARSI guidelines for the non-surgical management of knee, hip, and polyarticular osteoarthritis",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.semarthrit.2025.152855",
+        "title": "Optimal modality and dose of exercise for relieving pain in patients with knee or hip osteoarthritis: Bayesian pairwise, network, and dose-response meta-analyses",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.joca.2025.01.003",
+        "title": "Comparison of weight loss interventions in overweight and obese adults with knee osteoarthritis: A systematic review and network meta-analysis of randomized trials",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.joim.2025.04.008",
+        "title": "Effects of dietary supplements on patients with osteoarthritis: A systematic review and network meta-analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.rdc.2024.03.003",
+        "title": "Prospects of Disease-Modifying Osteoarthritis Drugs",
+        "year": 2024
+      },
+      {
+        "doi": "10.7326/m14-1231",
+        "title": "Comparative Effectiveness of Pharmacologic Interventions for Knee Osteoarthritis",
+        "year": 2015
+      },
+      {
+        "doi": "10.1186/1471-2474-9-116",
+        "title": "The discordance between clinical and radiographic knee osteoarthritis: A systematic search and summary of the literature",
+        "year": 2008
+      },
+      {
+        "doi": "10.1002/art.42630",
+        "title": "2023 American College of Rheumatology and American Association of Hip and Knee Surgeons Clinical Practice Guideline for the Optimal Timing of Elective Hip or Knee Arthroplasty for Patients With Symptomatic <scp>Moderate‐to‐Severe</scp> Osteoarthritis or Advanced Symptomatic Osteonecrosis With Secondary Arthritis for Whom Nonoperative Therapy Is Ineffective",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.rehab.2024.101883",
+        "title": "Recommendations from the French Societies of Rheumatology and Physical Medicine and Rehabilitation on the non-pharmacological management of knee osteoarthritis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.joca.2023.12.010",
+        "title": "Efficacy and safety of collagen derivatives for osteoarthritis: A trial sequential meta-analysis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jphys.2025.06.010",
+        "title": "Recent highlights and uncertainties in exercise management of knee osteoarthritis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10787-024-01460-9",
+        "title": "Evaluation of efficacy and safety of glucosamine sulfate, chondroitin sulfate, and their combination regimen in the management of knee osteoarthritis: a systematic review and meta-analysis",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Exercise therapy for knee osteoarthritis: effectiveness of home-based land-based exercise on pain and function",
+      "OARSI guidelines for the non-surgical management of knee osteoarthritis",
+      "Weight loss and diet-induced weight reduction for knee osteoarthritis: effects on pain and cartilage",
+      "Glucosamine chondroitin and collagen supplementation for knee osteoarthritis efficacy and safety",
+      "Disease-modifying osteoarthritis drugs and structural progression: can knee osteoarthritis cartilage loss be reversed or halted",
+      "Comparative efficacy and safety of analgesics for knee osteoarthritis: paracetamol, NSAIDs, duloxetine, opioids network meta-analysis",
+      "Discordance between radiographic severity and pain in knee osteoarthritis: structural changes poorly predict symptoms",
+      "When to refer patients with knee osteoarthritis for total knee arthroplasty: indications and timing"
+    ],
+    "question": "Based on the latest scientific evidence, what is the most effective and safe home-based treatment plan for suspected bilateral knee osteoarthritis with joint space narrowing and subchondral sclerosis, including exercises, nutrition, supplements, pain management, cartilage preservation, potential disease reversal, and when to seek medical intervention?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/based-on-the-latest-scientific-5771759c"
+  },
   "/best-ai-rn-f504fb10": {
     "answered_at_utc": "2026-12-24T08:58:11.616Z",
     "first_seen_utc": "2026-12-24T09:32:30Z",
@@ -6782,6 +6864,80 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/find-peer-reviewed-studies-preferably-4a3ab319"
+  },
+  "/find-the-literature-using-anti-8e1e3ab8": {
+    "answered_at_utc": "2026-12-24T23:50:29.757Z",
+    "first_seen_utc": "2026-12-24T23:56:10Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jconrel.2022.08.033",
+        "title": "Lipid nanoparticles produce chimeric antigen receptor T cells with interleukin-6 knockdown in vivo",
+        "year": 2022
+      },
+      {
+        "doi": "10.1038/s41565-025-01954-9",
+        "title": "A versatile antibody capture system drives specific in vivo delivery of mRNA-loaded lipid nanoparticles",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41573-025-01291-5",
+        "title": "In vivo chimeric antigen receptor (CAR)-T cell therapy",
+        "year": 2025
+      },
+      {
+        "doi": "10.1182/blood.2025031898",
+        "title": "In vivo gene therapy with CAR-T cells",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/s41551-025-01373-0",
+        "title": "Generation of tolerogenic antigen-presenting cells in vivo via the delivery of mRNA encoding PDL1 within lipid nanoparticles",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jconrel.2025.114365",
+        "title": "Cell-specific mRNA delivery via nanobody-functionalized lipid nanoparticles",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/nnano.2017.57",
+        "title": "In situ programming of leukaemia-specific T cells using synthetic DNA nanocarriers",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/s41563-026-02675-7",
+        "title": "An inherent T cell-activating mRNA delivery carrier for in vivo CAR T generation",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.ymthe.2025.08.015",
+        "title": "From bench to bloodstream: Lipid nanoparticles drive on-demand CAR-T cells",
+        "year": 2025
+      },
+      {
+        "doi": "10.4049/jimmunol.1301433",
+        "title": "Selective Activation of Antigen-Experienced T Cells by Anti-CD3 Constrained on Nanoparticles",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "anti-CD3 antibody-targeted lipid nanoparticles deliver mRNA to T cells in vivo",
+      "CD3-targeted lipid nanoparticles generate CAR T cells in vivo for leukemia therapy",
+      "CD3-targeted lipid nanoparticles deliver mRNA to T cells and modulate T cell function for immunotherapy",
+      "anti-CD3 Fab functionalized lipid nanoparticles for targeted mRNA delivery to T lymphocytes in vivo",
+      "anti-CD3 antibody conjugated mRNA lipid nanoparticles induce T cell targeted protein expression in mice",
+      "in situ programming of leukemia-specific T cells using synthetic DNA nanocarriers targeted to CD3",
+      "Fab and nanobody binders on targeted lipid nanoparticles against CD3 and CD8 for in vivo T cell CAR mRNA delivery",
+      "CD3-targeted lipid nanoparticles delivering mRNA to generate regulatory T cells or modulate autoimmune disease in vivo",
+      "immunoliposome or lipid nanoparticle bearing anti-CD3 antibody for systemic delivery of nucleic acids to T lymphocytes"
+    ],
+    "question": "find the literature using anti-CD3 targeted LNP",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/find-the-literature-using-anti-8e1e3ab8"
   },
   "/for-energy-transition-readiness-what-1e8c3d7b": {
     "answered_at_utc": "2026-12-24T04:22:20.611Z",
