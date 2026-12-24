@@ -1,54 +1,56 @@
-# Hot topics: last 5d (578 askers, 758 asks) vs previous 14d (1515 askers, 2009 asks)
+# Hot topics: last 5d (605 askers, 814 asks) vs previous 14d (1547 askers, 2023 asks)
 
-Askers = pseudo-users (template campaigns and same-locale follow-ups citing the same paper count once); asks = every archived question, repeats included. Overdispersion fitted on 14 earlier windows: field/asks 0.017, field/surge 0.016, keyword/asks 0.314, keyword/surge 0.0, keyword/within 0.0, subfield/asks 0.088, subfield/surge 0.033, subfield/within 0.007, topic/asks 0.4, topic/surge 0.044, topic/within 0.0. BH q < 0.1. Each hit is reported at its deepest level; a broader concept appears on its own only if it stays significant without the askers of its flagged sub-concepts.
+Askers = pseudo-users (template campaigns and same-locale follow-ups citing the same paper count once); asks = every archived question, repeats included. Overdispersion fitted on 15 earlier windows: field/asks 0.017, field/surge 0.014, keyword/asks 0.317, keyword/surge 0.0, keyword/within 0.0, subfield/asks 0.09, subfield/surge 0.033, subfield/within 0.008, topic/asks 0.405, topic/surge 0.05, topic/within 0.0. BH q < 0.1. Each hit is reported at its deepest level; a broader concept appears on its own only if it stays significant without the askers of its flagged sub-concepts.
 
 ## Growing: field & subfield
 
-_nothing significant_
+| concept | askers now | before | expected | lift | asks now | before | days | text support | q surge | q within | q asks |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Computer Science | 53 | 81 | 31.85 | 1.66 | 74 | 120 | 6 | 63% | 0.081 |  | 0.135 |
 
 ## Emerging: topic & keyword
 
 | concept | askers now | before | expected | lift | asks now | before | days | text support | q surge | q within | q asks |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Medicine › Oncology › Metal complexes synthesis and properties › cytotoxicity (subject) 🆕 | 4 | 0 | 0.19 | 20.98 | 6 | 0 | 3 | 83% | 0.002 | 0.001 | 0.000 |
-| Computer Science › Computer Vision and Pattern Recognition › Advanced Neural Network Applications | 6 | 1 | 0.57 | 10.49 | 10 | 1 | 3 | 78% | 0.002 | 0.008 | 0.000 |
-| Business, Management and Accounting › Management Information Systems › Business Process Modeling and Analysis › process mining (subject) | 4 | 1 | 0.57 | 6.99 | 4 | 2 | 3 | 100% | 0.026 | 0.032 |  |
-| Medicine › Reproductive Medicine › Ovarian function and disorders › insulin resistance (subject) | 4 | 1 | 0.57 | 6.99 | 4 | 1 | 3 | 50% | 0.026 | 0.027 |  |
-| Computer Science › Artificial Intelligence › Topic Modeling › large language models (method) | 11 | 11 | 4.38 | 2.51 | 11 | 23 | 4 | 82% | 0.035 | 0.171 | 0.393 |
-| Social Sciences › Education › Artificial Intelligence in Education › generative ai (method) | 7 | 5 | 2.1 | 3.34 | 8 | 5 | 3 | 62% | 0.035 | 0.069 | 0.045 |
-| Medicine › Oncology › Metal complexes synthesis and properties | 4 | 2 | 0.95 | 4.2 | 7 | 4 | 4 | 100% | 0.058 | 0.052 | 0.047 |
-| Medicine › Dermatology › Hair Growth and Disorders › androgenetic alopecia (subject) | 4 | 2 | 0.95 | 4.2 | 4 | 2 | 3 | 75% | 0.057 | 0.069 |  |
-| Chemistry › Spectroscopy › Advanced NMR Techniques and Applications › protein dynamics (subject) | 4 | 2 | 0.95 | 4.2 | 4 | 2 | 3 | 50% | 0.057 | 0.140 |  |
-| Environmental Science › Pollution › Microplastics and Plastic Pollution › microplastics (subject) | 4 | 3 | 1.33 | 3.0 | 5 | 3 | 3 | 100% | 0.112 | 0.069 | 0.073 |
+| Computer Science › Computer Vision and Pattern Recognition › Advanced Neural Network Applications | 6 | 1 | 0.59 | 10.23 | 10 | 1 | 3 | 78% | 0.001 | 0.010 | 0.000 |
+| Earth and Planetary Sciences › Paleontology › Evolution and Paleontology Studies 🆕 | 4 | 0 | 0.2 | 20.47 | 5 | 0 | 4 | 60% | 0.001 | 0.028 | 0.000 |
+| Medicine › Oncology › Metal complexes synthesis and properties › cytotoxicity (subject) 🆕 | 4 | 0 | 0.2 | 20.47 | 6 | 0 | 3 | 83% | 0.002 | 0.002 | 0.000 |
+| Computer Science › Artificial Intelligence › Topic Modeling › large language models (method) | 13 | 10 | 4.1 | 3.17 | 14 | 22 | 6 | 86% | 0.006 | 0.076 | 0.267 |
+| Biochemistry, Genetics and Molecular Biology › Molecular Biology › Developmental Biology and Gene Regulation | 4 | 1 | 0.59 | 6.82 | 5 | 1 | 3 | 100% | 0.019 | 0.040 | 0.009 |
+| Medicine › Clinical Neurology › Parkinson's Disease Mechanisms and Treatments | 5 | 2 | 0.98 | 5.12 | 8 | 4 | 5 | 88% | 0.019 | 0.081 | 0.024 |
+| Medicine › Oncology › Metal complexes synthesis and properties | 4 | 2 | 0.98 | 4.09 | 7 | 3 | 4 | 100% | 0.072 | 0.054 | 0.021 |
+| Medicine › Clinical Neurology › Parkinson's Disease Mechanisms and Treatments › parkinson's disease (subject) | 4 | 2 | 0.98 | 4.09 | 6 | 3 | 4 | 50% | 0.065 | 0.060 | 0.035 |
 
-Also above expectation, but only through the rows listed: Medicine › Dermatology › Hair Growth and Disorders (via androgenetic alopecia); Business, Management and Accounting › Management Information Systems › Business Process Modeling and Analysis (via process mining)
+Also above expectation, but only through the rows listed: Computer Science › Artificial Intelligence › Topic Modeling (via large language models)
 
 ## Methods rising within their field
 
 | concept | askers now | before | expected | lift | asks now | before | days | text support | q surge | q within | q asks |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Social Sciences › Education › Artificial Intelligence in Education › generative ai (method) | 7 | 5 | 2.1 | 3.34 | 8 | 5 | 3 | 62% | 0.035 | 0.069 | 0.045 |
+| Computer Science › Artificial Intelligence › Topic Modeling › large language models (method) | 13 | 10 | 4.1 | 3.17 | 14 | 22 | 6 | 86% | 0.006 | 0.076 | 0.267 |
 
 ## Asked over and over (repeats counted; may be one or a few people)
 
 | concept | askers now | before | expected | lift | asks now | before | days | text support | q surge | q within | q asks |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Medicine › Oncology › Metal complexes synthesis and properties › cytotoxicity (subject) 🆕 | 4 | 0 | 0.19 | 20.98 | 6 | 0 | 3 | 83% | 0.002 | 0.001 | 0.000 |
-| Economics, Econometrics and Finance › Finance › Corporate Finance and Governance › profitability (subject) 🆕 | 2 | 0 | 0.19 | 10.49 | 6 | 0 | 3 | 100% |  |  | 0.000 |
-| Computer Science › Artificial Intelligence › Domain Adaptation and Few-Shot Learning 🆕 | 2 | 0 | 0.19 | 10.49 | 6 | 0 | 2 | 80% |  |  | 0.000 |
-| Computer Science › Computer Vision and Pattern Recognition › Advanced Neural Network Applications | 6 | 1 | 0.57 | 10.49 | 10 | 1 | 3 | 78% | 0.002 | 0.008 | 0.000 |
-| Chemistry › Spectroscopy › Advanced NMR Techniques and Applications › membrane proteins (subject) 🆕 | 2 | 0 | 0.19 | 10.49 | 5 | 0 | 2 | 80% |  |  | 0.000 |
-| Environmental Science › Ecology › Coral and Marine Ecosystems Studies › cleaner fish (subject) 🆕 | 1 | 0 | 0.19 | 5.25 | 5 | 0 | 3 | 100% |  |  | 0.000 |
-| Social Sciences › Anthropology › Pleistocene-Era Hominins and Archaeology | 4 | 1 | 0.57 | 6.99 | 6 | 1 | 2 | 100% | 0.016 | 0.137 | 0.003 |
-| Chemistry | 30 | 50 | 19.25 | 1.56 | 59 | 84 | 6 | 64% | 0.349 |  | 0.010 |
-| Biochemistry, Genetics and Molecular Biology › Molecular Biology › Protein Kinase Regulation and GTPase Signaling | 2 | 2 | 0.95 | 2.1 | 15 | 9 | 5 | 80% |  |  | 0.025 |
-| Medicine › Clinical Neurology › Parkinson's Disease Mechanisms and Treatments | 4 | 3 | 1.33 | 3.0 | 8 | 4 | 4 | 88% | 0.110 | 0.284 | 0.029 |
-| Medicine › Oncology › Metal complexes synthesis and properties | 4 | 2 | 0.95 | 4.2 | 7 | 4 | 4 | 100% | 0.058 | 0.052 | 0.047 |
-| Computer Science › Computational Theory and Mathematics › Cellular Automata and Applications | 1 | 3 | 1.33 | 0.75 | 8 | 5 | 3 | 100% |  |  | 0.047 |
-| Social Sciences › Education › Artificial Intelligence in Education | 3 | 3 | 1.33 | 2.25 | 5 | 3 | 3 | 40% | 0.220 | 0.376 | 0.066 |
-| Chemistry › Spectroscopy › Advanced NMR Techniques and Applications | 6 | 7 | 2.86 | 2.1 | 30 | 30 | 5 | 63% | 0.127 | 0.327 | 0.066 |
-| Medicine › Clinical Neurology › Parkinson's Disease Mechanisms and Treatments › parkinson's disease (subject) | 4 | 3 | 1.33 | 3.0 | 6 | 4 | 4 | 50% | 0.112 | 0.106 | 0.073 |
-| Economics, Econometrics and Finance › Economics and Econometrics › COVID-19 Pandemic Impacts › covid-19 pandemic (subject) | 6 | 10 | 4.0 | 1.5 | 11 | 10 | 4 | 73% | 0.317 | 0.390 | 0.073 |
-| Biochemistry, Genetics and Molecular Biology › Molecular Biology › Protein Kinase Regulation and GTPase Signaling › protein kinase a (subject) | 2 | 3 | 1.33 | 1.5 | 19 | 21 | 5 | 58% |  |  | 0.090 |
-| Social Sciences › Education › Artificial Intelligence in Education › university students (subject) | 4 | 5 | 2.1 | 1.91 | 6 | 5 | 4 | 17% | 0.263 | 0.328 | 0.091 |
+| Engineering › Biomedical Engineering › Prosthetics and Rehabilitation Robotics 🆕 | 1 | 0 | 0.2 | 5.12 | 8 | 0 | 1 | 100% |  |  | 0.000 |
+| Social Sciences › Anthropology › Pleistocene-Era Hominins and Archaeology | 1 | 1 | 0.59 | 1.71 | 12 | 1 | 3 | 100% |  |  | 0.000 |
+| Social Sciences › Anthropology › Pleistocene-Era Hominins and Archaeology › neanderthals (subject) 🆕 | 1 | 0 | 0.2 | 5.12 | 7 | 0 | 2 | 100% |  |  | 0.000 |
+| Medicine › Oncology › Metal complexes synthesis and properties › cytotoxicity (subject) 🆕 | 4 | 0 | 0.2 | 20.47 | 6 | 0 | 3 | 83% | 0.002 | 0.002 | 0.000 |
+| Chemistry › Spectroscopy › Advanced NMR Techniques and Applications › membrane proteins (subject) 🆕 | 3 | 0 | 0.2 | 15.35 | 6 | 0 | 3 | 83% | 0.006 | 0.020 | 0.000 |
+| Computer Science › Computer Vision and Pattern Recognition › Advanced Neural Network Applications | 6 | 1 | 0.59 | 10.23 | 10 | 1 | 3 | 78% | 0.001 | 0.010 | 0.000 |
+| Computer Science › Artificial Intelligence › Domain Adaptation and Few-Shot Learning 🆕 | 2 | 0 | 0.2 | 10.23 | 6 | 0 | 2 | 80% |  |  | 0.000 |
+| Social Sciences › Anthropology | 5 | 5 | 2.15 | 2.33 | 16 | 5 | 4 | 93% | 0.587 | 0.713 | 0.000 |
+| Engineering › Biomedical Engineering › Prosthetics and Rehabilitation Robotics › occupational exoskeletons (subject) 🆕 | 1 | 0 | 0.2 | 5.12 | 5 | 0 | 1 | 100% |  |  | 0.000 |
+| Economics, Econometrics and Finance › Economics and Econometrics › Health Systems, Economic Evaluations, Quality of Life › cost-effectiveness (subject) 🆕 | 2 | 0 | 0.2 | 10.23 | 5 | 0 | 3 | 100% |  |  | 0.000 |
+| Environmental Science › Ecology › Coral and Marine Ecosystems Studies › cleaner fish (subject) 🆕 | 1 | 0 | 0.2 | 5.12 | 5 | 0 | 3 | 100% |  |  | 0.000 |
+| Economics, Econometrics and Finance › Finance › Corporate Finance and Governance › profitability (subject) | 1 | 1 | 0.59 | 1.71 | 5 | 1 | 2 | 100% |  |  | 0.006 |
+| Computer Science › Computer Science Applications › Mobile Crowdsensing and Crowdsourcing › citizen science (subject) | 1 | 1 | 0.59 | 1.71 | 5 | 1 | 4 | 100% |  |  | 0.006 |
+| Social Sciences › Education › Artificial Intelligence in Education | 3 | 3 | 1.37 | 2.19 | 8 | 3 | 4 | 50% | 0.301 | 0.496 | 0.010 |
+| Medicine › Dermatology › Hair Growth and Disorders › androgenetic alopecia (subject) | 3 | 2 | 0.98 | 3.07 | 6 | 2 | 4 | 83% | 0.160 | 0.161 | 0.010 |
+| Medicine › Oncology › Metal complexes synthesis and properties | 4 | 2 | 0.98 | 4.09 | 7 | 3 | 4 | 100% | 0.072 | 0.054 | 0.021 |
+| Medicine › Clinical Neurology › Parkinson's Disease Mechanisms and Treatments | 5 | 2 | 0.98 | 5.12 | 8 | 4 | 5 | 88% | 0.019 | 0.081 | 0.024 |
+| Medicine › Clinical Neurology › Parkinson's Disease Mechanisms and Treatments › parkinson's disease (subject) | 4 | 2 | 0.98 | 4.09 | 6 | 3 | 4 | 50% | 0.065 | 0.060 | 0.035 |
+| Social Sciences › Education › Artificial Intelligence in Education › university students (subject) | 4 | 4 | 1.76 | 2.27 | 7 | 4 | 5 | 14% | 0.195 | 0.194 | 0.035 |
+| Agricultural and Biological Sciences › Animal Science and Zoology › Marine Invertebrate Physiology and Ecology | 1 | 3 | 1.37 | 0.73 | 7 | 4 | 3 | 100% |  |  | 0.043 |
 
