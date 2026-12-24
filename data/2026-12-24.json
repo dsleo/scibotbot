@@ -3743,6 +3743,79 @@
     ],
     "url": "https://sci-bot.ru/variance-found-in-the-fine-fbcdd500"
   },
+  "/what-is-a-good-way-225c9c5d": {
+    "answered_at_utc": "2026-12-23T23:50:04.840Z",
+    "first_seen_utc": "2026-12-24T03:26:31Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1198/tast.2009.08220",
+        "title": "A Regression Paradox for Linear Models: Sufficient Conditions and Relation to Simpson’s Paradox",
+        "year": 2009
+      },
+      {
+        "doi": "10.2307/3109770",
+        "title": "Between- and Within-Cluster Covariate Effects in the Analysis of Clustered Data",
+        "year": 1998
+      },
+      {
+        "doi": "10.1002/bimj.201000102",
+        "title": "Augmented p-rep designs",
+        "year": 2010
+      },
+      {
+        "doi": "10.1038/s41598-026-38541-4",
+        "title": "How to optimally allocate sampling effort in experimental ecology",
+        "year": 2026
+      },
+      {
+        "doi": "10.1111/nph.20129",
+        "title": "An allometry perspective on crops",
+        "year": 2024
+      },
+      {
+        "doi": "10.1093/nsr/nwae349",
+        "title": "Ontogenetic shifts in leaf biomass allocation in crop plants",
+        "year": 2024
+      },
+      {
+        "doi": "10.1186/s13007-020-00613-5",
+        "title": "Non-destructive estimation of field maize biomass using terrestrial lidar: an evaluation from plot level to individual leaf level",
+        "year": 2020
+      },
+      {
+        "doi": "10.1198/108571106x154443",
+        "title": "On the design of early generation variety trials with correlated data",
+        "year": 2006
+      },
+      {
+        "doi": "10.1002/sim.7993",
+        "title": "Minimum sample size for developing a multivariable prediction model: Part I – Continuous outcomes",
+        "year": 2018
+      },
+      {
+        "doi": "10.1111/j.1467-9868.2006.00570.x",
+        "title": "Separating Between- and Within-Cluster Covariate Effects by Using Conditional and Partitioning Methods",
+        "year": 2006
+      }
+    ],
+    "queries": [
+      "Simpson's paradox and pooling data across groups can reverse or blend regression slopes; within-group versus between-group effects",
+      "Separating between-cluster and within-cluster covariate effects in the analysis of clustered data",
+      "Partially replicated designs in plant breeding trials: how many replicates per genotype optimise genetic gain and prediction accuracy",
+      "Pseudoreplication and the design of ecological field experiments: subsamples and repeated measures are not independent replicates",
+      "Ontogenetic and static allometry: allometric slopes differ among genotypes and environments in crop plants",
+      "Terrestrial LiDAR derived three-dimensional canopy traits predict aboveground biomass of cereal crops at plot level",
+      "On the design of early generation variety trials with correlated data: partially replicated designs recover interplot error and improve predictions",
+      "Minimum sample size for developing a multivariable prediction model to avoid overfitting and ensure precise predictions",
+      "Prediction accuracy of a genotype-to-phenotype model depends on the number of distinct genotypes in the training set rather than the number of replicate plots per genotype"
+    ],
+    "question": "What is a good way to understand the following:\nSimpson's paradox: the simplest introduction to your slope concern.\nWithin- and between-group effects: Neuhaus & Kalbfleisch 1998 show that ignoring the difference can mislead. Rights 2019 calls the single slope an uninterpretable blend.\nStatic and ontogenetic allometry: the biology terms for slopes within a stage and through growth. In 16 soybean cultivars, the slope of stem mass on height differed between cultivars, so this can happen in crops.\nPooled variance, and partially replicated (p-rep) designs: the theory behind sharing precision from a few replicated genotypes.\n\nI need to justify an experimental design: n = 117 to generate a predictive model using 3d lidar traits (e.g. convex hull, etc.) for sorghum biomass; 7 timepoints; with either 6 genotypes (3-5 reps per biomass harvest/timepoint) or 17 genotypes (3 genotypes 2-4 reps and 14 genotypes 1 rep per biomass harvest/timepoint).\n\nI don't know the theory to justify the number of reps and genotypes to optimise accuracy and precision for the model.",
+    "topics": [
+      "Mathematics"
+    ],
+    "url": "https://sci-bot.ru/what-is-a-good-way-225c9c5d"
+  },
   "/which-published-studies-in-english-088f176f": {
     "answered_at_utc": "2026-12-24T02:26:23.939Z",
     "first_seen_utc": "2026-12-24T02:39:31Z",
