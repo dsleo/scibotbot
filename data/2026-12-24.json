@@ -1,4 +1,92 @@
 {
+  "/amang-different-cdk46-inhibitor-resistance-be3eedaf": {
+    "answered_at_utc": "2026-12-24T01:33:34.871Z",
+    "first_seen_utc": "2026-12-24T01:35:43Z",
+    "lang": "zh",
+    "papers": [
+      {
+        "doi": "10.1038/s43018-024-00893-z",
+        "title": "Resistance mechanisms and therapeutic strategies of CDK4 and CDK6 kinase targeting in cancer",
+        "year": 2025
+      },
+      {
+        "doi": "10.1002/med.21769",
+        "title": "How selective are clinical CDK4/6 inhibitors?",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.ccell.2025.02.006",
+        "title": "CDK4 selective inhibition improves preclinical anti-tumor efficacy and safety",
+        "year": 2025
+      },
+      {
+        "doi": "10.1021/acs.jmedchem.1c00159",
+        "title": "Discovery of PF-06873600, a CDK2/4/6 Inhibitor for the Treatment of Cancer",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41467-025-56674-4",
+        "title": "Discrete vulnerability to pharmacological CDK2 inhibition is governed by heterogeneity of the cancer cell cycle",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ccell.2021.08.007",
+        "title": "Restoring order at the cell cycle border: Co-targeting CDK4/6 and CDK2",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41467-024-45796-w",
+        "title": "MYC induces CDK4/6 inhibitors resistance by promoting pRB1 degradation",
+        "year": 2024
+      },
+      {
+        "doi": "10.3390/cancers12123566",
+        "title": "Combined CDK2 and CDK4/6 Inhibition Overcomes Palbociclib Resistance in Breast Cancer by Enhancing Senescence",
+        "year": 2020
+      },
+      {
+        "doi": "10.1158/1535-7163.mct-16-0300",
+        "title": "Spectrum and Degree of CDK Drug Interactions Predicts Clinical Performance",
+        "year": 2016
+      },
+      {
+        "doi": "10.1126/scitranslmed.aav7171",
+        "title": "MDM2 antagonists overcome intrinsic resistance to CDK4/6 inhibition by inducing p21",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s43018-021-00174-z",
+        "title": "Distinct CDK6 complexes determine tumor cell response to CDK4/6 inhibitors and degraders",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.cell.2023.05.013",
+        "title": "Rapid adaptation to CDK2 inhibition exposes intrinsic cell-cycle plasticity",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "CDK2 activation as a mechanism of resistance to CDK4/6 inhibitors and therapeutic strategy to inhibit CDK2",
+      "CDK4-selective inhibitor versus CDK4/6 inhibitor biochemical potency IC50 selectivity CDK2 sparing rationale",
+      "atirmociclib PF-07220060 selective CDK4 inhibitor discovery biochemical potency selectivity over CDK2 CDK6",
+      "PF-06873600 ebvaciclib CDK2 CDK4 CDK6 inhibitor potency resistance to CDK4/6 inhibition cyclin E",
+      "expanding control of the tumor cell cycle with a CDK2/4/6 inhibitor overcomes cyclin E driven resistance to CDK4/6 inhibition",
+      "INX-315 selective CDK2 inhibitor CCNE1 amplification cyclin E driven tumors and CDK4/6 inhibitor resistance",
+      "INX-315 selective CDK2 inhibitor induces cell cycle arrest and senescence in solid tumors Cancer Discovery",
+      "MYC overexpression drives CDK2 activity and resistance to CDK4/6 inhibitors in breast cancer",
+      "TP53 mutation loss of p21 increases CDK2 activity and confers resistance to CDK4/6 inhibitors",
+      "quantifying CDK inhibitor selectivity in live cells palbociclib abemaciclib CDK2 CDK4 binding constants",
+      "PF-06873600 CDK2/4/6 inhibitor abemaciclib-resistant breast cancer xenograft model cyclin E1 amplification Cancer Cell 2021 Freeman-Cook",
+      "distinct CDK6 complexes determine tumor cell response to CDK4/6 inhibitors and degraders conformational state binding affinity",
+      "INX-315 CDK2 inhibitor induces cell cycle arrest and senescence in solid tumors Dietrich Cancer Discovery 2024 biochemical potency selectivity"
+    ],
+    "question": "amang different CDK4/6 inhibitor resistance machanism:CDK6 upregulation,CCNE1 amplification,MYC overexprresion,p53 mutation,PI3K mutation, what's the  inhibitory activity for CDK4 and CDK2 are needed,and the inhibitory activity ratio for CDK4/CDK2",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/amang-different-cdk46-inhibitor-resistance-be3eedaf"
+  },
   "/can-optical-responses-of-metal-cd0aa0bd": {
     "answered_at_utc": "2026-12-24T00:02:49.234Z",
     "first_seen_utc": "2026-12-24T00:05:56Z",
