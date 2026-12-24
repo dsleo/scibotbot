@@ -14708,6 +14708,86 @@
     ],
     "url": "https://sci-bot.ru/sustainibility-49d4e2a0"
   },
+  "/tell-me-about-methods-of-77783332": {
+    "answered_at_utc": "2026-12-24T23:08:21.916Z",
+    "first_seen_utc": "2026-12-24T23:15:37Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/tifs.2011.2116782",
+        "title": "Embedded Extended Visual Cryptography Schemes",
+        "year": 2011
+      },
+      {
+        "doi": "10.1109/tip.2010.2056376",
+        "title": "Color Extended Visual Cryptography Using Error Diffusion",
+        "year": 2011
+      },
+      {
+        "doi": "10.1007/s11042-023-16657-3",
+        "title": "Security enhancement of an (n, n) threshold non-expansible XOR-based visual cryptography with unique meaningful shares",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11760-024-03154-9",
+        "title": "XVC scheme-based secret sharing model with hybrid optimization algorithm for visual cryptography",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s40998-025-00918-y",
+        "title": "Deep Edge-VCS: Dual-Domain Transformer-Based Framework for Secure Visual Cryptography",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10586-024-04960-z",
+        "title": "Visually enhanced multi-secret sharing scheme with arithmetic modulo, DWT, and particle swarm optimization for Meaningful Shares",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/tifs.2011.2167611",
+        "title": "An Extended Visual Cryptography Algorithm for General Access Structures",
+        "year": 2012
+      },
+      {
+        "doi": "10.1007/s11042-023-14998-7",
+        "title": "Proactive visual cryptographic schemes for general access structures",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/tifs.2009.2024721",
+        "title": "Halftone Visual Cryptography Via Error Diffusion",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.dsp.2014.12.002",
+        "title": "Halftone visual cryptography with minimum auxiliary black pixels and uniform image quality",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.patcog.2007.09.004",
+        "title": "Friendly progressive visual secret sharing",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.jvcir.2015.08.018",
+        "title": "Friendly progressive random-grid-based visual secret sharing with adaptive contrast",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "extended visual cryptography scheme with meaningful shares",
+      "halftone visual cryptography error diffusion shares",
+      "recent extended visual cryptography schemes with deep learning or optimization for share quality 2024",
+      "lower bound on pixel expansion and contrast of extended visual cryptography schemes for general access structures",
+      "halftone visual cryptography via error diffusion with auxiliary black pixels sharing multiple secrets",
+      "progressive visual cryptography scheme with meaningful shares and region incrementing for multiple secrets"
+    ],
+    "question": "Tell me about methods of extended visual cryptography, including newest papers",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/tell-me-about-methods-of-77783332"
+  },
   "/the-cases-for-and-against-b078408d": {
     "answered_at_utc": "2026-12-24T14:37:47.103Z",
     "first_seen_utc": "2026-12-24T15:42:43Z",
