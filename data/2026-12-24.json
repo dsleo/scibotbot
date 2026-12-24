@@ -2103,6 +2103,111 @@
     ],
     "url": "https://sci-bot.ru/bovine-respiratory-disease-982dc6f1"
   },
+  "/can-amd-psp-or-amd-07380429": {
+    "answered_at_utc": "2026-12-24T16:49:02.193Z",
+    "first_seen_utc": "2026-12-24T16:51:40Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/msp.2005.49",
+        "title": "Protecting Client Privacy with Trusted Computing at the Server",
+        "year": 2005
+      },
+      {
+        "doi": "10.1109/dac56929.2023.10247906",
+        "title": "Processor Vulnerability Discovery",
+        "year": 2023
+      },
+      {
+        "doi": "10.1145/3214292.3214301",
+        "title": "A comparison study of intel SGX and AMD memory encryption technology",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/hpca57654.2024.00014",
+        "title": "Uncovering and Exploiting AMD Speculative Memory Access Predictors for Fun and Profit",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/c-code.2019.8680982",
+        "title": "Architectures for Security: A comparative analysis of hardware security features in Intel SGX and ARM TrustZone",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/sp.2011.27",
+        "title": "Silencing Hardware Backdoors",
+        "year": 2011
+      },
+      {
+        "doi": "10.1109/icet61945.2024.10673073",
+        "title": "A survey of Out-of-band Management Vulnerability Analysis based on BMC",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/dexa.2003.1232052",
+        "title": "Privacy and trusted computing",
+        "year": null
+      },
+      {
+        "doi": "10.1109/secdev.2017.18",
+        "title": "A Software Solution for Hardware Vulnerabilities",
+        "year": 2017
+      },
+      {
+        "doi": "10.1145/3319535.3354216",
+        "title": "Insecure Until Proven Updated",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/paine56030.2022.10014927",
+        "title": "EM-Fault It Yourself: Building a Replicable EMFI Setup for Desktop and Server Hardware",
+        "year": 2022
+      },
+      {
+        "doi": "10.1145/3193111.3193112",
+        "title": "SEVered",
+        "year": 2018
+      },
+      {
+        "doi": "10.1145/1055626.1055642",
+        "title": "Architectural support for protecting user privacy on trusted processors",
+        "year": 2005
+      },
+      {
+        "doi": "10.1145/3022183",
+        "title": "Are computer chips the new security threat?",
+        "year": 2017
+      },
+      {
+        "doi": "10.1145/3460120.3485253",
+        "title": "CrossLine: Breaking \"Security-by-Crash\" based Memory Isolation in AMD SEV",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "Can AMD Platform Security Processor or AMD Secure Processor be used to remotely track user activities on a computer?",
+      "AMD Platform Security Processor security analysis and remote attestation vulnerabilities",
+      "Intel Management Engine AMD Platform Security Processor hidden co-processor backdoor privacy risks",
+      "AMD Secure Encrypted Virtualization firmware trusted execution environment security analysis",
+      "x86 coprocessor management engine can access host memory and network independently of operating system",
+      "Reverse engineering the AMD Platform Security Processor firmware",
+      "AMD Platform Security Processor ARM TrustZone security processor architecture",
+      "hardware backdoors in commercial processors and system on chip supply chain security",
+      "firmware rootkits and out-of-band management engine security risks",
+      "remote attestation privacy implications tracking users trusted computing",
+      "Platform Security Processor security processor subsystem on x86 System on Chip",
+      "AMD Secure Processor firmware security vulnerabilities attestation",
+      "Insecure Until Proven Updated analyzing AMD SEV remote attestation",
+      "AMDFlaws CTS Labs vulnerabilities AMD processors PSP arbitrary code execution",
+      "SEVered extracting plaintext memory from AMD SEV protected virtual machines",
+      "x86 ring -3 management engine PSP privilege level hidden processor"
+    ],
+    "question": "can AMD PSP or AMD secure processor be used to remotely track user activities on their computer?",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/can-amd-psp-or-amd-07380429"
+  },
   "/can-optical-responses-of-metal-1c3448b5": {
     "answered_at_utc": "2026-12-24T02:04:44.896Z",
     "first_seen_utc": "2026-12-24T02:06:51Z",
