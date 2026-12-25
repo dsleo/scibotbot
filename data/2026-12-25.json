@@ -1417,6 +1417,88 @@
     ],
     "url": "https://sci-bot.ru/comprehensive-review-on-scientific-pollution-6b124d1d"
   },
+  "/comprhension-graphique-dun-oscillogramme-et-df9e44ab": {
+    "answered_at_utc": "2026-12-25T22:47:21.249Z",
+    "first_seen_utc": "2026-12-25T22:48:44Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1088/1742-6596/983/1/012024",
+        "title": "Analysis of graphic representation ability in oscillation phenomena",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/10986065.2018.1509421",
+        "title": "When time is an implicit variable: An investigation of students’ ways of understanding graphing tasks",
+        "year": 2018
+      },
+      {
+        "doi": "10.1139/cjp-2018-0819",
+        "title": "Students’ understanding of fundamental AC signal concepts",
+        "year": 2019
+      },
+      {
+        "doi": "10.1177/0020720916680373",
+        "title": "Student understanding of phase shifts, frequency and Bode plots",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/09500693.2012.709333",
+        "title": "Students' Cognitive Reasoning of Graphs: Characteristics and progression",
+        "year": 2012
+      },
+      {
+        "doi": "10.1007/s11191-022-00406-3",
+        "title": "High School and College Students’ Graph-Interpretation Competence in Scientific and Daily Contexts of Data Visualization",
+        "year": 2022
+      },
+      {
+        "doi": "10.1063/1.5124753",
+        "title": "Investigating properties of the periodic motion within school physics",
+        "year": 2019
+      },
+      {
+        "doi": "10.1119/1.4830075",
+        "title": "Is a Simple Measurement Task a Roadblock to Student Understanding of Wave Phenomena?",
+        "year": 2013
+      },
+      {
+        "doi": "10.1103/physrevphyseducres.18.020119",
+        "title": "Conceptual challenges with the graphical representation of the propagation of a pulse in a string",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/03057267.2011.605307",
+        "title": "Challenges with graph interpretation: a review of the literature",
+        "year": 2011
+      },
+      {
+        "doi": "10.1007/s10972-012-9318-8",
+        "title": "Assessing and Understanding Line Graph Interpretations Using a Scoring Rubric of Organized Cited Factors",
+        "year": 2014
+      },
+      {
+        "doi": "10.1002/tea.20087",
+        "title": "What lies behind graphicacy? Relating students' results on a test of graphically represented quantitative information to formal academic achievement",
+        "year": 2005
+      }
+    ],
+    "queries": [
+      "Compréhension graphique d'un oscillogramme et construction du concept de période chez les élèves",
+      "modèle de Postigo et Pozo sur la compréhension des graphiques en sciences niveaux d'interprétation",
+      "lecture et interprétation d'un oscillogramme par des élèves pour déterminer la période d'un signal périodique",
+      "évaluation des difficultés des élèves dans la lecture de graphiques scientifiques selon des niveaux croissants de complexité des tâches",
+      "Quels obstacles les élèves rencontrent-ils pour déterminer la période et la fréquence d'une oscillation à partir d'un graphique temps-déplacement ?",
+      "Quels sont les niveaux de complexité de la compréhension graphique proposés par Postigo et Pozo dans leur modèle de l'interprétation des graphiques scientifiques ?",
+      "rôle de l'iconicité du graphique et de la complexité de la tâche dans la compréhension graphique des élèves selon le modèle de Postigo et Pozo"
+    ],
+    "question": "Compréhension graphique d'un oscillogramme et construction du concept de période : Évaluation fondée sur le modèle de Postigo et Pozo",
+    "topics": [
+      "Physics",
+      "Education"
+    ],
+    "url": "https://sci-bot.ru/comprhension-graphique-dun-oscillogramme-et-df9e44ab"
+  },
   "/context-7zipwinrarconversion-build-week-areas-76265718": {
     "answered_at_utc": "2026-12-25T09:13:15.210Z",
     "first_seen_utc": "2026-12-25T09:18:32Z",
@@ -9277,6 +9359,93 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/what-is-the-bologna-study-0b916fc2"
+  },
+  "/what-is-the-current-state-0fb45b69": {
+    "answered_at_utc": "2026-12-25T22:40:05.100Z",
+    "first_seen_utc": "2026-12-25T22:48:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s12021-022-09572-9",
+        "title": "How Machine Learning is Powering Neuroimaging to Improve Brain Health",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/978-3-030-85292-4_17",
+        "title": "Machine Learning Algorithms in Neuroimaging: An Overview",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41593-026-02202-6",
+        "title": "A generalizable foundation model for analysis of human brain MRI",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/s41551-025-01608-0",
+        "title": "Learning neuroimaging models from health system-scale data",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s00330-023-10438-0",
+        "title": "Searching for the grail: may machine learning be a road to clinical use of brain MRI segmentation?",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10278-023-00870-5",
+        "title": "Reproducibility of Deep Learning Algorithms Developed for Medical Imaging Analysis: A Systematic Review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41746-023-00868-x",
+        "title": "Challenges of implementing computer-aided diagnostic models for neuroimages in a clinical setting",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41551-024-01283-7",
+        "title": "A foundation model for enhancing magnetic resonance images and downstream segmentation, registration and diagnostic tasks",
+        "year": 2024
+      },
+      {
+        "doi": "10.3389/fncom.2022.1006763",
+        "title": "Status of deep learning for EEG-based brain–computer interface applications",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41592-024-02246-1",
+        "title": "Simplifying deep learning to enhance accessibility of large-scale 3D brain imaging analysis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.neuroimage.2024.120858",
+        "title": "Deep learning enables accurate brain tissue microstructure analysis based on clinically feasible diffusion magnetic resonance imaging",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s43588-024-00659-8",
+        "title": "A perspective on brain-age estimation and its clinical promise",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41467-025-63222-7",
+        "title": "Current challenges and future directions for brain age prediction in children and adolescents",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Current state of machine learning and deep learning applications in brain imaging and neuroimaging",
+      "Foundation models and self-supervised learning for brain MRI are reshaping neuroimaging analysis",
+      "Methodological pitfalls and reproducibility problems of machine learning studies in clinical neuroimaging",
+      "Prospective clinical validation of deep learning brain tumour segmentation compared with radiologists in practice",
+      "Challenges of implementing computer-aided diagnostic models for neuroimages in a clinical setting",
+      "Explainable artificial intelligence and interpretability of deep learning models in neuroimaging",
+      "Brain age prediction from MRI as a biomarker of brain health and its clinical limitations"
+    ],
+    "question": "What is the current state of the area machine learning for brain imaging?",
+    "topics": [
+      "Neuroscience",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/what-is-the-current-state-0fb45b69"
   },
   "/what-is-the-impact-of-16add7a5": {
     "answered_at_utc": "2026-12-25T21:26:31.723Z",
