@@ -10147,6 +10147,110 @@
     ],
     "url": "https://sci-bot.ru/whats-the-current-thinking-on-3f8b043f"
   },
+  "/when-a-pattern-of-divided-ce27c42d": {
+    "answered_at_utc": "2026-12-25T23:05:24.116Z",
+    "first_seen_utc": "2026-12-25T23:08:40Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s10980-020-01163-w",
+        "title": "How to consider history in landscape ecology: patterns, processes, and pathways",
+        "year": 2020
+      },
+      {
+        "doi": "10.1890/07-2096.1",
+        "title": "Beyond description: the active and effective way to infer processes from spatial patterns",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.landusepol.2024.107110",
+        "title": "The legacy of partible inheritance on farmland fragmentation: Evidence from Austria",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.physa.2009.07.019",
+        "title": "The distribution of landed property",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.catena.2015.06.017",
+        "title": "Origin and development of long-strip field patterns: A case study of an abandoned medieval village in the Czech Republic",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/04353684.1982.11879471",
+        "title": "The Medieval Fields of Strettington, West Sussex, and the Evolution of Land Division",
+        "year": 1982
+      },
+      {
+        "doi": "10.1080/13658816.2012.752491",
+        "title": "A method to dynamically subdivide parcels in land use change models",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/s0378-4371(00)00213-2",
+        "title": "Models of fragmentation with power law log-normal distributions",
+        "year": 2000
+      },
+      {
+        "doi": "10.1016/j.agee.2008.10.026",
+        "title": "Remnants of medieval field patterns in the Czech Republic: Analysis of driving forces behind their disappearance with special attention to the role of hedgerows",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/s0301-4797(02)00176-7",
+        "title": "Field boundaries in Great Britain: stock and change between 1984, 1990 and 1998",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/j.jcis.2004.10.029",
+        "title": "On the self-similar solution of fragmentation equation: Numerical evaluation with implications for the inverse problem",
+        "year": 2005
+      },
+      {
+        "doi": "10.1080/02664763.2019.1624695",
+        "title": "The power-law distribution of agricultural land size",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/00665983.2016.1191129",
+        "title": "The Ancient Origins of Medieval Fields: A Reassessment",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s10980-023-01686-y",
+        "title": "How fast do landscapes change? A workflow to analyze temporal changes in human-dominated landscapes",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.farsys.2025.100173",
+        "title": "Geospatial and geostatistical analysis of land fragmentation and parcel shape indicators for sustainable farm structure in land consolidation",
+        "year": 2026
+      }
+    ],
+    "queries": [
+      "how inheritance rules and partible succession create fragmented field patterns in historical landscapes",
+      "inferring process from spatial pattern in landscape ecology limitations of pattern-based inference",
+      "models of land parcel fragmentation through inheritance and subdivision of farms and parcel size distribution",
+      "stochastic fragmentation process size distribution of fragments power law multiplicative random splitting",
+      "can the fragmentation kernel be uniquely recovered from the observed fragment size distribution inverse problem",
+      "rate of parcel boundary change and persistence of field patterns reconstructed from historical cadastral maps",
+      "equifinality different historical processes produce similar landscape patterns so past cannot be uniquely reconstructed",
+      "origin and geometry of strip fields and open field systems medieval land division inheritance",
+      "agent-based model of land subdivision where individual owner decisions generate emergent parcel patterns of ownership",
+      "inferring generative rules from a single snapshot of a spatial pattern without time series of the process",
+      "persistence and disappearance of medieval field patterns and hedgerows over the twentieth century",
+      "how fast do landscapes change quantifying rates of land-use change in human-dominated landscapes",
+      "statistical distribution of agricultural field and parcel sizes lognormal power law analysis of cadastral mosaics",
+      "similar landscapes can result from different pasts and different landscapes from similar initial conditions landscape trajectories divergence"
+    ],
+    "question": "When a pattern of divided land forms through many small, independent decisions by owners over centuries, which kinds of events and which rates shape the result? How far can the rules of change be inferred from only the final pattern?",
+    "topics": [
+      "Mathematics",
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/when-a-pattern-of-divided-ce27c42d"
+  },
   "/why-is-successful-artificial-spawning-694a3665": {
     "answered_at_utc": "2026-12-25T10:18:50.871Z",
     "first_seen_utc": "2026-12-25T10:38:01Z",
