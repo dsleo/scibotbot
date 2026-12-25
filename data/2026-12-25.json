@@ -7099,6 +7099,78 @@
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-b785fd52"
   },
+  "/verify-4-verbatim-claims-from-c784cef1": {
+    "answered_at_utc": "2026-12-25T20:08:22.838Z",
+    "first_seen_utc": "2026-12-25T20:17:52Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/jp2092847",
+        "title": "Orientational and Motional Narrowing of Solid-State NMR Lineshapes of Uniaxially Aligned Membrane Proteins",
+        "year": 2011
+      },
+      {
+        "doi": "10.1006/jmre.2000.2193",
+        "title": "Atomic Refinement Using Orientational Restraints from Solid-State NMR",
+        "year": 2000
+      },
+      {
+        "doi": "10.1063/1.4803126",
+        "title": "Orphan spin operators enable the acquisition of multiple 2D and 3D magic angle spinning solid-state NMR spectra",
+        "year": 2013
+      },
+      {
+        "doi": "10.1063/1.3622604",
+        "title": "Proton evolved local field solid-state nuclear magnetic resonance using Hadamard encoding: Theory and application to membrane proteins",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.pnmrs.2015.05.001",
+        "title": "Solid-state NMR methods for oriented membrane proteins",
+        "year": 2015
+      },
+      {
+        "doi": "10.1021/jp2092847",
+        "title": "Orientational and Motional Narrowing of Solid-State NMR Lineshapes of Uniaxially Aligned Membrane Proteins",
+        "year": 2011
+      },
+      {
+        "doi": "10.1007/s10858-009-9328-9",
+        "title": "A refinement protocol to determine structure, topology, and depth of insertion of membrane proteins using hybrid solution and solid-state NMR restraints",
+        "year": 2009
+      },
+      {
+        "doi": "10.1002/pro.3248",
+        "title": "Xplor‐NIH for molecular structure determination from NMR and other data sources",
+        "year": 2017
+      },
+      {
+        "doi": "10.1021/acs.jpclett.3c03532",
+        "title": "Using Abundant 1H Polarization to Enhance the Sensitivity of Solid-State NMR Spectroscopy",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jmr.2019.07.006",
+        "title": "A suite of solid-state NMR experiments to utilize orphaned magnetization for assignment of proteins using parallel high and low gamma detection",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "Scaling factor of 2.5 to convert dipolar couplings measured in perpendicular oriented bicelles to parallel orientation order parameter 0.8",
+      "Nevzorov magnetically aligned phospholipid bicelles order parameter membrane protein solid-state NMR perpendicular orientation",
+      "how much does the order parameter of magnetically aligned DMPC/DHPC bicelles reduce the measured chemical shift anisotropy and dipolar couplings of Pf1 coat protein",
+      "why must dipolar couplings measured in perpendicular-oriented flipped bicelles be multiplied by 2.5 to compare with parallel-oriented samples",
+      "Python-based software for structure calculation of membrane proteins from oriented solid-state NMR orientational restraints",
+      "polarization optimized experiments recovering orphan spin operators to enhance sensitivity of solid-state NMR spectra of proteins",
+      "extension of XPLOR-NIH for structure calculation with solid-state NMR orientational restraints of membrane proteins"
+    ],
+    "question": "Verify 4 verbatim claims from Mote et al. (2013), J. Biomol. NMR 57:91-102 (DOI: 10.1007/s10858-013-9766-2, PMC3883141) against their cited primary papers only. Do not open or analyze Mote et al. (2013). For each claim, check the cited DOI below and state Supported, Partially Supported, or Contradicted with exact quotes/numbers. If a cited paper is inaccessible in full, state UNREADABLE IN FULL instead of guessing.\n\n1. \"This factor of 2.5 is a combination of the scaling of anisotropic parameters by 2 in the parallel orientation and a scaling factor of 1.25 to account for bicelle motions (Nevzorov 2011).\"\nCheck Nevzorov (2011), DOI: 10.1021/jp2092847: scaling by 2 in parallel vs perpendicular orientation, and 1.25 bicelle motion factor?\n\n2. \"These inbuilt C++ based modules allow for a faster calculation of structure than the PYTHON based modules (Bertram et al. 2000) we previously used (Shi et al. 2009b) for the structure determination.\"\nCheck Bertram et al. (2000), DOI: 10.1006/jmre.2000.2193: did they develop or use PYTHON-based structure calculation modules?\n\n3. \"As with a microcrystalline preparation of ubiquitin (Gopinath and Veglia 2013), we found that at this contact time, 54% residual polarization is left on 13C (to be used for a 13C-13C DARR experiment) and 34% residual polarization is left on 15N (to be used for a NCO experiment).\"\nCheck Gopinath and Veglia (2013), DOI: 10.1063/1.4803126: 54% residual 13C and 34% residual 15N polarization at 3 ms in ubiquitin?\n\n4. \"Such a strategy has also been demonstrated for the original PELF experiment (Schmidt-Rohr et al. 1994), and enhances sensitivity by > 100% for highly mobile segments in proteins (Gopinath et al. 2011).\"\nCheck Gopinath et al. (2011), DOI: 10.1063/1.3622604: >100% sensitivity enhancement for highly mobile protein segments?",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-c784cef1"
+  },
   "/visual-cryptography-state-of-the-9effda49": {
     "answered_at_utc": "2026-12-25T02:22:09.438Z",
     "first_seen_utc": "2026-12-25T02:26:54Z",
