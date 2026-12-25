@@ -1,4 +1,114 @@
 {
+  "/3d-tetrahedral-elements-for-failure-a66a7d75": {
+    "answered_at_utc": "2026-12-25T00:42:52.292Z",
+    "first_seen_utc": "2026-12-25T00:46:02Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.compgeo.2015.01.002",
+        "title": "A stabilized single-point finite element formulation for three-dimensional dynamic analysis of saturated soils",
+        "year": 2015
+      },
+      {
+        "doi": "10.1002/nme.1187",
+        "title": "F‐bar‐based linear triangles and tetrahedra for finite strain analysis of nearly incompressible solids. Part I: formulation and benchmarking",
+        "year": 2004
+      },
+      {
+        "doi": "10.1002/nag.567",
+        "title": "Upper bound limit analysis using simplex strain elements and second‐order cone programming",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.cma.2003.07.007",
+        "title": "Mixed linear/linear simplicial elements for incompressible elasticity and plasticity",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/j.compgeo.2018.11.010",
+        "title": "Three-dimensional lower bound finite element limit analysis of an anisotropic undrained strength criterion using second-order cone programming",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/s0045-7825(98)00316-8",
+        "title": "Stabilized low-order finite elements for failure and localization problems in undrained soils and foundations",
+        "year": 1999
+      },
+      {
+        "doi": "10.1002/nag.2923",
+        "title": "Low‐order stabilized finite element for the full Biot formulation in soil mechanics at finite strain",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.compgeo.2014.10.004",
+        "title": "Stress-accurate Mixed FEM for soil failure under shallow foundations involving strain localization in plasticity",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.finel.2008.01.003",
+        "title": "A stabilized mixed formulation for finite strain deformation for low-order tetrahedral solid elements",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.cma.2024.117354",
+        "title": "Mixed displacement–pressure formulations and suitable finite elements for multimaterial problems with compressible and incompressible models",
+        "year": 2024
+      },
+      {
+        "doi": "10.1680/geot.12.rl.001",
+        "title": "Geotechnical stability analysis",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.compgeo.2015.07.011",
+        "title": "Three-dimensional slope stability assessment of two-layered undrained clay",
+        "year": 2015
+      },
+      {
+        "doi": "10.1002/nme.3320",
+        "title": "Stabilization of mixed tetrahedral elements at large deformations",
+        "year": 2011
+      },
+      {
+        "doi": "10.1002/nme.2493",
+        "title": "A uniform nodal strain tetrahedron with isochoric stabilization",
+        "year": 2008
+      },
+      {
+        "doi": "10.1002/nme.5337",
+        "title": "F‐bar aided edge‐based smoothed finite element method using tetrahedral elements for finite deformation analysisof nearly incompressible solids",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.oceaneng.2023.115455",
+        "title": "Three-dimensional finite element analysis for uplifting independent helix plate anchor in uniform clay",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Volumetric locking in three-dimensional tetrahedral finite elements for undrained soil failure loads",
+      "F-bar tetrahedral finite element formulation eliminating volumetric locking in nearly incompressible elastoplasticity",
+      "Three-dimensional limit analysis of geotechnical structures using tetrahedral finite elements and second-order cone programming",
+      "nodally integrated tetrahedral element with averaged nodal pressure for incompressible and nearly incompressible material",
+      "Undrained bearing capacity of foundations in three dimensions using finite element limit analysis with tetrahedral mesh and conic programming",
+      "Stabilized low-order finite elements for coupled solid deformation and fluid diffusion using tetrahedral elements for fault zone",
+      "Assessment of volumetric locking in tetrahedral finite elements for undrained bearing capacity limit load of shallow foundations",
+      "Stabilized mixed tetrahedral finite element for non-associated elastoplasticity and strain localization in soils",
+      "A stabilized mixed three-field formulation for stress accurate analysis in porous media with linear tetrahedra",
+      "Numerical performance of low order tetrahedral elements for critical state soil models with undrained volumetric locking",
+      "Average nodal pressure tetrahedral element for incompressible plasticity comparison with mixed formulation",
+      "Large deformation finite element analysis of soil penetration and failure using tetrahedral elements with assumed deformation gradient",
+      "Three-dimensional upper bound limit analysis with quadratic tetrahedral elements and nonlinear programming for soil stability",
+      "Geotechnical stability analysis review of limit analysis finite element formulations and element types",
+      "Stabilized mixed displacement pressure formulation with linear tetrahedral elements for undrained clay bearing capacity three dimensional analysis",
+      "Which finite element formulation should be used for three-dimensional finite element analysis of undrained soil failure with tetrahedral meshes"
+    ],
+    "question": "3D tetrahedral elements for failure loads in soil: the best locking-free formulation today (mixed displacement-pressure, F-bar, stabilised linear elements)",
+    "topics": [
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/3d-tetrahedral-elements-for-failure-a66a7d75"
+  },
   "/does-communism-goes-against-the-70947ec5": {
     "answered_at_utc": "2026-12-25T00:24:42.105Z",
     "first_seen_utc": "2026-12-25T00:25:51Z",
@@ -160,5 +270,98 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/find-all-the-updated-researches-19b78756"
+  },
+  "/verify-4-verbatim-claims-from-2ec1b547": {
+    "answered_at_utc": "2026-12-25T00:37:56.600Z",
+    "first_seen_utc": "2026-12-25T00:46:02Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1371/journal.pone.0025022",
+        "title": "HF-EPR, Raman, UV/VIS Light Spectroscopic, and DFT Studies of the Ribonucleotide Reductase R2 Tyrosyl Radical from Epstein-Barr Virus",
+        "year": 2011
+      },
+      {
+        "doi": "10.1021/j100308a017",
+        "title": "Raman spectroscopic study of the molecular conformation of .alpha.-n-alkyl-.omega.-hydroxyoligo(oxyethylene) surfactants in the solid state",
+        "year": 1987
+      },
+      {
+        "doi": "10.1021/j100308a013",
+        "title": "Collision-induced vibrational energy transfer in small polyatomic molecules",
+        "year": 1987
+      },
+      {
+        "doi": "10.1093/oxfordjournals.jbchem.a132813",
+        "title": "Resonance Raman Study of Flavoenzyme-Inhibitor Charge-Transfer Interactions: Old Yellow Enzyme-Phenol Complexes",
+        "year": 1980
+      },
+      {
+        "doi": "10.1021/j100308a012",
+        "title": "Excited-state absorption spectroscopy of ortho-metalated iridium(III) complexes",
+        "year": 1987
+      },
+      {
+        "doi": "10.1021/bi00437a049",
+        "title": "Pulse radiolytic measurement of redox potentials: the tyrosine and tryptophan radicals",
+        "year": 1989
+      },
+      {
+        "doi": "10.1021/ja0264201",
+        "title": "Structure of a de Novo Designed Protein Model of Radical Enzymes",
+        "year": 2002
+      },
+      {
+        "doi": "10.1021/bi990609g",
+        "title": "De Novo Proteins as Models of Radical Enzymes",
+        "year": 1999
+      },
+      {
+        "doi": "10.1016/j.bbapap.2005.06.005",
+        "title": "How to study proteins by circular dichroism",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/s0021-9258(17)33165-4",
+        "title": "Interaction of phenols with old yellow enzyme. Physical evidence for charge-transfer complexes.",
+        "year": 1976
+      },
+      {
+        "doi": "10.1021/j100308a011",
+        "title": "Further comments on the redox potentials of tryptophan and tyrosine",
+        "year": 1987
+      }
+    ],
+    "queries": [
+      "Sibert beta-hairpin circular dichroism electronic structure of tryptophan and peptide backbone",
+      "Sibert Josowicz Barry 2010 ACS Chemical Biology beta-hairpin peptides circular dichroism",
+      "Sibert Josowicz Barry tryptophan circular dichroism pH dependent beta-hairpin peptide 2007 Journal of the American Chemical Society",
+      "Harriman 1987 one-electron reduction potentials tryptophan Journal of Physical Chemistry",
+      "Proton-coupled electron transfer of tryptophan in a beta-hairpin peptide model of complex I",
+      "De novo proteins as models of radical enzymes tryptophan radical Tommos Dutton",
+      "redox potentials of tryptophan and tyrosine pH dependence deprotonation oxidized radical",
+      "vibrational assignment of phenol and phenolate ring stretching bands hydrogen bonding electrostatic effects",
+      "far infrared and Raman spectroscopy of phenol assignment of ring deformation vibrations normal coordinate analysis",
+      "Further comments on the redox potentials of tryptophan and tyrosine Harriman Journal of Physical Chemistry 1987",
+      "resonance Raman spectra of Old Yellow Enzyme charge transfer complex with phenol flavin",
+      "circular dichroism and Raman spectroscopy of a designed beta-hairpin peptide containing tryptophan proton-coupled electron transfer pH titration",
+      "oxidation potential of tryptophan one-electron oxidation pH dependence neutral tryptophan radical pKa spectroelectrochemistry",
+      "assignment of the negative circular dichroism band near 200 nm of beta-hairpin peptides to amide n pi star transitions",
+      "de novo designed four-helix bundle protein model of radical enzymes stable tryptophan radical Dutton",
+      "De Novo Proteins as Models of Radical Enzymes",
+      "Resonance Raman spectra of the charge transfer complex between Old Yellow Enzyme and pentafluorophenol preliminary report",
+      "Sibert Josowicz Barry ACS Chemical Biology beta-hairpin peptide tryptophan electronic structure circular dichroism spectroscopy",
+      "optical and EPR characterization of a stable tryptophan radical in a de novo designed four-helix bundle protein midpoint potential pH dependence",
+      "R3W three helix bundle de novo protein tryptophan radical redox potential raised above solution value",
+      "Spanget-Larsen vibrational assignment of the infrared and Raman spectra of phenol ground state",
+      "Sibert Josowicz Porcelli Veglia Range Barry tryptophan beta-hairpin peptide proton coupled electron transfer 2007",
+      "Proton-coupled electron transfer in a biomimetic peptide as a model of Complex I",
+      "vibrational spectra of the phenolate anion and phenol C-O stretching frequency dependence on hydrogen bonding and environment"
+    ],
+    "question": "Verify 4 verbatim claims from Pagba et al. (2015), Nat. Commun. 6:10010 (DOI 10.1038/ncomms10010, PMC4686667). Do not read or analyze Pagba et al. (2015) itself; inspect only the cited primary papers below. For each claim, state Supported, Partially Supported, Contradicted, or UNREADABLE IN FULL, quoting exact passages or numbers from the cited paper.\n\n1. \"The characteristic beta-hairpin CD signal has maximum negative ellipticity at 198 nm and arises from the n-pi-star transition of the amide backbone [17,18].\" Check Sibert et al. (2007), J. Am. Chem. Soc. 129:4393-4400 [17] and Sibert, Josowicz and Barry (2010), ACS Chem. Biol. 5:1157-1168 [18] for whether a 198 nm negative CD band is assigned to a beta-hairpin amide n-to-pi-star transition.\n\n2. \"The values obtained at pH 5 and 11 for Peptide M (1.02 +/- 0.02 and 0.72 +/- 0.01 V versus NHE, respectively) were in good agreement with values previously reported for the midpoint potential of tryptophan [28,29].\" Check exact tryptophan midpoint potentials at pH 5 and pH 11 (or pH dependence) in Harriman (1987), J. Phys. Chem. 91:6102-6104 [28] and Tommos et al. (1999), Biochemistry 38:9495-9507 [29].\n\n3. \"The CO band has also been reported to be sensitive to hydrogen bonding and electrostatics [40,41], but a factor that downshifts the frequency of the ring stretching bands has not been successfully modelled until this work.\" Check Spanget-Larsen et al. (2001), J. Am. Chem. Soc. 123:11253-11261 [40] and Tomter et al. (2011), PLoS ONE 6:e25022 [41].\n\n4. \"Precedent is established in previous studies of Old Yellow Enzyme, in which charge transfer between flavin cofactor and phenolic compounds resulted in shifts of phenol Raman bands [43].\" Check Kitagawa et al. (1979), J. Am. Chem. Soc. 101:3376-3378 [43].\n\nIf any cited paper cannot be read in full, output UNREADABLE IN FULL for that item.",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-2ec1b547"
   }
 }
