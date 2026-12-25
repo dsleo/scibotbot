@@ -1296,5 +1296,113 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-956258bb"
+  },
+  "/visual-cryptography-state-of-the-9effda49": {
+    "answered_at_utc": "2026-12-25T02:22:09.438Z",
+    "first_seen_utc": "2026-12-25T02:26:54Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jisa.2019.05.008",
+        "title": "Security analysis and classification of image secret sharing",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s11042-023-15922-9",
+        "title": "Compressed sensing based visually secure multi-secret image encryption-sharing scheme",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11042-024-20426-1",
+        "title": "A comprehensive review of visual cryptography for enhancing high-security applications",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/978-3-030-60036-5_7",
+        "title": "Optically Inspired Cryptography and Cryptanalysis: A Survey and Research Directions",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/tcsvt.2013.2280097",
+        "title": "Random-Grid-Based Visual Cryptography Schemes",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.dsp.2017.08.006",
+        "title": "Contrast-improved visual secret sharing based on random grid for general access structure",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.ins.2014.12.046",
+        "title": "Prevention of cheating in visual cryptography by using coherent patterns",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.dsp.2013.05.014",
+        "title": "Visual secret sharing with cheating prevention revisited",
+        "year": 2013
+      },
+      {
+        "doi": "10.1109/cw49994.2020.00053",
+        "title": "Evaluation Criteria for Visual Cryptography Schemes via Neural Networks",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/ijcnn.2000.861518",
+        "title": "A neural network approach for visual cryptography",
+        "year": 2000
+      },
+      {
+        "doi": "10.1016/j.measurement.2019.03.080",
+        "title": "A new two-level information protection scheme based on visual cryptography and QR code with multiple decryptions",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/jiot.2024.3351988",
+        "title": "STBCIoT: Securing the Transmission of Biometric Images in Customer IoT",
+        "year": 2024
+      },
+      {
+        "doi": "10.1093/comjnl/bxm118",
+        "title": "Visual Cryptography Schemes with Reversing",
+        "year": 2008
+      },
+      {
+        "doi": "10.1007/s11128-022-03821-1",
+        "title": "Visual cryptography based on ghost imaging and Hadamard transform",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/tifs.2017.2750104",
+        "title": "Visual Secret Sharing Schemes Encrypting Multiple Images",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s11042-023-14998-7",
+        "title": "Proactive visual cryptographic schemes for general access structures",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41467-023-37510-z",
+        "title": "Meta-optics empowered vector visual cryptography for high security and rapid decryption",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Visual cryptography state of the art secret sharing schemes for images",
+      "a comprehensive survey of visual cryptography schemes and their applications",
+      "random grid based visual secret sharing without pixel expansion contrast improvement",
+      "cheating prevention and authentication in visual secret sharing schemes verifiable shares",
+      "deep learning and neural network approaches to visual cryptography and secret image sharing",
+      "visual cryptography schemes for cloud computing IoT security and QR code authentication applications",
+      "XOR-based visual cryptography with reversing operation and perfect reconstruction of secret image",
+      "lower bounds on pixel expansion and optimal contrast for visual cryptography schemes general access structures",
+      "meta-optics and metasurface based vector visual cryptography with polarization and wavelength multiplexing for anti-counterfeiting"
+    ],
+    "question": "Visual cryptography: state of the art",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/visual-cryptography-state-of-the-9effda49"
   }
 }
