@@ -710,6 +710,121 @@
     ],
     "url": "https://sci-bot.ru/does-communism-goes-against-the-70947ec5"
   },
+  "/embedded-retaining-walls-benchmark-deflection-d816cee9": {
+    "answered_at_utc": "2026-12-25T02:56:03.052Z",
+    "first_seen_utc": "2026-12-25T02:56:42Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1680/geot.2002.52.2.89",
+        "title": "Centrifuge model tests on embedded retaining walls supported by earth berms",
+        "year": 2002
+      },
+      {
+        "doi": "10.1088/1757-899x/652/1/012018",
+        "title": "Deformation of cantilever foundation pit engineering in sand ground: centrifuge model test",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/0266-352x(89)90014-1",
+        "title": "Finite element analysis of a centrifuge model of a retaining wall embedded in a heavily overconsolidated clay",
+        "year": 1989
+      },
+      {
+        "doi": "10.1520/gtj20160022",
+        "title": "Field Measurements and Design Optimization of Diaphragm Walls",
+        "year": 2017
+      },
+      {
+        "doi": "10.1680/geot.8.p.147",
+        "title": "Embedded cantilever retaining walls in sand",
+        "year": 2010
+      },
+      {
+        "doi": "10.1680/jgeot.20.p.041",
+        "title": "Sand deformation mechanisms mobilised with active retaining wall movement",
+        "year": 2022
+      },
+      {
+        "doi": "10.1680/igeng.1995.27279",
+        "title": "COMPARISON OF THE MEASURED AND COMPUTED PERFORMANCE OF A PROPPED BORED PILE RETAINING WALL AT WALTHAMSTOW. DISCUSSION.",
+        "year": 1995
+      },
+      {
+        "doi": "10.1680/geot.1989.39.4.701",
+        "title": "Behaviour of a propped embedded retaining wall at Bell Common Tunnel in the longer term",
+        "year": 1989
+      },
+      {
+        "doi": "10.1680/jphmg.19.00008",
+        "title": "Deflection and failure of high-stiffness cantilever retaining wall embedded in soft rock",
+        "year": 2021
+      },
+      {
+        "doi": "10.1680/igeng.1998.30472",
+        "title": "INVESTIGATION OF RETAINING WALL INSTALLATION AND PERFORMANCE USING CENTRIFUGE MODELLING TECHNIQUES.",
+        "year": 1998
+      },
+      {
+        "doi": "10.1007/s10706-024-02912-3",
+        "title": "Experimental Study on Deformation and Passive Earth Pressure Behind Cantilever Pile Retaining Walls in Narrow Excavations",
+        "year": 2024
+      },
+      {
+        "doi": "10.1680/ijpmg.2004.040202",
+        "title": "Physical modelling of a cantilever wall",
+        "year": 2004
+      },
+      {
+        "doi": "10.1007/s11440-023-01926-0",
+        "title": "Exploration of maximum wall deflection and stability for deep excavation in loose to medium-dense sand",
+        "year": 2023
+      },
+      {
+        "doi": "10.1680/ijpmg.2004.040202",
+        "title": "Physical modelling of a cantilever wall",
+        "year": 2004
+      },
+      {
+        "doi": "10.1139/t11-037",
+        "title": "Numerical simulation of an instrumented cantilever retaining wall",
+        "year": 2011
+      },
+      {
+        "doi": "10.1680/ijpmg.2006.060201",
+        "title": "Ground settlement and wall deformation from a large scale model test on a single strutted sheet pile wall in sand",
+        "year": 2006
+      },
+      {
+        "doi": "10.1680/geot.1998.48.4.569",
+        "title": "Effect of berms on sheet-pile wall behaviour",
+        "year": 1998
+      }
+    ],
+    "queries": [
+      "centrifuge model tests of cantilever embedded retaining walls in sand with measured wall deflection and bending moment profiles",
+      "DGGT numerical benchmark exercise excavation retaining wall Schweiger measured deflection",
+      "Bolton Powrie centrifuge modelling of in-situ walls retaining overconsolidated clay measured wall movements bending moments",
+      "field measurements of diaphragm wall deflections and bending moments in a deep excavation case history with soil parameters and construction stages",
+      "propped embedded retaining wall in sand centrifuge model test with measured wall deflection and bending moment profile and earth pressures",
+      "comparison of predicted and observed deflections of deep excavations in sand for numerical benchmark validation with full input data",
+      "Walthamstow prestressed concrete diaphragm wall field case history measured deflections bending moments London clay",
+      "comparison of constitutive models for numerical prediction of a deep excavation in sand measured diaphragm wall deflection benchmark",
+      "centrifuge tests on propped and cantilever model retaining walls in sand King Bransby Milligan behaviour flexible walls",
+      "German geotechnical society working group numerical benchmark exercise excavation retaining wall blind prediction measured data",
+      "full-scale lateral load test on a cantilever sheet pile wall in sand with measured deflection and bending moment used as numerical benchmark",
+      "large-scale experiment cantilever sheet pile wall in sand measured wall deflection profile bending moment earth pressure validation",
+      "modelling of cantilever and propped retaining walls in sand in a geotechnical centrifuge measured bending moments deflection profiles Cambridge",
+      "inclinometer measured wall deflection profile during cantilever stage of excavation in sand rotation about a pivot point near the toe maximum movement at top of wall",
+      "Schweiger results from numerical benchmark exercises in geotechnics excavation retaining wall prescribed input parameters",
+      "benchmarking finite element predictions against observed cantilever stage wall deflections and bending moments for a sheet pile wall embedded in sand with seepage"
+    ],
+    "question": "Embedded retaining walls - benchmark deflection data\n   Published cantilever and propped embedded walls (sheet pile or diaphragm) with measured or\n   benchmark wall deflection profiles and bending moments: centrifuge tests (e.g. Bolton & Powrie\n   1987/1988, King 1995), well-instrumented field cases, and numerical benchmark exercises (e.g.\n   the German DGGT/Schweiger excavation benchmarks). We need full input data (geometry, soil\n   parameters, construction stages, water) and the measured profiles, to settle whether the top or\n   the toe of a cantilever wall in sand moves most.\n   Already held: Schweiger (nd) Results from numerical benchmark exercises in geotechnics; Simpson &\n   Powrie 2001; CIRIA C760; Day & Potts 1994.",
+    "topics": [
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/embedded-retaining-walls-benchmark-deflection-d816cee9"
+  },
   "/exhaustive-literature-inventory-groundwater-salinization-14847d86": {
     "answered_at_utc": "2026-12-25T01:03:26.305Z",
     "first_seen_utc": "2026-12-25T01:16:31Z",
@@ -1064,6 +1179,78 @@
       "Law"
     ],
     "url": "https://sci-bot.ru/history-of-the-struggles-over-9da1249b"
+  },
+  "/how-do-the-physical-models-5e5836e6": {
+    "answered_at_utc": "2026-12-25T02:49:53.350Z",
+    "first_seen_utc": "2026-12-25T02:56:42Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1139/cgj-2015-0231",
+        "title": "Three-dimensional effects in low-strain integrity testing of piles: analytical solution",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.compgeo.2020.103916",
+        "title": "Wave reflection characteristics at the pile tip-soil interface under low strain dynamic condition",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.soildyn.2023.108011",
+        "title": "Semi-analytical study of defective pile-beam systems under transient excitation: Implications for low-strain testing",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jsv.2017.02.037",
+        "title": "Analytical solution for the dynamic response of a pile with a variable-section interface in low-strain integrity testing",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.oceaneng.2019.106627",
+        "title": "Detection sensitivity analysis of pipe pile defects during low-strain integrity testing",
+        "year": 2019
+      },
+      {
+        "doi": "10.1002/nag.2122",
+        "title": "Study on low‐strain integrity testing of pipe‐pile using the elastodynamic finite integration technique",
+        "year": 2012
+      },
+      {
+        "doi": "10.1680/jgeot.16.t.040",
+        "title": "Three-dimensional propagation of waves in piles during low-strain integrity tests",
+        "year": 2018
+      },
+      {
+        "doi": "10.1061/40743(142)12",
+        "title": "A Quality and Safety Issue for Cast-in-Place Piles - 25 Years of Experience with Low-Strain Integrity Testing in Germany: From Scientific Peculiarity to Day-to-Day Practice",
+        "year": 2004
+      },
+      {
+        "doi": "10.1061/(asce)em.1943-7889.0001841",
+        "title": "Analytical Study of Employing Low-Strain Lateral Pile Integrity Test on a Defective Extended Pile Shaft",
+        "year": 2020
+      },
+      {
+        "doi": "10.1061/9780784481578.053",
+        "title": "Recommendations on Two Acceleration Measurements with Low Strain Integrity Test",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "physical models used to interpret low-strain pile integrity test dynamic response and identify impedance variations in piles",
+      "one-dimensional wave propagation model interpretation of pile integrity test reflection coefficient impedance defect limitations soil damping",
+      "pile integrity testing low-strain reflected wave numerical simulation identification of pile defects and limitations",
+      "inverse analysis and apparent wave velocity for detecting gradual cross-sectional and material property defects in piles using low-strain testing",
+      "elastodynamic finite integration technique study on low-strain integrity testing of pipe piles",
+      "non-uniqueness and uncertainty in identifying pile defects from low-strain integrity test signals inverse problem",
+      "interpretation of low strain pile integrity test signals defect depth severity assessment reliability and practical limitations"
+    ],
+    "question": "How do the physical models used to interpret the dynamic responses from a PIT (Pile Integrity Test) influence the identification of impedance variations in piles, and what are the limitations of the inferences derived from these models?",
+    "topics": [
+      "Physics",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/how-do-the-physical-models-5e5836e6"
   },
   "/i-am-asking-in-communism-a1727c68": {
     "answered_at_utc": "2026-12-25T02:44:30.106Z",
