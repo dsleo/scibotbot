@@ -3656,6 +3656,96 @@
     ],
     "url": "https://sci-bot.ru/i-want-to-learn-about-d16db378"
   },
+  "/ic-tamper-detection-dfd3b03e": {
+    "answered_at_utc": "2026-12-25T19:56:41.304Z",
+    "first_seen_utc": "2026-12-25T19:57:44Z",
+    "lang": "tr",
+    "papers": [
+      {
+        "doi": "10.1109/cicc.2019.8780386",
+        "title": "On-Chip Physical Attack Protection Circuits for Hardware Security : Invited Paper",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/hst47167.2019.9032955",
+        "title": "Hardware Based Detection, Recovery, and Tamper Evident Concept to Protect from Control Flow Violations in Embedded Processing",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/tcad.2019.2944580",
+        "title": "Robust Secure Shield Architecture for Detection and Protection Against Invasive Attacks",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/siitme47687.2019.8990877",
+        "title": "Protecting the Secrets: Advanced Technique for Active Tamper Detection Systems",
+        "year": 2019
+      },
+      {
+        "doi": "10.1063/5.0038773",
+        "title": "A machine learning method for hardware Trojan detection on real chips",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/eit60633.2024.10609912",
+        "title": "Hardware Trojan Detection employing Machine Learning, Physical Unclonable Functions and Side Channel Analysis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/comcas58210.2024.10666234",
+        "title": "Enhancing EMI-Packaging to Protect Against Fault Injection and Side-Channel Attacks",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/bliss.2008.27",
+        "title": "Tamper Protection for Security Devices",
+        "year": 2008
+      },
+      {
+        "doi": "10.1109/tcad.2023.3322623",
+        "title": "DELFINES: Detecting Laser Fault Injection Attacks via Digital Sensors",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/asianhost.2016.7835565",
+        "title": "On-chip substrate-bounce monitoring for laser-fault countermeasure",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/ted.2019.2909558",
+        "title": "Demonstration of a Passive IC Tamper Sensor Based on an Exposed Floating Gate Device in a Standard Logic Process",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/asianhost.2018.8607159",
+        "title": "A Comprehensive Analysis on Vulnerability of Active Shields to Tilted Microprobing Attacks",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/tcad.2019.2952133",
+        "title": "A Physical Design Flow Against Front-Side Probing Attacks by Internal Shielding",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/jproc.2014.2335155",
+        "title": "A Primer on Hardware Security: Models, Methods, and Metrics",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "Integrated circuit tamper detection and prevention for hardware security",
+      "active shield and tamper detection circuit design for cryptographic chips against physical probing",
+      "machine learning based hardware Trojan detection in integrated circuits using side-channel analysis",
+      "tamper-evident packaging and anti-tamper sensor systems for electronic devices protection",
+      "on-chip sensors for detecting laser fault injection and electromagnetic fault injection attacks on secure integrated circuits",
+      "physical unclonable function based tamper detection and device authentication against IC counterfeiting and recycling"
+    ],
+    "question": "ic tamper detection",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/ic-tamper-detection-dfd3b03e"
+  },
   "/if-someone-is-37-years-036b8726": {
     "answered_at_utc": "2026-12-25T03:11:56.433Z",
     "first_seen_utc": "2026-12-25T03:17:01Z",
@@ -7116,6 +7206,91 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/visual-cryptography-state-of-the-9effda49"
+  },
+  "/vividness-childhood-attention-83c38634": {
+    "answered_at_utc": "2026-12-25T19:50:59.091Z",
+    "first_seen_utc": "2026-12-25T19:57:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.concog.2024.103766",
+        "title": "Attention control mediates the relationship between mental imagery vividness and emotion regulation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.neubiorev.2024.105819",
+        "title": "Phantasia, aphantasia, and hyperphantasia: Empirical data and conceptual considerations",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.dcn.2013.02.004",
+        "title": "Mental imagery, emotion and psychopathology across child and adolescent development",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.concog.2024.103749",
+        "title": "Aphantasia and autism: An investigation of mental imagery vividness",
+        "year": 2024
+      },
+      {
+        "doi": "10.2466/pms.1999.89.2.471",
+        "title": "Image Control from Childhood to Adolescence",
+        "year": 1999
+      },
+      {
+        "doi": "10.3389/fpsyg.2019.02034",
+        "title": "Mental Images and School Learning: A Longitudinal Study on Children",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.jecp.2021.105367",
+        "title": "The link between mind wandering and learning in children",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.cortex.2022.06.011",
+        "title": "Visual imagery vividness declines across the lifespan",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.cogdev.2018.03.003",
+        "title": "Episodic memory in middle childhood: Age, brain electrical activity, and self-reported attention",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.ecresq.2017.11.004",
+        "title": "The role of executive functions in accessing specific autobiographical memories in 3- to 6- year-olds",
+        "year": 2018
+      },
+      {
+        "doi": "10.1146/annurev-devpsych-121318-085114",
+        "title": "Early Development of Visual Attention: Change, Stability, and Longitudinal Associations",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.ijchp.2025.100616",
+        "title": "Differential diagnosis between maladaptive daydreaming and ADHD: Immersive daydreaming is not simply inattention",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "How does childhood attention relate to the vividness of mental imagery in adulthood?",
+      "Are ADHD symptoms associated with reduced vividness of mental imagery?",
+      "How does the vividness of mental imagery develop in children and relate to attentional abilities?",
+      "How do children with attention-deficit/hyperactivity disorder perform on episodic memory and future thinking tasks requiring mental imagery?",
+      "Does visual imagery vividness predict performance on attention tasks in children and adolescents?",
+      "How does mental imagery ability relate to children's attention and academic performance in the classroom?",
+      "Is vivid mental imagery involved in mind wandering and attention lapses in children and adults?",
+      "How does imagery vividness change with age from childhood to adulthood and is eidetic imagery present in children?",
+      "Does maintaining a vivid mental image require attentional resources and interfere with concurrent perceptual attention tasks?",
+      "Does attentional control in childhood predict the specificity and vividness of autobiographical memories later in development?",
+      "Do children with ADHD show differences in visual imagination, imagery ability or daydreaming compared with typically developing peers?"
+    ],
+    "question": "vividness & childhood attention",
+    "topics": [
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/vividness-childhood-attention-83c38634"
   },
   "/what-are-good-thesis-statements-e960289a": {
     "answered_at_utc": "2026-12-25T12:18:30.445Z",
