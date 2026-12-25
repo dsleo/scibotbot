@@ -8342,6 +8342,69 @@
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-a6653c60"
   },
+  "/verify-4-verbatim-claims-from-b5e47331": {
+    "answered_at_utc": "2026-12-25T22:34:19.962Z",
+    "first_seen_utc": "2026-12-25T22:38:45Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/ja065536k",
+        "title": "High-Resolution 2D NMR Spectroscopy of Bicelles To Measure the Membrane Interaction of Ligands",
+        "year": 2007
+      },
+      {
+        "doi": "10.1021/ja910807e",
+        "title": "Proton-Evolved Local-Field Solid-State NMR Studies of Cytochrome b5 Embedded in Bicelles, Revealing both Structural and Dynamical Information",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.jmr.2009.10.007",
+        "title": "1H–13C hetero-nuclear dipole–dipole couplings of methyl groups in stationary and magic angle spinning solid-state NMR experiments of peptides and proteins",
+        "year": 2010
+      },
+      {
+        "doi": "10.1021/ja903999g",
+        "title": "High Resolution Heteronuclear Correlation NMR Spectroscopy of an Antimicrobial Peptide in Aligned Lipid Bilayers: Peptide−Water Interactions at the Water−Bilayer Interface",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.jmr.2007.06.004",
+        "title": "High-resolution heteronuclear correlation spectroscopy in solid state NMR of aligned samples",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.jmr.2009.08.006",
+        "title": "High-resolution local field spectroscopy with internuclear correlations",
+        "year": 2009
+      },
+      {
+        "doi": "10.1021/ja061153a",
+        "title": "A High-Resolution Solid-State NMR Approach for the Structural Studies of Bicelles",
+        "year": 2006
+      },
+      {
+        "doi": "10.1021/ja045631y",
+        "title": "High-Resolution NMR Spectroscopy of Membrane Proteins in Aligned Bicelles",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/j.jmr.2006.10.004",
+        "title": "Sensitivity and resolution enhancement in solid-state NMR spectroscopy of bicelles",
+        "year": 2007
+      }
+    ],
+    "queries": [
+      "Proton-evolved local field PELF pulse sequence for measuring a broad range of heteronuclear dipolar couplings in magnetically aligned membrane protein samples",
+      "comparison of homonuclear decoupling sequences and cross-polarization schemes in proton-evolved local field experiments measuring weak and strong N-H dipolar couplings",
+      "measuring weak 15N-1H dipolar couplings in magnetically aligned lipid bicelles with proton detected local field experiments and application to membrane peptides"
+    ],
+    "question": "Verify 4 verbatim claims from Gopinath, Mote and Veglia (2011), J. Chem. Phys. 135:074503 (DOI: 10.1063/1.3622604, PMC3172034) against their cited primary papers only. Do not open or analyze Gopinath et al. (2011). For each claim, check the cited DOI(s) below and state Supported, Partially Supported, or Contradicted with exact quotes/numbers. If a cited paper is inaccessible in full, state UNREADABLE IN FULL instead of guessing.\n\n1. \"First, the PELF is less demanding in terms of RF power for the low-gamma nuclei, since it has only one refocusing pi pulse on the S spin during the t1 dipolar evolution period [28,29].\"\nCheck Dvinskikh et al. (2007), DOI: 10.1021/ja065536k: does it report PELF/PDLF uses only one refocusing pi pulse on the S spin during t1 and is less RF-demanding on low-gamma nuclei?\n\n2. \"Recently, Ramamoorthy and co-workers reported an elegant application of the PELF pulse scheme to analyze the topology and dynamics of single-pass membrane proteins oriented in magnetically aligned lipid bicelles [18].\"\nCheck Soong et al. (2010), DOI: 10.1021/ja910807e: did they apply PELF to a single-pass membrane protein in magnetically aligned bicelles?\n\n3. \"Parallel studies demonstrated the utility of the PELF pulse sequence to detect 13C-1H dipolar couplings of membrane proteins and lipid bilayers [30].\"\nCheck Wu, Das and Opella (2010), DOI: 10.1016/j.jmr.2009.10.007: did they use PELF to detect 13C-1H dipolar couplings of membrane proteins and lipid bilayers?\n\n4. \"Although, several groups have optimized the performance of the PELF experiment [31,32], varying homonuclear decoupling schemes during t1 and cross-polarization schemes during the mixing period, the main drawback of the experiment remains the strong dependence of the peak intensities on the DC values and mixing period used.\"\nCheck Fu et al. (2009), DOI: 10.1021/ja903999g and Fu et al. (2007), DOI: 10.1016/j.jmr.2007.06.004: did either study optimize the PELF experiment?",
+    "topics": [
+      "Chemistry",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-b5e47331"
+  },
   "/verify-4-verbatim-claims-from-b785fd52": {
     "answered_at_utc": "2026-12-25T16:13:59.467Z",
     "first_seen_utc": "2026-12-25T16:55:28Z",
