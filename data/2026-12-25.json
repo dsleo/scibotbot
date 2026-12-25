@@ -544,6 +544,130 @@
     ],
     "url": "https://sci-bot.ru/can-mathematics-popularization-storytelling-or-d9807d01"
   },
+  "/context-7zipwinrarconversion-build-week-areas-76265718": {
+    "answered_at_utc": "2026-12-25T09:13:15.210Z",
+    "first_seen_utc": "2026-12-25T09:18:32Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/icecct.2017.8117850",
+        "title": "Modern lossless compression techniques: Review, comparison and analysis",
+        "year": 2017
+      },
+      {
+        "doi": "10.1002/cpe.6465",
+        "title": "Characterization of data compression across CPU platforms and accelerators",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/ipdpsw.2019.00042",
+        "title": "Parallel Decompression of Gzip-Compressed Files and Random Access to DNA Sequences",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/dessert65323.2024.11122181",
+        "title": "Analysis of Archive Formats applicability for practical use: Comparison of Compression",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/cinti-macro49179.2019.9105260",
+        "title": "Comparison of Source Code Storage Methods",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/icpp.2016.35",
+        "title": "Massively-Parallel Lossless Data Decompression",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/access.2024.3416690",
+        "title": "Integrity Check Value, Are You a Spy? Information Leakage Attack on Archive Formats",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/dcc.2016.51",
+        "title": "Quick Access to Compressed Data in Storage Systems",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/icidca66325.2025.11280361",
+        "title": "Bridging the Gap Between Traditional and Contemporary Compression Algorithms: Analytical Insights from LZ77 to Zstandard",
+        "year": 2025
+      },
+      {
+        "doi": "10.3390/a10010021",
+        "title": "Concurrent vs. Exclusive Reading in Parallel Decoding of LZ-Compressed Files",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/s43588-021-00167-z",
+        "title": "Advancing data compression via noise detection",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/dcc.1997.582019",
+        "title": "A corpus for the evaluation of lossless compression algorithms",
+        "year": null
+      },
+      {
+        "doi": "10.1049/iet-ifs.2012.0192",
+        "title": "Antivirus performance characterisation: system‐wide view",
+        "year": 2013
+      },
+      {
+        "doi": "10.1145/1030083.1030095",
+        "title": "Attacking and repairing the winZip encryption scheme",
+        "year": 2004
+      },
+      {
+        "doi": "10.1145/2788401",
+        "title": "Crash consistency",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/ipdps.2009.5161029",
+        "title": "Small-file access in parallel file systems",
+        "year": 2009
+      },
+      {
+        "doi": "10.1109/dcc.2013.65",
+        "title": "Random Extraction from Compressed Data - A Practical Study",
+        "year": 2013
+      },
+      {
+        "doi": "10.1109/dcc.2014.66",
+        "title": "A Fast Implementation of Deflate",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "A comprehensive benchmark comparing modern lossless compression algorithms such as Zstandard, LZMA, LZ4, and Deflate on real-world file corpora in terms of compression ratio and speed.",
+      "Zstandard compression performance evaluation on diverse real-world datasets compared with gzip and xz in compression ratio and throughput.",
+      "Parallel decompression and verification of gzip and Deflate streams using multiple CPU cores with bounded memory.",
+      "How LZMA dictionary size and match finder parameters affect compression ratio, memory usage, and compression speed.",
+      "Benchmark analysis of 7-Zip LZMA compression with different dictionary sizes and memory limits for archival storage.",
+      "Performance overhead of creating many small files on NTFS and the cost of file system metadata operations.",
+      "Bounded-memory parallel compression and decompression pipelines that overlap disk I/O with worker threads and use fixed buffer pools.",
+      "Integrity verification of compressed archives using checksums and detection of corrupted or forged data.",
+      "Compression and integrity verification of optical disc images, including disc image formats and verification against cue sheets.",
+      "Random access indexing and selective decompression of individual entries in compressed archives without decompressing the whole archive.",
+      "Trade-offs between compression level, memory consumption, and throughput in Zstandard and LZ4 for storage and backup systems.",
+      "Parallel decoding of independently compressed xz and LZMA2 blocks for faster multi-core decompression.",
+      "Fast detection of incompressible data and selective skipping of already compressed files during archiving or backup compression.",
+      "Design of reproducible benchmark corpora for evaluating lossless compression on realistic file collections and workloads.",
+      "Performance overhead of on-access antivirus scanning during bulk file writes and how to mitigate it.",
+      "Comparing asynchronous overlapped I/O with worker thread pools for high-throughput file processing on Windows.",
+      "Security analysis of ZIP encryption including the legacy PKZIP cipher and WinZip AES, and compatibility issues for password-protected archives.",
+      "Crash consistency and recovery for archive writes when a removable drive is disconnected during an update.",
+      "What is the effect of increasing dictionary size on LZMA compression efficiency and memory requirements?",
+      "Highly optimized Deflate implementation with fast compression and decompression compared to zlib."
+    ],
+    "question": "Context: 7zip/WinRAR/conversion build week areas to research in terms of cutting edge information/research competitors (zstandard, etc.) have yet to use, implement in their tools that I could in mine to edge them out. Week areas: NTFS small-file creation cost; Windows Defender real-time scanning of bulk writes; overlapped I/O vs thread pool, high memory use streaming the zip central directory; compact name tables, slow fetching one item from an archive and read only what one entry needs; stop early, Memory in general unpacking and testing, bounded windows and buffer pools; memory use per thread; a low-memory switch as default on small machines, tar.xz and tar.gz parallel xz block decoding; gzip verification with several cores, RVZ junk-data handling and zstd settings; libdeflate-style fast Deflate in Rust; LZ4 for ZSO, memory queue depth per thread in the packer; LZMA dictionary size vs ratio; memory cap tied to free RAM, packing cartridge games, forged checksum with no cue file (needs extra structural checks for disc images), unpacking password-protected zip (AES and old), 7z and RAR; over 4 GB; a million entries (unpacking); RAR4; split volumes, already-packed files; plain tar; single .gz, .xz, .zst, .bz2; several archives at once; changing an archive (add, replace, delete); recovery data (time and share mended); stick pulled out mid-write,  a lawful test corpus from real data/dumps and files not maked-up test data; how ratios and speed differ on real data One shared Cargo workspace for both sister programs (my tool has two apps for different market uses).",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/context-7zipwinrarconversion-build-week-areas-76265718"
+  },
   "/could-you-please-look-into-06865fd3": {
     "answered_at_utc": "2026-12-25T08:54:22.230Z",
     "first_seen_utc": "2026-12-25T08:58:15Z",
@@ -808,6 +932,98 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/dialysis-cure-9c69cc77"
+  },
+  "/do-sea-current-patterns-affect-edf38d52": {
+    "answered_at_utc": "2026-12-25T09:16:49.624Z",
+    "first_seen_utc": "2026-12-25T09:18:32Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/s0990-7440(00)86639-5",
+        "title": "Clearance rate responses of Mediterranean mussels, Mytilus galloprovincialis, to variations in the flow, water temperature, food quality and quantity",
+        "year": 1999
+      },
+      {
+        "doi": "10.1007/s41208-023-00559-0",
+        "title": "Effect of Water Flow Rate on Nursing Spat Mussels, Mytilus galloprovincialis (Lamarck, 1819)",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/maec.12244",
+        "title": "Shell‐shape and morphometric variability in <scp>M</scp>ytilus galloprovincialis from micro‐tidal environments: responses to different hydrodynamic drivers",
+        "year": 2015
+      },
+      {
+        "doi": "10.3390/hydrology8030105",
+        "title": "The Role of Hydrodynamics on the Sustainable Mussels’ Culture Activity. The Case of the Chalastra Basin (NW Gulf of Thessaloniki)",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.seares.2011.04.009",
+        "title": "Modelling growth variability in longline mussel farms as a function of stocking density and farm design",
+        "year": 2011
+      },
+      {
+        "doi": "10.1086/bblv228n1p39",
+        "title": "Within-Site Variation of Growth Rates and Terminal Sizes in Mytilus californianus Along Wave Exposure and Tidal Gradients",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.aquaculture.2020.735179",
+        "title": "Rethinking suspended mussel-farming modelling: Combining hydrodynamic and bio-economic models to support integrated aquaculture management",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.ocecoaman.2015.05.011",
+        "title": "Effective mussel-farming governance in Greece: Testing the guidelines through models, to evaluate sustainable management alternatives",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.ecss.2009.01.029",
+        "title": "An individual-based population dynamic model for estimating biomass yield and nutrient fluxes through an off-shore mussel (Mytilus galloprovincialis) farm",
+        "year": 2009
+      },
+      {
+        "doi": "10.3389/fmars.2019.00753",
+        "title": "Enhanced Growth Rates of the Mediterranean Mussel in a Coastal Lagoon Driven by Groundwater Inflow",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/24750263.2020.1818856",
+        "title": "Determination of the growth performance of Mytilus galloprovincialis in nets at Gökçeada Island",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/0044-8486(95)01139-0",
+        "title": "Growth of mussels (Mytilus edulis galloprovincialis) on cultivation rafts: influence of seed source, cultivation site and phytoplankton availability",
+        "year": 1995
+      },
+      {
+        "doi": "10.1007/s11356-014-3265-1",
+        "title": "Dynamic energy budget model: a monitoring tool for growth and reproduction performance of Mytilus galloprovincialis in Bizerte Lagoon (Southwestern Mediterranean Sea)",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.marenvres.2025.107321",
+        "title": "Assessing and modeling the dynamics and persistence of mussels in rocky-shore microhabitats",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "How do sea current patterns and water flow velocity affect growth of Mediterranean mussels Mytilus galloprovincialis in Mediterranean aquaculture sites?",
+      "Do hydrodynamic conditions and current speed influence growth and condition of mussels cultivated on longlines in Mediterranean coastal farms?",
+      "Spatial variability of growth of Mediterranean mussels within suspended culture farms related to seston depletion and current speed in the Adriatic and Mediterranean",
+      "How do flow speed and wave exposure affect shell growth rate and condition index of Mytilus mussels in flume experiments and field transplantations",
+      "Combining hydrodynamic and bio-economic models of suspended mussel farming in Thermaikos Gulf Greece to predict growth and production",
+      "Individual-based model estimating biomass yield and growth of Mytilus galloprovincialis in an offshore mussel farm in the Adriatic Sea",
+      "Mussel growth in a Mediterranean lagoon in relation to water renewal, residence time and phytoplankton supply, modelling approach"
+    ],
+    "question": "Do sea current patterns affect Mediterranean mussel growth in Mediterranean",
+    "topics": [
+      "Earth science",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/do-sea-current-patterns-affect-edf38d52"
   },
   "/does-communism-goes-against-the-70947ec5": {
     "answered_at_utc": "2026-12-25T00:24:42.105Z",
