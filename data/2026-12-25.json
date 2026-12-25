@@ -188,6 +188,68 @@
     ],
     "url": "https://sci-bot.ru/does-communism-goes-against-the-70947ec5"
   },
+  "/exhaustive-literature-inventory-groundwater-salinization-14847d86": {
+    "answered_at_utc": "2026-12-25T01:03:26.305Z",
+    "first_seen_utc": "2026-12-25T01:16:31Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.gsd.2022.100790",
+        "title": "Sources, spatio-temporal distribution and depth variations in groundwater salinity of the semi-arid Rohtak district, Haryana, India",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s10653-025-02961-4",
+        "title": "From Aravalli hills to Thar sands: assessing groundwater quality dynamics and chemical contaminant trends across Rajasthan’s hydrogeological spectrum",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s12665-024-11758-0",
+        "title": "Hydrochemical insights of groundwater for drinking, agriculture and potential nitrate threats in a part of Western India",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10661-024-12533-1",
+        "title": "Geochemical processes, salinity sources and utility characterization of groundwater in a semi-arid region of Iraq through geostatistical and isotopic techniques",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s12665-023-11022-x",
+        "title": "Assessment of inland salinity in a hard rock aquifer of south India",
+        "year": 2023
+      },
+      {
+        "doi": "10.3390/w13050617",
+        "title": "Role of Ion Chemistry and Hydro-Geochemical Processes in Aquifer Salinization—A Case Study from a Semi-Arid Region of Haryana, India",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s12517-024-11934-3",
+        "title": "Appraisal of hydrogeochemical and quality of groundwater in the Banas river basin in North West India",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s12517-023-11396-z",
+        "title": "Conceptualization of the recent change in groundwater quality of the shallow aquifer of the hydrocarbon-rich Barmer sedimentary basin, Rajasthan, India",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "What controls groundwater salinity in semi-arid hard-rock and alluvial aquifers in western India?",
+      "Using stable isotopes and ionic ratios to identify geogenic and anthropogenic sources of groundwater salinity in Rajasthan",
+      "Groundwater quality and hydrogeochemistry of Pali district western Rajasthan fluoride nitrate salinity",
+      "Evaporite dissolution and evaporative concentration as sources of saline groundwater in the Thar Desert alluvial aquifers",
+      "Inland salinity in hard rock aquifer caused by overexploitation and irrigation return flow in semi-arid India",
+      "Role of ion chemistry and hydrogeochemical processes in aquifer salinization of semi-arid Haryana and western Delhi alluvial plains",
+      "Luni river basin groundwater salinity geochemistry western Rajasthan Pali Nagaur Jodhpur",
+      "Groundwater quality and salinity in the Barmer sedimentary basin of western Rajasthan"
+    ],
+    "question": "# Exhaustive Literature Inventory: Groundwater Salinization\n## Research Title\n**Deciphering the Geogenic and Anthropogenic Controls on Groundwater Salinization in a Semi-Arid Hard-Rock and Alluvial \n## 1. Main Objective\n\nConduct an exhaustive search of peer-reviewed scientific research papers relevant to the proposed research topic.\nThe primary objective is to identify **all relevant research articles indexed in Scopus**, examine their full texts wherever accessible, and prepare a detailed paper-wise literature review.\nDo not provide only a general literature review. I specifically require a comprehensive list of individual research papers, with a separate scientific summary and research-gap assessment for every \nProvide the final output in this exact sequence:\n\nComplete list of identified peer-reviewed research papers.\n\nIndividual summary of every paper.\n\nThematic classification of papers.\n\nCritical comparison of research methods and findings.\n\nDetailed research-gap matrix.\n\nSpecial review of Pali and western Rajasthan studies.\n\nIdentification of research questions already addressed by previous studies.\n\nIdentification of confirmed and potential research gaps.\n\nFinal novelty assessment for the proposed Pali study.\n\nVerified bibliography with DOI links.\n\n11. Mandatory Quality Requirements\n\nEvery paper must be an authentic publication.\n\nProvide exact published titles and author names.\n\nDo not fabricate DOI links or bibliographic details.\n\nPrefer original research articles over secondary citations.\n\nReview the full paper wherever accessible, not only its abstract.\n\nClearly distinguish the authors' findings from your own critical interpretation.\n\nCite the source supporting every major statement.\n\nDo not omit relevant papers merely because they are not highly cited.\n\nDo not use generic research-gap statements.\nAvoid duplicating the same paper under multiple entries.\nState clearly when full-text access is unavailable.\nMaintain traceability between each research gap and the papers supporting it.",
+    "topics": [
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/exhaustive-literature-inventory-groundwater-salinization-14847d86"
+  },
   "/find-all-the-updated-researches-19b78756": {
     "answered_at_utc": "2026-12-25T00:12:51.191Z",
     "first_seen_utc": "2026-12-25T00:15:54Z",
@@ -270,6 +332,91 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/find-all-the-updated-researches-19b78756"
+  },
+  "/i-recently-read-this-book-b248f2c0": {
+    "answered_at_utc": "2026-12-25T01:09:24.568Z",
+    "first_seen_utc": "2026-12-25T01:16:31Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jas.2024.106090",
+        "title": "A formal test using agent-based models of the circumscription theory for the evolution of social complexity",
+        "year": 2024
+      },
+      {
+        "doi": "10.1002/sdr.1761",
+        "title": "Generative agent‐based modeling: an introduction and tutorial",
+        "year": 2024
+      },
+      {
+        "doi": "10.1002/evan.21439",
+        "title": "An evolutionary theory of large‐scale human warfare: Group‐structured cultural selection",
+        "year": 2015
+      },
+      {
+        "doi": "10.21237/c7clio7128530",
+        "title": "Repeated Demographic-Structural Crises Propel the Spread of Large-scale Agrarian States Throughout the Old World",
+        "year": 2016
+      },
+      {
+        "doi": "10.1002/wics.1356",
+        "title": "Agent‐based models in sociology",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/s10462-025-11412-6",
+        "title": "Validation is the central challenge for generative social simulation: a critical review of LLMs in agent-based modeling",
+        "year": 2025
+      },
+      {
+        "doi": "10.1371/journal.pone.0215692",
+        "title": "Energy, hierarchy and the origin of inequality",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s11403-025-00446-2",
+        "title": "A semi-empirical evolutionary model for studying cooperation within and between groups",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.plrev.2024.10.013",
+        "title": "LLMs and generative agent-based models for complex systems research",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.futures.2025.103695",
+        "title": "Artificial Utopia: Simulation and artificially intelligent agents for exploring Utopian and democratized futures",
+        "year": 2025
+      },
+      {
+        "doi": "10.1371/journal.pone.0154175",
+        "title": "Understanding the Dynamics of Violent Political Revolutions in an Agent-Based Framework",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.ecolmodel.2024.110967",
+        "title": "Using the ODD protocol and NetLogo to replicate agent-based models",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Agent-based modelling of the evolution of social complexity and state formation in prehistory",
+      "Generative agent-based modeling with large language models simulating human social behaviour",
+      "cultural group selection and competition between societies drives the evolution of hierarchical complex societies and warfare",
+      "agent-based model simulating the rise and fall of empires and political instability over centuries",
+      "agent-based modelling in sociology current challenges and future directions for computational social science",
+      "why do egalitarian societies give way to hierarchy and inequality models of the concentration of political power",
+      "simulating the cultural evolution of social norms and institutions with agent-based models of large-scale cooperation",
+      "large-scale simulation of thousands of LLM agents forming an artificial civilization with emergent social roles and institutions",
+      "agent-based model of revolutions and regime collapse driven by inequality and elite competition",
+      "the ODD protocol for describing agent-based models a second update reporting standards"
+    ],
+    "question": "i recently read this book called the parable of the tribes.\n\ni then made a \"simulation\" non-game based on it.\n\nsomething like a mix of populous, age of empires and civilization.\n\ni was thinking of adding the latest current research on ABM and computational sociology",
+    "topics": [
+      "Computer science",
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/i-recently-read-this-book-b248f2c0"
   },
   "/verify-4-verbatim-claims-from-2ec1b547": {
     "answered_at_utc": "2026-12-25T00:37:56.600Z",
