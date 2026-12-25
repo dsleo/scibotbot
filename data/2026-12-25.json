@@ -444,6 +444,93 @@
     ],
     "url": "https://sci-bot.ru/can-mathematics-popularization-storytelling-or-d9807d01"
   },
+  "/cybersecurity-with-elk-stack-3fb2958a": {
+    "answered_at_utc": "2026-12-25T01:58:33.926Z",
+    "first_seen_utc": "2026-12-25T02:06:25Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/incit50588.2020.9310950",
+        "title": "Implementing Dockerized Elastic Stack for Security Information and Event Management",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/micc.2017.8311756",
+        "title": "Performance of ELK stack and commercial system in security log analysis",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/icscc59169.2023.10334992",
+        "title": "Implementation of SOC using ELK with Integration of Wazuh and Dedicated File Integrity Monitoring",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/iccmc.2017.8282530",
+        "title": "Network security enhancement through effective log analysis using ELK",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/aina.2018.00132",
+        "title": "Cyber Threat Intelligence from Honeypot Data Using Elasticsearch",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/uic-atc.2017.8397627",
+        "title": "Aggregation of elastic stack instruments for collecting, storing and processing of security information and events",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/raics61201.2024.10690099",
+        "title": "Elastic Stack: A Comprehensive Overview",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/icetran59631.2023.10192106",
+        "title": "Clustering and Visualization of Network Security-Related Data using Elastic Stack",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/iceca63461.2024.10800811",
+        "title": "Enhancing Cloud Security through Log Aggregation and Real-Time Alerts",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/usbereit58508.2023.10158875",
+        "title": "Analysis of Operating System Event Logs when Investigating Information Security Incidents",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/sami63904.2025.10883178",
+        "title": "A Comparative Study of Intrusion Events in Different SIEM Systems",
+        "year": 2025
+      },
+      {
+        "doi": "10.23919/cisti.2019.8760980",
+        "title": "SIEM Open Source Solutions: A Comparative Study",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/iemcon.2018.8614779",
+        "title": "Enhancing intelligence SOC with big data tools",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/icdsaai65575.2025.11011848",
+        "title": "Network Traffic Analysis In IOT Devices Using ELK Stack",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Using the ELK stack (Elasticsearch, Logstash, Kibana) for security information and event management and log analysis in cybersecurity",
+      "Elasticsearch based SIEM threat detection with machine learning anomaly detection and dashboards for security monitoring",
+      "threat hunting with Elastic Stack compared to Splunk and other SIEM tools cost effectiveness evaluation"
+    ],
+    "question": "cybersecurity with elk stack",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/cybersecurity-with-elk-stack-3fb2958a"
+  },
   "/does-communism-goes-against-the-70947ec5": {
     "answered_at_utc": "2026-12-25T00:24:42.105Z",
     "first_seen_utc": "2026-12-25T00:25:51Z",
