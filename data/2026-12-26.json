@@ -7907,6 +7907,90 @@
     ],
     "url": "https://sci-bot.ru/what-are-some-effects-of-39c5a31e"
   },
+  "/what-are-the-best-agentic-3ad05411": {
+    "answered_at_utc": "2026-12-26T19:00:56.017Z",
+    "first_seen_utc": "2026-12-26T19:03:05Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1109/asew67777.2025.00059",
+        "title": "ALMAS: an Autonomous LLM-based Multi-Agent Software Engineering Framework",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/csnt64827.2025.10968728",
+        "title": "Coding Agents: A Comprehensive Survey of Automated Bug Fixing Systems and Benchmarks",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/cict67193.2025.11399205",
+        "title": "Collaborative Multi-Agent Framework for Autonomous Code Generation and Debugging",
+        "year": 2025
+      },
+      {
+        "doi": "10.1145/3715754",
+        "title": "Demystifying LLM-Based Software Engineering Agents",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/978-3-032-15632-7_9",
+        "title": "LLM-Based Multi-agent Systems: Frameworks, Evaluation, Open Challenges, and Research Frontiers",
+        "year": 2026
+      },
+      {
+        "doi": "10.1109/ase63991.2025.00043",
+        "title": "Why AI Agents Still Need You: Findings from Developer-Agent Collaborations in the Wild",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10664-024-10597-8",
+        "title": "Harnessing pre-trained generalist agents for software engineering tasks",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/icse55347.2025.00100",
+        "title": "An LLM-Based Agent-Oriented Approach for Automated Code Design Issue Localization",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10489-026-07340-9",
+        "title": "LLM-based agent systems: a systematic literature review and position on hybrid architectures and evaluation frameworks",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s10664-024-10602-0",
+        "title": "Towards an understanding of large language models in software engineering tasks",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10462-025-11458-6",
+        "title": "Agentic AI systems in the age of generative models: architectures, cloud scalability, and real-world applications",
+        "year": 2026
+      },
+      {
+        "doi": "10.1109/forge66646.2025.00026",
+        "title": "AgileCoder: Dynamic Collaborative Agents for Software Development based on Agile Methodology",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Multi-agent LLM orchestration frameworks for automated software engineering and coding tasks",
+      "Benchmarking autonomous software engineering agents on SWE-bench repository-level issue resolution",
+      "Role-playing multi-agent collaboration frameworks like ChatDev and MetaGPT simulating a software company",
+      "Agentless demystifying LLM-based software engineering agents without complex agentic scaffolding",
+      "Agent-computer interface design and context engineering for LLM coding agents operating in repositories",
+      "Monte Carlo tree search and multi-agent debate versus test-time scaling for automated program repair performance",
+      "A survey of LLM-based agents for software engineering covering architecture, orchestration strategies and open challenges",
+      "Modular architecture for software-engineering AI agents with sub-agents and cost-effective evaluation on SWE-bench",
+      "Empirical comparison of commercial autonomous coding agents such as Devin, Cursor and OpenHands on real GitHub issues",
+      "Hierarchical supervisor agent that decomposes tasks and delegates to specialized subagents improves code generation accuracy"
+    ],
+    "question": "What are the best agentic coding orchestrators?",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/what-are-the-best-agentic-3ad05411"
+  },
   "/what-are-the-best-known-fc8c7e94": {
     "answered_at_utc": "2026-12-26T05:57:32.134Z",
     "first_seen_utc": "2026-12-26T07:41:44Z",
