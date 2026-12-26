@@ -2622,6 +2622,81 @@
     ],
     "url": "https://sci-bot.ru/im-working-on-long-wave-672be1ca"
   },
+  "/in-under-1200-words-in-003f502b": {
+    "answered_at_utc": "2026-12-26T16:30:29.378Z",
+    "first_seen_utc": "2026-12-26T16:38:40Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/acs.chemrev.7b00570",
+        "title": "Perturbations of Native Membrane Protein Structure in Alkyl Phosphocholine Detergents: A Critical Assessment of NMR and Biophysical Studies",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/s0006-3495(03)74681-5",
+        "title": "NMR Solution Structure and Topological Orientation of Monomeric Phospholamban in Dodecylphosphocholine Micelles",
+        "year": 2003
+      },
+      {
+        "doi": "10.1021/acs.chemrev.7b00570",
+        "title": "Perturbations of Native Membrane Protein Structure in Alkyl Phosphocholine Detergents: A Critical Assessment of NMR and Biophysical Studies",
+        "year": 2018
+      },
+      {
+        "doi": "10.1021/ja026507m",
+        "title": "Solid-State NMR and Rigid Body Molecular Dynamics To Determine Domain Orientations of Monomeric Phospholamban",
+        "year": 2002
+      },
+      {
+        "doi": "10.1073/pnas.0904290106",
+        "title": "Structure and topology of monomeric phospholamban in lipid membranes determined by a hybrid solution and solid-state NMR approach",
+        "year": 2009
+      },
+      {
+        "doi": "10.1073/pnas.1016535108",
+        "title": "Structural topology of phospholamban pentamer in lipid bilayers by a hybrid solution and solid-state NMR method",
+        "year": 2011
+      },
+      {
+        "doi": "10.1073/pnas.0504920102",
+        "title": "The structure of phospholamban pentamer reveals a channel-like architecture in membranes",
+        "year": 2005
+      },
+      {
+        "doi": "10.1073/pnas.0701016104",
+        "title": "Spectroscopic validation of the pentameric structure of phospholamban",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.str.2013.09.008",
+        "title": "Structural Dynamics and Topology of Phosphorylated Phospholamban Homopentamer Reveal Its Role in the Regulation of Calcium Transport",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.bbamem.2011.07.040",
+        "title": "Probing ground and excited states of phospholamban in model and native lipid membranes by magic angle spinning NMR spectroscopy",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.bpj.2009.03.053",
+        "title": "Structure, Dynamics, and Ion Conductance of the Phospholamban Pentamer",
+        "year": 2009
+      }
+    ],
+    "queries": [
+      "What is the NMR solution structure and helix arrangement of phospholamban in DPC micelles?",
+      "Does dodecylphosphocholine destabilize the phospholamban pentamer and perturb its interaction with SERCA compared to lipid bilayers?",
+      "Structure and topology of monomeric phospholamban in lipid membranes determined by hybrid solution and solid-state NMR",
+      "The structure of phospholamban pentamer reveals a channel-like topology in membranes",
+      "Perturbations of Native Membrane Protein Structure in Alkyl Phosphocholine Detergents: A Critical Assessment of NMR and Biophysical Studies"
+    ],
+    "question": "In under 1200 words, in 10.1021/acs.chemrev.7b00570, extract only what the review states about phospholamban and SERCA in alkyl phosphocholine detergents: quoted angles, populations, and the primary sources cited for each, with section locations. Check each quoted number against the cited source as far as you can retrieve it. Quote exact numbers; say not retrieved if you cannot.",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/in-under-1200-words-in-003f502b"
+  },
   "/in-under-1200-words-in-1d6fd0ff": {
     "answered_at_utc": "2026-12-26T15:14:12.031Z",
     "first_seen_utc": "2026-12-26T15:17:15Z",
