@@ -1980,6 +1980,69 @@
     ],
     "url": "https://sci-bot.ru/in-under-1200-words-in-51492840"
   },
+  "/in-under-1200-words-in-561ed6e6": {
+    "answered_at_utc": "2026-12-26T12:55:27.387Z",
+    "first_seen_utc": "2026-12-26T13:04:08Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/ncomms4827",
+        "title": "Direct observation of the three regions in α-synuclein that determine its membrane-bound behaviour",
+        "year": 2014
+      },
+      {
+        "doi": "10.1038/srep27125",
+        "title": "Structural Ensembles of Membrane-bound α-Synuclein Reveal the Molecular Determinants of Synaptic Vesicle Affinity",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.jmb.2009.05.066",
+        "title": "Multiple Tight Phospholipid-Binding Modes of α-Synuclein Revealed by Solution NMR Spectroscopy",
+        "year": 2009
+      },
+      {
+        "doi": "10.1021/acs.jpcb.1c01281",
+        "title": "Membrane Interactions of α-Synuclein Revealed by Multiscale Molecular Dynamics Simulations, Markov State Models, and NMR",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41598-019-57023-4",
+        "title": "The N-terminal Acetylation of α-Synuclein Changes the Affinity for Lipid Membranes but not the Structural Properties of the Bound State",
+        "year": 2020
+      },
+      {
+        "doi": "10.1021/acs.jpcb.9b09118",
+        "title": "Discerning Dynamic Signatures of Membrane-Bound α-Synuclein Using Site-Specific Fluorescence Depolarization Kinetics",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41467-018-03111-4",
+        "title": "C-terminal calcium binding of α-synuclein modulates synaptic vesicle interaction",
+        "year": 2018
+      },
+      {
+        "doi": "10.1126/sciadv.abg2174",
+        "title": "Insights into the molecular mechanism of amyloid filament formation: Segmental folding of α-synuclein on lipid membranes",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.str.2021.05.002",
+        "title": "The structural heterogeneity of α-synuclein is governed by several distinct subpopulations with interconversion times slower than milliseconds",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "alpha-synuclein membrane binding regions NMR paramagnetic relaxation enhancement chemical shift perturbation",
+      "α-synuclein membrane-bound state conformational dynamics solid-state NMR synaptic vesicle mimic",
+      "α-synuclein membrane dissociation rate kinetics off-rate residue-specific NMR CEST dark state synaptic vesicles",
+      "alpha-synuclein nanodiscs solid-state NMR residue 1-25 anchor 26-98 sensor 99-140 dynamics relaxation"
+    ],
+    "question": "In under 1200 words, in 10.1038/ncomms4827, extract the residue boundaries claimed for the three membrane-binding regions of alpha-synuclein and the quantitative evidence per region (PRE, chemical shifts, relaxation) with errors and locations. Check whether the boundaries follow from the plotted data values as reported. Quote exact numbers.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/in-under-1200-words-in-561ed6e6"
+  },
   "/in-under-1200-words-in-68bc97b2": {
     "answered_at_utc": "2026-12-26T10:44:38.738Z",
     "first_seen_utc": "2026-12-26T10:54:23Z",
