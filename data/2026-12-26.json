@@ -2372,6 +2372,76 @@
     ],
     "url": "https://sci-bot.ru/in-under-1200-words-in-68bc97b2"
   },
+  "/in-under-1200-words-in-b2acd528": {
+    "answered_at_utc": "2026-12-26T13:56:33.063Z",
+    "first_seen_utc": "2026-12-26T14:14:59Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/srep27125",
+        "title": "Structural Ensembles of Membrane-bound α-Synuclein Reveal the Molecular Determinants of Synaptic Vesicle Affinity",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.bpj.2024.09.019",
+        "title": "Folding of N-terminally acetylated α-synuclein upon interaction with lipid membranes",
+        "year": 2024
+      },
+      {
+        "doi": "10.1021/bi002952n",
+        "title": "Membrane Binding and Self-Association of α-Synucleins",
+        "year": 2001
+      },
+      {
+        "doi": "10.1038/ncomms4827",
+        "title": "Direct observation of the three regions in α-synuclein that determine its membrane-bound behaviour",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.bbamem.2021.183814",
+        "title": "α-Synuclein interacts differently with membranes mimicking the inner and outer leaflets of neuronal membranes",
+        "year": 2022
+      },
+      {
+        "doi": "10.1073/pnas.1323876111",
+        "title": "Testing the validity of ensemble descriptions of intrinsically disordered proteins",
+        "year": 2014
+      },
+      {
+        "doi": "10.1002/cphc.201300387",
+        "title": "Conformational Propensities of Intrinsically Disordered Proteins from NMR Chemical Shifts",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.bpj.2010.07.056",
+        "title": "Effects of Curvature and Composition on α-Synuclein Binding to Lipid Vesicles",
+        "year": 2010
+      },
+      {
+        "doi": "10.1021/acs.jpcb.0c08620",
+        "title": "Molecular Dynamics Study of the Interaction between the N-terminal of α-Synuclein and a Lipid Bilayer Mimicking Synaptic Vesicles",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.bbamem.2011.07.032",
+        "title": "Biophysics of α-synuclein membrane interactions",
+        "year": 2012
+      }
+    ],
+    "queries": [
+      "How is the binding affinity of alpha-synuclein for small unilamellar vesicles measured and reported as dissociation constant?",
+      "Which three regions of alpha-synuclein determine its membrane-bound behaviour and affinity for synaptic-like vesicles?",
+      "How are NMR chemical-shift restrained molecular dynamics ensembles of intrinsically disordered proteins validated by back-calculation with SPARTA+ and CamShift?",
+      "How does the binding affinity of alpha-synuclein for lipid vesicles depend on vesicle curvature and the fraction of negatively charged lipid?",
+      "What is the exchange rate and lifetime of the membrane-bound state of alpha-synuclein measured by solution NMR relaxation?"
+    ],
+    "question": "In under 1200 words, in 10.1038/srep27125, extract the ensemble size, selection/validation procedure, vesicle affinity values with errors, and any cross-validation statistics, with locations. Check arithmetic consistency of reported affinities and populations. Quote exact numbers; say not reported if absent.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/in-under-1200-words-in-b2acd528"
+  },
   "/in-under-1200-words-in-d55b2d53": {
     "answered_at_utc": "2026-12-26T07:33:03.238Z",
     "first_seen_utc": "2026-12-26T07:41:44Z",
