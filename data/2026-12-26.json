@@ -4413,6 +4413,114 @@
     ],
     "url": "https://sci-bot.ru/stimulant-like-effects-the-day-5380fae0"
   },
+  "/stimulant-like-effects-the-day-c8c80e41": {
+    "answered_at_utc": "2026-12-26T14:53:04.094Z",
+    "first_seen_utc": "2026-12-26T14:56:52Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1016/j.neuropharm.2025.110527",
+        "title": "The neuroprotective effects of N-acetylcysteine in psychiatric and neurodegenerative disorders: From modulation of glutamatergic transmission to restoration of synaptic plasticity",
+        "year": 2025
+      },
+      {
+        "doi": "10.1212/nxg.0000000000000486",
+        "title": "Delineating the phenotypic spectrum of sulfite oxidase and molybdenum cofactor deficiency",
+        "year": 2020
+      },
+      {
+        "doi": "10.1093/ajcn/34.11.2551",
+        "title": "Amino acid intolerance during prolonged total parenteral nutrition reversed by molybdate therapy",
+        "year": 1981
+      },
+      {
+        "doi": "10.1016/j.biochi.2015.12.020",
+        "title": "Vitamin B6 nutritional status and cellular availability of pyridoxal 5′-phosphate govern the function of the transsulfuration pathway's canonical reactions and hydrogen sulfide production via side reactions",
+        "year": 2016
+      },
+      {
+        "doi": "10.1177/0004867413481631",
+        "title": "A preliminary investigation on the efficacy of N-acetyl cysteine for mania or hypomania",
+        "year": 2013
+      },
+      {
+        "doi": "10.3389/fphar.2019.00122",
+        "title": "S-Sulfocysteine Induces Seizure-Like Behaviors in Zebrafish",
+        "year": 2019
+      },
+      {
+        "doi": "10.1159/000118988",
+        "title": "Effects of a Magnesium Deficient Diet on Sleep Organization in Rats",
+        "year": 1993
+      },
+      {
+        "doi": "10.1007/s12011-022-03162-1",
+        "title": "The Role of Magnesium in Sleep Health: a Systematic Review of Available Literature",
+        "year": 2022
+      },
+      {
+        "doi": "10.3390/antiox9111117",
+        "title": "N-Acetylcysteine as Modulator of the Essential Trace Elements Copper and Zinc",
+        "year": 2020
+      },
+      {
+        "doi": "10.1093/ajcn/21.7.715",
+        "title": "Effects of Orally Administered N-Acetyl-l-Cysteine and N-Acetyl-dl-Penicillamine on Vitamin B6 Availability and Copper Excretion in the Rat",
+        "year": 1968
+      },
+      {
+        "doi": "10.1002/ctm2.372",
+        "title": "Glycine and N‐acetylcysteine (GlyNAC) supplementation in older adults improves glutathione deficiency, oxidative stress, mitochondrial dysfunction, inflammation, insulin resistance, endothelial dysfunction, genotoxicity, muscle strength, and cognition: Results of a pilot clinical trial",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s42003-019-0431-5",
+        "title": "Non-enzymatic hydrogen sulfide production from cysteine in blood is catalyzed by iron and vitamin B6",
+        "year": 2019
+      },
+      {
+        "doi": "10.1515/cclm.2002.086",
+        "title": "Effects of Oral N-Acetylcysteine on Plasma Homocysteine and Whole Blood Glutathione Levels in Healthy, Non-pregnant Women",
+        "year": 2002
+      },
+      {
+        "doi": "10.1016/j.jpsychires.2026.02.011",
+        "title": "The effect of glutamatergic modulators on sleep behavior and architecture in depressive disorders: A systematic review",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.pnpbp.2014.09.013",
+        "title": "Zinc deficiency in rats is associated with up-regulation of hippocampal NMDA receptor",
+        "year": 2015
+      },
+      {
+        "doi": "10.1021/bi201597w",
+        "title": "A Strongly Bound High-Spin Iron(II) Coordinates Cysteine and Homocysteine in Cysteine Dioxygenase",
+        "year": 2011
+      }
+    ],
+    "queries": [
+      "N-acetylcysteine modulates glutamate and dopamine release via cystine-glutamate antiporter and affects behavior",
+      "Sulfite oxidase deficiency and molybdenum cofactor deficiency cause insomnia restlessness irritability neurological symptoms in humans",
+      "N-acetylcysteine side effects insomnia restlessness mood elevation case reports in healthy volunteers",
+      "Acquired molybdenum deficiency during long-term parenteral nutrition causes sulfite accumulation and neurological symptoms",
+      "Vitamin B6 deficiency impairs transsulfuration pathway cystathionine beta-synthase and reduces GABA synthesis causing hyperexcitability and sleep disturbance",
+      "N-acetylcysteine adjunctive treatment induces mania or hypomania switch in bipolar depression case reports",
+      "S-sulfocysteine is a glutamate analogue that activates NMDA receptors and causes excitotoxicity in sulfite oxidase deficiency",
+      "Magnesium deficiency increases NMDA receptor excitability and is associated with insomnia and sleep fragmentation",
+      "Magnesium supplementation improves sleep quality insomnia systematic review randomized trials mechanism GABA NMDA",
+      "N-acetylcysteine chelates copper and zinc increasing urinary trace element losses during supplementation",
+      "Glycine availability limits glutathione synthesis during N-acetylcysteine supplementation and combined glycine plus NAC restores mitochondrial glutathione",
+      "Cysteine dioxygenase requires iron and its activity determines whether cysteine is converted to taurine or sulfite",
+      "Zinc deficiency alters NMDA and GABA receptor function and is associated with insomnia and mood disturbance"
+    ],
+    "question": "Stimulant-like effects the day after N-acetylcysteine administration (early awakening, restlessness, increased mood). Which nutritional deficiencies may this indicate?",
+    "topics": [
+      "Biomedicine",
+      "nutrition"
+    ],
+    "url": "https://sci-bot.ru/stimulant-like-effects-the-day-c8c80e41"
+  },
   "/strecreep-together-with-consolidation-soft-4c1c250d": {
     "answered_at_utc": "2026-12-26T06:06:10.655Z",
     "first_seen_utc": "2026-12-26T07:41:44Z",
@@ -6282,6 +6390,165 @@
       "Mathematics"
     ],
     "url": "https://sci-bot.ru/what-do-you-know-about-64c24801"
+  },
+  "/what-is-the-impact-of-9d2a0421": {
+    "answered_at_utc": "2026-12-26T14:41:20.283Z",
+    "first_seen_utc": "2026-12-26T14:56:52Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/es500189f",
+        "title": "Life Cycle Assessment of Domestic and Agricultural Rainwater Harvesting Systems",
+        "year": 2014
+      },
+      {
+        "doi": "10.3390/su11226233",
+        "title": "Life Cycle Assessment of Three Safe Drinking-Water Options in India: Boiled Water, Bottled Water, and Water Purified with a Domestic Reverse-Osmosis Device",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.watres.2017.02.056",
+        "title": "Urban rainwater harvesting systems: Research, implementation and future perspectives",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.jclepro.2017.11.198",
+        "title": "Performance assessment and life cycle analysis of potable water production from harvested rainwater by a decentralized system",
+        "year": 2018
+      },
+      {
+        "doi": "10.1111/wej.12464",
+        "title": "Life cycle assessment of rainwater harvesting systems for Brazilian semi‐arid households",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.jclepro.2017.02.025",
+        "title": "Life cycle assessment of a commercial rainwater harvesting system compared with a municipal water supply system",
+        "year": 2017
+      },
+      {
+        "doi": "10.1039/d1ew00838b",
+        "title": "Future performance of rainwater tanks and impacts on weather variability under climate change scenarios",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.jenvman.2022.116814",
+        "title": "Impact of residential rainwater harvesting on stormwater runoff",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41545-021-00128-z",
+        "title": "A critical review of point-of-use drinking water treatment in the United States",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41545-019-0030-5",
+        "title": "A global review of the microbiological quality and potential health risks associated with roof-harvested rainwater tanks",
+        "year": 2019
+      },
+      {
+        "doi": "10.2166/washdev.2020.158",
+        "title": "Comparative life cycle assessment of four commonly used point-of-use water treatment technologies",
+        "year": 2020
+      },
+      {
+        "doi": "10.1061/(asce)wr.1943-5452.0000528",
+        "title": "Energy-Water Nexus: Potential Energy Savings and Implications for Sustainable Integrated Water Management in Urban Areas from Rainwater Harvesting and Gray-Water Reuse",
+        "year": 2015
+      },
+      {
+        "doi": "10.3390/resources9010005",
+        "title": "Centralized or Decentralized Rainwater Harvesting Systems: A Case Study",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "What is the life-cycle greenhouse gas impact and energy use of household rainwater harvesting and purification systems compared with centralized water supply?",
+      "What are the energy and greenhouse gas emissions of point-of-use drinking water treatment such as reverse osmosis, UV disinfection, and boiling compared with centralized drinking water?",
+      "What policies, regulations, incentives, and governance approaches effectively promote household rainwater harvesting and potable rainwater use in cities?",
+      "What are the energy use, carbon footprint, and environmental trade-offs of treating harvested rainwater to potable quality at the household scale?",
+      "What are the microbial and chemical health risks of using roof-harvested rainwater for drinking, and what treatment and maintenance are required to ensure safety?"
+    ],
+    "question": "what is the impact of home rainwater purification on climate change? is it worth pursuing as a government, local or private initiative?",
+    "topics": [
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/what-is-the-impact-of-9d2a0421"
+  },
+  "/what-is-the-preferred-food-2457483a": {
+    "answered_at_utc": "2026-12-26T14:46:26.484Z",
+    "first_seen_utc": "2026-12-26T14:56:52Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1017/s095283690400620x",
+        "title": "Burrow use and ranging behaviour of the southern hairy‐nosed wombat (\n            Lasiorhinus latifrons\n            ) in the Murraylands, South Australia",
+        "year": 2005
+      },
+      {
+        "doi": "10.1017/s0952836902001620",
+        "title": "The warren architecture and environment of the southern hairy‐nosed wombat (Lasiorhinus latifrons)",
+        "year": 2002
+      },
+      {
+        "doi": "10.1071/wr9780299",
+        "title": "Field Observations of the Hairy-Nosed Wombat, Lasiorhinus Latifrons (Owen).",
+        "year": 1978
+      },
+      {
+        "doi": "10.1071/wr05047",
+        "title": "Diet and feeding selectivity of common wombats",
+        "year": 2006
+      },
+      {
+        "doi": "10.1002/ece3.11432",
+        "title": "<scp>DNA</scp> metabarcoding analysis of the bare‐nosed wombat (Vombatus ursinus) diet",
+        "year": 2024
+      },
+      {
+        "doi": "10.1371/journal.pone.0229390",
+        "title": "Dual-locus DNA metabarcoding reveals southern hairy-nosed wombats (Lasiorhinus latifrons Owen) have a summer diet dominated by toxic invasive plants",
+        "year": 2020
+      },
+      {
+        "doi": "10.1071/am15046",
+        "title": "Historical changes in the distribution of hairy-nosed wombats (Lasiorhinus spp.): a review",
+        "year": 2016
+      },
+      {
+        "doi": "10.1071/am16060",
+        "title": "Scale-dependent habitat analysis and implications for climate change risk for the southern hairy-nosed wombat",
+        "year": 2017
+      },
+      {
+        "doi": "10.1002/jwmg.21858",
+        "title": "Environmental Factors Influencing Hairy‐Nosed Wombat Abundance in Semi‐Arid Rangelands",
+        "year": 2020
+      },
+      {
+        "doi": "10.1071/zo11006",
+        "title": "The effect of environmental variables on the activity patterns of the southern hairy-nosed wombat (Lasiorhinus latifrons) in captivity: onset, duration and cessation of activity",
+        "year": 2011
+      },
+      {
+        "doi": "10.1071/zo10068",
+        "title": "Reproductive behaviour of the southern-hairy nosed wombat (Lasiorhinus latifrons)",
+        "year": 2011
+      }
+    ],
+    "queries": [
+      "What is the diet and preferred food of the southern hairy-nosed wombat Lasiorhinus latifrons?",
+      "diet composition of southern hairy-nosed wombat grasses forbs preference grazing",
+      "DNA metabarcoding reveals the diet of southern hairy-nosed wombats Lasiorhinus latifrons",
+      "environmental and soil predictors of southern hairy-nosed wombat warren distribution in semi-arid rangelands",
+      "nocturnal activity patterns and surface emergence behaviour of southern hairy-nosed wombats in relation to temperature and rainfall"
+    ],
+    "question": "What is the preferred food, habitat, and behavioural habits of the Southern Hairy Nosed Wombat",
+    "topics": [
+      "Biomedicine",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/what-is-the-preferred-food-2457483a"
   },
   "/what-size-are-underground-petrel-21d25219": {
     "answered_at_utc": "2026-12-26T01:03:01.859Z",
