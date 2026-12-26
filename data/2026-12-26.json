@@ -6788,6 +6788,103 @@
     ],
     "url": "https://sci-bot.ru/propped-sheet-pile-with-mohr-ed93789e"
   },
+  "/quel-protocole-utiliser-pour-quilibrer-f440f1ab": {
+    "answered_at_utc": "2026-12-26T22:57:46.645Z",
+    "first_seen_utc": "2026-12-26T23:00:10Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1378/chest.11-0418",
+        "title": "Strategies to Improve Oral Anticoagulation Management",
+        "year": 2011
+      },
+      {
+        "doi": "10.1002/14651858.cd008685.pub2",
+        "title": "Optimal loading dose of warfarin for the initiation of oral anticoagulation",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/s0248-8663(02)00729-4",
+        "title": "Schéma simple d’adaptation posologique de la fluindione chez les patients âgés",
+        "year": 2002
+      },
+      {
+        "doi": "10.1007/s11239-008-0203-4",
+        "title": "Improvement in the regulation of the vitamin K antagonist acenocoumarol after a standard initial dose regimen: prospective validation of a prescription model",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.thromres.2010.06.017",
+        "title": "French clinical practice guidelines on the management of patients on vitamin K antagonists in at-risk situations (overdose, risk of bleeding, and active bleeding)",
+        "year": 2010
+      },
+      {
+        "doi": "10.1007/s11096-025-02073-0",
+        "title": "Fixed dose versus 3-day loading dose warfarin initiation in atrial fibrillation: effects on INR stabilization and time in the therapeutic range",
+        "year": 2026
+      },
+      {
+        "doi": "10.7326/0003-4819-138-9-200305060-00007",
+        "title": "Comparison of 10-mg and 5-mg Warfarin Initiation Nomograms Together with Low-Molecular-Weight Heparin for Outpatient Treatment of Acute Venous Thromboembolism",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/s0002-9149(01)02069-0",
+        "title": "A simple scheme to initiate oral anticoagulant treatment in outpatients with nonrheumatic atrial fibrillation",
+        "year": 2001
+      },
+      {
+        "doi": "10.1111/j.1538-7836.2009.03676.x",
+        "title": "Prediction of the warfarin maintenance dose after completion of the 10 mg initiation nomogram: do we really need genotyping?",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.amjmed.2004.07.053",
+        "title": "Initiation of warfarin therapy in elderly medical inpatients: A safe and accurate regimen",
+        "year": 2005
+      },
+      {
+        "doi": "10.1111/j.1538-7836.2011.04213.x",
+        "title": "Predicting the warfarin maintenance dose in elderly inpatients at treatment initiation: accuracy of dosing algorithms incorporating or not VKORC1/CYP2C9 genotypes",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.revmed.2011.03.047",
+        "title": "Équivalences de posologies entre warfarine et fluindione chez les patients âgés : construction d’un nomogramme",
+        "year": 2011
+      },
+      {
+        "doi": "10.1007/s11239-015-1319-y",
+        "title": "Guidance for the practical management of warfarin therapy in the treatment of venous thromboembolism",
+        "year": 2016
+      },
+      {
+        "doi": "10.1002/14651858.cd007699.pub3",
+        "title": "Warfarin initiation nomograms for venous thromboembolism",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.thromres.2015.04.034",
+        "title": "Comparison of dosing algorithms for acenocoumarol and phenprocoumon using clinical factors with the standard care in the Netherlands",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "Quel protocole d'initiation des antivitamines K permet d'obtenir un INR thérapeutique le plus rapidement possible ?",
+      "Comparaison d'une dose de charge de warfarine de 10 mg contre 5 mg pour l'initiation du traitement anticoagulant",
+      "Protocole d'initiation de la fluindione et de l'acénocoumarol : schéma de doses les premiers jours et surveillance de l'INR",
+      "Recommandations françaises sur la prise en charge des patients traités par antivitamine K et le relais par héparine lors de l'instauration du traitement",
+      "Nomogramme individualisé d'initiation de la warfarine permet d'atteindre plus rapidement un INR stable chez les patients ambulatoires",
+      "Prédiction de la dose d'entretien de la fluindione à partir de l'INR mesuré après trois jours de traitement à dose fixe",
+      "Prédiction de la dose d'entretien de la warfarine chez le sujet âgé hospitalisé à partir de l'INR après trois jours de 4 mg",
+      "Efficacité des nomogrammes d'initiation de la warfarine pour le traitement de la maladie thromboembolique veineuse chez les patients ambulatoires"
+    ],
+    "question": "quel protocole utiliser pour équilibrer le plus tôt possible un patient sous AVK (Coumadine, fluindione, acenocoumarol)?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/quel-protocole-utiliser-pour-quilibrer-f440f1ab"
+  },
   "/quest-ce-qui-fait-quune-f797eda4": {
     "answered_at_utc": "2026-12-26T12:50:01.218Z",
     "first_seen_utc": "2026-12-26T12:54:16Z",
@@ -10401,6 +10498,98 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/what-do-you-know-about-eefe400f"
+  },
+  "/what-is-smard-datset-and-59f655c7": {
+    "answered_at_utc": "2026-12-26T22:51:57.730Z",
+    "first_seen_utc": "2026-12-26T23:00:10Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/sest61601.2024.10694018",
+        "title": "SMARDcast: Day-Ahead Forecasting of German Electricity Consumption with Deep Learning",
+        "year": 2024
+      },
+      {
+        "doi": "10.3390/en14020364",
+        "title": "Energy Markets Forecasting. From Inferential Statistics to Machine Learning: The German Case",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/eem64765.2025.11050092",
+        "title": "Where Do Germany's Electricity Imports Come From?",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.tej.2020.106716",
+        "title": "Negative market prices on power exchanges: Evidence and policy implications from Germany",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.apenergy.2018.04.048",
+        "title": "The ENTSO-E Transparency Platform – A review of Europe’s most ambitious electricity data platform",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.energy.2024.132619",
+        "title": "Diffusion of electric vehicles and their flexibility potential for smoothing residual demand — A spatio-temporal analysis for Germany",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/isgt-asia.2017.8378413",
+        "title": "Statistical analysis of the German electricity market in presence of renewables",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.jup.2020.101079",
+        "title": "How should price-responsive electricity tariffs evolve? An analysis of the German net demand case",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s11356-023-28959-y",
+        "title": "Natural gas supply cuts and searching alternatives in Germany: A disaggregated level energy consumption analysis for environmental quality by time series approaches",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.esr.2024.101525",
+        "title": "Integration of distributed PV into smart grids: A comprehensive analysis for Germany",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.energy.2024.132877",
+        "title": "Deep learning-based electricity price forecasting: Findings on price predictability and European electricity markets",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.apenergy.2018.11.097",
+        "title": "Open Power System Data – Frictionless data for electricity system modelling",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.adapen.2020.100001",
+        "title": "Assessment of the regionalised demand response potential in Germany using an open source tool and dataset",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "What is the SMARD dataset and what is its purpose?",
+      "SMARD electricity market data platform German power system dataset for analysis of generation and consumption",
+      "SMARD spinal muscular atrophy with respiratory distress type 1 patient registry natural history data collection",
+      "Using SMARD platform data to forecast German day-ahead electricity prices with machine learning",
+      "German electricity market transparency platform SMARD data on generation by source, cross-border flows and balancing power used in research",
+      "Analysing negative electricity prices and residual load in Germany using Bundesnetzagentur SMARD data",
+      "Comparing open electricity data sources for Germany such as SMARD, ENTSO-E Transparency Platform and Energy-Charts for research reproducibility",
+      "Studies downloading time series from smard.de to analyse German electricity generation, load and wholesale prices",
+      "German balancing power and control reserve markets analysed with data published on the SMARD platform of the Federal Network Agency",
+      "Forecasting German photovoltaic and wind power generation with machine learning using SMARD generation time series and weather data",
+      "Neural network forecasting of German day-ahead electricity prices using open data from the SMARD platform as input features",
+      "Computing the hourly CO2 intensity of the German electricity mix from open generation and load data",
+      "Electricity market monitoring by the German regulator using SMARD platform data to detect market abuse and ensure transparency"
+    ],
+    "question": "What is SMARD datset and what is it's purpose?",
+    "topics": [
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/what-is-smard-datset-and-59f655c7"
   },
   "/what-is-the-impact-of-9d2a0421": {
     "answered_at_utc": "2026-12-26T14:41:20.283Z",
