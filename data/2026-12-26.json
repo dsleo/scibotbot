@@ -7219,6 +7219,91 @@
     ],
     "url": "https://sci-bot.ru/the-patient-has-these-symptoms-d72791ca"
   },
+  "/the-tooth-has-become-infected-6572c8ae": {
+    "answered_at_utc": "2026-12-26T20:57:10.025Z",
+    "first_seen_utc": "2026-12-26T20:59:40Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1002/14651858.cd010136.pub3",
+        "title": "Systemic antibiotics for symptomatic apical periodontitis and acute apical abscess in adults",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.bjoms.2009.06.118",
+        "title": "Management of acute dentoalveolar abscess and potential facial space infection—an evidence based approach",
+        "year": 2009
+      },
+      {
+        "doi": "10.1038/sj.bdj.2009.257",
+        "title": "The role of phenoxymethylpenicillin, amoxicillin, metronidazole and clindamycin in the management of acute dentoalveolar abscesses – a review",
+        "year": 2009
+      },
+      {
+        "doi": "10.1038/s41415-025-9379-7",
+        "title": "Antimicrobial prescribing habits in general dental practice",
+        "year": 2025
+      },
+      {
+        "doi": "10.1136/bmj.h1300",
+        "title": "Management of severe acute dental infections",
+        "year": 2015
+      },
+      {
+        "doi": "10.1186/s12903-019-0866-6",
+        "title": "Severe odontogenic infections with septic progress – a constant and increasing challenge: a retrospective analysis",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s41432-022-0801-6",
+        "title": "Optimum length of treatment with systemic antibiotics in adults with dental infections: a systematic review",
+        "year": 2022
+      },
+      {
+        "doi": "10.1038/sj.bdj.2011.1051",
+        "title": "An outcome audit of three day antimicrobial prescribing for the acute dentoalveolar abscess",
+        "year": 2011
+      },
+      {
+        "doi": "10.1007/s15010-023-02117-5",
+        "title": "Odontogenic infections in the antibiotic era: approach to diagnosis, management, and prevention",
+        "year": 2023
+      },
+      {
+        "doi": "10.1067/moe.2000.102040",
+        "title": "Past administration of β-lactam antibiotics and increase in the emergence of β-lactamase–producing bacteria in patients with orofacial odontogenic infections",
+        "year": 2000
+      },
+      {
+        "doi": "10.1016/j.joms.2020.07.139",
+        "title": "Effect of Outside Provider Interventions on Severity and Management of Odontogenic Infections in a Hospital Setting",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jcms.2016.05.019",
+        "title": "Empiric systemic antibiotics for hospitalized patients with severe odontogenic infections",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.ajoms.2017.03.016",
+        "title": "Key factors of odontogenic infections requiring hospitalization: A retrospective study of 102 cases",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "Systemic antibiotics for acute apical abscess in adults: when are antibiotics indicated in addition to drainage",
+      "Antibiotic prescribing patterns and guideline adherence for acute dental abscess in general dental practice",
+      "Severe odontogenic infection with fever and trismus requiring hospital referral for incision and drainage and intravenous antibiotics",
+      "Short course antibiotic therapy duration three days versus seven days for dentoalveolar abscess randomised trial",
+      "Prevalence of beta-lactamase producing bacteria and antibiotic susceptibility patterns in odontogenic abscess pus",
+      "Which empirical intravenous antibiotic regimen is recommended for hospitalised patients with severe spreading odontogenic infection"
+    ],
+    "question": "The tooth has become infected, even though it had already been drilled and had a pus-filled abscess. The patient has developed a fever of 39°C and is taking amoxicillin 500 mg",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/the-tooth-has-become-infected-6572c8ae"
+  },
   "/trouve-moi-tout-les-articles-f8705c53": {
     "answered_at_utc": "2026-12-26T17:47:44.068Z",
     "first_seen_utc": "2026-12-26T17:48:37Z",
