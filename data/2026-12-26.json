@@ -1,4 +1,96 @@
 {
+  "/according-to-science-what-is-04b81b5a": {
+    "answered_at_utc": "2026-12-26T11:01:07.623Z",
+    "first_seen_utc": "2026-12-26T11:03:19Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/npjscilearn.2016.13",
+        "title": "Learning strategies: a synthesis and conceptual model",
+        "year": 2016
+      },
+      {
+        "doi": "10.1177/0963721412443552",
+        "title": "Retrieval-Based Learning",
+        "year": 2012
+      },
+      {
+        "doi": "10.1006/ceps.1997.0977",
+        "title": "A Comparison of Self-Explanation and Elaborative Interrogation",
+        "year": 1998
+      },
+      {
+        "doi": "10.1080/09658210802647009",
+        "title": "Metacognitive strategies in student learning: Do students practise retrieval when they study on their own?",
+        "year": 2009
+      },
+      {
+        "doi": "10.1177/1529100612453266",
+        "title": "Improving Students’ Learning With Effective Learning Techniques",
+        "year": 2013
+      },
+      {
+        "doi": "10.3102/0013189x10374770",
+        "title": "Recent Research on Human Learning Challenges Conventional Instructional Strategies",
+        "year": 2010
+      },
+      {
+        "doi": "10.1111/j.1467-8721.2007.00500.x",
+        "title": "Increasing Retention Without Increasing Study Time",
+        "year": 2007
+      },
+      {
+        "doi": "10.1007/s10648-023-09769-7",
+        "title": "Making Sense of Generative Learning",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/00220973.2017.1363691",
+        "title": "Providing Written or Oral Explanations? Differential Effects of the Modality of Explaining on Students' Conceptual Learning and Transfer",
+        "year": 2017
+      },
+      {
+        "doi": "10.3758/s13423-016-1079-5",
+        "title": "Eliciting explanations: Constraints on when self-explanation aids learning",
+        "year": 2016
+      },
+      {
+        "doi": "10.3389/fpsyg.2018.01483",
+        "title": "Undesirable Difficulty Effects in the Learning of High-Element Interactivity Materials",
+        "year": 2018
+      },
+      {
+        "doi": "10.1111/cogs.12107",
+        "title": "Productive Failure in Learning Math",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s11251-020-09528-z",
+        "title": "Preparatory effects of problem solving versus studying examples prior to instruction",
+        "year": 2021
+      },
+      {
+        "doi": "10.1037/bul0000209",
+        "title": "Similarity matters: A meta-analysis of interleaved learning and its moderators.",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "Which learning strategies produce deep understanding rather than rote memorization, such as retrieval practice and self-explanation?",
+      "Which study techniques are rated most effective in a systematic review of ten learning techniques, including practice testing and distributed practice?",
+      "Desirable difficulties in learning: how spacing, interleaving and testing conditions that slow initial performance improve long-term retention",
+      "Generative learning activities such as explaining to others, teaching expectancy and drawing promote understanding and transfer",
+      "Inducing self-explanation: a meta-analysis of the effect of self-explanation prompts on learning outcomes",
+      "Productive failure: when problem solving before instruction improves conceptual understanding and transfer compared to direct instruction",
+      "Interleaved practice enhances learning and induces contextual interference: meta-analysis of interleaving effects"
+    ],
+    "question": "According to science, what is the best way to learn a new subject that results in understanding and not in rote learning",
+    "topics": [
+      "Education",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/according-to-science-what-is-04b81b5a"
+  },
   "/after-wearing-a-bruxism-splint-2b6f6f74": {
     "answered_at_utc": "2026-12-26T01:52:06.964Z",
     "first_seen_utc": "2026-12-26T07:41:44Z",
