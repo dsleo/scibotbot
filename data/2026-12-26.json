@@ -1,4 +1,96 @@
 {
+  "/a-systematic-review-on-computer-877673c6": {
+    "answered_at_utc": "2026-12-26T18:50:46.048Z",
+    "first_seen_utc": "2026-12-26T18:58:47Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/access.2023.3269027",
+        "title": "Computer Vision-Based Assessment of Autistic Children: Analyzing Interactions, Emotions, Human Pose, and Life Skills",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41598-021-94378-z",
+        "title": "Using 2D video-based pose estimation for automated prediction of autism spectrum disorders in young children",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s10803-023-06107-2",
+        "title": "Automated Video Tracking of Autistic Children’s Movement During Caregiver-Child Interaction: An Exploratory Study",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41370-025-00800-3",
+        "title": "Application of a computer vision algorithm to quantify the frequency and duration of children’s microactivities in different play scenarios",
+        "year": 2025
+      },
+      {
+        "doi": "10.3389/frobt.2020.00043",
+        "title": "Toward an Automated Measure of Social Engagement for Children With Autism Spectrum Disorder—A Personalized Computational Modeling Approach",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s40489-023-00392-4",
+        "title": "Interventions Targeting Interactive Play in Individuals with Autism: A Systematic Review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00530-023-01132-8",
+        "title": "Early-stage autism diagnosis using action videos and contrastive feature learning",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/wacvw65960.2025.00007",
+        "title": "Applying Computer Vision to Analyze Self-Injurious Behaviors in Children with Autism Spectrum Disorder",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.bspc.2023.105712",
+        "title": "Video-based continuous affect recognition of children with Autism Spectrum Disorder using deep learning",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41390-025-04566-0",
+        "title": "The role of machine learning in autism spectrum disorder assessment and management",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10803-023-06193-2",
+        "title": "A Scoping Review of the Use of Robotics Technologies for Supporting Social-Emotional Learning in Children with Autism",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10882-023-09912-w",
+        "title": "Behavior Analytic Technologies Mediated via Augmented Reality for Autism: A Systematic Review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.engappai.2025.110430",
+        "title": "Enhancing autism spectrum disorder early detection with parent-child dyads block-play protocol and attention-enhanced hybrid deep learning framework",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/iceccme57830.2023.10253245",
+        "title": "A deep learning approach for automatic video coding of deictic gestures in children with autism",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Computer vision analysis of play behavior in autistic children using video and pose estimation",
+      "Automated video analysis for early detection of autism spectrum disorder in children",
+      "technology-based play intervention for autism with automated behavior analysis of child engagement during play",
+      "systematic review of machine learning and computer vision technologies for autism spectrum disorder screening and intervention",
+      "automated quantification of joint engagement and social interaction in autism early intervention using video analytics",
+      "socially assistive robot play session with automated video-based engagement detection for children with autism",
+      "automated recognition of toy play and object interaction in children with autism using deep learning from parent-child block play videos"
+    ],
+    "question": "A Systematic Review on Computer Vision in Play-Based Research and Interventions for Autistic Children",
+    "topics": [
+      "Computer science",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/a-systematic-review-on-computer-877673c6"
+  },
   "/according-to-science-in-learning-bf6dbd33": {
     "answered_at_utc": "2026-12-26T15:46:07.632Z",
     "first_seen_utc": "2026-12-26T15:57:33Z",
@@ -7296,6 +7388,75 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-7e378002"
+  },
+  "/verify-4-verbatim-claims-from-7f7a9679": {
+    "answered_at_utc": "2026-12-26T18:56:07.998Z",
+    "first_seen_utc": "2026-12-26T18:58:47Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/ja026763z",
+        "title": "Solution NMR Techniques for Large Molecular and Supramolecular Structures",
+        "year": 2002
+      },
+      {
+        "doi": "10.1021/ja982649y",
+        "title": "Single Scan, Sensitivity- and Gradient-Enhanced TROSY for Multidimensional NMR Experiments",
+        "year": 1998
+      },
+      {
+        "doi": "10.1021/ja00065a071",
+        "title": "Measurement of three-bond nitrogen-carbon J couplings in proteins uniformly enriched in nitrogen-15 and carbon-13",
+        "year": 1993
+      },
+      {
+        "doi": "10.1002/cbic.200400129",
+        "title": "NMR Backbone Assignment of a Protein Kinase Catalytic Domain by a Combination of Several Approaches: Application to the Catalytic Subunit of cAMP‐Dependent Protein Kinase",
+        "year": 2004
+      },
+      {
+        "doi": "10.1073/pnas.95.23.13585",
+        "title": "TROSY in triple-resonance experiments: New perspectives for sequential NMR assignment of large proteins",
+        "year": 1998
+      },
+      {
+        "doi": "10.1016/0022-2364(90)90333-5",
+        "title": "Three-dimensional triple-resonance NMR spectroscopy of isotopically enriched proteins",
+        "year": 1990
+      },
+      {
+        "doi": "10.1007/s12104-009-9154-8",
+        "title": "Backbone NMR resonance assignment of the catalytic subunit of cAMP-dependent protein kinase A in complex with AMP-PNP",
+        "year": 2009
+      },
+      {
+        "doi": "10.1021/ja9834226",
+        "title": "TROSY-type Triple-Resonance Experiments for Sequential NMR Assignments of Large Proteins",
+        "year": 1999
+      },
+      {
+        "doi": "10.1073/pnas.94.23.12366",
+        "title": "Attenuated\n            T\n            2\n            relaxation by mutual cancellation of dipole–dipole coupling and chemical shift anisotropy indicates an avenue to NMR structures of very large biological macromolecules in solution",
+        "year": 1997
+      },
+      {
+        "doi": "10.1021/bi00472a032",
+        "title": "Plasmenylcholine and phosphatidylcholine membrane bilayers possess distinct conformational motifs",
+        "year": 1990
+      }
+    ],
+    "queries": [
+      "Solution NMR structure of the 800 kDa GroEL chaperonin complex TROSY spectroscopy",
+      "Transverse relaxation optimized spectroscopy TROSY HNCO pulse sequence assignment of large proteins",
+      "Three-dimensional triple-resonance NMR of 15N/13C-enriched proteins HNCO pulse sequence Ikura Kay Bax",
+      "backbone resonance assignment of the catalytic subunit of cAMP-dependent protein kinase A by NMR spectroscopy"
+    ],
+    "question": "Verify 4 verbatim claims from Tonelli et al. (2007), J. Biomol. NMR 39:177-185 (DOI 10.1007/s10858-007-9185-3; PMC4452135) against the cited primary papers. Do not open or analyze the target article itself; only read the cited primary papers in full. Mark any paper you cannot read in full UNREADABLE IN FULL.\n\n1. \"Recent advances have enabled NMR investigations of proteins as large as 800 kDa (Riek et al. 2002).\"\nCited: Riek et al. (2002), J. Am. Chem. Soc. 124:12144-12153 (DOI 10.1021/ja026763z). Check the exact molecular weight and protein complex investigated in Riek et al. (2002).\n\n2. \"2D CCLS-HSQC spectra were acquired on all protein samples using the pulse sequence shown in Fig. 1 and compared with spectra acquired with a 1H-15N 2D-version of a conventional HNCO sequence for ubiquitin and HscB (Ikura et al. 1990; Kay et al. 1990), and a TROSY HNCO experiment for PKA-C (Weigelt 1998).\"\nCited: Weigelt (1998), J. Am. Chem. Soc. 120:10778-10779 (DOI 10.1021/ja982649y). Check whether Weigelt (1998) presents a TROSY-HNCO pulse sequence or only a 2D TROSY-HSQC scheme.\n\n3. \"A similar method was described earlier (Vuister et al. 1993) in which the difference in intensity between a reference and a suppression spectrum is used for accurately extracting the three-bond 15N-13C J couplings.\"\nCited: Vuister, Wang and Bax (1993), J. Am. Chem. Soc. 115:5334-5335 (DOI 10.1021/ja00065a071). Check whether Vuister et al. (1993) uses reference vs. suppression intensity differences to measure three-bond 15N-13C J couplings.\n\n4. \"Previous efforts to assign the resonances of PKA-C by TROSY-based 3D experiments yielded assignments to only about 55% of the non-proline residues (Langer et al. 2004).\"\nCited: Langer et al. (2004), ChemBioChem 5:1508-1516 (DOI 10.1002/cbic.200400129). Check the exact percentage of non-proline backbone resonances assigned in Langer et al. (2004) and whether they used TROSY 3D alone.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-7f7a9679"
   },
   "/verify-4-verbatim-claims-from-9ecf63b7": {
     "answered_at_utc": "2026-12-26T03:22:42.075Z",
