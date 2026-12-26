@@ -6311,6 +6311,96 @@
     ],
     "url": "https://sci-bot.ru/the-patient-has-these-symptoms-d72791ca"
   },
+  "/trouve-moi-tout-les-articles-f8705c53": {
+    "answered_at_utc": "2026-12-26T17:47:44.068Z",
+    "first_seen_utc": "2026-12-26T17:48:37Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/0040-1951(94)90208-9",
+        "title": "A tectonic model for the location of Palaeozoic ring complexes in Aïr (Niger, West Africa)",
+        "year": 1994
+      },
+      {
+        "doi": "10.2113/gssgfbull.187.2.73",
+        "title": "Tectono-magmatic reactivation of Téfidet Cretaceous trough during Cenozoic (Aïr, Niger)",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/00206814.2024.2432014",
+        "title": "Petrogenesis and tectonic implications of peralkaline-metaluminous magmatism in Kila and Shira ring complexes, north-central Nigeria",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/0012-821x(91)90118-2",
+        "title": "Geochemical and isotopic (Sr, Nd and Pb) evidence on the origin of the anorthosite-bearing anorogenic complexes of the Aïr Province, Niger",
+        "year": 1991
+      },
+      {
+        "doi": "10.1016/0899-5362(85)90026-0",
+        "title": "Géologie et évolution magmatique du complexe plutonique d'Iskou (Aïr, Niger)",
+        "year": 1985
+      },
+      {
+        "doi": "10.1016/0899-5362(88)90009-7",
+        "title": "Tectonic interpretation of Jabal Eghei area and its regional application to Tibesti orogenic belt, south central Libya (S.P.L.A.J.)",
+        "year": 1988
+      },
+      {
+        "doi": "10.1016/j.jafrearsci.2010.01.006",
+        "title": "Petrogenesis of the eastern part of the Al Haruj basalts (Libya)",
+        "year": 2010
+      },
+      {
+        "doi": "10.1093/petrology/21.1.167",
+        "title": "The Tugtutoq Younger Giant Dyke Complex, South Greenland: Fractional Crystallization of Transitional Olivine Basalt Magma",
+        "year": 1980
+      },
+      {
+        "doi": "10.1180/minmag.2015.079.4.04",
+        "title": "Petrological and geochemical characteristics of Mesoproterozoic dyke swarms in the Gardar Province, South Greenland: Evidence for a major sub-continental lithospheric mantle component in the generation of the magmas",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/0899-5362(96)00126-1",
+        "title": "The mineralogy and geochemistry of a subvolcanic alkaline complex from the Cameroon Line: The Nda Ali massif, southwest Cameroon",
+        "year": 1996
+      },
+      {
+        "doi": "10.1016/0899-5362(92)90102-i",
+        "title": "The geochemical characteristics of some plutonic-volcanic complexes along the southern part of the Cameroon line",
+        "year": 1992
+      },
+      {
+        "doi": "10.1180/minmag.1985.049.354.01",
+        "title": "The Tugtutôq older giant dyke complex: mineralogy and geochemistry of an alkali gabbro-augite-syenite-foyaite association in the Gardar Province of South Greenland",
+        "year": 1985
+      },
+      {
+        "doi": "10.1007/s12517-023-11637-1",
+        "title": "Petrogenesis of Late Cretaceous A1-type alkali monogenetic volcanoes, Wadi Natash, South Eastern Desert, Egypt, and their implications for Nb mineralization and tectonic evolution",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Association de syénite, gabbro, basalte et dolérite dans un même système magmatique alcalin continental",
+      "Magmatisme cénozoïque de la région d'Aïr et du bassin de Murzuk au Niger",
+      "Magmatisme jurassique du bassin de Murzuk en Libye : dolérites, basaltes et syénites",
+      "Complexe annulaire alcalin à syénites et gabbros recoupé par des dolérites et des basaltes: pétrogenèse et liens génétiques",
+      "Complexe annulaire d'Ofoud à anorthosites, gabbros et syénites de l'Aïr au Niger : genèse et source mantellique",
+      "Le champ volcanique d'Al Haruj en Libye : basaltes alcalins, dolérites et intrusions syénitiques associées",
+      "Massif alcalin du Tibesti et du Jebel Eghei : syénites, gabbros, dolérites et basaltes associés",
+      "Le grand dyke de Tugtutôq dans la province de Gardar au Groenland : syénites, gabbros, dolérites et basaltes alcalins cogénétiques",
+      "Arikine intrusion alcaline dans le bassin de Murzuk sud-ouest Libye pétrologie",
+      "Complexes plutoniques alcalins de la Ligne du Cameroun associant syénites, gabbros, dolérites et basaltes",
+      "Système magmatique alcalin de Wadi Natash en Égypte : syénites, gabbros, dolérites et basaltes alcalins crétacés"
+    ],
+    "question": "trouve moi tout les articles qui parle de la syénite, gabbro, basalte et dolérites dans un meme systeme (commme celui de la region d'Airrikine dans le bassins de murzuk, je voudrais faire une comparaison",
+    "topics": [
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/trouve-moi-tout-les-articles-f8705c53"
+  },
   "/tu-es-spcialiste-en-dermatologie-1926feec": {
     "answered_at_utc": "2026-12-26T03:41:19.232Z",
     "first_seen_utc": "2026-12-26T07:41:44Z",
