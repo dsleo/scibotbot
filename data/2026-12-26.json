@@ -9363,6 +9363,88 @@
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-7f7a9679"
   },
+  "/verify-4-verbatim-claims-from-9d0870a4": {
+    "answered_at_utc": "2026-12-26T23:12:36.383Z",
+    "first_seen_utc": "2026-12-26T23:20:13Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1006/jmbi.1993.1523",
+        "title": "fd Coat Protein Structure in Membrane Environments",
+        "year": 1993
+      },
+      {
+        "doi": "10.1021/bi049732k",
+        "title": "Direct Detection of Phospholamban and Sarcoplasmic Reticulum Ca-ATPase Interaction in Membranes Using Fluorescence Resonance Energy Transfer",
+        "year": 2004
+      },
+      {
+        "doi": "10.1006/jmbi.1993.1523",
+        "title": "fd Coat Protein Structure in Membrane Environments",
+        "year": 1993
+      },
+      {
+        "doi": "10.1042/bj3250533",
+        "title": "Preservation of the native structure and function of Ca2+-ATPase from sarcoplasmic reticulum: Solubilization and reconstitution by new short-chain phospholipid detergent 1,2-diheptanoyl-sn-phosphatidylcholine",
+        "year": 1997
+      },
+      {
+        "doi": "10.1016/s0008-6363(02)00541-2",
+        "title": "Structural and functional implications of the phospholamban hinge domain: impaired SR Ca2+ uptake as a primary cause of heart failure",
+        "year": 2002
+      },
+      {
+        "doi": "10.1016/j.jmb.2006.02.051",
+        "title": "Phosphorylation-dependent Conformational Switch in Spin-labeled Phospholamban Bound to SERCA",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.bbamem.2009.09.025",
+        "title": "Solid-state 2H and 15N NMR studies of side-chain and backbone dynamics of phospholamban in lipid bilayers: Investigation of the N27A mutation",
+        "year": 2010
+      },
+      {
+        "doi": "10.1021/bi7024194",
+        "title": "Structural Characterization of Ca2+-ATPase-Bound Phospholamban in Lipid Bilayers by Solid-State Nuclear Magnetic Resonance (NMR) Spectroscopy,",
+        "year": 2008
+      },
+      {
+        "doi": "10.1073/pnas.1303006110",
+        "title": "Allosteric regulation of SERCA by phosphorylation-mediated conformational shift of phospholamban",
+        "year": 2013
+      },
+      {
+        "doi": "10.1006/abio.1995.1339",
+        "title": "Measurement of Sarcoplasmic Reticulum Function in Mammalian Skeletal Muscle: Technical Aspects",
+        "year": 1995
+      },
+      {
+        "doi": "10.1016/j.abb.2025.110432",
+        "title": "Calcium-dependent levels of phospholamban pentamer in native heart membranes reflect interactions of monomers with calcium-free SERCA2a",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.archoralbio.2012.08.005",
+        "title": "Characterization of the sarcoplasmic reticulum Ca-ATPase from rabbit temporalis muscle",
+        "year": 2012
+      }
+    ],
+    "queries": [
+      "Phospholamban hinge region NMR dynamics mutational analysis SERCA binding affinity lipid bilayer",
+      "SERCA ATPase activity units in skeletal muscle membranes calcium pump specific activity",
+      "McDonnell 1993 Journal of Molecular Biology 233 447 study of membrane protein structure",
+      "McDonnell 1993 structure of the phospholamban gene or an unrelated membrane transport protein studied by site-directed mutagenesis",
+      "dissociation constant for phospholamban binding to SERCA measured in reconstituted lipid bilayers is in the micromolar range",
+      "SERCA calcium pump ATPase activity in dodecylphosphocholine DPC micelles detergent solubilized enzyme specific activity units per milligram",
+      "Ca-ATPase specific activity of skeletal muscle sarcoplasmic reticulum vesicles micromoles Pi per minute per milligram protein measured at 37 degrees",
+      "purified rabbit skeletal muscle SERCA1a specific activity micromol per min per mg after Reactive Red affinity chromatography retains activity"
+    ],
+    "question": "Verify 4 verbatim claims from Zamoon et al. (2005), PNAS 102:4747-4752 (DOI 10.1073/pnas.0406039102). Do NOT open or analyze the target PNAS article; read ONLY the cited primary papers below. For each claim, state whether the cited paper supports it, quote exact text/values, and flag any misattribution. If a cited paper cannot be read in full, write \"UNREADABLE IN FULL\" instead of guessing.\n\n1. \"Control titrations were performed with the SERCA purification buffer to rule out changes caused by dilution (31).\"\nRef. 31: McDonnell et al. (1993), J. Mol. Biol. 233:447-463 (DOI 10.1006/jmbi.1993.1523). Does Ref. 31 concern SERCA/PLN or buffer dilution controls, or an unrelated membrane protein?\n\n2. \"Under these conditions, Kd was 60 ± 12 μM, a value significantly greater (weaker binding) than the value reported (Kd ≤ 20 μM) for specific PLN-SERCA binding in a lipid bilayer (30).\"\nRef. 30: Mueller et al. (2004), Biochemistry 43:8754-8765 (DOI 10.1021/bi049732k). Did Ref. 30 report Kd ≤ 20 μM for PLN-SERCA binding in a lipid bilayer, and under what assay/conditions?\n\n3. \"Over a wide range of DPC concentrations, up to a molar ratio of 9,000:1 (DPC/SERCA), the ATPase activity was ≈23 units, which is comparable to typical values for SERCA in muscle membranes (27).\"\nRef. 27: Shivanna & Rowe (1997), Biochem. J. 325:533-542 (DOI 10.1042/bj3250533). What SERCA ATPase activity values and units did Ref. 27 report for muscle membranes?\n\n4. \"Although our average NMR structure suggests that the hinge is between T17 and Q22 (5), mutational analysis (7, 28, 44) and dynamics data from NMR (7, 28, 44) and EPR (8) suggest that this dynamic region can become extended to a much broader region, from A11 to Q29.\"\nRef. 44: Schmidt et al. (2002), Cardiovasc. Res. 56:248-259 (DOI 10.1016/s0008-6363(02)00541-2). Does Ref. 44 report NMR dynamics or mutational analysis extending the PLN hinge from A11 to Q29?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-9d0870a4"
+  },
   "/verify-4-verbatim-claims-from-9ecf63b7": {
     "answered_at_utc": "2026-12-26T03:22:42.075Z",
     "first_seen_utc": "2026-12-26T07:41:44Z",
