@@ -2181,6 +2181,95 @@
     ],
     "url": "https://sci-bot.ru/please-investigate-the-crystal-structure-1af661b1"
   },
+  "/prepare-a-literature-summary-on-5bc6c905": {
+    "answered_at_utc": "2026-12-26T09:47:46.663Z",
+    "first_seen_utc": "2026-12-26T09:53:15Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.animal.2024.101233",
+        "title": "Review: Exploring the use of precision livestock farming for small ruminant welfare management",
+        "year": 2024
+      },
+      {
+        "doi": "10.1098/rsos.190824",
+        "title": "Automated detection of lameness in sheep using machine learning approaches: novel insights into behavioural differences among lame and non-lame sheep",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.rama.2024.01.010",
+        "title": "Use of Global Positioning System Tracking to Assess Landscape Distribution in Extensive Small Ruminant Operations",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.animal.2020.100143",
+        "title": "Review: Precision livestock farming, automats and new technologies: possible applications in extensive dairy sheep farming",
+        "year": 2021
+      },
+      {
+        "doi": "10.1177/1550147720944030",
+        "title": "On-farm welfare monitoring system for goats based on Internet of Things and machine learning",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s11250-023-03791-1",
+        "title": "Thermography as an indicator of goat welfare in an intensive production system",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.anopes.2022.100032",
+        "title": "Evaluating a Walk-over-Weighing system for the automatic monitoring of growth in postweaned Mérinos d’Arles ewe lambs under Mediterranean grazing conditions",
+        "year": 2023
+      },
+      {
+        "doi": "10.1186/s43170-021-00037-8",
+        "title": "Animal welfare and other ethical implications of Precision Livestock Farming technology",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/1828051x.2025.2480821",
+        "title": "Precision livestock farming: an overview on the application in extensive systems",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.vetpar.2020.109188",
+        "title": "Gastrointestinal nematode infection affects overall activity in young sheep monitored with tri-axial accelerometers",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.atech.2025.101215",
+        "title": "Application of non-invasive monitoring technology in intensive sheep farming: A review",
+        "year": 2025
+      },
+      {
+        "doi": "10.3389/fvets.2018.00187",
+        "title": "A Framework to Assess the Impact of New Animal Management Technologies on Welfare: A Case Study of Virtual Fencing",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.animal.2024.101413",
+        "title": "Assessing learning, behaviour, and stress level in goats while testing a virtual fencing training protocol",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Precision livestock farming technologies for monitoring welfare in sheep and goats",
+      "automatic detection of lameness and health problems in sheep using wearable sensors and machine learning",
+      "GPS tracking and accelerometer monitoring of grazing behaviour and activity budget in sheep and goats on pasture",
+      "precision livestock farming applications in extensive systems overview sensors remote monitoring livestock",
+      "sensor-based behaviour classification and welfare monitoring in dairy goats using accelerometers and machine learning",
+      "walk-over-weighing system for automatic body weight monitoring in sheep and goats grazing",
+      "animal welfare and ethical implications of precision livestock farming technology and loss of stockmanship skills",
+      "detecting gastrointestinal nematode parasite infection in grazing sheep using activity sensors and targeted selective treatment",
+      "detecting heat stress in sheep and goats with sensors and behavioural indicators for welfare monitoring",
+      "virtual fencing for sheep and goats learning of audio cues and effects on welfare and stress"
+    ],
+    "question": "Prepare a literature summary on a freely chosen animal husbandry topic (technology, behavior, etc.). Use at least 10-12 sources and compose the homework paper to be submitted in accordance with the formal requirements of the diploma thesis. \nthis is my assignment for my subject of farm animal technologies. the selected topic for this is plf in small ruminanats welfare.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/prepare-a-literature-summary-on-5bc6c905"
+  },
   "/propped-sheet-pile-with-mohr-ed93789e": {
     "answered_at_utc": "2026-12-26T02:06:13.705Z",
     "first_seen_utc": "2026-12-26T07:41:44Z",
