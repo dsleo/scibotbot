@@ -2575,6 +2575,82 @@
     ],
     "url": "https://sci-bot.ru/please-investigate-the-crystal-structure-1af661b1"
   },
+  "/please-list-manganese-rich-oxides-28e4957a": {
+    "answered_at_utc": "2026-12-26T12:00:21.719Z",
+    "first_seen_utc": "2026-12-26T12:04:16Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.materresbull.2022.111928",
+        "title": "Understanding the structural behaviors and abrupt enhancement in magnetic ordering temperature of Fe-substituted Mn3O4",
+        "year": 2022
+      },
+      {
+        "doi": "10.1063/1.1709665",
+        "title": "Magnetic Behavior of the System Mn2O3–Fe2O3",
+        "year": 1967
+      },
+      {
+        "doi": "10.1016/j.matlet.2018.12.003",
+        "title": "Room temperature ferromagnetic behavior of manganese/manganese oxides nanocomposites",
+        "year": 2019
+      },
+      {
+        "doi": "10.1063/1.3366611",
+        "title": "Size-driven magnetic transitions in monodisperse MnO nanocrystals",
+        "year": 2010
+      },
+      {
+        "doi": "10.1021/acs.chemmater.2c03182",
+        "title": "Polyhedral Distortions and Unusual Magnetic Order in Spinel FeMn2O4",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jmmm.2019.165955",
+        "title": "Observation of three magnetic states in spinel MnFe2O4 single crystals",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/s0022-3697(96)00198-9",
+        "title": "Physical properties and X-ray diffraction of a NiMn2O4 single crystal below and above the ferrimagnetic transition at Tc = 145 K",
+        "year": 1997
+      },
+      {
+        "doi": "10.1016/s0925-8388(03)00591-7",
+        "title": "Neutron diffraction study of the magnetic structure of α-Mn2O3",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/j.jallcom.2016.01.024",
+        "title": "Structural and magnetic properties of hydrothermally synthesized β-MnO2 and α-K MnO2 nanorods",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/s1466-6049(00)00066-0",
+        "title": "Influence of Mn3+ ions on ordering in magnetic oxides",
+        "year": 2000
+      }
+    ],
+    "queries": [
+      "manganese-rich oxides with magnetic ordering above room temperature high Curie temperature",
+      "room temperature ferrimagnetism in Mn-rich spinel oxide solid solutions Mn3O4 Fe substitution",
+      "room temperature ferromagnetism in manganese dioxide MnO2 nanostructures induced by defects and oxygen vacancies",
+      "antiferromagnetic Néel temperature of pyrolusite beta-MnO2 and Mn5O8 manganese oxides",
+      "ferrimagnetic ordering above room temperature in Mn-rich spinel oxides with manganese on tetrahedral and octahedral sites",
+      "Mn2FeO4 spinel ferrimagnetic Curie temperature manganese rich iron manganese oxide",
+      "FeMn2O4 magnetic properties magnetization collinear ferrimagnetic transition near 400 K single crystal",
+      "neutron diffraction magnetic structure of pyrolusite MnO2 antiferromagnetic ordering temperature 92 K",
+      "magnetic properties of manganese dioxide polymorphs alpha-MnO2 beta-MnO2 antiferromagnetic transition temperature susceptibility",
+      "room temperature ferromagnetism in MnO2 and Mn3O4 nanostructures defect induced magnetic ordering",
+      "magnetic phase diagram of the Mn3-xFexO4 solid solution hausmannite jacobsite cation distribution"
+    ],
+    "question": "Please list manganese-rich oxides (where Mn accounts for at least 51% of all cations) that exhibit magnetic order at or above room temperature.",
+    "topics": [
+      "Chemistry",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/please-list-manganese-rich-oxides-28e4957a"
+  },
   "/prepare-a-literature-summary-on-5bc6c905": {
     "answered_at_utc": "2026-12-26T09:47:46.663Z",
     "first_seen_utc": "2026-12-26T09:53:15Z",
