@@ -4198,6 +4198,97 @@
     ],
     "url": "https://sci-bot.ru/my-research-will-be-about-22986316"
   },
+  "/ocr-techniques-for-low-quality-be1adf4a": {
+    "answered_at_utc": "2026-12-26T17:35:32.517Z",
+    "first_seen_utc": "2026-12-26T17:38:13Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.patcog.2006.04.043",
+        "title": "OCR binarization and image pre-processing for searching historical documents",
+        "year": 2007
+      },
+      {
+        "doi": "10.1109/icdar.2011.117",
+        "title": "An Automatic Method for Enhancing Character Recognition in Degraded Historical Documents",
+        "year": 2011
+      },
+      {
+        "doi": "10.1109/icpr.2018.8545609",
+        "title": "Enhancing OCR Accuracy with Super Resolution",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/iceccme64568.2025.11277877",
+        "title": "Document Digitization Using Deep Learning: Classification, Preprocessing, and OCR Optimization",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10032-021-00387-z",
+        "title": "$$\\hbox {TG}^2$$: text-guided transformer GAN for restoring document readability and perceived quality",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/cvpr.2013.380",
+        "title": "A Non-parametric Framework for Document Bleed-through Removal",
+        "year": 2013
+      },
+      {
+        "doi": "10.1145/3453476",
+        "title": "Survey of Post-OCR Processing Approaches",
+        "year": 2021
+      },
+      {
+        "doi": "10.1145/3383583.3398605",
+        "title": "Neural Machine Translation with BERT for Post-OCR Error Detection and Correction",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.procs.2015.03.151",
+        "title": "Review of Illumination and Skew Correction Techniques for Scanned Documents",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/08839514.2011.607009",
+        "title": "DOCUMENT SKEW ESTIMATION AND CORRECTION: ANALYSIS OF TECHNIQUES, COMMON PROBLEMS AND POSSIBLE SOLUTIONS",
+        "year": 2011
+      },
+      {
+        "doi": "10.1007/s10032-013-0211-6",
+        "title": "Quality evaluation of degraded document images for binarization result prediction",
+        "year": 2013
+      },
+      {
+        "doi": "10.1109/das.2016.53",
+        "title": "Automatic Selection of Parameters for Document Image Enhancement Using Image Quality Assessment",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/tpami.2020.3022406",
+        "title": "DE-GAN: A Conditional Generative Adversarial Network for Document Enhancement",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/icdar.2019.00019",
+        "title": "An End-to-End Trainable Framework for Joint Optimization of Document Enhancement and Recognition",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "OCR accuracy improvement for low quality historical document scans using image preprocessing",
+      "deep learning document image dewarping and despeckling to improve OCR accuracy on degraded scans",
+      "show-through and bleed-through removal from scanned documents to improve readability",
+      "OCR post-processing error correction using language models and dictionaries to fix recognition errors",
+      "skew detection and correction and illumination normalization for scanned document images review",
+      "document image quality assessment predicting OCR accuracy to decide whether rescanning is needed",
+      "generative adversarial network document enhancement removing stains noise and blur from degraded document images"
+    ],
+    "question": "OCR techniques for low quality scans. How to improve scan accuracy? Ways to filter out artifacts.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/ocr-techniques-for-low-quality-be1adf4a"
+  },
   "/once-one-cuts-the-wood-c4862a2c": {
     "answered_at_utc": "2026-12-26T03:11:13.088Z",
     "first_seen_utc": "2026-12-26T07:41:44Z",
