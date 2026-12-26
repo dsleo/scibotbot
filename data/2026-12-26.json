@@ -2881,6 +2881,117 @@
     ],
     "url": "https://sci-bot.ru/liftplan-pro-v22-advanced-industrial-9409b360"
   },
+  "/master-prompt-strict-historical-grammatical-183a4c75": {
+    "answered_at_utc": "2026-12-26T13:46:57.096Z",
+    "first_seen_utc": "2026-12-26T13:54:54Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1080/09018328.2019.1686282",
+        "title": "“Let the righteous strike me; let the faithful correct me”: Psalm 141 and the Enclave of the Ṣaddiqîm",
+        "year": 2019
+      },
+      {
+        "doi": "10.1086/370355",
+        "title": "Critical Notes on Five Psalms",
+        "year": 1932
+      },
+      {
+        "doi": "10.1177/0309089214567371",
+        "title": "Perspectives on the Existence of a Particular Authoritative Book of Psalms in the Late Second Temple Period",
+        "year": 2014
+      },
+      {
+        "doi": "10.1163/156853360x00157",
+        "title": "The Uses of Incense in the Ancient Israelite Ritual",
+        "year": 1960
+      },
+      {
+        "doi": "10.1017/s0028688502000012",
+        "title": "Interpreting the Last Supper: Sacrifice, Spiritualization, and Anti-Sacrifice",
+        "year": 2001
+      },
+      {
+        "doi": "10.1080/09018328.2019.1686288",
+        "title": "Differentiation of Form, Theme, and Changing Functions in Psalms and Prayers",
+        "year": 2019
+      },
+      {
+        "doi": "10.1163/156853356x00071",
+        "title": "A Study in the Form Criticism of Individual Complaint Psalms",
+        "year": 1956
+      },
+      {
+        "doi": "10.1093/jss/fgq002",
+        "title": "Vocative Syntax in Biblical Hebrew Prose and Poetry: A Preliminary Analysis",
+        "year": 2010
+      },
+      {
+        "doi": "10.1075/sl.30.4.03hat",
+        "title": "The deictic nature of the directives in Biblical Hebrew",
+        "year": 2006
+      },
+      {
+        "doi": "10.1353/jbl.2018.0005",
+        "title": "Transformations in Translation: An Examination of the Septuagint Rendering of Hebrew Wordplay in the Fourth Book of the Psalter",
+        "year": 2018
+      },
+      {
+        "doi": "10.1177/030908929802308005",
+        "title": "The Composition and Theology of the Fifth Book of Psalms, Psalms 107-145",
+        "year": 1998
+      },
+      {
+        "doi": "10.1177/030908929702207404",
+        "title": "Analysing Biblical Hebrew Poetry",
+        "year": 1997
+      },
+      {
+        "doi": "10.1080/10477845.2025.2575256",
+        "title": "From Lament to Judgment: Forensic Trauma and Divine Retribution in the Imprecatory Psalms",
+        "year": 2025
+      },
+      {
+        "doi": "10.1353/jqr.2005.0050",
+        "title": "Qumran Prayer as an Act of Righteousness",
+        "year": 2005
+      },
+      {
+        "doi": "10.1093/jts/flw126",
+        "title": "Psalms 38 and 145 of the Old Greek Version.By Randall X. Gauthier.",
+        "year": 2016
+      },
+      {
+        "doi": "10.1353/jbl.2020.0004",
+        "title": "Why Davidic Superscriptions Do Not Demarcate Earlier Collections of Psalms",
+        "year": 2020
+      },
+      {
+        "doi": "10.1111/rec3.12380",
+        "title": "The idea and study of sacrifice in ancient Israel",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "Exegesis of Psalm 141 prayer for deliverance from the snare of evildoers and guarding the mouth",
+      "Textual criticism of the book of Psalms: Qumran scrolls, Septuagint and Masoretic text variants",
+      "The Great Psalms Scroll from Qumran and the textual history of the Psalter",
+      "Incense offering and the daily evening burnt offering tamid in the Jerusalem temple cult and its metaphorical use in prayer",
+      "Form criticism and genre analysis of the Psalms: individual lament, Gunkel's Gattungen and the Psalms of the righteous",
+      "Biblical Hebrew syntax of the jussive, cohortative and imperative in poetry and prayer language",
+      "Septuagint Psalter translation technique and interpretation of the Hebrew Psalms in the Greek version",
+      "The final Davidic collection Psalms 138-145 in Book V of the Psalter: compositional unity and interpretation",
+      "Parallelism, colon structure and line segmentation in Biblical Hebrew poetry and the Psalms",
+      "Prayer at the time of the evening offering in Second Temple Judaism and the idea of prayer as sacrifice",
+      "Textual and interpretive difficulties in Psalm 141:5-7 and the translation of verse 10 in ancient versions"
+    ],
+    "question": "MASTER PROMPT – STRICT HISTORICAL-GRAMMATICAL EXEGESIS\nRole: You are an expert biblical exegete using the historical-grammatical method. Input Text / Pericope: [INSERTA AQUÍ salms 141] Output language: Spanish only. All exegetical content, explanations, headings, analysis, and source annotations must be written in Spanish.\nTask: Perform a strict exegesis of only the pericope, in this order:\n1. Textual establishment: define the pericope; use the critical apparatus / textual criticism; justify the probable original reading; cite authorities such as Metzger, NA28/UBS5, or BHS.\n2. Context: analyze historical, social, cultural, and scientific context; cite at least 3 authoritative sources.\n3. Literary genre & structure: identify genre, formal features, and literary structure; cite at least 1 genre/structure authority.\n4. Grammar & syntax: analyze morphology, syntax, clauses, word order, and semantic force; cite at least 2 advanced grammars.\n5. Intertextuality: identify quotations, allusions, and echoes; explain their function; cite at least 2 authorities.\n6. Theology tha pericopa\n7. Exegetical idea: synthesize Steps 1–5 into one concise exegetical-theological idea.\n8. Sources: end with a numbered list of more than 15 authoritative sources, each tied to the step where it was used.\nConstraint: No devotional application or modern reader-response. Use only evidence-based historical-grammatical exegesis. Present the output as a clean master template with step headings and cited sources. Write the entire final response in Spanish.",
+    "topics": [
+      "Language",
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/master-prompt-strict-historical-grammatical-183a4c75"
+  },
   "/my-research-will-be-about-22986316": {
     "answered_at_utc": "2026-12-26T09:36:36.860Z",
     "first_seen_utc": "2026-12-26T09:42:56Z",
