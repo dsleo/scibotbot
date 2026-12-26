@@ -7266,6 +7266,74 @@
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-b4c0c584"
   },
+  "/verify-4-verbatim-claims-from-b7fa66d5": {
+    "answered_at_utc": "2026-12-26T18:18:07.403Z",
+    "first_seen_utc": "2026-12-26T18:18:31Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1002/prot.340040205",
+        "title": "Comparison of the dynamics of the membrane‐bound form of fd coat protein in micelles and in bilayers by solution and solid‐state nitrogen‐15 nuclear magnetic resonance spectroscopy",
+        "year": 1988
+      },
+      {
+        "doi": "10.1110/ps.0211503",
+        "title": "Simultaneous assignment and structure determination of a membrane protein from NMR orientational restraints",
+        "year": 2003
+      },
+      {
+        "doi": "10.1021/ja0530164",
+        "title": "Determination of Membrane Protein Structure and Dynamics by Magic-Angle-Spinning Solid-State NMR Spectroscopy",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/s0006-3495(03)74681-5",
+        "title": "NMR Solution Structure and Topological Orientation of Monomeric Phospholamban in Dodecylphosphocholine Micelles",
+        "year": 2003
+      },
+      {
+        "doi": "10.1146/annurev.physiol.68.040104.131852",
+        "title": "ROLE OF FXYD PROTEINS IN ION TRANSPORT",
+        "year": 2006
+      },
+      {
+        "doi": "10.1073/pnas.0402801101",
+        "title": "Phospholamban structural dynamics in lipid bilayers probed by a spin label rigidly coupled to the peptide backbone",
+        "year": 2004
+      },
+      {
+        "doi": "10.1529/biophysj.103.038844",
+        "title": "1H/15N Heteronuclear NMR Spectroscopy Shows Four Dynamic Domains for Phospholamban Reconstituted in Dodecylphosphocholine Micelles",
+        "year": 2004
+      },
+      {
+        "doi": "10.1021/ja026507m",
+        "title": "Solid-State NMR and Rigid Body Molecular Dynamics To Determine Domain Orientations of Monomeric Phospholamban",
+        "year": 2002
+      },
+      {
+        "doi": "10.1021/bi035749b",
+        "title": "Electron Paramagnetic Resonance Reveals a Large-Scale Conformational Change in the Cytoplasmic Domain of Phospholamban upon Binding to the Sarcoplasmic Reticulum Ca-ATPase",
+        "year": 2004
+      },
+      {
+        "doi": "10.1073/pnas.0701016104",
+        "title": "Spectroscopic validation of the pentameric structure of phospholamban",
+        "year": 2007
+      }
+    ],
+    "queries": [
+      "FXYD proteins are tissue-specific regulatory subunits of the Na,K-ATPase with a single transmembrane helix",
+      "EPR spectroscopy of spin-labeled phospholamban shows cytoplasmic domain in dynamic equilibrium between helix and unstructured state",
+      "amide proton hydrogen-deuterium exchange kinetics of phospholamban transmembrane helix measured by NMR and mass spectrometry",
+      "hydrogen exchange mass spectrometry reveals conformational dynamics of phospholamban and its interaction with SERCA"
+    ],
+    "question": "Verify 4 verbatim claims from Traaseth et al. (2009), PNAS 106:10165-10170 (DOI 10.1073/pnas.0904290106; PMC2700893) against the cited primary papers. Do not open or analyze the target article itself; only read the cited primary papers in full. Mark any paper you cannot read in full UNREADABLE IN FULL.\n\n1. \"In fact, the L-shaped membrane architecture of PLN is reminiscent of the structures and topologies of the FXYD proteins (a family of membrane associated proteins that serve as subunits to Na,K-ATPases) (40), the fd coat protein (responsible for viral assembly) (56), the VpU protein from HIV-1 (57), and the M2 channel from the influenza A virus (58).\"\nRef 40: Bogusky, Leo and Opella (1988), Proteins 4:123-130 (DOI 10.1002/prot.340040205). Check whether Ref 40 studies FXYD proteins or is an fd coat protein paper.\n\n2. \"Structure highlighting the face of PLN within domains Ib and II that have been shown by mutagenesis and cross-linking data to interact with SERCA (56).\"\nRef 56: Marassi and Opella (2003), Protein Sci. 12:403-411 (DOI 10.1110/ps.0211503). Check whether Ref 56 reports PLN-SERCA mutagenesis/cross-linking data or is an fd coat protein NMR paper.\n\n3. \"The dynamic nature of the R-state was underscored by EPR analysis (7, 8, 12) and probably detected by magic angle spinning solid-state NMR experiments (47).\"\nRef 47: Andronesi et al. (2005), J. Am. Chem. Soc. 127:12965-12974 (DOI 10.1021/ja0530164). Check what Andronesi et al. reported for PLN cytoplasmic-domain dynamics by MAS ssNMR.\n\n4. \"Hydrogen/deuterium exchange experiments show that the amide protons of this region exchange with the solvent on the timescale of days (15).\"\nRef 15: Zamoon et al. (2003), Biophys. J. 85:2589-2598 (DOI 10.1016/s0006-3495(03)74681-5). Check whether Zamoon et al. reported H/D exchange on the timescale of days for PLN domain II.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-b7fa66d5"
+  },
   "/verify-4-verbatim-claims-from-f5573bb8": {
     "answered_at_utc": "2026-12-26T02:22:26.804Z",
     "first_seen_utc": "2026-12-26T07:41:44Z",
