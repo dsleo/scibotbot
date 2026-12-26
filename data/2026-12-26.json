@@ -1009,6 +1009,78 @@
     ],
     "url": "https://sci-bot.ru/how-policy-communications-influence-policy-fcd8325d"
   },
+  "/in-under-1200-words-in-210b099b": {
+    "answered_at_utc": "2026-12-26T08:37:21.077Z",
+    "first_seen_utc": "2026-12-26T08:42:25Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1073/pnas.1303006110",
+        "title": "Allosteric regulation of SERCA by phosphorylation-mediated conformational shift of phospholamban",
+        "year": 2013
+      },
+      {
+        "doi": "10.1073/pnas.1016535108",
+        "title": "Structural topology of phospholamban pentamer in lipid bilayers by a hybrid solution and solid-state NMR method",
+        "year": 2011
+      },
+      {
+        "doi": "10.1021/bi400517b",
+        "title": "Structures of the Excited States of Phospholamban and Shifts in Their Populations upon Phosphorylation",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.bbamem.2009.12.020",
+        "title": "15N Solid-state NMR spectroscopic studies on phospholamban at its phosphorylated form at Ser-16 in aligned phospholipid bilayers",
+        "year": 2010
+      },
+      {
+        "doi": "10.1021/bi0607610",
+        "title": "Structural Dynamics and Topology of Phospholamban in Oriented Lipid Bilayers Using Multidimensional Solid-State NMR",
+        "year": 2006
+      },
+      {
+        "doi": "10.1021/ja026507m",
+        "title": "Solid-State NMR and Rigid Body Molecular Dynamics To Determine Domain Orientations of Monomeric Phospholamban",
+        "year": 2002
+      },
+      {
+        "doi": "10.1016/j.bbamem.2011.07.040",
+        "title": "Probing ground and excited states of phospholamban in model and native lipid membranes by magic angle spinning NMR spectroscopy",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.bpj.2011.11.008",
+        "title": "On the Combined Analysis of 2H and 15N/1H Solid-State NMR Data for Determination of Transmembrane Peptide Orientation and Dynamics",
+        "year": 2011
+      },
+      {
+        "doi": "10.1021/bi047571e",
+        "title": "Serine 16 Phosphorylation Induces an Order-to-Disorder Transition in Monomeric Phospholamban",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.bbamem.2009.09.009",
+        "title": "Probing excited states and activation energy for the integral membrane protein phospholamban by NMR CPMG relaxation dispersion experiments",
+        "year": 2010
+      },
+      {
+        "doi": "10.1110/ps.072977707",
+        "title": "The structural topology of wild‐type phospholamban in oriented lipid bilayers using 15N solid‐state NMR spectroscopy",
+        "year": 2007
+      }
+    ],
+    "queries": [
+      "Phospholamban pentamer tilt angle and rotation angle in lipid bilayers determined by oriented solid-state NMR before and after phosphorylation",
+      "Quantitative populations of the T and R conformational states of phospholamban and equilibrium constant shift upon Ser16 phosphorylation measured by EPR and NMR",
+      "Phosphorylation of phospholamban shifts the conformational equilibrium towards the R state quantified by EPR in lipid bilayers"
+    ],
+    "question": "In under 1200 words, in 10.1073/pnas.1303006110, extract the phospholamban tilt angles, rotation angles and T/R-state populations before and after phosphorylation, with errors, sample conditions (lipid, temperature, construct) and locations. Check whether the reported population shift is arithmetically consistent with the reported angles and any stated equilibrium constants. Quote exact numbers.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/in-under-1200-words-in-210b099b"
+  },
   "/in-under-1200-words-in-4d9400e6": {
     "answered_at_utc": "2026-12-26T05:22:15.432Z",
     "first_seen_utc": "2026-12-26T07:41:44Z",
