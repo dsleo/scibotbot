@@ -8063,6 +8063,82 @@
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-524ec738"
   },
+  "/verify-4-verbatim-claims-from-61f4ef3c": {
+    "answered_at_utc": "2026-12-26T21:23:54.936Z",
+    "first_seen_utc": "2026-12-26T21:29:48Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/bi00013a038",
+        "title": "Secondary Structure and Orientation of Phospholamban Reconstituted in Supported Bilayers from Polarized Attenuated Total Reflection FTIR Spectroscopy",
+        "year": 1995
+      },
+      {
+        "doi": "10.1073/pnas.0406039102",
+        "title": "Mapping the interaction surface of a membrane protein: Unveiling the conformational switch of phospholamban in calcium pump regulation",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.jmb.2006.02.047",
+        "title": "Effects of Ser16 Phosphorylation on the Allosteric Transitions of Phospholamban/Ca2+-ATPase Complex",
+        "year": 2006
+      },
+      {
+        "doi": "10.1073/pnas.0504920102",
+        "title": "The structure of phospholamban pentamer reveals a channel-like architecture in membranes",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/s0006-3495(04)74224-1",
+        "title": "Investigating Structural Changes in the Lipid Bilayer upon Insertion of the Transmembrane Domain of the Membrane-Bound Protein Phospholamban Utilizing 31P and 2H Solid-State NMR Spectroscopy",
+        "year": 2004
+      },
+      {
+        "doi": "10.1021/bi0614028",
+        "title": "Phospholamban and Its Phosphorylated Form Interact Differently with Lipid Bilayers:  A31P,2H, and13C Solid-State NMR Spectroscopic Study",
+        "year": 2006
+      },
+      {
+        "doi": "10.1021/ja026507m",
+        "title": "Solid-State NMR and Rigid Body Molecular Dynamics To Determine Domain Orientations of Monomeric Phospholamban",
+        "year": 2002
+      },
+      {
+        "doi": "10.1021/bi0511383",
+        "title": "The Cytoplasmic Domains of Phospholamban and Phospholemman Associate with Phospholipid Membrane Surfaces",
+        "year": 2005
+      },
+      {
+        "doi": "10.1110/ps.072977707",
+        "title": "The structural topology of wild‐type phospholamban in oriented lipid bilayers using 15N solid‐state NMR spectroscopy",
+        "year": 2007
+      },
+      {
+        "doi": "10.1021/ja994111d",
+        "title": "Deuterium NMR Reveals Helix Packing Interactions in Phospholamban",
+        "year": 2000
+      },
+      {
+        "doi": "10.1007/s00249-006-0122-2",
+        "title": "Structure, dynamics and topology of membrane polypeptides by oriented 2H solid-state NMR spectroscopy",
+        "year": 2006
+      }
+    ],
+    "queries": [
+      "Middleton group solid-state NMR study of the cytoplasmic domain of phospholamban interacting with phospholipid membranes using 2H and 31P NMR",
+      "Middleton Hughes phospholamban cytoplasmic domain peptide 1-23 associates with phospholipid bilayer solid-state NMR",
+      "Middleton phospholamban full-length wild-type protein 2H and 31P solid-state NMR membrane association phospholipid bilayer",
+      "Middleton group 2006 solid-state NMR investigation of full-length phospholamban in phospholipid bilayers using deuterium and phosphorus-31 NMR",
+      "Hughes Middleton phospholamban phosphorylation cytoplasmic domain peptide interaction with phospholipid membranes solid-state NMR",
+      "Hughes and Middleton 2006 study of phosphorylated phospholamban cytoplasmic domain interaction with lipid membranes by solid-state NMR"
+    ],
+    "question": "Verify 4 verbatim claims from Traaseth et al. (2007), PNAS 104:14676-14681 (DOI 10.1073/pnas.0701016104; PMC1976191) against the cited papers. Do not open the target article; only read the cited papers in full. Mark any unreadable paper UNREADABLE IN FULL.\n\n1. \"The first model (extended helix/sheet model), based on polarized Fourier transform infrared (FTIR) spectroscopy in a supported lipid bilayer, has residues 22-32 to be in an antiparallel beta-sheet configuration with the cytoplasmic domain helix oriented ≈50-60° relative to the bilayer normal (7).\"\nRef 7: Tatulian et al. (1995), Biochemistry 34:4448-4456 (DOI 10.1021/bi00013a038). Check if Ref 7 proposed a 22-32 antiparallel beta-sheet and 50-60° cytoplasmic tilt.\n\n2. \"In our case, DPC preserves both SERCA function and the PLN inhibitory activity under NMR conditions (13, 14).\"\nRefs 13-14: Zamoon et al. (2005), PNAS 102:4747-4752 (DOI 10.1073/pnas.0406039102); Traaseth et al. (2006), J. Mol. Biol. 358:1041-1050 (DOI 10.1016/j.jmb.2006.02.047). Check if SERCA activity was preserved in 300-600 mM DPC.\n\n3. \"For instance, the structure proposed by Oxenoid and Chou is heavily based on the use of residual dipolar couplings (RDCs). In fact, there are no distance restraints that keep the cytoplasmic domains perpendicular to the plane of the lipid bilayers.\"\nRef 2: Oxenoid and Chou (2005), PNAS 102:10870-10875 (DOI 10.1073/pnas.0504920102). Check what restraints Ref 2 used on the cytoplasmic domains.\n\n4. \"In particular, membrane association has been detected by using 2H and 31P solid-state NMR with cytoplasmic domain peptides and full-length versions of wt-PLN by the Middleton (19, 20) and Lorigan (21, 22) groups.\"\nRefs 21-22: Dave et al. (2004), Biophys. J. 86:1564-1573 (DOI 10.1016/S0006-3495(04)74224-1); Abu-Baker and Lorigan (2006), Biochemistry 45:13312-13322 (DOI 10.1021/bi0614028). Check if Refs 21-22 studied full-length wt-PLN.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-61f4ef3c"
+  },
   "/verify-4-verbatim-claims-from-69950193": {
     "answered_at_utc": "2026-12-26T06:10:01.597Z",
     "first_seen_utc": "2026-12-26T07:41:44Z",
