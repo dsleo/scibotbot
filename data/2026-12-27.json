@@ -256,6 +256,87 @@
     ],
     "url": "https://sci-bot.ru/con-dystrophy-cure-061863a3"
   },
+  "/give-me-the-most-relevant-0db28f97": {
+    "answered_at_utc": "2026-12-27T00:34:02.815Z",
+    "first_seen_utc": "2026-12-27T00:40:22Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.neurol.2022.12.008",
+        "title": "EEG: Current relevance and promising quantitative analyses",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11831-023-09920-1",
+        "title": "Convolutional Neural Network-Based EEG Signal Analysis: A Systematic Review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1155/2018/5174815",
+        "title": "Systematic Review on Resting-State EEG for Alzheimer’s Disease Diagnosis and Progression Assessment",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.clinph.2025.2111437",
+        "title": "Decoding alzheimer’s: The role of EEG rhythms and aperiodic components in cognitive decline",
+        "year": 2026
+      },
+      {
+        "doi": "10.3389/fncom.2022.1006763",
+        "title": "Status of deep learning for EEG-based brain–computer interface applications",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.bea.2025.100156",
+        "title": "Decoding motor execution and motor imagery from EEG with deep learning and source localization",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.neurol.2025.04.001",
+        "title": "Artificial intelligence for the detection of interictal epileptiform discharges in EEG signals",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s42979-023-01958-z",
+        "title": "EEG Datasets in Machine Learning Applications of Epilepsy Diagnosis and Seizure Detection",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.bspc.2022.103751",
+        "title": "Automatic sleep stage classification: From classical machine learning methods to deep learning",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.sleep.2023.11.1088",
+        "title": "Deep transfer learning for sleep staging using ear-EEG",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10548-023-00958-9",
+        "title": "The Functional Aspects of Resting EEG Microstates: A Systematic Review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10548-023-00939-y",
+        "title": "EEG Microstate Analysis in Patients with Disorders of Consciousness and Its Clinical Significance",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "EEG electroencephalography signal processing and analysis methods in neuroscience research",
+      "EEG biomarkers for Alzheimer's disease and dementia diagnosis using resting-state electroencephalography",
+      "brain-computer interface decoding motor imagery from EEG signals with deep learning",
+      "automated detection of epileptic seizures and interictal discharges from scalp EEG using machine learning",
+      "automatic sleep stage classification using single-channel EEG deep learning",
+      "EEG microstate analysis as a neurophysiological marker of brain states and neuropsychiatric disorders"
+    ],
+    "question": "give me the most relevant papers related to EEG",
+    "topics": [
+      "Neuroscience",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/give-me-the-most-relevant-0db28f97"
+  },
   "/in-under-1200-words-in-9dc11ea7": {
     "answered_at_utc": "2026-12-26T23:52:24.017Z",
     "first_seen_utc": "2026-12-27T00:00:17Z",
