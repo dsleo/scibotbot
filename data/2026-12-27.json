@@ -2457,6 +2457,81 @@
     ],
     "url": "https://sci-bot.ru/in-under-1200-words-in-9dc11ea7"
   },
+  "/in-under-1200-words-in-a01a45f6": {
+    "answered_at_utc": "2026-12-27T09:04:53.423Z",
+    "first_seen_utc": "2026-12-27T09:12:49Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/acschembio.5b00953",
+        "title": "Ca2+ ATPase Conformational Transitions in Lipid Bilayers Mapped by Site-directed Ethylation and Solid-State NMR",
+        "year": 2016
+      },
+      {
+        "doi": "10.3390/ijms21114146",
+        "title": "Linking Biochemical and Structural States of SERCA: Achievements, Challenges, and New Opportunities",
+        "year": 2020
+      },
+      {
+        "doi": "10.1021/acs.jpcb.7b03268",
+        "title": "Probing the Conformationally Excited States of Membrane Proteins via 1H-Detected MAS Solid-State NMR Spectroscopy",
+        "year": 2017
+      },
+      {
+        "doi": "10.1006/abio.2001.5416",
+        "title": "Peptide Mapping and Disulfide Bond Analysis of the Cytoplasmic Region of an Intrinsic Membrane Protein by Mass Spectrometry",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/j.bbamem.2021.183791",
+        "title": "Dynamics properties of membrane proteins in native cell membranes revealed by solid-state NMR spectroscopy",
+        "year": 2022
+      },
+      {
+        "doi": "10.1126/science.1099366",
+        "title": "Phosphoryl Transfer and Calcium Ion Occlusion in the Calcium Pump",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/j.bbamem.2009.08.022",
+        "title": "The impact of window functions on NMR-based paramagnetic relaxation enhancement measurements in membrane proteins",
+        "year": 2010
+      },
+      {
+        "doi": "10.1126/sciadv.aaz0981",
+        "title": "Tracking Ca\n            2+\n            ATPase intermediates in real time by x-ray solution scattering",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.febslet.2012.06.029",
+        "title": "Substrate‐induced conformational changes in sarcoplasmic reticulum Ca2+‐ATPase probed by surface modification using diethylpyrocarbonate with mass spectrometry",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.str.2008.10.016",
+        "title": "Determination of Protein Structures in the Solid State from NMR Chemical Shifts",
+        "year": 2008
+      }
+    ],
+    "queries": [
+      "Domain organization and cysteine residue locations of sarcoplasmic reticulum Ca2+-ATPase SERCA1a cytoplasmic domains",
+      "Site-directed spin labeling and paramagnetic relaxation enhancement mapping SERCA Ca2+-ATPase conformational states in lipid bilayers by solid-state NMR",
+      "Highly reactive cysteine residues Cys674 Cys364 Cys471 Cys498 Cys561 of sarcoplasmic reticulum Ca2+-ATPase selective chemical modification and spin labeling",
+      "Reductive methylation of cysteine residues with 13C methyl methanethiosulfonate for NMR spectroscopy of large proteins in micelles",
+      "Magic angle spinning solid-state NMR of the sarcoplasmic reticulum Ca2+-ATPase in lipid bilayers probing E1 and E2 conformational states and dynamics",
+      "Crystal structure of SERCA with bound ADP and aluminium fluoride representing the E1~P~ADP transition state of the calcium pump",
+      "Quantitative analysis of paramagnetic relaxation enhancement attenuation in solid-state NMR to assign resonances and derive distances in membrane proteins",
+      "Site-directed 19F and methyl labeling to monitor conformational states of large membrane proteins by solid-state NMR in lipid bilayers",
+      "Selective labeling of a single cysteine residue of the sarcoplasmic reticulum calcium ATPase with a nitroxide spin label to detect E1 E2 conformational changes",
+      "Chemical shift referencing and precision of 13C solid-state NMR spectroscopy of proteins using adamantane and DSS standards"
+    ],
+    "question": "In under 1200 words, in 10.1021/acschembio.5b00953, extract ethylation labeling sites/efficiencies, chemical shifts and conformational-state assignments (E1/E2 etc.) with errors and locations. Check whether assignments follow from the reported shifts/labeling data. Quote exact numbers.",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/in-under-1200-words-in-a01a45f6"
+  },
   "/in-under-1200-words-in-b1b3e266": {
     "answered_at_utc": "2026-12-27T04:16:10.103Z",
     "first_seen_utc": "2026-12-27T04:21:30Z",
