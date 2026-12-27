@@ -6352,6 +6352,95 @@
     ],
     "url": "https://sci-bot.ru/i-want-to-know-all-10fcd350"
   },
+  "/identify-the-most-technically-find-138547d2": {
+    "answered_at_utc": "2026-12-27T20:28:37.129Z",
+    "first_seen_utc": "2026-12-27T20:34:49Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.3390/agronomy10091403",
+        "title": "Characterization of Physicochemical and Hydraulic Properties of Organic and Mineral Soilless Culture Substrates and Mixtures",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.scienta.2023.112425",
+        "title": "Impact of container geometry and hydraulic properties of coir dust, perlite, and their blends used as growing media, on growth, photosynthesis, and yield of Golden Thistle (S. hispanicus L.)",
+        "year": 2024
+      },
+      {
+        "doi": "10.2136/vzj2014.09.0124",
+        "title": "Wettability of Organic Growing Media Used in Horticulture: A Review",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.jhydrol.2012.02.006",
+        "title": "Hydrophobicity of 43 potting media: Its implications for raising seedlings in revegetation programs",
+        "year": 2012
+      },
+      {
+        "doi": "10.1007/s13580-024-00668-6",
+        "title": "Comparison of the effects of rockwool and coir medium on the growth, fruit quality, and productivity of strawberry (Fragaria × ananassa) in greenhouse soilless culture",
+        "year": 2025
+      },
+      {
+        "doi": "10.1371/journal.pone.0154104",
+        "title": "Sawdust and Bark-Based Substrates for Soilless Strawberry Production: Irrigation and Electrical Conductivity Management",
+        "year": 2016
+      },
+      {
+        "doi": "10.2136/vzj2004.3000",
+        "title": "Assessing Gas Diffusion Coefficients in Growing Media from in situ Water Flow and Storage Measurements",
+        "year": 2004
+      },
+      {
+        "doi": "10.17660/actahortic.1989.238.7",
+        "title": "AN APPROACH TO MODELING AIR AND WATER STATUS OF HORTICULTURAL SUBSTRATES",
+        "year": 1989
+      },
+      {
+        "doi": "10.1002/jctb.504330809",
+        "title": "Microstructure and water sorption mechanism of coconut pith",
+        "year": 1983
+      },
+      {
+        "doi": "10.1007/s10570-023-05173-0",
+        "title": "Dynamic viscoelastic behavior of natural cellulose fibers caused by water and the related swelling phenomenon",
+        "year": 2023
+      },
+      {
+        "doi": "10.1081/css-120017842",
+        "title": "Influence of Particle Size on Physical and Chemical Properties of Coconut Coir Dust as Container Medium",
+        "year": 2003
+      },
+      {
+        "doi": "10.1071/ea02128",
+        "title": "The microstructure of coconut coir dusts for use as alternatives to peat in soilless growing media",
+        "year": 2003
+      },
+      {
+        "doi": "10.1080/00103629309368804",
+        "title": "Properties of coir dust, and its use in the formulation of soilless potting media",
+        "year": 1993
+      }
+    ],
+    "queries": [
+      "Why does compressed coconut coir fail to recover its original volume when rehydrated in growing media?",
+      "Physical and hydraulic properties of coconut coir (cocopeat) as a soilless growing medium for container crops",
+      "Compression and rehydration expansion of coconut coir pith briquettes and blocks for horticultural growing media",
+      "Wettability and hydrophobicity of dried coir dust and peat growing media upon rewetting",
+      "Effect of compaction and bulk density on air-filled porosity and water retention of coir substrates",
+      "Irrigation management and root zone aeration for strawberry and blueberry grown in coir substrate",
+      "Oxygen diffusion and gas exchange in containerized growing media and effect of water content on root aeration",
+      "Water absorption and swelling behaviour of compressed coconut coir pith and coir fibre",
+      "Particle size distribution and water retention of coir dust and coir fibre fractions in growing media"
+    ],
+    "question": "Identify the most technically Find original experimental studies (journal papers, theses, conference papers and patents, any year) on the expansion problems of compressed coconut coir (coir pith, coir dust, cocopeat, coco chips) used as a growing medium: blocks, briquettes, discs and growbag slabs.\n\nMain question: why does compressed coir fail to recover its original volume, or expand slowly or unevenly, when it is rehydrated?\n\nLook for measured effects of:\n- moisture content before compression\n- compression pressure, dwell time and compression ratio\n- particle size distribution and the pith/fibre/chip ratio\n- raw material age, drying method relevant and overlooked scientific studies, dissertations and conference papers published from 1990 onwards on coconut coir as a growing medium for soilless cultivation. Focus on:\n- Manufacturing of compressed coir growbags: raw material ageing, drying, moisture before compression, particle size distribution, compression pressure and duration, storage and expansion after rehydration.\n- Physical and hydraulic properties: water retention curves, saturated and unsaturated hydraulic conductivity, horizontal wetting, pore connectivity, oxygen diffusion and structural stability.\n- Prediction of the behaviour of coir mixtures with peat, perlite, wood fibre, bark and other materials.\n- Irrigation strategies related to radiation, VPD, temperature, emitter spacing and container geometry, particularly for blueberries and strawberries.\n- Root development and oxygen availability under different irrigation regimes.\nPrioritise original experimental studies with quantitative data, equations, tables or models. Follow the references in relevant papers to discover less-known earlier research. For each publication, provide its exact title, authors, year, verified DOI, principal findings and a brief explanation of why it is relevant. Distinguish between results obtained with pure coir and mixed substrates. Do not invent references or DOI numbers. Provide legitimate full-text links when available.",
+    "topics": [
+      "Earth science",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/identify-the-most-technically-find-138547d2"
+  },
   "/identify-the-most-technically-relevant-5cbd1715": {
     "answered_at_utc": "2026-12-27T18:26:39.847Z",
     "first_seen_utc": "2026-12-27T18:34:00Z",
