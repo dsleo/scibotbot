@@ -555,5 +555,39 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/please-tell-me-looking-at-71f4354e"
+  },
+  "/verify-4-verbatim-claims-from-6aec6ab3": {
+    "answered_at_utc": "2026-12-27T00:54:23.766Z",
+    "first_seen_utc": "2026-12-27T01:00:34Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/ja026507m",
+        "title": "Solid-State NMR and Rigid Body Molecular Dynamics To Determine Domain Orientations of Monomeric Phospholamban",
+        "year": 2002
+      },
+      {
+        "doi": "10.1073/pnas.0237326100",
+        "title": "Modeling of the inhibitory interaction of phospholamban with the Ca\n            2+\n            ATPase",
+        "year": 2003
+      },
+      {
+        "doi": "10.1074/jbc.m212208200",
+        "title": "Solid-state NMR Reveals Structural Changes in Phospholamban Accompanying the Functional Regulation of Ca2+-ATPase",
+        "year": 2003
+      },
+      {
+        "doi": "10.1021/bi034708c",
+        "title": "Phosphorylation by cAMP-Dependent Protein Kinase Modulates the Structural Coupling between the Transmembrane and Cytosolic Domains of Phospholamban",
+        "year": 2003
+      }
+    ],
+    "queries": [],
+    "question": "Verify 4 verbatim claims from Metcalfe et al. (2004), Biophys. J. 87:1205 (DOI 10.1529/biophysj.103.038844). Do NOT open the target article; read ONLY the cited papers below. Quote exact text/values, flag discrepancies, or write \"UNREADABLE IN FULL\".\n\n1. \"These data corroborate the solid-state NMR study of PLB in oriented lipid bilayers, which found that one helix spanned the lipid bilayer at an ∼10° angle with the lipid plane (transmembrane helix) and one lay on the surface of the lipid bilayer (an amphipathic helix) (Mascioni et al., 2002).\"\nDOI 10.1021/ja026507m. Plane or normal? Quote tilt angles.\n\n2. \"The plasticity of the flexible portion of the transmembrane helix of PLB has also been hypothesized in a recent molecular modeling article, where to fulfill the \"biochemical constraints\" obtained from coimmunoprecipitation assays, the authors modeled an \"unwound\" structure of PLB positioned in the groove between M3 and M4 of the Ca-ATPase (Toyoshima et al., 2003).\"\nDOI 10.1073/pnas.0237326100. Which TM helices form the groove; which assays gave constraints?\n\n3. \"In a recent article, Hughes and Middleton published evidence that contradicts \"unwound\" conformation of PLB in the bound form; instead, they provide some evidence for the formation of a continuous 52-amino acid helix of PLB bound to Ca-ATPase (Hughes and Middleton, 2003).\"\nDOI 10.1074/jbc.M212208200. Full-length 52-aa PLB and continuous bound helix?\n\n4. \"This model is also supported by recent fluorescence experiments, demonstrating that a monomeric PLB mutant labeled at A24C shows increased local motion upon interaction with Ca-ATPase (Li et al., 2003).\"\nDOI 10.1021/bi034708c. Increased or decreased A24C motion on Ca-ATPase binding; what construct?",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-6aec6ab3"
   }
 }
