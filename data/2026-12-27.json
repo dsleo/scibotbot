@@ -2579,6 +2579,79 @@
     ],
     "url": "https://sci-bot.ru/trouve-moi-tous-les-articles-3bc08d24"
   },
+  "/verify-4-verbatim-claims-from-2787f038": {
+    "answered_at_utc": "2026-12-27T06:08:44.715Z",
+    "first_seen_utc": "2026-12-27T06:11:48Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/jacs.7b05269",
+        "title": "Proton-Based Structural Analysis of a Heptahelical Transmembrane Protein in Lipid Bilayers",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/srep11810",
+        "title": "A Novel High-Resolution and Sensitivity-Enhanced Three-Dimensional Solid-State NMR Experiment Under Ultrafast Magic Angle Spinning Conditions",
+        "year": 2015
+      },
+      {
+        "doi": "10.1021/ja073462m",
+        "title": "Proton-Detected Solid-State NMR Spectroscopy of Fully Protonated Proteins at 40 kHz Magic-Angle Spinning",
+        "year": 2007
+      },
+      {
+        "doi": "10.1063/1.470372",
+        "title": "Heteronuclear decoupling in rotating solids",
+        "year": 1995
+      },
+      {
+        "doi": "10.1063/1.462267",
+        "title": "Chemical shift correlation spectroscopy in rotating solids: Radio frequency-driven dipolar recoupling and longitudinal exchange",
+        "year": 1992
+      },
+      {
+        "doi": "10.1016/j.ssnmr.2011.07.002",
+        "title": "Progress in correlation spectroscopy at ultra-fast magic-angle spinning: Basic building blocks and complex experiments for the study of protein structure and dynamics",
+        "year": 2011
+      },
+      {
+        "doi": "10.1039/b411689e",
+        "title": "Protein solid-state NMR resonance assignments from (13C,13C) correlation spectroscopy",
+        "year": 2004
+      },
+      {
+        "doi": "10.1021/ja507382j",
+        "title": "Rapid Proton-Detected NMR Assignment for Proteins with Fast Magic Angle Spinning",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/0022-2364(80)90036-0",
+        "title": "A hydrogen NMR study of some carboxylic acids and their anions",
+        "year": 1980
+      },
+      {
+        "doi": "10.1039/b801154k",
+        "title": "Proton chemical shift anisotropy measurements of hydrogen-bonded functional groups by fast magic-angle spinning solid-state NMR spectroscopy",
+        "year": 2008
+      }
+    ],
+    "queries": [
+      "Bennett Rienstra Auger Lakshmi Griffin 1995 heteronuclear decoupling in rotating solids TPPM Journal of Chemical Physics",
+      "Bennett, Rienstra, Auger, Lakshmi, Griffin two-pulse phase-modulated heteronuclear decoupling in rotating solids 1995",
+      "radio frequency driven dipolar recoupling RFDR longitudinal exchange chemical shift correlation spectroscopy in rotating solids Bennett Ok Griffin Vega",
+      "carbon-carbon homonuclear TOCSY correlation experiments for assignment of protonated proteins at fast magic angle spinning solid-state NMR",
+      "solid-state NMR proton chemical shift of carboxylic acid COOH group in peptides hydrogen bonding 12 ppm assignment",
+      "rapid proton-detected NMR assignment of proteins at fast magic angle spinning with 13C-13C homonuclear mixing and band-selective experiments",
+      "proton-detected (H)CH correlation experiments with short back cross-polarization contact time to reduce spectral overlap in solid-state NMR of proteins",
+      "direct proton detection of carboxylic acid COOH protons in solid peptides and hydrogen bonded systems by fast magic-angle spinning NMR"
+    ],
+    "question": "Verify 4 verbatim claims from Gopinath & Veglia (2020), J. Magn. Reson. 310:106664 (DOI 10.1016/j.jmr.2019.106664). Do NOT open or analyze the target article; read ONLY the cited papers below. Quote exact text/values, flag discrepancies, or write \"UNREADABLE IN FULL\".\n\n1. \"Mixing times for HH RFDR were set to 0.74 or 1.47 ms [53], whereas the CC TOCSY mixing (or TCWALTZ) time in Figure 8 was set to 9.6 ms.\"\nRef. 53: Bennett et al. (1995), J. Chem. Phys. 103:6951-6958. Does Ref. 53 describe 1H-1H RFDR recoupling or heteronuclear TPPM decoupling?\n\n2. \"In fact, intra-residue CC correlations were obtained by WALTZ pulse sequence on fully protonated membrane protein at 100 kHz MAS rate [57].\"\nRef. 57: Lalli et al. (2017), JACS 139:13006-13012 (DOI 10.1021/jacs.7b05269). Did Ref. 57 use WALTZ-16 for intra-residue CC correlations on a fully protonated membrane protein at 100 kHz MAS?\n\n3. \"The 1H peak at 12.5 corresponds to carboxyl-terminal group of leucine [58].\"\nRef. 58: Zhang et al. (2015), Sci. Rep. 5:11810 (DOI 10.1038/srep11810). Did Ref. 58 study N-Acetyl-Val-Leu (NAVL) and assign a 12.5 ppm 1H peak to the carboxyl-terminal group of leucine?\n\n4. \"For instance, as shown by Rienstra and co-workers, spectral overlap in (H)CH spectra can be reduced by using as low as a 50 μs back CP (TCCP) transfer period [21].\"\nRef. 21: Zhou et al. (2007), JACS 129:11791-11801 (DOI 10.1021/ja073462m). Did Ref. 21 show that a 50 μs back-CP transfer period reduces spectral overlap in (H)CH spectra?",
+    "topics": [
+      "Chemistry",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-2787f038"
+  },
   "/verify-4-verbatim-claims-from-5d7e908e": {
     "answered_at_utc": "2026-12-27T04:53:31.639Z",
     "first_seen_utc": "2026-12-27T05:03:07Z",
