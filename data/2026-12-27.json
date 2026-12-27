@@ -6097,5 +6097,105 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/why-zinc-fingers-are-named-2693190e"
+  },
+  "/would-there-be-information-on-c0f33ac1": {
+    "answered_at_utc": "2026-12-27T11:00:51.011Z",
+    "first_seen_utc": "2026-12-27T11:03:46Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1128/msphere.00324-17",
+        "title": "A Quorum-Sensing System That Regulates Streptococcus pneumoniae Biofilm Formation and Surface Polysaccharide Production",
+        "year": 2017
+      },
+      {
+        "doi": "10.1128/jb.00691-19",
+        "title": "Bacterial Second Messenger Cyclic di-AMP Modulates the Competence State in Streptococcus pneumoniae",
+        "year": 2020
+      },
+      {
+        "doi": "10.1073/pnas.92.20.9052",
+        "title": "Homeologous recombination and mismatch repair during transformation in Streptococcus pneumoniae: saturation of the Hex mismatch repair system.",
+        "year": 1995
+      },
+      {
+        "doi": "10.1128/aac.47.4.1464-1467.2003",
+        "title": "Frequency of Mutation to Rifampin Resistance in\n            Streptococcus pneumoniae\n            Clinical Strains:\n            hexA\n            and\n            hexB\n            Polymorphisms Do Not Account for Hypermutation",
+        "year": 2003
+      },
+      {
+        "doi": "10.1128/jb.178.8.2388-2396.1996",
+        "title": "Depletion of the cellular amounts of the MutS and MutH methyl-directed mismatch repair proteins in stationary-phase Escherichia coli K-12 cells",
+        "year": 1996
+      },
+      {
+        "doi": "10.1101/gad.11.18.2426",
+        "title": "Mismatch repair protein MutL becomes limiting during stationary-phase mutation",
+        "year": 1997
+      },
+      {
+        "doi": "10.1371/journal.pone.0072613",
+        "title": "Competence in Streptococcus pneumoniae Is a Response to an Increasing Mutational Burden",
+        "year": 2013
+      },
+      {
+        "doi": "10.1038/s41598-018-24910-1",
+        "title": "Rgg-Shp regulators are important for pneumococcal colonization and invasion through their effect on mannose utilization and capsule synthesis",
+        "year": 2018
+      },
+      {
+        "doi": "10.1074/jbc.m112.391482",
+        "title": "The HtrA Protease from Streptococcus pneumoniae Digests Both Denatured Proteins and the Competence-stimulating Peptide",
+        "year": 2012
+      },
+      {
+        "doi": "10.1128/mbio.00071-11",
+        "title": "Competence in Streptococcus pneumoniae Is Regulated by the Rate of Ribosomal Decoding Errors",
+        "year": 2011
+      },
+      {
+        "doi": "10.1128/jb.186.19.6485-6491.2004",
+        "title": "Contribution of the Mismatch DNA Repair System to the Generation of Stationary-Phase-Induced Mutants of\n            Bacillus subtilis",
+        "year": 2004
+      },
+      {
+        "doi": "10.1128/jb.00917-07",
+        "title": "CodY ofStreptococcus pneumoniae: Link between Nutritional Gene Regulation and Colonization",
+        "year": 2008
+      },
+      {
+        "doi": "10.3389/fmicb.2020.01842",
+        "title": "Regulation of (p)ppGpp and Its Homologs on Environmental Adaptation, Survival, and Pathogenicity of Streptococci",
+        "year": 2020
+      },
+      {
+        "doi": "10.1093/nar/gkae1140",
+        "title": "Point mutations in functionally diverse genes are associated with increased natural DNA transformation in multidrug resistant Streptococcus pneumoniae",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.dnarep.2005.12.003",
+        "title": "Involvement of DNA mismatch repair in stationary-phase mutagenesis during prolonged starvation of Pseudomonas putida",
+        "year": 2006
+      }
+    ],
+    "queries": [
+      "Link between quorum sensing and mismatch repair in Streptococcus pneumoniae",
+      "Stringent response starvation and competence regulation in Streptococcus pneumoniae",
+      "HexA HexB mismatch repair system in Streptococcus pneumoniae mutation rate and antibiotic resistance",
+      "how does quorum sensing control mutation rate and mismatch repair MutS expression in bacteria",
+      "Stationary phase and starvation deplete MutS and MutL mismatch repair proteins increasing mutation rate in bacteria",
+      "CodY and stringent response link nutritional starvation to competence and virulence in Streptococcus pneumoniae",
+      "Rgg144 SHP144 quorum sensing system in Streptococcus pneumoniae regulation and nutrient availability",
+      "Streptococcus pneumoniae competence induced by stress DNA damage and starvation adaptation mutagenesis",
+      "Does quorum sensing regulate mutation rate and DNA repair gene expression in bacteria",
+      "HtrA protease degrades competence stimulating peptide linking protein misfolding stress to competence in Streptococcus pneumoniae",
+      "Stringent response and ppGpp alarmone in Streptococcus pneumoniae adaptation to starvation and competence"
+    ],
+    "question": "Would there be information on a potential link between one of these 3 systems in bacteria (and also specifically in S. pneumoniae): quorum sensing, cell starvation and mismatch repair",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/would-there-be-information-on-c0f33ac1"
   }
 }
