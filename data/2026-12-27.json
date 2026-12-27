@@ -894,6 +894,82 @@
     ],
     "url": "https://sci-bot.ru/are-ultrasonic-oil-diffusers-harmful-e3e3ce3d"
   },
+  "/assign-a-diagnosis-the-patient-2bcd1f71": {
+    "answered_at_utc": "2026-12-27T18:17:30.461Z",
+    "first_seen_utc": "2026-12-27T18:23:21Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41415-024-7848-z",
+        "title": "Oral lichen planus and lichenoid lesions: etiopathogenesis, diagnosis and treatment",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.oooo.2018.05.027",
+        "title": "Burning Mouth Syndrome: a Diagnostic Challenge",
+        "year": 2018
+      },
+      {
+        "doi": "10.1111/prd.12263",
+        "title": "Oral autoimmune vesicobullous diseases: Classification, clinical presentations, molecular mechanisms, diagnostic algorithms, and management",
+        "year": 2019
+      },
+      {
+        "doi": "10.2174/1874210601610010619",
+        "title": "Diagnosis of Lingual Atrophic Conditions: Associations with Local and Systemic Factors. A Descriptive Review",
+        "year": 2016
+      },
+      {
+        "doi": "10.1111/j.1601-0825.2006.01325.x",
+        "title": "Tongue pain: burning mouth syndrome vs Candida‐ associated lesion",
+        "year": 2007
+      },
+      {
+        "doi": "10.1111/j.1600-0714.2005.00324.x",
+        "title": "Atrophic tongue associated with Candida",
+        "year": 2005
+      },
+      {
+        "doi": "10.1007/s12105-019-01004-6",
+        "title": "Candidiasis: Red and White Manifestations in the Oral Cavity",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.jfma.2019.04.015",
+        "title": "Atrophic glossitis: Etiology, serum autoantibodies, anemia, hematinic deficiencies, hyperhomocysteinemia, and management",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.coms.2022.10.006",
+        "title": "Vesiculobullous Lesions of the Oral Cavity",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.coms.2012.11.007",
+        "title": "Oral Lichen Planus",
+        "year": 2013
+      },
+      {
+        "doi": "10.1038/s41415-024-7702-3",
+        "title": "Burning mouth syndrome",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Burning sensation at the tip of the tongue with mild mucosal atrophy and small vesicles: diagnosis in oral medicine",
+      "atrophic erosive oral lichen planus of the tongue presenting with vesicles and burning pain",
+      "Erythematous atrophic oral candidiasis of the tongue presenting with burning and small vesicles in elderly denture wearers",
+      "Oral mucous membrane pemphigoid and pemphigus vulgaris presenting as desquamative atrophy with vesicles and sore burning mucosa",
+      "Atrophic glossitis with burning tongue and nutritional deficiency diagnosis differential of erythematous smooth tongue",
+      "Erythematous (atrophic) candidiasis burning tongue diagnosis and treatment review",
+      "Bullous and vesicular variants of oral lichen planus of the tongue with burning symptoms and diagnostic biopsy"
+    ],
+    "question": "Assign a diagnosis. The patient has mild atrophy of the mucous membrane. She experiences a stinging sensation at the tip of her tongue. There are small blisters in the area affected by the atrophy.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/assign-a-diagnosis-the-patient-2bcd1f71"
+  },
   "/background-on-piezoresistive-tactile-sensors-fe7a74a7": {
     "answered_at_utc": "2026-12-27T13:38:01.546Z",
     "first_seen_utc": "2026-12-27T13:42:15Z",
@@ -9670,6 +9746,73 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/regarding-wood-lovers-and-dung-af0a4e90"
+  },
+  "/resume-en-castellano-este-artculo-48992f65": {
+    "answered_at_utc": "2026-12-27T18:20:17.313Z",
+    "first_seen_utc": "2026-12-27T18:23:21Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1038/s44159-022-00089-1",
+        "title": "The science of effective learning with spacing and retrieval practice",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s10648-020-09572-8",
+        "title": "A Meta-Analytic Review of the Benefit of Spacing out Retrieval Practice Episodes on Retention",
+        "year": 2020
+      },
+      {
+        "doi": "10.1002/acp.3699",
+        "title": "Successive relearning improves performance on a <scp>high‐stakes</scp> exam in a difficult biopsychology course",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s10648-023-09811-8",
+        "title": "Encouraging Students to Use Retrieval Practice: a Review of Emerging Research from Five Types of Interventions",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jarmac.2019.12.009",
+        "title": "On students’ (mis)judgments of learning and teaching effectiveness.",
+        "year": 2020
+      },
+      {
+        "doi": "10.1111/j.1467-8721.2007.00500.x",
+        "title": "Increasing Retention Without Increasing Study Time",
+        "year": 2007
+      },
+      {
+        "doi": "10.1037/a0037559",
+        "title": "The effect of testing versus restudy on retention: A meta-analytic review of the testing effect.",
+        "year": 2014
+      },
+      {
+        "doi": "10.1037/edu0000001",
+        "title": "Interleaved practice improves mathematics learning.",
+        "year": 2015
+      },
+      {
+        "doi": "10.1186/s40594-024-00468-5",
+        "title": "Single-paper meta-analyses of the effects of spaced retrieval practice in nine introductory STEM courses: is the glass half full or half empty?",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "The science of effective learning with spacing and retrieval practice",
+      "meta-analysis of the testing effect and spaced retrieval practice on long-term retention",
+      "successive relearning with flashcards improves exam performance in university courses",
+      "does retrieval practice promote transfer of learning to new situations and inferences",
+      "students' judgments of learning are overconfident and mispredict future test performance",
+      "optimal gap between study sessions depends on how long the information must be retained",
+      "interleaved practice mixing problem types improves mathematics learning in classrooms"
+    ],
+    "question": "resume en castellano este artículo: The science of effective learning with spacing and retrieval practice",
+    "topics": [
+      "Education",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/resume-en-castellano-este-artculo-48992f65"
   },
   "/revue-systmatique-variations-dans-le-0c2c3bc5": {
     "answered_at_utc": "2026-12-27T02:52:20.092Z",
