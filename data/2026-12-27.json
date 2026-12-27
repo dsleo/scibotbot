@@ -3531,6 +3531,118 @@
     ],
     "url": "https://sci-bot.ru/good-exercises-and-vegetarian-food-52e18bab"
   },
+  "/help-me-organise-all-the-d72ae4ba": {
+    "answered_at_utc": "2026-12-27T15:02:24.162Z",
+    "first_seen_utc": "2026-12-27T15:02:38Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1063/1.4824535",
+        "title": "A compact model for tunnel field-effect transistors incorporating nonlocal band-to-band tunneling",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.mejo.2025.106692",
+        "title": "Drain side pocket-based Germanium nanotube tunnel FET for low power complementary ternary inverter",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/ulis.2017.7962595",
+        "title": "Static noise margin analysis of 8T TFET SRAM cells using a 2D compact model adapted to measurement data of fabricated TFET devices",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/ted.2016.2639547",
+        "title": "A Predictive Tunnel FET Compact Model With Atomistic Simulation Validation",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/jeds.2025.3588398",
+        "title": "Ternary CMOS Compact Model for Low Power On-Chip Memory Applications",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/00207217.2024.2408784",
+        "title": "Low-power ternary inverter using vertical tunnel field-effect transistor with pocket",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s12648-018-01371-w",
+        "title": "TFET performance optimization using gate work function engineering",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.sse.2008.04.003",
+        "title": "A new definition of threshold voltage in Tunnel FETs",
+        "year": 2008
+      },
+      {
+        "doi": "10.1109/jeds.2016.2550606",
+        "title": "Implementation of TFET SPICE Model for Ultra-Low Power Circuit Analysis",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/tnano.2024.3505985",
+        "title": "Demonstration of a Ternary Inverter Based on the Novel TDDFET With Dual-Doped Source and Asymmetric Gates",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s12633-023-02834-4",
+        "title": "Design and Analysis of Si/GaSb HTFET-Based 7T SRAM Cell for Ultra-Low Voltage Applications",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10825-025-02320-7",
+        "title": "Investigation on the variation effect of gate work function on $$N^+$$ pocket-doped junctionless vertical tunneling FETs",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10470-025-02452-7",
+        "title": "Efficient static random access memory cell using ferroelectric surrounding gate tunnel FETs based on negative capacitance",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/iedm.2012.6478994",
+        "title": "A compact model for double-gate tunneling field-effect-transistors and its implications on circuit behaviors",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.mee.2016.11.009",
+        "title": "A novel self-aligned charge plasma Schottky barrier tunnel FET using work function engineering",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/essderc.2014.6948815",
+        "title": "Analysis of TFET based 6T SRAM cells implemented with state of the art silicon nanowires",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.spmi.2017.04.002",
+        "title": "On the definition of threshold voltage for tunnel FETs",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "Notre Dame TFET compact model nanoHUB used for design of TFET based SRAM and inverters",
+      "ternary inverter design using tunnel field effect transistors",
+      "nanoHUB compact model for tunnel field-effect transistors from University of Notre Dame used in circuit simulation",
+      "TFET based SRAM cell design static noise margin low voltage simulation",
+      "nanohub.org simulation tool for tunnel FET compact model developed at University of Notre Dame",
+      "ternary SRAM cell using tunnel FETs compact model simulation of ternary logic",
+      "threshold voltage engineering of tunnel FET through gate work function and pocket doping",
+      "simulation of tunnel FET ternary logic circuits using nanoHUB Notre Dame Verilog-A model in SPICE",
+      "ternary static random access memory cell design with three stable states using tunnel FETs",
+      "NDTFET compact model developed at Notre Dame for SPICE circuit simulation of tunnel FETs",
+      "6T SRAM cell implemented with tunnel FETs compared to CMOS in terms of power delay product and stability",
+      "The circuit simulations are performed using the TFET model available on nanoHUB developed by the University of Notre Dame with threshold voltage adjusted through the model parameters"
+    ],
+    "question": "help me organise all the literature you can find on use of university of notre dame tfet model available on nanohub for the design of tfet based binary or ternary srams and binary or ternary inverters. also help me find papers which work on the tfet to alter their threshold voltages",
+    "topics": [
+      "Computer science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/help-me-organise-all-the-d72ae4ba"
+  },
   "/heritability-of-acoustic-traits-their-f8a0ce38": {
     "answered_at_utc": "2026-12-27T07:52:48.968Z",
     "first_seen_utc": "2026-12-27T08:02:19Z",
@@ -6309,6 +6421,83 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/predatory-behaviour-abantennarius-nummifer-d0e9bf1e"
+  },
+  "/purifying-the-heart-seven-fundamental-818295d3": {
+    "answered_at_utc": "2026-12-27T14:56:46.537Z",
+    "first_seen_utc": "2026-12-27T15:02:38Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s10943-023-01871-y",
+        "title": "Al Ghazali’s Concept of Diseases of the Spiritual Heart and its Significance to the DSM-5-TR Diagnosis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/19349637.2024.2439438",
+        "title": "Developmental stages: an Islamic psychology perspective",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/13674676.2025.2488342",
+        "title": "Tazkiya therapy in Islamic psychotherapy",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/13674676.2011.640622",
+        "title": "Towards a systematic Qura’nic theory of personality",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.sbspro.2015.11.075",
+        "title": "7 Domains of Spiritual Intelligence from Islamic Perspective",
+        "year": 2015
+      },
+      {
+        "doi": "10.11113/umran2016.3n2.56",
+        "title": "The Mujaddid of His Age: Al-Ghazali And His Inner Spiritual Journey",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/00344087.2018.1560585",
+        "title": "Spiritual Education in Islamic Tradition: Revisiting Ghazali’s “Deliverance”",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/23311886.2023.2192556",
+        "title": "Tasawwuf moderation in higher education: Empirical study of Al-Ghazālī’s Tasawwuf contribution to intellectual society",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/2331186x.2025.2497147",
+        "title": "Overcoming the spiritual emptiness of students in the modern era through the integration of Al-Ghazali’s human concepts in the Islamic religious education learning model",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/jaarel/xlvii.4.589",
+        "title": "Al-Ghazzälï, Maimonides, and Ibn Paquda on Repentance: A Comparative Model",
+        "year": 1979
+      },
+      {
+        "doi": "10.1080/10477845.2017.1281067",
+        "title": "Al-Ghazali and the Golden Rule: Ethics of Reciprocity in the Works of a Muslim Sage",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "Al-Ghazali Ihya Ulum al-Din purification of the heart spiritual development",
+      "Al-Ghazali spiritual psychology nafs purification tazkiyah self development stages",
+      "Ghazali Ihya Ulum al-Din four quarters worship customs destructive virtues spiritual disciplines framework",
+      "Al-Ghazali Sufi pedagogy spiritual training mujahadah riyadah muraqabah muhasabah soul refinement",
+      "seven principles of spiritual development al-Ghazali heart purification repentance patience gratitude tawakkah",
+      "al-Ghazali Minhaj al-Abidin seven obstacles aqabat stages of worship wayfarers",
+      "al-Ghazali repentance tawbah patience sabr gratitude shukr love of God mahabbah stations of the soul"
+    ],
+    "question": "Purifying the Heart: Seven Fundamental Principles of Spiritual Development in Imam al-Ghazali’s Ihya’ ‘Ulum al-Din",
+    "topics": [
+      "Philosophy",
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/purifying-the-heart-seven-fundamental-818295d3"
   },
   "/quelles-sont-les-principales-thories-bf9fdfea": {
     "answered_at_utc": "2026-12-27T03:58:16.503Z",
