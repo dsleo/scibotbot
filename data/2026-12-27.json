@@ -1604,6 +1604,74 @@
     ],
     "url": "https://sci-bot.ru/in-under-1200-words-in-38c41c0e"
   },
+  "/in-under-1200-words-in-535b5079": {
+    "answered_at_utc": "2026-12-27T06:57:49.601Z",
+    "first_seen_utc": "2026-12-27T07:02:07Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1073/pnas.0709214104",
+        "title": "Allosteric cooperativity in protein kinase A",
+        "year": 2008
+      },
+      {
+        "doi": "10.1038/s41467-019-08655-7",
+        "title": "Globally correlated conformational entropy underlies positive and negative cooperativity in a kinase’s enzymatic cycle",
+        "year": 2019
+      },
+      {
+        "doi": "10.1073/pnas.1102701108",
+        "title": "Dynamically committed, uncommitted, and quenched states encoded in protein kinase A revealed by NMR spectroscopy",
+        "year": 2011
+      },
+      {
+        "doi": "10.1073/pnas.1702599114",
+        "title": "Binding mechanism and dynamic conformational change of C subunit of PKA with different pathways",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.jmb.2021.167123",
+        "title": "Is Disrupted Nucleotide-Substrate Cooperativity a Common Trait for Cushing's Syndrome Driving Mutations of Protein Kinase A?",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.str.2014.09.010",
+        "title": "Synchronous Opening and Closing Motions Are Essential for cAMP-Dependent Protein Kinase A Signaling",
+        "year": 2014
+      },
+      {
+        "doi": "10.1126/sciadv.1600663",
+        "title": "A dynamic hydrophobic core orchestrates allostery in protein kinases",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/10610279408029871",
+        "title": "An improved method for determining bimolecular association constants from NMR titration experiments",
+        "year": 1994
+      },
+      {
+        "doi": "10.1021/ct100255z",
+        "title": "A Note on the Standard State’s Binding Free Energy",
+        "year": 2010
+      }
+    ],
+    "queries": [
+      "How is thermodynamic cooperativity of ligand binding quantified from dissociation constants and binding free energy in protein kinase A?",
+      "NMR chemical shift titration of protein kinase A with AMP-PNP and Kemptide reveals binding cooperativity",
+      "Thermodynamic linkage and allosteric coupling free energy between ATP and peptide substrate binding to protein kinase A",
+      "Y204A mutation disrupts allosteric network and binding cooperativity in protein kinase A catalytic subunit",
+      "How to calculate allosteric coupling free energy from ratios of dissociation constants using a thermodynamic cycle",
+      "Thermodynamic cycle for ATP and peptide substrate binding to protein kinase A and allosteric coupling energy",
+      "Nonlinear fitting of ligand binding Kd from NMR chemical shift titrations and error estimation",
+      "Relationship between dissociation constant and standard binding free energy at a given temperature"
+    ],
+    "question": "In under 1200 words, in 10.1073/pnas.0709214104, extract every Kd, cooperativity parameter and free-energy value with method, errors and locations. Recompute cooperativity/free energies from reported Kd values and check consistency across text, tables and figures. Quote exact numbers.",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/in-under-1200-words-in-535b5079"
+  },
   "/in-under-1200-words-in-5c7f1bbe": {
     "answered_at_utc": "2026-12-27T05:55:34.131Z",
     "first_seen_utc": "2026-12-27T06:01:50Z",
