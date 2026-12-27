@@ -1,0 +1,72 @@
+{
+  "/in-under-1200-words-in-9dc11ea7": {
+    "answered_at_utc": "2026-12-26T23:52:24.017Z",
+    "first_seen_utc": "2026-12-27T00:00:17Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jmr.2016.03.001",
+        "title": "Multiple acquisitions via sequential transfer of orphan spin polarization (MAeSTOSO): How far can we push residual spin polarization in solid-state NMR?",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.jmr.2015.01.001",
+        "title": "Multiple acquisition of magic angle spinning solid-state NMR experiments using one receiver: Application to microcrystalline and membrane protein preparations",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/s10858-020-00316-y",
+        "title": "Multi-receiver solid-state NMR using polarization optimized experiments (POE) at ultrafast magic angle spinning",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jmr.2014.06.011",
+        "title": "Multiple acquisition/multiple observation separated local field/chemical shift correlation solid-state magic angle spinning NMR spectroscopy",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.jmr.2012.04.006",
+        "title": "3D DUMAS: Simultaneous acquisition of three-dimensional magic angle spinning solid-state NMR experiments of proteins",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.jmr.2016.03.001",
+        "title": "Multiple acquisitions via sequential transfer of orphan spin polarization (MAeSTOSO): How far can we push residual spin polarization in solid-state NMR?",
+        "year": 2016
+      },
+      {
+        "doi": "10.1063/1.4803126",
+        "title": "Orphan spin operators enable the acquisition of multiple 2D and 3D magic angle spinning solid-state NMR spectra",
+        "year": 2013
+      },
+      {
+        "doi": "10.1002/anie.201108132",
+        "title": "Dual Acquisition Magic‐Angle Spinning Solid‐State NMR‐Spectroscopy: Simultaneous Acquisition of Multidimensional Spectra of Biomacromolecules",
+        "year": 2012
+      },
+      {
+        "doi": "10.1021/acs.jpclett.3c03532",
+        "title": "Using Abundant 1H Polarization to Enhance the Sensitivity of Solid-State NMR Spectroscopy",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jmr.2022.107191",
+        "title": "Pulse induced resonance with angular dependent total enhancement of multi-dimensional solid-state NMR correlation spectra",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "MAeSTOSO multiple acquisitions sequential transfer orphan spin polarization solid-state NMR residual polarization",
+      "signal-to-noise ratios of simultaneously acquired 2D NCACX NCOCX CXCX spectra compared with conventional single-acquisition experiments in solid-state NMR of ubiquitin",
+      "MEIOSIS multiple experiments via orphan spin operators simultaneous acquisition of four two-dimensional solid-state NMR spectra",
+      "simultaneous acquisition of ten proton-detected solid-state NMR experiments using residual polarization after cross-polarization MAeSTOSO-10",
+      "afterglow hidden longitudinal polarization multiple acquisition solid-state NMR sensitivity enhancement Traaseth review"
+    ],
+    "question": "In under 1200 words, in 10.1016/j.jmr.2016.03.001, extract Table 1 signal-to-noise values and the corresponding figure values/captions (Figs 5, 7, 8), including NCA/NCO labels, with locations. Check whether labels, captions and S/N numbers are mutually consistent. Quote exact numbers and labels; say not retrieved if you cannot read them.",
+    "topics": [
+      "Physics",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/in-under-1200-words-in-9dc11ea7"
+  }
+}
