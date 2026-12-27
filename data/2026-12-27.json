@@ -2641,6 +2641,74 @@
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-5f7cf7aa"
   },
+  "/verify-4-verbatim-claims-from-686e4357": {
+    "answered_at_utc": "2026-12-27T05:49:38.302Z",
+    "first_seen_utc": "2026-12-27T05:51:55Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/ja002119d",
+        "title": "Lanthanide Ion Binding to Adventitious Sites Aligns Membrane Proteins in Micelles for Solution NMR Spectroscopy",
+        "year": 2000
+      },
+      {
+        "doi": "10.1126/science.280.5360.69",
+        "title": "The Structure of the Potassium Channel: Molecular Basis of K\n            +\n            Conduction and Selectivity",
+        "year": 1998
+      },
+      {
+        "doi": "10.1038/35102009",
+        "title": "Chemistry of ion coordination and hydration revealed by a K+ channel–Fab complex at 2.0 Å resolution",
+        "year": 2001
+      },
+      {
+        "doi": "10.1038/7610",
+        "title": "10.1038/7610",
+        "year": 1999
+      },
+      {
+        "doi": "10.1073/pnas.1132059100",
+        "title": "Structure of the coat protein in fd filamentous bacteriophage particles  determined by solid-state NMR spectroscopy",
+        "year": 2003
+      },
+      {
+        "doi": "10.1006/jmre.2000.2172",
+        "title": "Lanthanide Ions Bind Specifically to an Added “EF-Hand” and Orient a Membrane Protein in Micelles for Solution NMR Spectroscopy",
+        "year": 2000
+      },
+      {
+        "doi": "10.1021/ja067089e",
+        "title": "Multiple Alignment of Membrane Proteins for Measuring Residual Dipolar Couplings Using Lanthanide Ions Bound to a Small Metal Chelator",
+        "year": 2007
+      },
+      {
+        "doi": "10.1021/ja0178665",
+        "title": "Dipolar Waves as NMR Maps of Protein Structure",
+        "year": 2002
+      },
+      {
+        "doi": "10.1021/bi048095v",
+        "title": "NMR Structure Determination of a Membrane Protein with Two Transmembrane Helices in Micelles:  MerF of the Bacterial Mercury Detoxification System,",
+        "year": 2005
+      },
+      {
+        "doi": "10.1021/ja4042115",
+        "title": "The Structure of the Mercury Transporter MerF in Phospholipid Bilayers: A Large Conformational Rearrangement Results from N-Terminal Truncation",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "Weak alignment of membrane proteins in micelles using lanthanide ions for residual dipolar coupling NMR",
+      "KcsA potassium channel crystal structure at 3.2 Å resolution from Streptomyces lividans",
+      "Dipolar waves as NMR maps of protein structure and helix tilt from PISEMA spectra",
+      "NMR structure determination of MerF membrane protein with two transmembrane helices in micelles mercury detoxification"
+    ],
+    "question": "Verify 4 verbatim claims from Mesleh et al. (2003), JACS 125:8928-8935 (DOI 10.1021/ja034211q). Do NOT open or analyze the target article; read ONLY the cited papers below. Quote exact text/values, flag discrepancies, or write \"UNREADABLE IN FULL\".\n\n1. \"MerF was weakly aligned in micelles by addition of Dy2+ to the solution NMR sample, as previously described (30).\"\nRef. 30: Veglia & Opella (2000), JACS 122:11753-11754 (DOI 10.1021/ja002119d). Did Ref. 30 use Dy2+ or Dy3+ (and what exact lanthanide ion/protocol)?\n\n2. \"(A and B) Simulated 1H-15N dipolar couplings for the previously determined structures KcsA with RMSDs of 3.2 Å (13) and 2.0 Å (14).\"\nRef. 13: Doyle et al. (1998), Science 280:69-73 (DOI 10.1126/science.280.5360.69); Ref. 14: Zhou et al. (2001), Nature 414:43-53 (DOI 10.1038/35102009). Are 3.2 Å and 2.0 Å X-ray resolutions or RMSDs?\n\n3. \"The dipolar wave indicates that the helix is straight, has a tilt of 14°, and has the rotation shown in Figure 3E, all in agreement with the previously determined three-dimensional structure (35).\"\nRef. 35: Opella et al. (1999), Nat. Struct. Biol. 6:374-379 (DOI 10.1038/7610). What exact AChR M2 tilt angle and helical residue range did Ref. 35 report in bilayers?\n\n4. \"Remarkably, this same kink is found in the membrane-bound form of the protein, in both micelles (Figure 4A) and bilayers (Figure 4B), and in the structural form of the protein that interacts with DNA but not lipids in the coat of the bacteriophage particles (48).\"\nRef. 48: Zeri et al. (2003), PNAS (DOI 10.1073/pnas.1132059100). Did Ref. 48 report the same transmembrane kink in the intact fd bacteriophage coat protein?",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-686e4357"
+  },
   "/verify-4-verbatim-claims-from-6aec6ab3": {
     "answered_at_utc": "2026-12-27T00:54:23.766Z",
     "first_seen_utc": "2026-12-27T01:00:34Z",
@@ -2674,6 +2742,62 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-6aec6ab3"
+  },
+  "/verify-4-verbatim-claims-from-9f6cdb30": {
+    "answered_at_utc": "2026-12-27T05:45:12.465Z",
+    "first_seen_utc": "2026-12-27T05:51:55Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/cb4003283",
+        "title": "Cyclin-Dependent Kinase Inhibitor Dinaciclib Interacts with the Acetyl-Lysine Recognition Site of Bromodomains",
+        "year": 2013
+      },
+      {
+        "doi": "10.1111/j.1432-1033.1997.0518a.x",
+        "title": "Inhibition of Cyclin‐Dependent Kinases by Purine Analogues",
+        "year": 1997
+      },
+      {
+        "doi": "10.1021/acschembio.5b00398",
+        "title": "Type II Inhibitors Targeting CDK2",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.chembiol.2018.10.015",
+        "title": "Differences in the Conformational Energy Landscape of CDK1 and CDK2 Suggest a Mechanism for Achieving Selective CDK Inhibition",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.str.2011.02.016",
+        "title": "Briefly Bound to Activate: Transient Binding of a Second Catalytic Magnesium Activates the Structure and Dynamics of CDK2 Kinase for Catalysis",
+        "year": 2011
+      },
+      {
+        "doi": "10.1021/jm960402a",
+        "title": "High-Resolution Crystal Structures of Human Cyclin-Dependent Kinase 2 with and without ATP:  Bound Waters and Natural Ligand as Guides for Inhibitor Design",
+        "year": 1996
+      },
+      {
+        "doi": "10.1021/ci700137c",
+        "title": "Significance of Water Molecules in the Inhibition of Cylin-Dependent Kinase 2 and 5 Complexes",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.cplett.2008.06.002",
+        "title": "Binding energy contributions of the conserved bridging water molecules in CDK2-inhibitor complexes: A combined QM/MM study",
+        "year": 2008
+      }
+    ],
+    "queries": [
+      "Water-mediated hydrogen bond networks in the ATP binding site are important for catalytic function and inhibitor recognition in cyclin-dependent kinase 2"
+    ],
+    "question": "Verify 4 verbatim claims from Majumdar et al. (2021), Nat. Chem. Biol. 17:456-464 (DOI 10.1038/s41589-020-00725-y). Do NOT open or analyze the target article; read ONLY the cited papers below. Quote exact text/values, flag discrepancies, or write \"UNREADABLE IN FULL\".\n\n1. \"The x-ray structures of Cdk2 bound to dinaciclib and roscovitine are nearly identical, with the notable exception of a 3.5 angstrom shift of the ε-amino group of the catalytic lysine residue K33 (Extended Data Fig. 1, top) [22, 23].\"\nRef. 22: Martin et al. (2013), ACS Chem. Biol. 8:2360-2365 (DOI 10.1021/cb4003283); Ref. 23: De Azevedo et al. (1997), Eur. J. Biochem. 243:518-526 (DOI 10.1111/j.1432-1033.1997.0518a.x). Does Ref. 22 report a Cdk2-dinaciclib crystal structure or a bromodomain structure?\n\n2. \"The inhibitor K03861, which has an αC-in binding mode [14], was used to confirm the assignment of the αC-in peak in monomeric Cdk2 (Fig. 1c).\"\nRef. 14: Alexander et al. (2015), ACS Chem. Biol. 10:2116-2125 (DOI 10.1021/acschembio.5b00398). Does Ref. 14 report K03861 as binding Cdk2 in an αC-in or αC-out/DFG-out mode?\n\n3. \"In the crystal structure of flavopiridol bound to the Cdk2:cyclinA dimer [25], the inhibitor forms hydrogen bonds with the K33 residue, the catalytic glutamate E51 and a water molecule (Extended Data Fig. 1, bottom).\"\nRef. 25: Wood et al. (2019), Cell Chem. Biol. 26:121-130 (DOI 10.1016/j.chembiol.2018.10.015). Does Ref. 25 report a flavopiridol-bound Cdk2:cyclinA crystal structure with K33/E51/water H-bonds?\n\n4. \"Water-mediated hydrogen bond networks at this site are important for catalytic function and inhibitor recognition [26, 27], and structures of Cdk2:cyclinA [28] bound to nucleotides show a strikingly similar hydrogen bonding geometry (Extended Data Fig. 1, bottom).\"\nRef. 28: Bao, Jacobsen & Young (2011), Structure 19:675-690 (DOI 10.1016/j.str.2011.02.016). Does Ref. 28 report experimental crystal structures of Cdk2:cyclinA or MD simulations?",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-9f6cdb30"
   },
   "/were-the-covid-19-vaccinations-0ea365fd": {
     "answered_at_utc": "2026-12-27T02:18:22.810Z",
