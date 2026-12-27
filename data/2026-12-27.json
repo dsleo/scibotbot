@@ -1,4 +1,83 @@
 {
+  "/ai-literacy-in-primary-school-87437f29": {
+    "answered_at_utc": "2026-12-27T13:06:44.728Z",
+    "first_seen_utc": "2026-12-27T13:12:12Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.caeai.2024.100319",
+        "title": "A critical review of teaching and learning artificial intelligence (AI) literacy: Developing an intelligence-based AI literacy framework for primary school education",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10798-025-09979-w",
+        "title": "Artificial intelligence literacy education in primary schools: a review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10639-024-12497-2",
+        "title": "Tangible computing tools in AI education: Approach to improve elementary students' knowledge, perception, and behavioral intention towards AI",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/15391523.2025.2449942",
+        "title": "Students as AI literate designers: a pedagogical framework for learning and teaching AI literacy in elementary education",
+        "year": 2025
+      },
+      {
+        "doi": "10.1002/fer3.59",
+        "title": "Global initiatives and challenges in integrating artificial intelligence literacy in elementary education: Mapping policies and empirical literature",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/10494820.2025.2450658",
+        "title": "Towards a model for primary students’ behavioral intention to learn AI: programming ability, AI literacy and ethics as three fundamental pillars",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/17425964.2024.2434213",
+        "title": "Enhancing AI Literacy: A Collaborative Self-Study of Elementary Teacher Educators",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10639-024-12758-0",
+        "title": "Impact of AIoT education program on digital and AI literacy of elementary school students",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.caeai.2025.100487",
+        "title": "A systematic literature review of generative artificial intelligence (GenAI) literacy in schools",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/tale66047.2025.11346792",
+        "title": "Exploring the relationship between AI attitudes and AI literacy of primary school students",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.caeai.2026.100551",
+        "title": "Artificial intelligence literacy at school: A systematic review with a focus on psychological foundations",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.caeo.2025.100291",
+        "title": "Rethinking artificial-intelligence literacy through the lens of teacher educators: The adaptive AI model",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Artificial intelligence literacy in primary school education: teaching and learning approaches for young children",
+      "empirical study of teaching machine learning and AI concepts to elementary school children using tangible tools and block-based programming",
+      "primary school teachers' readiness, professional development and self-efficacy for teaching artificial intelligence literacy",
+      "generative artificial intelligence literacy among primary school children: risks, ethics and pedagogical guidelines"
+    ],
+    "question": "AI literacy in primary school education",
+    "topics": [
+      "Education",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/ai-literacy-in-primary-school-87437f29"
+  },
   "/all-predators-of-abantennarius-nummifer-083dec96": {
     "answered_at_utc": "2026-12-27T10:36:14.837Z",
     "first_seen_utc": "2026-12-27T10:43:46Z",
@@ -754,6 +833,66 @@
       "Psychology"
     ],
     "url": "https://sci-bot.ru/boredom-makes-us-more-creative-a3fb452e"
+  },
+  "/busca-el-siguiente-articulo-validity-a2a295f9": {
+    "answered_at_utc": "2026-12-27T13:11:17.655Z",
+    "first_seen_utc": "2026-12-27T13:12:12Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.3390/sports8070103",
+        "title": "Validity of the Stryd Power Meter in Measuring Running Parameters at Submaximal Speeds",
+        "year": 2020
+      },
+      {
+        "doi": "10.3390/s20226482",
+        "title": "Mechanical Power in Endurance Running: A Scoping Review on Sensors for Power Output Estimation during Running",
+        "year": 2020
+      },
+      {
+        "doi": "10.1186/s40798-022-00491-2",
+        "title": "Correspondence Between Values of Vertical Loading Rate and Oxygen Consumption During Inclined Running",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/17461391.2020.1748117",
+        "title": "Are we ready to measure running power? Repeatability and concurrent validity of five commercial technologies",
+        "year": 2020
+      },
+      {
+        "doi": "10.3390/s21154952",
+        "title": "Limitations of Foot-Worn Sensors for Assessing Running Power",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jshs.2022.03.001",
+        "title": "Critical assessment of a wide-spread method for estimating energy expenditure during accelerated running based on positioning tracking systems",
+        "year": 2022
+      },
+      {
+        "doi": "10.1055/a-0875-4068",
+        "title": "Reliability of Trail Walking and Running Tasks Using the Stryd Power Meter",
+        "year": 2019
+      },
+      {
+        "doi": "10.1519/jsc.0000000000002650",
+        "title": "An Assessment of Running Power as a Training Metric for Elite and Recreational Runners",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "Validity of Stryd running power for estimating metabolic demand during incline treadmill running",
+      "How accurately does a wearable running power meter estimate metabolic cost during uphill treadmill running at different slopes?",
+      "How does uphill gradient change the oxygen cost and energy expenditure of running on a treadmill?",
+      "Studies evaluating the Stryd foot pod running power meter against laboratory reference measurements",
+      "Validity of wearable sensors for estimating energy expenditure during uphill and downhill running on a treadmill",
+      "Using running power to prescribe and monitor training intensity in trail running with steep elevation changes"
+    ],
+    "question": "busca el siguiente articulo: Validity of Stryd Running Power for Estimating Metabolic Demand During Incline Treadmill Running",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/busca-el-siguiente-articulo-validity-a2a295f9"
   },
   "/can-an-allergy-to-a-3ffec4f3": {
     "answered_at_utc": "2026-12-27T10:21:34.889Z",
@@ -4429,6 +4568,86 @@
       "Humanities"
     ],
     "url": "https://sci-bot.ru/international-organizations-as-ethical-authorities-5d960cad"
+  },
+  "/is-bergmanns-rule-a-valid-0b7464ab": {
+    "answered_at_utc": "2026-12-27T13:03:51.221Z",
+    "first_seen_utc": "2026-12-27T13:12:12Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1086/303400",
+        "title": "Is Bergmann’s Rule Valid for Mammals?",
+        "year": 2000
+      },
+      {
+        "doi": "10.1139/z02-049",
+        "title": "Do amphibians follow Bergmann's rule?",
+        "year": 2002
+      },
+      {
+        "doi": "10.1093/biolinnean/blae128",
+        "title": "Correction to: Bergmann’s rule in global terrestrial vertebrates",
+        "year": 2024
+      },
+      {
+        "doi": "10.1046/j.1365-2699.2003.00837.x",
+        "title": "On the validity of Bergmann's rule",
+        "year": 2003
+      },
+      {
+        "doi": "10.1554/0014-3820(2003)057[1151:brinrt]2.0.co;2",
+        "title": "BERGMANN'S RULE IN NONAVIAN REPTILES: TURTLES FOLLOW IT, LIZARDS AND SNAKES REVERSE IT",
+        "year": 2003
+      },
+      {
+        "doi": "10.1086/667595",
+        "title": "Where Are We Now? Bergmann’s Rule Sensu Lato in Insects",
+        "year": 2012
+      },
+      {
+        "doi": "10.1111/oik.03698",
+        "title": "Bergmann's rule: a biophysiological rule examined in birds",
+        "year": 2016
+      },
+      {
+        "doi": "10.1111/j.1466-8238.2010.00577.x",
+        "title": "Bergmann's Rule – what's in a name?",
+        "year": 2010
+      },
+      {
+        "doi": "10.1111/j.0014-3820.2004.tb00453.x",
+        "title": "THE PHYLOGENY OF A SPECIES-LEVEL TENDENCY: SPECIES HERITABILITY AND POSSIBLE DEEP ORIGINS OF BERGMANN'S RULE IN TETRAPODS",
+        "year": 2004
+      },
+      {
+        "doi": "10.1111/gcb.70241",
+        "title": "Climate‐Driven Body Size Changes in Birds and Mammals Reveal Environmental Tolerance Limits",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/j.1469-185x.2010.00168.x",
+        "title": "Recent spatial and temporal changes in body size of terrestrial vertebrates: probable causes and pitfalls",
+        "year": 2010
+      },
+      {
+        "doi": "10.1111/j.1600-0706.2013.00463.x",
+        "title": "Bergmann′s rule in mammals: a cross‐species interspecific pattern",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "Is Bergmann's rule a valid generalization across endotherms and ectotherms? Recent analyses and exceptions",
+      "Does Bergmann's rule hold for ectothermic animals such as reptiles and amphibians along latitudinal and elevational gradients?",
+      "What do global analyses of terrestrial vertebrates show about support for Bergmann's rule?",
+      "What have recent global meta-analyses concluded about Bergmann's rule and body size clines in the 2020s?",
+      "How does body size of birds and mammals change with latitude and temperature according to recent global studies?",
+      "What is the pattern of body size in terrestrial vertebrates across global climate gradients?"
+    ],
+    "question": "Is Bergmann's rule a valid generalization?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/is-bergmanns-rule-a-valid-0b7464ab"
   },
   "/is-it-true-that-lichen-c7860fbb": {
     "answered_at_utc": "2026-12-27T02:48:26.767Z",
