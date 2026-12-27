@@ -4957,6 +4957,153 @@
     ],
     "url": "https://sci-bot.ru/how-do-mowing-and-cutting-87959ede"
   },
+  "/how-does-a-code-written-a9f8d6f8": {
+    "answered_at_utc": "2026-12-27T19:07:37.465Z",
+    "first_seen_utc": "2026-12-27T19:13:47Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1145/1640089.1640132",
+        "title": "An exploration of program as language",
+        "year": 2009
+      },
+      {
+        "doi": "10.1109/spw.2015.33",
+        "title": "The Correctness-Security Gap in Compiler Optimization",
+        "year": 2015
+      },
+      {
+        "doi": "10.1145/3314221.3314596",
+        "title": "Semantic program alignment for equivalence checking",
+        "year": 2019
+      },
+      {
+        "doi": "10.1145/1743546.1743572",
+        "title": "Asserting and checking determinism for multithreaded programs",
+        "year": 2010
+      },
+      {
+        "doi": "10.1007/s10664-023-10399-4",
+        "title": "Unreproducible builds: time to fix, causes, and correlation with external ecosystem factors",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.biosystems.2014.12.003",
+        "title": "Hidden in plain view: degeneracy in complex systems",
+        "year": 2015
+      },
+      {
+        "doi": "10.1145/1538788.1538814",
+        "title": "Formal verification of a realistic compiler",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.tcs.2020.02.021",
+        "title": "On collecting semantics for program analysis",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.ic.2013.02.004",
+        "title": "A uniform framework for modeling nondeterministic, probabilistic, stochastic, or mixed processes and their behavioral equivalences",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/s0022-0000(73)80037-6",
+        "title": "Conversion of programs between computers: Interpreters, simulators and compilers",
+        "year": 1973
+      }
+    ],
+    "queries": [
+      "How does source code determine the execution semantics of a running process in a computer program?",
+      "Compiler optimization must preserve program semantics: formal verification of compiler correctness",
+      "Undecidability of program equivalence and Rice's theorem for semantic properties of programs",
+      "Non-determinism in concurrent programs: different thread interleavings of the same code produce different behaviour",
+      "Reproducible builds: why compiling the same source code yields different binaries",
+      "Degeneracy in biological networks: different mechanisms produce the same function or phenotype",
+      "Compiler correctness proof by forward simulation preserving observable behaviour traces in CompCert",
+      "Abstract interpretation defines the semantics of a program as the set of all its possible executions",
+      "Bisimulation and behavioural equivalence of processes in labelled transition systems",
+      "Universal Turing machine interpreting a stored program simulates any other computing machine"
+    ],
+    "question": "how does a code written determines a process and why different processes manifest from the different codes to get the same output?",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/how-does-a-code-written-a9f8d6f8"
+  },
+  "/how-is-data-science-used-c04fa4e3": {
+    "answered_at_utc": "2026-12-27T19:10:04.184Z",
+    "first_seen_utc": "2026-12-27T19:13:47Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/tce.2023.3285880",
+        "title": "Toward Fashion Intelligence in the Big Data Era: State-of-the-Art and Future Prospects",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ipm.2020.102276",
+        "title": "Fashion analysis and understanding with artificial intelligence",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/icetsis61505.2024.10459436",
+        "title": "Artificial Intelligence and Machine Learning in Fashion: Reshaping Design, Production, Consumer Experience and Sustainability",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/aeis65978.2024.00016",
+        "title": "A Machine Learning Approach to Forecasting Demand in Fashion Industry",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.asoc.2020.106517",
+        "title": "Social image mining for fashion analysis and forecasting",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s42952-025-00329-z",
+        "title": "Group-constrained latent Dirichlet allocation for fashion data analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.eswa.2022.119305",
+        "title": "Diagnosing fashion outfit compatibility with deep learning techniques",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/17543266.2021.1884752",
+        "title": "Are fashion majors ready for the era of data science? A study on the fashion undergraduate curriculums in U.S. institutions",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s10660-024-09872-z",
+        "title": "AI in fashion: a literature review",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/19761597.2024.2435465",
+        "title": "Digital transformation in the fashion industry: new horizons for marketing and fashion design",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/21639159.2025.2548816",
+        "title": "Fashion AI across the value chain: A comprehensive literature review and future agenda",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "How is data science and machine learning used in the fashion industry?",
+      "Fashion trend forecasting using social media data and machine learning",
+      "Digital transformation in the fashion industry and AI for fashion design and marketing"
+    ],
+    "question": "how is data science used in fashion?",
+    "topics": [
+      "Computer science",
+      "Arts"
+    ],
+    "url": "https://sci-bot.ru/how-is-data-science-used-c04fa4e3"
+  },
   "/how-strong-is-the-evidence-6257be4f": {
     "answered_at_utc": "2026-12-27T19:03:21.072Z",
     "first_seen_utc": "2026-12-27T19:03:31Z",
