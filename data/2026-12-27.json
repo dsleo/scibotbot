@@ -1502,6 +1502,88 @@
     ],
     "url": "https://sci-bot.ru/in-under-1200-words-in-38c41c0e"
   },
+  "/in-under-1200-words-in-5c7f1bbe": {
+    "answered_at_utc": "2026-12-27T05:55:34.131Z",
+    "first_seen_utc": "2026-12-27T06:01:50Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/ja068805f",
+        "title": "Proton-Coupled Electron Transfer in a Biomimetic Peptide as a Model of Enzyme Regulatory Mechanisms",
+        "year": 2007
+      },
+      {
+        "doi": "10.1021/bi00437a049",
+        "title": "Pulse radiolytic measurement of redox potentials: the tyrosine and tryptophan radicals",
+        "year": 1989
+      },
+      {
+        "doi": "10.1016/j.bbabio.2003.08.010",
+        "title": "Proton-coupled electron transfer: a unifying mechanism for biological charge transport, amino acid radical initiation and propagation, and bond making/breaking reactions of water and oxygen",
+        "year": 2004
+      },
+      {
+        "doi": "10.1021/jacs.0c01429",
+        "title": "Shallow Distance Dependence for Proton-Coupled Tyrosine Oxidation in Oligoproline Peptides",
+        "year": 2020
+      },
+      {
+        "doi": "10.1021/ar9901117",
+        "title": "Theoretical Perspectives on Proton-Coupled Electron Transfer Reactions",
+        "year": 2001
+      },
+      {
+        "doi": "10.1039/c9cc04067f",
+        "title": "Tyrosine, cysteine, and proton coupled electron transfer in a ribonucleotide reductase-inspired beta hairpin maquette",
+        "year": 2019
+      },
+      {
+        "doi": "10.1002/prot.10177",
+        "title": "Variability in the pKa of histidine side‐chains correlates with burial within proteins",
+        "year": 2002
+      },
+      {
+        "doi": "10.1016/0045-2068(83)90005-6",
+        "title": "Ionization constants and thermodynamic parameters of histidine and derivatives",
+        "year": 1983
+      },
+      {
+        "doi": "10.1039/f29767201221",
+        "title": "Determination of the acidity constants of some phenol radical cations by means of electron spin resonance",
+        "year": 1976
+      },
+      {
+        "doi": "10.1248/cpb.24.3195",
+        "title": "Acid dissociation of tyrosine and its related compounds.",
+        "year": 1976
+      },
+      {
+        "doi": "10.1002/cphc.201901020",
+        "title": "Reduction of Transient Histidine Radicals by Tyrosine: Influence of the Protonation State of Reactants",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/s0013-4686(96)00285-x",
+        "title": "Electrochemical oxidation reactions of tyrosine, tryptophan and related dipeptides",
+        "year": 1997
+      }
+    ],
+    "queries": [
+      "What is the standard reduction potential of the tyrosine phenoxyl radical/phenol couple and the pKa of the tyrosine phenol group?",
+      "pH dependence of midpoint reduction potential for a redox couple with multiple ionizable groups in oxidized and reduced states modified Nernst equation",
+      "Proton-coupled electron transfer square scheme thermodynamic coupling between pKa and redox potential in amino acid radicals",
+      "How reliable are oxidation peak potentials of tyrosine measured by cyclic voltammetry and how are they corrected to formal midpoint potentials?",
+      "beta-hairpin peptide containing tyrosine and histidine cross-strand cation-pi interaction stabilizes tyrosyl radical and shifts pKa",
+      "oxidation potential of histidine side chain and typical pKa of histidine imidazole in proteins",
+      "acidity constant pKa of the phenol radical cation of tyrosine determined by ESR is about minus two",
+      "pH dependence of the anodic peak potential of tyrosine oxidation showing Nernstian 59 mV per pH unit slope is related to tyrosinate formation"
+    ],
+    "question": "In under 1200 words, in 10.1021/ja068805f, extract every rate constant, equilibrium constant, pKa, potential and derived free energy with errors and locations. Recompute derived thermodynamics from reported inputs and check consistency (including units and sign conventions). Quote exact numbers and formulas.",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/in-under-1200-words-in-5c7f1bbe"
+  },
   "/in-under-1200-words-in-9dc11ea7": {
     "answered_at_utc": "2026-12-26T23:52:24.017Z",
     "first_seen_utc": "2026-12-27T00:00:17Z",
