@@ -1218,6 +1218,89 @@
     ],
     "url": "https://sci-bot.ru/background-on-piezoresistive-tactile-sensors-fe7a74a7"
   },
+  "/best-methodology-to-study-microbial-c5938e7b": {
+    "answered_at_utc": "2026-12-27T20:12:19.080Z",
+    "first_seen_utc": "2026-12-27T20:14:42Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s10068-023-01425-8",
+        "title": "An overview of various methods for in vitro biofilm formation: a review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1128/cmr.00084-16",
+        "title": "Options and Limitations in Clinical Investigation of Bacterial Biofilms",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.aca.2022.339433",
+        "title": "Recent advances on the spectroscopic characterization of microbial biofilms: A critical review",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s10068-023-01415-w",
+        "title": "Advancing understanding of microbial biofilms through machine learning-powered studies",
+        "year": 2023
+      },
+      {
+        "doi": "10.1002/cite.202255133",
+        "title": "High‐resolution microscopy techniques for characterization of immobilized bacteria",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s00216-015-9195-z",
+        "title": "A method for rapid quantitative assessment of biofilms with biomolecular staining and image analysis",
+        "year": 2015
+      },
+      {
+        "doi": "10.1021/acsomega.2c07255",
+        "title": "Tools of the Trade: Image Analysis Programs for Confocal Laser-Scanning Microscopy Studies of Biofilms and Considerations for Their Use by Experimental Researchers",
+        "year": 2023
+      },
+      {
+        "doi": "10.3389/fmicb.2019.00677",
+        "title": "Confocal Laser Scanning Microscopy for Analysis of Pseudomonas aeruginosa Biofilm Architecture and Matrix Localization",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.tim.2014.12.010",
+        "title": "Innovative techniques, sensors, and approaches for imaging biofilms at different scales",
+        "year": 2015
+      },
+      {
+        "doi": "10.1111/2049-632x.12146",
+        "title": "Minimum information about a biofilm experiment (MIABiE): standards for reporting experiments and data on sessile microbial communities living at interfaces",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.bioflm.2019.100010",
+        "title": "Minimum information guideline for spectrophotometric and fluorometric methods to assess biofilm formation in microplates",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.mimet.2007.11.010",
+        "title": "Comparison of multiple methods for quantification of microbial biofilms grown in microtiter plates",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.pdpdt.2022.102769",
+        "title": "The importance of combining methods to assess Candida albicans biofilms following photodynamic inactivation",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "methods for studying microbial biofilms: quantification, imaging and cultivation approaches",
+      "confocal laser scanning microscopy and image analysis for quantifying biofilm architecture and biomass three-dimensional structure",
+      "reproducibility and standardization of biofilm assays minimum information guidelines for biofilm experiments"
+    ],
+    "question": "Best methodology to study Microbial Biofilms",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/best-methodology-to-study-microbial-c5938e7b"
+  },
   "/bidirectional-brain-computer-interface-bci-93e48c8f": {
     "answered_at_utc": "2026-12-27T13:57:28.386Z",
     "first_seen_utc": "2026-12-27T14:02:40Z",
@@ -8418,6 +8501,84 @@
       "nutrition"
     ],
     "url": "https://sci-bot.ru/literature-review-about-the-points-7a664641"
+  },
+  "/literature-review-of-homogeneous-co2-97771a38": {
+    "answered_at_utc": "2026-12-27T20:07:28.912Z",
+    "first_seen_utc": "2026-12-27T20:14:42Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.joule.2023.05.025",
+        "title": "Metal-free molecular catalysts for electrochemical CO2 reduction",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41560-024-01645-0",
+        "title": "Electroreduction of CO2 to methane with triazole molecular catalysts",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ica.2024.122029",
+        "title": "Molecular and single-atom catalysts based on earth-abundant transition metals for the electroreduction of CO2 to C1",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ccr.2022.214767",
+        "title": "Homogeneous catalysts for CO2 hydrogenation to methanol and methanol dehydrogenation to hydrogen generation",
+        "year": 2022
+      },
+      {
+        "doi": "10.1038/s41929-024-01190-9",
+        "title": "The solvation environment of molecularly dispersed cobalt phthalocyanine determines methanol selectivity during electrocatalytic CO2 reduction",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.chempr.2025.102458",
+        "title": "Interfacial solvation-structure effects of molecularly dispersed CoPc catalysts on CO2 electrochemical conversion",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41929-022-00876-2",
+        "title": "On the role of metal cations in CO2 electrocatalytic reduction",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s11426-025-3021-0",
+        "title": "Thermodynamics and kinetics insights into product selectivity in the electrochemical CO2 reduction catalyzed by manganese bipyridine complexes",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.jcat.2026.116673",
+        "title": "Iron(II) bis(pyrazolyl)phenanthroline complexes as robust and efficient homogeneous catalysts for CO2-to-CO conversion under visible light",
+        "year": 2026
+      },
+      {
+        "doi": "10.1039/d5ra01621e",
+        "title": "Bio-inspired benzimidazole-functionalized manganese terpyridine complexes for electrochemical CO2 reduction",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41929-024-01197-2",
+        "title": "CO2-to-methanol electroconversion on a molecular cobalt catalyst facilitated by acidic cations",
+        "year": 2024
+      },
+      {
+        "doi": "10.1039/c5cc09041e",
+        "title": "Making C–H bonds with CO2: production of formate by molecular electrocatalysts",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "homogeneous molecular catalysts for electrochemical CO2 reduction reaction",
+      "water-soluble molecular electrocatalysts for CO2 reduction in aqueous solution",
+      "rhenium and manganese bipyridine carbonyl complexes as homogeneous catalysts for CO2 reduction mechanism",
+      "molecular catalyst CO2 electroreduction in water aqueous electrolyte proton source selectivity formate"
+    ],
+    "question": "Literature Review of homogeneous CO2 reduction reaction catalysts with a section about catalysts in aqueous media",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/literature-review-of-homogeneous-co2-97771a38"
   },
   "/literature-review-of-imobilized-co2-95ad442a": {
     "answered_at_utc": "2026-12-27T17:28:30.339Z",
