@@ -553,6 +553,84 @@
     ],
     "url": "https://sci-bot.ru/current-established-differentiation-protocols-converting-5089e090"
   },
+  "/did-covid-vaccine-actually-harm-1f060aed": {
+    "answered_at_utc": "2026-12-27T03:15:14.637Z",
+    "first_seen_utc": "2026-12-27T03:21:01Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1001/jama.2021.24110",
+        "title": "Myocarditis Cases Reported After mRNA-Based COVID-19 Vaccination in the US From December 2020 to August 2021",
+        "year": 2022
+      },
+      {
+        "doi": "10.1186/s12916-021-02059-5",
+        "title": "Evaluation of the safety profile of COVID-19 vaccines: a rapid review",
+        "year": 2021
+      },
+      {
+        "doi": "10.1093/eurheartj/ehac296",
+        "title": "Placing the risk of myopericarditis following COVID-19 vaccination into perspective",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.jacc.2022.09.049",
+        "title": "Prognosis of Myocarditis Developing After mRNA COVID-19 Vaccination Compared With Viral Myocarditis",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s00277-023-05563-1",
+        "title": "COVID-19 vaccine–induced immune thrombotic thrombocytopenia: pathophysiology and diagnosis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.vaccine.2025.127291",
+        "title": "Risk of Guillain-Barré syndrome after COVID-19 vaccination or SARS-CoV-2 infection: A multinational self-controlled case series study",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s43856-025-00891-x",
+        "title": "Comparison of vaccine-induced immune thrombocytopenia and thrombosis cases following two adenovirus-vectored COVID-19 vaccines",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.vaccine.2024.01.100",
+        "title": "COVID-19 vaccines and adverse events of special interest: A multinational Global Vaccine Data Network (GVDN) cohort study of 99 million vaccinated individuals",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41467-024-49634-x",
+        "title": "Cohort study of cardiovascular safety of different COVID-19 vaccination doses among 46 million adults in England",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/s1473-3099(22)00320-6",
+        "title": "Global impact of the first year of COVID-19 vaccination: a mathematical modelling study",
+        "year": 2022
+      },
+      {
+        "doi": "10.1093/eurheartj/ehae639",
+        "title": "Cardiovascular events following coronavirus disease 2019 vaccination in adults: a nationwide Swedish study",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "What adverse events following COVID-19 vaccination have been confirmed by pharmacovigilance and safety surveillance systems?",
+      "Myocarditis risk after mRNA COVID-19 vaccination in young males compared with background incidence and after SARS-CoV-2 infection",
+      "Vaccine-induced immune thrombotic thrombocytopenia after adenoviral vector COVID-19 vaccines AstraZeneca and Janssen mechanism and incidence",
+      "Guillain-Barré syndrome risk after adenovirus vector COVID-19 vaccination cohort study",
+      "COVID-19 vaccines and adverse events of special interest multinational Global Vaccine Data Network cohort study of 99 million vaccinated individuals",
+      "benefit-risk balance of COVID-19 vaccination compared with risks of SARS-CoV-2 infection hospitalization and death",
+      "Global impact of COVID-19 vaccines averted deaths first year of vaccination modelling study",
+      "cardiac magnetic resonance follow-up resolution of myocardial injury in mRNA vaccine associated myocarditis",
+      "risk of myocarditis and pericarditis after SARS-CoV-2 infection compared with after mRNA vaccination in national cohort"
+    ],
+    "question": "did covid vaccine actually harm people?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/did-covid-vaccine-actually-harm-1f060aed"
+  },
   "/dont-just-look-at-the-3a602e68": {
     "answered_at_utc": "2026-12-27T02:05:23.153Z",
     "first_seen_utc": "2026-12-27T02:11:23Z",
