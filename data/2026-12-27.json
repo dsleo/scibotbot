@@ -3869,6 +3869,86 @@
     ],
     "url": "https://sci-bot.ru/how-the-acrylamide-gel-sequencing-67467d6e"
   },
+  "/how-to-context-switch-between-1597e126": {
+    "answered_at_utc": "2026-12-27T14:40:15.740Z",
+    "first_seen_utc": "2026-12-27T14:43:09Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.obhdp.2009.04.002",
+        "title": "Why is it so hard to do my work? The challenge of attention residue when switching between work tasks",
+        "year": 2009
+      },
+      {
+        "doi": "10.1038/s44159-023-00234-4",
+        "title": "Principles of cognitive control over task focus and task switching",
+        "year": 2023
+      },
+      {
+        "doi": "10.1037/0096-1523.29.5.919",
+        "title": "The effects of recent practice on task switching.",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/j.cognition.2021.104992",
+        "title": "Switching task sets creates event boundaries in memory",
+        "year": 2022
+      },
+      {
+        "doi": "10.1037/a0024192",
+        "title": "Consider it done! Plan making can eliminate the cognitive effects of unfulfilled goals.",
+        "year": 2011
+      },
+      {
+        "doi": "10.1037/0003-066x.54.7.493",
+        "title": "Implementation intentions: Strong effects of simple plans.",
+        "year": 1999
+      },
+      {
+        "doi": "10.1037/cns0000398",
+        "title": "How optimal is the “optimal experience”? Toward a more nuanced understanding of the relationship between flow states, attentional performance, and perceived effort.",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.cognition.2010.12.007",
+        "title": "Brief and rare mental “breaks” keep you focused: Deactivation and reactivation of task goals preempt vigilance decrements",
+        "year": 2011
+      },
+      {
+        "doi": "10.1037/a0020984",
+        "title": "Dissociating the components of switch cost using two-to-two cue–task mapping.",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.cognition.2014.10.001",
+        "title": "Rest is best: The role of rest and task interruptions on vigilance",
+        "year": 2015
+      },
+      {
+        "doi": "10.1177/0956797612459659",
+        "title": "Mindfulness Training Improves Working Memory Capacity and GRE Performance While Reducing Mind Wandering",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "How does attention residue from a previous task impair performance when switching to a new task?",
+      "What neural mechanisms underlie task switching and reconfiguration of task sets in the brain?",
+      "Does a preparation interval between tasks reduce switch costs by allowing task-set reconfiguration?",
+      "How does mind wandering during a task impair performance and how can it be reduced?",
+      "Does making a plan for an unfinished task eliminate intrusive thoughts and improve performance on the current task?",
+      "Do implementation intentions help people initiate and persist at goal-directed tasks?",
+      "Does reinstating the encoding context improve memory retrieval accuracy and speed?",
+      "What conditions promote flow state and deep absorption during challenging work tasks?",
+      "Do short breaks restore attention and prevent vigilance decrement during prolonged cognitive work?",
+      "Does mindfulness meditation training improve sustained attention and reduce mind wandering?"
+    ],
+    "question": "How to context switch between deep focus or how to establlish deep context for desired task fastest possible time?",
+    "topics": [
+      "Neuroscience",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/how-to-context-switch-between-1597e126"
+  },
   "/hypermobility-and-massage-a92efe73": {
     "answered_at_utc": "2026-12-27T11:08:36.124Z",
     "first_seen_utc": "2026-12-27T11:13:58Z",
@@ -9955,6 +10035,80 @@
       "Arts"
     ],
     "url": "https://sci-bot.ru/what-do-we-know-about-e191f93a"
+  },
+  "/what-is-training-model-8cbbc20a": {
+    "answered_at_utc": "2026-12-27T14:35:32.310Z",
+    "first_seen_utc": "2026-12-27T14:43:09Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s42256-024-00961-0",
+        "title": "Learning from models beyond fine-tuning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/mipro60963.2024.10569816",
+        "title": "State-of-the-Art Machine Learning Frameworks for Training or Inference on Business Process Dataset",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/cvpr52733.2024.02282",
+        "title": "Analyzing and Improving the Training Dynamics of Diffusion Models",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10994-023-06304-1",
+        "title": "Pruning during training by network efficacy modeling",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/jas.2024.124806",
+        "title": "Evolution and Role of Optimizers in Training Deep Learning Models",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10489-025-06875-7",
+        "title": "Towards understanding the optimization mechanisms in deep learning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.artmed.2024.103003",
+        "title": "From pre-training to fine-tuning: An in-depth analysis of Large Language Models in the biomedical domain",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s43681-024-00583-7",
+        "title": "History, development, and principles of large language models: an introductory survey",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s00778-022-00775-9",
+        "title": "Data collection and quality challenges in deep learning: a data-centric AI perspective",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.is.2025.102549",
+        "title": "The effects of data quality on machine learning performance on tabular data",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.hcl.2024.12.003",
+        "title": "The Role of Simulation-Based Medical Education in Surgical Training",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "What is a training model in machine learning and how does model training differ from inference?",
+      "How are machine learning models trained by minimizing a loss function with gradient descent optimization?",
+      "How do pretraining, fine-tuning and instruction tuning stages build a large language model?",
+      "Why does training data quality, size and curation determine the performance of a trained machine learning model?",
+      "How are physical simulation training models used for hands-on skills training in medical education?"
+    ],
+    "question": "what is training model?",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/what-is-training-model-8cbbc20a"
   },
   "/whats-the-real-science-of-8ea85da7": {
     "answered_at_utc": "2026-12-27T12:38:19.695Z",
