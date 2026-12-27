@@ -991,6 +991,80 @@
     ],
     "url": "https://sci-bot.ru/good-exercises-and-vegetarian-food-52e18bab"
   },
+  "/in-under-1200-words-in-38c41c0e": {
+    "answered_at_utc": "2026-12-27T02:14:09.625Z",
+    "first_seen_utc": "2026-12-27T02:21:18Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1074/jbc.m116.738807",
+        "title": "Reversal of Phospholamban Inhibition of the Sarco(endo)plasmic Reticulum Ca2+-ATPase (SERCA) Using Short, Protein-interacting RNAs and Oligonucleotide Analogs",
+        "year": 2016
+      },
+      {
+        "doi": "10.1074/jbc.m116.738807",
+        "title": "Reversal of Phospholamban Inhibition of the Sarco(endo)plasmic Reticulum Ca2+-ATPase (SERCA) Using Short, Protein-interacting RNAs and Oligonucleotide Analogs",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.bpj.2014.11.1406",
+        "title": "Sequence-Independent SSDNA Relieves Phospholamban Inhibition of SERCA in a Length Dependent Manner",
+        "year": 2015
+      },
+      {
+        "doi": "10.1093/bioinformatics/bth374",
+        "title": "Evidence that microRNA precursors, unlike other non-coding RNAs, have lower folding free energies than random sequences",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/j.sbi.2006.05.010",
+        "title": "Prediction of RNA secondary structure by free energy minimization",
+        "year": 2006
+      },
+      {
+        "doi": "10.1021/bi9809425",
+        "title": "Thermodynamic Parameters for an Expanded Nearest-Neighbor Model for Formation of RNA Duplexes with Watson−Crick Base Pairs",
+        "year": 1998
+      },
+      {
+        "doi": "10.3390/ijms21030700",
+        "title": "Potential Clinical Implications of miR-1 and miR-21 in Heart Disease and Cardioprotection",
+        "year": 2020
+      },
+      {
+        "doi": "10.1021/bi061071z",
+        "title": "Structural Changes in the Cytoplasmic Domain of Phospholamban by Phosphorylation at Ser16:  A Molecular Dynamics Study",
+        "year": 2006
+      },
+      {
+        "doi": "10.1186/gb-2001-2-8-reports2007",
+        "title": "Modeling RNA secondary structure",
+        "year": 2001
+      },
+      {
+        "doi": "10.1038/s41580-018-0045-7",
+        "title": "Regulation of microRNA function in animals",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "Short single-stranded oligonucleotides bind phospholamban with high affinity and reverse its inhibition of SERCA in a length-dependent manner",
+      "Soller Veglia phospholamban oligonucleotide SPIDR microRNA miR-1 miR-21 SERCA regulation",
+      "mfold prediction of microRNA secondary structure folding free energy and the thermodynamic penalty of unfolding upon protein binding",
+      "RNA secondary structure minimum free energy is invariant under reverse complement transformation of the sequence",
+      "expanded nearest-neighbor thermodynamic parameters for RNA duplex formation predict melting temperature Tm",
+      "miR-1 is the most abundant microRNA in the adult heart and miR-21 is consistently upregulated in cardiac hypertrophy",
+      "phospholamban cytoplasmic domain binds nucleic acids electrostatically through basic residues Lys3 Arg9 Arg13 Arg14",
+      "Mfold web server for nucleic acid folding and hybridization prediction free energy and melting temperature output",
+      "microRNAs bind directly to proteins and modulate protein function independently of Argonaute silencing"
+    ],
+    "question": "In under 1200 words, in 10.1074/jbc.m116.738807, extract every miRNA/oligonucleotide sequence exactly as printed, state its stated orientation (5' to 3' or other), and extract reported Tm and mfold/free-energy values with locations. Check whether the thermodynamic values correspond to the sequences as printed or to their reverse complements. Quote exact sequences and numbers.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/in-under-1200-words-in-38c41c0e"
+  },
   "/in-under-1200-words-in-9dc11ea7": {
     "answered_at_utc": "2026-12-26T23:52:24.017Z",
     "first_seen_utc": "2026-12-27T00:00:17Z",
@@ -1327,5 +1401,108 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-6aec6ab3"
+  },
+  "/were-the-covid-19-vaccinations-0ea365fd": {
+    "answered_at_utc": "2026-12-27T02:18:22.810Z",
+    "first_seen_utc": "2026-12-27T02:21:18Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s40264-023-01281-9",
+        "title": "Cohort Event Monitoring of Adverse Reactions to COVID-19 Vaccines in Seven European Countries: Pooled Results on First Dose",
+        "year": 2023
+      },
+      {
+        "doi": "10.1186/s12916-023-02924-5",
+        "title": "Reactogenicity and safety of COVID-19 primary immunisation and booster vaccination regimens: a comparative observational cohort study",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jacc.2022.09.049",
+        "title": "Prognosis of Myocarditis Developing After mRNA COVID-19 Vaccination Compared With Viral Myocarditis",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/14760584.2023.2150169",
+        "title": "Cardiovascular safety of COVID-19 vaccines in real-world studies: a systematic review and meta-analysis",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.lanepe.2021.100260",
+        "title": "Risk of venous thrombotic events and thrombocytopenia in sequential time periods after ChAdOx1 and BNT162b2 COVID-19 vaccines: A national cohort study in England",
+        "year": 2022
+      },
+      {
+        "doi": "10.1038/s43856-025-00891-x",
+        "title": "Comparison of vaccine-induced immune thrombocytopenia and thrombosis cases following two adenovirus-vectored COVID-19 vaccines",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/14760584.2025.2480282",
+        "title": "A plain language summary of the available safety data for the BNT162b2 COVID-19 vaccine: development, approval, and surveillance of use",
+        "year": 2025
+      },
+      {
+        "doi": "10.1056/nejmoa2034577",
+        "title": "Safety and Efficacy of the BNT162b2 mRNA Covid-19 Vaccine",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s40121-022-00742-5",
+        "title": "Safety Profiles of mRNA COVID-19 Vaccines Using World Health Organization Global Scale Database (VigiBase): A Latent Class Analysis",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/21645515.2022.2109365",
+        "title": "Adverse events following immunization associated with coronavirus disease 2019 (COVID-19) vaccines: A descriptive analysis from VigiAccess",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/s1473-3099(22)00443-1",
+        "title": "Safety of mRNA COVID-19 vaccines during pregnancy",
+        "year": 2022
+      },
+      {
+        "doi": "10.1093/humrep/dead211",
+        "title": "A prospective cohort study of preconception COVID-19 vaccination and miscarriage",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.lanepe.2023.100681",
+        "title": "Thrombocytopenic, thromboembolic and haemorrhagic events following second dose with BNT162b2 and ChAdOx1: self-controlled case series analysis of the English national sentinel cohort",
+        "year": 2023
+      },
+      {
+        "doi": "10.1186/s13584-024-00609-9",
+        "title": "Pfizer COVID19 vaccine is not associated with acute cardiovascular events excluding myocarditis– a national self-controlled case series study",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/s1473-3099(22)00054-8",
+        "title": "Safety of mRNA vaccines administered during the initial 6 months of the US COVID-19 vaccination programme: an observational study of reports to the Vaccine Adverse Event Reporting System and v-safe",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.vaccine.2022.11.069",
+        "title": "Surveillance of COVID-19 vaccine safety among elderly persons aged 65 years and older",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Safety of COVID-19 vaccines: adverse events following immunization in large population surveillance studies",
+      "Risk of myocarditis and pericarditis after mRNA COVID-19 vaccination in nationwide cohort studies",
+      "Myocarditis risk following mRNA COVID-19 vaccination compared with risk after SARS-CoV-2 infection in nationwide population cohorts",
+      "Vaccine-induced immune thrombotic thrombocytopenia after adenoviral COVID-19 vaccines ChAdOx1 Ad26.COV2.S incidence and mechanism",
+      "Six-month safety and efficacy of BNT162b2 mRNA COVID-19 vaccine in phase 3 randomized placebo-controlled trial",
+      "Global disproportionality analysis of adverse events following COVID-19 vaccination using WHO pharmacovigilance database VigiBase",
+      "Safety of COVID-19 vaccination during pregnancy and risk of miscarriage, preterm birth and neonatal outcomes",
+      "Self-controlled case series of cardiovascular neurological and haematological events after ChAdOx1 and BNT162b2 vaccination in England",
+      "Long-term safety follow-up of mRNA COVID-19 vaccine recipients beyond six months serious adverse events surveillance"
+    ],
+    "question": "were the covid 19 vaccinations safe",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/were-the-covid-19-vaccinations-0ea365fd"
   }
 }
