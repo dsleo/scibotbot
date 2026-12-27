@@ -4028,6 +4028,83 @@
     ],
     "url": "https://sci-bot.ru/lexistence-commerciale-est-elle-egale-dfa4b996"
   },
+  "/object-bab8fed8": {
+    "answered_at_utc": "2026-12-27T11:46:36.938Z",
+    "first_seen_utc": "2026-12-27T11:54:25Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.tics.2023.01.006",
+        "title": "The where, what, and how of object recognition",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41467-021-22078-3",
+        "title": "Qualitative similarities and differences in visual object representations between brains and deep networks",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/s1364-6613(03)00111-6",
+        "title": "What is a visual object?",
+        "year": 2003
+      },
+      {
+        "doi": "10.1038/s44159-023-00266-w",
+        "title": "Development of visual object recognition",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s42979-022-01407-3",
+        "title": "A Survey on Object Instance Segmentation",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s10994-024-06687-9",
+        "title": "Learning global object-centric representations via disentangled slot attention",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/s0010-0277(00)00152-9",
+        "title": "Objects and attention: the state of the art",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/s0010-0277(00)00154-2",
+        "title": "Infants' knowledge of objects: beyond object files and object tracking",
+        "year": 2001
+      },
+      {
+        "doi": "10.1080/15475441.2012.630610",
+        "title": "Object Individuation and Physical Reasoning in Infancy: An Integrative Account",
+        "year": 2012
+      },
+      {
+        "doi": "10.1038/s41586-020-2350-5",
+        "title": "A map of object space in primate inferotemporal cortex",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s42256-024-00789-8",
+        "title": "What comparing deep neural networks can teach us about human vision",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "How do humans and deep neural networks recognize objects in visual scenes?",
+      "Gestalt principles and perceptual grouping determine what counts as a visual object",
+      "How do modern computer vision systems detect and segment object instances using transformer-based detection architectures?",
+      "Unsupervised object-centric representation learning decomposes a visual scene into distinct object slots",
+      "Object files and object-based attention: how does visual attention select objects rather than spatial locations?",
+      "How do infants individuate objects and represent object identity over time and occlusion?",
+      "A continuous map of object space in primate inferotemporal cortex organizes neural object representations"
+    ],
+    "question": "object",
+    "topics": [
+      "Neuroscience",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/object-bab8fed8"
+  },
   "/on-what-ethical-grounds-how-553fd859": {
     "answered_at_utc": "2026-12-27T11:42:06.491Z",
     "first_seen_utc": "2026-12-27T11:44:08Z",
@@ -6724,6 +6801,88 @@
       "Psychology"
     ],
     "url": "https://sci-bot.ru/what-are-the-most-effective-d74e92ab"
+  },
+  "/what-do-we-know-about-e191f93a": {
+    "answered_at_utc": "2026-12-27T11:50:08.198Z",
+    "first_seen_utc": "2026-12-27T11:54:25Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41562-023-01751-1",
+        "title": "Creativity in the age of generative AI",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.yjoc.2023.100066",
+        "title": "Artificial muses: Generative artificial intelligence chatbots have risen to human-level creativity",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/d41586-025-03570-y",
+        "title": "Can AI be truly creative?",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.yjoc.2024.100080",
+        "title": "Extending human creativity with AI",
+        "year": 2024
+      },
+      {
+        "doi": "10.3389/fpsyg.2019.01401",
+        "title": "How Artificial Intelligence Can Help Us Understand Human Creativity",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s00146-025-02493-6",
+        "title": "Generative AI agents as “AI artists”: keeping human creativity and bridging the “cerebral divide”",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/0144929x.2026.2623943",
+        "title": "What’s wrong with AI art? Implications of generative AI on the value of creative media",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.socec.2026.102528",
+        "title": "The creativity of artificial intelligence",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/d41586-026-00049-2",
+        "title": "AI can spark creativity — if we ask it how, not what, to think",
+        "year": 2026
+      },
+      {
+        "doi": "10.1126/sciadv.adn5290",
+        "title": "Generative AI enhances individual creativity but reduces the collective diversity of novel content",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41562-024-01953-1",
+        "title": "An empirical investigation of the impact of ChatGPT on creativity",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s43681-025-00848-9",
+        "title": "Creativity in the age of generative AI",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/978-3-031-88334-7_15",
+        "title": "Toward Human-AI Co-Creativity? An Exploration of Early Adopters’ Perspectives and Experiences with GenAI in the Creative Industries",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "What is creative AI and how do generative models support human creativity?",
+      "Does generative AI increase individual creativity while reducing the diversity of collective creative output?"
+    ],
+    "question": "What do we know about creative AI?",
+    "topics": [
+      "Computer science",
+      "Arts"
+    ],
+    "url": "https://sci-bot.ru/what-do-we-know-about-e191f93a"
   },
   "/why-zinc-fingers-are-named-2693190e": {
     "answered_at_utc": "2026-12-27T10:47:42.083Z",
