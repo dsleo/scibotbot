@@ -546,6 +546,103 @@
     ],
     "url": "https://sci-bot.ru/effects-of-external-architectural-features-4774c4a9"
   },
+  "/find-scientific-studies-on-silent-8464bb53": {
+    "answered_at_utc": "2026-12-27T01:59:48.333Z",
+    "first_seen_utc": "2026-12-27T02:00:47Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1109/icdsaai65575.2025.11011581",
+        "title": "Scalable Invoice Reconciliation for SMEs: Edge-Deployed LLMs in Multi-Agent Systems",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icdar.2019.00076",
+        "title": "Digital Auditor: A Framework for Matching Duplicate Invoices",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/aece62803.2024.10911393",
+        "title": "Accountancy Capabilities of Large Language Models",
+        "year": 2024
+      },
+      {
+        "doi": "10.2308/horizons-2022-019",
+        "title": "The Dark Side of Robotic Process Automation (RPA): Understanding Risks and Challenges with RPA",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/ase63991.2025.00330",
+        "title": "Exploring Autonomous Agents: A Closer Look at Why They Fail When Completing Tasks",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icaaic64647.2025.11331105",
+        "title": "On the Reliability of Large Language Models in Financial Applications: An Analysis of Hallucination",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/ase63991.2025.00323",
+        "title": "Uncovering Systematic Failures of LLMs in Verifying Code Against Natural Language Specifications",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41598-025-26120-y",
+        "title": "Anomaly detection in double-entry bookkeeping data by federated learning system with non-model sharing approach",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/mitp.2025.3585227",
+        "title": "The Rise of Agentic AI in Finance: Opportunities, Risks, and Human-Centric Integration",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jcorpfin.2024.102683",
+        "title": "The impact of automation on firms' reporting quality",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/ictbig68706.2025.11323893",
+        "title": "Machine Learning Models for Automated Journal Entry Classification and Error Correction in Accounting",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icassp49660.2025.10890828",
+        "title": "Tool Playgrounds: A Comprehensive and Analyzable Benchmark for LLM Tool Invocation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/cars67163.2025.11337391",
+        "title": "Embedding Accountability in the AI Lifecycle for Critical Finance Applications",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10489-026-07340-9",
+        "title": "LLM-based agent systems: a systematic literature review and position on hybrid architectures and evaluation frameworks",
+        "year": 2026
+      }
+    ],
+    "queries": [
+      "silent errors in AI agents performing financial reconciliation and payment verification tasks",
+      "detecting duplicate payments and erroneous payment allocation in accounting audit data analytics",
+      "benchmark for evaluating LLM agents on enterprise financial accounting workflows with tool use",
+      "undetected errors and silent failures of robotic process automation in finance and accounting operations",
+      "runtime monitoring and detection of silent failures in LLM agent trajectories",
+      "compensating errors in double-entry bookkeeping that keep the trial balance correct",
+      "hallucination and factual errors of large language models in auditing and financial reporting assurance",
+      "verifying final database state and consistency of LLM agent actions against ground truth in tool-use benchmarks",
+      "continuous auditing and anomaly detection of journal entries in enterprise resource planning systems",
+      "automated three-way matching of purchase orders invoices and receipts using machine learning in accounts payable",
+      "large language models detecting errors in accounting records and journal entries",
+      "evaluating reliability of LLM agents with pass^k consistency across repeated trials in simulated user environments"
+    ],
+    "question": "Find scientific studies on silent errors in AI agents performing financial reconciliation, payment verification and accounting tasks. Focus on cases where aggregate totals remain correct despite incorrect payment allocation, duplicate payments or outdated reference data. Identify existing detection methods, benchmarks, real-world datasets, limitations and unresolved research gaps. Provide DOI and primary sources for every study. Do not invent references.",
+    "topics": [
+      "Computer science",
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/find-scientific-studies-on-silent-8464bb53"
+  },
   "/five-unique-peptide-drugs-da10cfa0": {
     "answered_at_utc": "2026-12-26T23:55:36.513Z",
     "first_seen_utc": "2026-12-27T01:21:06Z",
