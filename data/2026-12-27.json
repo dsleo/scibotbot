@@ -795,6 +795,110 @@
     ],
     "url": "https://sci-bot.ru/background-on-piezoresistive-tactile-sensors-fe7a74a7"
   },
+  "/bidirectional-brain-computer-interface-bci-93e48c8f": {
+    "answered_at_utc": "2026-12-27T13:57:28.386Z",
+    "first_seen_utc": "2026-12-27T14:02:40Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s44222-024-00187-0",
+        "title": "The convergence of neuromodulation and brain–computer interfaces",
+        "year": 2024
+      },
+      {
+        "doi": "10.1088/1741-2560/9/6/065004",
+        "title": "Optimal space–time precoding of artificial sensory feedback through mutichannel microstimulation in bi-directional brain–machine interfaces",
+        "year": 2012
+      },
+      {
+        "doi": "10.1038/s44287-025-00218-x",
+        "title": "Cortical somatosensory feedback for brain-controlled bionic hands",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.cobme.2018.11.005",
+        "title": "Progress towards restoring upper limb movement and sensation through intracortical brain-computer interfaces",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.conb.2018.01.012",
+        "title": "Toward true closed-loop neuromodulation: artifact-free recording during stimulation",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.cobme.2018.09.007",
+        "title": "Closed-loop electrical neurostimulation: Challenges and opportunities",
+        "year": 2018
+      },
+      {
+        "doi": "10.1126/sciadv.adv8846",
+        "title": "Neural correlates of phosphene perception in blind individuals: A step toward a bidirectional cortical visual prosthesis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1088/1741-2552/aaa904",
+        "title": "Cortical visual prostheses: from microstimulation to functional percept",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41582-024-00987-3",
+        "title": "Sensory feedback in upper limb prosthetics: advances and challenges",
+        "year": 2024
+      },
+      {
+        "doi": "10.1126/scirobotics.aax2352",
+        "title": "Biomimetic sensory feedback through peripheral nerve stimulation improves dexterous use of a bionic hand",
+        "year": 2019
+      },
+      {
+        "doi": "10.1088/1741-2552/aaaed7",
+        "title": "Developing a hippocampal neural prosthetic to facilitate human memory encoding and recall",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41467-017-02753-0",
+        "title": "Closed-loop stimulation of temporal cortex rescues functional networks and improves memory",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s44222-024-00239-5",
+        "title": "The state of clinical trials of implantable brain–computer interfaces",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/2326263x.2017.1338011",
+        "title": "Closed-loop interaction with the cerebral cortex: a review of wireless implant technology",
+        "year": 2017
+      },
+      {
+        "doi": "10.1073/pnas.1221113110",
+        "title": "Restoring the sense of touch with a prosthetic hand through a brain interface",
+        "year": 2013
+      },
+      {
+        "doi": "10.7554/elife.32904",
+        "title": "Proprioceptive and cutaneous sensations in humans elicited by intracortical microstimulation",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "Bidirectional brain-computer interface combining neural decoding and intracortical microstimulation for sensory feedback",
+      "Restoring artificial touch through intracortical microstimulation of human somatosensory cortex in bidirectional brain-computer interface",
+      "closed-loop bidirectional brain-machine interface challenges and future directions review stimulation artifact rejection simultaneous recording and stimulation",
+      "cortical visual prosthesis intracortical microstimulation of visual cortex to restore vision blind patients phosphenes",
+      "brain-computer interface for immersive virtual reality embodiment and sensory feedback review",
+      "biomimetic sensory encoding intraneural stimulation natural tactile sensations prosthetic hand",
+      "non-invasive brain stimulation focused ultrasound neuromodulation for sensory feedback in brain-computer interfaces",
+      "closed-loop hippocampal memory prosthesis stimulation of human memory decoding neural activity",
+      "bidirectional brain-computer interface review recording and stimulation in the same implant high channel count wireless human trials"
+    ],
+    "question": "\"'Bidirectional brain-computer interface (BCI) technology' 'Full-Dive' or 'Neural VR', specifically involving neural decoding and neural stimulation (or sensory neuroprosthetics).\"",
+    "topics": [
+      "Neuroscience",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/bidirectional-brain-computer-interface-bci-93e48c8f"
+  },
   "/bolivian-tin-crash-9497b9e6": {
     "answered_at_utc": "2026-12-27T03:48:45.194Z",
     "first_seen_utc": "2026-12-27T03:51:18Z",
