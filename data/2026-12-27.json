@@ -2299,6 +2299,72 @@
     ],
     "url": "https://sci-bot.ru/trouve-moi-tous-les-articles-3bc08d24"
   },
+  "/verify-4-verbatim-claims-from-5f7cf7aa": {
+    "answered_at_utc": "2026-12-27T04:48:58.825Z",
+    "first_seen_utc": "2026-12-27T04:51:50Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1006/jmbi.1995.0263",
+        "title": "Structural Model of the Phospholamban Ion Channel Complex in Phospholipid Membranes",
+        "year": 1995
+      },
+      {
+        "doi": "10.1021/bi00013a038",
+        "title": "Secondary Structure and Orientation of Phospholamban Reconstituted in Supported Bilayers from Polarized Attenuated Total Reflection FTIR Spectroscopy",
+        "year": 1995
+      },
+      {
+        "doi": "10.1006/jmbi.2001.5101",
+        "title": "Helical structure of phospholamban in membrane bilayers 1 1Edited by G. von Heijne",
+        "year": 2001
+      },
+      {
+        "doi": "10.1038/362469a0",
+        "title": "Three-dimensional cryo-electron microscopy of the calcium ion pump in the sarcoplasmic reticulum membrane",
+        "year": 1993
+      },
+      {
+        "doi": "10.1107/s0907444998003254",
+        "title": "Crystallography & NMR System: A New Software Suite for Macromolecular Structure Determination",
+        "year": 1998
+      },
+      {
+        "doi": "10.1016/j.abb.2008.04.017",
+        "title": "Structural aspects of ion pumping by Ca2+-ATPase of sarcoplasmic reticulum",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/s0006-3495(98)77493-4",
+        "title": "Structure of the Ca2+ Pump of Sarcoplasmic Reticulum: A View along the Lipid Bilayer at 9-Å Resolution",
+        "year": 1998
+      },
+      {
+        "doi": "10.1016/s0006-3495(01)75748-7",
+        "title": "Locating Phospholamban in Co-Crystals with Ca2+-ATPase by Cryoelectron Microscopy",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/s1090-7807(02)00014-9",
+        "title": "The Xplor-NIH NMR molecular structure determination package",
+        "year": 2003
+      }
+    ],
+    "queries": [
+      "Tatulian 1995 secondary structure phospholamban membrane orientation infrared spectroscopy tilt angle domain IA",
+      "Arkin 1995 structural model of the phospholamban ion channel complex in phospholipid membranes tilt angle",
+      "Smith 2001 high-resolution structural model of the phospholamban transmembrane domain in lipid bilayers solid-state NMR REDOR",
+      "three-dimensional cryo-electron microscopy structure of the calcium ion pump in sarcoplasmic reticulum membrane without phospholamban Toyoshima 1993",
+      "electron microscopy of co-crystals of phospholamban and the Ca-ATPase cytoplasmic domains locations Stokes Young",
+      "The Xplor-NIH NMR molecular structure determination package Schwieters Kuszewski Tjandra Clore"
+    ],
+    "question": "Verify 4 verbatim claims from Zamoon et al. (2003), Biophys. J. 85:2589-2598 (DOI 10.1016/s0006-3495(03)74681-5). Do NOT open or analyze the target article; read ONLY the cited papers below. Quote exact text/values, flag discrepancies, or write \"UNREADABLE IN FULL\".\n\n1. \"In the first model, PLB is composed of two α-helices connected by a small intervening β-sheet, with domain IA tilted at 50-60° relative to the bilayer surface (Tatulian et al., 1995).\"\nDOI 10.1021/bi00013a038. Did Tatulian et al. report 50-60° relative to the bilayer surface or bilayer normal, and what exact tilt angles?\n\n2. \"In the second model, full-length PLB has a continuous α-helix of ∼40 amino acids with a tilt of 28 ± 6° with respect to the bilayer (Arkin et al., 1995; Smith et al., 2001).\"\nDOIs 10.1006/jmbi.1995.0263 and 10.1006/jmbi.2001.5101. Which paper reported 28 ± 6°, was it relative to the bilayer normal or surface, and did both model a continuous ≈40-aa helix?\n\n3. \"In addition, electron microscopy of Ca-ATPase/PLB cocrystals has helped formulate several different mechanistic hypotheses that remain to be tested (Toyoshima et al., 1993).\"\nDOI 10.1038/362469a0. Did Toyoshima et al. (1993) study Ca-ATPase/PLB cocrystals or Ca-ATPase alone without PLB?\n\n4. \"Structure calculations were performed using Xplor-NIH software (Brunger et al., 1998).\"\nDOI 10.1107/s0907444998003254. Does Brunger et al. (1998) describe Xplor-NIH or a different software package (CNS)?",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-5f7cf7aa"
+  },
   "/verify-4-verbatim-claims-from-6aec6ab3": {
     "answered_at_utc": "2026-12-27T00:54:23.766Z",
     "first_seen_utc": "2026-12-27T01:00:34Z",
