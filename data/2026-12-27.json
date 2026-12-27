@@ -1164,6 +1164,120 @@
     ],
     "url": "https://sci-bot.ru/five-unique-peptide-drugs-da10cfa0"
   },
+  "/for-an-sfra-system-measuring-efef04d6": {
+    "answered_at_utc": "2026-12-27T07:04:22.544Z",
+    "first_seen_utc": "2026-12-27T07:12:03Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/tencon.2005.301138",
+        "title": "An Adaptive High Resolution Measuring System for Charcaterizing Transformers Subjected to Broadband Excitation",
+        "year": 2005
+      },
+      {
+        "doi": "10.1109/mei.2019.8636103",
+        "title": "Influence of employing different measuring systems on measurement repeatability in frequency response analyses of power transformers",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/tdei.2012.6311528",
+        "title": "Broadband frequency response analysis of transformer windings",
+        "year": 2012
+      },
+      {
+        "doi": "10.1109/tpas.1980.319620",
+        "title": "Frequency Response of HV Test Transformers and the Associated Measurement Problems",
+        "year": 1980
+      },
+      {
+        "doi": "10.1109/icnepe60694.2023.10429545",
+        "title": "Signal Processing Technology for Measuring Transformer Winding Deformation Based on Frequency Response Method",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.measurement.2009.06.005",
+        "title": "Optimization of impedance measurements using ‘chirp’ type perturbation signal",
+        "year": 2009
+      },
+      {
+        "doi": "10.1063/1.4984948",
+        "title": "Noise characterization of analog to digital converters for amplitude and phase noise measurements",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/978-981-15-7511-2_11",
+        "title": "Frequency Response Analysis of Power Transformers",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/tim.2014.2303257",
+        "title": "On the Accuracy of Digital Phase Sensitive Detectors Implemented in FPGA Technology",
+        "year": 2014
+      },
+      {
+        "doi": "10.1109/gemccon57842.2023.10078181",
+        "title": "Investigation of Anti-Aliasing Filter Performance in Low-End Oscilloscopes",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/appeec45492.2019.8994482",
+        "title": "Validation of Power Transformer Wideband Modeling Using standard sFRA method with VNA Equipment",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/tpwrd.2025.3591477",
+        "title": "Field Experiments on a Magnetic-Coupling-Based Online Frequency Response Curve Measurement System for the Online Monitoring of Power Transformers",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/ichve.2018.8642033",
+        "title": "Comparison of FRA Data measured by Different Instruments with Different Frequency Resolution",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/ccdc.2013.6561267",
+        "title": "Design and realization of embedded frequency characteristic analyzer",
+        "year": 2013
+      },
+      {
+        "doi": "10.1109/19.843063",
+        "title": "Broadband versus stepped sine FRF measurements",
+        "year": 2000
+      },
+      {
+        "doi": "10.1109/ichqp.2014.6842791",
+        "title": "Comparison of measurement methods for the frequency range of 2 kHz to 150 kHz",
+        "year": 2014
+      },
+      {
+        "doi": "10.1088/0957-0233/21/7/075106",
+        "title": "Identification of the most sensitive frequency response measurement technique for diagnosis of interturn faults in power transformers",
+        "year": 2010
+      }
+    ],
+    "queries": [
+      "Sweep frequency response analysis measurement system for power transformer winding with ADC sampling rate up to 1 MHz",
+      "Frequency response analysis transformer winding amplitude and phase accuracy measurement instrumentation requirements",
+      "Design of digital frequency response analyzer using DDS excitation and synchronous sampling for transfer function measurement in MHz range",
+      "Choosing ADC sampling rate and anti-aliasing filter bandwidth for accurate amplitude and phase measurement in frequency response testing",
+      "Broadband multisine excitation versus swept sine measurement of transformer frequency response accuracy",
+      "IEC 60076-18 frequency response measurement requirements frequency range resolution measuring impedance standards",
+      "FPGA based sweep frequency response measurement system for transformer winding deformation with digital signal processing",
+      "Online impedance measurement of power electronic systems using chirp or multisine perturbation with wide bandwidth sampling and Fourier analysis",
+      "Effect of ADC quantization noise, ENOB and sampling clock jitter on measured amplitude and phase accuracy of high frequency sinusoidal signals",
+      "Dynamic range requirements and noise rejection for measuring deep resonance notches in transformer frequency response analysis",
+      "Effect of number of samples per cycle on DFT-based amplitude and phase estimation error of a sinusoidal signal",
+      "Anti-aliasing low-pass filter design influence on amplitude and phase measurement accuracy in digital data acquisition",
+      "Sweep frequency response analysis measurement time, averaging, noise suppression and repeatability trade-off in transformer testing",
+      "Identification of the most sensitive frequency response measurement technique for diagnosis of interturn faults in power transformers"
+    ],
+    "question": "For an SFRA system measuring signals up to 1 MHz, how should I calculate and select the ADC sampling rate, considering Nyquist criteria, samples per cycle, amplitude accuracy, phase accuracy, anti-aliasing and practical measurement limitations?",
+    "topics": [
+      "Computer science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/for-an-sfra-system-measuring-efef04d6"
+  },
   "/give-me-the-most-relevant-0db28f97": {
     "answered_at_utc": "2026-12-27T00:34:02.815Z",
     "first_seen_utc": "2026-12-27T00:40:22Z",
@@ -2680,6 +2794,78 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/synthesis-of-alpha-calcium-sulphate-f1471065"
+  },
+  "/tell-me-something-you-think-61cc3e13": {
+    "answered_at_utc": "2026-12-27T07:10:36.772Z",
+    "first_seen_utc": "2026-12-27T07:12:03Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41591-025-03571-4",
+        "title": "Nanoplastics in the human brain and their change in abundance over time",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41591-024-03453-1",
+        "title": "Bioaccumulation of microplastics in decedent human brains",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41591-025-04045-3",
+        "title": "Challenges in studying microplastics in human brain",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41591-025-04046-2",
+        "title": "Reply to: Challenges in studying microplastics in human brain",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s44161-025-00615-3",
+        "title": "Microplastics in the bloodstream can induce cerebral embolism and neurological impairment",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41569-024-01015-z",
+        "title": "Presence of microplastics in carotid plaques linked to cardiovascular events",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s44360-026-00091-4",
+        "title": "Microplastics and nanoplastics in brain tumours and the healthy human brain",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/s44222-025-00335-0",
+        "title": "Detection and characterization of microplastics and nanoplastics in biological samples",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jhazmat.2025.139099",
+        "title": "Associations between microplastics in human feces and colorectal cancer risk",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s44360-025-00025-6",
+        "title": "Microplastics and nanoplastics in the human diet",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/s41581-025-00971-0",
+        "title": "Effects of microplastics and nanoplastics on the kidney and cardiovascular system",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Microplastics and nanoplastics detected in human brain tissue and their association with dementia",
+      "Microplastics and nanoplastics in carotid artery plaque associated with cardiovascular events"
+    ],
+    "question": "tell me something you think i should know",
+    "topics": [
+      "Biomedicine",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/tell-me-something-you-think-61cc3e13"
   },
   "/top-10-state-of-the-73b49c04": {
     "answered_at_utc": "2026-12-27T03:21:08.280Z",
