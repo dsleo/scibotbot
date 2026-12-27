@@ -1465,6 +1465,65 @@
     ],
     "url": "https://sci-bot.ru/in-under-1200-words-in-9dc11ea7"
   },
+  "/in-under-1200-words-in-b1b3e266": {
+    "answered_at_utc": "2026-12-27T04:16:10.103Z",
+    "first_seen_utc": "2026-12-27T04:21:30Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jmb.2005.09.038",
+        "title": "Structure, Dynamics, and Membrane Topology of Stannin: A Mediator of Neuronal Cell Apoptosis Induced by Trimethyltin Chloride",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.molbrainres.2005.04.018",
+        "title": "The protein stannin binds 14-3-3ζ and modulates mitogen-activated protein kinase signaling",
+        "year": 2005
+      },
+      {
+        "doi": "10.1124/mol.104.001719",
+        "title": "Stannin, A Protein That Localizes to the Mitochondria and Sensitizes NIH-3T3 Cells to Trimethyltin and Dimethyltin Toxicity",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/j.chemphyslip.2004.09.018",
+        "title": "Determination of helical membrane protein topology using residual dipolar couplings and exhaustive search algorithm: application to phospholamban",
+        "year": 2004
+      },
+      {
+        "doi": "10.1021/ja034211q",
+        "title": "Dipolar Waves Map the Structure and Topology of Helices in Membrane Proteins",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/s0006-3495(01)76078-x",
+        "title": "A Simple Approach to Membrane Protein Secondary Structure and Topology based on NMR Spectroscopy",
+        "year": 2001
+      },
+      {
+        "doi": "10.1006/jmre.2000.2035",
+        "title": "A Solid-State NMR Index of Helical Membrane Protein Structure and Topology",
+        "year": 2000
+      },
+      {
+        "doi": "10.1016/j.bbamem.2009.07.022",
+        "title": "Fast-time scale dynamics of outer membrane protein A by extended model-free analysis of NMR relaxation data",
+        "year": 2010
+      }
+    ],
+    "queries": [
+      "Stannin cysteine motif binding and dealkylation of trimethyltin in neuronal apoptosis",
+      "Dipolar wave analysis of residual dipolar couplings for determining helical domain orientation in monotopic membrane proteins like phospholamban",
+      "Determining transmembrane helix tilt angle in mechanically aligned lipid bilayers from 15N chemical shift anisotropy and PISA wheel simulations",
+      "Polarity index slant angle PISA wheel analysis of oriented sample solid-state NMR spectra of helical membrane proteins",
+      "Backbone 15N spin relaxation and Lipari-Szabo model-free order parameters of a helical membrane protein in detergent micelles"
+    ],
+    "question": "In under 1200 words, in 10.1016/j.jmb.2005.09.038, extract the structure statistics (restraints, RMSD), dynamics parameters (order parameters, relaxation), tilt/topology angles with errors, and deposition codes, with locations. Check internal consistency of the reported parameters. Quote exact numbers; say not reported if absent.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/in-under-1200-words-in-b1b3e266"
+  },
   "/is-it-true-that-lichen-c7860fbb": {
     "answered_at_utc": "2026-12-27T02:48:26.767Z",
     "first_seen_utc": "2026-12-27T02:50:57Z",
@@ -2269,5 +2328,83 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/were-the-covid-19-vaccinations-0ea365fd"
+  },
+  "/what-are-best-ways-of-44ad8762": {
+    "answered_at_utc": "2026-12-27T04:20:46.081Z",
+    "first_seen_utc": "2026-12-27T04:21:30Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.tws.2024.111827",
+        "title": "Low-frequency vibration attenuation of metamaterial sandwich plate with lever-type inertial amplified resonators",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.cja.2026.104107",
+        "title": "Advances in vibration isolation by locally resonant mechanical metastructures with nonlinear stiffness",
+        "year": 2026
+      },
+      {
+        "doi": "10.1109/tuffc.2014.3036",
+        "title": "Acoustic black holes: recent developments in the theory and applications",
+        "year": 2014
+      },
+      {
+        "doi": "10.1063/1.5063289",
+        "title": "Acoustic perfect absorbers via spiral metasurfaces with embedded apertures",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/15376494.2025.2512444",
+        "title": "Controllability and manipulation of extremely low-frequency seismic waves using inerter-based metamaterials",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ijmecsci.2024.108992",
+        "title": "Low-frequency band gaps in quasi-zero stiffness locally resonant metamaterial shaft",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11071-023-08511-w",
+        "title": "Enhanced nonlinear performance of nonlinear energy sink under large harmonic excitation using acoustic black hole effect",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11012-024-01886-z",
+        "title": "Dynamic characteristics of a novel inerter-enhanced tuned mass damper for structural vibration control",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ymssp.2025.112512",
+        "title": "Selection of granular damper parameters to achieve optimum vibration attenuation on vibrating structures",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11071-024-10402-7",
+        "title": "Wideband vibration attenuation of a metamaterial beam via integrated hardening and softening nonlinear resonators",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.apacoust.2023.109377",
+        "title": "Microperforated metasurface panel backed by aerogel-filled cavities for broadband low frequency sound absorption",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/15376494.2024.2434196",
+        "title": "Low-frequency band gap vibration isolation of local-resonant metamaterial beam with curved-beam resonators",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "How can low-frequency vibration be effectively absorbed using locally resonant metamaterials and inertial amplification mechanisms?",
+      "What are the best strategies for absorbing low frequency structural vibration with tuned mass dampers and inerter-based absorbers?",
+      "How do nonlinear energy sinks and acoustic black holes absorb low-frequency vibration energy in beams and plates?",
+      "How can low-frequency sound absorption be achieved with thin subwavelength acoustic absorbers and coiled-up space metamaterials?"
+    ],
+    "question": "what are best ways of absorbing low frequency excitatin",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/what-are-best-ways-of-44ad8762"
   }
 }
