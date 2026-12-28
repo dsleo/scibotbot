@@ -2403,6 +2403,87 @@
     ],
     "url": "https://sci-bot.ru/revue-de-littrature-sur-les-8c08acc8"
   },
+  "/robert-capa-death-militiaman-07471fbc": {
+    "answered_at_utc": "2026-12-28T06:20:40.973Z",
+    "first_seen_utc": "2026-12-28T06:22:21Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1093/screen/hjw040",
+        "title": "‘The Falling Soldier’ and film",
+        "year": 2016
+      },
+      {
+        "doi": "10.5944/signa.vol25.2016.16967",
+        "title": "\"La sombra del iceberg\": un documental de investigación en primera persona sobre la fotografía \"El miliciano muerto\" de Capa = “The shadow of the iceberg”: investigation documentary in the first person about the photography “The falling soldier” by Capa",
+        "year": 2016
+      },
+      {
+        "doi": "10.1163/23644583-00401018",
+        "title": "Photographic (In)authenticity",
+        "year": 2019
+      },
+      {
+        "doi": "10.5209/rev_dcin.2015.v38.50817",
+        "title": "Valor social de la fotografía de guerra: Robert Capa en la Guerra civil española",
+        "year": 2015
+      },
+      {
+        "doi": "10.5944/etfv.21.2009.1527",
+        "title": "Metodología para el análisis de la fotografía histórica",
+        "year": 2009
+      },
+      {
+        "doi": "10.1080/14753820.2014.920658",
+        "title": "Photojournalism and Memory: Agustí Centelles in the Transition and Today",
+        "year": 2014
+      },
+      {
+        "doi": "10.3828/bhs.2018.30",
+        "title": "La huella del\n                    Soldado caído\n                    en Roser Bru y Trisha Ziff",
+        "year": 2018
+      },
+      {
+        "doi": "10.1177/1470357213484422",
+        "title": "The humanity of war: iconic photojournalism of the battlefield, 1914–2012",
+        "year": 2013
+      },
+      {
+        "doi": "10.1080/03087298.2005.10441373",
+        "title": "War and photography",
+        "year": 2005
+      },
+      {
+        "doi": "10.2752/175145109x12532077132356",
+        "title": "Sontag's Lament: Emotion, Ethics, and Photography",
+        "year": 2009
+      },
+      {
+        "doi": "10.1080/03087298.2004.10441330",
+        "title": "Robert Capa",
+        "year": 2004
+      },
+      {
+        "doi": "10.1080/08821127.2016.1241644",
+        "title": "“What Deepest Remains”: How Photojournalistic Mutualism between Robert Capa and Elmer W. Lower Shaped Modern Concepts of World War II",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "Robert Capa's Falling Soldier photograph of a militiaman and the debate over its authenticity in the Spanish Civil War",
+      "Susperregui analysis of the location of Capa's falling soldier photograph Espejo Cerro Muriano",
+      "Identification of the fallen militiaman in Capa's photograph as Federico Borrell García from Alcoy and the controversy over staging",
+      "iconic war photographs, the myth of photographic truth and ethics of photojournalism",
+      "Susan Sontag's discussion of Capa's Falling Soldier and the ethics of looking at photographs of others' suffering",
+      "Robert Capa's death in Indochina in 1954 while photographing the First Indochina War and his legacy in photojournalism"
+    ],
+    "question": "Robert Capa death militiaman",
+    "topics": [
+      "Arts",
+      "History"
+    ],
+    "url": "https://sci-bot.ru/robert-capa-death-militiaman-07471fbc"
+  },
   "/synthesize-verbenol-from-alpha-pinene-25c89fe3": {
     "answered_at_utc": "2026-12-28T00:02:42.423Z",
     "first_seen_utc": "2026-12-28T00:10:39Z",
@@ -2953,6 +3034,78 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/what-is-the-lifespan-of-ebabe85d"
+  },
+  "/what-is-the-state-of-ce126975": {
+    "answered_at_utc": "2026-12-28T06:12:42.573Z",
+    "first_seen_utc": "2026-12-28T06:22:21Z",
+    "lang": "pt",
+    "papers": [
+      {
+        "doi": "10.1016/j.arcontrol.2025.101035",
+        "title": "An overview of Koopman-based control: From error bounds to closed-loop guarantees",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s00332-015-9258-5",
+        "title": "A Data–Driven Approximation of the Koopman Operator: Extending Dynamic Mode Decomposition",
+        "year": 2015
+      },
+      {
+        "doi": "10.1002/cpa.22125",
+        "title": "Rigorous data‐driven computation of spectral properties of Koopman operators for dynamical systems",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.physd.2025.134835",
+        "title": "Physics-informed spectral approximation of Koopman operators",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.physd.2025.134651",
+        "title": "Modularized data-driven approximation of the Koopman operator and generator",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00332-023-09990-2",
+        "title": "Auxiliary Functions as Koopman Observables: Data-Driven Analysis of Dynamical Systems via Polynomial Optimization",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s43154-023-00099-8",
+        "title": "Koopman Operators for Modeling and Control of Soft Robotics",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11071-024-09340-1",
+        "title": "Approximation of discrete and orbital Koopman operators over subsets and manifolds",
+        "year": 2024
+      },
+      {
+        "doi": "10.1103/physrevresearch.2.043102",
+        "title": "Koopman–von Neumann approach to quantum simulation of nonlinear classical dynamics",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s00332-019-09582-z",
+        "title": "Koopman Operator Spectrum for Random Dynamical Systems",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "Koopman operator theory for nonlinear dynamical systems review and modern data-driven approximations",
+      "rigorous data-driven spectral computation of Koopman operator continuous spectrum residual DMD",
+      "deep learning Koopman embeddings autoencoder neural network learning observable dictionary",
+      "Koopman operator discovery with neural networks for nonlinear dynamical systems invariant subspace",
+      "Koopman operator applications in fluid dynamics power systems robotics and molecular dynamics survey",
+      "Koopman operator approach for partial differential equations and infinite-dimensional systems",
+      "quantum computing algorithms for Koopman operator spectral analysis quantum Koopmanism"
+    ],
+    "question": "what is the state of the art on koopman operators",
+    "topics": [
+      "Mathematics",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/what-is-the-state-of-ce126975"
   },
   "/when-ai-audits-the-travel-6657ac3b": {
     "answered_at_utc": "2026-12-28T01:50:10.181Z",
