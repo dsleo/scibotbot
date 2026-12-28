@@ -4279,6 +4279,92 @@
     ],
     "url": "https://sci-bot.ru/is-it-possible-that-if-e7120909"
   },
+  "/is-logistic-aspect-included-in-46a422b6": {
+    "answered_at_utc": "2026-12-28T12:59:12.343Z",
+    "first_seen_utc": "2026-12-28T13:03:48Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.3390/en13061398",
+        "title": "PV System Predictive Maintenance: Challenges, Current Approaches, and Opportunities",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/synergymed62435.2024.10799487",
+        "title": "Data-driven Predictive Maintenance Alerting Routine for utility-scale Photovoltaic Systems",
+        "year": 2024
+      },
+      {
+        "doi": "10.3390/su12104266",
+        "title": "An Optimal Preventive Maintenance Policy for a Solar Photovoltaic System",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.renene.2025.122971",
+        "title": "Optimizing cleaning schedules for spatially distributed photovoltaic installations with site-specific variations",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.apenergy.2025.126108",
+        "title": "A multi-stage review framework for AI-driven predictive maintenance and fault diagnosis in photovoltaic systems",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00202-023-02182-x",
+        "title": "Opportunistic maintenance strategies for PV power systems considering the structural correlation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ejor.2015.03.023",
+        "title": "Maintenance scheduling of geographically distributed assets with prognostics information",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/24725854.2019.1647478",
+        "title": "Joint optimization of maintenance planning and workforce routing for a geographically distributed networked infrastructure",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/tcst.2023.3316093",
+        "title": "Automated Photovoltaic Power Plant Inspection via Unmanned Vehicles",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.apenergy.2017.04.060",
+        "title": "Economic evaluation of maintenance strategies for ground-mounted solar photovoltaic plants",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/tia.2020.3031547",
+        "title": "Maintenance Activity, Reliability, Availability, and Related Energy Losses in Ten Operating Photovoltaic Systems up to 1.8 MW",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/ciycee49808.2020.9332730",
+        "title": "Multi-Objective Maintenance Strategy Optimization of Distributed Photovoltaic Plants",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.uncres.2025.100170",
+        "title": "Sustainable strategies for preventive maintenance and replacement in photovoltaic power systems: Enhancing reliability, efficiency, and system economy",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Predictive maintenance decision making for photovoltaic power plants including spare parts logistics and crew scheduling",
+      "Optimization of operation and maintenance scheduling for wind and solar plants considering technician routing, travel time and spare parts inventory",
+      "Preventive maintenance scheduling optimization for photovoltaic plants considering maintenance teams, travel distance and spare parts availability",
+      "spare parts inventory and lead time considerations in maintenance decision models for solar photovoltaic power plants",
+      "joint optimization of maintenance scheduling and technician routing for geographically distributed renewable energy assets including travel cost",
+      "drone inspection route planning and scheduling optimization for large-scale photovoltaic power plants considering travel and battery constraints",
+      "operation and maintenance cost analysis of photovoltaic plants breakdown of labor travel spare parts and logistics"
+    ],
+    "question": "is logistic aspect included in parameters for predictive maintainance or decision making for PV powerplant maintainance",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/is-logistic-aspect-included-in-46a422b6"
+  },
   "/is-the-human-body-capable-6e5d50bd": {
     "answered_at_utc": "2026-12-28T02:19:03.451Z",
     "first_seen_utc": "2026-12-28T02:21:03Z",
