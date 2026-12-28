@@ -725,6 +725,99 @@
     ],
     "url": "https://sci-bot.ru/computationalparametricalgorithmicvisual-scripting-design-pr-2cca9914"
   },
+  "/conduct-a-comprehensive-scientific-literature-454d31e5": {
+    "answered_at_utc": "2026-12-28T12:14:25.539Z",
+    "first_seen_utc": "2026-12-28T12:15:29Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s00453-022-00982-4",
+        "title": "Algorithms for the Unit-Cost Stochastic Score Classification Problem",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.ijar.2024.109328",
+        "title": "Cautious classifier ensembles for set-valued decision-making",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.mlwa.2025.100664",
+        "title": "Classification with reject option: Distribution-free error guarantees via conformal prediction",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.icte.2024.09.007",
+        "title": "A review on label cleaning techniques for learning with noisy labels",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/tse.2023.3329667",
+        "title": "Mitigating False Positive Static Analysis Warnings: Progress, Challenges, and Opportunities",
+        "year": 2023
+      },
+      {
+        "doi": "10.1145/2897350.2897352",
+        "title": "A Survey on Truth Discovery",
+        "year": 2016
+      },
+      {
+        "doi": "10.1073/pnas.1909046117",
+        "title": "Estimating the deep replicability of scientific findings using human and artificial intelligence",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jcp.2022.111902",
+        "title": "Uncertainty quantification in scientific machine learning: Methods, metrics, and comparisons",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10994-024-06534-x",
+        "title": "Machine learning with a reject option: a survey",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/msp.2012.56",
+        "title": "A Gentle Introduction to Risk-Limiting Audits",
+        "year": 2012
+      },
+      {
+        "doi": "10.1002/jrsm.1408",
+        "title": "“statcheck”: Automatically detect statistical reporting inconsistencies to increase reproducibility of<scp>meta‐analyses</scp>",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.infsof.2010.10.003",
+        "title": "An effective sequential statistical test for probabilistic monitoring",
+        "year": 2011
+      }
+    ],
+    "queries": [
+      "Selective classification with abstention and cost-sensitive verification under uncertainty",
+      "selective prediction with abstention risk-coverage tradeoff and conformal guarantees",
+      "truth discovery and conflict resolution for noisy conflicting data with limited budget for expert verification",
+      "learning to defer decisions to human experts with capacity constraints and triage",
+      "identifying and correcting noisy labels in datasets with a limited annotation budget",
+      "prioritizing static analysis warnings for manual inspection under a limited review budget with false positives",
+      "consistent query answering and repairing inconsistent databases under integrity constraints",
+      "Pandora's box and stochastic probing for adaptive information acquisition with inspection costs",
+      "conformal risk control for false discovery rate and family-wise error guarantees under distribution-free assumptions",
+      "formal verification of machine learning models is expensive so one verifies only the most uncertain predictions",
+      "automated fact and claim verification with evidence retrieval, abstention and uncertainty quantification",
+      "probabilistically checkable proofs and interactive verification with untrusted provers and soundness guarantees",
+      "automated screening of scientific papers and datasets for data integrity and reproducibility problems",
+      "survey of selective classification and learning to defer combining machine learning models with human decision makers",
+      "risk-limiting audits and sampling-based certification of reported outcomes with guaranteed error bounds",
+      "combining noisy verdicts from imperfect automated checkers and imperfect human reviewers with reliability weights",
+      "conformal p-values for selecting reliable predictions with false discovery rate control in multiple testing",
+      "statistical consistency checks to detect reporting errors in published scientific articles and data",
+      "sequential hypothesis testing with anytime-valid confidence sequences for monitoring and auditing deployed systems"
+    ],
+    "question": "Conduct a comprehensive scientific literature search on reliable automated verification when evidence is incomplete, contradictory, or noisy and verification resources are limited. Search computer science, database theory, artificial intelligence, decision theory, software assurance, and scientific data quality. Focus on mathematical methods, algorithms, formal guarantees, selective verification, adaptive evidence acquisition, unreliable verifiers, abstention, uncertainty quantification, and verification cost. Prioritize work published in 2021–2026 while including earlier foundational studies and relevant preprints. Identify existing methods and implementations, evaluation metrics, real and synthetic datasets, strong baselines, limitations, and unresolved research questions. Do not limit the number of relevant studies. For each study provide authors, title, publication date, DOI or verified preprint identifier, primary publisher or author link, legal open-access full-text URL, relevant section/page, methods, assumptions, results, limitations, code repository and license if available. Distinguish verified findings from hypotheses and future work. Return a ranked summary and complete deduplicated bibliography as downloadable CSV/JSON and BibTeX if supported. If your environment can actually download files, attach a ZIP containing complete legally accessible original PDFs and permitted supporting files, with a SHA-256 manifest and source URLs. Never truncate or alter originals. List inaccessible files separately with direct links. No invented references.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/conduct-a-comprehensive-scientific-literature-454d31e5"
+  },
   "/conduct-a-comprehensive-scientific-literature-992f2b96": {
     "answered_at_utc": "2026-12-28T09:54:00.579Z",
     "first_seen_utc": "2026-12-28T11:37:04Z",
