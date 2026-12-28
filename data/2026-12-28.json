@@ -81,6 +81,69 @@
     ],
     "url": "https://sci-bot.ru/1-revue-de-littrature-sur-288cbd5d"
   },
+  "/agency-and-epistemology-in-the-0d8032ea": {
+    "answered_at_utc": "2026-12-28T08:09:34.795Z",
+    "first_seen_utc": "2026-12-28T08:12:38Z",
+    "lang": "pt",
+    "papers": [
+      {
+        "doi": "10.1007/s43681-023-00269-6",
+        "title": "Can artificial intelligence be a Kantian moral agent? On moral autonomy of AI system",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/02691728.2025.2449602",
+        "title": "Artificial Epistemic Authorities",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s13347-021-00454-7",
+        "title": "Group Agency and Artificial Intelligence",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s43681-025-00930-2",
+        "title": "Constitutive knowledge sources: an institutional approach to epistemic trust in opaque AI systems",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s42256-022-00449-9",
+        "title": "Human autonomy in the age of artificial intelligence",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/0020174x.2024.2410995",
+        "title": "Artificial agents: responsibility & control gaps",
+        "year": 2024
+      },
+      {
+        "doi": "10.1073/pnas.2215907120",
+        "title": "The debate over understanding in AI’s large language models",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11023-024-09681-1",
+        "title": "Experts or Authorities? The Strange Case of the Presumed Epistemic Superiority of Artificial Intelligence Systems",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "How should philosophy conceptualize artificial intelligence systems as agents and epistemic agents, including questions of knowledge, trust, and responsibility?",
+      "What does it mean for artificial intelligence systems, especially large language models, to be epistemic agents that produce or mediate knowledge and warrant trust?",
+      "What is the nature of artificial agency, and how does machine autonomy differ from human intentional agency and moral responsibility?",
+      "How do opacity and explainability shape epistemic trust in artificial intelligence and the justification of beliefs formed through AI systems?",
+      "Does artificial intelligence extend human cognition and agency, and what are the epistemological consequences for knowledge, memory, and autonomous decision-making?",
+      "How should responsibility and accountability be allocated when autonomous artificial intelligence systems cause harm or create a responsibility gap?",
+      "Do large language models genuinely understand or possess knowledge, and how should their epistemic capacities and apparent authority be evaluated?",
+      "Are artificial intelligence systems really epistemic authorities superior to human experts, or does this assumption involve conceptual confusion?"
+    ],
+    "question": "Agency and epistemology in the context of artificial intelligence",
+    "topics": [
+      "Philosophy",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/agency-and-epistemology-in-the-0d8032ea"
+  },
   "/can-i-get-treatment-for-c17b30b9": {
     "answered_at_utc": "2026-12-28T02:35:26.602Z",
     "first_seen_utc": "2026-12-28T02:41:09Z",
@@ -2340,6 +2403,86 @@
       "History"
     ],
     "url": "https://sci-bot.ru/mwaning-of-ayas-20-references-3e69752a"
+  },
+  "/physiotherapy-in-sm-c7137b2a": {
+    "answered_at_utc": "2026-12-28T08:06:24.871Z",
+    "first_seen_utc": "2026-12-28T08:12:38Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.rehab.2024.101898",
+        "title": "Intensive interdisciplinary specialized rehabilitation or regular physiotherapy for multiple sclerosis? A randomised controlled trial with economic evaluation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1186/1477-7525-8-76",
+        "title": "Emerging evidence-based physical rehabilitation for Multiple Sclerosis - Towards an inventory of current content across Europe",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.msard.2022.104424",
+        "title": "Mobility and balance rehabilitation in multiple sclerosis: A systematic review and dose-response meta-analysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00415-025-13368-7",
+        "title": "Effects of exercise on fatigue and quality of life in multiple sclerosis: a network meta-analysis and systematic review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jns.2024.123214",
+        "title": "Feasibility and effectiveness of telerehabilitation on mobility and balance function in multiple sclerosis: A systematic review and meta-analysis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1177/1352458519848968",
+        "title": "Beyond therapists: Technology-aided physical MS rehabilitation delivery",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/s1474-4422(17)30281-8",
+        "title": "Exercise in patients with multiple sclerosis",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/14737175.2020.1796640",
+        "title": "Current perspectives on exercise training in the management of multiple sclerosis",
+        "year": 2020
+      },
+      {
+        "doi": "10.1097/phm.0000000000000970",
+        "title": "Effectiveness of Physiotherapy Interventions on Spasticity in People With Multiple Sclerosis",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.msard.2022.103799",
+        "title": "The impact of the COVID-19 pandemic on physical therapy practice for people with multiple sclerosis: A multicenter survey study of the RIMS network",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/09638288.2016.1258089",
+        "title": "Falls prevention and balance rehabilitation in multiple sclerosis: a bi-centre randomised controlled trial",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.msard.2023.104607",
+        "title": "Training reactive balance using trips and slips in people with multiple sclerosis: A blinded randomised controlled trial",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Physiotherapy and rehabilitation interventions in multiple sclerosis: effects on function and quality of life",
+      "Exercise therapy for multiple sclerosis: effects on gait, balance, strength and fatigue in randomised trials and systematic reviews",
+      "Telerehabilitation and technology-based physiotherapy for mobility and balance in multiple sclerosis",
+      "Physical activity guidelines and exercise recommendations for adults with multiple sclerosis",
+      "Physiotherapy management of spasticity in multiple sclerosis: stretching, exercise and physical modalities",
+      "Falls prevention and challenging balance training in people with multiple sclerosis"
+    ],
+    "question": "physiotherapy in sm",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/physiotherapy-in-sm-c7137b2a"
   },
   "/plant-reproduction-traits-thermotolerance-cf4d8b61": {
     "answered_at_utc": "2026-12-28T00:27:26.823Z",
