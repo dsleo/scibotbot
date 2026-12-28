@@ -1541,6 +1541,110 @@
     ],
     "url": "https://sci-bot.ru/conduct-a-comprehensive-scientific-literature-992f2b96"
   },
+  "/conduct-deep-academic-and-technical-a027ced4": {
+    "answered_at_utc": "2026-12-28T23:10:58.393Z",
+    "first_seen_utc": "2026-12-28T23:16:41Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/jcal.12188",
+        "title": "Using cognitive load theory to structure computer‐based learning including MOOCs",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/s44159-022-00089-1",
+        "title": "The science of effective learning with spacing and retrieval practice",
+        "year": 2022
+      },
+      {
+        "doi": "10.1504/ijlt.2018.098503",
+        "title": "An integrated competency acquisition progress tracking system in competency-based higher education",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s40692-022-00250-y",
+        "title": "An improved adaptive learning path recommendation model driven by real-time learning analytics",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/tlt.2023.3267275",
+        "title": "A Real-Time Predictive Model for Identifying Course Dropout in Online Higher Education",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/14703297.2024.2437122",
+        "title": "Evaluating the quality of AI feedback: A comparative study of AI and human essay grading",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/ithet.2017.8067789",
+        "title": "Evolution of standardization and interoperability on E-learning systems: An overview",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/01587919.2022.2141607",
+        "title": "Identifying accessibility factors affecting learner inclusion in online university programs",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/icit64950.2025.11049282",
+        "title": "Modern Architectural Patterns for Scalable Learning Management Systems: Integrating Microservices Client-Server, and Databases Management",
+        "year": 2025
+      },
+      {
+        "doi": "10.1108/ejtd-02-2017-0014",
+        "title": "Adult learning theories: implications for online instruction",
+        "year": 2017
+      },
+      {
+        "doi": "10.3102/0034654315581420",
+        "title": "Effectiveness of Intelligent Tutoring Systems",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.compedu.2015.03.006",
+        "title": "Design and implementation factors in blended synchronous learning environments: Outcomes from a cross-case analysis",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/15391523.2024.2398513",
+        "title": "The effects of practice testing and feedback on learners’ performance and persistence in a massive open online course",
+        "year": 2024
+      },
+      {
+        "doi": "10.3390/su12187451",
+        "title": "Automated Assessment in Programming Courses: A Case Study during the COVID-19 Era",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/15391523.2025.2536571",
+        "title": "A meta-analysis on the effect of learning analytics interventions on students’ academic performance",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Cognitive load theory and instructional design principles for multimedia learning in online courses",
+      "Mastery learning and spaced retrieval practice improve long-term retention compared with traditional instruction",
+      "Competency-based education frameworks, learning outcomes and mastery tracking in higher education",
+      "Knowledge tracing models for adaptive learning systems predicting learner mastery over time",
+      "Learning analytics dashboards and early warning systems to identify struggling students and predict dropout in online courses",
+      "Automated essay scoring and AI-generated feedback on student writing: accuracy and pedagogical effects",
+      "Interoperability standards SCORM xAPI and Learning Tools Interoperability for integrating learning systems",
+      "Web accessibility of learning management systems for students with disabilities WCAG compliance evaluation",
+      "Modern learning management system architecture microservices cloud scalability and API integration design",
+      "Adult learning theory andragogy self-directed learning and experiential learning in online professional education",
+      "Meta-analysis of intelligent tutoring systems effectiveness compared to human tutoring and traditional classroom instruction",
+      "Synchronous video conferencing in blended and online courses: effect on attendance, engagement and learning outcomes",
+      "Formative feedback in online and technology-mediated assessment: how feedback design influences student learning and self-regulation",
+      "Automated assessment of programming assignments with immediate feedback in online courses"
+    ],
+    "question": "Conduct deep academic and technical research into the development of a modern Learning Management System (LMS).\n\n**Confidentiality:** Do not disclose the platform's actual name, domain, repository names, organisation or ownership details. Refer to it only as \"the LMS\" or \"the platform\".\n\n### Research areas\n\n1. **Learning science:** Investigate adult learning, instructional design, cognitive load, mastery learning, experiential learning, spaced repetition and personalised education.\n\n2. **Modern LMS capabilities:** Research effective approaches to course management, curriculum organisation, learning resources, assessments, assignments, grading, feedback, learner progress and trainer management.\n\n3. **Competency-based learning:** Investigate competency frameworks, learning outcomes, prerequisite relationships, competency graphs and mastery tracking.\n\n4. **Adaptive learning:** Research diagnostic assessments, personalised learning pathways, recommendation algorithms, knowledge tracing and intelligent tutoring.\n\n5. **Assessment and automation:** Investigate automated marking, practical assessments, assignment evaluation, feedback generation and AI-assisted assessment.\n\n6. **Learning analytics:** Research learner engagement, progress monitoring, performance analytics, early identification of struggling learners and trainer dashboards.\n\n7. **Virtual and blended learning:** Investigate video conferencing, calendar integration, attendance, live lessons, recorded sessions and independent learning.\n\n8. **Technical architecture:** Research modern LMS architecture, API integrations, security, scalability, accessibility, mobile learning and relevant standards such as SCORM, xAPI and LTI.\n\n### Existing Platform Assessment\n\nInclude a dedicated section describing the existing LMS:\n\n- Its purpose and educational role.\n- Its functional and technical architecture, where verifiable.\n- Its existing capabilities.\n- Its strengths and limitations.\n- Missing educational and technical capabilities.\n- Opportunities for improvement.",
+    "topics": [
+      "Education",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/conduct-deep-academic-and-technical-a027ced4"
+  },
   "/connection-of-online-plant-shopping-fd537d2f": {
     "answered_at_utc": "2026-12-28T23:02:15.899Z",
     "first_seen_utc": "2026-12-28T23:06:56Z",
