@@ -5557,6 +5557,102 @@
     ],
     "url": "https://sci-bot.ru/isopods-parasitic-of-chilomycterus-reticulatus-aa0680a7"
   },
+  "/la-fibrillation-auriculaire-du-diagnostic-e65a9cb4": {
+    "answered_at_utc": "2026-12-28T16:36:49.728Z",
+    "first_seen_utc": "2026-12-28T16:44:57Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1016/j.banm.2021.09.014",
+        "title": "Place de la médecine connectée dans la détection de la fibrillation atriale",
+        "year": 2022
+      },
+      {
+        "doi": "10.1093/eurheartj/ehac802",
+        "title": "Management of atrial fibrillation: role of population screening, biomarkers, and polygenic risk scores",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jtha.2024.11.005",
+        "title": "Choosing the optimal oral anticoagulant for stroke prevention in atrial fibrillation: direct oral anticoagulants vs vitamin K antagonists",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/europace/euac035",
+        "title": "Catheter ablation of atrial fibrillation: recent advances and future challenges",
+        "year": 2022
+      },
+      {
+        "doi": "10.1093/europace/euab092",
+        "title": "The Atrial Fibrillation Better Care pathway for managing atrial fibrillation: a review",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/07853890.2021.1930137",
+        "title": "Rate control strategies for atrial fibrillation",
+        "year": 2021
+      },
+      {
+        "doi": "10.1056/nejmoa2019422",
+        "title": "Early Rhythm-Control Therapy in Patients with Atrial Fibrillation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1161/strokeaha.124.043867",
+        "title": "Left Atrial Appendage Occlusion and Its Role in Stroke Prevention",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41569-022-00820-8",
+        "title": "Epidemiology and modifiable risk factors for atrial fibrillation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jacasi.2024.10.010",
+        "title": "Pulsed-Field Ablation for Atrial Fibrillation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/s0140-6736(22)01637-3",
+        "title": "Artificial intelligence-guided screening for atrial fibrillation using electrocardiogram during sinus rhythm: a prospective non-randomised interventional trial",
+        "year": 2022
+      },
+      {
+        "doi": "10.1056/nejmoa1707855",
+        "title": "Catheter Ablation for Atrial Fibrillation with Heart Failure",
+        "year": 2018
+      },
+      {
+        "doi": "10.1093/europace/euae298",
+        "title": "Spotlight on the 2024 ESC/EACTS management of atrial fibrillation guidelines: 10 novel key aspects",
+        "year": 2024
+      },
+      {
+        "doi": "10.1093/europace/euq450",
+        "title": "Mixed treatment comparison of dronedarone, amiodarone, sotalol, flecainide, and propafenone, for the management of atrial fibrillation",
+        "year": 2011
+      }
+    ],
+    "queries": [
+      "Diagnostic de la fibrillation auriculaire : dépistage, électrocardiogramme et critères diagnostiques",
+      "Anticoagulation orale dans la fibrillation atriale : score CHA2DS2-VASc et anticoagulants oraux directs versus antivitamine K",
+      "Contrôle du rythme par ablation par cathéter dans la fibrillation atriale : efficacité et indications",
+      "prise en charge intégrée de la fibrillation atriale parcours ABC et modification des facteurs de risque hygiéno-diététiques",
+      "contrôle de la fréquence ventriculaire dans la fibrillation atriale bêtabloquants digoxine et fermeture de l'auricule gauche",
+      "contrôle précoce du rythme dans la fibrillation atriale récente et réduction des événements cardiovasculaires",
+      "occlusion de l'appendice auriculaire gauche pour prévenir l'accident vasculaire cérébral en cas de fibrillation atriale",
+      "épidémiologie mondiale de la fibrillation atriale prévalence incidence et facteurs de risque modifiables",
+      "ablation par champ pulsé de la fibrillation atriale nouvelles technologies d'isolement des veines pulmonaires",
+      "fibrillation atriale et insuffisance cardiaque : bénéfice de l'ablation par cathéter sur la mortalité et l'hospitalisation",
+      "nouvelles recommandations européennes 2024 sur la prise en charge de la fibrillation atriale AF-CARE",
+      "choix des médicaments antiarythmiques pour maintenir le rythme sinusal dans la fibrillation atriale : amiodarone, flécaïne, dronédarone"
+    ],
+    "question": "La fibrillation auriculaire : du diagnostic au traitements bien détaillé",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/la-fibrillation-auriculaire-du-diagnostic-e65a9cb4"
+  },
   "/la-thorie-des-ensembles-d7d9f1fe": {
     "answered_at_utc": "2026-12-28T06:00:33.812Z",
     "first_seen_utc": "2026-12-28T06:02:10Z",
