@@ -1948,6 +1948,84 @@
     ],
     "url": "https://sci-bot.ru/genetic-stability-of-the-master-5ae5221d"
   },
+  "/give-me-list-of-papers-e6a163f3": {
+    "answered_at_utc": "2026-12-28T11:55:51.520Z",
+    "first_seen_utc": "2026-12-28T12:03:22Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.net.2022.07.017",
+        "title": "Beryllium oxide utilized in nuclear reactors: Part I: Application history, thermal properties, mechanical properties, corrosion behavior and fabrication methods",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.anucene.2008.02.005",
+        "title": "Beryllium as reflector of MNSR",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.net.2022.10.020",
+        "title": "Beryllium oxide utilized in nuclear reactors: Part II, A systematic review of the neutron irradiation effects",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.pnucene.2014.12.001",
+        "title": "Investigation of BeO as a reflector for the low power research reactor",
+        "year": 2015
+      },
+      {
+        "doi": "10.1063/1.1867196",
+        "title": "Use of Beryllium and Beryllium Oxide in Space Reactors",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/s0022-3115(00)00388-3",
+        "title": "Development of materials and fabrication of porous and pebble bed beryllium multipliers",
+        "year": 2000
+      },
+      {
+        "doi": "10.1080/00295450.2020.1725382",
+        "title": "KRUSTY Reactor Design",
+        "year": 2020
+      },
+      {
+        "doi": "10.3139/124.110428",
+        "title": "An investigation of the effect of the upper beryllium reflector on the moderator temperature coefficient of reactivity of miniature neutron source reactors",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.pnucene.2024.105520",
+        "title": "Advances in technology, design and deployment of microreactors- a review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.anucene.2021.108540",
+        "title": "A review and analysis of the state of the art on beryllium poisoning in research reactors",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/0368-3230(62)90180-5",
+        "title": "The effects of beryllia reflector elements on a highly enriched light-water moderated reactor",
+        "year": 1962
+      }
+    ],
+    "queries": [
+      "Nuclear grade porous beryllium ceramic used as neutron moderator and reflector in small nuclear reactors",
+      "Porous beryllium oxide ceramics fabrication porosity control for nuclear applications",
+      "Beryllium oxide utilized in nuclear reactors Part II irradiation behavior and performance under neutron irradiation",
+      "Compact heat pipe cooled microreactor design with beryllium oxide reflector for space power",
+      "Porous beryllium pebble beds and beryllide ceramics as neutron multiplier in fusion breeding blankets",
+      "KRUSTY kilowatt reactor using Stirling technology beryllium oxide reflector test results",
+      "Effect of porosity and grain size on properties of beryllium oxide ceramics for nuclear moderator use",
+      "Micro modular reactor with beryllium oxide moderator and reflector neutron economy compact core design advantages"
+    ],
+    "question": "give me list of papers that mention nuclear grade porous berilyum ceramic and its benefits for making mini nuclear reactors",
+    "topics": [
+      "Physics",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/give-me-list-of-papers-e6a163f3"
+  },
   "/has-there-ever-been-investigation-6bf012ef": {
     "answered_at_utc": "2026-12-28T11:13:57.381Z",
     "first_seen_utc": "2026-12-28T11:37:04Z",
