@@ -1,4 +1,79 @@
 {
+  "/cancer-de-la-vessie-au-524d84ec": {
+    "answered_at_utc": "2026-12-28T00:23:54.985Z",
+    "first_seen_utc": "2026-12-28T00:31:16Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1016/j.purol.2008.04.016",
+        "title": "Les cancers de vessie au Sénégal : particularités épidémiologiques, cliniques et histologiques",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.purol.2010.06.002",
+        "title": "Cystectomies totales pour cancers localement avancés de vessie au service d’urologie de l’hôpital général de Grand-Yoff",
+        "year": 2011
+      },
+      {
+        "doi": "10.1111/iju.13824",
+        "title": "Estimate of the incidence of bladder cancer in Africa: A systematic review and Bayesian meta‐analysis",
+        "year": 2018
+      },
+      {
+        "doi": "10.1155/2020/8270810",
+        "title": "Is Schistosomiasis a Risk Factor for Bladder Cancer? Evidence-Based Facts",
+        "year": 2020
+      },
+      {
+        "doi": "10.3389/fmed.2018.00223",
+        "title": "Understanding Urogenital Schistosomiasis-Related Bladder Cancer: An Update",
+        "year": 2018
+      },
+      {
+        "doi": "10.1186/1750-9378-8-19",
+        "title": "Schistosomiasis and urinary bladder cancer in North Western Tanzania: a retrospective review of 185 patients",
+        "year": 2013
+      },
+      {
+        "doi": "10.1038/s41571-023-00744-3",
+        "title": "Global trends in the epidemiology of bladder cancer: challenges for public health and clinical practice",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.ajur.2023.10.001",
+        "title": "Uncovering the epidemiology of bladder cancer in the Arab world: A review of risk factors, molecular mechanisms, and clinical features",
+        "year": 2024
+      },
+      {
+        "doi": "10.4314/wajm.v22i3.27949",
+        "title": "Bladder cancer in Kano - A histopathological review",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/j.bulcan.2019.06.003",
+        "title": "Les cancers urologiques primitifs dans un contexte de ressources limitées : épidémiologie et traitement",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s00345-025-05540-5",
+        "title": "A histopathological snapshot of bladder cancer: a Johannesburg experience of 1480 histopathology reports",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Épidémiologie et caractéristiques cliniques du cancer de la vessie au Sénégal",
+      "profil histologique des tumeurs vésicales à Dakar Sénégal étude récente carcinome épidermoïde bilharziose",
+      "prise en charge du cancer de la vessie en Afrique subsaharienne ressources limitées cystectomie résultats",
+      "bilharziose urinaire Schistosoma haematobium et cancer de la vessie carcinome épidermoïde Afrique",
+      "cancer de la vessie à l'hôpital de Dakar profil histologique urothélial carcimone épidermoïde 150 patients",
+      "spectre histologique des cancers de la vessie au Sénégal entre 2013 et 2018 prédominance carcimone urothélial"
+    ],
+    "question": "cancer de la vessie au senegal",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/cancer-de-la-vessie-au-524d84ec"
+  },
   "/doppler-ultrasound-of-the-carotid-4f700096": {
     "answered_at_utc": "2026-12-27T23:58:40.884Z",
     "first_seen_utc": "2026-12-28T00:00:35Z",
@@ -150,6 +225,83 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/fais-une-fiche-denqute-complte-49dc03d2"
+  },
+  "/plant-reproduction-traits-thermotolerance-cf4d8b61": {
+    "answered_at_utc": "2026-12-28T00:27:26.823Z",
+    "first_seen_utc": "2026-12-28T00:31:16Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1093/jxb/erq053",
+        "title": "Temperature stress and plant sexual reproduction: uncovering the weakest links",
+        "year": 2010
+      },
+      {
+        "doi": "10.1093/jxb/erz426",
+        "title": "High temperature susceptibility of sexual reproduction in crop plants",
+        "year": 2019
+      },
+      {
+        "doi": "10.1111/pce.14067",
+        "title": "The neglected other half ‐ role of the pistil in plant heat stress responses",
+        "year": 2021
+      },
+      {
+        "doi": "10.1111/nph.17380",
+        "title": "Heat stress response mechanisms in pollen development",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s40502-024-00833-0",
+        "title": "Phenotyping for heat tolerance in food crops",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/tpj.16900",
+        "title": "Identification of anther thermotolerance genes by the integration of linkage and association analysis in maize",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.envexpbot.2025.106283",
+        "title": "Unveiling the impact of heat and drought stress on plant reproductive tissues",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.envexpbot.2023.105532",
+        "title": "Negative effects of high-temperature stress on gametophyte performance and their consequences for seed reproduction in wild plants",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.celrep.2025.115390",
+        "title": "Sexual reproduction in plants under high temperature and drought stress",
+        "year": 2025
+      },
+      {
+        "doi": "10.2135/cropsci2006.07.0443",
+        "title": "Pollen‐Based Screening of Soybean Genotypes for High Temperatures",
+        "year": 2007
+      },
+      {
+        "doi": "10.1111/jac.12328",
+        "title": "Reproductive development response to high daytime temperature in field pea",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.stress.2025.100914",
+        "title": "Pollen development under control and high-temperature stress: the role of plant hormones",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "How does heat stress affect plant reproductive development and reproductive traits such as pollen viability and seed set?",
+      "What traits are used to screen crop genotypes for reproductive-stage heat tolerance and what is the genetic basis of variation in pollen thermotolerance?",
+      "What are the effects of combined heat and drought stress on plant reproductive tissues and gametophyte development?"
+    ],
+    "question": "Plant reproduction traits thermotolerance",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/plant-reproduction-traits-thermotolerance-cf4d8b61"
   },
   "/synthesize-verbenol-from-alpha-pinene-25c89fe3": {
     "answered_at_utc": "2026-12-28T00:02:42.423Z",
