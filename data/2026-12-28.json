@@ -74,6 +74,79 @@
     ],
     "url": "https://sci-bot.ru/cancer-de-la-vessie-au-524d84ec"
   },
+  "/clusterprofiler-plants-502535f4": {
+    "answered_at_utc": "2026-12-28T01:24:57.269Z",
+    "first_seen_utc": "2026-12-28T01:31:01Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41596-024-01020-z",
+        "title": "Using clusterProfiler to characterize multiomics data",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.crmeth.2024.100963",
+        "title": "A network-enabled pipeline for gene discovery and validation in non-model plant species",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.tig.2023.01.003",
+        "title": "Interpreting omics data with pathway enrichment analysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1093/nar/gkad1052",
+        "title": "Plant Reactome Knowledgebase: empowering plant pathway exploration and OMICS data analysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.molp.2019.01.003",
+        "title": "MapMan4: A Refined Protein Classification and Annotation Framework Applicable to Multi-Omics Data Analysis",
+        "year": 2019
+      },
+      {
+        "doi": "10.1186/s12859-020-3408-y",
+        "title": "AllEnricher: a comprehensive gene set function enrichment tool for both model and non-model species",
+        "year": 2020
+      },
+      {
+        "doi": "10.1155/2008/619832",
+        "title": "Blast2GO: A Comprehensive Suite for Functional Analysis in Plant Genomics",
+        "year": 2008
+      },
+      {
+        "doi": "10.1111/1755-0998.13106",
+        "title": "<scp>EnTAP</scp>\n                    : Bringing faster and smarter functional annotation to non‐model eukaryotic transcriptomes",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.bbagrm.2019.194447",
+        "title": "Inference of plant gene regulatory networks using data-driven methods: A practical overview",
+        "year": 2020
+      },
+      {
+        "doi": "10.1093/hr/uhae342",
+        "title": "plantGIR: a genomic database of plants",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "clusterProfiler functional enrichment analysis of plant gene sets with annotation databases",
+      "functional enrichment analysis in non-model plant species using custom GO annotation and gene ID mapping",
+      "agriGO v2.0 a GO analysis toolkit for the agricultural community",
+      "building a custom OrgDb annotation package for a non-model organism transcriptome to use in enrichment analysis",
+      "Plant Reactome pathway database and its use for enrichment analysis of plant transcriptomes",
+      "web server tool for gene set enrichment analysis of plant gene lists using PlantGSEA or similar plant-specific resources",
+      "MapMan and Mercator tools for functional classification of plant genes and pathways",
+      "transcriptome study in Arabidopsis or rice using clusterProfiler enrichGO and enrichKEGG to interpret differentially expressed genes",
+      "PlantTFDB and PlantRegMap database of plant transcription factors and regulatory interactions"
+    ],
+    "question": "clusterProfiler plants",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/clusterprofiler-plants-502535f4"
+  },
   "/doppler-ultrasound-of-the-carotid-4f700096": {
     "answered_at_utc": "2026-12-27T23:58:40.884Z",
     "first_seen_utc": "2026-12-28T00:00:35Z",
@@ -877,6 +950,106 @@
       "Education"
     ],
     "url": "https://sci-bot.ru/trouve-moi-tous-les-articles-557b53e0"
+  },
+  "/what-is-the-lifespan-of-ebabe85d": {
+    "answered_at_utc": "2026-12-28T01:21:39.224Z",
+    "first_seen_utc": "2026-12-28T01:31:01Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/01652176.2011.604979",
+        "title": "Canine idiopathic immune-mediated haemolytic anaemia: a review with recommendations for future research",
+        "year": 2011
+      },
+      {
+        "doi": "10.2460/ajvr.71.9.1033",
+        "title": "Erythrocyte survival time in Greyhounds as assessed by use of in vivo biotinylation",
+        "year": 2010
+      },
+      {
+        "doi": "10.1111/j.1939-1676.2005.tb02680.x",
+        "title": "Hereditary Spectrin Deficiency in Golden Retriever Dogs",
+        "year": 2005
+      },
+      {
+        "doi": "10.1046/j.1365-2141.2001.02440.x",
+        "title": "The spherocytic Haemolytic Anaemias",
+        "year": 2001
+      },
+      {
+        "doi": "10.1056/nejmra2033982",
+        "title": "Autoimmune Hemolytic Anemias",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/0002-9343(71)90202-6",
+        "title": "The role of the spleen in congenital spherocytosis",
+        "year": 1971
+      },
+      {
+        "doi": "10.1182/blood.v82.11.3469.3469",
+        "title": "Senescence of canine biotinylated erythrocytes: increased autologous immunoglobulin binding occurs on erythrocytes aged in vivo for 104 to 110 days",
+        "year": 1993
+      },
+      {
+        "doi": "10.1111/jvim.15441",
+        "title": "ACVIM consensus statement on the diagnosis of immune-mediated hemolytic anemia in dogs and cats",
+        "year": 2019
+      },
+      {
+        "doi": "10.1182/blood.v24.3.299.299",
+        "title": "The Reservoir Function of the Spleen and Its Relation to Postsplenectomy Anemia in the Dog",
+        "year": 1964
+      },
+      {
+        "doi": "10.1182/blood.v93.1.376",
+        "title": "Evaluation of Biochemical Changes During In Vivo Erythrocyte Senescence in the Dog",
+        "year": 1999
+      },
+      {
+        "doi": "10.2967/jnmt.107.049023",
+        "title": "Determination of Hemolytic Anemia Through the Study of 51Cr Red Cell Survival and Splenic Sequestration",
+        "year": 2008
+      },
+      {
+        "doi": "10.1152/ajplegacy.1960.198.1.183",
+        "title": "Quantitative measurement of erythropoiesis in the dog",
+        "year": 1960
+      },
+      {
+        "doi": "10.1182/blood.v15.5.662.662",
+        "title": "Hereditary Spherocytosis: Observations on Hemolytic Mechanisms and Iron Metabolism",
+        "year": 1960
+      },
+      {
+        "doi": "10.12968/coan.2020.0072",
+        "title": "Immune-mediated haemolytic anaemia, part 1: pathophysiology and diagnosis",
+        "year": 2021
+      },
+      {
+        "doi": "10.1111/j.1751-0813.1997.tb13822.x",
+        "title": "Compensated immune mediated haemolytic anaemia in a dog",
+        "year": 1997
+      }
+    ],
+    "queries": [
+      "What is the lifespan of spherocytes in dogs with immune-mediated hemolytic anemia compared to normal erythrocytes?",
+      "Measurement of canine erythrocyte lifespan using biotin or chromium labeling in healthy dogs",
+      "Canine hereditary spherocytosis spectrin deficiency and shortened red blood cell survival",
+      "Red blood cell survival is markedly shortened in autoimmune hemolytic anemia due to antibody-mediated destruction by spleen",
+      "Canine spherocytes in immune-mediated hemolytic anemia are cleared by splenic macrophages with reduced red cell survival time",
+      "biotinylated erythrocyte survival time in dogs with hemolytic anemia after splenectomy",
+      "life span of spherocytes in hereditary spherocytosis measured by chromium-51 red cell survival",
+      "spherocyte formation mechanism clearance immune-mediated hemolytic anemia review dogs cats clinical pathology",
+      "spherocytes have markedly shortened survival due to splenic sequestration in hemolytic anemia",
+      "red cell life span in dogs measured with radioisotope normal value 100 days erythropoiesis",
+      "hereditary spherocytosis in a dog case report spherocytes shortened red cell survival"
+    ],
+    "question": "What is the lifespan of a canine spherocyte compared to a normal canine erythrocyte",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/what-is-the-lifespan-of-ebabe85d"
   },
   "/when-does-improved-geological-representation-483a6eb1": {
     "answered_at_utc": "2026-12-28T00:18:40.840Z",
