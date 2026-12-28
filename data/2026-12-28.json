@@ -1836,6 +1836,93 @@
     ],
     "url": "https://sci-bot.ru/please-provide-papers-on-decaffeination-dfcc425c"
   },
+  "/produce-a-comprehensive-technical-report-a3955fa5": {
+    "answered_at_utc": "2026-12-28T04:59:07.536Z",
+    "first_seen_utc": "2026-12-28T05:01:55Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s00371-025-03936-3",
+        "title": "Scene-Enhanced Social Interpretable Movement Behavior for Multimodal Pedestrian Trajectory Prediction",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/cvpr52734.2025.01611",
+        "title": "MoFlow: One-Step Flow Matching for Human Trajectory Forecasting via Implicit Maximum Likelihood Estimation based Distillation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.engappai.2022.105236",
+        "title": "Human trajectory forecasting using a flow-based generative model",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/icassp49660.2025.10890776",
+        "title": "Stochastic-Aware Mamba Diffusion for Pedestrian Trajectory Prediction",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00521-024-09784-x",
+        "title": "CSGAT-Net: a conditional pedestrian trajectory prediction network based on scene semantic maps and spatiotemporal graph attention",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/cvpr52733.2024.01798",
+        "title": "SocialCircle: Learning the Angle-based Social Interaction Representation for Pedestrian Trajectory Prediction",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/tits.2024.3386195",
+        "title": "Evaluating Pedestrian Trajectory Prediction Methods With Respect to Autonomous Driving",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s00521-025-11663-y",
+        "title": "Pedestrian trajectory prediction: a literature review and current trends",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/lra.2024.3481831",
+        "title": "Dual-Alignment Domain Adaptation for Pedestrian Trajectory Prediction",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11760-025-05080-w",
+        "title": "HiGoalNet: hierarchical goal-conditioned network with multimodal attention for real-time pedestrian trajectory prediction",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s00371-025-04050-0",
+        "title": "PTMP: predefined trajectories for multimodal pedestrian trajectory prediction",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/ecmr65884.2025.11163181",
+        "title": "Leveraging Maps of Spatial Motion Patterns to Enhance Long-Term Adaptive Trajectory Prediction with Diffusion Models",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "MoFlow multimodal pedestrian trajectory prediction normalizing flow kinematic context",
+      "MoFlow flow-based generative model for pedestrian trajectory prediction with kinematic context",
+      "Motion Indeterminacy Diffusion for human trajectory prediction denoising diffusion",
+      "incorporating visual scene context with CNN features for pedestrian trajectory prediction",
+      "Stanford Drone Dataset learning social etiquette rich pedestrian interaction annotations",
+      "cross-dataset generalization and leave-one-scene-out evaluation of pedestrian trajectory predictors",
+      "agent-centric local image crops versus global scene context for pedestrian trajectory forecasting",
+      "pedestrian trajectory prediction from raw video frames using spatiotemporal visual features without trajectory annotations",
+      "domain shift and generalization to unseen scenes in pedestrian trajectory prediction",
+      "scene-aware conditional diffusion model with visual context encoding for pedestrian trajectory prediction 2025",
+      "most recent transformer diffusion model achieving state of the art on ETH UCY and SDD benchmarks",
+      "fusing raw scene image features encoded by a convolutional backbone with trajectory features to improve ADE FDE",
+      "multimodal transformer network integrating optical flow with trajectory for pedestrian trajectory prediction"
+    ],
+    "question": "Produce a comprehensive technical report on STATE-OF-THE-ART pedestrian trajectory prediction models as of 31 December 2026.\n\n1. Approaches and architectures\n\nReview the evolution from classical and social-force models to LSTMs, GANs, VAEs, graph neural networks, attention, Transformers, normalizing flows, diffusion models, and emerging methods.\n\nFor representative state-of-the-art models, explain their architectures, inputs, interaction mechanisms, scene encoders, training objectives, and inference. Examine MoFlow, including its flow architecture, kinematic conditioning, and multimodal prediction.\n\n2. Datasets and experimental protocols\n\nInvestigate ETH/UCY and Stanford Drone Dataset (SDD), covering characteristics, preprocessing, coordinate systems (meters for ETH/UCY; pixels for SDD), observation/prediction horizons, and evaluation protocols.\n\n\n𝐹\n𝑜\n𝑐\n𝑢\n𝑠\n𝑜\n𝑛\n𝑙\n𝑒\n𝑎\n𝑣\n𝑒\n−\n𝑜\n𝑛\n𝑒\n−\n𝑠\n𝑐\n𝑒\n𝑛\n𝑒\n−\n𝑜\n𝑢\n𝑡\n(\n𝐿\n𝑂\n𝑆\n𝑂\n)\n𝑒\n𝑣\n𝑎\n𝑙\n𝑢\n𝑎\n𝑡\n𝑖\n𝑜\n𝑛\n𝑎\n𝑛\n𝑑\n𝑐\n𝑟\n𝑜\n𝑠\n𝑠\n−\n𝑠\n𝑐\n𝑒\n𝑛\n𝑒\n𝑔\n𝑒\n𝑛\n𝑒\n𝑟\n𝑎\n𝑙\n𝑖\n𝑧\n𝑎\n𝑡\n𝑖\n𝑜\n𝑛\n.\n𝐸\n𝑥\n𝑝\n𝑙\n𝑎\n𝑖\n𝑛\n𝐴\n𝐷\n𝐸\n,\n𝐹\n𝐷\n𝐸\n,\n𝐴\n𝐷\n𝐸\n𝑚\n𝑖\n𝑛\n,\n𝐹\n𝐷\n𝐸\n𝑚\n𝑖\n𝑛\n,\n𝑎\n𝑛\n𝑑\n𝑏\n𝑒\n𝑠\n𝑡\n−\n𝑜\n𝑓\n−\n𝐾\n𝑒\n𝑣\n𝑎\n𝑙\n𝑢\n𝑎\n𝑡\n𝑖\n𝑜\n𝑛\nFocusonleave−one−scene−out(LOSO)evaluationandcross−scenegeneralization.ExplainADE,FDE,ADE\nm\n\t​\n\nin,FDE\nm\n\t​\n\nin,andbest−of−Kevaluation.\n\nProvide comparison tables of published results, specifying models, datasets, prediction horizons, K, units, and protocols. Never compare incompatible settings.\n\n3. Visual context and research implications\n\nReview visual-context integration, distinguishing global scene encoders, agent-centric pedestrian crops, semantic representations, and temporal video encoders. Examine CNNs, particularly ResNet-18, comparing global and agent-centric representations.\n\n\n𝐴\n𝑠\n𝑠\n𝑒\n𝑠\n𝑠\n𝑡\nℎ\n𝑒\n𝑝\n𝑜\n𝑡\n𝑒\n𝑛\n𝑡\n𝑖\n𝑎\n𝑙\n𝑏\n𝑒\n𝑛\n𝑒\n𝑓\n𝑖\n𝑡\n𝑠\n𝑜\n𝑓\n𝑎\n𝑢\n𝑔\n𝑚\n𝑒\n𝑛\n𝑡\n𝑖\n𝑛\n𝑔\n𝑀\n𝑜\n𝐹\n𝑙\n𝑜\n𝑤\n′\n𝑠\n𝑘\n𝑖\n𝑛\n𝑒\n𝑚\n𝑎\n𝑡\n𝑖\n𝑐\n𝑐\n𝑜\n𝑛\n𝑡\n𝑒\n𝑥\n𝑡\n𝑤\n𝑖\n𝑡\nℎ\n𝑡\n𝑤\n𝑜\n𝑅\n𝑒\n𝑠\n𝑁\n𝑒\n𝑡\n−\n18\n𝑣\n𝑖\n𝑑\n𝑒\n𝑜\n𝑒\n𝑛\n𝑐\n𝑜\n𝑑\n𝑒\n𝑟\n𝑠\n(\n𝑔\n𝑙\n𝑜\n𝑏\n𝑎\n𝑙\n𝑎\n𝑛\n𝑑\n𝑎\n𝑔\n𝑒\n𝑛\n𝑡\n−\n𝑐\n𝑒\n𝑛\n𝑡\n𝑟\n𝑖\n𝑐\n)\n,\n𝑝\n𝑎\n𝑟\n𝑡\n𝑖\n𝑐\n𝑢\n𝑙\n𝑎\n𝑟\n𝑙\n𝑦\n𝑟\n𝑒\n𝑔\n𝑎\n𝑟\n𝑑\n𝑖\n𝑛\n𝑔\n𝑓\n𝑖\n𝑛\n𝑎\n𝑙\n−\nℎ\n𝑜\n𝑟\n𝑖\n𝑧\n𝑜\n𝑛\n𝐴\n𝐷\n𝐸\n𝑚\n𝑖\n𝑛\n/\n𝐹\n𝐷\n𝐸\n𝑚\n𝑖\n𝑛\n𝑢\n𝑛\n𝑑\n𝑒\n𝑟\n𝐿\n𝑂\n𝑆\n𝑂\n𝑒\n𝑣\n𝑎\n𝑙\n𝑢\n𝑎\n𝑡\n𝑖\n𝑜\n𝑛\nAssessthepotentialbenefitsofaugmentingMoFlow\n′\nskinematiccontextwithtwoResNet−18videoencoders(globalandagent−centric),particularlyregardingfinal−horizonADE\nm\n\t​\n\nin/FDE\nm\n\t​\n\ninunderLOSOevaluation.\n\nPrioritize primary research through December 2026. Include accurate citations, DOI/arXiv identifiers, and a complete bibliography.\n\nBe technically rigorous. Never fabricate references, architectures, or performance figures. Distinguish published findings from critical interpretation.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/produce-a-comprehensive-technical-report-a3955fa5"
+  },
   "/reaction-of-alpha-pinene-with-543e0ed2": {
     "answered_at_utc": "2026-12-28T01:17:26.106Z",
     "first_seen_utc": "2026-12-28T01:21:43Z",
