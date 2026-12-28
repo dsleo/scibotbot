@@ -644,6 +644,105 @@
     ],
     "url": "https://sci-bot.ru/computationalparametricalgorithmicvisual-scripting-design-pr-2cca9914"
   },
+  "/conduct-a-comprehensive-scientific-literature-992f2b96": {
+    "answered_at_utc": "2026-12-28T09:54:00.579Z",
+    "first_seen_utc": "2026-12-28T11:37:04Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1506/a0h4-7xmd-dl60-37c5",
+        "title": "Reconciling Financial Information at Varied Levels of Aggregation*",
+        "year": 2004
+      },
+      {
+        "doi": "10.1109/tkde.2007.250581",
+        "title": "Duplicate Record Detection: A Survey",
+        "year": 2007
+      },
+      {
+        "doi": "10.1109/tkde.2023.3265840",
+        "title": "Summarizing Provenance of Aggregate Query Results in Relational Databases",
+        "year": 2023
+      },
+      {
+        "doi": "10.1108/02635570910991292",
+        "title": "A classification model of ERP system data quality",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.dss.2020.113464",
+        "title": "Identifying business misreporting in VAT using network analysis",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/icde60146.2024.00265",
+        "title": "A Critical Re-evaluation of Record Linkage Benchmarks for Learning-Based Matching Algorithms",
+        "year": 2024
+      },
+      {
+        "doi": "10.1108/ijwis-02-2017-0009",
+        "title": "Deferred repair of inconsistencies resulting from retroactive updates of temporal XML currency data",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.accinf.2025.100727",
+        "title": "A Framework for the Structured Implementation of Process Mining for Audit Tasks",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/access.2024.3522093",
+        "title": "Tripartite Accounting Framework: A Novel Blockchain-Based Model for Recording B2B Transactions",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/0959-1524(96)00012-1",
+        "title": "Data reconciliation — Progress and challenges",
+        "year": 1996
+      },
+      {
+        "doi": "10.1109/icdar.2019.00076",
+        "title": "Digital Auditor: A Framework for Matching Duplicate Invoices",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.accinf.2025.100745",
+        "title": "Divergence from Benford’s law fails to measure financial statement accuracy",
+        "year": 2025
+      },
+      {
+        "doi": "10.1145/3442200",
+        "title": "Neural Networks for Entity Matching: A Survey",
+        "year": 2021
+      },
+      {
+        "doi": "10.1111/rssa.12315",
+        "title": "Statistical Challenges of Administrative and Transaction Data",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "Bank reconciliation errors and discrepancies between ledger balances and bank statements in accounting information systems",
+      "Duplicate record detection algorithms for entity resolution and deduplication in large databases",
+      "Compensating errors that cancel out so aggregate trial balance still agrees despite mispostings to wrong accounts",
+      "Automated reconciliation and matching of payment transactions using machine learning in financial systems",
+      "Provenance semirings for aggregate queries over databases explaining how totals are derived from tuples",
+      "Empirical study of data quality errors in ERP master data and duplicate vendor records in accounting systems",
+      "VAT fraud detection using transaction-level invoice data and network analysis in tax administration",
+      "Deep learning entity matching benchmark datasets evaluation record linkage recent survey",
+      "Temporal and bitemporal databases for tracking changes and correcting retroactive errors in financial records",
+      "Process mining of ERP event logs for auditing internal controls and detecting anomalous journal entries",
+      "Triple-entry accounting and blockchain shared ledger for continuous reconciliation of inter-organizational transactions",
+      "Data reconciliation and gross error detection in steady-state process mass balance measurements",
+      "Detecting duplicate and improper payments in accounts payable using data analytics and audit tests",
+      "Consistency checking and reconciliation between microdata transaction records and published aggregate statistics in official statistics"
+    ],
+    "question": "Conduct a comprehensive scientific literature and dataset search on reconciliation errors, transaction allocation, duplicate records, and temporal data quality in financial and operational systems. Include accounting, bank reconciliation, payment verification, tax administration, database management, logistics, and other relevant domains. Investigate cases where aggregate totals or control balances remain correct despite incorrect record-level allocations, duplicate transactions, incorrect references, outdated data, version mismatches, or inconsistent classifications. Include record linkage, entity resolution, provenance for aggregate queries, temporal and versioned databases, detection algorithms, and robust benchmarks. Prioritize research published in 2021–2026, while including earlier foundational studies and relevant preprints. Find all relevant studies, datasets and public implementations without an artificial numerical limit. For each study provide authors, title, date, DOI or verified preprint identifier, primary source and direct legal full-text URL, relevant sections/pages, methodology, metrics, results, limitations, repository and license if available. For each dataset specify original publisher, URL, version, period, size, license, fields, whether data and labels are real or synthetic, and how ground truth was established. Clearly distinguish confirmed real errors from anomalies, simulation, and unverified candidates. Return a ranked summary and complete deduplicated bibliography as downloadable CSV/JSON and BibTeX if supported. If actual downloads are possible, attach a ZIP of complete legally accessible original PDFs and permitted supporting artifacts, with a SHA-256 manifest and source URLs. Never truncate or alter originals. List inaccessible files separately with direct links. Do not claim to have generated an archive unless the actual file is available to download. No invented references.",
+    "topics": [
+      "Economics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/conduct-a-comprehensive-scientific-literature-992f2b96"
+  },
   "/dehumidification-of-a-chamber-528322c5": {
     "answered_at_utc": "2026-12-28T04:24:15.102Z",
     "first_seen_utc": "2026-12-28T04:31:34Z",
@@ -808,6 +907,86 @@
     ],
     "url": "https://sci-bot.ru/dendritic-cell-vaccines-treatment-against-5dffe6b7"
   },
+  "/donnes-moi-tout-ce-que-29cef212": {
+    "answered_at_utc": "2026-12-28T10:48:45.349Z",
+    "first_seen_utc": "2026-12-28T11:37:04Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1007/978-981-33-6448-6_7",
+        "title": "Autonomous Guidance, Navigation, and Control of Spacecraft",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.ifacol.2019.11.299",
+        "title": "Guidance and Control of a Space Robot-manipulator at Approach and Capturing a Passive Satellite",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.paerosci.2014.03.002",
+        "title": "A review of space robotics technologies for on-orbit servicing",
+        "year": 2014
+      },
+      {
+        "doi": "10.3389/frobt.2018.00100",
+        "title": "Design and Operational Elements of the Robotic Subsystem for the e.deorbit Debris Removal Mission",
+        "year": 2018
+      },
+      {
+        "doi": "10.1155/2014/461283",
+        "title": "Stereo‐Vision‐Based Relative Pose Estimation for the Rendezvous and Docking of Noncooperative Satellites",
+        "year": 2014
+      },
+      {
+        "doi": "10.1109/taes.2024.3424428",
+        "title": "Real-Time Pose Determination of Ultraclose Noncooperative Satellite Using Time-of-Flight Camera",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.actaastro.2018.04.054",
+        "title": "Integrated guidance and control for microsatellite real-time automated proximity operations",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/cdc.2008.4739349",
+        "title": "Passively safe Receding Horizon Control for satellite proximity operations",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.actaastro.2020.10.038",
+        "title": "GNC architecture for an optimal rendezvous to an uncooperative tumbling target using passive monocular camera",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.asr.2015.05.018",
+        "title": "GNC architecture for autonomous robotic capture of a non-cooperative target: Preliminary concept design",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.actaastro.2023.01.021",
+        "title": "Rendezvous and proximity operations design of an active debris removal service to a large constellation fleet",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.actaastro.2025.06.012",
+        "title": "A CNN-based architecture for relative state and target motion parameters estimation in active debris removal missions",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "guidage navigation et contrôle des engins spatiaux pour les opérations de rendez-vous et de capture en orbite",
+      "robotique spatiale pour le service en orbite et la capture des débris spatiaux par un satellite non coopératif",
+      "estimation de pose par vision et navigation relative pour l'approche d'un satellite non coopératif en rotation",
+      "commande prédictive et optimisation de trajectoire pour les opérations de proximité en orbite avec évitement de collision",
+      "revue des missions de rendez-vous autonome et de désorbitation robotisée des débris spatiaux : navigation relative et architecture GNC"
+    ],
+    "question": "Donnes moi tout ce que je dois savoir sur ces thématiques : GNC et robotique spatiale pour les opérations en orbite",
+    "topics": [
+      "Physics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/donnes-moi-tout-ce-que-29cef212"
+  },
   "/doppler-ultrasound-of-the-carotid-4f700096": {
     "answered_at_utc": "2026-12-27T23:58:40.884Z",
     "first_seen_utc": "2026-12-28T00:00:35Z",
@@ -891,6 +1070,85 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/doppler-ultrasound-of-the-carotid-4f700096"
+  },
+  "/edge-ai-for-micrococontrollers-in-ce6ef4ee": {
+    "answered_at_utc": "2026-12-28T09:39:07.483Z",
+    "first_seen_utc": "2026-12-28T11:37:04Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1038/s41893-024-01352-4",
+        "title": "Leveraging edge artificial intelligence for sustainable agriculture",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/wf-iot58464.2023.10539452",
+        "title": "Edge Computing in Smart Agriculture Scenario Based on TinyML for Irrigation Control",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41598-025-06452-5",
+        "title": "AI and IoT-powered edge device optimized for crop pest and disease detection",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s42979-024-03641-3",
+        "title": "Enhancing Drone-Based Precision Agriculture: Performance Optimization of TinyML Models on Edge Devices and Adaptive Path Planning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.iot.2025.101839",
+        "title": "Enhancing precision irrigation with TinyML: Advanced NDVI anomaly detection and model optimization",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s43926-025-00257-8",
+        "title": "Automated tomato leaf disease detection and alert system using Internet of Things and TinyML",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.eswa.2023.122735",
+        "title": "Deploying an energy efficient, secure & high-speed sidechain-based TinyML model for soil quality monitoring and management in agriculture",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/seeda-cecnsm61561.2023.10470881",
+        "title": "TinyML-based Event Detection: An Edge-Cloud Approach for Smart Agriculture over LoRa WSNs",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/iccr67387.2025.11292028",
+        "title": "Ultra-Low Power Sensor Data Processing in Smart Agriculture Using Attention-Optimized TinyML Models for Edge Microcontrollers",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icin60470.2024.10494451",
+        "title": "Edge AI Framework for Large Scale Smart Agriculture",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/ictas59620.2024.10507119",
+        "title": "Edge Impulse vs TensorFlow: A Comparative Analysis of TinyML Platforms for Maize Leaf Disease Identification",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/atsip62566.2024.10638900",
+        "title": "Assessing the Efficacy of TinyML Implementations on STM32 Microcontrollers: A Performance Evaluation Study",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Edge AI and TinyML on microcontrollers for agricultural applications",
+      "Microcontroller-based deep learning model deployment for plant disease detection on ESP32 and STM32 devices in the field",
+      "TinyML on low-power microcontrollers for weed detection and precision spraying in smart farming",
+      "benchmarking TinyML deployment frameworks on microcontrollers in agriculture: Edge Impulse and TensorFlow Lite Micro comparison"
+    ],
+    "question": "Edge AI for micrococontrollers in agriculture",
+    "topics": [
+      "Computer science",
+      "agriculture"
+    ],
+    "url": "https://sci-bot.ru/edge-ai-for-micrococontrollers-in-ce6ef4ee"
   },
   "/explain-what-pareto-distribution-is-57460222": {
     "answered_at_utc": "2026-12-28T02:31:07.958Z",
@@ -1113,6 +1371,118 @@
     ],
     "url": "https://sci-bot.ru/fais-une-fiche-denqute-complte-49dc03d2"
   },
+  "/first-psychotic-episode-a62f0198": {
+    "answered_at_utc": "2026-12-28T08:39:51.282Z",
+    "first_seen_utc": "2026-12-28T11:37:04Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1192/bjp.bp.117.205492",
+        "title": "Outcome and recovery in first-episode psychosis",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.schres.2024.07.038",
+        "title": "Does relapse cause illness progression in first-episode psychosis? A review",
+        "year": 2024
+      },
+      {
+        "doi": "10.1192/bjp.bp.105.014068",
+        "title": "Untreated illness and outcome of psychosis",
+        "year": 2006
+      },
+      {
+        "doi": "10.1192/bjp.bp.117.201475",
+        "title": "Remission and recovery from first-episode psychosis in adults: systematic review and meta-analysis of long-term outcome studies",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.cpr.2017.09.007",
+        "title": "Predictors of functional recovery in first-episode psychosis: A systematic review and meta-analysis of longitudinal studies",
+        "year": 2017
+      },
+      {
+        "doi": "10.1111/j.1751-7893.2008.00105.x",
+        "title": "Initial medical work‐up of first‐episode psychosis: a conceptual review",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.euroneuro.2025.11.008",
+        "title": "From first-episode psychosis to the future: Insights and challenges",
+        "year": 2026
+      },
+      {
+        "doi": "10.1177/0269881112439252",
+        "title": "Examining the effectiveness of antipsychotic medication in first-episode psychosis",
+        "year": 2012
+      },
+      {
+        "doi": "10.1007/s00127-025-03018-8",
+        "title": "Clinical outcomes in first-episode schizophrenia: identifying predictors of relapse",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s44220-022-00001-z",
+        "title": "Predicting treatment resistance from first-episode psychosis using routinely collected clinical information",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.eclinm.2024.102537",
+        "title": "Comparing interventions for early psychosis: a systematic review and component network meta-analysis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1192/bjp.bp.114.150144",
+        "title": "Optimal duration of an early intervention programme for first-episode psychosis: randomised controlled trial",
+        "year": 2015
+      },
+      {
+        "doi": "10.1093/schbul/sbx166",
+        "title": "Can We Reduce the Duration of Untreated Psychosis? A Systematic Review and Meta-Analysis of Controlled Interventional Studies",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.schres.2025.07.020",
+        "title": "The role of the electroencephalogram (EEG) in determining the aetiology of psychosis: a systematic review and meta-analysis of diagnostic test accuracy",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.psychres.2025.116496",
+        "title": "Cannabis use and psychotic-like experiences: A systematic review of biological vulnerability, potency effects, and clinical trajectories",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/schbul/sbq153",
+        "title": "The Effect of Cannabis Use and Cognitive Reserve on Age at Onset and Psychosis Outcomes in First-Episode Schizophrenia",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.nsa.2023.103343",
+        "title": "The importance of cerebrospinal fluid analysis in first-episode psychosis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.biopsych.2025.02.144",
+        "title": "Sex-Specific Treatment Strategies in First Episode Psychosis",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "What are the clinical characteristics, treatment and outcomes of first-episode psychosis?",
+      "Duration of untreated psychosis and specialized early intervention services for first-episode psychosis outcomes",
+      "Remission and recovery rates in first-episode psychosis: systematic review and meta-analysis",
+      "Differential diagnosis and diagnostic workup of first-episode psychosis: organic causes, autoimmune encephalitis, neuroimaging and laboratory testing",
+      "Antipsychotic treatment in first-episode psychosis: low-dose strategy, high dopamine D2 receptor occupancy, and side effects",
+      "Specialised early intervention teams versus standard care for people with first episode psychosis: meta-analysis of randomised trials",
+      "Cannabis use and its impact on relapse and clinical outcomes in first-episode psychosis"
+    ],
+    "question": "first psychotic episode",
+    "topics": [
+      "Neuroscience",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/first-psychotic-episode-a62f0198"
+  },
   "/from-charters-to-daily-operations-fc30e144": {
     "answered_at_utc": "2026-12-28T00:41:45.031Z",
     "first_seen_utc": "2026-12-28T00:50:45Z",
@@ -1206,6 +1576,203 @@
       "Humanities"
     ],
     "url": "https://sci-bot.ru/from-charters-to-daily-operations-fc30e144"
+  },
+  "/genetic-stability-of-the-master-5ae5221d": {
+    "answered_at_utc": "2026-12-28T09:35:40.641Z",
+    "first_seen_utc": "2026-12-28T11:37:04Z",
+    "lang": "vi",
+    "papers": [
+      {
+        "doi": "10.1016/j.meegid.2025.105748",
+        "title": "Genetic stability of Mpox virus during in-vitro serial passaging: Insights from mutational analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1128/mra.00318-20",
+        "title": "Genomic Sequence of the New Attenuated Vaccine Strain Neethling-RIBSP of the Lumpy Skin Disease Virus",
+        "year": 2020
+      },
+      {
+        "doi": "10.1128/genomea.00482-18",
+        "title": "Complete Genome Sequence of a Lumpy Skin Disease Virus Strain Isolated from the Skin of a Vaccinated Animal",
+        "year": 2018
+      },
+      {
+        "doi": "10.1111/tbed.13670",
+        "title": "Potential link of single nucleotide polymorphisms to virulence of vaccine‐associated field strains of lumpy skin disease virus in South Africa",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/21505594.2023.2190647",
+        "title": "Evaluation of the safety, immunogenicity and efficacy of a new live-attenuated lumpy skin disease vaccine in India",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00705-023-05855-x",
+        "title": "Poxvirus sensitivity of a novel diploid sheep embryonic heart cell line",
+        "year": 2023
+      },
+      {
+        "doi": "10.1128/genomea.01255-16",
+        "title": "Complete Genome Sequences of the Neethling-Like Lumpy Skin Disease Virus Strains Obtained Directly from Three Commercial Live Attenuated Vaccines",
+        "year": 2016
+      },
+      {
+        "doi": "10.1073/pnas.1012537107",
+        "title": "Massively parallel sequencing for monitoring genetic consistency and quality control of live viral vaccines",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.virol.2024.110123",
+        "title": "Deciphering the genetic landscape of lumpy skin disease: Unraveling variable virulence through comprehensive genome sequence analysis in India",
+        "year": 2024
+      },
+      {
+        "doi": "10.1093/ve/veaf090",
+        "title": "Detection and variant characterization of lumpy skin disease virus from dairy cattle in India",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00705-022-05487-7",
+        "title": "Phylogenetic analysis of lumpy skin disease virus isolates in Russia in 2019-2021",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s00705-023-05925-0",
+        "title": "Molecular characterization of lumpy skin disease virus from recent outbreaks in Pakistan",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41598-024-60994-8",
+        "title": "Lumpy skin disease virus isolation, experimental infection, and evaluation of disease development in a calf",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11262-023-01967-3",
+        "title": "First complete genome sequence of lumpy skin disease virus directly from a clinical sample in South India",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Genetic stability of lumpy skin disease virus master seed during passages in cell culture",
+      "Lumpy skin disease vaccine attenuation serial passage genome stability sequencing",
+      "Safety of lumpy skin disease vaccine master seed virus after five passages in Vero cells reversion to virulence study",
+      "whole genome sequencing of lumpy skin disease virus vaccine strain passaged in lamb testis cells attenuation mutations",
+      "Lumpi-ProVac indigenous lumpy skin disease vaccine candidate developed by attenuation in Vero cells genome characterization",
+      "stability of attenuation markers in capripoxvirus vaccine virus during continuous passage in cell culture",
+      "comparison of whole genome sequences of lumpy skin disease vaccine virus at different passage levels seed virus stability",
+      "genetic stability of master seed virus passages vaccine manufacturing quality control poxvirus deep sequencing",
+      "reversion to virulence back passage in cattle of attenuated lumpy skin disease vaccine virus",
+      "adaptation of lumpy skin disease virus field isolate to continuous cell line passages sequencing attenuation immunogenicity cattle",
+      "deep sequencing of lumpy skin disease vaccine stock to assess homogeneity and minority variants after cell culture passage",
+      "quality control of live attenuated lumpy skin disease vaccine: identity, purity, stability of seed virus after limited additional passages in production cells"
+    ],
+    "question": "Genetic stability of the Master Seed LSD over 5 passages in cell culture",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/genetic-stability-of-the-master-5ae5221d"
+  },
+  "/has-there-ever-been-investigation-6bf012ef": {
+    "answered_at_utc": "2026-12-28T11:13:57.381Z",
+    "first_seen_utc": "2026-12-28T11:37:04Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1039/c5gc01436k",
+        "title": "A simple process for lignin nanoparticle preparation",
+        "year": 2016
+      },
+      {
+        "doi": "10.3390/colloids3020052",
+        "title": "A Simple Method to Synthesize Lignin Nanoparticles",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.ccst.2025.100509",
+        "title": "Feasibility assessment of a spray tower for gas-liquid reactive precipitation in CO2 capture",
+        "year": 2025
+      },
+      {
+        "doi": "10.4028/www.scientific.net/amr.233-235.1642",
+        "title": "Preparation and Characterization of Lignin Powder Micronized by a Supercritical Antisolvent (SAS) Process",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.apt.2020.03.027",
+        "title": "Optimization of the spray-drying process for developing aquasolv lignin particles using response surface methodology",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/02773813.2013.838267",
+        "title": "Investigation and Characterization of Lignin Precipitation in the LignoBoost Process",
+        "year": 2013
+      },
+      {
+        "doi": "10.1021/acssuschemeng.0c03692",
+        "title": "Understanding the Effect of Precipitation Process Variables on Hardwood Lignin Characteristics and Recovery from Black Liquor",
+        "year": 2020
+      },
+      {
+        "doi": "10.1039/c5gc02398j",
+        "title": "One pot synthesis of environmentally friendly lignin nanoparticles with compressed liquid carbon dioxide as an antisolvent",
+        "year": 2016
+      },
+      {
+        "doi": "10.1039/c9re00098d",
+        "title": "Intensified ozonolysis of lignins in a spray reactor: insights into product yields and lignin structure",
+        "year": 2019
+      },
+      {
+        "doi": "10.3390/molecules25061388",
+        "title": "Direct Precipitation of Lignin Nanoparticles from Wheat Straw Organosolv Liquors Using a Static Mixer",
+        "year": 2020
+      },
+      {
+        "doi": "10.1002/ppsc.202000122",
+        "title": "Scalable Formation of Concentrated Monodisperse Lignin Nanoparticles by Recirculation‐Enhanced Flash Nanoprecipitation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.ijbiomac.2021.09.013",
+        "title": "Water stable colloidal lignin-PVP particles prepared by electrospray",
+        "year": 2021
+      },
+      {
+        "doi": "10.15376/biores.10.1.1696-1715",
+        "title": "Precipitation of Lignin from Softwood Black Liquor: An Investigation of the Equilibrium and Molecular Properties of Lignin",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.ijbiomac.2023.123938",
+        "title": "Electrospray lignin nanoparticles as Pickering emulsions stabilizers with antioxidant activity, UV barrier properties and biological safety",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "lignin precipitation in a spray column with droplets contacting an antisolvent gas",
+      "CO2-induced precipitation of kraft lignin from black liquor in a spray or aerosol reactor",
+      "spray precipitation of lignin nanoparticles by antisolvent droplet drying",
+      "lignin particle formation during drying of single droplets aerosol",
+      "lignin nanoparticle synthesis using ultrasonic nebulizer one drop one particle atomization",
+      "continuous precipitation of kraft lignin by carbon dioxide in a tubular reactor particle size control",
+      "lignin precipitation inside falling droplets of black liquor exposed to carbon dioxide gas in a spray tower",
+      "spray drying of lignin solution to produce lignin microparticles morphology and yield",
+      "intensified lignin precipitation from black liquor with CO2 in a spray tower biorefinery process intensification",
+      "CO2 precipitation of kraft lignin from black liquor fundamentals of acidification and particle formation in LignoBoost process",
+      "carbon dioxide capture by black liquor with simultaneous lignin precipitation in a gas-liquid contactor",
+      "lignin nanoparticles prepared by high-gravity antisolvent precipitation in a rotating packed bed reactor",
+      "single droplet experiments of black liquor droplets acidification swelling and precipitation of lignin particles in a falling droplet",
+      "spray reactor for lignin conversion atomization of lignin solution droplets reactions with gas",
+      "kinetics and mass transfer of carbon dioxide absorption into black liquor during lignin precipitation",
+      "continuous antisolvent precipitation of lignin nanoparticles in a micromixer or static mixer for controlled particle size",
+      "pilot scale lignin recovery from black liquor by spraying into carbon dioxide containing gas in a drying tower"
+    ],
+    "question": "Has there ever been investigation into lignin precipitation in a setup similar to a spray column?",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/has-there-ever-been-investigation-6bf012ef"
   },
   "/hbim-workflows-and-digital-twin-e6460c06": {
     "answered_at_utc": "2026-12-28T01:45:26.449Z",
@@ -1379,6 +1946,96 @@
     ],
     "url": "https://sci-bot.ru/he-patient-suffers-from-a-769fec56"
   },
+  "/hisat2-plants-16ab1198": {
+    "answered_at_utc": "2026-12-28T11:30:10.748Z",
+    "first_seen_utc": "2026-12-28T11:37:04Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/978-1-0716-1822-6_5",
+        "title": "RNA-Seq Data Analysis Pipeline for Plants: Transcriptome Assembly, Alignment, and Differential Expression Analysis",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41587-019-0201-4",
+        "title": "Graph-based genome alignment and genotyping with HISAT2 and HISAT-genotype",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/nmeth.3317",
+        "title": "HISAT: a fast spliced aligner with low memory requirements",
+        "year": 2015
+      },
+      {
+        "doi": "10.3390/ijms21051720",
+        "title": "Evaluation of Seven Different RNA-Seq Alignment Tools Based on Experimental Data from the Model Plant Arabidopsis thaliana",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/cbms58004.2023.00220",
+        "title": "Comparing HISAT and STAR-based pipelines for RNA-Seq Data Analysis: a real experience",
+        "year": 2023
+      },
+      {
+        "doi": "10.1093/nargab/lqae020",
+        "title": "How tool combinations in different pipeline versions affect the outcome in RNA-seq analysis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.crmeth.2024.100963",
+        "title": "A network-enabled pipeline for gene discovery and validation in non-model plant species",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.gene.2018.10.026",
+        "title": "Computational analysis of alternative splicing in plant genomes",
+        "year": 2019
+      },
+      {
+        "doi": "10.1093/plcell/koac166",
+        "title": "Identification and functional annotation of long intergenic non-coding RNAs in Brassicaceae",
+        "year": 2022
+      },
+      {
+        "doi": "10.1038/nmeth.4106",
+        "title": "Simulation-based comprehensive benchmarking of RNA-seq aligners",
+        "year": 2016
+      },
+      {
+        "doi": "10.1186/s12864-021-07577-3",
+        "title": "Zea mays RNA-seq estimated transcript abundances are strongly affected by read mapping bias",
+        "year": 2021
+      },
+      {
+        "doi": "10.1093/bib/bby121",
+        "title": "Homeolog expression quantification methods for allopolyploids",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41592-022-01731-9",
+        "title": "Haplotype-aware pantranscriptome analyses using spliced pangenome graphs",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "HISAT2 spliced alignment of RNA-seq reads to plant genomes",
+      "Graph-based genome alignment and genotyping with HISAT2 and HISAT-genotype hierarchical graph FM index",
+      "benchmark comparison of RNA-seq read aligners accuracy speed on plant genomes HISAT2 STAR",
+      "RNA-seq read mapping in polyploid wheat and other crops with large repetitive genomes homeolog-specific expression alignment strategy",
+      "HISAT-3N alignment tool for base conversion sequencing data and its applications",
+      "plant transcriptome quantification with HISAT2 and featureCounts compared to Salmon kallisto effect on differential expression in crops",
+      "identification of long non-coding RNAs and alternative splicing in plants using HISAT2 alignments and StringTie assembly",
+      "splice-aware aligner choice affects intron retention and splicing quantification estimates in plant RNA-seq comparisons",
+      "assigning RNA-seq reads to subgenomes in polyploid plants multi-mapping reads between homoeologs quantification bias",
+      "step-by-step protocol for plant RNA-seq data analysis using HISAT2 alignment and StringTie quantification of differentially expressed genes"
+    ],
+    "question": "HISAT2 plants",
+    "topics": [
+      "Computer science",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/hisat2-plants-16ab1198"
+  },
   "/how-chondrocytes-iron-ascorbic-acid-b1c330d4": {
     "answered_at_utc": "2026-12-28T07:36:51.106Z",
     "first_seen_utc": "2026-12-28T07:42:30Z",
@@ -1474,6 +2131,86 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/how-chondrocytes-iron-ascorbic-acid-b1c330d4"
+  },
+  "/how-does-john-akomfrah-use-8ffd6b31": {
+    "answered_at_utc": "2026-12-28T10:43:16.453Z",
+    "first_seen_utc": "2026-12-28T11:37:04Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.2979/blackcamera.7.1.179",
+        "title": "Bastard Allegories: Black British Independent Cinema",
+        "year": 2015
+      },
+      {
+        "doi": "10.2979/blackcamera.6.2.61",
+        "title": "Signs of Struggle, Songs of Sorrow: Notes on the Politics of Uncertainty in the Films of John Akomfrah",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/09502386.2014.917232",
+        "title": "The Unfinished Conversations of Cultural Studies",
+        "year": 2014
+      },
+      {
+        "doi": "10.1080/17528631.2018.1516276",
+        "title": "Unaccented beat: positional politics and the enigma of visibility inThe Stuart Hall Project",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/14788810.2017.1293464",
+        "title": "Celluloid Documents: migrant women in Black Audio Film Collective’sHandsworth SongsandTwilight City, and Sankofa Film and Video Collective’sDreaming Rivers",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/14608944.2025.2527103",
+        "title": "Artmaking as place-making: Black British artists' moving image Practice as reflection and reimagination",
+        "year": 2025
+      },
+      {
+        "doi": "10.2979/blackcamera.6.2.135",
+        "title": "The Nine Muses: Recalibrating Migratory Aesthetics",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/20004214.2018.1546538",
+        "title": "Capitalocene, clichés, and critical re-enchantment. What Akomfrah’sVertigo Seadoes through BBC nature",
+        "year": 2018
+      },
+      {
+        "doi": "10.1386/jmpr.11.1.21/1",
+        "title": "Digitopia and the spectres of diaspora",
+        "year": 2010
+      },
+      {
+        "doi": "10.1353/cal.2017.0054",
+        "title": "The Black Intellectual in the African Diaspora: The Example of Stuart Hall",
+        "year": 2017
+      },
+      {
+        "doi": "10.1525/fq.2011.65.2.59",
+        "title": "Counter-Media, Migration, Poetry: Interview with John Akomfrah",
+        "year": 2011
+      },
+      {
+        "doi": "10.2979/blackcamera.6.2.94",
+        "title": "Memory, Authenticity, and (the Absence of) Ruins: Resonances between Werner Herzog and John Akomfrah",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "John Akomfrah Black Audio Film Collective articulation Stuart Hall montage diaspora essay film",
+      "Akomfrah The Unfinished Conversation three-screen installation identity as ongoing conversation archive montage",
+      "Handsworth Songs Black Audio Film Collective rearticulating archival images and sounds politics of representation essay film",
+      "John Akomfrah Vertigo Sea multi-screen installation archive colonial violence aesthetic of montage and juxtaposition",
+      "John Akomfrah essay film form as theory cinematic montage conjuncture of psychic and historical identity"
+    ],
+    "question": "how does john akomfrah use the concept of articulation in his work?",
+    "topics": [
+      "Arts",
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/how-does-john-akomfrah-use-8ffd6b31"
   },
   "/how-does-public-health-policy-099cd661": {
     "answered_at_utc": "2026-12-28T05:31:35.001Z",
@@ -1572,6 +2309,90 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/how-does-public-health-policy-099cd661"
+  },
+  "/how-is-sci-bot-funded-03416d61": {
+    "answered_at_utc": "2026-12-28T09:00:34.211Z",
+    "first_seen_utc": "2026-12-28T11:37:04Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41592-024-02370-y",
+        "title": "BioImage.IO Chatbot: a community-driven AI assistant for integrative computational bioimaging",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/d41586-023-01970-6",
+        "title": "Open-source AI chatbots are booming — what does this mean for researchers?",
+        "year": 2023
+      },
+      {
+        "doi": "10.1145/2753524.2753533",
+        "title": "Sustained Software for Cyberinfrastructure",
+        "year": 2015
+      },
+      {
+        "doi": "10.1002/pra2.2018.14505501098",
+        "title": "A methodology for scientific cyberinfrastructure sustainability research",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/d41586-023-01907-z",
+        "title": "Artificial-intelligence search engines wrangle academic literature",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s12268-023-1996-6",
+        "title": "SciSpace – ein KI-Assistent für die Literaturrecherche oder doch mehr?",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/d41586-023-02470-3",
+        "title": "ChatGPT-like AIs are coming to major science search engines",
+        "year": 2023
+      },
+      {
+        "doi": "10.1002/leap.1361",
+        "title": "Why openness makes research infrastructure resilient",
+        "year": 2021
+      },
+      {
+        "doi": "10.17159/sajs.2025/23053",
+        "title": "The hidden cost of open access: Artificial intelligence, paywalls and the risk of knowledge inequity",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s43588-025-00906-6",
+        "title": "SciSciGPT: advancing human–AI collaboration in the science of science",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/ipdps57955.2024.00009",
+        "title": "AuroraGPT: Exploring AI Assistant for Science",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11192-023-04792-5",
+        "title": "On the culture of open access: the Sci-hub paradox",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "How is Sci-Bot funded and which organizations support it financially?",
+      "Sci-Bot artificial intelligence chatbot developed for scientific research tasks",
+      "SciBot chatbot answering research data management questions for researchers",
+      "Funding and sustainability models for open-source research software and scientific cyberinfrastructure",
+      "Business models, subscription costs and funding of AI-powered scholarly search tools and chatbots in academic publishing",
+      "SciBot conversational agent designed to help scientists search and summarize the scientific literature",
+      "Telegram bots and Sci-Hub mirroring services that provide free access to paywalled research articles",
+      "Who pays for open scholarly infrastructure and how community-owned research tools achieve financial sustainability",
+      "Sci-Bot is an AI chatbot project supported by a grant from a national science foundation or research agency",
+      "How is Sci-Hub operated and financed through donations and volunteer labour"
+    ],
+    "question": "how is sci-bot funded",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/how-is-sci-bot-funded-03416d61"
   },
   "/how-to-develop-highly-accurate-5ab83d19": {
     "answered_at_utc": "2026-12-28T06:29:52.180Z",
@@ -1771,6 +2592,438 @@
     ],
     "url": "https://sci-bot.ru/how-to-prevent-vagal-sincope-8a61162b"
   },
+  "/i-am-investigating-the-aerobic-829d0e83": {
+    "answered_at_utc": "2026-12-28T09:20:47.044Z",
+    "first_seen_utc": "2026-12-28T11:37:04Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1002/anie.201609526",
+        "title": "Activation of Dioxygen at a Lewis Acidic Nickel(II) Complex: Characterization of a Metastable Organoperoxide Complex",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.poly.2007.11.014",
+        "title": "Unexpected Schiff-base complex formation from the oxidation reaction of a nickel(II) complex with the meso-HMPAO ligand by molecular oxygen",
+        "year": 2008
+      },
+      {
+        "doi": "10.1021/acs.oprd.9b00399",
+        "title": "Large-Scale Synthesis of the Glycine Schiff Base Ni(II) Complex Derived from (S)- and (R)-N-(2-Benzoyl-4-chlorophenyl)-1-[(3,4-dichlorophenyl)methyl]-2-pyrrolidinecarboxamide",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s10593-023-03203-0",
+        "title": "Asymmetric synthesis of pyroglutamic acids via Ni(II) complex methodology",
+        "year": 2023
+      },
+      {
+        "doi": "10.1246/cl.1991.281",
+        "title": "Oxygenation of Silyl Enol Ethers and Silyl Ketene Acetals with Molecular Oxygen and Aldehyde Catalyzed by Nickel(II) Complex. A Convenient Method for the Preparation of α-Hydroxy Carbonyl Compounds",
+        "year": 1991
+      },
+      {
+        "doi": "10.1039/c29710001427",
+        "title": "The reaction of nickel(II) peptide complexes with molecular oxygen",
+        "year": 1971
+      },
+      {
+        "doi": "10.1039/c9sc03758f",
+        "title": "Aerobic C–C and C–O bond formation reactions mediated by high-valent nickel species",
+        "year": 2019
+      },
+      {
+        "doi": "10.1351/pac198254101853",
+        "title": "Mechanism of oxygen transfer from peroxo species",
+        "year": 1982
+      },
+      {
+        "doi": "10.1016/s0040-4020(97)00216-0",
+        "title": "Glycine-selective α-carbon-nitrogen bond cleavage of dipeptides by nickel peroxide",
+        "year": 1997
+      },
+      {
+        "doi": "10.1021/jacs.7b04158",
+        "title": "Transient Formation and Reactivity of a High-Valent Nickel(IV) Oxido Complex",
+        "year": 2017
+      },
+      {
+        "doi": "10.1002/anie.201500141",
+        "title": "Structural Characterization of a Hydroperoxo Nickel Complex and Its Autoxidation: Mechanism of Interconversion between Peroxo, Superoxo, and Hydroperoxo Species",
+        "year": 2015
+      },
+      {
+        "doi": "10.1002/anie.200900222",
+        "title": "Oxidation Reactivity of Bis(μ‐oxo) Dinickel(III) Complexes: Arene Hydroxylation of the Supporting Ligand",
+        "year": 2009
+      },
+      {
+        "doi": "10.1021/jacs.0c10958",
+        "title": "Generation and Reactivity of a Ni\n                    III\n                    2\n                    (μ-1,2-peroxo) Complex",
+        "year": 2020
+      },
+      {
+        "doi": "10.1055/s-0035-1560647",
+        "title": "2-Hydroxylation of 1,3-Diketones with Atmospheric Oxygen",
+        "year": 2015
+      },
+      {
+        "doi": "10.1039/dt9940000571",
+        "title": "Decomposition of chemically and electrochemically generated nickel(III) complexes with N2O2 Schiff-base ligands",
+        "year": 1994
+      },
+      {
+        "doi": "10.1021/ar700043n",
+        "title": "Dioxygen Activation at Monovalent Nickel",
+        "year": 2007
+      },
+      {
+        "doi": "10.1021/ic1017888",
+        "title": "Mechanistic Studies of the O2-Dependent Aliphatic Carbon−Carbon Bond Cleavage Reaction of a Nickel Enolate Complex",
+        "year": 2011
+      },
+      {
+        "doi": "10.1002/ejic.201801471",
+        "title": "Bioinspired Oxidative Cleavage of Aliphatic C–C Bonds Utilizing Aerial Oxygen by Nickel Acireductone Dioxygenase Mimics",
+        "year": 2019
+      },
+      {
+        "doi": "10.1002/anie.200804402",
+        "title": "Structural Characterization and Oxidation Activity of a Nickel(II) Alkylperoxo Complex",
+        "year": 2008
+      },
+      {
+        "doi": "10.1039/c1cc13993b",
+        "title": "Oxidative properties of a nonheme Ni(ii)(O2) complex: Reactivity patterns for C–H activation, aromatic hydroxylation and heteroatom oxidation",
+        "year": 2011
+      },
+      {
+        "doi": "10.1021/ja0286876",
+        "title": "Unusual Reactivity of Molecular Oxygen with π-Allylnickel(N-heterocyclic carbene) Chloride Complexes",
+        "year": 2002
+      },
+      {
+        "doi": "10.1021/jacs.3c12399",
+        "title": "Appended Lewis Acids Enable Dioxygen Reactivity and Catalytic Oxidations with Ni(II)",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ccr.2019.213085",
+        "title": "Alkane and alkene oxidation reactions catalyzed by nickel(II) complexes: Effect of ligand factors",
+        "year": 2020
+      },
+      {
+        "doi": "10.1039/d0dt01338b",
+        "title": "N3-Ligated nickel(<scp>ii</scp>) diketonate complexes: synthesis, characterization and evaluation of O2 reactivity",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "What is the mechanism of aerobic oxidation and alpha-hydroxylation of nickel(II) Schiff base glycine complexes under basic conditions?",
+      "Aerobic oxidative decomposition of proline-derived nickel(II) Schiff base glycine complexes with potassium carbonate in methanol",
+      "Belokon nickel(II) Schiff base glycine complex alpha-hydroxylation with molecular oxygen",
+      "3,4-dichlorobenzyl proline 5-chloro-2-aminobenzophenone nickel Schiff base glycine complex oxidative impurities",
+      "Mechanistic study of oxidative side reactions in the synthesis of nickel(II) glycine Schiff base complexes",
+      "oxygenation of nickel(II) enolates and alpha-hydroxylation of carboxylic acid derivatives by molecular oxygen mechanism",
+      "nickel catalyzed alpha-hydroxylation of beta-dicarbonyl compounds with molecular oxygen radical mechanism",
+      "nickel(II) enolate reaction with dioxygen to form alpha-hydroperoxide and alpha-hydroxy ketone",
+      "aerobic oxidation of nickel(II) glycine Schiff base complexes forms alpha-hydroperoxide intermediate",
+      "oxanickelacycle formation from nickel enolate and dioxygen",
+      "nickel peroxide enolate alpha hydroxylation mechanism oxygen transfer",
+      "oxidation of nickel(II) Schiff base amino acid complexes by oxygen gives alpha-hydroxy amino acid derivatives",
+      "oxidative carbon-carbon bond cleavage of alpha-amino acid nickel complexes by dioxygen forming oxime and carbon dioxide",
+      "nickel(IV) oxanickelacycle intermediate dioxygen activation nickel enolate",
+      "characterization of nickel(II) superoxo complex formed by dioxygen activation at nickel(II)",
+      "bis-mu-oxo dinickel(III) complex formation from dioxygen at nickel(II) enolate",
+      "mechanism of enolate oxygenation by triplet oxygen yielding alpha-hydroperoxy carbonyl compounds",
+      "oxidative impurities in the synthesis of N-(2-benzoyl-4-chlorophenyl)-1-[(3,4-dichlorophenyl)methyl]pyrrolidine-2-carboxamide glycine nickel complex",
+      "decomposition of nickel glycine Schiff base under basic aerobic conditions gives oxidative impurities",
+      "bimetallic nickel peroxide Lewis acid activation of hydrogen peroxide for alpha hydroxylation",
+      "nickel acireductone dioxygenase mechanism dioxygen attack on nickel-bound enolate carbon-carbon cleavage",
+      "nickel(II) Schiff base glycine enolate alpha-hydroxylation by air oxygen base methanol",
+      "Soloshonok nickel(II) complex oxidative degradation impurity alpha-hydroxyglycine",
+      "oxime formation by aerobic oxidation of nickel Schiff base complexes carbon-nitrogen bond cleavage",
+      "nickel(II) Lewis acid controls selectivity between oxidative carbon-carbon cleavage and hydroxylation of enolate by oxygen",
+      "alpha-hydroxyglycine oxidative fragmentation to formaldehyde formate and carbon dioxide",
+      "oxidative cleavage of Schiff base imine carbon-nitrogen bond to oxime by dioxygen",
+      "Belokon complex decomposition oxygen stability nickel Schiff base glycine"
+    ],
+    "question": "I am investigating the aerobic oxidative decomposition / side reactions of a proline-derived chiral Ni(II) Schiff base glycine complex (Belokon-type complex, specifically the trichloro-substituted derivative with a 3,4-dichlorobenzyl group on proline and a 5-Cl-2-aminobenzophenone moiety) under basic conditions (\nK\n2\nCO\n3\nK\n2\n\t​\n\nCO\n3\n\t​\n\n, MeOH, reflux).A published paper proposes a mechanism for two oxidative impurities:4a: oxidative C–C bond cleavage yielding the o-aminobenzophenone oxime derivative (+ \nCO\n2\nCO\n2\n\t​\n\n + \nHCHO\nHCHO / formate)4b: \n𝛼\nα-hydroxylation of the glycine moiety yielding the \n𝛼\nα-hydroxyglycine (2-hydroxyacetoxy) Ni(II) complex (which increases from minor amounts to ~20% upon addition of 1.0 equiv extra \nNi(II)\nNi(II)).However, the proposed scheme contains questionable intermediates and atom/electron balance issues (e.g., invoking a strained mononuclear/binuclear \nNi(IV)\nNi(IV) five-membered oxanickelacycle, a \"sigmatropic-like rearrangement\" with inconsistent carbon/hydrogen counts, and unclarified proton/oxygen mass balance).Please provide a literature-backed analysis addressing:What are the experimentally or computationally supported mechanisms in the literature for aerobic \n𝛼\nα-hydroxylation and oxidative C–C cleavage / oxime formation of Ni(II) Schiff base amino acid complexes (Belokon/Soloshonok-type complexes) under basic conditions (\nK\n2\nCO\n3\nK\n2\n\t​\n\nCO\n3\n\t​\n\n/MeOH or similar)?Is there literature precedent for \nNi(IV)\nNi(IV) oxanickelacycles in \nO\n2\nO\n2\n\t​\n\n activation by Ni(II)-enolates, or are \nNi(II)\n/\nNi(III)\nNi(II)/Ni(III) radical/superoxo, \n𝛼\nα-hydroperoxide, or \n𝜇\nμ-peroxo binuclear \nNi(II)\nNi(II)/\nNi(III)\nNi(III) intermediates more established?How does excess \nNi(II)\nNi(II) stoichiometrically/kinetically shift the selectivity from oxidative C–C cleavage toward \n𝛼\nα-hydroxylation (e.g., Lewis acid activation of peroxides, suppression of fragmentation)?Please cite specific primary literature, reviews, or DOIs where these pathways are studied.",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/i-am-investigating-the-aerobic-829d0e83"
+  },
+  "/i-want-to-learn-to-d41ea009": {
+    "answered_at_utc": "2026-12-28T08:15:27.754Z",
+    "first_seen_utc": "2026-12-28T11:37:04Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.3758/bf03194871",
+        "title": "Reading music modifies spatial mapping in pianists",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/j.neuroscience.2014.06.031",
+        "title": "Acquisition of individuated finger movements through musical practice",
+        "year": 2014
+      },
+      {
+        "doi": "10.1177/03057356211010927",
+        "title": "What makes practice perfect? How tertiary piano students self-regulate play and non-play strategies for performance success",
+        "year": 2021
+      },
+      {
+        "doi": "10.1177/0305735695231001",
+        "title": "The Role of Visual and Auditory Feedback during the Sight-Reading of Music",
+        "year": 1995
+      },
+      {
+        "doi": "10.1080/713756679",
+        "title": "Restricting the field of view to investigate the perceptual spans of pianists",
+        "year": 2003
+      },
+      {
+        "doi": "10.1017/s0265051714000072",
+        "title": "Visually impaired musicians’ insights: narratives of childhood, lifelong learning and musical participation",
+        "year": 2014
+      },
+      {
+        "doi": "10.1177/00224294231222801",
+        "title": "How Does Increasing Contextual Interference in a Musical Practice Session Affect Acquisition and Retention?",
+        "year": 2024
+      },
+      {
+        "doi": "10.1525/mp.2007.24.4.377",
+        "title": "Learning Clair de Lune: Retrieval Practice and Expert Memorization",
+        "year": 2007
+      },
+      {
+        "doi": "10.1177/0022429410396093",
+        "title": "Focus of Attention Affects Performance of Motor Skills in Music",
+        "year": 2011
+      },
+      {
+        "doi": "10.1525/mp.2012.30.3.275",
+        "title": "Mental Practice in Music Memorization: An Ecological-Empirical Study",
+        "year": 2012
+      },
+      {
+        "doi": "10.1371/journal.pone.0020518",
+        "title": "Rate Effects on Timing, Key Velocity, and Finger Kinematics in Piano Performance",
+        "year": 2011
+      },
+      {
+        "doi": "10.1177/0022429408328851",
+        "title": "It's Not How Much; It's How",
+        "year": 2009
+      },
+      {
+        "doi": "10.1177/0022429409343470",
+        "title": "Effects of Early and Late Rest Intervals on Performance and Overnight Consolidation of a Keyboard Sequence",
+        "year": 2009
+      },
+      {
+        "doi": "10.1080/00049539908255357",
+        "title": "Interdependence of right and left hands in sight-read, written, and rehearsed fingerings of parallel melodic piano music",
+        "year": 1999
+      },
+      {
+        "doi": "10.1002/acp.2350070506",
+        "title": "Musical notation for the keyboard: An examination of stimulus‐response compatibility",
+        "year": 1993
+      },
+      {
+        "doi": "10.1038/s41598-022-24262-x",
+        "title": "The role of auditory feedback in the motor learning of music in experienced and novice performers",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "How do pianists learn the spatial layout of the keyboard and play accurately without visual feedback of the keys?",
+      "Tactile and proprioceptive feedback control of finger movements in piano playing without vision",
+      "Effective practice strategies for musicians: chunking, slow practice, mental practice and self-regulated learning",
+      "Does vision of the hands matter for piano playing accuracy and does removing visual feedback affect performance?",
+      "How do pianists represent the topography of the keyboard mentally and judge distances between keys by touch?",
+      "How do blind and visually impaired musicians learn to play the piano and read music by touch?",
+      "Contextual interference and random versus blocked practice schedules in learning musical instrument skills",
+      "How do concert pianists memorize music and use performance cues to prevent memory slips on stage?",
+      "How do beginners learn to find notes on the piano keyboard and which teaching methods improve note location skills?",
+      "Effect of occluding vision of the hands on accuracy and coordination in musical keyboard performance",
+      "How do pianists achieve spatial accuracy when moving the hand to distant keys and leaps on the keyboard?",
+      "Should piano learners practice hands separately or hands together and how should a piece be broken into parts for practice?",
+      "Does sleep or spacing between practice sessions improve consolidation of newly learned musical motor skills?",
+      "Does practising with the eyes closed or blindfolded improve proprioceptive accuracy and movement control?",
+      "Spatial representation of pitch height and pitch chroma in musicians and the relationship to keyboard layout",
+      "Does practice with auditory feedback produce stronger auditory-motor coupling than silent practice when learning piano?"
+    ],
+    "question": "I want to learn to play any key on a 61-key MIDI keyboard with 100% accuracy while knowing the placement of every key in each octave and playing complex Grade 8–9 piano pieces flawlessly while blindfolded or with no visibility of the keys. What is the recommended learning order, how should I practice each stage?",
+    "topics": [
+      "Arts",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/i-want-to-learn-to-d41ea009"
+  },
+  "/identify-academic-journals-that-publish-b8f37156": {
+    "answered_at_utc": "2026-12-28T08:23:25.889Z",
+    "first_seen_utc": "2026-12-28T11:37:04Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/19376812.2020.1844025",
+        "title": "Analyzing four decades of literature on urban planning studies in Africa (1980–2020)",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/02723638.2025.2554697",
+        "title": "Where is the African urbanist? Decentering and pluralizing global urban thought",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/1468-2427.12278",
+        "title": "Translational Global Praxis: Rethinking Methods and Modes of African Urban Research",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/13604813.2024.2447687",
+        "title": "Dirty research: a call towards decolonial urban knowledge production",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/02533952.2025.2580707",
+        "title": "Of ghosts and haunting: postcolonial urbanisms in Southern Africa",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/07352166.2023.2171616",
+        "title": "City in Africa I: Urbanism and informality",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/00020184.2021.1940098",
+        "title": "Traditional Authorities in African Cities: Setting the Scene",
+        "year": 2021
+      },
+      {
+        "doi": "10.1177/0042098019829412",
+        "title": "Disambiguating the southern urban critique: Propositions, pathways and possibilities for a more global urban studies",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/23323256.2019.1610006",
+        "title": "Urban secrets? Affinities and anthropologies of South African cities",
+        "year": 2019
+      },
+      {
+        "doi": "10.3828/idpr.2018.15",
+        "title": "Paradigm Johannesburg: control and insurgency in South African urban development",
+        "year": 2018
+      },
+      {
+        "doi": "10.1111/anti.12051",
+        "title": "Provincializing Urban Political Ecology: Towards a Situated UPE Through African Urbanism",
+        "year": 2013
+      },
+      {
+        "doi": "10.1080/03057070.2017.1370306",
+        "title": "Features of Modernity, Development and ‘Orientalism’: Reading Johannesburg through its ‘Chinese’ Urban Spaces",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "Which academic journals publish critical African urban studies scholarship on African cities?",
+      "The state of critical urban studies in Africa and where it is published",
+      "Critical African Studies journal urbanism cities articles",
+      "Decolonial and critical urban theory scholarship on African cities and its publication venues",
+      "African urban studies journals special issues on cities and critical urbanism",
+      "Urban Forum journal African cities urban studies research",
+      "papers published in the journal Urban Forum about African urbanism",
+      "African urban governance and informality published in Urban Forum",
+      "Springer journal Urban Forum publishes research on cities in Africa",
+      "critical perspectives on African cities in Environment and Urbanization",
+      "Environment and Urbanization journal articles on African urban poverty and informal settlements",
+      "Critical African Studies journal article on cities urban space",
+      "decolonial critique of urban knowledge in the journal Critical African Studies",
+      "urban Africa special issue in Critical African Studies journal",
+      "African Studies Review journal article on African cities urbanism",
+      "Journal of Southern African Studies recent article on urban space and inequality in African cities",
+      "African urban political ecology and critical geography in Antipode and Geoforum",
+      "Journal of Contemporary African Studies article on cities urban governance",
+      "Journal of Modern African Studies urban Africa article",
+      "Review of African Political Economy journal urban struggles and cities",
+      "Cities journal article on African urban planning and spatial justice",
+      "Environment and Urbanization African cities special issue critical urban scholarship"
+    ],
+    "question": "Identify academic journals that publish work on critical African urban studies",
+    "topics": [
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/identify-academic-journals-that-publish-b8f37156"
+  },
+  "/identify-major-unsolved-real-world-3e0c417a": {
+    "answered_at_utc": "2026-12-28T10:05:01.946Z",
+    "first_seen_utc": "2026-12-28T11:37:04Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/mrl.2025.3596571",
+        "title": "Challenges in Industrial Data Access in Predictive Maintenance",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jaerosci.2021.105833",
+        "title": "From low-cost sensors to high-quality data: A summary of challenges and best practices for effectively calibrating low-cost particulate matter mass sensors",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jpowsour.2024.234696",
+        "title": "Domain generalization-based state-of-health estimation of lithium-ion batteries",
+        "year": 2024
+      },
+      {
+        "doi": "10.1097/cce.0000000000000046",
+        "title": "Retrospective Observational Study of the Clinical Performance Characteristics of a Machine Learning Approach to Early Sepsis Identification",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/iv47402.2020.9304789",
+        "title": "Systematization of Corner Cases for Visual Perception in Automated Driving",
+        "year": 2020
+      },
+      {
+        "doi": "10.3390/s20247262",
+        "title": "Application-Specific Evaluation of a Weed-Detection Algorithm for Plant-Specific Spraying",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.vlsi.2020.11.006",
+        "title": "Review: Machine learning techniques in analog/RF integrated circuit design, synthesis, layout, and test",
+        "year": 2021
+      },
+      {
+        "doi": "10.1061/(asce)cp.1943-5487.0000881",
+        "title": "Detecting Leaks in Water Distribution Pipes Using a Deep Autoencoder and Hydroacoustic Spectrograms",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "Why predictive maintenance of industrial machinery remains unreliable due to scarce failure data and changing operating conditions",
+      "Low-cost air quality sensor networks suffer from drift and calibration problems that machine learning can address",
+      "Estimating state of health of lithium-ion batteries in real electric vehicles remains difficult because of limited labeled aging data",
+      "Machine learning early warning models for sepsis in hospitals fail to generalize and cause alert fatigue in real clinical deployment",
+      "Autonomous vehicle perception degrades in rain fog and snow and rare corner cases remain unsolved for safe deployment",
+      "Weed detection for robotic weeders fails to transfer between fields and growth stages because of domain shift",
+      "Automating analog and mixed-signal integrated circuit design with machine learning remains an open problem",
+      "Inverter-based renewable generation makes power grid protection and stability monitoring unreliable and machine learning is proposed",
+      "Detecting leaks in buried water distribution pipes is difficult because leak data are scarce and false alarms are frequent"
+    ],
+    "question": "Identify major unsolved real-world engineering problems that\ncould be addressed using Artificial Intelligence.\n\nFocus on problems where existing solutions have significant\nlimitations or remain unreliable.\n\nFor each problem, provide:\n\n1. The actual real-world problem.\n2. Why existing solutions are insufficient.\n3. What researchers have already attempted.\n4. The limitations and research gaps identified in published papers.\n5. Potential AI-based approaches to address the problem.\n6. Relevant IEEE research papers with publication years and DOI.\n7. Available datasets for experimentation.\n8. Possible opportunities for a genuinely novel research contribution.\n\nExplore industrial automation, electronics, energy, healthcare,\nagriculture, transportation and environmental monitoring.\n\nPrioritize unexplored or insufficiently solved problems rather\nthan generic AI application ideas.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/identify-major-unsolved-real-world-3e0c417a"
+  },
   "/imagine-a-farm-surrounded-by-fdd4ef09": {
     "answered_at_utc": "2026-12-28T01:33:15.550Z",
     "first_seen_utc": "2026-12-28T01:40:58Z",
@@ -1839,6 +3092,84 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/imagine-a-farm-surrounded-by-fdd4ef09"
+  },
+  "/impact-de-la-gele-royale-5f648eda": {
+    "answered_at_utc": "2026-12-28T09:31:10.425Z",
+    "first_seen_utc": "2026-12-28T11:37:04Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1016/j.ctim.2019.04.017",
+        "title": "Royal jelly does not improve markers of glycemia: A systematic review and meta-analysis of Randomized Clinical Trials",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.ctim.2018.12.022",
+        "title": "Effects of Royal jelly on metabolic variables in diabetes mellitus: A systematic review",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.jff.2017.12.005",
+        "title": "Royal jelly is an effective and relatively safe alternative approach to blood lipid modulation: A meta-analysis",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.ctim.2023.102974",
+        "title": "The effect of Royal jelly on liver enzymes and glycemic indices: A systematic review and meta-analysis of randomized clinical trials",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jcjd.2016.01.003",
+        "title": "Effect of Royal Jelly Intake on Serum Glucose, Apolipoprotein A-I (ApoA-I), Apolipoprotein B (ApoB) and ApoB/ApoA-I Ratios in Patients with Type 2 Diabetes: A Randomized, Double-Blind Clinical Trial Study",
+        "year": 2016
+      },
+      {
+        "doi": "10.1155/2019/4969720",
+        "title": "Effects of Royal Jelly Administration on Lipid Profile, Satiety, Inflammation, and Antioxidant Capacity in Asymptomatic Overweight Adults",
+        "year": 2019
+      },
+      {
+        "doi": "10.5812/ircmj.20074",
+        "title": "Effect of Fresh Royal Jelly Ingestion on Glycemic Response in Patients With Type 2 Diabetes",
+        "year": 2015
+      },
+      {
+        "doi": "10.1089/jmf.2008.0289",
+        "title": "Royal Jelly Reduces the Serum Glucose Levels in Healthy Subjects",
+        "year": 2009
+      },
+      {
+        "doi": "10.3177/jnsv.53.345",
+        "title": "Royal Jelly Supplementation Improves Lipoprotein Metabolism in Humans",
+        "year": 2007
+      },
+      {
+        "doi": "10.1007/bf01921742",
+        "title": "Effect of Royal Jelly on serum lipids in experimental animals and humans with atherosclerosis",
+        "year": 1995
+      },
+      {
+        "doi": "10.1038/s41387-025-00403-9",
+        "title": "Dosage exploration of the effects of honey and its derivatives on cardiometabolic outcomes: an overview of systematic reviews and GRADE-assessed updated meta-analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/19390211.2017.1363843",
+        "title": "New Findings on Biological Actions and Clinical Applications of Royal Jelly: A Review",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "Quel est l'effet de la supplémentation en gelée royale sur le profil lipidique et la glycémie chez l'humain ?",
+      "Effet de la gelée royale sur les paramètres cardiométaboliques : méta-analyse récente des essais randomisés contrôlés",
+      "Effet de la gelée royale sur le cholestérol total, les triglycérides et les lipoprotéines : méta-analyse des essais cliniques randomisés",
+      "Essai clinique randomisé de la supplémentation en gelée royale sur le contrôle glycémique et le stress oxydatif chez des femmes diabétiques de type 2"
+    ],
+    "question": "Impact de la gelée royale sur le profil lipidique et la glycémie : revue systématique des données cliniques",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/impact-de-la-gele-royale-5f648eda"
   },
   "/is-the-human-body-capable-6e5d50bd": {
     "answered_at_utc": "2026-12-28T02:19:03.451Z",
@@ -2012,6 +3343,279 @@
     ],
     "url": "https://sci-bot.ru/is-there-a-good-way-fa16b5fa"
   },
+  "/is-there-research-to-demonstrate-5d3f33c2": {
+    "answered_at_utc": "2026-12-28T09:26:34.663Z",
+    "first_seen_utc": "2026-12-28T11:37:04Z",
+    "lang": "el",
+    "papers": [
+      {
+        "doi": "10.1108/13555851111165066",
+        "title": "Role of tactile and visual inputs in product evaluation: a multisensory perspective",
+        "year": 2011
+      },
+      {
+        "doi": "10.1111/joss.70058",
+        "title": "The Overlooked Role of Attention in Sensory Marketing: Bridging Sensation, Perception, and Consumer Behavior",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/978-1-0716-3000-6_10",
+        "title": "Methods for Studying Multisensory Perception in Consumer Research",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s12525-025-00801-y",
+        "title": "Augmenting the reality of decision-making: Comparing and combining product experiences’ influence on choice difficulty and mental imagery",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s12525-026-00871-6",
+        "title": "Choose AR or live streaming? The influence of online product presentation on consumers’ product uncertainty",
+        "year": 2026
+      },
+      {
+        "doi": "10.1086/500486",
+        "title": "Interaction of Senses: The Effect of Vision versus Touch on the Elongation Bias",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.foodqual.2014.09.013",
+        "title": "Sensory expectations based on product-extrinsic food cues: An interdisciplinary review of the empirical evidence and theoretical accounts",
+        "year": 2015
+      },
+      {
+        "doi": "10.1509/jmkg.70.3.32",
+        "title": "Scents and Sensibility:When Do (In)Congruent Ambient Scents Influence Product Evaluations?",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.jretconser.2025.104354",
+        "title": "The effect of risk on purchase confidence and subsequent purchase intention: The moderating role of product container haptic sensations",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/07421222.2019.1628901",
+        "title": "Touching Products Virtually: Facilitating Consumer Mental Imagery with Gesture Control and Visual Presentation",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.chb.2015.04.033",
+        "title": "Online product experiences: The effect of simulating stroking gestures on product understanding and the critical role of user control",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/10447318.2026.2619617",
+        "title": "Order Matters: The Marginal Value of Visual and Textual Information in Sequential Product Information Presentation",
+        "year": 2026
+      }
+    ],
+    "queries": [
+      "Does multisensory stimulation improve consumer decision making and product evaluation?",
+      "Does richer multisensory product presentation in online retail improve decision confidence and reduce choice difficulty?",
+      "Do crossmodal correspondences and congruent sensory cues create expectations that bias consumer taste judgments rather than improve accuracy?",
+      "Does congruence between sensory cues increase processing fluency and lead to more favorable product evaluation?",
+      "Can vicarious or imagined touch substitute for physical touch and increase consumer confidence in online shopping?",
+      "Does multisensory presentation of product information improve learning, memory and recall compared with single-sense presentation?"
+    ],
+    "question": "Is there research to demonstrate that when more senses are used, consumers are making better decision?",
+    "topics": [
+      "Psychology",
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/is-there-research-to-demonstrate-5d3f33c2"
+  },
+  "/isopods-parasitic-of-chilomycterus-reticulatus-aa0680a7": {
+    "answered_at_utc": "2026-12-28T10:24:34.921Z",
+    "first_seen_utc": "2026-12-28T11:37:04Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s40009-024-01451-y",
+        "title": "Infestation of Isopod Parasites Renocila bijui (Crustacea: Isopoda: Cymothoidae) in Two New Host Fish Species from Andaman",
+        "year": 2024
+      },
+      {
+        "doi": "10.1577/1548-8667(1994)006<0279:scaipo>2.3.co;2",
+        "title": "Some Copepod and Isopod Parasites of Bermuda Marine Fishes",
+        "year": 1994
+      },
+      {
+        "doi": "10.1111/j.1095-8649.2009.02229.x",
+        "title": "First record of Chilomycterus reticulatus (Osteichthyes: Diodontidae) in the Mediterranean Sea",
+        "year": 2009
+      },
+      {
+        "doi": "10.2989/1814232x.2018.1529621",
+        "title": "Unique co-occurrence of two genera of cymothoid ectoparasitic isopods on the same individual fish host",
+        "year": 2018
+      },
+      {
+        "doi": "10.2307/3284615",
+        "title": "Isopods Associated with Fishes: A Synopsis and Corrections",
+        "year": 1998
+      },
+      {
+        "doi": "10.1007/s12639-012-0128-x",
+        "title": "New occurrence of parasitic isopods from Indian fishes",
+        "year": 2012
+      },
+      {
+        "doi": "10.18353/crustacea.46.0_153",
+        "title": "Three new host records for the marine fish ectoparasite, Nerocila phaiopleura (Isopoda: Cymothoidae), with a list of its known hosts",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.ijppaw.2014.03.004",
+        "title": "Global diversity of fish parasitic isopod crustaceans of the family Cymothoidae",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s41208-025-00831-5",
+        "title": "Run Away from the Little Blood Feeder: Two New Fish Hosts Records of the Parasite Isopod Nerocila acuminata Schiödte & Meinert, 1881 (Crustacea: Cymothoidae) from the Amazon Continental Shelf",
+        "year": 2025
+      },
+      {
+        "doi": "10.1071/zo9890101",
+        "title": "Checklist of Parasites From Heron Island, Great-Barrier-Reef",
+        "year": 1989
+      },
+      {
+        "doi": "10.1577/1548-8667(1994)006<0362:nhalrf>2.3.co;2",
+        "title": "New Host and Locality Records for Copepod and Isopod Parasites of Colombian Marine Fishes",
+        "year": 1994
+      },
+      {
+        "doi": "10.1590/s1984-29612016057",
+        "title": "Parasites of marine, freshwater and farmed fishes of Portugal: a review",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/00288330.1977.9515410",
+        "title": "Checklist of parasites of New Zealand fishes and of their hosts",
+        "year": 1972
+      },
+      {
+        "doi": "10.12782/specdiv.24.195",
+        "title": "New Record of a Marine Fish Parasite Nerocila trichiura (Crustacea: Isopoda: Cymothoidae) from Japan, with its Confirmed Distribution in the Western North Pacific Ocean",
+        "year": 2019
+      },
+      {
+        "doi": "10.1163/156854078x00718",
+        "title": "Studies On the Cymothoid Fish Symbionts of the Eastern Pacific (Isopoda, Cymothoidae) I. Biology of Nerocila Californica",
+        "year": 1978
+      },
+      {
+        "doi": "10.1007/s11230-025-10241-z",
+        "title": "More than one: A second eastern Pacific species of Cymothoa (Crustacea: Isopoda) in the SE Gulf of California, Mexico",
+        "year": 2025
+      },
+      {
+        "doi": "10.2478/s11686-011-0002-5",
+        "title": "Cymothoidae (Crustacea, Isopoda) from Indian fishes",
+        "year": 2011
+      },
+      {
+        "doi": "10.1007/s12639-016-0749-6",
+        "title": "Distribution of isopod parasites in commercially important marine fishes of the Miri coast, East Malaysia",
+        "year": 2016
+      },
+      {
+        "doi": "10.11646/zootaxa.4622.1.1",
+        "title": "A taxonomic review of the fish parasitic isopod family Cymothoidae Leach, 1818 (Crustacea: Isopoda: Cymothooidea) of India",
+        "year": 2019
+      },
+      {
+        "doi": "10.1163/156854079x00735",
+        "title": "Sur La Présence De Cymothoa Pulchrum Lanchester, 1902 (Isopoda, Flabellifera, Cymothoidae) En Polynésie Française",
+        "year": 1979
+      },
+      {
+        "doi": "10.1007/s12639-020-01199-4",
+        "title": "Two new host records of the cymothoid isopods from Rameswaram Island, southeast coast of India",
+        "year": 2020
+      },
+      {
+        "doi": "10.11646/zootaxa.4119.1.1",
+        "title": "Review of the fish-parasitic genus Cymothoa Fabricius, 1793 (Crustacea: Isopoda: Cymothoidae) from Australia",
+        "year": 2016
+      },
+      {
+        "doi": "10.11646/zootaxa.3640.2.2",
+        "title": "Review of the fish-parasitic genus Cymothoa Fabricius, 1793 (Isopoda, Cymothoidae, Crustacea) from the southwestern Indian Ocean, including a new species from South Africa",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "What isopod parasites have been reported from the reticulated burrfish Chilomycterus reticulatus?",
+      "Are there records of cymothoid or other parasitic isopods on the spotted burrfish Chilomycterus reticulatus in the Atlantic or Mediterranean?",
+      "Which parasitic isopods are known from burrfish and porcupinefish of the family Diodontidae?",
+      "Chilomycterus reticulatus parasite fauna infestation crustacean",
+      "Chilomycterus affinis parasitic isopod host record",
+      "Chilomycterus reticulatus",
+      "Parasitic isopods recorded on Diodon porcupine fishes",
+      "host-parasite records for Chilomycterus reticulatus Diodontidae",
+      "Renocila species host fishes including Diodontidae",
+      "Cymothoid isopod host records from Diodontidae and Tetraodontidae fishes",
+      "burrfish isopod parasite host record",
+      "Isopod infestation of reticulated burrfish",
+      "Diodontidae isopod parasite records",
+      "parasites of the diodontid fish Chilomycterus reticulatus in the Atlantic Ocean",
+      "Cymothoa oestrum host fish species list",
+      "Chilomycterus reticulatus Cymothoa infestation",
+      "reticulated burrfish parasite",
+      "Anilocra parasitic on Chilomycterus",
+      "Nerocila isopod parasitic on Chilomycterus",
+      "Anilocra haemuli host fish species and distribution",
+      "Anilocra physodes host fishes Diodontidae",
+      "Anilocra dimidiata host fish records",
+      "Review of the genus Anilocra Cymothoidae Indo-Pacific host records",
+      "Chilomycterus schoepfi isopod parasite",
+      "Parasitic isopods of marine fishes from Madeira Canary Islands Azores",
+      "Diodon hystrix parasitic isopod",
+      "Cymothoa oestrum on Chilomycterus host record Caribbean",
+      "Cymothoidae host list with host families Tetraodontiformes",
+      "Checklist of parasites of Diodontidae porcupinefish",
+      "Chilomycterus reticulatus Japan parasitic isopod",
+      "Cymothoa species parasitic on fishes of the eastern Pacific with host records",
+      "Cymothoa exigua parasitizing Chilomycterus reticulatus",
+      "Host-parasite list of isopod crustaceans in the Gulf of Mexico",
+      "Nerocila lanceolata host fish species western Atlantic",
+      "Bermuda Chilomycterus reticulatus parasite crustacean",
+      "Cymothoa oestrum morphology redescription hosts",
+      "Rocinela signata host fishes Caribbean",
+      "Parasite fauna of Diodontidae fishes from Brazil",
+      "Chilomycterus reticulatus host of Nerocila isopod",
+      "Parasitic isopods on marine ornamental fishes including burrfish",
+      "Chilomycterus reticulatus parasitic copepod Acanthochondria",
+      "Cymothoid isopods of Japanese fishes host checklist",
+      "Anilocra dimidiata Japan host fish",
+      "Cymothoa eremita host fish species Tetraodontidae Diodontidae",
+      "Cymothoa pulchrum Chilomycterus reticulatus host",
+      "Isopod species named reticulata parasitic fish",
+      "Gnathiid isopod parasites on Chilomycterus reticulatus",
+      "New host records of Cymothoidae from Diodontidae fishes",
+      "Review of the fish-parasitic genus Cymothoa from Australia host records",
+      "Nagasawa Uyeno 2012 Cymothoa pulchrum Chilomycterus reticulatus",
+      "Cymothoa pulchrum from Japanese waters with host records",
+      "Cymothoa pulchrum Isopoda Cymothoidae from the mouth of a fish in Japan",
+      "Isopods recorded from Chilomycterus reticulatus host records",
+      "Spotfin burrfish Cymothoa pulchrum buccal cavity Japan",
+      "Cymothoa pulchrum from a diodontid fish in Japan",
+      "Chilomycterus reticulatus Nerocila acuminata host record",
+      "Nagasawa Uyeno 2012 isopod Cymothoa",
+      "Cymothoa pulchrum buccal cavity spotfin burrfish Chilomycterus reticulatus new host record",
+      "Cymothoa eremita redescription host records Hadfield 2013",
+      "Cymothoa eremita Brünnich taxonomic redescription type material",
+      "Nerocila phaiopleura host Diodontidae Tetraodontiformes",
+      "Cymothoa pulchrum distribution Japan host fish records 2012",
+      "Cymothoa pulchrum host list Diodon Chilomycterus"
+    ],
+    "question": "Isopods parasitic of Chilomycterus reticulatus",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/isopods-parasitic-of-chilomycterus-reticulatus-aa0680a7"
+  },
   "/la-thorie-des-ensembles-d7d9f1fe": {
     "answered_at_utc": "2026-12-28T06:00:33.812Z",
     "first_seen_utc": "2026-12-28T06:02:10Z",
@@ -2158,6 +3762,196 @@
     ],
     "url": "https://sci-bot.ru/laser-ultrasonics-a927e6d4"
   },
+  "/latour-network-design-799b4ca1": {
+    "answered_at_utc": "2026-12-28T11:17:34.513Z",
+    "first_seen_utc": "2026-12-28T11:37:04Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/17547075.2009.11643291",
+        "title": "Making the Social Hold: Towards an Actor-Network Theory of Design",
+        "year": 2009
+      },
+      {
+        "doi": "10.1080/15710882.2015.1081442",
+        "title": "Designing things together: intersections of co-design and actor–network theory",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/13264820801918306",
+        "title": "Architecture in action: Traveling with actor-network theory in the land of architectural research",
+        "year": 2008
+      },
+      {
+        "doi": "10.1080/15710882.2015.1081242",
+        "title": "Notes on ANT for designers: ontological, methodological and epistemological turn in collaborative design",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/17493460802276703",
+        "title": "DESIGN AND HETEROGENEOUS ENGINEERING: TOWARD AN ACTOR NETWORK PERSPECTIVE ON DESIGN",
+        "year": 2008
+      },
+      {
+        "doi": "10.1177/0306312710380301",
+        "title": "Matters of care in technoscience: Assembling neglected things",
+        "year": 2010
+      },
+      {
+        "doi": "10.1145/1900441.1900448",
+        "title": "Participatory design and \"democratizing innovation\"",
+        "year": 2010
+      },
+      {
+        "doi": "10.1080/02691728.2020.1774815",
+        "title": "Ontological Pluralism, Modes of Existence, and Actor-Network Theory: Upgrading Latour with Latour",
+        "year": 2020
+      },
+      {
+        "doi": "10.2190/tw.40.3.b",
+        "title": "The Children of Aramis",
+        "year": 2010
+      },
+      {
+        "doi": "10.1007/978-3-031-74353-5_33",
+        "title": "Integrating More-Than-Human Perspectives in Speculative Prototyping Based on Actor-Network Theory",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.sheji.2019.01.001",
+        "title": "Design in the Age of Climate Change",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "Bruno Latour and the design of networks: actor-network theory and design thinking",
+      "Latour matters of concern and the shift from critique to design in STS",
+      "Latour's philosophy of design as the new term replacing critique and revolution: a cautious Prometheus",
+      "actor-network theory applied to architectural design practice and the design studio ethnography of designers",
+      "Latour's cautious Prometheus and the philosophy of design: design as politics beyond critique",
+      "Storni designing things together with actor-network theory participatory design agonistic Prometheus",
+      "Callon sociology of translation and the building of actor-networks: problematisation, interessement, enrolment, obligatory passage point",
+      "controversy mapping as a design practice: Venturini and Latour's cartography of controversies for designers",
+      "designing things as socio-material assemblies of public concerns: participatory design and Latour's Thing",
+      "Latour's Aramis and the sociology of technology: delegation, script and the failure of an innovative transport network design",
+      "Latour and design in the Anthropocene: redesigning the common world, compositionism and terrestrial politics"
+    ],
+    "question": "LATOUR NETWORK DESIGN",
+    "topics": [
+      "Philosophy",
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/latour-network-design-799b4ca1"
+  },
+  "/literature-review-about-social-ecological-6b145f62": {
+    "answered_at_utc": "2026-12-28T10:39:18.249Z",
+    "first_seen_utc": "2026-12-28T11:37:04Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/13504622.2024.2409959",
+        "title": "Systems literacy: towards a conspectus and model for environmental and sustainability education",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/13504622.2025.2479833",
+        "title": "Ecological transformative learning as a socio-ecological transformation: a case of the Hansalim Life movement",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11625-023-01407-z",
+        "title": "A transdisciplinary model for teaching and learning for sustainability science in a rapidly warming world",
+        "year": 2023
+      },
+      {
+        "doi": "10.1108/jarhe-02-2020-0029",
+        "title": "Teaching sustainability: complexity and compromises",
+        "year": 2020
+      },
+      {
+        "doi": "10.14512/gaia.28.3.18",
+        "title": "Transformative teaching in Higher Education for Sustainable Development: facing the challenges",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/14681366.2025.2492725",
+        "title": "Catastrophe, vulner-ability and ecopolitical morphogenesis: lessons for sustainability education",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/13504622.2019.1632268",
+        "title": "Certain you’re not sure? An inquiry into pedagogical strategies for teaching children how to manage uncertain knowledge about sustainability challenges",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/10382046.2020.1852782",
+        "title": "Students’ conceptions of uncertainties in the context of climate change",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/03098265.2017.1339264",
+        "title": "Systems thinking within the scope of education for sustainable development (ESD) – a heuristic competence model as a basis for (science) teacher education",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/13504622.2023.2170984",
+        "title": "Sustainability competences in primary school education – a systematic literature review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10668-022-02444-x",
+        "title": "The potential of transformative learning for sustainability transitions: moving beyond formal learning environments",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10668-023-03609-y",
+        "title": "Transformative education for sustainable development: A faculty perspective",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/03057267.2024.2344988",
+        "title": "Critical scientific and environmental literacies: a systematic and critical review",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/0047231x.2025.2513315",
+        "title": "Socio-Scientific System Modeling: Helping Undergraduates Perceive Complexity of Socio-Scientific Issues",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/19415257.2024.2394879",
+        "title": "Beyond tick boxes: re-imagining education for sustainable development in higher education",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/07294360.2025.2514514",
+        "title": "Embodied learning for wicked problems and societal transitions: perspectives from transdisciplinary higher education practitioners",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/02635143.2025.2533182",
+        "title": "Fostering student climate agency and future literacy: a case study of scenario-based teaching",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "social-ecological systems literacy and transformation literacy in education for sustainable development",
+      "teaching complexity and uncertainty to students in higher education sustainability courses",
+      "transformative literacy for shaping socio-technical transformations and sustainability science education",
+      "developing students' ability to deal with uncertainty and ambiguity in sustainability education",
+      "whole school approach to sustainability and systems thinking competence in teacher education",
+      "transformative literacy as a concept for real-world laboratories and sustainability transformation learning",
+      "socio-ecological literacy and critical systems thinking in secondary school science education",
+      "what does transformation literacy mean for sustainability science and higher education institutions",
+      "futures literacy and anticipatory competence for sustainability transformations in education"
+    ],
+    "question": "Literature review about social ecological systems literacy and transformation literacy teaching complexity and uncertainty in schools and universities",
+    "topics": [
+      "Education",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/literature-review-about-social-ecological-6b145f62"
+  },
   "/mch-in-blood-test-results-a8e40933": {
     "answered_at_utc": "2026-12-28T02:47:51.589Z",
     "first_seen_utc": "2026-12-28T02:51:42Z",
@@ -2267,6 +4061,263 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/mch-in-blood-test-results-a8e40933"
+  },
+  "/meaning-of-ayas-in-ancient-994863f5": {
+    "answered_at_utc": "2026-12-28T08:28:31.258Z",
+    "first_seen_utc": "2026-12-28T11:37:04Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1017/s0035869x00135002",
+        "title": "Iron in early Indian literature",
+        "year": 1979
+      },
+      {
+        "doi": "10.4259/ibk.65.2_762",
+        "title": "Metals in Vedic Literature",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/00438243.1995.9980296",
+        "title": "Indian metal and metal‐related artefacts as cultural signifiers: An ethnographic perspective",
+        "year": 1995
+      },
+      {
+        "doi": "10.2307/604884",
+        "title": "Sanskrit Pīta and Śaikya/saikya: Two Terms of Iron and Steel Technology in the Mahābhārata",
+        "year": 2000
+      },
+      {
+        "doi": "10.1017/s0003598x00092590",
+        "title": "The origins of iron working in India: new evidence from the Central Ganga Plain and the Eastern Vindhyas",
+        "year": 2003
+      },
+      {
+        "doi": "10.2355/isijinternational.54.1010",
+        "title": "Recently Discovered Iron Working Site in Vindhya-Kaimur Region, India",
+        "year": 2014
+      },
+      {
+        "doi": "10.4103/0975-9476.82523",
+        "title": "Therapeutic potentials of metals in ancient India: A review through Charaka Samhita",
+        "year": 2011
+      },
+      {
+        "doi": "10.1163/000000083790081653",
+        "title": "Studien zum śrautaritual I",
+        "year": 1983
+      },
+      {
+        "doi": "10.1016/j.jas.2013.05.029",
+        "title": "Iron technology of the ancient megalithic communities in the Vidarbha region of India",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.apsadv.2023.100456",
+        "title": "Chemistry of ancient materials of iron in India",
+        "year": 2023
+      },
+      {
+        "doi": "10.1017/s1356186300004296",
+        "title": "Some Ethnographic Aspects of the Ancient Copper-Bronze Tradition in India",
+        "year": 1993
+      },
+      {
+        "doi": "10.1525/aa.1968.70.5.02a00030",
+        "title": "A Deluge? Which Deluge?: Yet Another Facet of the Problem of the Copper Hoard Culture",
+        "year": 1968
+      },
+      {
+        "doi": "10.1017/s0003598x0007006x",
+        "title": "The Painted Grey Ware of India",
+        "year": 1975
+      },
+      {
+        "doi": "10.1080/10426914.2016.1221106",
+        "title": "Ultrahigh-carbon “wootz” from crucible carburization of molten iron: Hypereutectoid steel from “Tamil Nadu Process” at Mel-siruvalur",
+        "year": 2016
+      },
+      {
+        "doi": "10.1163/000000000124993868",
+        "title": "Divine Weapons and Tejas in the Two Indian Epics",
+        "year": 2000
+      },
+      {
+        "doi": "10.1038/134277a0",
+        "title": "Ancient Indian Iron",
+        "year": 1934
+      },
+      {
+        "doi": "10.2307/606614",
+        "title": "The Ritual Pragmatics of a Vedic Hymn: The \"Riddle Hymn\" and the Pravargya Ritual",
+        "year": 2000
+      },
+      {
+        "doi": "10.1007/s12520-025-02174-x",
+        "title": "The key role of bangles in the evolution of standardized bronze technology in Indian antiquity",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/00438243.1976.9979662",
+        "title": "Near eastern alloying and some textual evidence for the early use of arsenical copper",
+        "year": 1976
+      },
+      {
+        "doi": "10.1038/s41598-021-81918-w",
+        "title": "Uncovering the superior corrosion resistance of iron made via ancient Indian iron-making practice",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/00438240903345688",
+        "title": "Technology and evolution: a root and branch view of Asian iron from first-millennium<scp>bc</scp>Sri Lanka to Japanese steel",
+        "year": 2009
+      },
+      {
+        "doi": "10.1080/00438243.2014.953709",
+        "title": "Can thetinaihelp understand the Iron Age Early Historic landscape of Tamilnadu?",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s43539-024-00143-2",
+        "title": "Mineral acids in ancient Indian texts: A historical perspective and contemporary validation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1179/amb.2003.50.2.208",
+        "title": "Systems of Metals in Alchemy",
+        "year": 2003
+      },
+      {
+        "doi": "10.2307/40000368",
+        "title": "Some Remarks on Copper",
+        "year": 1977
+      },
+      {
+        "doi": "10.1007/s13632-025-01240-z",
+        "title": "Corrosion Behavior of Ancient Indian Iron Artifacts: A Comparative Study",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/10426914.2016.1244843",
+        "title": "Iron Age beta (23% tin) bronze: Peninsular Indian bowls of Adichanallur, Nilgiris, and Boregaon",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "Meaning of the Vedic word ayas as metal copper bronze iron in ancient Indian literature",
+      "Rigvedic ayas word denotes copper or bronze rather than iron in Vedic metallurgy",
+      "Indo-European etymology of Sanskrit ayas cognate with Latin aes and Avestan ayah meaning copper bronze",
+      "Early Iron Age in South Asia radiocarbon dates of early iron objects in India and the beginning of iron smelting",
+      "krsnayasa black iron and loha copper terminology in Ayurvedic rasashastra texts metals processing",
+      "Vedic ritual implements made of copper and iron in srauta sacrifice Satapatha Brahmana metals symbolism",
+      "metals and metal objects in the Atharvaveda amulets iron copper magical properties",
+      "Vedic period metallurgy copper and iron terminology study of the word ayas in Vedic texts",
+      "debate over whether the Rigveda knows iron and the antiquity of iron in India",
+      "symbolic and ritual significance of metals copper iron gold in Hindu art and cosmology navadhatu",
+      "iron and steel in ancient Tamil literature and Megalithic South India",
+      "Copper Hoards of the Ganga-Yamuna doab and Ochre Coloured Pottery culture copper metallurgy",
+      "Sanskrit lexicography Amarakośa and dictionaries synonyms for metals iron copper gold terminology",
+      "history of Indian alchemy rasasastra metals mercury and mineral processing review",
+      "Painted Grey Ware culture and the archaeological correlates of the later Vedic period iron",
+      "smiths and metalworking vocabulary in the Rigveda karmara bellows forging Vedic craftsmen",
+      "ancient Indian iron and steel literary and archaeological sources history of science review",
+      "Indra's thunderbolt vajra metal and weapons of ayas in Rigvedic hymns interpretation of Vedic mythology",
+      "Pravargya ritual gharma pot metals iron copper Vedic ritual innovation",
+      "What does loha mean in Vedic and classical Sanskrit, copper or iron, semantic change of metal terms",
+      "Agaria and Asur traditional iron smelters ethnography continuity of ancient Indian iron smelting",
+      "copper sources and copper metallurgy of the Harappan civilization Khetri Ganeshwar Aravalli ores"
+    ],
+    "question": "meaning of ayas in ancient South Asian literature, 25 references",
+    "topics": [
+      "Literature",
+      "History"
+    ],
+    "url": "https://sci-bot.ru/meaning-of-ayas-in-ancient-994863f5"
+  },
+  "/mtallognie-des-gisements-des-diamants-3cf78b20": {
+    "answered_at_utc": "2026-12-28T11:00:53.176Z",
+    "first_seen_utc": "2026-12-28T11:37:04Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1126/science.aal1303",
+        "title": "Large gem diamonds from metallic liquid in Earth’s deep mantle",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.diamond.2010.06.015",
+        "title": "Spectroscopic and microscopic characterizations of color lamellae in natural pink diamonds",
+        "year": 2010
+      },
+      {
+        "doi": "10.1038/s41467-023-40904-8",
+        "title": "Emplacement of the Argyle diamond deposit into an ancient rift zone triggered by supercontinent breakup",
+        "year": 2023
+      },
+      {
+        "doi": "10.2138/am-2015-5044",
+        "title": "Pink color in Type I diamonds: Is deformation twinning the cause?",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.diamond.2020.107784",
+        "title": "Comparison of gemological and spectroscopic features in type IIa and Ia natural pink diamonds",
+        "year": 2020
+      },
+      {
+        "doi": "10.1126/sciadv.abe9773",
+        "title": "Heavy iron in large gem diamonds traces deep subduction of serpentinized ocean floor",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41586-022-05392-8",
+        "title": "Extreme redox variations in a superdeep diamond from a subducted slab",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.epsl.2016.12.017",
+        "title": "The depth of sub-lithospheric diamond formation and the redistribution of carbon in the deep mantle",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/s41586-022-05665-2",
+        "title": "Deep, ultra-hot-melting residues as cradles of mantle diamond",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41561-022-01064-4",
+        "title": "Diamonds as windows to deep Earth",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/08120099.2012.741076",
+        "title": "Noble gas and carbon isotope ratios in Argyle diamonds, Western Australia: Evidence for a deeply subducted volatile component",
+        "year": 2012
+      },
+      {
+        "doi": "10.1073/pnas.1313340110",
+        "title": "Mantle–slab interaction and redox mechanism of diamond formation",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.epsl.2024.118675",
+        "title": "Sublithospheric diamonds extend Paleoproterozoic record of cold deep subduction into the lower mantle",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "origine des diamants rouges et leur formation dans le manteau profond de la Terre",
+      "couleur rouge des diamants origines de la couleur déformation plastique centre N3 hydrogène",
+      "genèse des diamants roses et rouges du gisement d'Argyle liée à la subduction et au métasomatisme du manteau",
+      "classification des diamants roses pourpres et rouges et origine de leur couleur liée à la déformation plastique",
+      "Pourquoi les diamants rouges sont extrêmement rares et quelle est l'origine profonde de leur couleur"
+    ],
+    "question": "Métallogénie des Gisements des diamants rouges (Origine magmatique profonde)",
+    "topics": [
+      "Earth science",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/mtallognie-des-gisements-des-diamants-3cf78b20"
   },
   "/mwaning-of-ayas-20-references-3e69752a": {
     "answered_at_utc": "2026-12-28T07:04:36.885Z",
@@ -2834,6 +4885,99 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/produce-a-comprehensive-technical-report-a3955fa5"
+  },
+  "/qmathrmheat-dissipation-dump-simulation-qmathrmradiative-0fb758fc": {
+    "answered_at_utc": "2026-12-28T11:22:16.527Z",
+    "first_seen_utc": "2026-12-28T11:37:04Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1063/1.4821823",
+        "title": "Synchrotron radiation from a runaway electron distribution in tokamaks",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.cpc.2013.12.004",
+        "title": "Numerical calculation of the runaway electron distribution function and associated synchrotron emission",
+        "year": 2014
+      },
+      {
+        "doi": "10.1088/0031-8949/1984/t7/020",
+        "title": "Radiative Transfer in Optically Thick Hot Astrophysical Plasmas",
+        "year": 1984
+      },
+      {
+        "doi": "10.1142/s0218271808013236",
+        "title": "ELECTRON THERMALIZATION AND PHOTON EMISSION FROM MAGNETIZED COMPACT SOURCES",
+        "year": 2008
+      },
+      {
+        "doi": "10.1126/sciadv.adt8912",
+        "title": "Radiative cooling induced coherent maser emission in relativistic plasmas",
+        "year": 2025
+      },
+      {
+        "doi": "10.1063/1.5009772",
+        "title": "Analysis of synchrotron radiation spectra of runaway electrons in Tokamak",
+        "year": 2017
+      },
+      {
+        "doi": "10.1063/1.55296",
+        "title": "Emission and cooling processes in a hybrid thermal-nonthermal plasma",
+        "year": 1998
+      },
+      {
+        "doi": "10.1051/0004-6361/201219245",
+        "title": "Coronae above accretion disks around black holes: the effect of Compton cooling",
+        "year": 2012
+      },
+      {
+        "doi": "10.1103/physrevlett.94.215003",
+        "title": "Role of Bremsstrahlung Radiation in Limiting the Energy of Runaway Electrons in Tokamaks",
+        "year": 2005
+      },
+      {
+        "doi": "10.1103/physrevlett.118.255002",
+        "title": "Spatiotemporal Evolution of Runaway Electron Momentum Distributions in Tokamaks",
+        "year": 2017
+      },
+      {
+        "doi": "10.1051/0004-6361:20078255",
+        "title": "Nonlinear cooling of relativistic particles under equipartition conditions",
+        "year": 2008
+      },
+      {
+        "doi": "10.1093/mnras/staa3137",
+        "title": "Cooling of accretion disc coronae by Type I X-ray bursts",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.cpc.2021.108098",
+        "title": "DREAM: A fluid-kinetic framework for tokamak disruption runaway electron simulations",
+        "year": 2021
+      },
+      {
+        "doi": "10.1585/pfr.10.1203006",
+        "title": "Fokker-Planck Simulation of Runaway Electron Generation in Tokamak Disruptions",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "Synchrotron radiation cooling of runaway electrons in tokamak disruptions",
+      "Radiative cooling of hot magnetized plasma via synchrotron, inverse Compton and bremsstrahlung emission",
+      "Electron cooling by synchrotron and inverse Compton radiation in hot accretion disc coronae: dependence on electron temperature and density",
+      "Inverse Compton scattering of synchrotron photons by runaway electrons producing gamma rays in tokamak disruptions",
+      "Simulation of runaway electron energy deposition and heat loads on plasma facing components during tokamak disruptions",
+      "The synchrotron boiler: Comptonization and synchrotron cooling determining electron temperature in hot magnetized plasma",
+      "Thermal Comptonization in hot plasma: Compton cooling rate of electrons determined by photon energy density and electron temperature",
+      "Hard X-ray bremsstrahlung emission from non-thermal runaway electrons in tokamak disruptions",
+      "Self-consistent simulation of runaway electron current dissipation and energy deposition during tokamak disruption mitigation"
+    ],
+    "question": "𝑄\nh\ne\na\nt\n \nd\ni\ns\ns\ni\np\na\nt\ni\no\nn\n \nd\nu\nm\np\n \ns\ni\nm\nu\nl\na\nt\ni\no\nn\nQ\nheat dissipation dump simulation\n\t​\n\n\n=\n\n𝑄\nr\na\nd\ni\na\nt\ni\nv\ne\n \nc\no\no\nl\ni\nn\ng\n(\n𝑇\n𝑒\n,\n𝑛\n𝑒\n,\n𝐵\n)\nQ\nradiative cooling\n\t​\n\n(T\ne\n\t​\n\n,n\ne\n\t​\n\n,B)\n\n\n𝑄\nr\na\nd\ni\na\nt\ni\nv\ne\n \nc\no\no\nl\ni\nn\ng\nQ\nradiative cooling\n\t​\n\n\n=\n\n𝑄\nS\ny\nn\nc\nh\nr\no\nt\nr\no\nn\nQ\nSynchrotron\n\t​\n\n\n+\n\n𝑄\nC\no\nm\np\nt\no\nn\nQ\nCompton\n\t​\n\n\n+\n\n𝑄\nn\no\nn\nt\nh\ne\nr\nm\na\nl\nQ\nnonthermal\n\t​",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/qmathrmheat-dissipation-dump-simulation-qmathrmradiative-0fb758fc"
   },
   "/quelle-est-la-difference-entre-5e97e232": {
     "answered_at_utc": "2026-12-28T05:02:36.210Z",
@@ -3934,6 +6078,76 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/what-is-the-state-of-ce126975"
+  },
+  "/what-is-touch-down-pcr-de465e54": {
+    "answered_at_utc": "2026-12-28T09:42:55.020Z",
+    "first_seen_utc": "2026-12-28T11:37:04Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.2144/19962003478",
+        "title": "High and Low Annealing Temperatures Increase Both Specificity and Yield in Touchdown and Stepdown PCR",
+        "year": 1996
+      },
+      {
+        "doi": "10.1101/pdb.prot095133",
+        "title": "Touchdown Polymerase Chain Reaction (PCR)",
+        "year": 2018
+      },
+      {
+        "doi": "10.1101/pdb.ip66",
+        "title": "Optimization and Troubleshooting in PCR",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.gene.2012.01.031",
+        "title": "A new approach to touch down method using betaine as co-solvent for increased specificity and intensity of GC rich gene amplification",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.ab.2013.04.024",
+        "title": "Touchdown digital polymerase chain reaction for quantification of highly conserved sequences in the HIV-1 genome",
+        "year": 2013
+      },
+      {
+        "doi": "10.7171/jbt.12-2301-004",
+        "title": "TOUCH-UP Gradient Amplification Method",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.ab.2005.01.037",
+        "title": "Touchdown thermocycling program enables a robust single nucleotide polymorphism typing method based on allele-specific real-time polymerase chain reaction",
+        "year": 2005
+      },
+      {
+        "doi": "10.1590/s1415-47572000000200026",
+        "title": "Optimization of PCR amplification of maize microsatellite loci",
+        "year": 2000
+      },
+      {
+        "doi": "10.1128/aem.67.8.3753-3755.2001",
+        "title": "Optimization of Annealing Temperature To Reduce Bias Caused by a Primer Mismatch in Multitemplate PCR",
+        "year": 2001
+      },
+      {
+        "doi": "10.1093/ajcp/140.suppl1.229",
+        "title": "Utilization of a Touchdown PCR Strategy to Amplify Low Coverage Regions and Variants Defined by Next Generation Sequencing",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "Touchdown PCR annealing temperature decreasing during cycling to improve specificity",
+      "touchdown PCR improves amplification of ancient or degraded DNA and multiplex targets in diagnostic microbiology",
+      "touchdown PCR protocol for bisulfite sequencing or microsatellite genotyping with degenerate primers reduces non-specific amplification",
+      "touchdown PCR reduces amplification bias in amplicon sequencing of mixed microbial communities",
+      "stepdown and touchdown PCR for whole genome amplification and library preparation of low input DNA improves coverage uniformity",
+      "Touchdown PCR to circumvent spurious priming during gene amplification original description Don 1991"
+    ],
+    "question": "WHat is Touch Down PCR?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/what-is-touch-down-pcr-de465e54"
   },
   "/when-ai-audits-the-travel-6657ac3b": {
     "answered_at_utc": "2026-12-28T01:50:10.181Z",
