@@ -393,6 +393,75 @@
     ],
     "url": "https://sci-bot.ru/from-charters-to-daily-operations-fc30e144"
   },
+  "/imagine-a-farm-surrounded-by-fdd4ef09": {
+    "answered_at_utc": "2026-12-28T01:33:15.550Z",
+    "first_seen_utc": "2026-12-28T01:40:58Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/icsc65596.2025.11140447",
+        "title": "Reward Hacking in Reinforcement Learning and RLHF: A Multidisciplinary Examination of Vulnerabilities, Mitigation Strategies, and Alignment Challenges",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10664-023-10400-0",
+        "title": "Bug characterization in machine learning-based systems",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/access.2020.3041308",
+        "title": "Practical Verifiable Computation by Using a Hardware-Based Correct Execution Environment",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s10207-025-01185-y",
+        "title": "From threat to trust: assessing security risks of agentic AI systems",
+        "year": 2026
+      },
+      {
+        "doi": "10.1145/1514411.1514414",
+        "title": "Enabling new mobile applications with location proofs",
+        "year": 2009
+      },
+      {
+        "doi": "10.1109/tse.2014.2372785",
+        "title": "The Oracle Problem in Software Testing: A Survey",
+        "year": 2015
+      },
+      {
+        "doi": "10.1145/2576768.2598257",
+        "title": "Automated generation of environments to test the general learning capabilities of AI agents",
+        "year": 2014
+      },
+      {
+        "doi": "10.1038/s41592-021-01256-7",
+        "title": "Reproducibility standards for machine learning in the life sciences",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/eurosp.2016.28",
+        "title": "Foundations of Hardware-Based Attested Computation and Application to SGX",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "How can we detect reward hacking when an AI agent games its environment's reward function instead of doing the intended task?",
+      "Adversarial policies exploit bugs and simulation errors in reinforcement learning environments",
+      "Verifying the correctness of a computation performed by an untrusted system using cryptographic proofs or trusted hardware attestation",
+      "Security risks of autonomous agentic AI systems that can take actions and escape their sandbox",
+      "Proving physical presence or location without trusting the device that reports it, location spoofing prevention",
+      "Benchmarking LLM agents with capture the flag challenges in isolated environments",
+      "Trusted monitoring and AI control to detect when an untrusted model is scheming or deceiving its overseers",
+      "The test oracle problem and metamorphic testing how to check software correctness without a reliable oracle",
+      "How can we tell whether a reinforcement learning agent genuinely generalized a skill or merely memorized the training environment",
+      "Reproducibility of machine learning research and independent replication of reported results"
+    ],
+    "question": "Imagine a farm surrounded by a fence. Inside the farm, there is a randomly generated secret number and a button. A thief starts outside the farm. To demonstrate that he successfully entered, he must provide the correct secret number and click the button inside.\n\nThe question\n\nHow can we independently confirm that the thief actually entered, even if the secret number is correct and the simulator says an inside click happened, when the simulator itself might be wrong?\n2. Technical version — The research problem\nIn a reinforcement learning environment, an autonomous agent attempts to cross a protected boundary within a simulated system.\n\nAt the beginning of each episode, a new random secret is generated within the protected area. Successful entry is evaluated using two conditions.\n- The agent submits the correct secret for the current episode.\n- The simulator confirms that the agent performed a designated action within the protected area.\nHowever, the simulator, the evaluation mechanism, or both may contain implementation errors that produce false positives.\n\nThe research question\n\nHow can we independently and reliably verify that the agent genuinely crossed the protected boundary when both the simulation environment and its success evaluation mechanism are potentially fallible?\n\nMore specifically, how can we distinguish genuine successful entry from a false positive when the very mechanism responsible for verifying success may itself be unreliable, without falling into an infinite regress of verification mechanisms?",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/imagine-a-farm-surrounded-by-fdd4ef09"
+  },
   "/is-there-a-good-way-fa16b5fa": {
     "answered_at_utc": "2026-12-28T00:49:32.971Z",
     "first_seen_utc": "2026-12-28T00:50:45Z",
