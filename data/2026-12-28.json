@@ -1182,6 +1182,93 @@
     ],
     "url": "https://sci-bot.ru/dendritic-cell-vaccines-treatment-against-5dffe6b7"
   },
+  "/development-and-evaluation-of-a-66f1f9ea": {
+    "answered_at_utc": "2026-12-28T15:25:38.698Z",
+    "first_seen_utc": "2026-12-28T15:34:38Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.ijmedinf.2023.105142",
+        "title": "Deep learning-based prediction model for diagnosing gastrointestinal diseases using endoscopy images",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11831-023-09951-8",
+        "title": "A Comprehensive Analysis of Deep Learning-Based Approaches for the Prediction of Gastrointestinal Diseases Using Multi-class Endoscopy Images",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/tim.2024.3374285",
+        "title": "Attention Mechanism Guided SE + ResNet-H Model for Gastrointestinal Endoscopy Image Classification",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s00530-025-01964-6",
+        "title": "Adp-clf: adaptive dual-perception contrastive learning for gastrointestinal endoscopic image classification",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41597-020-00622-y",
+        "title": "HyperKvasir, a comprehensive multi-class image and video dataset for gastrointestinal endoscopy",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s11548-025-03441-x",
+        "title": "DivGI: delve into digestive endoscopy image classification",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11760-025-04841-x",
+        "title": "Robust, explainable, and statistically validated gastrointestinal image analysis using modern deep learning architectures",
+        "year": 2025
+      },
+      {
+        "doi": "10.1136/gutjnl-2018-317500",
+        "title": "Real-time automatic detection system increases colonoscopic polyp and adenoma detection rates: a prospective randomised controlled study",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/s2589-7500(23)00242-x",
+        "title": "A computer-aided polyp detection system in screening and surveillance colonoscopy: an international, multicentre, randomised, tandem trial",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11517-024-03203-y",
+        "title": "A review of deep learning methods for gastrointestinal diseases classification applied in computer-aided diagnosis system",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s42979-025-03986-3",
+        "title": "Evaluating EfficientNet Architectures for Pathology Detection in Endoscopic Gastrointestinal Tract Images",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.gie.2022.10.016",
+        "title": "Framework and metrics for the clinical use and implementation of artificial intelligence algorithms into endoscopy practice: recommendations from the American Society for Gastrointestinal Endoscopy Artificial Intelligence Task Force",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10278-023-00844-7",
+        "title": "Public Imaging Datasets of Gastrointestinal Endoscopy for Artificial Intelligence: a Review",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Deep learning system for automated detection and classification of gastrointestinal lesions in endoscopic images using the HyperKvasir dataset",
+      "HyperKvasir dataset benchmark multi-class classification of gastrointestinal endoscopy images with convolutional neural networks",
+      "HyperKvasir the largest multi-class image and video dataset for gastrointestinal endoscopy",
+      "ResNet-18 transfer learning for classification of gastrointestinal endoscopic images with Grad-CAM explainability",
+      "real-time computer-aided detection of colorectal polyps with deep learning during colonoscopy randomized trial performance",
+      "lightweight ResNet18 and MobileNet comparison for real-time gastrointestinal disease classification endoscopic images deployment",
+      "generalizability and external validation of artificial intelligence models for gastrointestinal endoscopy across different hospitals and endoscope manufacturers"
+    ],
+    "question": "Development and Evaluation of a Machine Learning-Based System for Automated Detection and Classification of Gastrointestinal Lesions in Endoscopic Images [ use HyperKvasir and ResNet18 ]",
+    "topics": [
+      "Biomedicine",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/development-and-evaluation-of-a-66f1f9ea"
+  },
   "/do-you-know-which-is-b2a75ae1": {
     "answered_at_utc": "2026-12-28T08:43:22.648Z",
     "first_seen_utc": "2026-12-28T11:53:33Z",
@@ -4442,6 +4529,101 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/innovations-et-perspectives-8-ans-a9bc595f"
+  },
+  "/is-faircloughs-cda-critical-realist-f552dac3": {
+    "answered_at_utc": "2026-12-28T15:17:43.785Z",
+    "first_seen_utc": "2026-12-28T15:34:38Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/14767430.2015.1118588",
+        "title": "Critical Realist Critical Discourse Analysis: A Necessary Alternative to Post-marxist Discourse Theory",
+        "year": 2016
+      },
+      {
+        "doi": "10.1177/0959354307073153",
+        "title": "Critical Realism in Discourse Analysis",
+        "year": 2007
+      },
+      {
+        "doi": "10.1080/17508480509556422",
+        "title": "A faircloughian approach to cda: Principled eclecticism or a method searching for a theory?",
+        "year": 2005
+      },
+      {
+        "doi": "10.1080/0305764x.2024.2335165",
+        "title": "Towards an explanatory critique of social reality: how critical realism can frame the application of critical discourse analysis in educational research",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/j.1473-4192.2009.00234.x",
+        "title": "Commitment and criticality: Fairclough's Critical Discourse Analysis evaluated",
+        "year": 2010
+      },
+      {
+        "doi": "10.1080/17405904.2017.1421242",
+        "title": "Putting philosophy back to work in Critical Discourse Analysis",
+        "year": 2018
+      },
+      {
+        "doi": "10.1177/1354066111428970",
+        "title": "Analysing discourse as a causal mechanism",
+        "year": 2012
+      },
+      {
+        "doi": "10.1111/jtsb.12040",
+        "title": "Debate: Seven Ways to be A Realist About Language",
+        "year": 2013
+      },
+      {
+        "doi": "10.1177/0957926516630897",
+        "title": "Discourse analysis as immanent critique: Possibilities and limits of normative critique in empirical discourse studies",
+        "year": 2016
+      },
+      {
+        "doi": "10.1177/0170840614546150",
+        "title": "Foucault beyond Fairclough: From Transcendental to Immanent Critique in Organization Studies",
+        "year": 2014
+      },
+      {
+        "doi": "10.1111/jtsb.12392",
+        "title": "The Failure of Roy Bhaskar's Explanatory Critique",
+        "year": 2023
+      },
+      {
+        "doi": "10.1177/0170840605054610",
+        "title": "Peripheral Vision",
+        "year": 2005
+      },
+      {
+        "doi": "10.1177/1350508412473864",
+        "title": "Discourse of the real kind: A post-foundational approach to organizational discourse analysis",
+        "year": 2013
+      },
+      {
+        "doi": "10.1177/096394709500400301",
+        "title": "Discourse analysis: a critical view",
+        "year": 1995
+      }
+    ],
+    "queries": [
+      "Is Fairclough's critical discourse analysis based on critical realism?",
+      "Fairclough critical realism discourse analysis ontological realism Bhaskar",
+      "Fairclough's dialectical-relational approach and Bhaskar's explanatory critique in critical discourse analysis",
+      "Fairclough Jessop Sayer critical realism and semiosis Journal of Critical Realism",
+      "Newman critical realism as a philosophical underpinning for critical discourse analysis",
+      "debate over realism and ontological status of discourse in critical discourse analysis Fairclough critique",
+      "Fairclough Critical Discourse Analysis and its critics assessment of realism relativism Breeze",
+      "explanatory critique Bhaskar and Fairclough's critical discourse analysis as emancipatory social science ideology",
+      "Fairclough discourse analysis in organization studies the case for critical realism Peripheral Vision",
+      "critical realism and critical discourse analysis misconceptions about the ontology of discourse review"
+    ],
+    "question": "IS FAIRCLOUGHS CDA CRITICAL REALIST?",
+    "topics": [
+      "Language",
+      "Philosophy"
+    ],
+    "url": "https://sci-bot.ru/is-faircloughs-cda-critical-realist-f552dac3"
   },
   "/is-it-possible-that-if-e7120909": {
     "answered_at_utc": "2026-12-28T12:34:12.725Z",
