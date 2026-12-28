@@ -3000,6 +3000,128 @@
     ],
     "url": "https://sci-bot.ru/fais-une-fiche-denqute-complte-49dc03d2"
   },
+  "/find-relevant-peer-reviewed-studies-2c30448e": {
+    "answered_at_utc": "2026-12-28T19:37:02.550Z",
+    "first_seen_utc": "2026-12-28T19:45:39Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/cvpr52734.2025.01367",
+        "title": "Can Large Vision-Language Models Correct Semantic Grounding Errors By Themselves?",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icmlca66850.2025.11336788",
+        "title": "AutoCrit: A Meta-Reasoning Framework for Self-Critique and Iterative Error Correction in LLM Chains-of-Thought",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/cscwd64889.2025.11033548",
+        "title": "Self-Regeneration: Step-Level Regeneration Improves the LLM's Causal Reasoning Ability",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11227-025-07583-2",
+        "title": "Improving zero-shot chain-of-thought reasoning across languages with rectification and self-optimization prompting",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icassp49660.2025.10889273",
+        "title": "Step-by-Step Correction of LLM-based Math Word Problems Solutions",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.patter.2025.101370",
+        "title": "Toward large reasoning models: A survey of reinforced reasoning with large language models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/scored68498.2025.11399166",
+        "title": "Tractable Asymmetric Verification for Large Language Models via Deterministic Replicability",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s44443-025-00353-3",
+        "title": "Adaptive heterogeneous multi-agent debate for enhanced educational and factual reasoning in large language models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11704-025-50442-9",
+        "title": "Trustworthy evaluation of large language models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s42256-026-01188-x",
+        "title": "A large-scale randomized study of large language model feedback in peer review",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/s41557-025-01865-1",
+        "title": "Are large language models superhuman chemists?",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41557-025-01815-x",
+        "title": "A framework for evaluating the chemical knowledge and reasoning abilities of large language models against the expertise of chemists",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41746-025-01963-x",
+        "title": "The evaluation illusion of large language models in medicine",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/ase63991.2025.00392",
+        "title": "Understanding Uncertainty In LLMs",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icra55743.2025.11128028",
+        "title": "Self-Corrective Task Planning by Inverse Prompting with Large Language Models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s42256-026-01345-2",
+        "title": "Multi-large language model systems exhibit robust semantic collapse",
+        "year": 2026
+      },
+      {
+        "doi": "10.1109/icsc59802.2024.00023",
+        "title": "Stable or Shaky? The Semantics of ChatGPT’s Behavior Under Repeated Queries",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/ijcnn60899.2024.10651158",
+        "title": "Multi-Model Consistency for LLMs’ Evaluation",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Large language models cannot self-correct their reasoning without external feedback",
+      "Large language models cannot self-correct reasoning yet intrinsic self-correction degrades performance",
+      "self-consistency repeated sampling majority voting improves chain-of-thought reasoning reliability in language models",
+      "process reward models and verifiers for detecting errors in step-by-step mathematical reasoning of language models",
+      "scaling test-time compute with repeated sampling and verifier-based search improves reasoning accuracy of large language models",
+      "multi-agent debate and independent cross-model verification improve factuality and reasoning reliability of language models",
+      "reward hacking and gaming of verifiers in reinforcement learning trained reasoning models",
+      "how accurately can large language models detect errors in their own chains of reasoning and estimate the probability that their answers are correct",
+      "reliability and bias of LLM-as-a-judge evaluators including position bias and self-preference when scoring model outputs",
+      "limitations of self-consistency majority voting: consensus among sampled reasoning paths does not guarantee correctness",
+      "process supervision versus outcome supervision for training verifiers to solve math word problems improves reliability of reasoning",
+      "chain-of-thought explanations are not faithful to the model's actual reasoning and are biased by suggested answers in the prompt",
+      "verbalized confidence of large language models is poorly calibrated and overconfident on reasoning tasks",
+      "independent verification of LLM-generated scientific claims and citations reveals fabricated references and unsupported statements",
+      "do language models abandon correct answers when challenged by user pushback and sycophancy degrades reliability of reasoning",
+      "nondeterminism and run-to-run variability of large language model outputs even at zero temperature affects reproducibility of evaluations",
+      "systematic evaluation of self-correction prompting across tasks and model families finds limited and inconsistent accuracy gains",
+      "measuring answer consistency and test-retest reliability of large language model reasoning across repeated identical prompts and paraphrases"
+    ],
+    "question": "Find relevant peer-reviewed studies and reputable preprints on evaluating the reliability of AI reasoning systems, including feedback, self-correction, repeated attempts, controlled experiments, and independent verification, published through December 2026.\n\nReturn a numbered bibliography (1, 2, 3, …). For each study include:\n• Full citation, authors, title, year and venue.\n• DOI or arXiv identifier and verified primary-source link.\n• Link to the accessible full-text PDF, if available.\n• Brief description of the methodology, control conditions, metrics, main quantitative findings, and limitations.\n• Links to available code, datasets or supplementary materials.\n\nSeparate directly relevant experimental studies from related methodological and theoretical work. Remove duplicates and distinguish preprints from peer-reviewed publications. Include all substantively relevant results rather than an arbitrary number. Do not invent references. Where permitted, provide one downloadable archive of open-access paper PDFs and a machine-readable bibliography in CSV or BibTeX format. If an archive cannot be created, provide the individual verified links.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/find-relevant-peer-reviewed-studies-2c30448e"
+  },
   "/first-psychotic-episode-a62f0198": {
     "answered_at_utc": "2026-12-28T08:39:51.282Z",
     "first_seen_utc": "2026-12-28T11:37:04Z",
