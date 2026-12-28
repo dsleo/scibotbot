@@ -1470,6 +1470,87 @@
     ],
     "url": "https://sci-bot.ru/development-and-evaluation-of-a-66f1f9ea"
   },
+  "/development-and-evaluation-of-a-fa3dcbf2": {
+    "answered_at_utc": "2026-12-28T17:22:02.308Z",
+    "first_seen_utc": "2026-12-28T17:24:57Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/iccit64611.2024.11022387",
+        "title": "Interpretable Deep Learning Approaches for Reliable GI Image Classification: A Study with the HyperKvasir Dataset",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11760-025-04841-x",
+        "title": "Robust, explainable, and statistically validated gastrointestinal image analysis using modern deep learning architectures",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ijmedinf.2023.105142",
+        "title": "Deep learning-based prediction model for diagnosing gastrointestinal diseases using endoscopy images",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11517-024-03203-y",
+        "title": "A review of deep learning methods for gastrointestinal diseases classification applied in computer-aided diagnosis system",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41597-020-00622-y",
+        "title": "HyperKvasir, a comprehensive multi-class image and video dataset for gastrointestinal endoscopy",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/tim.2024.3374285",
+        "title": "Attention Mechanism Guided SE + ResNet-H Model for Gastrointestinal Endoscopy Image Classification",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11831-023-09951-8",
+        "title": "A Comprehensive Analysis of Deep Learning-Based Approaches for the Prediction of Gastrointestinal Diseases Using Multi-class Endoscopy Images",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11548-025-03441-x",
+        "title": "DivGI: delve into digestive endoscopy image classification",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.media.2024.103157",
+        "title": "Robustness evaluation of deep neural networks for endoscopic image analysis: Insights and strategies",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10278-023-00844-7",
+        "title": "Public Imaging Datasets of Gastrointestinal Endoscopy for Artificial Intelligence: a Review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s12204-023-2671-2",
+        "title": "Real-Time Lightweight Convolutional Neural Network for Polyp Detection in Endoscope Images",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/mercon.2019.8818929",
+        "title": "GI-Net: Anomalies Classification in Gastrointestinal Tract through Endoscopic Imagery with Deep Learning",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "Deep learning classification of gastrointestinal lesions using the HyperKvasir dataset",
+      "ResNet18 transfer learning for endoscopic image classification of polyps and anatomical landmarks",
+      "HyperKvasir, a comprehensive multi-class image and video dataset for gastrointestinal endoscopy",
+      "ResNet18 convolutional neural network for automated detection of gastrointestinal abnormalities endoscopy accuracy",
+      "spurious correlations and artifacts as shortcut learning in endoscopic image classification deep learning",
+      "ResNet18 DenseNet201 VGG16 as feature extractors with global average pooling for eight-class gastrointestinal disease classification"
+    ],
+    "question": "Development and Evaluation of a Machine Learning-Based System for Automated Detection and Classification of Gastrointestinal Lesions in Endoscopic Images [ use HyperKvasir + ResNet18 ]",
+    "topics": [
+      "Biomedicine",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/development-and-evaluation-of-a-fa3dcbf2"
+  },
   "/do-you-know-which-is-b2a75ae1": {
     "answered_at_utc": "2026-12-28T08:43:22.648Z",
     "first_seen_utc": "2026-12-28T11:53:33Z",
