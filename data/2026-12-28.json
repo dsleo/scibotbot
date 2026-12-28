@@ -8442,6 +8442,78 @@
     ],
     "url": "https://sci-bot.ru/which-cities-20000-to-150000-a09de95b"
   },
+  "/who-was-linus-torvalds-1ebb8f8e": {
+    "answered_at_utc": "2026-12-28T14:17:52.335Z",
+    "first_seen_utc": "2026-12-28T14:24:04Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/52.714831",
+        "title": "Linux, open source, and software's future",
+        "year": 1998
+      },
+      {
+        "doi": "10.1145/1131322.1131325",
+        "title": "A study of the Linux kernel evolution",
+        "year": 2006
+      },
+      {
+        "doi": "10.1109/icsm.2000.883030",
+        "title": "Evolution in open source software: a case study",
+        "year": 2000
+      },
+      {
+        "doi": "10.1049/ir:19990308",
+        "title": "Liberte, fraternite and Linux",
+        "year": 1999
+      },
+      {
+        "doi": "10.1109/msr.2015.66",
+        "title": "A Dataset of the Activity of the Git Super-repository of Linux in 2012",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/ms.2012.61",
+        "title": "Git",
+        "year": 2012
+      },
+      {
+        "doi": "10.1145/3194124.3194132",
+        "title": "Lessons learned from the linux kernel",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/semotion.2019.00011",
+        "title": "A Longitudinal Study on the Maintainers' Sentiment of a Large Scale Open Source Ecosystem",
+        "year": 2019
+      },
+      {
+        "doi": "10.1145/2957792.2957801",
+        "title": "Differentiating Communication Styles of Leaders on the Linux Kernel Mailing List",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/mspec.2014.6729389",
+        "title": "Who's writing Linux? [Data Flow]",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/s0048-7333(03)00047-7",
+        "title": "Motivation of software developers in Open Source projects: an Internet-based survey of contributors to the Linux kernel",
+        "year": 2003
+      }
+    ],
+    "queries": [
+      "Who is Linus Torvalds and what was his role in creating the Linux kernel and leading open source software development?",
+      "Linus Torvalds created the Git distributed version control system in 2005 for managing Linux kernel development",
+      "How does Linus Torvalds lead and govern the Linux kernel developer community as its central maintainer and gatekeeper of code contributions?"
+    ],
+    "question": "Who was Linus Torvalds?",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/who-was-linus-torvalds-1ebb8f8e"
+  },
   "/write-a-publication-quality-related-f7bb429a": {
     "answered_at_utc": "2026-12-28T03:55:34.014Z",
     "first_seen_utc": "2026-12-28T04:01:37Z",
