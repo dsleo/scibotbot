@@ -315,6 +315,83 @@
     ],
     "url": "https://sci-bot.ru/doppler-ultrasound-of-the-carotid-4f700096"
   },
+  "/explain-what-pareto-distribution-is-57460222": {
+    "answered_at_utc": "2026-12-28T02:31:07.958Z",
+    "first_seen_utc": "2026-12-28T02:31:13Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/00401706.1974.10489150",
+        "title": "Heavy-Tailed Distributions: Properties and Tests",
+        "year": 1974
+      },
+      {
+        "doi": "10.1068/a101363",
+        "title": "A Formulation of the Pareto Distribution",
+        "year": 1978
+      },
+      {
+        "doi": "10.1080/03610926.2018.1441418",
+        "title": "Exponentiated generalized Pareto distribution: Properties and applications towards extreme value theory",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/03610926.2018.1549253",
+        "title": "Extreme tail risk estimation with the generalized Pareto distribution under the peaks-over-threshold framework",
+        "year": 2018
+      },
+      {
+        "doi": "10.1257/jep.29.1.29",
+        "title": "Pareto and Piketty: The Macroeconomics of Top Income and Wealth Inequality",
+        "year": 2015
+      },
+      {
+        "doi": "10.1257/pandp.20181075",
+        "title": "Applying Generalized Pareto Curves to Inequality Analysis",
+        "year": 2018
+      },
+      {
+        "doi": "10.1137/070710111",
+        "title": "Power-Law Distributions in Empirical Data",
+        "year": 2009
+      },
+      {
+        "doi": "10.1140/epjb/e2007-00219-y",
+        "title": "Parameter estimation for power-law distributions by maximum likelihood methods",
+        "year": 2007
+      },
+      {
+        "doi": "10.1080/00107510500052444",
+        "title": "Power laws, Pareto distributions and Zipf's law",
+        "year": 2005
+      },
+      {
+        "doi": "10.1257/0002828043052303",
+        "title": "Gibrat's Law for (All) Cities",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/s0378-4371(02)01507-8",
+        "title": "The Pareto law of incomes—an explanation and an extension",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/j.econlet.2023.111492",
+        "title": "A simple theory of Pareto-distributed earnings",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "The Pareto distribution: definition, properties, and heavy tail behavior",
+      "Generalized Pareto distribution in peaks-over-threshold extreme value theory and its relation to the Pickands-Balkema-de Haan theorem",
+      "Pareto distribution of income and wealth: the Pareto exponent estimated from top incomes and its economic interpretation",
+      "Fitting power-law distributions to empirical data: maximum likelihood estimation of the scaling exponent and goodness of fit",
+      "Zipf's law for city population sizes and Gibrat's law generating a Pareto distribution with exponent one"
+    ],
+    "question": "explain what pareto distribution is",
+    "topics": [],
+    "url": "https://sci-bot.ru/explain-what-pareto-distribution-is-57460222"
+  },
   "/fais-une-fiche-denqute-complte-49dc03d2": {
     "answered_at_utc": "2026-12-28T00:15:19.479Z",
     "first_seen_utc": "2026-12-28T00:20:38Z",
