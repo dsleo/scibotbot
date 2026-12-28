@@ -11199,5 +11199,114 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/write-a-publication-quality-related-f7bb429a"
+  },
+  "/you-are-a-biomedical-research-704ce6cc": {
+    "answered_at_utc": "2026-12-28T18:33:22.054Z",
+    "first_seen_utc": "2026-12-28T18:35:48Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/s0278-6915(96)00123-8",
+        "title": "Analysis of the content of the diterpenes cafestol and kahweol in coffee brews",
+        "year": 1997
+      },
+      {
+        "doi": "10.1016/j.numecd.2025.103933",
+        "title": "Cafestol and kahweol concentrations in workplace machine coffee compared with conventional brewing methods",
+        "year": 2025
+      },
+      {
+        "doi": "10.1002/jsfa.8826",
+        "title": "How grinding level and brewing method (Espresso, American, Turkish) could affect the antioxidant activity and bioactive compounds in a coffee cup",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.clnu.2018.11.030",
+        "title": "A systematic review and a dose–response meta-analysis of coffee dose and nonalcoholic fatty liver disease",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.jhep.2012.07.014",
+        "title": "Regular coffee but not espresso drinking is protective against fibrosis in a cohort mainly composed of morbidly obese European women with NAFLD undergoing bariatric surgery",
+        "year": 2012
+      },
+      {
+        "doi": "10.3390/nu10010089",
+        "title": "Coffee Intake and Liver Steatosis: A Population Study in a Mediterranean Area",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.ajcnut.2025.01.017",
+        "title": "Coffee Consumption, Additive Use, and Risk of Type 2 Diabetes—Results from 3 Large Prospective United States Cohort Studies",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/ejcn.2012.68",
+        "title": "The effect of coffee consumption on serum lipids: a meta-analysis of randomized controlled trials",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.foodres.2014.01.020",
+        "title": "Neapolitan coffee brew chemical analysis in comparison to espresso, moka and American brews",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s10068-022-01100-4",
+        "title": "Impact of coffee preparation on total phenolic content in brewed coffee extracts and their contribution to the body’s antioxidant status",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.lwt.2020.109711",
+        "title": "The effects of roasting, milling, brewing and storage processes on the physicochemical properties of Turkish coffee",
+        "year": 2020
+      },
+      {
+        "doi": "10.3390/foods10061208",
+        "title": "Influence of Various Factors on Caffeine Content in Coffee Brews",
+        "year": 2021
+      },
+      {
+        "doi": "10.1177/1358863x13480258",
+        "title": "Consumption of a boiled Greek type of coffee is associated with improved endothelial function: The Ikaria Study",
+        "year": 2013
+      },
+      {
+        "doi": "10.1177/2047487320914443",
+        "title": "Coffee consumption and mortality from cardiovascular diseases and total mortality: Does the brewing method matter?",
+        "year": 2020
+      },
+      {
+        "doi": "10.1093/ajcn/65.2.519",
+        "title": "Separate effects of the coffee diterpenes cafestol and kahweol on serum lipids and liver aminotransferases",
+        "year": 1997
+      },
+      {
+        "doi": "10.1093/ije/25.3.513",
+        "title": "Italian Style Brewed Coffee: Effect on Serum Cholesterol in Young Men",
+        "year": 1996
+      },
+      {
+        "doi": "10.1016/j.jfca.2024.106929",
+        "title": "Cafestol and kahweol content in different specialty coffee brews: Exploration by NMR analysis and evaluation of brewing parameters",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Cafestol and kahweol content in Turkish coffee versus espresso and effect on serum cholesterol",
+      "Coffee brewing method and serum lipid levels meta-analysis boiled unfiltered filtered coffee",
+      "Total phenolic content and antioxidant capacity of Turkish coffee compared with espresso and Americano coffee brews",
+      "Coffee consumption and risk of metabolic dysfunction-associated steatotic liver disease: dose-response meta-analysis",
+      "espresso coffee consumption and liver stiffness fibrosis in Italian patients with fatty liver",
+      "Turkish coffee consumption and human health outcomes cardiovascular metabolic risk sugar",
+      "Comparison of phenolic composition and antioxidant properties of coffee brews prepared by different brewing methods Turkish coffee",
+      "caffeine content of espresso coffee served in coffee shops survey variability per 100 mL",
+      "Greek coffee consumption endothelial function cardiovascular health Ikaria boiled coffee"
+    ],
+    "question": "You are a biomedical research assistant. Using your search, read, and cite tools, conduct a structured evidence review comparing the health benefits of Turkish coffee and traditional Italian coffee (espresso/moka). Prioritize peer-reviewed human studies, systematic reviews, and meta-analyses. Address these questions: (1) Brewing and lipid effects: Turkish coffee is simmered unfiltered, while Italian espresso/moka is pressure-extracted. Compare cafestol and kahweol content and the resulting impact on serum cholesterol. Turkish/Greek coffee has been reported at ~3.9 mg cafestol per cup versus ~1.5 mg for Italian espresso. (2) Antioxidants and polyphenols: Compare total phenolic content and antioxidant capacity. Note conflicting findings: one study reported American > Turkish > espresso per cup, with caffeine of 316, 112, and 64 mg respectively, while other work suggests Turkish coffee can have higher phenolic content than espresso in some contexts. (3) Caffeine: Compare per-serving and per-100 mL caffeine, and discuss implications for daily intake. (4) Metabolic and liver outcomes: Evaluate evidence linking Italian-style coffee to lower MASLD risk and whether Turkish coffee shows similar benefits. (5) Confounders: Account for added sugar (common in Turkish coffee), serving size, and bean type (Arabica vs. Robusta). Provide a balanced synthesis: highlight consensus, controversies, and research gaps. Structure the answer with clear headings and attach citations for each claim.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/you-are-a-biomedical-research-704ce6cc"
   }
 }
