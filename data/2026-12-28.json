@@ -2964,6 +2964,79 @@
     ],
     "url": "https://sci-bot.ru/edge-ai-for-micrococontrollers-in-ce6ef4ee"
   },
+  "/eigenvalue-ratio-test-for-the-8a44db86": {
+    "answered_at_utc": "2026-12-28T23:52:08.043Z",
+    "first_seen_utc": "2026-12-28T23:57:47Z",
+    "lang": "tr",
+    "papers": [
+      {
+        "doi": "10.3982/ecta8968",
+        "title": "Eigenvalue Ratio Test for the Number of Factors",
+        "year": 2013
+      },
+      {
+        "doi": "10.1080/03610926.2019.1710752",
+        "title": "A multi-step procedure to determine the number of factors in large approximate factor models",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/07474938.2025.2550364",
+        "title": "Robust determination for the number of factors in constrained approximate factor models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1198/jbes.2009.07239",
+        "title": "A Testing Procedure for Determining the Number of Factors in Approximate Factor Models With Large Datasets",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.csda.2017.03.005",
+        "title": "Transformed contribution ratio test for the number of factors in static approximate factor models",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/01621459.2024.2402565",
+        "title": "Robust Estimation for Number of Factors in High Dimensional Factor Modeling via Spearman Correlation Matrix",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.econlet.2016.04.026",
+        "title": "Robust determination for the number of common factors in the approximate factor models",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/01621459.2020.1825448",
+        "title": "Estimating Number of Factors by Adjusted Eigenvalues Thresholding",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/01621459.2017.1328359",
+        "title": "A Randomized Sequential Procedure to Determine the Number of Factors",
+        "year": 2018
+      },
+      {
+        "doi": "10.1162/rest_a_00043",
+        "title": "Determining the Number of Factors from Empirical Distribution of Eigenvalues",
+        "year": 2010
+      },
+      {
+        "doi": "10.1080/03610926.2020.1713376",
+        "title": "A criterion for the number of factors",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "Eigenvalue ratio test for the number of factors in factor models",
+      "Determining the number of factors in approximate factor models: comparison of estimators and criteria",
+      "estimating the number of factors by adjusted eigenvalue thresholds of random matrix"
+    ],
+    "question": "Eigenvalue ratio test for the number of factors",
+    "topics": [
+      "Mathematics",
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/eigenvalue-ratio-test-for-the-8a44db86"
+  },
   "/ethnography-of-making-illicit-material-f04dd253": {
     "answered_at_utc": "2026-12-28T12:43:04.850Z",
     "first_seen_utc": "2026-12-28T12:44:07Z",
@@ -11803,6 +11876,115 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/the-clinical-pathophysiology-of-atrial-23438f42"
+  },
+  "/the-duck-curve-for-energy-5d758bbd": {
+    "answered_at_utc": "2026-12-28T23:43:53.605Z",
+    "first_seen_utc": "2026-12-28T23:57:47Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.apenergy.2019.03.067",
+        "title": "Probabilistic duck curve in high PV penetration power system: Concept, modeling, and empirical analysis in China",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.jup.2021.101232",
+        "title": "The duck curve in a drying pond: The impact of rooftop PV on the Western Australian electricity market transition",
+        "year": 2021
+      },
+      {
+        "doi": "10.3390/en12183521",
+        "title": "Mitigation Strategy for Duck Curve in High Photovoltaic Penetration Power System Using Concentrating Solar Power Station",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.isci.2020.101554",
+        "title": "Business Models and Profitability of Energy Storage",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.enpol.2020.111938",
+        "title": "A techno-economic assessment of battery business models in the UK electricity market",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41560-025-01928-0",
+        "title": "Negative pricing increases electricity use but challenges grid stability",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.enpol.2020.112010",
+        "title": "Missing incentives for flexibility in wholesale electricity markets",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.rser.2020.110702",
+        "title": "Aggregator’s business models in residential and service sectors: A review of operational and financial aspects",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.enconman.2020.113783",
+        "title": "Business cases of aggregated flexibilities in multiple electricity markets in a European market design",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.apenergy.2024.123627",
+        "title": "Hydrogen production to combat power surpluses in hybrid hydro–wind–photovoltaic power systems",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.joule.2023.05.014",
+        "title": "The role of electricity market design for energy storage in cost-efficient decarbonization",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.rser.2024.114643",
+        "title": "The demand-side flexibility in liberalised power market: A review of current market design and objectives",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.xcrp.2023.101287",
+        "title": "Strategies for beneficial electric vehicle charging to reduce peak electricity demand and store solar energy",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.egyr.2021.07.038",
+        "title": "Analyses of duck curve phenomena potential in polish PV prosumer households’ installations",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.est.2023.108464",
+        "title": "The cost-competitiveness of concentrated solar power with thermal energy storage in power systems with high solar penetration levels",
+        "year": 2023
+      },
+      {
+        "doi": "10.1049/iet-rpg.2014.0101",
+        "title": "Market value of solar power: Is photovoltaics cost‐competitive?",
+        "year": 2015
+      },
+      {
+        "doi": "10.2139/ssrn.3844751",
+        "title": "Large-scale Battery Storage, Short-term Market Outcomes, and Arbitrage",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "The duck curve in power systems: causes, impacts and mitigation strategies with high solar photovoltaic penetration",
+      "Revenue stacking and business models for battery energy storage providing arbitrage on the duck curve and ancillary services",
+      "Negative electricity prices caused by solar overgeneration and how flexibility is valued in wholesale markets",
+      "Virtual power plant aggregator business model revenue from residential batteries and flexible demand in electricity markets",
+      "Flexibility value of grid-scale battery storage performing energy arbitrage and peak shaving in a high solar photovoltaic system techno-economic analysis",
+      "Electrolysis hydrogen production as flexible load absorbing surplus solar generation during midday overgeneration and its economics",
+      "Market design for pricing flexibility ramping products and ancillary services in power systems with high solar shares",
+      "Electric vehicle smart charging flexibility to absorb midday solar surplus and reduce evening ramping needs",
+      "Economic value of flexibility for arbitraging the midday solar trough and evening peak price spread in California"
+    ],
+    "question": "The duck curve for energy generation and consumption; how can this be monetized?",
+    "topics": [
+      "Economics",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/the-duck-curve-for-energy-5d758bbd"
   },
   "/there-are-coin-counting-kiosks-879aa7d3": {
     "answered_at_utc": "2026-12-28T14:35:50.987Z",
