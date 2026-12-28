@@ -7720,6 +7720,96 @@
     ],
     "url": "https://sci-bot.ru/recent-papers-2025-2027-about-2bd2799d"
   },
+  "/recherche-bibliographique-complmentairedrx-et-magntisme-406e06d1": {
+    "answered_at_utc": "2026-12-28T15:47:59.781Z",
+    "first_seen_utc": "2026-12-28T15:54:24Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1080/00150190108008577",
+        "title": "Preparation and annealing process of Y3Fe5O12by sol-gel method",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/j.materresbull.2018.04.010",
+        "title": "Synthesis and magnetic properties of nanocrystalline Gd3Fe5O12 and GdFeO3 powders prepared by sol–gel auto-combustion method",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/09500830500038092",
+        "title": "Ferrimagnetic order in the mixed garnet (Y1−xGdx)3Fe5O12",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.jmmm.2016.09.041",
+        "title": "Magnetic nanosized rare earth iron garnets R3Fe5O12: Sol–gel fabrication, characterization and reinspection",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/0038-1098(86)90865-3",
+        "title": "Temperature dependence of lattice parameter of Gd3Fe5O12 in the vicinity of the compensation point",
+        "year": 1986
+      },
+      {
+        "doi": "10.1063/1.2749404",
+        "title": "Magnetic and structural properties of spin-reorientation transitions in orthoferrites",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/0031-9163(66)90649-4",
+        "title": "Magnetic properties of YFeO3",
+        "year": 1966
+      },
+      {
+        "doi": "10.1016/j.jmmm.2017.12.013",
+        "title": "Effects of isovalent substitution on structural and magnetic properties of nanocrystalline Y3−xGdxFe5O12 (0 ≤ x ≤ 3) garnets",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/00194506.2025.2471412",
+        "title": "Variations in magnetic behaviour of ferrimagnetic nanoparticles with temperature",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/0022-3697(60)90115-3",
+        "title": "Etude paramagnetique des ferrites dýttrium et de terres rares de formule 5Fe2O3 · 3M2O3",
+        "year": 1960
+      },
+      {
+        "doi": "10.1063/1.1742747",
+        "title": "Magnetic Properties of a Gadolinium Orthoferrite, GdFeO3, Crystal",
+        "year": 1956
+      },
+      {
+        "doi": "10.1016/0038-1098(74)90818-7",
+        "title": "Dipolar interactions in rare earth orthoferrites part I: YFeO3 and HoFeO3",
+        "year": 1974
+      },
+      {
+        "doi": "10.1016/0304-8853(80)90475-8",
+        "title": "NMR observation of the spin structure and field induced spin reorientation in YFeO3",
+        "year": 1980
+      }
+    ],
+    "queries": [
+      "Protocole de synthèse sol-gel des grenats de fer Y3Fe5O12 et Gd3Fe5O12 avec rampe de chauffage, palier de recuit et atmosphère contrôlée",
+      "Température de Curie et température de compensation du grenat de gadolinium Gd3Fe5O12 et du grenat mixte Y2GdFe5O12 mesurées par aimantation",
+      "Loi de Curie-Weiss dans Y3Fe5O12 et Gd3Fe5O12 constante de Curie et température paramagnétique de Curie-Weiss mesurées par SQUID",
+      "Température de Néel du GdFeO3 et du YFeO3 orthoferrites antiferromagnétiques transition spin-reorientation mesurée par diffraction neutronique",
+      "Température de Néel du YFeO3 et du GdFeO3 déterminée par magnétométrie et diffraction neutronique, ordre antiferromagnétique faiblement incliné",
+      "Affinement Rietveld de la structure cristalline des grenats mixtes GdY2Fe5O12 et Y3-xGdxFe5O12 et évolution du paramètre de maille cubique avec le taux de gadolinium",
+      "moment magnétique effectif et température de Curie-Weiss négative obtenus par ajustement de la loi de Curie-Weiss dans les grenats de fer de terres rares nanoparticules",
+      "Susceptibilité magnétique paramagnétique au-dessus de la température de Curie du grenat de fer d'yttrium et de gadolinium, constante de Curie molaire et température paramagnétique",
+      "Propriétés magnétiques des orthoferrites de gadolinium et d'yttrium: température d'ordre antiferromagnétique du sous-réseau de fer mesurée par thermogravimétrie magnétique et diffraction neutronique",
+      "Structure magnétique de YFeO3 déterminée par diffraction neutronique avec température de Néel et moment magnétique ordonné du fer"
+    ],
+    "question": "Recherche bibliographique complémentaire(DRX et magnétisme des grenats de fer). Ne répète pas les généralités déjà obtenues (YIG ferrimagnétique, rôle des sous-réseaux, voies sol-gel/hydrothermales). Composés: Y₃Fe₅O₁₂ (YIG); Gd₃Fe₅O₁₂ (GdIG); Y₂GdFe₅O₁₂, aussi écrit GdY₂Fe₅O₁₂, Y₃₋ₓGdₓFe₅O₁₂ (x=1) ou (Y₁₋ᵧGdᵧ)₃Fe₅O₁₂ (y=1/3). Attention aux notations: dans Y₃₋ₓGdₓ, GdIG correspond à x=3, pas x=1; dans (Y₁₋ᵧGdᵧ)₃, GdIG correspond à y=1. Fais 10 recherches maximum, avec des valeurs chiffrées et leur source exacte, pas des résumés:\n1. Cycles sol-gel publiés pour chacune des trois compositions: précurseurs, rampe (°C/min), palier (T, durée), atmosphère, refroidissement, pastillage, phase obtenue. Écris « rampe non renseignée » si absente.\n2. Températures chiffrées: TC (ferrimagnétique→paramagnétique) et Tcomp de YIG, GdIG et Y₂GdFe₅O₁₂; TN (antiferromagnétique→paramagnétique) de GdFeO₃ et YFeO₃; méthode expérimentale et référence. Si Tcomp dépend de x, donne Tcomp(x) et la convention de x.\n3. Constante de Curie C et θCW (loi de Curie–Weiss); définition exacte de ω si une source l'emploie, et dis-le si aucune ne le fait. Sépare θCW de TC et de Tcomp.\n4. μeff, moment de saturation (μB/f.u.) et Ms (emu/g ou A·m²/kg), en séparant mesuré et calculé, avec T, champ, et Hc/Mr si mesurés.\n5. CIF ou affinement structural expérimental de Y₂GdFe₅O₁₂; sinon courbe de maille a(x).\nPour chaque valeur: auteurs, année, DOI, page/table/figure; signale les textes non accessibles. Aucune valeur inventée ni empruntée à une composition voisine; écris « non trouvé » si absent.",
+    "topics": [
+      "Physics",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/recherche-bibliographique-complmentairedrx-et-magntisme-406e06d1"
+  },
   "/research-on-trading-bots-24e9501c": {
     "answered_at_utc": "2026-12-28T05:26:34.253Z",
     "first_seen_utc": "2026-12-28T05:33:10Z",
