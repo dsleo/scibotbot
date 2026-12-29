@@ -4031,6 +4031,92 @@
     ],
     "url": "https://sci-bot.ru/odontosection-root-separation-technique-ff20ace8"
   },
+  "/outdoor-ambient-air-purification-devices-6b0736cd": {
+    "answered_at_utc": "2026-12-29T12:40:17.671Z",
+    "first_seen_utc": "2026-12-29T12:50:07Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.scitotenv.2023.168671",
+        "title": "Application of roadside air purifiers in urban street canyons: A pilot-scale study in Hong Kong",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jenvman.2025.126263",
+        "title": "Filtration systems for particulate matter reduction in outdoor air: a review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/02786826.2024.2438811",
+        "title": "Assessment of ionization-type car air purifiers under actual driving conditions",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.scitotenv.2023.168786",
+        "title": "A systematic review and meta-analysis of field studies of portable air cleaners: Performance, user behavior, and by-product emissions",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/14733315.2024.2426399",
+        "title": "Airflow characteristics and pollution containment effectiveness of decentralized air purifiers under longitudinal ventilation in urban tunnels",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11270-023-06591-3",
+        "title": "Numerical Simulation and Optimisation of a New Air Purification System Based on CFD",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.envpol.2025.126310",
+        "title": "Air quality in a bus depot and a way of improving it: effect of using air purifiers",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.scs.2025.106633",
+        "title": "Passive barriers for improved air quality in pedestrian zones at adult and child breathing height",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/02786826.2025.2484244",
+        "title": "Field evaluation of low-cost particulate matter (PM) sensor instruments in indoor and outdoor environments: A university lecture hall and urban southeastern United States",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s13762-023-05335-4",
+        "title": "Exposure assessment of particulate matter during various construction activities in Kanpur City, India",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10661-024-12917-3",
+        "title": "Characterizing the distribution pattern of traffic-related air pollutants in near-road neighborhoods",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jweia.2010.12.005",
+        "title": "CFD modeling of pollution dispersion in a street canyon: Comparison between LES and RANS",
+        "year": 2011
+      }
+    ],
+    "queries": [
+      "Field performance of outdoor ambient air purification devices for reducing particulate matter in urban microenvironments",
+      "Computational fluid dynamics simulation of clean air delivery and pollutant reduction zone around outdoor air purifiers in street canyon",
+      "Field measurements of PM2.5 concentration reduction downwind of a mobile outdoor air purifier at different distances",
+      "mobile ambient air cleaner ionization and filtration performance evaluation at campus and construction site in Mumbai India",
+      "Field campaign evaluation of large outdoor air purification tower and its effect on urban particulate matter concentrations",
+      "RANS CFD passive scalar tracer analysis of clean air dispersion emitted from an outdoor air purifier under low wind conditions",
+      "Influence of wind speed and atmospheric stability on the effectiveness of local roadside air pollution mitigation measures",
+      "Particulate matter exposure at construction sites in Indian cities and effectiveness of dust control measures",
+      "Wind tunnel and field validation of near-field pollutant capture by a local air cleaning device in open outdoor space",
+      "Air purifiers installed at bus stops to reduce pedestrian exposure to traffic-related particulate matter",
+      "Decay of traffic-related particle concentrations with downwind distance from the road and implications for pedestrian exposure"
+    ],
+    "question": "Outdoor ambient air purification devices have been proposed as local interventions for reducing particulate exposure in specific urban microenvironments, but their field performance is strongly influenced by atmospheric transport and surrounding geometry. This study evaluates a mobile hybrid ambient air purification device (maAC) at an open institutional campus and a semi-enclosed construction-site microenvironment at the Indian Institute of Technology Bombay, India. The device combines ionization and filtration stages and discharges treated air through eight radially arranged fan outlets at approximately breathing height. Field measurements were made at downwind distances of 1, 3, 5 and 10 m, and the measured device-on concentrations were compared with device-off/background conditions. The reported PM2.5 reductions at the open site were 69 ± 8%, 61 ± 5%, 28 ± 3% and 13 ± 8%, respectively; corresponding reductions at the semi-enclosed site were 78 ± 8%, 68 ± 6%, 42 ± 6% and 25 ± 5%. A steady Reynolds-averaged Navier–Stokes model with passive-scalar transport was used to examine the spatial distribution of the discharged clean-air tracer under a low-wind condition. The reported CFD tracer fractions at the same distances were 76%, 44%, 38% and 22% for the open configuration and 80%, 56%, 41% and 28% for the semi-enclosed configuration. Both field and numerical results indicate a decrease in the local reduction effect with increasing distance, although the magnitude and spatial decay predicted by CFD do not consistently reproduce the field observations. The findings demonstrate the importance of reporting outdoor-device performance as a distance-, site- and meteorology-dependent field outcome, rather than relying solely on device-intrinsic filtration efficiency or a single CFD-derived reduction-zone boundary.",
+    "topics": [
+      "Earth science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/outdoor-ambient-air-purification-devices-6b0736cd"
+  },
   "/please-tell-me-how-to-55fa8f3a": {
     "answered_at_utc": "2026-12-29T11:30:31.269Z",
     "first_seen_utc": "2026-12-29T11:42:12Z",
