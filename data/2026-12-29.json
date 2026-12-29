@@ -8809,6 +8809,106 @@
     ],
     "url": "https://sci-bot.ru/state-of-the-art-of-1f23d05a"
   },
+  "/stringtie-rna-pangenome-plants-97ea03a1": {
+    "answered_at_utc": "2026-12-29T18:39:24.264Z",
+    "first_seen_utc": "2026-12-29T18:47:30Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/nbt.3122",
+        "title": "StringTie enables improved reconstruction of a transcriptome from RNA-seq reads",
+        "year": 2015
+      },
+      {
+        "doi": "10.1186/s13059-019-1910-1",
+        "title": "Transcriptome assembly from long-read RNA-seq alignments with StringTie2",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/978-1-0716-2429-6_9",
+        "title": "Pangenome Analysis of Plant Transcripts and Coding Sequences",
+        "year": 2022
+      },
+      {
+        "doi": "10.1038/s41592-022-01731-9",
+        "title": "Haplotype-aware pantranscriptome analyses using spliced pangenome graphs",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41576-024-00691-4",
+        "title": "Plant pangenomes for crop improvement, biodiversity and evolution",
+        "year": 2024
+      },
+      {
+        "doi": "10.1093/gbe/evae081",
+        "title": "Technological Development and Advances for Constructing and Analyzing Plant Pangenomes",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.pbi.2026.102859",
+        "title": "Plant genome assembly and annotation",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/978-1-0716-1822-6_5",
+        "title": "RNA-Seq Data Analysis Pipeline for Plants: Transcriptome Assembly, Alignment, and Differential Expression Analysis",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.pbi.2019.12.005",
+        "title": "Plant pangenomics: approaches, applications and advancements",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.xplc.2024.101190",
+        "title": "Pangenome and pantranscriptome as the new reference for gene-family characterization: A case study of basic helix-loop-helix (bHLH) genes in barley",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s13258-023-01458-7",
+        "title": "StringFix: an annotation-guided transcriptome assembler improves the recovery of amino acid sequences from RNA-Seq reads",
+        "year": 2023
+      },
+      {
+        "doi": "10.1089/cmb.2019.0286",
+        "title": "More Accurate Transcript Assembly via Parameter Advising",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41467-025-64046-1",
+        "title": "De novo annotation reveals transcriptomic complexity across the hexaploid wheat pan-genome",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41588-024-02069-y",
+        "title": "A barley pan-transcriptome reveals layers of genotype-dependent transcriptional complexity",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/gigascience/giy093",
+        "title": "Leveraging multiple transcriptome assembly methods for improved gene structure annotation",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "StringTie transcript assembly for plant pangenome annotation of novel genes",
+      "annotating plant pangenome gene models using RNA-seq and StringTie to identify presence absence variation and novel genes",
+      "using RNA-seq transcript evidence assembled with StringTie to improve gene annotation in plant genomes",
+      "discovering novel transcripts in plant pangenome accessions with StringTie transcriptome assembly and comparing to reference annotation",
+      "genome annotation pipeline for plant genomes combining RNA-seq transcript alignments assembled with StringTie and ab initio gene prediction",
+      "tomato pangenome uncovers new genes and rare allele regulating fruit flavor annotated with RNA-seq",
+      "pantranscriptome analysis in crops mapping RNA-seq reads to pangenome graph to detect transcripts from non-reference genes",
+      "barley pangenome 20 genomes annotation with RNA-seq transcriptome data novel genes accession-specific",
+      "transcriptional landscape of polyploid wheat pan-transcriptome assembled with StringTie across tissues and cultivars",
+      "combining Iso-Seq long reads and short-read StringTie assemblies to annotate genes in multiple plant genome assemblies with Mikado"
+    ],
+    "question": "StringTie RNA Pangenome PLants",
+    "topics": [
+      "Biomedicine",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/stringtie-rna-pangenome-plants-97ea03a1"
+  },
   "/tell-me-journal-about-dynamic-814e48bf": {
     "answered_at_utc": "2026-12-29T06:03:35.880Z",
     "first_seen_utc": "2026-12-29T06:09:02Z",
