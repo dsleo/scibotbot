@@ -1507,6 +1507,186 @@
     ],
     "url": "https://sci-bot.ru/find-relevant-peer-reviewed-studies-84918a18"
   },
+  "/from-gnu-to-linux-how-509a3e4f": {
+    "answered_at_utc": "2026-12-29T09:28:14.573Z",
+    "first_seen_utc": "2026-12-29T09:29:23Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/icsm.2006.68",
+        "title": "The Free Software Movement and the GNU/Linux Operating System",
+        "year": 2006
+      },
+      {
+        "doi": "10.1109/icsm.2000.883030",
+        "title": "Evolution in open source software: a case study",
+        "year": 2000
+      },
+      {
+        "doi": "10.1049/ir:20010305",
+        "title": "Embedding Linux",
+        "year": 2001
+      },
+      {
+        "doi": "10.1002/asi.21039",
+        "title": "Impact of license choice on Open Source Software development activity",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.tele.2004.06.008",
+        "title": "The impact of free and open source licensing on operating system software markets",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.technovation.2025.103325",
+        "title": "Is there collaboration in open collaboration? The role of producers and corporate users in Open Source software development",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/hicss.2001.926525",
+        "title": "Proprietary vs. open standards in the network era: an examination of the Linux phenomenon",
+        "year": null
+      },
+      {
+        "doi": "10.1126/science.282.5396.1976",
+        "title": "From Army of Hackers, an Upstart Operating System",
+        "year": 1998
+      },
+      {
+        "doi": "10.1145/3102980.3103008",
+        "title": "Will Serverless End the Dominance of Linux in the Cloud?",
+        "year": 2017
+      },
+      {
+        "doi": "10.1287/orsc.14.6.633.24866",
+        "title": "From a Firm-Based to a Community-Based Model of Knowledge Creation: The Case of the Linux Kernel Development",
+        "year": 2003
+      },
+      {
+        "doi": "10.1145/3377811.3380920",
+        "title": "Scaling open source communities",
+        "year": 2020
+      },
+      {
+        "doi": "10.4018/jkss.2010070102",
+        "title": "A Collective-Intelligence View on the Linux Kernel Developer Community",
+        "year": 2010
+      },
+      {
+        "doi": "10.1109/icsm.2012.6405339",
+        "title": "Adapting Linux for mobile platforms: An empirical study of Android",
+        "year": 2012
+      },
+      {
+        "doi": "10.1109/mdso.2004.28",
+        "title": "Survey: Embedded Linux Ahead of the Pack",
+        "year": 2004
+      }
+    ],
+    "queries": [
+      "How did the GNU project and the Linux kernel combine to form a free operating system?",
+      "The role of the GNU General Public License and copyleft in free and open source software development",
+      "How did Linux become dominant in servers, cloud computing and supercomputers?",
+      "Governance and maintainership structure of the Linux kernel development community",
+      "Adoption of Linux in embedded systems and mobile devices like Android"
+    ],
+    "question": "From GNU to Linux: How a Volunteer Movement Became Global Infrastructure",
+    "topics": [
+      "Computer science",
+      "History"
+    ],
+    "url": "https://sci-bot.ru/from-gnu-to-linux-how-509a3e4f"
+  },
+  "/how-do-current-velocity-and-adfeddf1": {
+    "answered_at_utc": "2026-12-29T09:24:25.193Z",
+    "first_seen_utc": "2026-12-29T09:29:23Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1029/2018wr023112",
+        "title": "Flow, Flux, and Feeding in Freshwater Mussels",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/s0022-0981(01)00285-4",
+        "title": "The effects of velocity and seston concentration on the exhalant siphon area, valve gape and filtration rate of the mussel Mytilus edulis",
+        "year": 2001
+      },
+      {
+        "doi": "10.2983/035.033.0214",
+        "title": "Clearance Rate of Mytilus Edulis (L.) as a Function of Current Velocity and Mussel Aggregation",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.jembe.2008.01.017",
+        "title": "Does skimming flow reduce population growth in horse mussels?",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.aquaculture.2012.09.030",
+        "title": "Incorporation of salmon fish feed and feces components in mussels (Mytilus edulis): Implications for integrated multi-trophic aquaculture in cool-temperate North Atlantic waters",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.aquaculture.2011.01.045",
+        "title": "Feeding activity of mussels (Mytilus edulis) held in the field at an integrated multi-trophic aquaculture (IMTA) site (Salmo salar) and exposed to fish food in the laboratory",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.ecolind.2014.09.030",
+        "title": "Availability and utilization of waste fish feed by mussels Mytilus edulis in a commercial integrated multi-trophic aquaculture (IMTA) system: A multi-indicator assessment approach",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.jenvman.2017.06.029",
+        "title": "Mussels do not directly assimilate fish farm wastes: Shifting the rationale of integrated multi-trophic aquaculture to a broader scale",
+        "year": 2017
+      },
+      {
+        "doi": "10.4319/lo.1994.39.7.1755",
+        "title": "Flume experiments on food supply to the blue mussel Mytilus edulis L. as a function of boundary‐layerflow",
+        "year": 1994
+      },
+      {
+        "doi": "10.2983/035.033.0125",
+        "title": "The Effects of Ambient and Aquaculture Structure Hydrodynamics on the Food Supply and Demand of Mussel Rafts",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/s0990-7440(00)86639-5",
+        "title": "Clearance rate responses of Mediterranean mussels, Mytilus galloprovincialis, to variations in the flow, water temperature, food quality and quantity",
+        "year": 1999
+      },
+      {
+        "doi": "10.1093/icesjms/fsw027",
+        "title": "Near- and far-field dispersal modelling of organic waste from Atlantic salmon aquaculture in fjord systems",
+        "year": 2016
+      },
+      {
+        "doi": "10.1029/2020wr027983",
+        "title": "Flow and Entrainment Mechanisms Around a Freshwater Mussel Aligned With the Incoming Flow",
+        "year": 2020
+      },
+      {
+        "doi": "10.1139/f84-200",
+        "title": "Importance to Mussels of the Benthic Boundary Layer",
+        "year": 1984
+      }
+    ],
+    "queries": [
+      "How do current velocity and flow direction influence mussel exposure to fish-derived particles and their growth?",
+      "Mussels feeding on fish farm waste organic particles and how current velocity and direction affect their growth",
+      "Integrated multi-trophic aquaculture mussels fed on fish waste particles growth and depletion of organic particles by currents",
+      "Seston depletion and food limitation to mussels at different current velocities and flow direction in a flume",
+      "Modelling dispersal of fish farm particulate waste and its capture by co-cultured mussels under currents"
+    ],
+    "question": "How do current velocity and direction influence mussel exposure to fish-derived particles and, consequently, their growth?\"",
+    "topics": [
+      "Earth science",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/how-do-current-velocity-and-adfeddf1"
+  },
   "/how-does-a-vasovagal-syncope-6263548e": {
     "answered_at_utc": "2026-12-29T09:10:22.555Z",
     "first_seen_utc": "2026-12-29T09:19:50Z",
