@@ -5658,6 +5658,64 @@
     ],
     "url": "https://sci-bot.ru/in-a-male-patient-with-d1f09248"
   },
+  "/in-under-1200-words-in-4ffabfd4": {
+    "answered_at_utc": "2026-12-29T18:56:06.517Z",
+    "first_seen_utc": "2026-12-29T18:56:54Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/acs.biochem.7b00526",
+        "title": "Solution and Solid-State Nuclear Magnetic Resonance Structural Investigations of the Antimicrobial Designer Peptide GL13K in Membranes",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.bbamem.2013.05.027",
+        "title": "Membrane selectivity and biophysical studies of the antimicrobial peptide GL13K",
+        "year": 2013
+      },
+      {
+        "doi": "10.1128/aac.00311-13",
+        "title": "Antimicrobial Peptide GL13K Is Effective in Reducing Biofilms of Pseudomonas aeruginosa",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.peptides.2012.03.017",
+        "title": "Lysine substitutions convert a bacterial-agglutinating peptide into a bactericidal peptide that retains anti-lipopolysaccharide activity and low hemolytic activity",
+        "year": 2012
+      },
+      {
+        "doi": "10.1371/journal.pone.0194900",
+        "title": "A D-enantiomer of the antimicrobial peptide GL13K evades antimicrobial resistance in the Gram positive bacteria Enterococcus faecalis and Streptococcus gordonii",
+        "year": 2018
+      },
+      {
+        "doi": "10.1002/psc.3299",
+        "title": "Interactions of two enantiomers of a designer antimicrobial peptide with structural components of the bacterial cell envelope",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.biochi.2009.01.002",
+        "title": "Membrane order perturbation in the presence of antimicrobial peptides by 2H solid-state NMR spectroscopy",
+        "year": 2009
+      },
+      {
+        "doi": "10.1007/s00249-006-0122-2",
+        "title": "Structure, dynamics and topology of membrane polypeptides by oriented 2H solid-state NMR spectroscopy",
+        "year": 2006
+      }
+    ],
+    "queries": [
+      "GL13K antimicrobial peptide structure and membrane interaction studied by NMR and circular dichroism",
+      "GL13K peptide kills Pseudomonas aeruginosa biofilms and shows antibacterial activity in vivo",
+      "recent studies of the GL13K antimicrobial peptide mechanism of action, stability and biomedical applications"
+    ],
+    "question": "In under 1200 words, in 10.1021/acs.biochem.7b00526, extract GL13K structure statistics, orientation/tilt angles, membrane-binding or activity values with errors and locations, plus deposition codes. Check internal consistency. Quote exact numbers; say not reported if absent.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/in-under-1200-words-in-4ffabfd4"
+  },
   "/integration-of-drone-and-low-8c63d986": {
     "answered_at_utc": "2026-12-29T03:37:46.219Z",
     "first_seen_utc": "2026-12-29T03:38:25Z",
@@ -9881,6 +9939,125 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/which-peer-reviewed-studies-have-f2e582c9"
+  },
+  "/which-published-studies-compare-two-3775504a": {
+    "answered_at_utc": "2026-12-29T18:48:21.048Z",
+    "first_seen_utc": "2026-12-29T18:56:54Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/ants63515.2024.10898254",
+        "title": "Lightweight Intrusion Detection System for IoT Environment through Compression Techniques",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s42835-025-02541-7",
+        "title": "Pipeline of Pruning, Knowledge Distillation, and Quantization for Model Compression",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/jiot.2023.3263487",
+        "title": "Two-Stage Distillation-Aware Compressed Models for Traffic Classification",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.asoc.2024.112118",
+        "title": "Lightweight intrusion detection model based on CNN and knowledge distillation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/edge62653.2024.00023",
+        "title": "Characterizing Deep Learning Model Compression with Post-Training Quantization on Accelerated Edge Devices",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.iot.2022.100670",
+        "title": "Energy consumption of on-device machine learning models for IoT intrusion detection",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/bigdata62323.2024.10825955",
+        "title": "TinyML for Cybersecurity: Deploying Optimized Deep Learning Models for On-Device Threat Detection on Resource-Constrained Devices",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/iccca66364.2025.11325358",
+        "title": "Mirai’s Nemesis: A Pareto-Optimal Lightweight NN for IoT Security",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10586-025-05597-2",
+        "title": "A knowledge distillation-based lightweight intrusion detection method for the Internet of Things",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/meet67398.2025.11335606",
+        "title": "A Lightweight Network Intrusion Detection System: Based on Pruned 1D-CNN-LSTM-Attention and Federated Learning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/incet61516.2024.10593457",
+        "title": "Leveraging CNNs, Quantization, and Random Forest for Edge Deployable Intrusion Detection Efficiency",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/bdcat63179.2024.00056",
+        "title": "Analysis of lightweight CNN-Based Intrusion Detection Models in IoT",
+        "year": 2024
+      },
+      {
+        "doi": "10.1186/s42400-023-00178-5",
+        "title": "Quantized autoencoder (QAE) intrusion detection system for anomaly detection in resource-constrained IoT devices using RT-IoT2022 dataset",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/jiot.2025.3533092",
+        "title": "A Novel Lightweight IoT Intrusion Detection Model Based on Self-Knowledge Distillation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10922-024-09892-y",
+        "title": "A Model of Encrypted Network Traffic Classification that Trades Off Accuracy and Efficiency",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jisa.2025.104186",
+        "title": "Lightweight representation learning for network traffic towards malicious traffic detection in edge devices",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/ijcnn60899.2024.10650873",
+        "title": "A Knowledge Distillation-Driven Lightweight CNN Model for Detecting Malicious Encrypted Network Traffic",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Comparing post-training quantization and pruning for compressing deep learning intrusion detection models on IoT devices",
+      "Model compression of network intrusion detection system using knowledge distillation and quantization evaluated with per-class recall",
+      "Comparative evaluation of pruning and quantization for lightweight intrusion detection on edge devices with latency measurement",
+      "benchmarking quantized pruned and distilled deep learning intrusion detection models NSL-KDD UNSW-NB15 memory footprint inference latency comparison",
+      "quantization aware training versus post-training quantization for network intrusion detection model on Raspberry Pi measured inference latency and model size",
+      "knowledge distillation pruning and quantization compared for anomaly-based intrusion detection in IoT edge deployment attack-class recall",
+      "A comparative study of model compression techniques pruning quantization knowledge distillation for deep learning based intrusion detection systems",
+      "TinyML model compression for intrusion detection on microcontrollers evaluating pruning, quantization and knowledge distillation trade-offs",
+      "comparison of network pruning and quantization compression for malware traffic detection models with per-class recall and memory footprint analysis",
+      "compressing transformer-based network intrusion detection model with pruning and knowledge distillation comparison of efficiency and detection performance",
+      "An empirical comparison of compression methods for deep learning intrusion detection models deployed on Raspberry Pi with detection rate and inference time",
+      "quantization-aware training and magnitude pruning applied to intrusion detection deep neural network comparing accuracy before and after compression",
+      "which model compression approach is best for deep learning based intrusion detection a systematic experimental comparison of pruning quantization and distillation techniques",
+      "pruning and quantization of CNN-based intrusion detection classifiers for cyber-physical and embedded systems lightweight implementation",
+      "comparing pruning quantization and knowledge distillation for federated learning based intrusion detection in resource-constrained IoT clients",
+      "compression of autoencoder-based network anomaly detection models for edge deployment comparing quantization pruning and distillation",
+      "combining knowledge distillation with quantization for lightweight intrusion detection model IoT deployment comparing distillation-only versus quantized student",
+      "trade-off analysis between pruning ratio and quantization bit-width for network intrusion detection model accuracy and model size",
+      "evaluating three compression techniques on the same deep learning intrusion detection backbone network comparing accuracy model size and inference speed for IoT deployment",
+      "comparison of pruning and knowledge distillation for lightweight encrypted network traffic classification models deployed at network edge with latency measurement"
+    ],
+    "question": "Which published studies compare two or more neural network compression families (post-training quantization, quantization-aware training, pruning, knowledge distillation) for network or IoT intrusion detection? For each, state the models, datasets, data split, whether per-class recall is reported, and whether memory or latency was measured. Give DOIs.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/which-published-studies-compare-two-3775504a"
   },
   "/write-an-extensive-scientific-review-967f4ceb": {
     "answered_at_utc": "2026-12-29T11:10:06.080Z",
