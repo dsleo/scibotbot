@@ -10965,6 +10965,62 @@
     ],
     "url": "https://sci-bot.ru/two-temeperature-adaf-comprehensive-research-b748b2ea"
   },
+  "/verify-4-verbatim-claims-from-7b090a30": {
+    "answered_at_utc": "2026-12-29T22:21:35.788Z",
+    "first_seen_utc": "2026-12-29T22:27:54Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1002/1439-7633(20010401)2:4<272::aid-cbic272>3.0.co;2-2",
+        "title": "Backbone and Side-Chain13C and15N Signal Assignments of the α-Spectrin SH3 Domain by Magic Angle Spinning Solid-State NMR at 17.6 Tesla",
+        "year": 2001
+      },
+      {
+        "doi": "10.1002/cbic.200600484",
+        "title": "Partial 13C and 15N Chemical‐Shift Assignments of the Disulfide‐Bond‐Forming Enzyme DsbB by 3D Magic‐Angle Spinning NMR Spectroscopy",
+        "year": 2007
+      },
+      {
+        "doi": "10.1007/s10858-007-9179-1",
+        "title": "Four-dimensional heteronuclear correlation experiments for chemical shift assignment of solid proteins",
+        "year": 2007
+      },
+      {
+        "doi": "10.1021/ja100726a",
+        "title": "Quantitative Analysis of Protein Backbone Dynamics in Microcrystalline Ubiquitin by Solid-State NMR Spectroscopy",
+        "year": 2010
+      },
+      {
+        "doi": "10.1007/s10858-006-9025-x",
+        "title": "Solid-state NMR spectroscopy of 10% 13C labeled ubiquitin: spectral simplification and stereospecific assignment of isopropyl groups",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.jmr.2011.10.020",
+        "title": "Rapid solid-state NMR of deuterated proteins by interleaved cross-polarization from 1H and 2H nuclei",
+        "year": 2012
+      },
+      {
+        "doi": "10.1007/s10858-012-9616-7",
+        "title": "Simultaneous acquisition of PAR and PAIN spectra",
+        "year": 2012
+      },
+      {
+        "doi": "10.1021/ja110222h",
+        "title": "Structure Calculation from Unambiguous Long-Range Amide and Methyl 1H−1H Distance Restraints for a Microcrystalline Protein with MAS Solid-State NMR Spectroscopy",
+        "year": 2011
+      }
+    ],
+    "queries": [
+      "Pauli 2001 solid state NMR sequential assignment protein NCACX CANCO pulse sequence",
+      "Franks 2007 solid-state NMR CON(CA)CX experiment assignment"
+    ],
+    "question": "Verify 4 verbatim claims from Gopinath and Veglia (2012), J. Magn. Reson. 220:79-84 (do not open this citing article) against the cited papers below. Read each cited paper in full; if inaccessible in full, state \"UNREADABLE IN FULL\". Give a verdict (Supported, Partially Supported, Unsupported, or Contradicted) with verbatim quotes and exact details.\n\n1. \"Here, we combine four commonly utilized 3D pulse sequences: NCACX[4], CANCO[5], NCOCX[4], and CON(CA)CX[6] into two 3D pulse sequences namely, 3D DUMAS-NCACX-CANCO and 3D DUMAS-NCOCX-CON(CA)CX.\"\nRef 4: Pauli et al. (2001), 10.1002/1439-7633(20010401)2:4<272::AID-CBIC272>3.0.CO;2-2; Ref 5: Li et al. (2007), 10.1002/cbic.200600484; Ref 6: Franks et al. (2007), 10.1007/s10858-007-9179-1. Check if each paper reports the attributed 3D sequence (especially 3D CON(CA)CX in Ref 6).\n\n2. \"Most of the unassigned residues are located in the dynamic regions of the protein, where the dipolar based polarization transfer is inefficient[10].\"\nRef 10: Schanda et al. (2010), 10.1021/ja100726a. Check what Ref 10 reports on ubiquitin dynamic regions and dipolar polarization transfer efficiency.\n\n3. \"The resonance assignments obtained using 3D DUMAS-NCACX-CANCO are in agreement with those determined by Meier and co-workers[11] BMRB entry: 7111).\"\nRef 11: Schubert et al. (2006), 10.1007/s10858-006-9025-x. Check whether Ref 11 deposited/cites BMRB 7111 and determined full backbone sequential assignments.\n\n4. \"Recently, other groups have utilized simultaneous cross polarization schemes to increase the sensitivity of NMR spectra or to acquire specific 2D spectra in parallel[12–14].\"\nRef 12: Bjerring et al. (2012), 10.1016/j.jmr.2011.10.020; Ref 13: Nielsen et al. (2012), 10.1007/s10858-012-9616-7; Ref 14: Linser et al. (2011), 10.1021/ja110222h. Check whether each uses simultaneous CP or parallel 2D acquisition.",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-7b090a30"
+  },
   "/verify-4-verbatim-claims-from-86917a0d": {
     "answered_at_utc": "2026-12-29T19:00:49.364Z",
     "first_seen_utc": "2026-12-29T19:07:02Z",
