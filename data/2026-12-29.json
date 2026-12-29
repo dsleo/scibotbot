@@ -4306,6 +4306,109 @@
     ],
     "url": "https://sci-bot.ru/geoeconomics-of-finance-hubs-fb48cd50"
   },
+  "/give-me-a-list-of-9d7345a7": {
+    "answered_at_utc": "2026-12-29T21:44:57.373Z",
+    "first_seen_utc": "2026-12-29T21:47:57Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1088/0951-7715/21/9/t03",
+        "title": "Molecular simulation and related topics: some open mathematical problems",
+        "year": 2008
+      },
+      {
+        "doi": "10.1021/ar500267n",
+        "title": "From Thermodynamics to Kinetics: Enhanced Sampling of Rare Events",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.sbi.2016.11.019",
+        "title": "Path-sampling strategies for simulating rare events in biomolecular systems",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/s43588-023-00561-9",
+        "title": "Recent advances and outstanding challenges for machine learning interatomic potentials",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/nmat2304",
+        "title": "In search of a theory of supercooled liquids",
+        "year": 2008
+      },
+      {
+        "doi": "10.1126/science.aec0018",
+        "title": "Experimental evidence of a liquid-liquid critical point in supercooled water",
+        "year": 2026
+      },
+      {
+        "doi": "10.1103/physrevlett.134.148201",
+        "title": "Falsifiability Test for Classical Nucleation Theory",
+        "year": 2025
+      },
+      {
+        "doi": "10.1063/1.4940794",
+        "title": "Perspective: Computer simulations of long time dynamics",
+        "year": 2016
+      },
+      {
+        "doi": "10.1021/acsphyschemau.4c00003",
+        "title": "Pathways to a Shiny Future: Building the Foundation for Computational Physical Chemistry and Biophysics in 2050",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/23746149.2025.2495151",
+        "title": "Finite-size effects in molecular simulations: a physico-mathematical view",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s43588-022-00357-3",
+        "title": "Modeling excited-state molecular dynamics beyond the Born–Oppenheimer regime",
+        "year": 2022
+      },
+      {
+        "doi": "10.1103/physrevlett.131.177301",
+        "title": "Construction of Coarse-Grained Molecular Dynamics with Many-Body Non-Markovian Memory",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/08927022.2014.907898",
+        "title": "Recent developments in methods for identifying reaction coordinates",
+        "year": 2014
+      },
+      {
+        "doi": "10.1063/1.3565032",
+        "title": "Markov models of molecular kinetics: Generation and validation",
+        "year": 2011
+      },
+      {
+        "doi": "10.1039/c2cp23961b",
+        "title": "Will molecular dynamics simulations of proteins ever reach equilibrium?",
+        "year": 2012
+      }
+    ],
+    "queries": [
+      "open problems and fundamental challenges in statistical mechanics of molecular systems",
+      "difficulty of sampling rare events and computing free energy in molecular simulations enhanced sampling",
+      "limitations and open challenges of machine learning interatomic potentials for molecular simulation",
+      "liquid-liquid critical point hypothesis in supercooled water and glass transition open questions",
+      "failure of classical nucleation theory and open problems in simulating crystal nucleation",
+      "fluctuation theorems entropy production and open problems in nonequilibrium statistical mechanics",
+      "perspective on grand challenges and future directions in molecular simulation and theoretical chemistry",
+      "nuclear quantum effects and the quantum-classical description of dynamics in condensed phase simulations",
+      "path integral molecular dynamics simulations of nuclear quantum effects review",
+      "memory and non-Markovian effects in coarse-grained molecular dynamics Mori-Zwanzig projection",
+      "nonadiabatic molecular dynamics beyond Born-Oppenheimer approximations challenges excited states",
+      "identifying reaction coordinates and validating Markov state models for kinetics from molecular dynamics",
+      "why conformational entropy is difficult to compute accurately from molecular dynamics simulations"
+    ],
+    "question": "Give me a list of some rather fundamental and unsolved problems in statistical mechanics/molecular dynamics that interest physical chemists",
+    "topics": [
+      "Chemistry",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/give-me-a-list-of-9d7345a7"
+  },
   "/hey-so-i-want-papers-46a8a528": {
     "answered_at_utc": "2026-12-29T10:33:02.388Z",
     "first_seen_utc": "2026-12-29T10:40:10Z",
