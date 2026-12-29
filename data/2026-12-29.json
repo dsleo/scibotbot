@@ -838,6 +838,95 @@
     ],
     "url": "https://sci-bot.ru/im-designing-a-thin-3d-9cfe1c5b"
   },
+  "/integration-of-drone-and-low-8c63d986": {
+    "answered_at_utc": "2026-12-29T03:37:46.219Z",
+    "first_seen_utc": "2026-12-29T03:38:25Z",
+    "lang": "ko",
+    "papers": [
+      {
+        "doi": "10.1016/j.jhydrol.2019.124308",
+        "title": "Three-dimensional urban flood inundation simulation based on digital aerial photogrammetry",
+        "year": 2020
+      },
+      {
+        "doi": "10.5194/nhess-17-1191-2017",
+        "title": "Direct local building inundation depth determination in 3-D point clouds generated from user-generated flood images",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s11069-022-05784-z",
+        "title": "Digital elevation models for high-resolution base flood elevation mapping in a densely populated city",
+        "year": 2022
+      },
+      {
+        "doi": "10.3390/s19143205",
+        "title": "DEM Generation from Fixed-Wing UAV Imaging and LiDAR-Derived Ground Control Points for Flood Estimations",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s11069-023-06205-5",
+        "title": "A novel depth measurement method for urban flooding based on surveillance video images and a floating ruler",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/01431161.2024.2424509",
+        "title": "Ship detection and water level measurement system based on 3D point cloud",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.geomat.2025.100061",
+        "title": "STURM-FloodDepth: A deep learning pipeline for mapping urban flood depth using street-level and oblique aerial imagery",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s42421-022-00056-5",
+        "title": "A Deep Learning Method for Floodwater Depth Prediction on Roadways from Side-View Real and Synthetic Images of Vehicles",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/19942060.2023.2240392",
+        "title": "Towards a high-resolution modelling scheme for local-scale urban flood risk assessment based on digital aerial photogrammetry",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.envsoft.2024.106226",
+        "title": "DEM-based pluvial flood inundation modeling at a metropolitan scale",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/00396265.2025.2596381",
+        "title": "Assessing the effectiveness of filtering algorithms and semantic segmentation for photogrammetric UAV-derived digital terrain models in urban and sloped environments",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/1467-8306.00308",
+        "title": "Monitoring River-Channel Change Using Terrestrial Oblique Digital Imagery and Automated Digital Photogrammetry",
+        "year": 2002
+      },
+      {
+        "doi": "10.1016/j.envsoft.2021.105124",
+        "title": "Opportunities for crowdsourcing in urban flood monitoring",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "Integration of drone imagery and low-cost side-view digital photogrammetry for flood modelling in urban areas",
+      "Low-cost side-view photogrammetry for measuring river water level and channel geometry from a bridge",
+      "UAV structure-from-motion derived digital surface model accuracy for urban flood inundation modelling",
+      "Image-based water level measurement using low-cost camera and photogrammetry for urban flood monitoring",
+      "Oblique terrestrial photogrammetry reconstructing urban street cross-section and flood water depth from side-view images",
+      "UAV photogrammetric survey coupled with 2D hydrodynamic model for urban pluvial flood simulation and validation",
+      "Fusing UAV aerial and terrestrial close-range photogrammetry point clouds for 3D urban building and street modelling",
+      "Oblique camera image orthorectification using DEM for large-scale particle image velocimetry river surface velocity and discharge",
+      "Crowdsourced and citizen science observations to validate and constrain urban pluvial flood models"
+    ],
+    "question": "Integration of Drone and Low-Cost Side-View Digital Photogrammetry Data for Flood Modelling in Urban Area",
+    "topics": [
+      "Earth science",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/integration-of-drone-and-low-8c63d986"
+  },
   "/is-there-any-link-between-22c9c304": {
     "answered_at_utc": "2026-12-29T00:30:59.100Z",
     "first_seen_utc": "2026-12-29T00:37:45Z",
