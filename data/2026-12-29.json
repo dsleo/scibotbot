@@ -1769,5 +1769,115 @@
       "Law"
     ],
     "url": "https://sci-bot.ru/repot-on-colombian-protests-and-87a6fcbf"
+  },
+  "/state-of-the-art-20242026-4bc198eb": {
+    "answered_at_utc": "2026-12-29T02:58:56.444Z",
+    "first_seen_utc": "2026-12-29T03:07:43Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.iot.2022.100670",
+        "title": "Energy consumption of on-device machine learning models for IoT intrusion detection",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11235-024-01200-y",
+        "title": "A lightweight optimized intrusion detection system using machine learning for edge-based IIoT security",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/ijcnn60899.2024.10650109",
+        "title": "Contemporary Advances in Neural Network Quantization: A Survey",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/comnet68251.2025.11325274",
+        "title": "Optimized Lightweight CNN Architecture for Real-Time IDS Deployment on Raspberry Pi with TensorFlow Lite",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.eij.2025.100711",
+        "title": "Analysis of classification metric behaviour under class imbalance",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/bigdata62323.2024.10825955",
+        "title": "TinyML for Cybersecurity: Deploying Optimized Deep Learning Models for On-Device Threat Detection on Resource-Constrained Devices",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/ispacs68724.2025.11382697",
+        "title": "R-CICIDS2017: Making the IDS Benchmark Realistic for Quantized Models in IoT Deployments",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/iciss62896.2024.10751550",
+        "title": "Pearson Correlation for Efficient Network Anomaly Detection with Quantization on the UNSW-NB15 Dataset",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/wacv61041.2025.00499",
+        "title": "Data Generation for Hardware-Friendly Post-Training Quantization",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10115-025-02544-w",
+        "title": "A consistency analysis on four evaluation metrics for classifying imbalanced data",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.inffus.2025.103347",
+        "title": "Transformers and large language models for efficient intrusion detection systems: A comprehensive survey",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11416-023-00509-7",
+        "title": "Faulty use of the CIC-IDS 2017 dataset in information security research",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/ipta62886.2024.10755934",
+        "title": "Quantization Effects on Neural Networks Perception: How would quantization change the perceptual field of vision models?",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s42979-024-03468-y",
+        "title": "Impact of Class Balancing on Intrusion Detection System for WSN-BFSF Dataset",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/bdcat63179.2024.00056",
+        "title": "Analysis of lightweight CNN-Based Intrusion Detection Models in IoT",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s43926-025-00203-8",
+        "title": "Lightweight intrusion detection system for IoT with improved feature engineering and advanced dynamic quantization",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "post-training quantization of lightweight intrusion detection system models evaluated on UNSW-NB15",
+      "INT8 quantization of deep learning intrusion detection models for IoT edge deployment latency memory",
+      "how the choice of calibration dataset affects post-training quantization accuracy of neural networks",
+      "quantized one-dimensional CNN intrusion detection model deployment on Raspberry Pi with TensorFlow Lite INT8",
+      "quantization calibration set composition affects minority class recall under class imbalance",
+      "TinyML intrusion detection on microcontrollers quantization aware training benchmark memory footprint",
+      "flaws and corrections of the CICIDS2017 dataset and their impact on intrusion detection evaluation",
+      "dynamic quantization of deep learning intrusion detection model on UNSW-NB15 dataset evaluated with accuracy latency and size",
+      "selecting representative calibration samples and calibration set size for post-training quantization of deep neural networks",
+      "class-balanced or stratified calibration data for quantizing models trained on long-tailed imbalanced datasets",
+      "survey of model compression and quantization techniques for edge-deployed intrusion detection systems in IoT 2025",
+      "does quantization disproportionately degrade performance on rare or minority classes in quantized neural networks",
+      "representative dataset needed for full integer quantization of tabular classification model and its effect on accuracy",
+      "balancing the calibration set improves recall of rare attack classes after quantizing an intrusion detection model",
+      "comparing MLP, 1D-CNN and decision tree lightweight intrusion detection models deployed on Raspberry Pi measuring RAM usage and CPU inference latency",
+      "quantization aware training versus post training quantization for IoT intrusion detection models published 2026"
+    ],
+    "question": "State of the art 2024–2026 on post-training quantization (FP16 and static INT8) of lightweight network intrusion detection models (MLP, 1D-CNN, decision tree baseline) evaluated on UNSW-NB15 and corrected CICIDS2017. Main research lines, key research groups, and key papers with DOI. Specifically: does any published work compare random calibration data versus class-balanced (stratified) calibration data for PTQ in NIDS / IoT IDS, and its effect on minority-class attack recall, Macro-F1, PR-AUC, model size, RAM and CPU latency? Also list realistic Scopus-indexed journals or conferences for a undergraduate student to publish this.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/state-of-the-art-20242026-4bc198eb"
   }
 }
