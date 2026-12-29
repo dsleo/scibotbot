@@ -9230,6 +9230,79 @@
     ],
     "url": "https://sci-bot.ru/two-temeperature-adaf-comprehensive-research-b748b2ea"
   },
+  "/verify-4-verbatim-claims-from-86917a0d": {
+    "answered_at_utc": "2026-12-29T19:00:49.364Z",
+    "first_seen_utc": "2026-12-29T19:07:02Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1073/pnas.0709214104",
+        "title": "Allosteric cooperativity in protein kinase A",
+        "year": 2008
+      },
+      {
+        "doi": "10.1073/pnas.1017311108",
+        "title": "Mapping allostery through the covariance analysis of NMR chemical shifts",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.bbapap.2009.10.017",
+        "title": "Defining the conserved internal architecture of a protein kinase",
+        "year": 2010
+      },
+      {
+        "doi": "10.1073/pnas.1102701108",
+        "title": "Dynamically committed, uncommitted, and quenched states encoded in protein kinase A revealed by NMR spectroscopy",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.ymeth.2022.12.002",
+        "title": "Analysis of coordinated NMR chemical shifts to map allosteric regulatory networks in proteins",
+        "year": 2023
+      },
+      {
+        "doi": "10.1073/pnas.0807988105",
+        "title": "A helix scaffold for the assembly of active protein kinases",
+        "year": 2008
+      },
+      {
+        "doi": "10.1073/pnas.1702599114",
+        "title": "Binding mechanism and dynamic conformational change of C subunit of PKA with different pathways",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/srep07306",
+        "title": "A Tool Set to Map Allosteric Networks through the NMR Chemical Shift Covariance Analysis",
+        "year": 2014
+      },
+      {
+        "doi": "10.1371/journal.pbio.1001680",
+        "title": "Deciphering the Structural Basis of Eukaryotic Protein Kinase Regulation",
+        "year": 2013
+      },
+      {
+        "doi": "10.1021/bi00213a035",
+        "title": "Physiological inhibitors of the catalytic subunit of cAMP-dependent protein kinase: effect of magnesium-ATP on protein-protein interactions",
+        "year": 1993
+      }
+    ],
+    "queries": [
+      "NMR relaxation studies of protein kinase A catalytic subunit dynamics reveal conformational exchange and ATP binding affinity",
+      "CHESCA correlating chemical shifts for analysis of conformational equilibria in protein kinase A using covariance matrix of chemical shift changes",
+      "hydrophobic and regulatory spines define the structural mechanism of protein kinase regulation and catalysis",
+      "energy landscape of protein kinase A catalytic subunit apo to nucleotide bound transition from NMR relaxation dispersion and chemical shift analysis",
+      "analysis of coordinated NMR chemical shifts to map allosteric regulatory networks correlation versus covariance matrix Pearson coefficients scaling of chemical shift weighting",
+      "a helix scaffold for the structural organization of kinases reveals conserved hydrophobic spines in protein kinase cores",
+      "PKI peptide inhibitor binding affinity to the binary complex of protein kinase A catalytic subunit with ADP measured by isothermal titration calorimetry cooperativity",
+      "Herberg Taylor interaction of the regulatory subunit and peptide inhibitor with the catalytic subunit of cAMP-dependent protein kinase nucleotide effect on affinity"
+    ],
+    "question": "Verify 4 verbatim claims from Cembran et al. (2014, PCCP 16:6508, doi:10.1039/c4cp00110a; do not open this OA target) against the cited primary papers only. If any cited paper cannot be read in full, state \"UNREADABLE IN FULL\" and do not infer.\n\n1. Ref 24 (Masterson 2008, doi:10.1073/pnas.0709214104): \n\"\n𝑇\nℎ\n𝑒\n𝑡\n𝑟\n𝑎\n𝑛\n𝑠\n𝑖\n𝑡\n𝑖\n𝑜\n𝑛\n𝑓\n𝑟\n𝑜\n𝑚\n𝑎\n𝑝\n𝑜\n𝑡\n𝑜\n𝐴\n𝑇\n𝑃\n𝑔\n𝑎\n𝑚\n𝑚\n𝑎\n𝑁\n−\n𝑏\n𝑜\n𝑢\n𝑛\n𝑑\n𝑤\n𝑎\n𝑠\n𝑚\n𝑎\n𝑝\n𝑝\n𝑒\n𝑑\n𝑢\n𝑠\n𝑖\n𝑛\n𝑔\n𝑡\nℎ\n𝑒\n𝑑\n𝑖\n𝑠\n𝑠\n𝑜\n𝑐\n𝑖\n𝑎\n𝑡\n𝑖\n𝑜\n𝑛\n𝑐\n𝑜\n𝑛\n𝑠\n𝑡\n𝑎\n𝑛\n𝑡\n𝐾\n𝑑\n(\n39\n𝑢\n𝑀\n)\n𝑎\n𝑛\n𝑑\n𝑡\nℎ\n𝑒\n𝑘\n𝑜\n𝑛\n(\n0.71\n0\n6\n𝑡\n𝑜\n2.81\n0\n6\n𝑀\n−\n1\n𝑠\n−\n1\n)\n𝑓\n𝑟\n𝑜\n𝑚\n𝐴\n𝑇\n𝑃\n𝑔\n𝑎\n𝑚\n𝑚\n𝑎\n𝑁\n𝑏\n𝑖\n𝑛\n𝑑\n𝑖\n𝑛\n𝑔\n24\n,\n𝑤\nℎ\n𝑖\n𝑐\nℎ\n𝑟\n𝑒\n𝑠\n𝑢\n𝑙\n𝑡\n𝑒\n𝑑\n𝑖\n𝑛\n𝑎\n𝑛\n𝑒\n𝑛\n𝑒\n𝑟\n𝑔\n𝑦\n𝑏\n𝑎\n𝑟\n𝑟\n𝑖\n𝑒\n𝑟\n𝑟\n𝑎\n𝑛\n𝑔\n𝑖\n𝑛\n𝑔\n𝑓\n𝑟\n𝑜\n𝑚\n8.7\n𝑡\n𝑜\n9.5\n𝑘\n𝑐\n𝑎\n𝑙\n𝑚\n𝑜\n𝑙\n−\n1\n,\n𝑎\n𝑛\n𝑑\n𝑎\n𝑓\n𝑟\n𝑒\n𝑒\n𝑒\n𝑛\n𝑒\n𝑟\n𝑔\n𝑦\n𝑑\n𝑖\n𝑓\n𝑓\n𝑒\n𝑟\n𝑒\n𝑛\n𝑐\n𝑒\n𝑏\n𝑒\n𝑡\n𝑤\n𝑒\n𝑒\n𝑛\n𝑡\nℎ\n𝑒\n𝑡\n𝑤\n𝑜\n𝑚\n𝑖\n𝑛\n𝑖\n𝑚\n𝑎\n𝑜\n𝑓\n−\n6.0\n𝑘\n𝑐\n𝑎\n𝑙\n𝑚\n𝑜\n𝑙\n−\n1.\n\"\n𝐶\nℎ\n𝑒\n𝑐\n𝑘\n𝑤\nℎ\n𝑒\n𝑡\nℎ\n𝑒\n𝑟\n𝑅\n𝑒\n𝑓\n24\n𝑟\n𝑒\n𝑝\n𝑜\n𝑟\n𝑡\n𝑠\n𝐾\n𝑑\n=\n39\n𝑢\n𝑀\n𝑜\n𝑟\n𝑘\n𝑜\n𝑛\n=\n0.7\n−\n2.8\n𝑥\n1\n0\n6\n𝑀\n−\n1\n𝑠\n−\n1\n\"ThetransitionfromapotoATPgammaN−boundwasmappedusingthedissociationconstantKd(39uM)andthekon(0.710\n6\nto2.810\n6\nM\n−\n1s\n−\n1)fromATPgammaNbinding24,whichresultedinanenergybarrierrangingfrom8.7to9.5kcalmol\n−\n1,andafreeenergydifferencebetweenthetwominimaof−6.0kcalmol\n−\n1.\"CheckwhetherRef24reportsKd=39uMorkon=0.7−2.8x10\n6\nM\n−\n1s\n−\n1.\n\n2. Ref 24 (Masterson 2008, doi:10.1073/pnas.0709214104): \"In addition, using the Kd for PKI binding to the ADP:PKA binary form (0.03 to 0.06 uM) 24, we determined an upper limit (-9.9 to -10.3 kcal mol^-1) for the free energy associated to the transition from the binary to the ternary complex.\" Check whether Ref 24 reports any PKI or ADP:PKA Kd (0.03-0.06 uM).\n\n3. Ref 26 (Selvaratnam 2011, doi:10.1073/pnas.1017311108): \"While the original CHESCA method uses the 15N and 1H chemical shifts weighted sum (delta = wN deltaN + wH deltaH, with wN = 0.2 and wH = 1) to calculate the covariance matrix, we used instead the PC1 scores, which more directly report on the conformational equilibrium.\" Check whether Ref 26 uses wN = 0.2, wH = 1, and covariance vs correlation matrix.\n\n4. Ref 38 (Kornev & Taylor 2010, doi:10.1016/j.bbapap.2009.10.017): \"Interestingly, there are also residues that trace the inner core of the enzyme, including Ala-40 that contributes to forming the C-spine 38, Val-104, and Phe-100 of the C-helix/beta4 loop (peripheral to the C-spine).\" Check whether Ref 38 lists Ala-40 as a C-spine residue (vs Ala-70).\n\nGive verbatim quotes, exact numbers, and Supported/Partially Supported/Unsupported/Contradicted verdicts.",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-86917a0d"
+  },
   "/verify-4-verbatim-claims-from-a61cf763": {
     "answered_at_utc": "2026-12-29T18:00:33.866Z",
     "first_seen_utc": "2026-12-29T18:27:26Z",
