@@ -1083,6 +1083,83 @@
     ],
     "url": "https://sci-bot.ru/find-relevant-peer-reviewed-studies-84918a18"
   },
+  "/how-to-calculate-the-sag-ccee2673": {
+    "answered_at_utc": "2026-12-29T06:33:26.896Z",
+    "first_seen_utc": "2026-12-29T06:38:35Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/tpwrd.2015.2510318",
+        "title": "Analytic Method to Calculate and Characterize the Sag and Tension of Overhead Lines",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/ptc.2001.964807",
+        "title": "General model for sag-tension calculation of composite conductors",
+        "year": null
+      },
+      {
+        "doi": "10.1109/ptc.2013.6652426",
+        "title": "Factors that affect the sag-tension model of an overhead conductor",
+        "year": 2013
+      },
+      {
+        "doi": "10.1109/ssaic61213.2024.00157",
+        "title": "Calculation and Analysis of Transmission Line Sag Based on Theoretical Mechanics",
+        "year": 2024
+      },
+      {
+        "doi": "10.1049/ip-gtd:20010019",
+        "title": "Allowable tension levels for overhead-line conductors",
+        "year": 2001
+      },
+      {
+        "doi": "10.1109/tpas.1981.316905",
+        "title": "Characteristics of ACSR Conductors at High Temperatures and Stresses",
+        "year": 1981
+      },
+      {
+        "doi": "10.1109/tpwrd.2009.2016631",
+        "title": "Flexible Strain-Tension Calculation Method for Gap-Type Overhead Conductors",
+        "year": 2009
+      },
+      {
+        "doi": "10.1155/2020/6019493",
+        "title": "Numerical Algorithms for Calculating Temperature, Layered Stress, and Critical Current of Overhead Conductors",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/61.853019",
+        "title": "Sag and tension calculations for overhead transmission lines at high temperatures-modified ruling span method",
+        "year": 2000
+      },
+      {
+        "doi": "10.1109/61.754102",
+        "title": "Limitations of the ruling span method for overhead line conductors at high operating temperatures",
+        "year": 1999
+      },
+      {
+        "doi": "10.1007/s00202-025-03300-7",
+        "title": "Research on the calculation model of conductor current-carrying capacity-temperature rise-sag for dynamic line rating technology",
+        "year": 2025
+      },
+      {
+        "doi": "10.4028/www.scientific.net/amr.639-640.1127",
+        "title": "Estimation of Overhead Transmission Lines ACSR Combined Elastic Coefficient",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "How to calculate the sag and tension of an aluminum conductor steel reinforced overhead transmission line conductor",
+      "ruling span method and change of state equation for ACSR conductor sag-tension calculation including creep and high temperature aluminum compression",
+      "ruling span concept and equivalent span for sag-tension calculation of a suspension insulator string section of overhead line"
+    ],
+    "question": "How to calculate the sag and tension of an aluminum and steel conductor.",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/how-to-calculate-the-sag-ccee2673"
+  },
   "/how-to-convert-qualitative-fta-fc9cc657": {
     "answered_at_utc": "2026-12-29T02:44:58.696Z",
     "first_seen_utc": "2026-12-29T02:47:36Z",
