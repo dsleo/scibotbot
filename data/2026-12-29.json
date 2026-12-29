@@ -10574,6 +10574,132 @@
     ],
     "url": "https://sci-bot.ru/rosuvastatin-in-haart-c38eae39"
   },
+  "/search-literature-by-mechanism-pathway-66e823a5": {
+    "answered_at_utc": "2026-12-29T23:44:51.957Z",
+    "first_seen_utc": "2026-12-29T23:48:16Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1039/d4mo00147h",
+        "title": "Phosphoproteomics guides low dose drug combination of cisplatin and silmitasertib against concurrent chemoradiation resistant cervical cancer",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.nano.2021.102429",
+        "title": "Nanoaggregate-forming lipid-conjugated AS1411 aptamer as a promising tumor-targeted delivery system of anticancer agents in vitro",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41598-019-44388-9",
+        "title": "Aptamer-based Targeted Delivery of a G-quadruplex Ligand in Cervical Cancer Cells",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.ijpharm.2019.118511",
+        "title": "AS1411 derivatives as carriers of G-quadruplex ligands for cervical cancer cells",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s44276-024-00048-8",
+        "title": "Characterizing functional DNA damage and response caused by the combination of CHK1 and WEE1 inhibitors in ovarian and breast cancer models",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.bbadis.2024.167455",
+        "title": "Disulfiram/copper complex improves the effectiveness of the WEE1 inhibitor Adavosertib in p53 deficient non-small cell lung cancer via ferroptosis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1126/science.1183057",
+        "title": "Coadministration of a Tumor-Penetrating Peptide Enhances the Efficacy of Cancer Drugs",
+        "year": 2010
+      },
+      {
+        "doi": "10.1371/journal.pone.0129865",
+        "title": "A Novel Strategy to Improve the Therapeutic Efficacy of Gemcitabine for Non-Small Cell Lung Cancer by the Tumor-Penetrating Peptide iRGD",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/s13402-023-00837-2",
+        "title": "Targeting nucleolin improves sensitivity to chemotherapy in acute lymphoblastic leukemia",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.ijbiomac.2019.11.118",
+        "title": "Therapeutic applications of AS1411 aptamer, an update review",
+        "year": 2020
+      },
+      {
+        "doi": "10.3892/mco.2014.338",
+        "title": "Synergistic interactions of the anti-casein kinase 2 CIGB-300 peptide and chemotherapeutic agents in lung and cervical preclinical cancer models",
+        "year": 2014
+      },
+      {
+        "doi": "10.1053/j.seminoncol.2018.04.006",
+        "title": "CIGB-300: A peptide-based drug that impairs the Protein Kinase CK2-mediated phosphorylation",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41416-024-02745-0",
+        "title": "ATR, CHK1 and WEE1 inhibitors cause homologous recombination repair deficiency to induce synthetic lethality with PARP inhibitors",
+        "year": 2024
+      },
+      {
+        "doi": "10.1186/1475-2867-12-45",
+        "title": "Unique functions of CHK1 and WEE1 underlie synergistic anti-tumor activity upon pharmacologic inhibition",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.ejphar.2025.177310",
+        "title": "The nucleolin antagonist N6L and paclitaxel combination treatment could be a new promising therapeutic strategy for pancreatic ductal adenocarcinoma therapy",
+        "year": 2025
+      },
+      {
+        "doi": "10.1186/1471-2407-11-333",
+        "title": "Targeting surface nucleolin with multivalent HB-19 and related Nucant pseudopeptides results in distinct inhibitory mechanisms depending on the malignant tumor cell type",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.ejps.2026.107428",
+        "title": "Design and evaluation of dual-functional aptamer-peptide conjugates as a platform for targeted cancer therapy",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s00216-023-04629-3",
+        "title": "A nucleolin-activated polyvalent aptamer nanoprobe for the detection of cancer cells",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jphs.2019.08.002",
+        "title": "Evaluation of the susceptibility of neurons and neural stem/progenitor cells derived from human induced pluripotent stem cells to anticancer drugs",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.brainres.2015.07.048",
+        "title": "Comparative neurotoxicity screening in human iPSC-derived neural stem cells, neurons and astrocytes",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "Synergistic combination of small molecule inhibitor with nucleolin-targeting aptamer AS1411 showing synergy and selective cytotoxicity in cervical cancer cells",
+      "Nucleolin aptamer AS1411 combined with small molecule inhibitor synergistically kills HeLa cervical cancer cells while sparing normal cells",
+      "WEE1 kinase inhibitor adavosertib synergizes with cisplatin or gemcitabine in cervical cancer cells increasing replication stress and DNA damage",
+      "Tumor-penetrating peptide iRGD co-administered with doxorubicin or paclitaxel increases intratumoral delivery and synergistic cytotoxicity in HeLa cervical cancer cells",
+      "AS1411 aptamer enhances chemosensitivity of cancer cells to cisplatin or doxorubicin through nucleolin inhibition and increased drug uptake",
+      "PARP inhibitor olaparib or niraparib combined with cisplatin or gemcitabine shows synergy in cervical cancer cells and spares normal fibroblasts",
+      "CK2 peptide inhibitor CIGB-300 targeting nucleolin phosphorylation sensitizes cervical cancer cells to cisplatin and reduces tumor growth",
+      "WEE1 or CHK1 inhibition toxicity to human neural progenitor cells and astrocytes compared with cancer cells selectivity",
+      "nucleolin antagonist multivalent pseudopeptide N6L or HB-19 inhibits tumor growth and sensitizes cancer cells to chemotherapy while sparing normal cells",
+      "Comparison of nucleolin expression and aptamer binding in HEK293T cells versus HeLa cancer cells and selectivity of targeted drug conjugates",
+      "human iPSC-derived neural progenitor cells are vulnerable to DNA-damaging chemotherapy and checkpoint inhibitors revealing neurotoxicity risk compared with mature neurons and astrocytes"
+    ],
+    "question": "Search literature by mechanism, pathway, RNA/protein expression (over- & under-expression), and behavior (not just cell/organ name) for off-the-shelf, non-custom-synthesis small-molecule + peptide or + aptamer pairs showing ≤72 h synergy and selectivity for HeLa-like vs. human NPC-like cells.\n\nAnalogs (ignore organ labels):\n\nHeLa-like (target): HeLa + cancer lines sharing HPV E6/E7 or functional p53/Rb loss, replication stress, PARP/WEE1/CHK1 reliance, or high surface nucleolin/MUC1/integrins/TfR1/BCL-2 (e.g., SiHa, MDA-MB-231, A549, U87, HCT116 p53-/-, HepG2, SK-BR-3, PC-3).\n\nNPC-like (safety): Direct NPC screens are rare—infer safety from neural (hiPSC-NSPCs, neurons, astrocytes) & non-neural diploid/progenitor lines with intact p53/G1-S & G2-M checkpoints, low receptor/uptake, or efflux (MCF-10A, NHDF/fibroblasts, HUVEC, RPE-1, BEAS-2B, MRC-5, LO2/hepatocytes, HSPCs/MSCs, RBC hemolysis). Flag measured vs. inferred.\n\nHEK293T-like (List B only): Virally transformed, checkpoint-compromised intermediate (E1A/E1B, SV40 T-Ag, altered p53/Rb, fast division, variable nucleolin)—not healthy baseline. Include BEAS-2B, Ect1/E6E7, HFF-immortalized, 293/COS-7, or p53-inactivated controls.\n\nOutput TWO SEPARATE LISTS:\nList A (2-Line Core: HeLa-analog vs. NPC-analog): Top pairs with (1) exact agents & co-dosing/linker format, (2) synergy metric (CI, Bliss, DRI, Jin's Q) & timepoint (≤72 h), (3) RNA/protein/pathway mechanism on both axes, (4) predicted NPC risk (proliferating-progenitor sensitivity to DNA damagers/topo poisons), and (5) 96-well CyQUANT + DAPI/live-dead feasibility.\nList B (3-Line Stress Test: + HEK293T-analog): Second ranked list keeping strong HeLa-analog synergy + widest NPC-analog margin, explaining HEK293T-analog response from expression/pathways (flag inverted HEK293T > HeLa toxicity), plus a compact comparison table (HeLa vs. HEK293T vs. NPC mechanisms, gaps, top 1–2 picks).",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/search-literature-by-mechanism-pathway-66e823a5"
+  },
   "/state-of-the-art-20242026-4bc198eb": {
     "answered_at_utc": "2026-12-29T02:58:56.444Z",
     "first_seen_utc": "2026-12-29T03:07:43Z",
@@ -11140,6 +11266,88 @@
       "Humanities"
     ],
     "url": "https://sci-bot.ru/the-prophet-muhammads-political-leadership-6d197813"
+  },
+  "/the-role-and-the-impact-0d664ac9": {
+    "answered_at_utc": "2026-12-29T23:46:50.448Z",
+    "first_seen_utc": "2026-12-29T23:48:16Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1108/jocm-01-2020-0024",
+        "title": "Emotional competence at work",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/23311886.2024.2443559",
+        "title": "Emotional intelligence and psychological capital at work: a systematic literature review and directions for future research",
+        "year": 2025
+      },
+      {
+        "doi": "10.1108/02683940710757191",
+        "title": "Relationships between emotional and congruent self‐awareness and performance in the British Royal Navy",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.ijintrel.2013.12.007",
+        "title": "The effects of self-awareness on perceptions of leadership effectiveness in the hospitality industry: A cross cultural investigation",
+        "year": 2014
+      },
+      {
+        "doi": "10.1080/09585192.2020.1811368",
+        "title": "The unique and common effects of emotional intelligence dimensions on job satisfaction and facets of job performance: an exploratory study in three countries",
+        "year": 2020
+      },
+      {
+        "doi": "10.1111/joop.12167",
+        "title": "A meta‐analysis of emotional intelligence and work attitudes",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.leaqua.2021.101498",
+        "title": "Knowing me, knowing us: Personal and collective self-awareness enhances authentic leadership and leader endorsement",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/08959285.2025.2522437",
+        "title": "The Impact of Authentic Leadership Behavior on Employee Trust, Job satisfaction, and Organizational Commitment: An Experimental Evaluation of a Workplace Intervention in a Healthcare Organization",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/15555240.2026.2615422",
+        "title": "The association between alexithymia and risk of burnout among nurses during the COVID-19 pandemic in Belgium: A cross-sectional study",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s11846-023-00642-z",
+        "title": "Relationship conflict and counterproductive work behavior: the roles of affective well-being and emotional intelligence",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.hrmr.2018.03.002",
+        "title": "Can emotional intelligence be trained? A meta-analytical investigation",
+        "year": 2019
+      },
+      {
+        "doi": "10.1177/1754073917708613",
+        "title": "How Efficient Are Emotional Intelligence Trainings: A Meta-Analysis",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "The role of emotional self-awareness as a competence in organizational and workplace contexts",
+      "Emotional self-awareness and self-reflection of managers and their effect on leadership effectiveness and employee outcomes",
+      "Difficulty in identifying one's own emotions alexithymia and emotional exhaustion burnout among employees",
+      "Which emotional intelligence branch matters most: self-emotion appraisal predicts job performance and job satisfaction",
+      "Authentic leadership and leader self-awareness: effects on employee trust, engagement and well-being",
+      "Emotion differentiation and emotional granularity predict adaptive emotion regulation and lower stress in daily work life",
+      "Meta-analysis of the effectiveness of emotional intelligence training interventions in organizations and how they change emotional competencies"
+    ],
+    "question": "the role and the impact of emotional self-awareness as a competence in organizational/work contexts",
+    "topics": [
+      "Psychology",
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/the-role-and-the-impact-0d664ac9"
   },
   "/tudes-sur-edward-abbey-f0d204c7": {
     "answered_at_utc": "2026-12-29T20:54:43.007Z",
