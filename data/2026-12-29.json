@@ -1,0 +1,116 @@
+{
+  "/find-relevant-peer-reviewed-studies-84918a18": {
+    "answered_at_utc": "2026-12-29T00:10:39.960Z",
+    "first_seen_utc": "2026-12-29T00:16:58Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.patter.2025.101370",
+        "title": "Toward large reasoning models: A survey of reinforced reasoning with large language models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/cvpr52734.2025.01367",
+        "title": "Can Large Vision-Language Models Correct Semantic Grounding Errors By Themselves?",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41562-025-02224-3",
+        "title": "High variability in LLMs’ analogical reasoning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s42256-026-01188-x",
+        "title": "A large-scale randomized study of large language model feedback in peer review",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s11704-025-50442-9",
+        "title": "Trustworthy evaluation of large language models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41586-024-07421-0",
+        "title": "Detecting hallucinations in large language models using semantic entropy",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41586-024-07930-y",
+        "title": "Larger and more instructable language models become less reliable",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/nyas.15125",
+        "title": "Can large language models reason and plan?",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41467-025-64769-1",
+        "title": "Quantifying the reasoning abilities of LLMs on clinical cases",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/deeptest66595.2025.00008",
+        "title": "Lachesis: Predicting LLM Inference Accuracy using Structural Properties of Reasoning Paths",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icmlca66850.2025.11336788",
+        "title": "AutoCrit: A Meta-Reasoning Framework for Self-Critique and Iterative Error Correction in LLM Chains-of-Thought",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41598-025-98378-1",
+        "title": "Testing the limits of large language models in debating humans",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s42256-025-01145-0",
+        "title": "Large language models still struggle with false beliefs",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/forge66646.2025.00008",
+        "title": "PerfCodeGen: Improving Performance of LLM Generated Code with Execution Feedback",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s42256-024-00976-7",
+        "title": "What large language models know and what people think they know",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s42256-025-01113-8",
+        "title": "Language models cannot reliably distinguish belief from knowledge and fact",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Large language models cannot self-correct their reasoning without external feedback",
+      "Self-consistency and repeated sampling improve reasoning reliability in language models",
+      "When can large language models actually correct their own mistakes intrinsic self-correction without external feedback",
+      "Self-consistency majority voting over multiple sampled reasoning paths improves LLM accuracy on arithmetic reasoning",
+      "Large language model judges agree with human evaluators but show position and verbosity bias",
+      "Test-time compute scaling with verifiers and repeated sampling improves reasoning reliability more than longer chains of thought",
+      "How reliable are large language model reasoning performance estimates across repeated runs and random seeds",
+      "Iterative self-refinement with language model generated feedback improves code generation and reasoning without additional training",
+      "Detecting hallucinations in large language models using semantic entropy across multiple sampled answers",
+      "Language models struggle to detect errors in their own reasoning chains but can correct them when told where the error is",
+      "Multi-agent debate among large language models improves factuality and mathematical reasoning accuracy",
+      "Empirical evaluation shows intrinsic self-correction degrades reasoning performance of large language models compared to initial answers",
+      "Self-correction and iterative feedback improve diagnostic reasoning accuracy of large language models in clinical case vignettes",
+      "Sampling many candidate solutions and reranking them with a learned verifier improves mathematical problem solving accuracy of language models",
+      "Large language models used as evaluators show self-preference bias and limited agreement with expert human judgments",
+      "Language models cannot reliably distinguish belief from knowledge and fact benchmark KaBLE",
+      "Chain-of-thought explanations are unfaithful to the actual reasons behind language model predictions",
+      "Execution feedback from unit tests is more effective than self-critique for repairing incorrect code generated by large language models",
+      "Reward models that verify each intermediate reasoning step outperform outcome-only supervision for mathematical reasoning",
+      "Large language models are poorly calibrated and overconfident when asked to state the probability their answer is correct"
+    ],
+    "question": "Find relevant peer-reviewed studies and reputable preprints on evaluating the reliability of AI reasoning systems, including feedback, self-correction, repeated attempts, controlled experiments, and independent verification, published through December 2026.\n\nReturn a numbered bibliography (1, 2, 3, …). For each study include:\n• Full citation, authors, title, year and venue.\n• DOI or arXiv identifier and verified primary-source link.\n• Link to the accessible full-text PDF, if available.\n• Brief description of the methodology, control conditions, metrics, main quantitative findings, and limitations.\n• Links to available code, datasets or supplementary materials.\n\nSeparate directly relevant experimental studies from related methodological and theoretical work. Remove duplicates and distinguish preprints from peer-reviewed publications. Include all substantively relevant results rather than an arbitrary number. Do not invent references. Where permitted, provide one downloadable archive of open-access paper PDFs and a machine-readable bibliography in CSV or BibTeX format. If an archive cannot be created, provide the individual verified links.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/find-relevant-peer-reviewed-studies-84918a18"
+  }
+}
