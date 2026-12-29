@@ -1398,6 +1398,97 @@
     ],
     "url": "https://sci-bot.ru/connaissances-actuelles-sur-la-fibromyalgie-ab05f413"
   },
+  "/contexte-hydrographique-du-bassin-versant-c4d3cf55": {
+    "answered_at_utc": "2026-12-29T20:08:36.430Z",
+    "first_seen_utc": "2026-12-29T20:17:07Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1051/lhb:2007027",
+        "title": "Les bassins hydrologiques de l’Algérie orientale : ressources en eau, aménagement et environnement",
+        "year": 2007
+      },
+      {
+        "doi": "10.1684/sec.2010.0265",
+        "title": "Apport des cours d'eau et cartographie du bilan hydrologique: cas des bassins de l'Algérie orientale",
+        "year": 2010
+      },
+      {
+        "doi": "10.1080/1023697x.2011.10668219",
+        "title": "Temporal Variability in Sediment Concentration and Hysteresis in the Wadi Kebir Rhumel Basin of Algeria",
+        "year": 2011
+      },
+      {
+        "doi": "10.1080/19443994.2014.939856",
+        "title": "Characterization of the salinity of the alluvial aquifer in the upper valley of Wadi Rhumel (eastern Algeria)",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/s00477-023-02488-z",
+        "title": "Quantifying the effect of climate variability on seasonal precipitation using Bayesian clustering approach in Kebir Rhumel Basin, Algeria",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00704-023-04660-5",
+        "title": "Highlighting climate change by applying statistical tests and climate indices to the temperature of Kébir Rhumel watershed, Algeria",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s41207-024-00617-w",
+        "title": "Morphometric analysis and risk assessment of flash floods in the Atlas chain of eastern Algeria and the Algerian–Tunisian borders",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11629-022-7549-5",
+        "title": "Estimation of soil erosion and sediment yield in Wadi El Hachem watershed (Algeria) using the RUSLE-SDR approach",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00704-024-04918-6",
+        "title": "Mapping of aridity in the Beni Haroun watershed, eastern Algeria",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s12145-024-01305-7",
+        "title": "A machine learning approach for RUSLE-based soil erosion modeling in Beni Haroun dam Watershed, Northeast Algeria",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.chemosphere.2018.11.193",
+        "title": "Assessment of water quality at the largest dam in Algeria (Beni Haroun Dam) and effects of irrigation on soil characteristics of agricultural lands",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s00704-024-05207-y",
+        "title": "Exploring hydrological and meteorological drought trends in Northeast Algeria: implications for water resource management",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.dwt.2025.101267",
+        "title": "Monitoring water quality in Beni Haroun Dam Northeastern Algeria: Application of Water Quality Index (WQI), Pollution Index (PI), and statistical analyses",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00704-024-05327-5",
+        "title": "Evaporation forecasting using different machine learning models in Beni Haroun Dam, Algeria",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "caractéristiques hydrographiques et morphométriques du bassin versant de l'oued Kebir-Rhumel en Algérie",
+      "hydrologie du bassin versant du Kebir Rhumel ressources en eau et gestion",
+      "barrage de Beni Haroun envasement et transport solide dans le bassin du Kébir-Rhumel",
+      "régime hydrologique des oueds du bassin Kébir Rhumel crues et étiages Algérie nord-orientale",
+      "qualité physico-chimique des eaux de l'oued Rhumel et pollution urbaine et industrielle à Constantine",
+      "barrage de Beni Haroun transfert d'eau potable et irrigation dans le Constantinois Algérie",
+      "gorges du Rhumel à Constantine incision fluviale et évolution géomorphologique de la vallée"
+    ],
+    "question": "contexte hydrographique du bassin versant kebir-rhumel",
+    "topics": [
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/contexte-hydrographique-du-bassin-versant-c4d3cf55"
+  },
   "/could-you-summarize-the-main-cb2e278a": {
     "answered_at_utc": "2026-12-29T18:34:53.729Z",
     "first_seen_utc": "2026-12-29T18:36:42Z",
@@ -3528,6 +3619,109 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/find-peer-reviewed-research-and-1cd54aaf"
+  },
+  "/find-publications-mentioning-the-rampton-0572ea8d": {
+    "answered_at_utc": "2026-12-29T20:12:49.758Z",
+    "first_seen_utc": "2026-12-29T20:17:07Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/10683160600869791",
+        "title": "The Peaks: A clinical service for those with dangerous and severe personality disorder",
+        "year": 2007
+      },
+      {
+        "doi": "10.1002/pmh.17",
+        "title": "Peaks and troughs—an exploration of patient perspectives of dangerous and severe personality disorder assessment (Peaks Unit, Rampton Hospital)",
+        "year": 2008
+      },
+      {
+        "doi": "10.1108/14636646200900019",
+        "title": "The clinical and risk characteristics of patients admitted to a secure hospital‐based Dangerous and Severe Personality Disorder unit",
+        "year": 2009
+      },
+      {
+        "doi": "10.1192/bjp.bp.111.101717",
+        "title": "Patients' experience of dangerous and severe personality disorder services: qualitative interview study",
+        "year": 2012
+      },
+      {
+        "doi": "10.1002/cbm.1833",
+        "title": "The dangerous and severe personality disorder experiment – Review of empirical research",
+        "year": 2012
+      },
+      {
+        "doi": "10.1080/14789949.2010.481720",
+        "title": "An idiographic examination of patient progress in the treatment of dangerous and severe personality disorder: a reliable change index approach",
+        "year": 2011
+      },
+      {
+        "doi": "10.5042/bjfp.2010.0035",
+        "title": "Assessing the functions of self‐harm behaviours for dangerous and severely personality disordered males in a high secure hospital",
+        "year": 2010
+      },
+      {
+        "doi": "10.1080/14789940802377106",
+        "title": "Self-harm in a dangerous and severely personality disordered population",
+        "year": 2009
+      },
+      {
+        "doi": "10.1108/14636646200500027",
+        "title": "Dangerous and severe personality disorder services",
+        "year": 2005
+      },
+      {
+        "doi": "10.1080/14789940903177066",
+        "title": "Difficulties in the pathway from high to medium secure services for personality-disordered patients",
+        "year": 2010
+      },
+      {
+        "doi": "10.1080/14789940903388978",
+        "title": "A descriptive evaluation of patients and prisoners assessed for dangerous and severe personality disorder",
+        "year": 2009
+      },
+      {
+        "doi": "10.1080/1068316x.2011.607819",
+        "title": "Are they different? A comparison of risk in Dangerous and Severe Personality Disordered and Personality Disordered hospitalized populations",
+        "year": 2013
+      },
+      {
+        "doi": "10.1002/cbm.741",
+        "title": "Recorded incidents in a high‐secure hospital: A descriptive analysis",
+        "year": 2009
+      },
+      {
+        "doi": "10.1080/14789940802434105",
+        "title": "Critique of the assessment phase of the DSPD programme",
+        "year": 2009
+      },
+      {
+        "doi": "10.1080/13218710802471156",
+        "title": "Self-Harm and Aggression in Dangerous and Severely Personality Disordered Patients of a High-Security Hospital",
+        "year": 2009
+      },
+      {
+        "doi": "10.1080/14789949.2011.577439",
+        "title": "Treatments for dangerous severe personality disorder (DSPD)",
+        "year": 2011
+      },
+      {
+        "doi": "10.1192/bjp.190.5.s3",
+        "title": "Dangerous and severe personality disorder and in need of treatment",
+        "year": 2007
+      }
+    ],
+    "queries": [
+      "Peaks Unit Rampton Secure Hospital Dangerous and Severe Personality Disorder DSPD programme",
+      "evaluation of treatment change in patients at the Peaks DSPD unit Rampton Hospital ward atmosphere therapeutic climate",
+      "changes in violence risk and psychopathy following treatment in a high secure dangerous and severe personality disorder service Rampton",
+      "aggression and self-harm among patients in a high secure DSPD unit at Rampton Hospital incidents"
+    ],
+    "question": "Find publications mentioning the Rampton Secure Hospital's Peaks unit, established as part of the Dangerous and Severe Personality Disorder (DSPD) programme, published between 2004 and 2013.",
+    "topics": [
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/find-publications-mentioning-the-rampton-0572ea8d"
   },
   "/find-relevant-peer-reviewed-studies-84918a18": {
     "answered_at_utc": "2026-12-29T00:10:39.960Z",
