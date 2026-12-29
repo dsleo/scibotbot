@@ -1,4 +1,89 @@
 {
+  "/find-paper-on-ku-band-cec89cc2": {
+    "answered_at_utc": "2026-12-29T00:43:17.488Z",
+    "first_seen_utc": "2026-12-29T00:47:41Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1049/icp.2021.0824",
+        "title": "A KU band high integrated active phased array antenna for radar seeker",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/imarc.2017.8449673",
+        "title": "Design Challenges of Realizing An Active Radar Seeker at Ka-Band",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/icmmt.2018.8563599",
+        "title": "Modeling and Verification of Ku-Band Tracking Radar System",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/cac48633.2019.8996674",
+        "title": "A Novel Mechanism for Integrated Design of Guidance and Fuze System Based on the Digital Array Radar Seeker",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/iaeac.2017.8054028",
+        "title": "A study on the effect of radar seeker performance parameters on control and guide precision",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/apsar46974.2019.9048540",
+        "title": "SAR Seeker Deception Jamming and Anti-jamming Measures",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/7.953250",
+        "title": "Tracking filters and models for seeker applications",
+        "year": 2001
+      },
+      {
+        "doi": "10.23919/fusion59988.2024.10706509",
+        "title": "Ballistic Target Tracking Using Range Spread Measurements of a Wideband Radar Seeker",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s12596-025-03034-6",
+        "title": "MMW/THz seeker with passive ranging",
+        "year": 2026
+      },
+      {
+        "doi": "10.1109/icosp.2006.346034",
+        "title": "A Design Method of Parameters for Airborne Conical Scan Pulsed Doppler Radar Seeker",
+        "year": 2006
+      },
+      {
+        "doi": "10.1109/maes.2018.170022",
+        "title": "New-generation hybrid guidance system based on infrared and millimeter waves",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/radar.2009.4977123",
+        "title": "Ku-band retrodirective radar for ballistic projectile detection and tracking",
+        "year": 2009
+      }
+    ],
+    "queries": [
+      "Ku band radar seeker design for missile guidance",
+      "monopulse radar seeker angle measurement accuracy Ku band simulation",
+      "Ku-band radar seeker SAR imaging and moving target detection missile borne",
+      "radar seeker anti-jamming performance evaluation against deceptive jamming",
+      "FMCW radar seeker waveform design and signal processing for small target detection",
+      "radar seeker tracking filter with glint noise and target maneuver",
+      "wideband radar seeker range spread measurements ballistic target tracking",
+      "Ku band monopulse seeker RF front end MMIC transceiver implementation missile",
+      "Ku-band radar seeker detection of sea surface targets in sea clutter for anti-ship missile",
+      "Ku band active radar seeker development flight test for surface to air missile interception"
+    ],
+    "question": "find paper on ku band radar for seeker",
+    "topics": [
+      "Physics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/find-paper-on-ku-band-cec89cc2"
+  },
   "/find-relevant-peer-reviewed-studies-84918a18": {
     "answered_at_utc": "2026-12-29T00:10:39.960Z",
     "first_seen_utc": "2026-12-29T00:16:58Z",
