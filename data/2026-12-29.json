@@ -1441,6 +1441,131 @@
     ],
     "url": "https://sci-bot.ru/i-need-all-the-references-8e92d69f"
   },
+  "/im-comparing-two-materials-for-0e9c4809": {
+    "answered_at_utc": "2026-12-29T07:41:01.761Z",
+    "first_seen_utc": "2026-12-29T07:48:47Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1002/app.50380",
+        "title": "Importance of Mullins effect in commercial silicone elastomer formulations for soft robotics",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.mtcomm.2019.100588",
+        "title": "Mullins effect revisited: Relaxation, recovery and high-strain damage",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.matdes.2013.02.055",
+        "title": "The influences of deformation state and experimental conditions on inelastic behaviour of an extruded thermoplastic polyurethane elastomer",
+        "year": 2013
+      },
+      {
+        "doi": "10.1115/1.4004697",
+        "title": "Tensile Stress Relaxation Behavior of Thermosetting Polyurethane Solid and Foams: Experiment and Model Prediction",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.ijmecsci.2021.106624",
+        "title": "On the stress recovery behaviour of Ecoflex silicone rubbers",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.polymertesting.2020.106478",
+        "title": "A comprehensive thermo-viscoelastic experimental investigation of Ecoflex polymer",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.mechmat.2020.103366",
+        "title": "Ecoflex polymer of different Shore hardnesses: Experimental investigations and constitutive modelling",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.ijmecsci.2021.106624",
+        "title": "On the stress recovery behaviour of Ecoflex silicone rubbers",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/s0109-5641(87)80059-3",
+        "title": "Stress relaxation of elastomers",
+        "year": 1987
+      },
+      {
+        "doi": "10.1016/j.polymertesting.2025.109014",
+        "title": "Strain-induced crystallization and elastocaloric response in SLS-printed thermoplastic polyurethane",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.polymer.2008.10.030",
+        "title": "Dynamic stress relaxation of thermoplastic elastomeric biomaterials",
+        "year": 2009
+      },
+      {
+        "doi": "10.1089/soro.2015.0002",
+        "title": "Soft Material Characterization for Robotic Applications",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/b978-0-323-99555-9.00008-7",
+        "title": "The effects of temperature, humidity, and other factors on the properties of thermoplastic elastomers",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.polymertesting.2019.106226",
+        "title": "Characterization of tension set behavior of a silicone rubber at different loads and temperatures via digital image correlation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1177/0307174x0903600801",
+        "title": "Compression Set of Silicone Elastomers",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/0142-9418(85)90037-6",
+        "title": "Physical testing of thermoplastic elastomers",
+        "year": 1985
+      },
+      {
+        "doi": "10.1002/app.49598",
+        "title": "Assessing thermomechanical properties of a reactive maleic anhydride grafted styrene‐ethylene‐butylene‐styrene/thermoplastic polyurethane blend with temperature scanning stress relaxation method",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s42464-024-00238-6",
+        "title": "A comparative evaluation of compression moulded and fused deposition modelling 3D printed thermoplastic polyurethane",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/0142-9418(80)90027-6",
+        "title": "Stress relaxation of rubbers in tension— the simple approach",
+        "year": 1980
+      }
+    ],
+    "queries": [
+      "stress relaxation of platinum-cure silicone elastomer at constant tensile strain over long hold times",
+      "permanent set and Mullins softening of soft silicone rubber under cyclic tensile loading",
+      "thermoplastic polyurethane stress relaxation at constant strain 30 degrees Celsius over one hour",
+      "tension set of thermoplastic polyurethane Shore 85A after elongation ASTM D412",
+      "stress relaxation measurement of silicone rubber Ecoflex and Dragon Skin for soft robotics tensile hold",
+      "stress relaxation of 3D printed thermoplastic polyurethane at high strain over time",
+      "percentage of initial stress remaining during stress relaxation of silicone elastomer quantified at room temperature",
+      "permanent deformation of 3D printed thermoplastic polyurethane after tensile loading cycles",
+      "tension set and elastic recovery of thermoplastic polyurethane elastomer measured percentage after long elongation hold",
+      "stress relaxation of elastomeric materials used in soft robotics silicone versus thermoplastic polyurethane comparison",
+      "tensile set and stress relaxation of silicone rubber at body temperature versus room temperature for wearable device",
+      "compression set and tension set of liquid silicone rubber measured values at elevated temperature",
+      "permanent set and recovery of thermoplastic polyurethane elastomer measured after tensile strain hold",
+      "stress relaxation master curve of thermoplastic polyurethane at 37 degrees Celsius for medical application",
+      "mechanical properties comparison of 3D printed thermoplastic polyurethane and silicone elastomer for soft wearable devices",
+      "quasi-static stress relaxation test of thermoplastic polyurethane at room temperature stress decay percentage"
+    ],
+    "question": "I'm comparing two materials for a thin elastic mesh worn against skin: cast platinum-cure silicone, and soft TPU (Shore 85A). The mesh strands are roughly 0.5-7 mm wide and 0.4-5 mm thick. In use they are held stretched 10-50 % for hours at a time at 32-37 °C, released, and stretched again daily for weeks. I need to know how much of the initial pull each material keeps while held, and whether it returns to its original length afterwards.\n\nPlease find measured data. Cite each paper with DOI, figure or table, and test conditions. Separate measured values from manufacturer claims and from your own inference, and say plainly where nothing was measured, giving the closest thing that was.\n\n1. Platinum-cure silicone rubbers of Shore 00-30 to Shore A 30 (Ecoflex, Dragon Skin and similar): stress relaxation at constant stretch. What fraction of the initial stress remains after 1 minute, 1 hour, 6 hours, 24 hours? Does it level off?\n\n2. The same silicones: permanent set after long holds in tension, and softening over the first cycles (Mullins effect), by grade.\n\n3. TPU of Shore 80A-90A by any process (moulded, extruded or 3D printed): stress relaxation at 10-50 % strain, hold times of an hour or longer. What fraction of the initial stress remains? Any data at 30-40 °C?\n\n4. TPU of Shore 80A-90A: tension set after a long hold (for example ASTM D412 or ISO 2285 tension set tests), at any strain up to 100 %.\n\n5. Any direct comparison of silicone and TPU for stress relaxation or set under the same test conditions.\n\n6. For both materials: the effect of 35 °C versus room temperature on points 1-4.",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/im-comparing-two-materials-for-0e9c4809"
+  },
   "/im-designing-a-thin-3d-9cfe1c5b": {
     "answered_at_utc": "2026-12-29T01:50:17.839Z",
     "first_seen_utc": "2026-12-29T01:57:22Z",
