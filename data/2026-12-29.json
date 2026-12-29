@@ -1330,6 +1330,89 @@
     ],
     "url": "https://sci-bot.ru/can-you-sumarize-a-list-7807293c"
   },
+  "/causal-link-between-leaded-petrol-907c61cc": {
+    "answered_at_utc": "2026-12-29T21:48:46.791Z",
+    "first_seen_utc": "2026-12-29T21:57:48Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.2202/1935-1682.1796",
+        "title": "Environmental Policy as Social Policy?  The Impact of Childhood Lead Exposure on Crime",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.envres.2007.02.008",
+        "title": "Understanding international crime trends: The legacy of preschool lead exposure",
+        "year": 2007
+      },
+      {
+        "doi": "10.12688/f1000research.2-156.v2",
+        "title": "Did the elimination of lead from petrol reduce crime in the USA in the 1990s?",
+        "year": 2013
+      },
+      {
+        "doi": "10.1086/708725",
+        "title": "Understanding How Low Levels of Early Lead Exposure Affect Children’s Life Trajectories",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.eeh.2016.03.002",
+        "title": "Lead exposure and violent crime in the early twentieth century",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.ntt.2021.106960",
+        "title": "Developmental lead exposure and adult criminal behavior: A 30-year prospective birth cohort study",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.avb.2025.102090",
+        "title": "Early life lead exposure as a risk factor for aggressive and violent behaviour in young adults: A systematic review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/07418825.2018.1473462",
+        "title": "Lead Exposure, Concentrated Disadvantage, and Violent Crime Rates",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s10640-022-00724-8",
+        "title": "Effects of Early Childhood Exposure to Pollution on Crime: Evidence from 1970 Clean Air Act",
+        "year": 2022
+      },
+      {
+        "doi": "10.1006/enrs.1999.4045",
+        "title": "How Lead Exposure Relates to Temporal Changes in IQ, Violent Crime, and Unwed Pregnancy",
+        "year": 2000
+      },
+      {
+        "doi": "10.1177/002214650404500207",
+        "title": "The Relationship between Lead and Crime",
+        "year": 2004
+      },
+      {
+        "doi": "10.1001/jamapediatrics.2017.4005",
+        "title": "Association of Childhood Blood Lead Levels With Criminal Offending",
+        "year": 2018
+      },
+      {
+        "doi": "10.1136/jech.2007.072827",
+        "title": "Dentine lead levels in childhood and criminal behaviour in late adolescence and early adulthood",
+        "year": 2008
+      }
+    ],
+    "queries": [
+      "Does childhood lead exposure from leaded petrol cause violent crime?",
+      "Do national victimization survey data show no association between gasoline lead and violent crime trends?",
+      "Childhood blood lead levels and criminal convictions in the Dunedin longitudinal cohort weak association"
+    ],
+    "question": "causal link between leaded petrol and violent crime rate",
+    "topics": [
+      "Biomedicine",
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/causal-link-between-leaded-petrol-907c61cc"
+  },
   "/comorbidity-and-neural-correlates-and-fc2e91de": {
     "answered_at_utc": "2026-12-29T15:07:25.817Z",
     "first_seen_utc": "2026-12-29T15:10:47Z",
@@ -7456,6 +7539,76 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/je-cherche-des-tudes-qui-b3638cf3"
+  },
+  "/la-dcouverte-du-paradoxe-de-2ff2ac50": {
+    "answered_at_utc": "2026-12-29T21:56:59.842Z",
+    "first_seen_utc": "2026-12-29T21:57:48Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1093/philmat/nkj001",
+        "title": "The Ins and Outs of Frege's Way Out",
+        "year": 2006
+      },
+      {
+        "doi": "10.1080/01445340110112887",
+        "title": "Russell's Paradox in Appendix B of the Principles of Mathematics : Was Frege's response adequate?",
+        "year": 2001
+      },
+      {
+        "doi": "10.1305/ndjfl/1038336843",
+        "title": "Realism and Paradox",
+        "year": 2000
+      },
+      {
+        "doi": "10.1093/philmat/nkv038",
+        "title": "The Breadth of the Paradox",
+        "year": 2015
+      },
+      {
+        "doi": "10.1111/j.1755-2567.2012.01129.x",
+        "title": "Frege's Changing Conception of Number",
+        "year": 2012
+      },
+      {
+        "doi": "10.1080/05568641.2024.2414250",
+        "title": "Why Did Frege Abandon the Metalinguistic Solution?",
+        "year": 2023
+      },
+      {
+        "doi": "10.4288/jafpos.25.0_1",
+        "title": "Russell and the Neo-Logicists",
+        "year": 2017
+      },
+      {
+        "doi": "10.1093/mind/fzac044",
+        "title": "Neo-Logicism and Gödelian Incompleteness",
+        "year": 2022
+      },
+      {
+        "doi": "10.1111/1468-0068.36.s16.15",
+        "title": "The Resolution of Russell’s Paradox in Principia Mathematica",
+        "year": 2002
+      },
+      {
+        "doi": "10.1080/01445348408837063",
+        "title": "Notes on the fate of logicism from\n                    principia mathematica\n                    to gödel's incompletability theorem",
+        "year": 1984
+      }
+    ],
+    "queries": [
+      "Le paradoxe de Russell a-t-il ruiné le programme logiciste de Frege ou l'a-t-il transformé ?",
+      "Le néo-logicisme et le théorème de Frege permettent-ils de sauver le logicisme après le paradoxe de Russell ?",
+      "La conception frégéenne de la logique comme universelle et l'effet du paradoxe de Russell sur le logicisme",
+      "Frege a-t-il abandonné le logicisme après le paradoxe de Russell dans ses écrits tardifs ?",
+      "Le néo-logicisme contemporain réinterprète le projet de Frege à la lumière du paradoxe de Russell",
+      "La théorie des types de Russell et de Whitehead dans Principia Mathematica comme réponse au paradoxe et transformation du logicisme"
+    ],
+    "question": "La découverte du paradoxe de Russell a-t-elle ruiné le projet logiciste de Frege, ou l'a-t-elle transformé ? le sujetsera developpé sous forme d'une deissertation de philosophie de la logique, en envirion 3 pages, et s'appuiera sur 2 ou 3 articles maximum.",
+    "topics": [
+      "Philosophy"
+    ],
+    "url": "https://sci-bot.ru/la-dcouverte-du-paradoxe-de-2ff2ac50"
   },
   "/mapping-and-assessment-of-flood-9b6ae650": {
     "answered_at_utc": "2026-12-29T04:38:24.787Z",
