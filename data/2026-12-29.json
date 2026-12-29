@@ -2869,5 +2869,97 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/state-of-the-art-20242026-4bc198eb"
+  },
+  "/state-of-the-art-of-1f23d05a": {
+    "answered_at_utc": "2026-12-29T04:59:29.323Z",
+    "first_seen_utc": "2026-12-29T05:08:10Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s44460-025-00019-7",
+        "title": "Flexible semiconductor arrays for high-fidelity neural recording",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/s43586-025-00399-7",
+        "title": "In vivo microelectrode arrays for neuroscience",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41563-025-02430-4",
+        "title": "Two-dimensional semiconductor-based active array for high-fidelity spatiotemporal monitoring of neural activities",
+        "year": 2025
+      },
+      {
+        "doi": "10.1126/sciadv.aax0729",
+        "title": "Organ-on-e-chip: Three-dimensional self-rolled biosensor array for electrical interrogations of human electrogenic spheroids",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s44222-025-00289-3",
+        "title": "Multifunctional bioelectronics for brain–body circuits",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41551-023-01029-x",
+        "title": "A wireless and battery-less implant for multimodal closed-loop neuromodulation in small animals",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41551-023-01021-5",
+        "title": "Translational opportunities and challenges of invasive electrodes for neural interfaces",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41467-024-53720-5",
+        "title": "Intravascular delivery of an ultraflexible neural electrode array for recordings of cortical spiking activity",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s44460-025-00020-0",
+        "title": "Integrated μECoG–CMOS system enables high-density neural recording",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/s44222-024-00207-z",
+        "title": "Integrating organoids and organ-on-a-chip devices",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s44287-024-00121-x",
+        "title": "Innovating beyond electrophysiology through multimodal neural interfaces",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41928-024-01247-4",
+        "title": "Hybrid multimodal wearable sensors for comprehensive health monitoring",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41596-023-00871-2",
+        "title": "Modified Neuropixels probes for recording human neurophysiology in the operating room",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41928-025-01509-9",
+        "title": "A wireless subdural-contained brain–computer interface with 65,536 electrodes and 1,024 channels",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "High-density CMOS microelectrode arrays for reading neural activity in the human brain",
+      "Two-dimensional semiconductor active transistor array for high-fidelity spatiotemporal monitoring of neural activities",
+      "Bioelectronic sensor arrays for organ-on-chip and organoid electrophysiology monitoring",
+      "Peripheral nerve interface electrodes for reading physiological signals from internal organs",
+      "Wireless and battery-free miniaturized implantable integrated circuits for neural recording and telemetry",
+      "Intracortical brain-computer interface in humans decoding speech and movement intention clinical trial",
+      "Wearable conformal electronic sensors for continuous noninvasive monitoring of cardiac and muscular physiological signals"
+    ],
+    "question": "state of the art of integrating electronics to read information from human neurons and other organs",
+    "topics": [
+      "Biomedicine",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/state-of-the-art-of-1f23d05a"
   }
 }
