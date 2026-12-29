@@ -3338,5 +3338,92 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/state-of-the-art-of-1f23d05a"
+  },
+  "/tell-me-journal-about-dynamic-814e48bf": {
+    "answered_at_utc": "2026-12-29T06:03:35.880Z",
+    "first_seen_utc": "2026-12-29T06:09:02Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.coms.2019.08.001",
+        "title": "Dynamic Navigation for Dental Implant Surgery",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s00784-024-06098-z",
+        "title": "Application of dynamic navigation technology in oral and maxillofacial surgery",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jdent.2022.104170",
+        "title": "Accuracy of dental implant surgery using dynamic navigation and robotic systems: An in vitro study",
+        "year": 2022
+      },
+      {
+        "doi": "10.11607/jomi.6966",
+        "title": "Accuracy of a Dynamic Dental Implant Navigation System in a Private Practice",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.prosdent.2022.11.005",
+        "title": "Placement accuracy and primary stability of implants in the esthetic zone using dynamic and static computer-assisted navigation: A retrospective case-control study",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jds.2023.05.006",
+        "title": "Comparison of the accuracy of dental implant placement using dynamic and augmented reality-based dynamic navigation: An in vitro study",
+        "year": 2024
+      },
+      {
+        "doi": "10.1563/aaid-joi-d-16-00025",
+        "title": "Accuracy of Dynamic Navigation for Dental Implant Placement–Model-Based Evaluation",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.joms.2019.06.094",
+        "title": "Accuracy of Dynamic Computer-Aided Navigation System for Dental Implant Placement",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.joms.2021.06.005",
+        "title": "Role of Dynamic Navigation Systems in Enhancing the Accuracy of Implant Placement: A Systematic Review and Meta-Analysis of Clinical Studies",
+        "year": 2021
+      },
+      {
+        "doi": "10.1111/clr.13719",
+        "title": "Accuracy of dynamic navigation in implant surgery: A systematic review and meta‐analysis",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.ijom.2022.05.009",
+        "title": "Comparison of the accuracy of implant position among freehand implant placement, static and dynamic computer-assisted implant surgery in fully edentulous patients: a non-randomized prospective study",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jobcr.2024.12.005",
+        "title": "Dental implant placement accuracy with robotic surgery compared to free-hand, static and dynamic computer assisted techniques: Systematic review and meta-analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41432-025-01171-2",
+        "title": "Comparison of marker-based and marker-free registration techniques in dynamic navigation-guided implant surgery for fully and partially edentulous patients: A systematic review and meta-analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.heliyon.2022.e10565",
+        "title": "A registration-and-fixation approach with handpiece adjustment for dynamic navigation in dental implant surgery",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "Dynamic computer-assisted implant surgery navigation system accuracy in dental implant placement",
+      "Systematic review and meta-analysis of accuracy of dynamic navigation implant surgery compared with static and freehand placement"
+    ],
+    "question": "tell me journal about dynamic implant placement system",
+    "topics": [
+      "Biomedicine",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/tell-me-journal-about-dynamic-814e48bf"
   }
 }
