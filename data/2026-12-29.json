@@ -1,4 +1,78 @@
 {
+  "/100-questions-about-knee-osteoarthritis-9fea4322": {
+    "answered_at_utc": "2026-12-29T12:22:13.338Z",
+    "first_seen_utc": "2026-12-29T12:30:06Z",
+    "lang": "pt",
+    "papers": [
+      {
+        "doi": "10.1016/j.eclinm.2020.100587",
+        "title": "Global, regional prevalence, incidence and risk factors of knee osteoarthritis in population-based studies",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s00256-023-04355-y",
+        "title": "Imaging of early-stage osteoarthritis: the needs and challenges for diagnosis and classification",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.joca.2017.02.104",
+        "title": "Knee osteoarthritis phenotypes and their relevance for outcomes: a systematic review of the literature",
+        "year": 2017
+      },
+      {
+        "doi": "10.1136/ard-2023-225041",
+        "title": "EULAR recommendations for the non-pharmacological core management of hip and knee osteoarthritis: 2023 update",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/14656566.2020.1732924",
+        "title": "Pharmacotherapy for knee osteoarthritis: current and emerging therapies",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.arth.2023.04.049",
+        "title": "Do Patient-Reported Outcomes Reflect Objective Measures of Function? Implications for Total Knee Arthroplasty",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.joca.2018.12.027",
+        "title": "A machine learning approach to knee osteoarthritis phenotyping: data from the FNIH Biomarkers Consortium",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.joca.2024.08.012",
+        "title": "Comparison of weight loss interventions in overweight and obese adults with knee osteoarthritis: A systematic review and network meta-analysis of randomized trials",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.arth.2017.07.021",
+        "title": "Patient Dissatisfaction Following Total Knee Arthroplasty: A Systematic Review of the Literature",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/s41584-025-01305-x",
+        "title": "Novel approaches to the stratified management of knee osteoarthritis",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "What is the global prevalence, incidence, and burden of knee osteoarthritis and how has it changed over time?",
+      "How is knee osteoarthritis diagnosed and classified using clinical criteria, radiography, and MRI?",
+      "What are the biological and biomechanical mechanisms and clinical phenotypes of knee osteoarthritis?",
+      "What do current clinical guidelines recommend for the non-surgical management of knee osteoarthritis?",
+      "What are the benefits and harms of pharmacological and intra-articular treatments for knee osteoarthritis?",
+      "What are the indications, outcomes, and complications of total knee arthroplasty for knee osteoarthritis?",
+      "Which biomarkers and prediction models identify people at risk of knee osteoarthritis progression?",
+      "How effective are exercise, weight loss, and combined lifestyle interventions for pain and function in knee osteoarthritis?",
+      "What proportion of patients are satisfied after total knee arthroplasty and what factors predict dissatisfaction and revision?",
+      "How can knee osteoarthritis management be stratified by phenotype and what novel therapies are emerging?"
+    ],
+    "question": "100 questions about knee osteoarthritis",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/100-questions-about-knee-osteoarthritis-9fea4322"
+  },
   "/100-questions-about-knee-osteoarthritis-b0f9768c": {
     "answered_at_utc": "2026-12-29T01:18:18.094Z",
     "first_seen_utc": "2026-12-29T01:27:21Z",
