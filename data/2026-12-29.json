@@ -545,6 +545,88 @@
     ],
     "url": "https://sci-bot.ru/find-relevant-peer-reviewed-studies-84918a18"
   },
+  "/how-to-convert-qualitative-fta-fc9cc657": {
+    "answered_at_utc": "2026-12-29T02:44:58.696Z",
+    "first_seen_utc": "2026-12-29T02:47:36Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/tr.1983.5221719",
+        "title": "From Fault-Tree To Fault-Identification",
+        "year": 1983
+      },
+      {
+        "doi": "10.1016/j.ress.2017.11.024",
+        "title": "Improving failure analysis efficiency by combining FTA and FMEA in a recursive manner",
+        "year": 2018
+      },
+      {
+        "doi": "10.1088/1757-899x/337/1/012033",
+        "title": "Failure mode effect analysis and fault tree analysis as a combined methodology in risk management",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/s0360-8352(97)00041-7",
+        "title": "Determination of minimal cut sets of a complex fault tree",
+        "year": 1997
+      },
+      {
+        "doi": "10.1109/rams.2005.1408406",
+        "title": "Bouncing failure analysis (BFA): the unified FTA-FMEA methodology",
+        "year": null
+      },
+      {
+        "doi": "10.1109/rams.2005.1408405",
+        "title": "Multiple failure mode and effects analysis - an approach to risk assessment of multiple failures with FMEA",
+        "year": null
+      },
+      {
+        "doi": "10.1016/j.ress.2006.07.005",
+        "title": "A practical method for accurate quantification of large fault trees",
+        "year": 2007
+      },
+      {
+        "doi": "10.1109/aivrv67401.2025.11350558",
+        "title": "Automatic Fault Tree Modeling and Minimum Cut Sets Computation Leveraging Large Language Models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1177/1748006x13512296",
+        "title": "Importance factors of coherent systems: A review",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/0951-8320(96)00034-8",
+        "title": "Algorithm for finding minimal cut sets in a fault tree",
+        "year": 1996
+      },
+      {
+        "doi": "10.1007/s13198-023-02162-1",
+        "title": "Consequence severity-probability importance measure for fault tree analysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.engfailanal.2011.02.004",
+        "title": "Multiple failure modes analysis and weighted risk priority number evaluation in FMEA",
+        "year": 2011
+      }
+    ],
+    "queries": [
+      "Converting fault tree analysis into FMEA using minimal cut sets",
+      "Deriving FMEA failure modes from fault tree minimal cut sets integration of FMEA and FTA",
+      "FMEA guided by fault tree analysis where minimal cut sets identify basic events for component failure mode analysis",
+      "Importance measures on minimal cut sets to identify single-point failures and prioritize failure modes",
+      "Systematic procedure to transform fault tree basic events and cut sets into FMEA worksheet rows for complex systems",
+      "Bouncing failure analysis combining FMEA and fault tree to capture multiple failure interactions",
+      "Recent application of fault tree minimal cut sets to construct FMECA for industrial machinery risk prioritization",
+      "Cut set order determines occurrence ranking in FMEA derived from fault tree qualitative analysis case study"
+    ],
+    "question": "how to convert qualitative FTA become FMEA with minimal cut sets approach",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/how-to-convert-qualitative-fta-fc9cc657"
+  },
   "/i-need-all-the-references-8e92d69f": {
     "answered_at_utc": "2026-12-29T01:52:42.853Z",
     "first_seen_utc": "2026-12-29T01:57:22Z",
