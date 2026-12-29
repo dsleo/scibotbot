@@ -1672,6 +1672,84 @@
     ],
     "url": "https://sci-bot.ru/from-gnu-to-linux-how-509a3e4f"
   },
+  "/hey-so-i-want-papers-46a8a528": {
+    "answered_at_utc": "2026-12-29T10:33:02.388Z",
+    "first_seen_utc": "2026-12-29T10:40:10Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.ntm.2024.100048",
+        "title": "Exosomes for skin treatment: Therapeutic and cosmetic applications",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/jocd.14438",
+        "title": "Stem cell‐derived exosomes: A supernova in cosmetic dermatology",
+        "year": 2021
+      },
+      {
+        "doi": "10.36849/jdd.8872",
+        "title": "Exosomes in Cosmetic Dermatology: A Review of Benefits and Challenges",
+        "year": 2024
+      },
+      {
+        "doi": "10.1002/der2.215",
+        "title": "Fibroblast‐derived growth factors and exosomes as cosmeceuticals",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/cts.13904",
+        "title": "Regulation of exosomes as biologic medicines: Regulatory challenges faced in exosome development and manufacturing processes",
+        "year": 2024
+      },
+      {
+        "doi": "10.2217/rme-2022-0134",
+        "title": "Exosomes: The Latest in Regenerative Aesthetics",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s13770-022-00461-5",
+        "title": "Stem Cell-Derived Exosomes: A New Method for Reversing Skin Aging",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.phrs.2021.105490",
+        "title": "The novel mechanisms and applications of exosomes in dermatology and cutaneous medical aesthetics",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.cjprs.2025.05.001",
+        "title": "Recent advances in scalable exosome production: Challenges and innovations",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.vesic.2025.100072",
+        "title": "Therapeutic potential of Lycium barbarum-derived exosome-like nanovesicles in combating photodamage and enhancing skin barrier repair",
+        "year": 2025
+      },
+      {
+        "doi": "10.1186/s40824-021-00224-8",
+        "title": "Overcome the barriers of the skin: exosome therapy",
+        "year": 2021
+      },
+      {
+        "doi": "10.3390/cells9051157",
+        "title": "Mesenchymal Stem/Stromal Cell-Derived Exosomes for Immunomodulatory Therapeutics and Skin Regeneration",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "Exosomes derived from stem cells used in cosmetic and skincare applications",
+      "Exosome-based cosmeceuticals: production, characterization and regulatory challenges",
+      "Plant-derived exosome-like nanovesicles as cosmetic ingredients for skin and hair"
+    ],
+    "question": "hey so i want papers on exosomes as a buy product of cells which can be used in cosmetic. I want a list of papers to read on this",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/hey-so-i-want-papers-46a8a528"
+  },
   "/how-do-current-velocity-and-adfeddf1": {
     "answered_at_utc": "2026-12-29T09:24:25.193Z",
     "first_seen_utc": "2026-12-29T09:29:23Z",
@@ -3106,6 +3184,72 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/moonlighting-metabolic-enzymes-and-the-7b8114fb"
+  },
+  "/mtalloginie-des-gisements-duranuim-7e369a53": {
+    "answered_at_utc": "2026-12-29T10:29:37.287Z",
+    "first_seen_utc": "2026-12-29T10:40:10Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1016/j.oregeorev.2024.106251",
+        "title": "Metallogenesis of uranium deposits in China: Perspectives from uraninite chemistry",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s00126-023-01171-1",
+        "title": "Spatial variations in fluid composition along structures hosting unconformity-related uranium deposits in the Athabasca Basin, Canada: implications for ore-controlling factors",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.gca.2025.03.031",
+        "title": "Basin-scale production of hyperacidic brines is critical for the formation of high-grade and large-tonnage uranium deposits in sedimentary basins",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/ncomms15538",
+        "title": "Biogenic non-crystalline U(IV) revealed as major component in uranium ore deposits",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/0169-1368(95)00015-1",
+        "title": "The roles of organic matter in the formation of uranium deposits in sedimentary rocks",
+        "year": 1996
+      },
+      {
+        "doi": "10.1080/00206814.2020.1728583",
+        "title": "An appraisal of uranium deposits of India and their style of deposition with reference to the Paleoproterozoic great oxidation event",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.oregeorev.2017.12.010",
+        "title": "The genesis of granite-related hydrothermal uranium deposits in the Xiazhuang and Zhuguang ore fields, North Guangdong Province, SE China: Insights from mineralogical, trace elements and U-Pb isotopes signatures of the U mineralisation",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.oreoa.2024.100063",
+        "title": "Uranium mobility and enrichment during hydrocarbon generation and accumulation processes: A review",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/s0169-1368(99)00021-9",
+        "title": "Geology, geochemistry, and origin of volcanic rock-hosted uranium deposits in northwestern Nevada and southeastern Oregon, USA",
+        "year": 2000
+      }
+    ],
+    "queries": [
+      "métallogénie des gisements d'uranium et processus de concentration dans les bassins sédimentaires",
+      "gisements d'uranium associés aux discordances et rôle des saumures hydrothermales dans leur formation",
+      "rôle de la matière organique et de l'activité microbienne dans la précipitation de l'uranium des gisements de type front de réduction",
+      "concentration détritique de l'uranium dans les conglomérats à galets de quartz archéens et la grande oxydation de l'atmosphère",
+      "genèse des gisements d'uranium hydrothermaux associés aux granites très fractionnés et peralumineux",
+      "gisements d'uranium de type fer-oxydes cuivre-or et systèmes hydrothermaux volcaniques genèse"
+    ],
+    "question": "Métalloginie des gisements d'uranuim",
+    "topics": [
+      "Earth science",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/mtalloginie-des-gisements-duranuim-7e369a53"
   },
   "/mtalloginie-des-gisements-rhodium-origine-f3e05abd": {
     "answered_at_utc": "2026-12-29T08:28:51.344Z",
