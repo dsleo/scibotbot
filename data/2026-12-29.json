@@ -1231,6 +1231,67 @@
     ],
     "url": "https://sci-bot.ru/can-deficiencies-cause-small-blisters-ba6fea2e"
   },
+  "/can-you-downoad-multiple-papers-f2578c13": {
+    "answered_at_utc": "2026-12-29T22:08:17.666Z",
+    "first_seen_utc": "2026-12-29T22:17:54Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jclinepi.2025.111746",
+        "title": "Large language models for conducting systematic reviews: on the rise, but not yet ready for use—a scoping review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00134-025-08226-z",
+        "title": "How large language models can help us write a systematic review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s42254-023-00581-4",
+        "title": "Science in the age of large language models",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41562-025-02273-8",
+        "title": "Quantifying large language model usage in scientific papers",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/jamia/ocaf071",
+        "title": "Harnessing the power of large language models for clinical tasks and synthesis of scientific literature",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s44387-025-00019-5",
+        "title": "Exploring the role of large language models in the scientific method: from hypothesis to discovery",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/d41586-025-02069-w",
+        "title": "Will AI speed up literature reviews or derail them entirely?",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/sepoc63090.2024.10747480",
+        "title": "Implementation of a research assistant for literature review with Large Language Models",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/bibm66473.2025.11356290",
+        "title": "MedTrust-RAG: Evidence Verification and Trust Alignment for Biomedical Question Answering",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "How are large language models being used to accelerate scientific literature review and knowledge synthesis?",
+      "Retrieval-augmented generation reduces hallucination and improves verifiable citation accuracy in scientific question answering"
+    ],
+    "question": "can you downoad multiple papers",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/can-you-downoad-multiple-papers-f2578c13"
+  },
   "/can-you-sumarize-a-list-7807293c": {
     "answered_at_utc": "2026-12-29T15:38:11.522Z",
     "first_seen_utc": "2026-12-29T18:27:26Z",
@@ -11980,6 +12041,86 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/which-published-studies-compare-two-3775504a"
+  },
+  "/write-a-reflective-journal-based-63a244e8": {
+    "answered_at_utc": "2026-12-29T22:12:54.986Z",
+    "first_seen_utc": "2026-12-29T22:17:54Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/j.1559-1816.1999.tb00152.x",
+        "title": "The Behavioral Context of Strategic Choice in Negotiation: A Test of the Dual Concern Model1",
+        "year": 1999
+      },
+      {
+        "doi": "10.1037/0022-3514.78.5.889",
+        "title": "Influence of social motives on integrative negotiation: A meta-analytic review and test of two theories.",
+        "year": 2000
+      },
+      {
+        "doi": "10.1111/j.1571-9979.2010.00273.x",
+        "title": "Predicting Competitive-Unethical Negotiating Behavior and Its Consequences",
+        "year": 2010
+      },
+      {
+        "doi": "10.5465/amp.2017.0047",
+        "title": "Fifty Shades of Deception: Characteristics and Consequences of Lying in Negotiations",
+        "year": 2019
+      },
+      {
+        "doi": "10.1037/0022-3514.81.4.657",
+        "title": "First offers as anchors: The role of perspective-taking and negotiator focus.",
+        "year": 2001
+      },
+      {
+        "doi": "10.1177/2055563620907364",
+        "title": "The practice of preparation for complex negotiations",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/14623943.2016.1251410",
+        "title": "Reflection-in-action as a collective process: findings from a study in teaching students of negotiation",
+        "year": 2016
+      },
+      {
+        "doi": "10.1111/j.1750-4716.2008.00023.x",
+        "title": "Helping You Is Helping Me: Improving Students’ Ethical Behaviors in a Negotiation by Appealing to Ethical Egoism and the Reputation Effect",
+        "year": 2008
+      },
+      {
+        "doi": "10.1037/0022-3514.91.3.493",
+        "title": "What do people value when they negotiate? Mapping the domain of subjective value in negotiation.",
+        "year": 2006
+      },
+      {
+        "doi": "10.1108/10444060810909284",
+        "title": "Interactional justice, negotiator outcome satisfaction, and desire for future negotiations",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.bushor.2017.03.013",
+        "title": "Batten down the anchors: Responding to another negotiator’s first offer",
+        "year": 2017
+      },
+      {
+        "doi": "10.1111/nejo.12179",
+        "title": "Making the Most of the First-Offer Advantage: Pre-Offer Conversation and Negotiation Outcomes",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "dual concern model of negotiation strategy integrating distributive and integrative bargaining",
+      "ethically questionable negotiation tactics deception self-reported inappropriate negotiation strategies",
+      "the role of preparation and planning in negotiation effectiveness first offers anchoring",
+      "used scooter price negotiation role play exercise buyer seller bargaining simulation",
+      "teaching negotiation ethics reflective practice experiential learning student self-reflection",
+      "subjective value of negotiation fairness trust satisfaction with outcome and future willingness to negotiate"
+    ],
+    "question": "Write a reflective journal based on the information below:\n\n1,500-word individual reflective essay.  Your instructions are as follows:  You had engaged in 2 negotiation exercises. The negotiation exercises are designed to reflect ‘real life’ negotiations in so f\n1,500-word individual reflective essay.  Your instructions are as follows:  You had engaged in 2 negotiation exercises. The negotiation exercises are designed to reflect ‘real life’ negotiations in so far as it is possible to give you a realistic experience of negotiation. This assignment asks you to reflect on and discuss your experiences of negotiating during class.  The objective is to assess your understanding of the concepts, theories and frameworks that you have learned in this module. The 2 negotiation  exercises are:\n\n1) The Vespa ‘Special’ 50 cc\n2) Ethics in Negotiation\n\n\nArticulate the framework used in class, draw dual concern model, x/y axis.  You must reflect on your experience of the negotiation. What have you learned about negotiating effectively? Consider how well or badly the negotiation went for you. Did you prepare adequately and if not, how did the lack of preparation hinder your ability to negotiate effectively? What strategies and tactics did you plan to use? Did you use them and were they effective?  What observations did you make about the behaviours of the other party? For example, did they behave fairly?  Did you learn from their behaviours? Did you reach an agreement that both parties could live with? How would you improve your performance if you were to get a second chance to do the exercise? \n\nPublished academic literature provides you with the scientific evidence with which to interpret and understand your experiences.  Please use the theories and frameworks found in academic literature (a minimum of five quality academic articles), and discussed in class, to interpret your experience.\n\n\nFor your reference, this is for the Module Title: Managing the Negotiation Process, Module Code:  BMGT3024S, under University College Dublin",
+    "topics": [
+      "Education"
+    ],
+    "url": "https://sci-bot.ru/write-a-reflective-journal-based-63a244e8"
   },
   "/write-an-extensive-scientific-review-967f4ceb": {
     "answered_at_utc": "2026-12-29T11:10:06.080Z",
