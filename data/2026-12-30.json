@@ -75,6 +75,102 @@
     ],
     "url": "https://sci-bot.ru/addicted-to-cortisol-treatments-c8e81575"
   },
+  "/anti-casual-emg-f950c4e3": {
+    "answered_at_utc": "2026-12-30T05:08:27.663Z",
+    "first_seen_utc": "2026-12-30T05:09:36Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.bspc.2006.03.003",
+        "title": "EMG signal filtering based on Empirical Mode Decomposition",
+        "year": 2006
+      },
+      {
+        "doi": "10.1109/biorob60516.2024.10719734",
+        "title": "Towards a Minimal-Delay Myoelectric Control Signal Using Thresholded Surface EMG",
+        "year": 2024
+      },
+      {
+        "doi": "10.1155/s1110865701000191",
+        "title": "Onset Detection in Surface Electromyographic Signals: A Systematic Comparison of Methods",
+        "year": 2001
+      },
+      {
+        "doi": "10.1109/tnsre.2022.3226229",
+        "title": "Offline Evaluation Matters: Investigation of the Influence of Offline Performance on Real-Time Operation of Electromyography-Based Neural-Machine Interfaces",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jelekin.2011.04.004",
+        "title": "A fast implementation for EMG signal linear envelope computation",
+        "year": 2011
+      },
+      {
+        "doi": "10.1080/1091367x.2025.2589872",
+        "title": "A Comparison of Popular Filters for the Electromyography Beginner",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/urai.2014.7057411",
+        "title": "A preliminary analysis of analysis window size and voting size with a time delay for a robust real-time sEMG pattern recognition",
+        "year": 2014
+      },
+      {
+        "doi": "10.1109/tbme.2017.2704085",
+        "title": "Robust Real-Time Musculoskeletal Modeling Driven by Electromyograms",
+        "year": 2018
+      },
+      {
+        "doi": "10.1113/jphysiol.2011.211045",
+        "title": "Contributions of descending and ascending pathways to corticomuscular coherence in humans",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.jelekin.2024.102937",
+        "title": "Tutorial. Frequency analysis of the surface EMG signal: Best practices",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/tnsre.2007.891391",
+        "title": "The Optimal Controller Delay for Myoelectric Prostheses",
+        "year": 2007
+      },
+      {
+        "doi": "10.1109/10.678614",
+        "title": "Influence of smoothing window length on electromyogram amplitude estimates",
+        "year": 1998
+      },
+      {
+        "doi": "10.1109/tnsre.2023.3295060",
+        "title": "Proportional and Simultaneous Real-Time Control of the Full Human Hand From High-Density Electromyography",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "anticausal versus causal learning in electromyography-based movement decoding",
+      "zero-phase acausal (non-causal) filtering of electromyography signals and its effect on EMG onset detection",
+      "causal versus non-causal processing of surface EMG for real-time myoelectric prosthesis control delay and phase distortion",
+      "comparison of EMG onset detection algorithms and detection delay in online versus offline analysis",
+      "Granger causality directionality between sensorimotor cortex EEG and EMG corticomuscular coupling ascending descending",
+      "zero-phase forward-backward filtering distortion of surface EMG amplitude and timing during gait analysis",
+      "predicting electromyography activity from kinematics or inertial sensor data with machine learning to estimate muscle activation without EMG sensors",
+      "offline analysis versus real-time processing constraints of electromyography decoding in brain-computer and myoelectric interfaces",
+      "low-latency causal deep learning decoder for streaming surface EMG gesture recognition without future information",
+      "comparison of causal and zero-lag filter implementations for electromyographic envelope extraction in real-time applications",
+      "influence of window length and use of future samples on offline classification accuracy of surface EMG pattern recognition",
+      "optimal analysis window length for pattern recognition myoelectric control balancing classification error and controller delay",
+      "EMG-driven musculoskeletal model real-time estimation of muscle force requires causal processing of electromyography and forward dynamics",
+      "recommendations and guidelines for surface EMG filtering, rectification and normalization in biomechanical and clinical movement analysis",
+      "optimal controller delay for myoelectric prostheses and user tolerance of latency in EMG control loops",
+      "smoothing window width biases surface EMG burst onset and offset detection times earlier and later",
+      "real-time continuous EMG decoding with deep learning low latency inference for prosthetic hand control demonstrations"
+    ],
+    "question": "anti-casual emg",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/anti-casual-emg-f950c4e3"
+  },
   "/are-there-any-research-papers-8044c003": {
     "answered_at_utc": "2026-12-30T04:55:13.318Z",
     "first_seen_utc": "2026-12-30T05:01:33Z",
@@ -2416,6 +2512,92 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/show-me-at-least-10-911278f5"
+  },
+  "/since-childhood-martha-was-a-58acf983": {
+    "answered_at_utc": "2026-12-30T05:03:32.146Z",
+    "first_seen_utc": "2026-12-30T05:09:36Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1177/0091026020938828",
+        "title": "The Impact of Predisposed Traits and Organizational Factors on the U.S. Federal Employee Perception of Whistleblowing",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/10508422.2015.1113382",
+        "title": "When Does a Proactive Personality Enhance an Employee’s Whistle-Blowing Intention?: A Cross-Level Investigation of the Employees in Chinese Companies",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.chb.2022.107576",
+        "title": "Is there a cybercriminal personality? Comparing cyber offenders and offline offenders on HEXACO personality domains and their underlying facets",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/01639625.2014.884333",
+        "title": "Differentiating Hackers, Identity Thieves, Cyberbullies, and Virus Writers by College Major and Individual Differences",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s10551-024-05852-3",
+        "title": "‘Should I Tell?’ Moral Reflexivity in 14 Whistleblower Autobiographies",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/10570314.2013.807436",
+        "title": "Private Support, Public Alienation: Whistle-Blowers and the Paradox of Social Support",
+        "year": 2013
+      },
+      {
+        "doi": "10.1111/jopy.12850",
+        "title": "Personality processes of everyday moral courage",
+        "year": 2023
+      },
+      {
+        "doi": "10.1037/0022-3514.93.5.845",
+        "title": "Moral personality of brave and caring exemplars.",
+        "year": 2007
+      },
+      {
+        "doi": "10.3389/fpsyg.2016.01961",
+        "title": "Individual Differences in Moral Development: Does Intelligence Really Affect Children’s Moral Reasoning and Moral Emotions?",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/00223891.2020.1753754",
+        "title": "Justice Sensitivity in Middle Childhood: Measurement and Location in the Temperamental and Social Skills Space",
+        "year": 2020
+      },
+      {
+        "doi": "10.1086/688697",
+        "title": "From Internet Farming to Weapons of the Geek",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/13598139.2015.1108186",
+        "title": "Is being gifted always an advantage? Peer relations and self-concept of gifted students",
+        "year": 2015
+      },
+      {
+        "doi": "10.1177/0162353214521486",
+        "title": "Is Being Gifted a Social Handicap?",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "What personality traits and motivations characterize whistleblowers who expose organizational corruption?",
+      "What personality traits distinguish ethical hackers and cybersecurity professionals?",
+      "How do whistleblowers experience retaliation, social isolation and personal sacrifice after reporting wrongdoing?",
+      "What personality characteristics and psychological processes underlie moral courage to intervene against wrongdoing?",
+      "Are intellectually gifted children more sensitive to injustice and more likely to show moral reasoning and independence?",
+      "What motivates hacktivists and white hat hackers to use their technical skills for exposing wrongdoing?",
+      "Do gifted children experience peer rejection, social isolation and being labelled as nerds or bookworms?"
+    ],
+    "question": "Since childhood, Martha was a smart child even though other children called her a bookworm. Her expertise in coding started from trial and error but became continuous and addictive after she managed to hack her school website and found a grade fraud committed by the school (the principal who was in cahoots) to a child of a wealthy businessman who felt he could buy everything including grades and teachers at school.\n\nWhen working at a multinational company, Martha was again moved to help a co-worker who was being harassed and even s*xually assaulted by her boss. Starting from there, she even managed to uncover a corruption case in her company carried out by the s*x offender. The FBI saw that Martha had skills that could be utilized. Initially hesitant, but she took the opportunity because by joining the FBI it could protect her family's security from disturbances or attacks from people who did not like her exposing corruption. She personally cut ties with her family after that since they’re not really proud of what their daughter doing (plus they’re anxious and super worried of her wellbeings) what kind of personality does she have?",
+    "topics": [
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/since-childhood-martha-was-a-58acf983"
   },
   "/what-are-some-articles-dealing-3b54b96b": {
     "answered_at_utc": "2026-12-30T00:20:02.761Z",
