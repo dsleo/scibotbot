@@ -15044,6 +15044,109 @@
     ],
     "url": "https://sci-bot.ru/what-are-the-predictive-accuracy-fa17a063"
   },
+  "/what-content-should-a-text-32ebd170": {
+    "answered_at_utc": "2026-12-30T23:04:05.876Z",
+    "first_seen_utc": "2026-12-30T23:11:57Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/d41573-022-00040-2",
+        "title": "Bispecific antibodies in oncology",
+        "year": 2022
+      },
+      {
+        "doi": "10.1038/s41571-023-00848-w",
+        "title": "Tumour-infiltrating lymphocyte therapy for patients with advanced-stage melanoma",
+        "year": 2024
+      },
+      {
+        "doi": "10.1177/17588359231160140",
+        "title": "Tebentafusp: a first-in-class treatment for metastatic uveal melanoma",
+        "year": 2023
+      },
+      {
+        "doi": "10.1158/1078-0432.ccr-20-1247",
+        "title": "Tebentafusp, A TCR/Anti-CD3 Bispecific Fusion Protein Targeting gp100, Potently Activated Antitumor Immune Responses in Patients with Metastatic Melanoma",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jid.2022.01.025",
+        "title": "A Commotion in the Skin: Developing Melanoma Immunotherapies",
+        "year": 2022
+      },
+      {
+        "doi": "10.1038/s41571-023-00783-w",
+        "title": "Optimizing the safety of antibody–drug conjugates for patients with solid tumours",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41571-024-00867-1",
+        "title": "Personalized neoantigen mRNA vaccine mitigates melanoma recurrence",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.cell.2025.06.019",
+        "title": "A multi-adjuvant personal neoantigen vaccine generates potent immunity in melanoma",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ccell.2024.10.001",
+        "title": "Intratumoral vidutolimod in combination with PD-1 blockade in locoregionally advanced melanoma",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s43018-026-01125-2",
+        "title": "Erythrocyte–anti-PD1 conjugates in persons with advanced solid tumors resistant to anti-PD1/PDL1: preclinical characterization and results of a phase 1 trial",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s11912-024-01551-4",
+        "title": "Beyond Immune Checkpoint Inhibitors: Emerging Targets in Melanoma Therapy",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41573-024-00896-6",
+        "title": "The present and future of bispecific antibodies for cancer therapy",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s40268-024-00473-7",
+        "title": "Antibody–Drug Conjugates in the Pipeline for Treatment of Melanoma: Target and Pharmacokinetic Considerations",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10585-023-10228-4",
+        "title": "Oncolytic intralesional therapy for metastatic melanoma",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41571-023-00760-3",
+        "title": "Personalizing neoadjuvant immune-checkpoint inhibition in patients with melanoma",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s43018-024-00794-1",
+        "title": "Determinants of resistance and response to melanoma therapy",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Bispecific antibodies targeting PD-1 and CTLA-4 or LAG-3 in advanced melanoma clinical trials",
+      "Antibody-drug conjugates for the treatment of melanoma",
+      "Tebentafusp gp100 CD3 bispecific fusion protein in metastatic uveal melanoma survival benefit",
+      "Antibody-drug conjugate targeting melanoma cell surface antigens preclinical and clinical development review",
+      "Personalized mRNA neoantigen vaccine combined with pembrolizumab in completely resected high-risk melanoma",
+      "DEDN6526A endothelin B receptor antibody-drug conjugate monomethyl auristatin E in metastatic melanoma phase 1",
+      "Emerging systemic therapies for advanced melanoma beyond checkpoint inhibitors: bispecific antibodies, antibody-drug conjugates and cell therapy",
+      "Antibody-drug conjugates in melanoma clinical development emerging targets gp100 B7-H3 and immunostimulatory payloads",
+      "Mechanisms of resistance to immune checkpoint blockade in melanoma review"
+    ],
+    "question": "What content should a text on the future of melanoma therapy (keywords: bispecific antibodies, antibody-drug conjugates, new immunotherapeutic concepts) absolutely include? Which publications must be cited? What specific information from these publications must be included in the article? Please note that the final text (excluding refernces) must not exceed 8,000–12,000 characters (including spaces). It should therefore be a relatively concise review of the topic, whilst at the same time providing relevant information and being informative. The question is also whether it would be better to include fewer numbers (for outcomes and so on) in the text and focus more on mechanisms of the drugs...",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/what-content-should-a-text-32ebd170"
+  },
   "/what-factors-influence-an-adolescent-52f43208": {
     "answered_at_utc": "2026-12-30T05:24:09.450Z",
     "first_seen_utc": "2026-12-30T05:30:13Z",
