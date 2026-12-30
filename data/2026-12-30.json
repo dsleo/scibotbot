@@ -1,4 +1,109 @@
 {
+  "/act-as-a-senior-polymer-5619003b": {
+    "answered_at_utc": "2026-12-30T07:56:16.242Z",
+    "first_seen_utc": "2026-12-30T08:00:45Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.fuel.2004.04.003",
+        "title": "Thermo-rheological behaviour and storage stability of ground tire rubber-modified bitumens",
+        "year": 2004
+      },
+      {
+        "doi": "10.1080/14680629.2020.1830151",
+        "title": "Storage stability characterization and improvement of SBS and crumb rubber composite modified asphalt",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.conbuildmat.2023.131206",
+        "title": "Influence of the physical morphological characteristics of mineral fillers on the bitumen-filler interfacial interaction",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/14488353.2020.1794328",
+        "title": "Influence of herbal and mineral fillers on physical and rheological properties of bitumen",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/14680629.2025.2482842",
+        "title": "Optimising bitumen modification: how styrene–butadiene–styrene (SBS) characteristics and content affect bitumen behaviour",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.conbuildmat.2011.10.021",
+        "title": "Swelling process of rubber in asphalt and its effect on the structure and properties of rubber and asphalt",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.conbuildmat.2017.05.014",
+        "title": "Laboratory evaluation of short and long term performance of hot-poured sealants",
+        "year": 2017
+      },
+      {
+        "doi": "10.1021/ef049699a",
+        "title": "Influence of Crumb Rubber Concentration on the Rheological Behavior of a Crumb Rubber Modified Bitumen",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.conbuildmat.2013.10.069",
+        "title": "Storage stability of SBS/sulfur modified bitumens at high temperature: Influence of bitumen composition and structure",
+        "year": 2014
+      },
+      {
+        "doi": "10.1080/01694243.2025.2611994",
+        "title": "Composition optimization and performance evaluation of crumb rubber/SBS composite modified asphalt assisted by waste cooking oil",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.polymdegradstab.2017.11.008",
+        "title": "Thermal degradation of SBS in bitumen during storage: Influence of temperature, SBS concentration, polymer type and base bitumen",
+        "year": 2018
+      },
+      {
+        "doi": "10.3390/app7050524",
+        "title": "Adhesion Promoters in Bituminous Road Materials: A Review",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/14680629.2024.2376766",
+        "title": "Evaluation of an antioxidant to improve the aging resistance of SBS modified asphalt binder based on chemical mechanical analysis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.conbuildmat.2025.141670",
+        "title": "Insights into the micro-modification mechanism, thermal stability, and rheological property of SBS/TB rubber crumb modified asphalt binder",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.conbuildmat.2025.142129",
+        "title": "Rheological properties and storage stability of high content rubber modified asphalt",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.conbuildmat.2023.134433",
+        "title": "Differing perspectives on the use of high-content SBS polymer-modified bitumen",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "crumb rubber modified bitumen formulation ground tire rubber particle size effect on softening point penetration viscosity storage stability",
+      "effect of mineral filler talc and calcium carbonate on bitumen rheology hardening softening point penetration filler volume fraction",
+      "talc layered silicate filler in bitumen and polymer modified bitumen effect on viscosity softening point and elasticity",
+      "SBS content and molecular structure effect on elastic recovery softening point and storage stability of polymer modified bitumen formulation",
+      "naphthenic and TDAE extender oil plasticizing effect on polymer modified bitumen viscosity compatibility and low temperature properties",
+      "swelling of crumb rubber in bitumen and effect of aromatic versus paraffinic extender oils on swelling degree and viscosity of rubberized bitumen",
+      "hot-applied polymer modified asphalt crack sealant bond elongation tensile adhesion testing specification performance",
+      "economic cost analysis and life cycle assessment of crumb rubber modified bitumen compared with SBS polymer modified bitumen industrial production",
+      "adhesion promoters silane coupling agents and amine additives improving adhesion of bitumen and polymer modified bitumen to aggregates and concrete substrates",
+      "antioxidant stabilizer effect on thermal oxidative aging of SBS and crumb rubber modified bitumen during production and storage",
+      "differing perspectives on the use of high content SBS polymer modified bitumen cost performance balance and asphalt binder supply"
+    ],
+    "question": "Act as a senior polymer scientist and industrial bitumen formulation engineer. Develop an economically viable, industrially reproducible formulation to replicate **Multi Versaseal S-H/100®**, based on the attached specification image.\n\n**Target properties:**\n- Density: 1.00 ± 0.03 kg/L (verify image).\n- Softening point: 83°C.\n- Needle penetration: 75 dmm.\n- Cone penetration: 65 dmm.\n- Ductility: 57 cm.\n- Toughness/elasticity: 60%.\n- Tensile adhesion/elongation: 800% (verify definition and test method).\n- Mixing: 170 ± 5°C.\n- Application: 160–165°C.\n- Maximum heating: 190°C.\n- Packaging: 14 kg cartons.\n\n**Investigate and optimize these raw materials:**\n- Bitumen grades 60/70 and 70/100.\n- Recycled tire crumb rubber (different particle sizes).\n- Talc powder and calcium carbonate.\n- SBS and solid unvulcanized SBR.\n- TDAE/naphthenic oils, tackifying resins, adhesion promoters and antioxidants.\n\nEvaluate crumb rubber as a primary modifier and SBS/crumb-rubber hybrid systems. Determine talc's effects on density, rheology, elasticity and adhesion. Assess compatibility, swelling, dispersion and storage stability. Exclude unsuitable materials and justify every ingredient.\n\n**Required deliverables:**\n1. Compare at least four formulation strategies and select the best.\n2. Provide exact wt.% formulations and density calculations.\n3. Calculate batches of 1, 100, 1,000 and 5,000 kg.\n4. Design industrial equipment, mixing sequence, temperatures, shear conditions and production line.\n5. Optimize all target properties.\n6. Provide ASTM/EN testing standards, QC, aging and storage-stability protocols.\n7. Include industrial safety, scale-up, production costs and economic comparison.\n8. Support decisions with genuine scientific references and DOI links.\n\nPrioritize industrial feasibility, consistent quality, performance and cost. Distinguish experimental evidence from estimates. Deliver one recommended formulation and a complete industrial manufacturing plan, not merely theoretical alternatives.",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/act-as-a-senior-polymer-5619003b"
+  },
   "/addicted-to-cortisol-treatments-c8e81575": {
     "answered_at_utc": "2026-12-30T00:23:45.658Z",
     "first_seen_utc": "2026-12-30T00:28:26Z",
@@ -154,6 +259,162 @@
       "Arts"
     ],
     "url": "https://sci-bot.ru/aesthetic-considerations-chin-and-neck-f42057d7"
+  },
+  "/all-predators-of-conus-pulcher-ac73dda4": {
+    "answered_at_utc": "2026-12-30T07:51:25.566Z",
+    "first_seen_utc": "2026-12-30T08:00:45Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.3390/toxins11010010",
+        "title": "Conus Envenomation of Humans: In Fact and Fiction",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.gecco.2016.06.006",
+        "title": "The cone snails of Cape Verde: Marine endemism at a terrestrial scale",
+        "year": 2016
+      },
+      {
+        "doi": "10.1371/journal.pone.0083353",
+        "title": "Conus: First Comprehensive Conservation Red List Assessment of a Marine Gastropod Mollusc Genus",
+        "year": 2013
+      },
+      {
+        "doi": "10.1111/j.1558-5646.1979.tb04721.x",
+        "title": "SHELL ARCHITECTURE AND CAUSES OF DEATH OF MICRONESIAN REEF SNAILS",
+        "year": 1979
+      },
+      {
+        "doi": "10.1093/mollus/eyu055",
+        "title": "One, four or 100 genera? A new classification of the cone snails",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/0022-0981(84)90130-8",
+        "title": "A partial food web involving predatory gastropods on a Pacific fringing reef",
+        "year": 1984
+      },
+      {
+        "doi": "10.1016/0022-0981(78)90127-2",
+        "title": "Crushing behavior of tropical and temperate crabs",
+        "year": 1978
+      },
+      {
+        "doi": "10.1093/icb/9.3.997",
+        "title": "Penetration of the Shell and Feeding on Gastropods byOctopus",
+        "year": 1969
+      },
+      {
+        "doi": "10.1098/rsbl.2006.0465",
+        "title": "Crab scars reveal survival advantage of left-handed snails",
+        "year": 2006
+      },
+      {
+        "doi": "10.1126/science.160.3830.887",
+        "title": "Shell Opening by Crabs of the Genus\n            Calappa",
+        "year": 1968
+      },
+      {
+        "doi": "10.18353/rcustacea.9.0_43",
+        "title": "FEEDING HABITS OF BOX CRABS, CALALPPA",
+        "year": 1979
+      },
+      {
+        "doi": "10.1111/maec.12219",
+        "title": "Gastropod shell repair tracks predator abundance",
+        "year": 2014
+      },
+      {
+        "doi": "10.2307/1934489",
+        "title": "Microhabitats, Abundance and Food of Conus on Atoll Reefs in the Maldive and Chagos Islands",
+        "year": 1968
+      },
+      {
+        "doi": "10.18353/rcustacea.9.0_43",
+        "title": "FEEDING HABITS OF BOX CRABS, CALALPPA",
+        "year": 1979
+      },
+      {
+        "doi": "10.1007/s101520100073",
+        "title": "Decapoda from Antipatharia, Gorgonaria and Bivalvia at the Cape Verde Islands",
+        "year": 2001
+      },
+      {
+        "doi": "10.1163/156854095x00034",
+        "title": "Predatory Behaviour of the Japanese Spiny Lobster Panulirusyaponicus (Von Siebold, 1824) (Decapoda, Palinuridae) On Gastropods",
+        "year": 1995
+      },
+      {
+        "doi": "10.1038/ncomms4521",
+        "title": "Evolution of separate predation- and defence-evoked venoms in carnivorous cone snails",
+        "year": 2014
+      },
+      {
+        "doi": "10.1111/mec.13504",
+        "title": "The role of defensive ecological interactions in the evolution of conotoxins",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "What animals are known predators of the cone snail Conus pulcher?",
+      "Ecology and diet of the large cone snail Conus pulcher in West Africa",
+      "Predators of Conus pulcher cone snails",
+      "Conus pulcher",
+      "Natural enemies and predation on large Atlantic cone snails in Cape Verde",
+      "Which marine animals prey upon adult cone snails?",
+      "Cape Verde cone snail Conus pulcher biology and ecology",
+      "Crabs as predators of cone snails and their shell defenses",
+      "Diet and prey of Conus pulcher, the largest cone snail in the eastern Atlantic",
+      "Distribution and biology of Conus pulcher along the West African coast",
+      "Africonus pulcher cone snail predator",
+      "SeaLifeBase predator records for Conus pulcher",
+      "What species eat the marine snail Conus pulcher?",
+      "Shell damage and repair in Cape Verde cone snails as evidence of crab predation",
+      "Taxonomic position and shell description of Conus pulcher",
+      "Predation pressure and mortality of Conus snails in tropical marine habitats",
+      "Trophic ecology of Conus species using stable isotopes and stomach contents",
+      "Venom and biology of Conus pulcher from the eastern Atlantic",
+      "Crown cone snail Conus pulcher feeding and predators",
+      "Conus pulcher crab predation shell crushing resistance",
+      "Diet of Octopus vulgaris and large crustaceans in Cape Verde and their molluscan prey",
+      "Fish and turtle predators of large gastropods on West African shallow reefs",
+      "Human consumption and shell collection of Conus pulcher in West Africa",
+      "Giant cone snail Conus pulcher Senegal Cape Verde distribution record",
+      "Conus prometheus giant West African cone snail predators and ecology",
+      "Conus prometheus feeding habits molluscs",
+      "Loggerhead sea turtles eating large cone snails",
+      "Conus shells found in stomach contents of reef fishes",
+      "Pufferfish and triggerfish crush and eat cone snails",
+      "Alan Kohn reviews ecology and evolution of cone snails including predation mortality",
+      "Is Conus pulcher a molluscivorous cone snail that eats other snails?",
+      "Conus prometheus piscivorous fish-hunting cone snail",
+      "Conus prometheus shell size and geographic distribution eastern Atlantic",
+      "Octopuses prey on cone snails and their shells",
+      "Radular tooth morphology and diet of Conus pulcher",
+      "Dietl Hendricks 2006 cone snails preyed upon by crabs",
+      "Crab scars reveal survival advantage of left-handed snails",
+      "Box crab Calappa predation on Conus in West Africa",
+      "Prometheus cone snail natural history West Africa",
+      "Shell repair frequencies show crab predation on cone snails",
+      "Shell repair scars on Conus shells from Cape Verde indicating crab attacks",
+      "Conus pulcher venom peptides pharmacological study",
+      "Conus pulcher is the largest cone snail in the eastern Atlantic",
+      "What eats the Prometheus cone Conus prometheus?",
+      "Mortality of juvenile cone snails due to predation",
+      "Predatory fish feeding on shelled gastropods including Conus on coral reefs",
+      "Non-endemic Conus species in Cape Verde include Conus pulcher",
+      "Calappa box crabs in Cape Verde and West Africa feeding on molluscs",
+      "Groupers and snappers stomach contents containing cone snails",
+      "Spiny lobsters Panulirus break and eat cone snail shells",
+      "Conus prometheus Hwass 1792",
+      "Defensive venom and antipredator adaptations in cone snails"
+    ],
+    "question": "All predators of Conus pulcher",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/all-predators-of-conus-pulcher-ac73dda4"
   },
   "/anti-casual-emg-f950c4e3": {
     "answered_at_utc": "2026-12-30T05:08:27.663Z",
@@ -2770,6 +3031,65 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/in-under-1200-words-in-931e8d81"
+  },
+  "/je-veux-des-mmoires-rdigs-238a2458": {
+    "answered_at_utc": "2026-12-30T07:57:32.605Z",
+    "first_seen_utc": "2026-12-30T08:00:45Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1109/msec.2021.3094726",
+        "title": "Understanding the Security Implications of Kubernetes Networking",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/access.2025.3627543",
+        "title": "From Container to Cluster: Chained Escape Attacks in Kubernetes and Orchestration Platforms",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/tnsm.2020.3047545",
+        "title": "Assessing Container Network Interface Plugins: Functionality, Performance, and Scalability",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/secdev45635.2020.00025",
+        "title": "XI Commandments of Kubernetes Security: A Systematization of Knowledge Related to Kubernetes Security Practices",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/encycris52570.2021.00009",
+        "title": "‘Under-reported’ Security Defects in Kubernetes Manifests",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/icc45041.2023.10278632",
+        "title": "Warping the Defence Timeline: Non-Disruptive Proactive Attack Mitigation for Kubernetes Clusters",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/icmlcn64995.2025.11140090",
+        "title": "Sec-Llama: a Compact Fine-Tuned LLM for Network Intrusion Detection in Kubernetes Clusters",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/csnet64211.2024.10851730",
+        "title": "Kubernetes-Driven Network Security for Distributed ACL Management",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "sécurité des conteneurs et de Kubernetes : menaces, attaques et mécanismes de protection dans les clusters",
+      "évaluation des performances réseau des plugins CNI et du maillage de services dans Kubernetes",
+      "mauvaises configurations de Kubernetes et faiblesses de sécurité des clusters en production",
+      "détection d'intrusion et réponse automatisée aux attaques dans les clusters Kubernetes",
+      "orchestration Kubernetes des fonctions réseau 5G virtualisées : performance et exigences de sécurité"
+    ],
+    "question": "Je veux des mémoires rédigés sur Kubernetes, en réseau comme en cybersecurité.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/je-veux-des-mmoires-rdigs-238a2458"
   },
   "/jurassic-stratigraphy-in-the-canadian-30017a46": {
     "answered_at_utc": "2026-12-30T03:51:03.493Z",
