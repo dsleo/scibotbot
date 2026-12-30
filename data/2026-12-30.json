@@ -4788,6 +4788,78 @@
     ],
     "url": "https://sci-bot.ru/how-does-fakhr-al-dn-7b3cda72"
   },
+  "/how-does-the-lens-induced-be385657": {
+    "answered_at_utc": "2026-12-30T20:33:34.187Z",
+    "first_seen_utc": "2026-12-30T20:40:52Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.3791/58822",
+        "title": "Inducement and Evaluation of a Murine Model of Experimental Myopia",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s41598-018-20272-w",
+        "title": "A highly efficient murine model of experimental myopia",
+        "year": 2018
+      },
+      {
+        "doi": "10.1167/iovs.09-4153",
+        "title": "Mouse Experimental Myopia Has Features of Primate Myopia",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.exer.2012.12.014",
+        "title": "Investigating mechanisms of myopia in mice",
+        "year": 2013
+      },
+      {
+        "doi": "10.1038/s41433-023-02884-3",
+        "title": "Models of myopia: the effect of accommodation, lenses and atropine",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.aopr.2024.06.001",
+        "title": "Animal modeling for myopia",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.visres.2008.01.004",
+        "title": "Two models of experimental myopia in the mouse",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.visres.2004.03.011",
+        "title": "A paraxial schematic eye model for the growing C57BL/6 mouse",
+        "year": 2004
+      },
+      {
+        "doi": "10.1097/00006324-200402000-00008",
+        "title": "Measurement of Refractive State and Deprivation Myopia in Two Strains of Mice",
+        "year": 2004
+      },
+      {
+        "doi": "10.3390/ijms20153629",
+        "title": "Ocular-Component-Specific miRNA Expression in a Murine Model of Lens-Induced Myopia",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "How does the lens-induced myopia model work in mice?",
+      "Choroidal thinning and scleral remodeling mechanisms in lens-induced myopia in mice",
+      "Molecular signaling pathways identified using mouse lens-induced myopia models to study emmetropization",
+      "Comparison of gene expression and retinal mechanisms between form deprivation and negative lens-induced myopia in mice",
+      "Time course of axial elongation and choroidal thickness changes during lens-induced myopia and recovery in mice measured by OCT",
+      "Schematic eye model of the mouse and the amount of hyperopic defocus needed to induce axial elongation",
+      "Scleral glycolysis and lactate production in lens-induced myopia in mice"
+    ],
+    "question": "how does the lens-induced myopia model in mice work?",
+    "topics": [
+      "Biomedicine",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/how-does-the-lens-induced-be385657"
+  },
   "/how-has-courtship-evolves-over-06fc8227": {
     "answered_at_utc": "2026-12-30T07:06:01.299Z",
     "first_seen_utc": "2026-12-30T07:10:13Z",
@@ -12799,6 +12871,65 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-b149db42"
+  },
+  "/verify-4-verbatim-claims-from-ba02b7dd": {
+    "answered_at_utc": "2026-12-30T20:37:49.538Z",
+    "first_seen_utc": "2026-12-30T20:40:52Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1002/anie.201106190",
+        "title": "Noncovalent Dimerization of Ubiquitin",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.jmr.2006.10.003",
+        "title": "Practical aspects of 1H transverse paramagnetic relaxation enhancement measurements on macromolecules",
+        "year": 2007
+      },
+      {
+        "doi": "10.1007/s10858-011-9514-4",
+        "title": "Protein–protein HADDocking using exclusively pseudocontact shifts",
+        "year": 2011
+      },
+      {
+        "doi": "10.1021/bi000060h",
+        "title": "Utilization of Site-Directed Spin Labeling and High-Resolution Heteronuclear Nuclear Magnetic Resonance for Global Fold Determination of Large Proteins with Limited Nuclear Overhauser Effect Data",
+        "year": 2000
+      },
+      {
+        "doi": "10.1021/ja031580d",
+        "title": "Ensemble Approach for NMR Structure Refinement against1H Paramagnetic Relaxation Enhancement Data Arising from a Flexible Paramagnetic Group Attached to a Macromolecule",
+        "year": 2004
+      },
+      {
+        "doi": "10.1017/s0033583514000122",
+        "title": "Visualizing transient dark states by NMR spectroscopy",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/s10858-016-0065-6",
+        "title": "A protocol for the refinement of NMR structures using simultaneously pseudocontact shift restraints from multiple lanthanide ions",
+        "year": 2016
+      },
+      {
+        "doi": "10.1002/pro.3734",
+        "title": "Paramagnetic relaxation enhancement‐assisted structural characterization of a partially disordered conformation of ubiquitin",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "Paramagnetic relaxation enhancement study of ubiquitin dimer formation by Liu 2012 Angewandte Chemie",
+      "Iwahara 2007 Journal of Magnetic Resonance transverse relaxation optimized measurements of paramagnetic relaxation enhancement two time points",
+      "Theory practice and applications of paramagnetic relaxation enhancement for characterization of transient low-population states of biological macromolecules",
+      "combining pseudocontact shifts and paramagnetic relaxation enhancement restraints from multiple lanthanide labels for protein complex structure determination",
+      "transient weak self-association and dimerization of ubiquitin characterized by paramagnetic relaxation enhancement NMR"
+    ],
+    "question": "Verify 4 verbatim claims from Olivieri et al. (2018, J. Biomol. NMR, doi:10.1007/s10858-018-0165-6; DO NOT open this OA article) against ONLY the cited full texts. Write UNREADABLE IN FULL if a full text is inaccessible; no abstracts. Rate Supported, Partially Supported, or Contradicted with quotes/numbers.\n\n1. Ref. 23 (Liu 2012, doi:10.1002/anie.201106190): \"complex formed between wild-type ubiquitin (UbiWT) and the K48C ubiquitin mutant (UbiK48C), a system extensively analyzed by solution NMR with PRE measurements\" and \"equimolar mixture of UbiWT and UbiK48C mutant to a final concentration of 0.6 mM. Under these experimental conditions, the estimated population of the Ubi dimer is approximately 6% (23).\"\nCheck Kd, dimer % at 0.6 mM, and which ubiquitin spin-label mutants Liu 2012 used.\n\n2. Ref. 8 (Iwahara 2007, doi:10.1016/j.jmr.2006.10.003): \"using a relaxation duration of 4 (Ta) and 14 (Tb) ms. The 1HN-Gamma2 relaxation rates were calculated as reported by Iwahara (8)\"\nCheck two-time-point Gamma2 and error equations and optimal delay criterion in Ref. 8.\n\n3. Ref. 29 (Schmitz 2011, doi:10.1007/s10858-011-9514-4): \"to obtain non-redundant distances from both binding partners, it is often necessary to produce multiple samples that would improve the precision and accuracy of the modeled complexes and enable a better convergence in the structure calculations (29).\"\nCheck whether Ref. 29 used PRE distances or exclusively pseudocontact shifts (PCS).\n\n4. Ref. 30 (Battiste 2000, doi:10.1021/bi000060h) and Ref. 31 (Iwahara 2004, doi:10.1021/ja031580d): \"wide ranges for upper and lower bounds for distance restraints (30). Clore and co-workers proposed a more accurate approach based on ensemble structure calculations using an harmonic function minimized against the Gamma2 relaxation values directly (31).\"\nCheck exact distance bounds in Ref. 30 and ensemble Gamma2 target function in Ref. 31.",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-ba02b7dd"
   },
   "/verify-4-verbatim-claims-from-cc256621": {
     "answered_at_utc": "2026-12-30T17:16:43.201Z",
