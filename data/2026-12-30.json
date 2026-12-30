@@ -11972,6 +11972,62 @@
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-1eb2326b"
   },
+  "/verify-4-verbatim-claims-from-30b4ee16": {
+    "answered_at_utc": "2026-12-30T19:36:10.643Z",
+    "first_seen_utc": "2026-12-30T19:40:53Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/s0092-8674(03)00191-0",
+        "title": "A Myristoyl/Phosphotyrosine Switch Regulates c-Abl",
+        "year": 2003
+      },
+      {
+        "doi": "10.1128/mcb.00246-10",
+        "title": "Myristoylation and Membrane Binding Regulate c-Src Stability and Kinase Activity",
+        "year": 2010
+      },
+      {
+        "doi": "10.1002/pro.5560021003",
+        "title": "Crystal structures of the myristylated catalytic subunit of cAMP‐dependent protein kinase reveal open and closed conformations",
+        "year": 1993
+      },
+      {
+        "doi": "10.1021/bi0021277",
+        "title": "Influence of Myristoylation, Phosphorylation, and Deamidation on the Structural Behavior of the N-Terminus of the Catalytic Subunit of CAMP-Dependent Protein Kinase",
+        "year": 2001
+      },
+      {
+        "doi": "10.1021/bi0362525",
+        "title": "The Typically Disordered N-Terminus of PKA Can Fold as a Helix and Project the Myristoylation Site into Solution",
+        "year": 2004
+      },
+      {
+        "doi": "10.1073/pnas.96.22.12394",
+        "title": "Mobilization of the A-kinase\n            N-\n            myristate through an isoform-specific intermolecular switch",
+        "year": 1999
+      },
+      {
+        "doi": "10.1016/s0092-8674(03)00194-6",
+        "title": "Structural Basis for the Autoinhibition of c-Abl Tyrosine Kinase",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/j.chembiol.2010.12.013",
+        "title": "Discovery and Characterization of a Cell-Permeable, Small-Molecule c-Abl Kinase Activator that Binds to the Myristoyl Binding Site",
+        "year": 2011
+      }
+    ],
+    "queries": [
+      "myristoyl phosphotyrosine switch regulating c-Abl kinase activity SH2 domain",
+      "structural basis for autoinhibition of c-Abl tyrosine kinase myristoyl binding pocket bends helix and docks SH2 domain"
+    ],
+    "question": "Verify 4 verbatim claims from Masterson et al. (2011, JMB, doi:10.1016/j.jmb.2011.06.034; DO NOT open this OA article) against ONLY the cited full texts. Write UNREADABLE IN FULL if a full text is inaccessible; no abstracts. Rate Supported, Partially Supported, or Contradicted with quotes/numbers.\n\n1. Ref. 8 (Hantschel 2003, doi:10.1016/s0092-8674(03)00191-0) and Ref. 9 (Patwardhan 2010, doi:10.1128/MCB.00246-10): \"a myristoyl/phosphotyrosine switch has been proposed as an integral part of the regulatory cycle of the c-Abelson (c-Abl) tyrosine kinase (8), where N-myristoylation modulates the activity of the enzyme by gating the effects of the SH2 domain (8). In contrast, myristoylation of c-Src kinase has a positive effect on catalytic activity and, together with membrane binding, may regulate enzyme ubiquitination and degradation (9).\"\nCheck c-Abl SH2/pocket mechanism and c-Src activity/ubiquitination.\n\n2. Ref. 11 (Zheng 1993, doi:10.1002/pro.5560021003): \"the N-terminus of the protein kinase is essentially disordered in the absence of myristoylation, and becomes helical and ordered upon myristoylation. In the crystal structure, the myristoyl group of myr(+)PKA-C is retracted in a hydrophobic pocket of the protein kinase far away from the entrance of the active site.\"\nCheck disordered/ordered N-terminal residues and pocket location.\n\n3. Ref. 13 (Tholey 2001, doi:10.1021/bi0021277) and Ref. 14 (Breitenlechner 2004, doi:10.1021/bi0362525): \"A myristoylation/phosphorylation switch for PKA-C was also hypothesized based on a study which was limited to small peptides corresponding to the N-terminus (13) or crystal structures which are absent of any membrane environment (14).\"\nCheck if Refs. 13 and 14 hypothesized a myristoyl/Ser10 switch.\n\n4. Ref. 15 (Gangal 1999, doi:10.1073/pnas.96.22.12394): \"changed the membrane localization properties of the enzyme\"\nCheck myristate mobilization, RII/RI subunits, and membrane binding.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-30b4ee16"
+  },
   "/verify-4-verbatim-claims-from-4acf9e28": {
     "answered_at_utc": "2026-12-30T09:11:43.320Z",
     "first_seen_utc": "2026-12-30T09:20:47Z",
