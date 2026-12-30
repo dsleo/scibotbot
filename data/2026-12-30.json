@@ -3751,6 +3751,71 @@
     ],
     "url": "https://sci-bot.ru/in-under-1200-words-in-931e8d81"
   },
+  "/in-under-1200-words-in-b2eb71df": {
+    "answered_at_utc": "2026-12-30T10:05:09.060Z",
+    "first_seen_utc": "2026-12-30T10:11:03Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/ncomms12563",
+        "title": "Structural basis of synaptic vesicle assembly promoted by α-synuclein",
+        "year": 2016
+      },
+      {
+        "doi": "10.1038/srep27125",
+        "title": "Structural Ensembles of Membrane-bound α-Synuclein Reveal the Molecular Determinants of Synaptic Vesicle Affinity",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.sbi.2017.09.004",
+        "title": "Order and disorder in the physiological membrane binding of α-synuclein",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/ncomms4827",
+        "title": "Direct observation of the three regions in α-synuclein that determine its membrane-bound behaviour",
+        "year": 2014
+      },
+      {
+        "doi": "10.7554/elife.00592",
+        "title": "Native α-synuclein induces clustering of synaptic-vesicle mimics via binding to phospholipids and synaptobrevin-2/VAMP2",
+        "year": 2013
+      },
+      {
+        "doi": "10.1038/s41556-024-01451-6",
+        "title": "VAMP2 regulates phase separation of α-synuclein",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41378-020-0147-1",
+        "title": "Single-vesicle imaging quantifies calcium’s regulation of nanoscale vesicle clustering mediated by α-synuclein",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.cub.2014.08.027",
+        "title": "α-Synuclein Multimers Cluster Synaptic Vesicles and Attenuate Recycling",
+        "year": 2014
+      },
+      {
+        "doi": "10.1091/mbc.e07-08-0827",
+        "title": "α-Synuclein–induced Aggregation of Cytoplasmic Vesicles inSaccharomyces cerevisiae",
+        "year": 2008
+      }
+    ],
+    "queries": [
+      "Quantitative parameters of vesicle clustering and assembly measured in vitro and in cells",
+      "What binding affinity Kd does alpha-synuclein have for synaptic-like small unilamellar vesicles and which residues form the membrane anchor?",
+      "Direct observation of the three regions in alpha-synuclein that determine its membrane-bound behaviour dissociation constants for lipid vesicles",
+      "Native alpha-synuclein induces clustering of synaptic-vesicle mimics via binding to phospholipids and synaptobrevin-2 VAMP2",
+      "alpha-synuclein vesicle clustering in Saccharomyces cerevisiae requires membrane binding and NAC residues 71-82"
+    ],
+    "question": "In under 1200 words, in 10.1038/ncomms12563, extract vesicle clustering/assembly quantitative values: sizes, stoichiometries, affinities, residue ranges, errors and locations, plus deposition codes. Check internal consistency. Quote exact numbers; say not reported if absent.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/in-under-1200-words-in-b2eb71df"
+  },
   "/in-which-conditions-nutritionabiotic-factors-a69606cc": {
     "answered_at_utc": "2026-12-30T09:42:16.416Z",
     "first_seen_utc": "2026-12-30T09:51:24Z",
