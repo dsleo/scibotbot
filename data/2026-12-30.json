@@ -1079,6 +1079,88 @@
     ],
     "url": "https://sci-bot.ru/does-lacan-concieve-psychoanalytic-practice-94f29c6b"
   },
+  "/field-evidence-for-outdoor-filtration-f9014204": {
+    "answered_at_utc": "2026-12-30T06:21:22.059Z",
+    "first_seen_utc": "2026-12-30T06:30:26Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.apr.2021.101059",
+        "title": "Impact of ambient air filters on PM concentration levels at an urban traffic hotspot (Stuttgart, Am Neckartor)",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s12046-024-02460-9",
+        "title": "Investigation of urban air quality using CFD simulation at traffic congested hot spots",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.atmosenv.2007.06.054",
+        "title": "Turbulent Schmidt numbers for CFD analysis with various types of flowfield",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.jweia.2008.12.001",
+        "title": "New inflow boundary conditions for modelling the neutral equilibrium atmospheric boundary layer in computational wind engineering",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.atmosenv.2013.07.028",
+        "title": "CFD simulation of near-field pollutant dispersion in the urban environment: A review of current modeling techniques",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.envpol.2014.10.016",
+        "title": "Influence of avenue-trees on air quality at the urban neighborhood scale. Part I: Quality assurance studies and turbulent Schmidt number analysis for RANS CFD simulations",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.scs.2018.12.004",
+        "title": "CFD assessment on particulate matter filters performance in urban areas",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.scitotenv.2023.168671",
+        "title": "Application of roadside air purifiers in urban street canyons: A pilot-scale study in Hong Kong",
+        "year": 2024
+      },
+      {
+        "doi": "10.3390/fluids2020017",
+        "title": "On the Values for the Turbulent Schmidt Number in Environmental Flows",
+        "year": 2017
+      },
+      {
+        "doi": "10.3390/atmos11101138",
+        "title": "Assessing the Horizontal Homogeneity of the Atmospheric Boundary Layer (HHABL) Profile Using Different CFD Software",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.scs.2026.107126",
+        "title": "CFD simulation of mixed convection and pollutant dispersion in street canyons: A comparative assessment of LES, RANS, and SAS",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s10546-019-00482-z",
+        "title": "Turbulent Schmidt Number Measurements Over Three-Dimensional Cubic Arrays",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "Field evaluation of outdoor ambient air filtration devices at urban traffic hotspots reducing particulate matter concentrations",
+      "Computational fluid dynamics simulation of air purifier performance in urban street canyon dispersion of clean air",
+      "Sensitivity of urban pollutant dispersion CFD predictions to turbulent Schmidt number value",
+      "Inlet boundary conditions for atmospheric boundary layer in CFD simulations of urban wind flow consistency horizontally homogeneous",
+      "Numerical evaluation of urban air purification towers and their effect on local particulate matter concentrations using CFD",
+      "Field measurement of outdoor air purifier devices effectiveness in reducing particulate matter at a bus stop or urban street in real weather conditions",
+      "Field measurement of a large urban air purification tower and its effect on PM2.5 reduction in the surrounding district"
+    ],
+    "question": "Field evidence for outdoor filtration remains comparatively limited. Bächler et al. evaluated ambient air filters at an urban traffic hotspot and reported a measurable but spatially attenuating reduction in particulate concentrations; their study used device-on/device-off comparisons and optical particle measurements [2]. Such work illustrates why outdoor-device assessment requires measurements under actual atmospheric conditions and at multiple distances. A high removal efficiency within a device does not necessarily translate into an equally high reduction in the surrounding atmosphere, where the discharged clean air is rapidly mixed with ambient air.\nComputational fluid dynamics (CFD) can complement field measurements by resolving the flow and scalar distribution around a device and its surroundings. Reynolds-averaged Navier–Stokes (RANS) models coupled with passive-scalar transport are commonly used for mean-flow and dispersion studies in built environments [3,4]. However, predictions depend on the turbulence closure, atmospheric-boundary-layer (ABL) inlet profiles, wall treatment and turbulent Schmidt number. The turbulent Schmidt number is not universal and can materially influence scalar dispersion [5]. Maintaining a physically consistent ABL throughout the computational domain is also essential [6]. CFD tracer fields should therefore be interpreted as modelled dilution patterns under specified assumptions, rather than direct measurements of particle removal.",
+    "topics": [
+      "Earth science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/field-evidence-for-outdoor-filtration-f9014204"
+  },
   "/find-publications-on-possible-links-a7ff8797": {
     "answered_at_utc": "2026-12-30T00:35:54.148Z",
     "first_seen_utc": "2026-12-30T00:38:26Z",
