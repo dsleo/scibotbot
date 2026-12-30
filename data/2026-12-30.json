@@ -104,6 +104,91 @@
     ],
     "url": "https://sci-bot.ru/act-as-a-senior-polymer-5619003b"
   },
+  "/act-as-an-expert-researcher-39fe360c": {
+    "answered_at_utc": "2026-12-30T08:04:02.183Z",
+    "first_seen_utc": "2026-12-30T08:11:07Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.ref.2023.04.009",
+        "title": "A comprehensive review of grid-connected solar photovoltaic system: Architecture, control, and ancillary services",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/tpel.2015.2469603",
+        "title": "Adaptive DC-Link Voltage Control of Two-Stage Photovoltaic Inverter During Low Voltage Ride-Through Operation",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.ijepes.2020.106574",
+        "title": "Comparative analysis of techniques for the limitation of compensation currents in multifunctional grid-tied inverters",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.epsr.2022.108034",
+        "title": "Admittance Modeling and Stability Enhancement of Grid-connected Inverter Considering Frequency Coupling in Weak Grids",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s00202-025-03018-6",
+        "title": "A multi-mode unified control for PV and energy storage integrated unified power quality conditioner",
+        "year": 2025
+      },
+      {
+        "doi": "10.1049/iet-stg.2018.0237",
+        "title": "Comprehensive study of finite control set model predictive control algorithms for power converter control in microgrids",
+        "year": 2020
+      },
+      {
+        "doi": "10.1002/er.3983",
+        "title": "Grid-connected photovoltaic power plants: A review of the recent integration requirements in modern grid codes",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/tie.2025.3559943",
+        "title": "Robust Generalized Modified Blake–Zisserman and Adaptive Vectorial Filter-Based Control Architecture for Enhanced Performance of a Grid-Tied PV System",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/tia.2024.3435170",
+        "title": "A Review on the Applications of Reinforcement Learning Control for Power Electronic Converters",
+        "year": 2024
+      },
+      {
+        "doi": "10.1049/iet-pel.2017.0210",
+        "title": "Active/reactive power control of photovoltaic grid‐tied inverters with peak current limitation and zero active power oscillation during unbalanced voltage sags",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.epsr.2022.108187",
+        "title": "Voltage control in low voltage grids with independent operation of on-load tap changer and distributed photovoltaic inverters",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "A review of control strategies for power quality enhancement in grid-connected photovoltaic systems",
+      "DC-link voltage control and second harmonic ripple mitigation in single-phase grid-connected photovoltaic inverters",
+      "machine learning and artificial intelligence based control of grid-connected converter for power quality improvement",
+      "multifunctional grid-tied inverter providing active power filtering and reactive power compensation while injecting photovoltaic power with current limit constraints",
+      "harmonic stability and resonance analysis of grid-connected inverters in weak grids using impedance-based stability criterion",
+      "coordinated control of photovoltaic system with battery energy storage for grid voltage support and power quality enhancement",
+      "photovoltaic integrated unified power quality conditioner control strategies for simultaneous power quality compensation and solar power injection",
+      "review of model predictive control for grid-connected power converters with multiple control objectives and weighting factor design",
+      "finite control set model predictive control for grid-connected voltage source converters survey of weighting factor tuning and computational burden reduction",
+      "comparison of international grid codes requirements for harmonic distortion and voltage support of grid-connected photovoltaic inverters",
+      "adaptive least mean square filter control algorithm for grid-connected photovoltaic inverter with DSTATCOM capability and power quality improvement",
+      "deep learning based detection and classification of power quality disturbances in grid-connected photovoltaic systems",
+      "review of artificial intelligence and reinforcement learning applications to control of power electronic converters and drives",
+      "review of grid-forming inverter control strategies and their role in stability and power quality of power systems with high renewable penetration",
+      "control of grid-connected photovoltaic inverter under unbalanced grid voltage conditions with negative sequence current injection to reduce power oscillations",
+      "coordinated voltage regulation in distribution networks with high photovoltaic penetration combining inverter reactive power control, on-load tap changer and energy storage"
+    ],
+    "question": "Act as an expert researcher in power electrical systems, with deep expertise in power quality, grid-connected photovoltaic (PV) systems, power-electronic converters, and control-system development. You have extensive experience publishing high-quality review papers and supervising PhD students.\n\nI am planning to write a review paper with my PhD students on control development for power-quality enhancement in grid-connected PV systems. Propose TWO distinct, timely, and sufficiently focused review-paper concepts.\n\nFor each concept, provide:\n\n1. A precise, compelling working title.\n2. The paper’s aim and scope, including the specific research gap it would address and why the review would be valuable.\n3. A detailed, logically structured outline with numbered sections and subsections. For each section, briefly explain what it should cover.\n4. The main control approaches and technical themes to compare, such as conventional and advanced control, multi-objective control, robust and adaptive methods, AI-based methods, and coordination with energy storage or other compensating devices, where relevant.\n5. The key power-quality issues to address, such as harmonics, voltage fluctuations, reactive power, unbalance, resonance, DC-link disturbances, and compliance with grid codes.\n6. A suggested comparison framework, including suitable performance metrics, operating conditions, system configurations, and validation methods.\n7. A short explanation of how the two proposed reviews differ, so they do not substantially overlap.\n8. A practical division of work for a supervisor and PhD students, indicating possible responsibilities for literature search, taxonomy development, comparison tables, critical analysis, and synthesis.\n\nMake the proposals academically rigorous, technically specific, and feasible as review papers. Avoid generic topics and unsupported claims. Clearly distinguish established approaches from emerging research directions. Do not invent references, publication statistics, or claims about what has not previously bee",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/act-as-an-expert-researcher-39fe360c"
+  },
   "/addicted-to-cortisol-treatments-c8e81575": {
     "answered_at_utc": "2026-12-30T00:23:45.658Z",
     "first_seen_utc": "2026-12-30T00:28:26Z",
@@ -4239,6 +4324,70 @@
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-01a44840"
   },
+  "/verify-4-verbatim-claims-from-138ab1b2": {
+    "answered_at_utc": "2026-12-30T08:06:03.927Z",
+    "first_seen_utc": "2026-12-30T08:11:07Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1110/ps.8.3.545",
+        "title": "Two well‐defined motifs in the cAMP‐dependent protein kinase inhibitor (PKIα) correlate with inhibitory and nuclear export function",
+        "year": 1999
+      },
+      {
+        "doi": "10.1006/viro.1998.9458",
+        "title": "Isolation and Stability of Histidine-Tagged Proteins Produced in Plants via Potyvirus Gene Vectors",
+        "year": 1998
+      },
+      {
+        "doi": "10.1110/ps.072996707",
+        "title": "Structural biology of transmembrane domains: Efficient production and characterization of transmembrane peptides by NMR",
+        "year": 2007
+      },
+      {
+        "doi": "10.1172/jci106845",
+        "title": "The Effects of Cyanate In Vitro on Red Blood Cell Metabolism and Function in Sickle Cell Anemia",
+        "year": 1972
+      },
+      {
+        "doi": "10.1006/prep.2000.1251",
+        "title": "Controlled Intracellular Processing of Fusion Proteins by TEV Protease",
+        "year": 2000
+      },
+      {
+        "doi": "10.1002/pmic.201200452",
+        "title": "Protein carbamylation: In vivo modification or in vitro artefact?",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.pep.2020.105662",
+        "title": "A simplified method for producing laboratory grade recombinant TEV protease from E. coli",
+        "year": 2020
+      },
+      {
+        "doi": "10.1111/j.1399-3011.1997.tb00880.x",
+        "title": "Solution structure of synthetic peptide inhibitor and substrate of cAMP‐dependent protein kinase. A study by 2D 1H NMR and molecular dynamics",
+        "year": 1997
+      },
+      {
+        "doi": "10.1053/j.ajkd.2014.04.034",
+        "title": "Protein Carbamylation in Kidney Disease: Pathogenesis and Clinical Implications",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "How is tobacco etch virus TEV protease expressed and purified for cleaving recombinant fusion proteins?",
+      "Does urea-derived cyanate carbamylate protein lysine side chains and N-termini adding a 43 Da carbamyl modification?",
+      "What do NMR and crystallographic studies reveal about the structure of the protein kinase inhibitor PKI peptide in solution and bound to the catalytic subunit?",
+      "Mass spectrometry detection of homocitrulline: carbamylation of lysine adds 43 Da mass shift"
+    ],
+    "question": "Verify 4 verbatim claims from Masterson et al. (2009) Protein Expr. Purif. 64:231-236 (10.1016/j.pep.2008.10.016) ONLY against the full text of the cited papers below. Do NOT open or consult the citing article. Rate each Supported, Partially Supported, Unsupported, or Contradicted with verbatim quotes and locations; mark any inaccessible paper UNREADABLE IN FULL.\n\n1) \"In this respect, NMR analysis has been limited to a structure determination performed on full-length PKI and two shorter PKI constructs corresponding to the high affinity PKAc binding region (PKI1–24) and the nuclear export factor (PKI26–75) [4].\"\nRef 4 (10.1110/ps.8.3.545): did Hauer et al. solve NMR structures of full-length PKI, PKI1-24, and PKI26-75?\n\n2) \"Expression and purification of TEV was performed as previously described [14].\"\nRef 14 (10.1006/viro.1998.9458): does Dolja et al. describe bacterial TEV protease expression/purification, or plant potyvirus vectors?\n\n3) \"A similar approach has been successfully applied to the expression and purification of isotopically labeled transmembrane domains by Cross and co-workers [13]\"\nRef 13 (10.1110/ps.072996707): did Cross and coworkers use an MBP-His6-TEV fusion approach for isotopically labeled transmembrane domains?\n\n4) \"This increased mass corresponds to a carbamylated amine group (either at the N-terminus or at an amine bearing sidechain, such as lysine) via isocyanate [17].\"\nRef 17 (10.1172/JCI106845): does De Furia et al. report +44 amu carbamylation of N-terminal/lysine amines via urea-derived isocyanate?",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-138ab1b2"
+  },
   "/verify-4-verbatim-claims-from-4d798ed0": {
     "answered_at_utc": "2026-12-30T06:58:42.524Z",
     "first_seen_utc": "2026-12-30T07:00:05Z",
@@ -4325,6 +4474,61 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-4d798ed0"
+  },
+  "/verify-4-verbatim-claims-from-8e112355": {
+    "answered_at_utc": "2026-12-30T08:09:58.222Z",
+    "first_seen_utc": "2026-12-30T08:11:07Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/la970998k",
+        "title": "Attenuated Total Reflection Fourier Transform Infrared Spectroscopic Characterization of Fluid Lipid Bilayers Tethered to Solid Supports",
+        "year": 1998
+      },
+      {
+        "doi": "10.1016/j.snb.2007.01.014",
+        "title": "Phase separation in mixed self-assembled monolayers and its effect on biomimetic membranes",
+        "year": 2007
+      },
+      {
+        "doi": "10.1021/ja0731266",
+        "title": "The α,α-(1→1) Linkage of Trehalose Is Key to Anhydrobiotic Preservation",
+        "year": 2007
+      },
+      {
+        "doi": "10.1038/72580",
+        "title": "Preservation of mammalian cells—learning nature's tricks",
+        "year": 2000
+      },
+      {
+        "doi": "10.1021/la047646f",
+        "title": "Stability of Lipid Films Formed on γ-Aminopropyl Monolayers",
+        "year": 2005
+      },
+      {
+        "doi": "10.1021/bi00438a017",
+        "title": "Thermodynamics of intersubunit interactions in cholera toxin upon binding to the oligosaccharide portion of its cell surface receptor, ganglioside GM1",
+        "year": 1989
+      },
+      {
+        "doi": "10.1021/ja048504a",
+        "title": "Creating Fluid and Air-Stable Solid Supported Lipid Bilayers",
+        "year": 2004
+      },
+      {
+        "doi": "10.1021/la050115m",
+        "title": "Dehydration Damage of Domain-Exhibiting Supported Bilayers:  An AFM Study on the Protective Effects of Disaccharides and Other Stabilizing Substances",
+        "year": 2005
+      }
+    ],
+    "queries": [
+      "Dehydration-induced delamination and destruction of supported lipid bilayers upon exposure to air"
+    ],
+    "question": "Verify 4 verbatim claims from Deng et al. (2008) J. Am. Chem. Soc. 130:6267-6271 (10.1021/ja800049f) ONLY against the full text of the cited papers below. Do NOT open or consult the citing article. Rate each Supported, Partially Supported, Unsupported, or Contradicted with verbatim quotes and locations; mark any inaccessible paper UNREADABLE IN FULL.\n\n1) \"Supporting our conclusion, we note that air stability was not achieved in previous studies of supported lipid bilayers on tethered cholesteryl groups in binary thiol self-assembled monolayers (SAMs) on gold surfaces,19 where extensive phase separation resulted in domains of cholesteryl thiol separated from those of short hydrophilic thiols.20\"\nRefs 19 (10.1021/la970998k) & 20 (10.1016/j.snb.2007.01.014): did Ref 19 test air stability and fail; did Ref 20 show phase separation of cholesteryl vs hydrophilic thiols?\n\n2) \"This group also demonstrated that an SLB becomes air-stable if the solution in contact with the SLB before drying contains a relatively high concentration of trehalose,26 an approach adapted from anhydrobiotic organisms.27\"\nRefs 26 (10.1021/ja0731266) & 27 (10.1038/72580): does Ref 26 show air-stable SLBs with high trehalose; does Ref 27 cover anhydrobiotic trehalose preservation?\n\n3) \"However, control experiments reported by McBee and Saavedra showed that SUVs deposited on the GAPS surface did not form SLBs and did not possess sufficient stability upon withdrawing the sample from the air–water interface.31\"\nRef 31 (10.1021/la047646f): did SUVs on GAPS fail to form SLBs and lack stability at the air-water interface?\n\n4) \"We choose this model system because the pentameric CTB is known to bind to five GM1’s, and this multivalent interaction is expected to require fluidity in cluster formation.32\"\nRef 32 (10.1021/bi00438a017): does Ref 32 show pentameric CTB binds five GM1s and state that multivalent binding requires fluidity for clustering?",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-8e112355"
   },
   "/verify-4-verbatim-claims-from-a16f8257": {
     "answered_at_utc": "2026-12-30T05:48:48.151Z",
@@ -5344,6 +5548,249 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/why-are-my-lips-always-24bfc4a3"
+  },
+  "/why-the-resurrection-of-jesus-5263f906": {
+    "answered_at_utc": "2026-12-30T07:57:25.642Z",
+    "first_seen_utc": "2026-12-30T08:11:07Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1017/s0028688500019469",
+        "title": "The First Resurrection Appearance and the Ending of Mark's Gospel",
+        "year": 1972
+      },
+      {
+        "doi": "10.1017/s0036930600000909",
+        "title": "ST. Mark 16.1–8",
+        "year": 1952
+      },
+      {
+        "doi": "10.4102/hts.v53i1/2.1600",
+        "title": "The women at the tomb: What are they doing there?",
+        "year": 1997
+      },
+      {
+        "doi": "10.1017/s0028688500012911",
+        "title": "The Historicity of the Empty Tomb of Jesus",
+        "year": 1985
+      },
+      {
+        "doi": "10.1177/01461079080380030201",
+        "title": "Nazareth's Rebellious Son: Deviance and Downward Mobility in the Galilean Jesus Movement",
+        "year": 2008
+      },
+      {
+        "doi": "10.4102/hts.v72i4.3398",
+        "title": "Poverty in the first-century Galilee",
+        "year": 2016
+      },
+      {
+        "doi": "10.1177/0021140020906915",
+        "title": "The Post-Resurrection Appearances of Jesus as Bereavement Experiences: An Engagement with Gerald O’Collins",
+        "year": 2020
+      },
+      {
+        "doi": "10.1177/0021140011405721",
+        "title": "The Resurrection and Bereavement Experiences",
+        "year": 2011
+      },
+      {
+        "doi": "10.1177/002096439204600104",
+        "title": "“I Have Seen the Lord” (John 20:18)",
+        "year": 1992
+      },
+      {
+        "doi": "10.1111/j.1540-6385.2006.00279.x",
+        "title": "Experiences of the Risen Jesus: The Foundational Historical Issue in the Early Proclamation of the Resurrection",
+        "year": 2006
+      },
+      {
+        "doi": "10.1177/0146107911403652",
+        "title": "Paul’s Vision of the Risen Lord",
+        "year": 2011
+      },
+      {
+        "doi": "10.1177/0146107917731835",
+        "title": "The Gospel Traditions Inferring to Jesus’ Proper Burial through the Depictions of Female Funerary Kinship Roles",
+        "year": 2017
+      },
+      {
+        "doi": "10.1017/s0028688500016702",
+        "title": "‘Because of the Woman's Testimony …’: Reexamining the Issue of Authorship in the Fourth Gospel",
+        "year": 1998
+      },
+      {
+        "doi": "10.1177/0142064x08101524",
+        "title": "Exposing the Economic Middle: A Revised Economy Scale for the Study of Early Urban Christianity",
+        "year": 2009
+      },
+      {
+        "doi": "10.1080/2222582x.2021.1950998",
+        "title": "Once Again: Modelling Early Christian Social Formations and Christ-Cult Groups among Graeco-Roman Cults",
+        "year": 2020
+      },
+      {
+        "doi": "10.1017/s0028688500021020",
+        "title": "Galilee-Jerusalem Relations According to Josephus'Life",
+        "year": 1987
+      },
+      {
+        "doi": "10.4102/hts.v52i1.1488",
+        "title": "What has Galilee to do with Jerusalem? Political aspects of the Jesus movement",
+        "year": 1996
+      },
+      {
+        "doi": "10.1177/0146107909355087",
+        "title": "Honor, Rhetoric and Factionalism in the Ancient World: 1 Corinthians 1-4 in Its Social Context",
+        "year": 2010
+      },
+      {
+        "doi": "10.1177/014610799802800205",
+        "title": "\"Let the One Who Claims Honor Establish That Claim in the Lord\": Honor Discourse in the Corinthian Correspondence",
+        "year": 1998
+      },
+      {
+        "doi": "10.3390/rel14060740",
+        "title": "The Poor in Society, Resurrection from Social Death, and Latin American Liberation Theology",
+        "year": 2023
+      },
+      {
+        "doi": "10.1177/0040563920985816",
+        "title": "Historical Crucifixion: A Liberationist Response to Deep Incarnation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/0141620990210206",
+        "title": "The Praxis of Resurrection: Literature and Feminist Quest",
+        "year": 1999
+      },
+      {
+        "doi": "10.1163/187122007x198509",
+        "title": "Two Secrets, Two Disclosures",
+        "year": 2007
+      },
+      {
+        "doi": "10.1177/004056390907000203",
+        "title": "The Galilean Jesus and a Contemporary Christology",
+        "year": 2009
+      },
+      {
+        "doi": "10.1163/15685152-00253p06",
+        "title": "A Failed Spectacle: The Role of the Crowd in Luke 23",
+        "year": 2017
+      },
+      {
+        "doi": "10.1177/014610799702700104",
+        "title": "The Role of Women in Mark's Gospel",
+        "year": 1997
+      },
+      {
+        "doi": "10.1177/1030570x9300600101",
+        "title": "Presence or Absence? The Question of Women Disciples at the Last Supper",
+        "year": 1993
+      },
+      {
+        "doi": "10.1017/s0028688598004342",
+        "title": "‘UNEDUCATED’, ‘IGNORANT’, OR EVEN ‘ILLITERATE’? ASPECTS AND BACKGROUND FOR AN UNDERSTANDING OF AΓPAMMATOI (AND IΔIΩTAI) IN ACTS 4.13",
+        "year": 1999
+      },
+      {
+        "doi": "10.1177/0142064x0402600304",
+        "title": "Poverty in Pauline Studies: Beyond the So-called New Consensus",
+        "year": 2004
+      },
+      {
+        "doi": "10.3390/rel12020072",
+        "title": "Han and/as Ressentiment: Lessons from Minjung Theology",
+        "year": 2021
+      },
+      {
+        "doi": "10.1177/0040573611405878",
+        "title": "Theodicy at the margins: New trajectories for the problem of evil",
+        "year": 2011
+      },
+      {
+        "doi": "10.1177/0021140013517529",
+        "title": "The Appearances of the Risen Christ: A Lexical-exegetical Examination of St Paul and Other Witnesses",
+        "year": 2014
+      },
+      {
+        "doi": "10.1017/s0017816017000384",
+        "title": "The God Came to Me in a Dream: Epiphanies in Voluntary Associations as a Context for Paul's Vision of Christ",
+        "year": 2018
+      },
+      {
+        "doi": "10.1017/s0028688500011401",
+        "title": "The Post-Resurrection Appearnces in the Light of Festival Pilgrimages",
+        "year": 1957
+      },
+      {
+        "doi": "10.1353/jbl.2016.0048",
+        "title": "Cruciform Discipleship: The Narrative Function of the Women in Mark 15–16",
+        "year": 2016
+      },
+      {
+        "doi": "10.1177/0014524615615094",
+        "title": "The Crucifixion Scene as the Climax of Lukan Inclusivity",
+        "year": 2015
+      },
+      {
+        "doi": "10.1177/0034637314524374",
+        "title": "Good news to the poor: A Lukan leitmotif",
+        "year": 2014
+      },
+      {
+        "doi": "10.1177/0020964318820594",
+        "title": "Isaiah’s Suffering Servant: Before and After Christianity",
+        "year": 2019
+      },
+      {
+        "doi": "10.1177/0309089216661172",
+        "title": "The High and Lofty One Dwelling in the Heights and with his Servants: Intertextual Connections of Theological Significance between Isaiah 6, 53 and 57",
+        "year": 2017
+      },
+      {
+        "doi": "10.1177/014610799302300405",
+        "title": "Honor and Shame",
+        "year": 1993
+      },
+      {
+        "doi": "10.1017/s0028688514000150",
+        "title": "The Resurrection of Jesus in the Pre-Pauline Formula of 1 Cor 15.3–5",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "Why did the risen Jesus appear first to women and marginalized people in the Gospels?",
+      "The criterion of embarrassment and the historicity of the women's discovery of the empty tomb",
+      "The social composition of Jesus' first followers in Galilee: peasants, fishermen and artisans of low status",
+      "How does belief in the resurrection of Jesus reverse the shame of crucifixion in Mediterranean honour and shame culture?",
+      "Bereavement visions and grief as an explanation for the resurrection appearances of Jesus to his followers",
+      "Mary Magdalene as first witness of the resurrection and her apostolic authority in early Christianity",
+      "The appearance of the risen Jesus to James the brother of the Lord and his rise to leadership in Jerusalem",
+      "Were women legally competent witnesses in first-century Judaism and what does that imply for the women at the tomb?",
+      "Applying the criterion of embarrassment to the resurrection traditions and the testimony of women",
+      "The social composition of the first Christian communities: slaves, women, artisans and the poor in the Greco-Roman cities",
+      "Were Galileans despised as backward rural people by the Jerusalem elite in the first century?",
+      "God chooses the foolish, weak and lowly of the world to shame the wise: the reversal of status in the Corinthian correspondence",
+      "The resurrection of the crucified as God's vindication and hope for the poor and oppressed in liberation theology",
+      "Feminist theological interpretations of the women at the tomb as the first witnesses and the reversal of social order",
+      "Jesus' thanksgiving that God has hidden these things from the wise and revealed them to infants in Matthew 11 and Luke 10",
+      "The scandal of a crucified Messiah and the origin of faith in his resurrection among his followers",
+      "Named women as eyewitnesses in the Gospel narratives and the significance of their names for historical memory",
+      "Were the first disciples of Jesus uneducated and of low social status according to the Gospels and Acts?",
+      "Minjung and Dalit theology of the resurrection as God's solidarity with the oppressed and marginalized",
+      "The appearance of the risen Jesus to more than five hundred brothers at once in 1 Corinthians 15 and the early Jerusalem community",
+      "How did the scattered disciples regroup after the crucifixion and what role did the women and Galileans play in forming the earliest Jerusalem community?",
+      "The Magnificat and Luke's theme of the reversal of the powerful and the lowly and the lifting up of the humiliated",
+      "Isaiah 53 the suffering servant and the vindication by God of the humiliated one in early Christian resurrection proclamation"
+    ],
+    "question": "Why the Resurrection of Jesus was seen by marginalized people?",
+    "topics": [
+      "Humanities",
+      "History"
+    ],
+    "url": "https://sci-bot.ru/why-the-resurrection-of-jesus-5263f906"
   },
   "/would-the-hcl-formed-during-a3085c00": {
     "answered_at_utc": "2026-12-30T04:15:07.237Z",
