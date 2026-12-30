@@ -171,6 +171,87 @@
     ],
     "url": "https://sci-bot.ru/anti-casual-emg-f950c4e3"
   },
+  "/anticasual-emg-not-noncasual-not-93e5c970": {
+    "answered_at_utc": "2026-12-30T06:10:39.405Z",
+    "first_seen_utc": "2026-12-30T06:19:56Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s41237-017-0022-z",
+        "title": "Error asymmetry in causal and anticausal regression",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/iembs.1995.579718",
+        "title": "Using time-varying autoregressive filter to improve EMG amplitude estimator",
+        "year": null
+      },
+      {
+        "doi": "10.1109/iembs.2007.4353423",
+        "title": "Extracting Neural Drives from Surface EMG: A Generative Model and Simulation Studies",
+        "year": 2007
+      },
+      {
+        "doi": "10.1007/978-981-16-8162-2",
+        "title": "Non-Gaussian Autoregressive-Type Time Series",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/tbme.1985.325513",
+        "title": "Potential Field from an Active Nerve in an Inhomogeneous, Anisotropic Volume Conductor - The Inverse Problem",
+        "year": 1985
+      },
+      {
+        "doi": "10.1017/s0266466612000448",
+        "title": "NONCAUSAL VECTOR AUTOREGRESSION",
+        "year": 2012
+      },
+      {
+        "doi": "10.1109/tbme.1980.326634",
+        "title": "A Note on the Time Constant in Low-Pass Filtering of Rectified Surface EMG",
+        "year": 1980
+      },
+      {
+        "doi": "10.1088/1741-2560/13/2/026027",
+        "title": "Multi-channel intramuscular and surface EMG decomposition by convolutive blind source separation",
+        "year": 2016
+      },
+      {
+        "doi": "10.1017/s0021900200100476",
+        "title": "Forward and reversed time prediction of autoregressive sequences",
+        "year": 1996
+      },
+      {
+        "doi": "10.1038/s42256-024-00797-8",
+        "title": "A causal perspective on dataset bias in machine learning for medical imaging",
+        "year": 2024
+      },
+      {
+        "doi": "10.1002/mus.10147",
+        "title": "Models and simulations in electromyography",
+        "year": 2002
+      }
+    ],
+    "queries": [
+      "anticausal versus causal learning when electromyography signals are the effect and movement is the cause",
+      "anticausal autoregressive representation of a time series distinguished from noncausal and reverse-time autoregressive models",
+      "anticausal direction of prediction in machine learning where the input is the effect and the output is the cause",
+      "anticausal autoregressive whitening filter to recover neural drive from electromyography signals",
+      "surface electromyogram generated as convolution of motor unit spike trains with action potential waveforms generative model",
+      "anticausal model applied to electromyographic signals predicting the neural command from the recorded muscle activity",
+      "deconvolution of motor unit action potential trains requires an inverse of the volume conductor filter that is non-minimum phase",
+      "noncausal autoregressive model with non-Gaussian innovations identifying causal and noncausal components in time series",
+      "causal versus zero-phase noncausal low-pass filtering changes the estimated electromyographic envelope and muscle onset timing",
+      "decomposition of the surface electromyogram into motor unit discharge timings as an inverse problem solved by blind source separation",
+      "time irreversibility and nonlinearity tests applied to electromyographic signals distinguishing forward and backward time",
+      "causal versus anticausal prediction direction affects generalization and error in biomedical machine learning tasks"
+    ],
+    "question": "anticasual emg, not noncasual, not reverse AR",
+    "topics": [
+      "Neuroscience"
+    ],
+    "url": "https://sci-bot.ru/anticasual-emg-not-noncasual-not-93e5c970"
+  },
   "/are-there-any-research-papers-8044c003": {
     "answered_at_utc": "2026-12-30T04:55:13.318Z",
     "first_seen_utc": "2026-12-30T05:01:33Z",
@@ -1725,6 +1806,100 @@
       "Economics"
     ],
     "url": "https://sci-bot.ru/import-redirection-of-gpus-and-625da5b1"
+  },
+  "/in-the-mesopic-state-a-fafde1c7": {
+    "answered_at_utc": "2026-12-30T06:13:46.961Z",
+    "first_seen_utc": "2026-12-30T06:19:56Z",
+    "lang": "zh",
+    "papers": [
+      {
+        "doi": "10.1080/02713683.2025.2606325",
+        "title": "Straylight and Pupil Size in Cataract Patients",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/eye.1990.17",
+        "title": "Decentration of the posterior chamber lens implant: The effect of optic size on the incidence of visual aberrations",
+        "year": 1990
+      },
+      {
+        "doi": "10.1167/iovs.06-0759",
+        "title": "Pupil Size and Retinal Straylight in the Normal Eye",
+        "year": 2007
+      },
+      {
+        "doi": "10.1007/s00417-023-06029-w",
+        "title": "More on light dysphotopsia origin in pseudophakia",
+        "year": 2023
+      },
+      {
+        "doi": "10.1001/archophthalmol.2009.255",
+        "title": "Contributions of the Capsulorrhexis to Straylight",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.jcrs.2009.12.048",
+        "title": "Straylight measurements in pseudophakic eyes with natural and dilated pupils: One-year follow-up",
+        "year": 2010
+      },
+      {
+        "doi": "10.1007/s00417-023-06028-x",
+        "title": "Influence of a multifocal intraocular lens centration and eye angles on light distortion and ocular scatter index",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.ajo.2009.03.022",
+        "title": "Mesopic Contrast Sensitivity and Ocular Higher-Order Aberrations in Eyes With Conventional Spherical Intraocular Lenses",
+        "year": 2009
+      },
+      {
+        "doi": "10.1038/s41598-023-51062-8",
+        "title": "Validation of a method to assess night myopia in a clinical setting",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/s0886-3350(13)81011-5",
+        "title": "Effect of intraocular lens decentration on retinal image contrast",
+        "year": 1990
+      },
+      {
+        "doi": "10.1167/iovs.15-18514",
+        "title": "Degradation of Visual Performance With Increasing Levels of Retinal Stray Light",
+        "year": 2016
+      },
+      {
+        "doi": "10.1364/josaa.29.002230",
+        "title": "Veiling luminance as a descriptor of brightness reduction caused by transient glare",
+        "year": 2012
+      },
+      {
+        "doi": "10.1097/j.jcrs.0000000000001912",
+        "title": "Impact of pupil size on defocus curve, contrast sensitivity and patient satisfaction in a diffractive, simultaneous vision intraocular lens",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s10792-022-02614-w",
+        "title": "Pupil size effect on binocular summation for visual acuity and light disturbance",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "Mesopic pupil size and straylight after intraocular lens implantation with limited optic zone diameter",
+      "Intraocular straylight increases with larger pupil diameter in pseudophakic eyes and reduces retinal image contrast",
+      "Mesopic refraction night myopia shift and scotopic pupil diameter in pseudophakia",
+      "Capsulorhexis size and intraocular straylight in pseudophakic eyes: peripheral capsular opacification increases straylight with pupil dilation",
+      "Night myopia mesopic refractive shift explained by spherical aberration and pupil dilation",
+      "Straylight and halo perception with multifocal and extended depth of focus intraocular lenses as a function of mesopic pupil size",
+      "Mesopic contrast sensitivity and spherical aberration influence of pupil size after aspheric intraocular lens implantation",
+      "Straylight and glare after myopic LASIK: effect of ablation optical zone and mesopic pupil size",
+      "Veiling luminance of straylight reduces retinal image contrast and equivalent luminance formula"
+    ],
+    "question": "In the mesopic state, a pronounced mesopic sphere directs stray light originating from the cornea and lens at wider angles. Simultaneously, a sizably mesopic pupil covers a broad, uncorrected area outside the optical zone of the IOL. This leads to substantial veiling illuminance superimposed on the retinal image, reducing retinal contrast, and affecting target clarity in the retina.",
+    "topics": [
+      "Biomedicine",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/in-the-mesopic-state-a-fafde1c7"
   },
   "/in-this-systematic-review-and-481695e7": {
     "answered_at_utc": "2026-12-30T05:40:20.785Z",
