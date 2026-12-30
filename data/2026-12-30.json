@@ -1359,6 +1359,110 @@
     ],
     "url": "https://sci-bot.ru/make-a-literature-review-of-3abe629d"
   },
+  "/please-do-research-and-find-f3848be0": {
+    "answered_at_utc": "2026-12-30T02:46:58.062Z",
+    "first_seen_utc": "2026-12-30T02:49:12Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41534-021-00418-x",
+        "title": "Intensity modulator for secure, stable, and high-performance decoy-state quantum key distribution",
+        "year": 2021
+      },
+      {
+        "doi": "10.1063/1.5140695",
+        "title": "A 5 GHz and 7.5 V multi-amplitude modulator driving circuit for practical high-speed quantum key distribution",
+        "year": 2020
+      },
+      {
+        "doi": "10.1088/2058-9565/aad9bd",
+        "title": "A direct GHz-clocked phase and intensity modulated transmitter applied to quantum key distribution",
+        "year": 2018
+      },
+      {
+        "doi": "10.1063/1.5027030",
+        "title": "Simple 2.5 GHz time-bin quantum key distribution",
+        "year": 2018
+      },
+      {
+        "doi": "10.1364/oe.21.019579",
+        "title": "A high-speed multi-protocol quantum key distribution transmitter based on a dual-drive modulator",
+        "year": 2013
+      },
+      {
+        "doi": "10.1063/1.5123238",
+        "title": "Integrated electronics in 130 nm CMOS process for quantum key distribution sender device",
+        "year": 2020
+      },
+      {
+        "doi": "10.1140/epjd/e2012-20757-5",
+        "title": "Effect of intensity modulator extinction on practical quantum key distribution system",
+        "year": 2012
+      },
+      {
+        "doi": "10.1109/cleo/europe-eqec57999.2023.10231631",
+        "title": "An Arbitrary Biased EOM-Based Pulse-Picker with Programmable Repetition Rate Using FPGA",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/jqe.2015.2427031",
+        "title": "Generation of stable and high extinction ratio light pulses for continuous variable quantum key distribution",
+        "year": 2015
+      },
+      {
+        "doi": "10.1088/1742-6596/951/1/012002",
+        "title": "High extinction ratio integrated optical modulator for quantum telecommunication systems",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41534-017-0057-8",
+        "title": "Quantum key distribution with an efficient countermeasure against correlated intensity fluctuations in optical pulses",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41534-021-00394-2",
+        "title": "Gigahertz measurement-device-independent quantum key distribution using directly modulated lasers",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41534-023-00751-3",
+        "title": "A hybrid integrated quantum key distribution transceiver chip",
+        "year": 2023
+      },
+      {
+        "doi": "10.1088/1674-1056/23/8/080304",
+        "title": "An autobias control system for the electro—optic modulator used in a quantum key distribution system",
+        "year": 2014
+      },
+      {
+        "doi": "10.1103/physrevapplied.23.054009",
+        "title": "Compact arbitrary optical waveform modulator with digital feedback",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Pulse picking with a lithium niobate intensity modulator driven by an arbitrary waveform generator in a decoy-state quantum key distribution transmitter",
+      "Using the DC bias port of a Mach-Zehnder intensity modulator to bias at minimum transmission while applying RF pulses to carve and pick pulses with high extinction ratio",
+      "GHz-clocked quantum key distribution transmitter with pulsed laser, intensity modulator for pulse carving and decoy states, and phase modulator for phase and time-bin encoding",
+      "Pulse carving from a gain-switched laser pulse train with an electro-optic modulator biased at extinction and driven by DC-coupled amplifier for decoy-state quantum key distribution",
+      "FPGA-based high-speed quantum key distribution transmitter electronics with radio-frequency digital-to-analog converter and amplifier driving intensity and phase modulators",
+      "Baseline drift and patterning effect caused by AC-coupled RF amplifiers in QKD intensity modulation and how DC-coupled driving improves intensity stability",
+      "Decoy-state BB84 quantum key distribution with phase and time-bin encoding using a pulsed laser, an intensity modulator for decoy intensities and a phase modulator for state encoding at gigahertz clock rate",
+      "Measurement-device-independent quantum key distribution using a continuous-wave laser carved into pulses by an intensity modulator driven with multi-level RF waveforms for decoy states",
+      "Design requirements of electrical drivers for electro-optic intensity modulators in quantum key distribution transmitters: extinction ratio, amplitude precision, jitter and DC bias point",
+      "Generating vacuum and decoy states by biasing the intensity modulator at minimum transmission and using intermediate RF pulse amplitudes in a high-speed QKD transmitter",
+      "Photline lithium niobate intensity modulator with separate DC bias electrode and RF electrode driven by amplified DAC pulses in a quantum key distribution transmitter",
+      "Carving pulses from a fixed repetition-rate optical pulse train using an intensity modulator to reduce the effective clock rate in a quantum key distribution transmitter",
+      "Electro-optic modulator used as an optical gate to pick pulses from a high repetition rate pulse train with high extinction ratio for quantum communication",
+      "Active bias point stabilization of the intensity modulator against drift in a quantum key distribution transmitter to keep the vacuum state intensity low"
+    ],
+    "question": "Please do research and find out, what's the correct drive scheme to drive IM in QKD decoy state, phase and time bin encoding with pulsed laser source (input pulse for IM is pulse train)? Is this RF-DAC to a DC-coupled  amplifier and to RF port of IM (device has a dedicated DC port) to achieve pulse picking scheme?",
+    "topics": [
+      "Physics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/please-do-research-and-find-f3848be0"
+  },
   "/show-me-at-least-10-911278f5": {
     "answered_at_utc": "2026-12-30T02:16:22.405Z",
     "first_seen_utc": "2026-12-30T02:19:29Z",
