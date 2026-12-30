@@ -13780,6 +13780,81 @@
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-d28786c9"
   },
+  "/weight-space-programming-71f96d05": {
+    "answered_at_utc": "2026-12-30T21:55:01.629Z",
+    "first_seen_utc": "2026-12-30T22:01:27Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s42256-023-00674-w",
+        "title": "A ‘programming’ framework for recurrent neural networks",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10462-024-10862-8",
+        "title": "A brief review of hypernetworks in deep learning",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/smartiot62235.2024.00092",
+        "title": "Learning from Mistakes: A Comprehensive Review of Knowledge Editing for Large Language Models",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s42256-024-00961-0",
+        "title": "Learning from models beyond fine-tuning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s42256-025-01158-9",
+        "title": "Solving finite element methods with spiking networks",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11704-024-40663-9",
+        "title": "A survey on LoRA of large language models",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11263-025-02434-2",
+        "title": "Data-Adaptive Weight-Ensembling for Multi-task Model Fusion",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41583-023-00777-8",
+        "title": "Understanding neural circuit function through synaptic engineering",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/tpami.2021.3079209",
+        "title": "Meta-Learning in Neural Networks: A Survey",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "Weight-space programming of neural network weights",
+      "Hypernetworks that generate the weights of another neural network to program its behavior",
+      "Model editing by directly modifying weights of large language models to update factual knowledge",
+      "Task arithmetic and model merging by arithmetic operations on fine-tuned weights",
+      "Learning directly in the space of neural network weights: weight-space embeddings, symmetries and generalization",
+      "Specifying the behavior of a neural network by directly computing its synaptic weights analytically instead of gradient descent training",
+      "Generating low-rank adapter weights from natural language task descriptions with a hypernetwork",
+      "Neural engineering framework solving for connection weights to implement a desired function in spiking neurons",
+      "Transformers implement gradient descent during inference so that in-context learning is functionally equivalent to weight updates",
+      "Survey of parameter-efficient fine-tuning and low-rank adaptation for large language models",
+      "Manipulating model behaviour in weight space rather than through prompting or activation steering",
+      "Model merging survey: combining multiple fine-tuned models in weight space into a single multi-task model",
+      "Constructing recurrent neural network weights in one step by regression between inputs and desired outputs to program dynamics",
+      "Meta-learning an optimizer that learns to output weight updates for a target network",
+      "Test-time training adapts the model weights at inference time using a self-supervised objective on the test input",
+      "Mechanistic interpretability reverse-engineering the weights and circuits of neural networks"
+    ],
+    "question": "Weight-Space Programming",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/weight-space-programming-71f96d05"
+  },
   "/what-are-jepa-models-0cb872f4": {
     "answered_at_utc": "2026-12-30T15:17:59.651Z",
     "first_seen_utc": "2026-12-30T15:22:17Z",
@@ -14289,6 +14364,95 @@
       "Language"
     ],
     "url": "https://sci-bot.ru/what-are-the-epistemic-differences-95d9b322"
+  },
+  "/what-are-the-latest-research-9f8f93d2": {
+    "answered_at_utc": "2026-12-30T21:58:35.795Z",
+    "first_seen_utc": "2026-12-30T22:01:27Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.coche.2025.101118",
+        "title": "Recent trends in optimization models for industrial decarbonization",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.clrc.2024.100244",
+        "title": "Carbon-neutral heat supply strategies for industrial decarbonization: A critical and systematic literature review",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.crsus.2025.100560",
+        "title": "Techno-economic analysis of technologies for decarbonizing low- and medium-temperature industrial heat",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.enconman.2026.121109",
+        "title": "The flexibility-efficiency nexus in industrial heat electrification: Optimal operation of heat pump-storage systems under variable electricity price",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.resconrec.2022.106605",
+        "title": "The techno-economic integrability of high-temperature heat pumps for decarbonizing process heat in the food and beverages industry",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jclepro.2021.130002",
+        "title": "Heat integration of power-to-heat technologies: Case studies on heat recovery systems subject to electrified heating",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.rser.2024.115023",
+        "title": "From knowledge gaps to technological maturity: A comparative review of pathways to deep emission reduction for energy-intensive industries",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.adapen.2024.100200",
+        "title": "The impact of hydrogen on decarbonisation and resilience in integrated energy systems",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.energy.2025.135411",
+        "title": "A robust framework for estimating theoretical minimum energy requirements for industrial processes",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ecmx.2025.100882",
+        "title": "Assessing power-to-heat technologies for industrial electrification: A multi-criteria decision analysis approach",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10973-025-14675-x",
+        "title": "Innovative approaches to waste heat recovery: reclaiming heat for sustainable industrial efficiency",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.seta.2018.07.001",
+        "title": "Industrial waste heat recovery: A systematic approach",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.renene.2024.120979",
+        "title": "A multi-objective planning tool for the optimal supply of green hydrogen for an industrial port area decarbonization",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.energy.2025.136553",
+        "title": "Investigation of hybrid renewable energy system application in the industrial sector",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Industrial energy system optimisation for manufacturing decarbonisation: recent review of methods and research gaps",
+      "Electrification of industrial process heat with heat pumps and electric boilers: techno-economic assessment and flexibility",
+      "Industrial waste heat recovery potential, mapping and integration into energy systems for decarbonisation",
+      "Integration of variable renewable electricity into industrial manufacturing through flexible operation and demand response scheduling"
+    ],
+    "question": "What are the latest research developments and gaps in industrial energy system optimisation, electrification of industrial heat, waste heat recovery, and renewable energy integration for manufacturing decarbonisation?",
+    "topics": [
+      "Earth science",
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/what-are-the-latest-research-9f8f93d2"
   },
   "/what-are-the-predictive-accuracy-fa17a063": {
     "answered_at_utc": "2026-12-30T21:02:22.388Z",
