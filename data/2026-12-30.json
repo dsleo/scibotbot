@@ -1369,6 +1369,88 @@
     ],
     "url": "https://sci-bot.ru/conduct-a-comprehensive-scientific-literature-f25fd079"
   },
+  "/data-annotation-and-label-noise-8b261a46": {
+    "answered_at_utc": "2026-12-30T15:42:24.185Z",
+    "first_seen_utc": "2026-12-30T15:52:38Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/21642583.2025.2488120",
+        "title": "A survey on learning from data with label noise via deep neural networks",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.media.2020.101759",
+        "title": "Deep learning with noisy labels: Exploring techniques and remedies in medical image analysis",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s00521-022-07733-0",
+        "title": "Investigating annotation noise for named entity recognition",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/sibgrapi51738.2020.00010",
+        "title": "A Survey on Deep Learning with Noisy Labels: How to train your model when you cannot trust on the annotations?",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s13042-023-01855-0",
+        "title": "Improving label quality in crowdsourcing using deep co-teaching-based noise correction",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10994-022-06207-7",
+        "title": "An instance-dependent simulation framework for learning with label noise",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s41884-022-00076-8",
+        "title": "The Fisher–Rao loss for learning under label noise",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.neucom.2015.12.106",
+        "title": "A generalised label noise model for classification in the presence of annotation errors",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/igarss.2019.8898003",
+        "title": "The Truth About Ground Truth: Label Noise in Human-Generated Reference Data",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s10994-025-06860-8",
+        "title": "Learning with confidence: training better classifiers from soft labels",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/cvpr.2016.241",
+        "title": "Ambiguity Helps: Classification with Disagreements in Crowdsourced Annotations",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s10515-024-00435-y",
+        "title": "Mitigating the impact of mislabeled data on deep predictive models: an empirical study of learning with noise approaches in software engineering tasks",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/icassp48485.2024.10447803",
+        "title": "A Comparative Study on Annotation Quality of Crowdsourcing and LLm Via Label Aggregation",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "How does label noise from human annotation affect deep learning model performance and generalization?",
+      "Methods for learning with noisy labels: robust loss functions and noise-robust training",
+      "Learning from annotator disagreement and soft labels versus majority vote hard labels in crowdsourced datasets"
+    ],
+    "question": "Data annotation and label noise",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/data-annotation-and-label-noise-8b261a46"
+  },
   "/define-present-and-characterise-emotional-91633e0b": {
     "answered_at_utc": "2026-12-30T00:48:43.575Z",
     "first_seen_utc": "2026-12-30T00:58:36Z",
@@ -2715,6 +2797,87 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/gepolymer-for-radiation-shielding-cbf387c2"
+  },
+  "/gliclazide-diabetes-dfa7f2d3": {
+    "answered_at_utc": "2026-12-30T15:46:39.804Z",
+    "first_seen_utc": "2026-12-30T15:52:38Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s13300-024-01612-8",
+        "title": "Current Position of Gliclazide and Sulfonylureas in the Contemporary Treatment Paradigm for Type 2 Diabetes: A Scoping Review",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.diabres.2018.05.028",
+        "title": "The place of gliclazide MR in the evolving type 2 diabetes landscape: A comparison with other sulfonylureas and newer oral antihyperglycemic agents",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/s2213-8587(14)70213-x",
+        "title": "Mortality risk among sulfonylureas: a systematic review and network meta-analysis",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.diabres.2015.07.002",
+        "title": "Systematic review and meta-analysis of the efficacy and hypoglycemic safety of gliclazide versus other insulinotropic agents",
+        "year": 2015
+      },
+      {
+        "doi": "10.1371/journal.pone.0082880",
+        "title": "Safety and Efficacy of Gliclazide as Treatment for Type 2 Diabetes: A Systematic Review and Meta-Analysis of Randomized Trials",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s12272-023-01448-z",
+        "title": "Effects of CYP2C9 and CYP2C19 genetic polymorphisms on the pharmacokinetics and pharmacodynamics of gliclazide in healthy subjects",
+        "year": 2023
+      },
+      {
+        "doi": "10.1053/meta.2000.17823",
+        "title": "Gliclazide modified release: From once-daily administration to 24-hour blood glucose control",
+        "year": 2000
+      },
+      {
+        "doi": "10.1111/dom.13968",
+        "title": "ADVANCE in context: The benefits, risks and feasibility of providing intensive glycaemic control based on gliclazide modified release",
+        "year": 2020
+      },
+      {
+        "doi": "10.1111/j.1365-2362.2004.01381.x",
+        "title": "GUIDE study: double‐blind comparison of once‐daily gliclazide MR and glimepiride in type 2 diabetic patients",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/j.diabres.2020.108154",
+        "title": "A real-world study in patients with type 2 diabetes mellitus treated with gliclazide modified-release during fasting: DIA-RAMADAN",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41598-023-33542-z",
+        "title": "Hypoglycemia risk with inappropriate dosing of glucose-lowering drugs in patients with chronic kidney disease: a retrospective cohort study",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.diabres.2015.04.030",
+        "title": "Incidence of hypoglycemia in patients with type 2 diabetes treated with gliclazide versus DPP-4 inhibitors during Ramadan: A meta-analytical approach",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "Gliclazide pharmacology and clinical efficacy in type 2 diabetes mellitus",
+      "cardiovascular safety and mortality risk of gliclazide compared with other sulfonylureas in cohort studies",
+      "pharmacokinetics of gliclazide modified release formulation once daily dosing and CYP2C9 metabolism",
+      "ADVANCE trial intensive glucose control with gliclazide modified release in type 2 diabetes nephropathy end-stage renal disease",
+      "GUIDE study gliclazide modified release versus glimepiride hypoglycaemia in type 2 diabetes randomised trial",
+      "gliclazide modified release safety during Ramadan fasting in patients with type 2 diabetes DIA-RAMADAN study",
+      "sulfonylurea use in chronic kidney disease and elderly patients with type 2 diabetes risk of hypoglycemia and dose adjustment"
+    ],
+    "question": "gliclazide diabetes",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/gliclazide-diabetes-dfa7f2d3"
   },
   "/hashimotos-with-glp-1-dd9d0979": {
     "answered_at_utc": "2026-12-30T08:39:24.122Z",
