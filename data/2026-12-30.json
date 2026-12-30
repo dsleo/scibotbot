@@ -587,6 +587,90 @@
     ],
     "url": "https://sci-bot.ru/all-predators-of-conus-pulcher-ac73dda4"
   },
+  "/analyze-the-bakers-cyst-by-c9c4bf0b": {
+    "answered_at_utc": "2026-12-30T17:54:04.021Z",
+    "first_seen_utc": "2026-12-30T18:10:35Z",
+    "lang": "pt",
+    "papers": [
+      {
+        "doi": "10.1007/s00256-023-04295-7",
+        "title": "Cystic lesions and bursae around the knee: do they matter in knee osteoarthritis?",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.clinimag.2015.03.003",
+        "title": "The association between Baker’s cyst and medial meniscal tear in patients with symptomatic knee using ultrasonography",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/s0749-8063(97)90211-5",
+        "title": "The popliteal bursa (Baker's cyst): An arthroscopic perspective and the epidemiology",
+        "year": 1997
+      },
+      {
+        "doi": "10.1177/1941738113520130",
+        "title": "Baker’s Cyst",
+        "year": 2014
+      },
+      {
+        "doi": "10.1186/ar3132",
+        "title": "Longitudinal assessment of cyst-like lesions of the knee and their relation to radiographic osteoarthritis and MRI-detected effusion and synovitis in patients with knee pain",
+        "year": 2010
+      },
+      {
+        "doi": "10.2214/ajr.180.5.1801431",
+        "title": "Prevalence and Size of Meniscal Cysts, Ganglionic Cysts, Synovial Cysts of the Popliteal Space, Fluid-Filled Bursae, and Other Fluid Collections in Asymptomatic Knees on MR Imaging",
+        "year": 2003
+      },
+      {
+        "doi": "10.1148/radiology.201.1.8816552",
+        "title": "MR imaging of Baker cysts: association with internal derangement, effusion, and degenerative arthropathy.",
+        "year": 1996
+      },
+      {
+        "doi": "10.1007/s00256-025-04890-w",
+        "title": "Association between medial knee joint bone morphology and popliteal cyst: a retrospective MRI-based analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1186/s13018-016-0356-3",
+        "title": "Surgical treatment of popliteal cyst: a systematic review and meta-analysis",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s00264-023-05745-6",
+        "title": "Arthroscopic cystectomy and valve excision of popliteal cysts complemented with management of intra-articular pathologies: a low recurrence rate and good functional outcomes in a series of ninety seven cases",
+        "year": 2023
+      },
+      {
+        "doi": "10.1097/bpo.0b013e318281e9bf",
+        "title": "Natural History of Popliteal Cysts in the Pediatric Population",
+        "year": 2013
+      },
+      {
+        "doi": "10.1155/2011/751593",
+        "title": "Popliteal Cysts in Paediatric Patients: Clinical Characteristics and Imaging Features on Ultrasound and MRI",
+        "year": 2011
+      },
+      {
+        "doi": "10.1053/sarh.2001.27659",
+        "title": "Popliteal cysts in adults: A review",
+        "year": 2001
+      }
+    ],
+    "queries": [
+      "Is a Baker's cyst the cause or the consequence of intra-articular knee pathology?",
+      "Popliteal cyst prevalence in asymptomatic knees and association with effusion and synovitis on MRI",
+      "Arthroscopic treatment of popliteal cyst with internal drainage of the cyst wall and treatment of intra-articular lesions recurrence",
+      "Pediatric popliteal cyst in children natural history spontaneous resolution does not communicate with the knee joint",
+      "Ruptured Baker's cyst mimicking deep vein thrombosis pseudothrombophlebitis and compartment syndrome complications"
+    ],
+    "question": "Analyze the Baker’s cyst by addressing the question: is it the cause or the consequence?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/analyze-the-bakers-cyst-by-c9c4bf0b"
+  },
   "/anti-casual-emg-f950c4e3": {
     "answered_at_utc": "2026-12-30T05:08:27.663Z",
     "first_seen_utc": "2026-12-30T05:09:36Z",
@@ -2290,6 +2374,85 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/ensemble-adaptive-learning-for-urban-c6bc2db7"
+  },
+  "/ensemble-adaptive-learning-for-urban-f6067805": {
+    "answered_at_utc": "2026-12-30T17:00:28.471Z",
+    "first_seen_utc": "2026-12-30T18:10:35Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s11069-025-07908-7",
+        "title": "An XGBoost-SHAP framework for interpretable and probabilistic flood susceptibility mapping",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s13753-023-00481-2",
+        "title": "A Framework on Fast Mapping of Urban Flood Based on a Multi-Objective Random Forest Model",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11069-022-05793-y",
+        "title": "Predicting and analyzing flood susceptibility using boosting-based ensemble machine learning algorithms with SHapley Additive exPlanations",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s11069-024-06609-x",
+        "title": "Urban flood susceptibility mapping using frequency ratio and multiple decision tree-based machine learning models",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11269-023-03489-x",
+        "title": "An Adaptive Ensemble Framework for Flood Forecasting and Its Application in a Small Watershed Using Distinct Rainfall Interpolation Methods",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10661-024-13496-z",
+        "title": "Assessment of urban flood susceptibility based on a novel integrated machine learning method",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.scitotenv.2024.175859",
+        "title": "Enhancing flood risk assessment in urban areas by integrating hydrodynamic models and machine learning techniques",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11356-023-30804-1",
+        "title": "A resilience-based robustness evaluation framework for sustainable urban flood management under uncertainty",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.uclim.2025.102741",
+        "title": "A generalizable WebGIS–machine learning system for real-time urban flood forecasting",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s00477-022-02336-6",
+        "title": "Real-time error correction for flood forecasting based on machine learning ensemble method and its uncertainty assessment",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.ejrh.2025.102501",
+        "title": "Fine-grained analysis and mapping of urban flood susceptibility with interpretable machine learning: A case study of Hefei, China",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/1573062x.2025.2565017",
+        "title": "Integrating climate resilience into urban agglomeration flood resilience assessment: a multi-criteria decision approach with interaction analysis",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Random Forest and SHAP interpretability for urban flood risk prediction and resilience scenario planning",
+      "Adaptive learning ensemble machine learning for flood resilience scenario planning under climate change and urbanization",
+      "urban flood resilience assessment and scenario planning of green infrastructure using machine learning surrogate models",
+      "online learning and concept drift adaptation in data-driven flood forecasting models with incremental updating"
+    ],
+    "question": "Ensemble Adaptive Learning for Urban Flood Resilience Scenario Planning within Random Forest and SHAP (SHapley Additive exPlanations)",
+    "topics": [
+      "Computer science",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/ensemble-adaptive-learning-for-urban-f6067805"
   },
   "/field-evidence-for-outdoor-filtration-f9014204": {
     "answered_at_utc": "2026-12-30T06:21:22.059Z",
@@ -4687,6 +4850,65 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/in-this-systematic-review-and-481695e7"
+  },
+  "/in-under-1200-words-compare-7523cd25": {
+    "answered_at_utc": "2026-12-30T16:43:43.925Z",
+    "first_seen_utc": "2026-12-30T18:10:35Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1073/pnas.1303006110",
+        "title": "Allosteric regulation of SERCA by phosphorylation-mediated conformational shift of phospholamban",
+        "year": 2013
+      },
+      {
+        "doi": "10.1021/bi400517b",
+        "title": "Structures of the Excited States of Phospholamban and Shifts in Their Populations upon Phosphorylation",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.bbamem.2011.07.040",
+        "title": "Probing ground and excited states of phospholamban in model and native lipid membranes by magic angle spinning NMR spectroscopy",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.bbamem.2009.09.009",
+        "title": "Probing excited states and activation energy for the integral membrane protein phospholamban by NMR CPMG relaxation dispersion experiments",
+        "year": 2010
+      },
+      {
+        "doi": "10.1021/bi047571e",
+        "title": "Serine 16 Phosphorylation Induces an Order-to-Disorder Transition in Monomeric Phospholamban",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.jmb.2006.02.051",
+        "title": "Phosphorylation-dependent Conformational Switch in Spin-labeled Phospholamban Bound to SERCA",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.bbamem.2024.184370",
+        "title": "Pathological mutations in the phospholamban cytoplasmic region affect its topology and dynamics modulating the extent of SERCA inhibition",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.str.2013.09.008",
+        "title": "Structural Dynamics and Topology of Phosphorylated Phospholamban Homopentamer Reveal Its Role in the Regulation of Calcium Transport",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "Phospholamban conformational equilibrium T state R state populations measured by EPR in lipid bilayers",
+      "Phospholamban phosphorylation shifts conformational equilibrium of cytoplasmic domain measured by NMR",
+      "EPR spectroscopy shows phosphorylation of phospholamban at Ser16 increases the population of the disordered R state in lipid bilayers",
+      "Phospholamban conformational equilibrium regulates SERCA allosteric mechanism review of structural dynamics studies"
+    ],
+    "question": "In under 1200 words, compare PLN T/R/R'/T' populations and phosphorylation shifts reported in 10.1073/pnas.1303006110 and 10.1021/bi400517b: extract percentages, errors, constructs, lipids, temperatures with locations from each, and state whether the two papers' numbers agree within stated errors. Quote exact numbers; say not reported if absent.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/in-under-1200-words-compare-7523cd25"
   },
   "/in-under-1200-words-in-11dbef88": {
     "answered_at_utc": "2026-12-30T03:26:20.265Z",
@@ -7364,6 +7586,112 @@
     ],
     "url": "https://sci-bot.ru/research-idea-for-supply-chain-eeac527b"
   },
+  "/responders-and-non-responders-to-583ee732": {
+    "answered_at_utc": "2026-12-30T17:13:10.192Z",
+    "first_seen_utc": "2026-12-30T18:10:35Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.3389/fspor.2025.1517190",
+        "title": "Within-individual design for assessing true individual responses in resistance training-induced muscle hypertrophy",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s40279-023-01932-y",
+        "title": "The Plateau in Muscle Growth with Resistance Training: An Exploration of Possible Mechanisms",
+        "year": 2023
+      },
+      {
+        "doi": "10.1113/jp278828",
+        "title": "The effect of sleep restriction, with or without high‐intensity interval exercise, on myofibrillar protein synthesis in healthy young men",
+        "year": 2020
+      },
+      {
+        "doi": "10.3390/nu12051451",
+        "title": "Gut-Muscle Axis Exists and May Affect Skeletal Muscle Adaptation to Training",
+        "year": 2020
+      },
+      {
+        "doi": "10.1186/1550-2783-9-42",
+        "title": "Dietary protein to maximize resistance training: a review and examination of protein spread and change theories",
+        "year": 2012
+      },
+      {
+        "doi": "10.1007/s00421-025-05817-y",
+        "title": "Individual muscle hypertrophy response is affected by the overload progression model and is associated with changes in satellite cell content",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jamda.2015.01.071",
+        "title": "There Are No Nonresponders to Resistance-Type Exercise Training in Older Men and Women",
+        "year": 2015
+      },
+      {
+        "doi": "10.1249/mss.0b013e31825f67a0",
+        "title": "Psychological Stress Impairs Short-Term Muscular Recovery from Resistance Exercise",
+        "year": 2012
+      },
+      {
+        "doi": "10.3390/nu10111807",
+        "title": "Effects of an Aqueous Extract of Withania somnifera on Strength Training Adaptations and Recovery: The STAR Trial",
+        "year": 2018
+      },
+      {
+        "doi": "10.1186/s12970-015-0104-9",
+        "title": "Examining the effect of\n                    Withania somnifera\n                    supplementation on muscle strength and recovery: a randomized controlled trial",
+        "year": 2015
+      },
+      {
+        "doi": "10.1152/physiolgenomics.00167.2012",
+        "title": "Cluster analysis reveals differential transcript profiles associated with resistance training-induced human skeletal muscle hypertrophy",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.scispo.2022.05.008",
+        "title": "Effectiveness of supplementation to potentiate lean mass gain during resistance training: A systematic review",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s40279-025-02344-w",
+        "title": "The Resistance Training Dose Response: Meta-Regressions Exploring the Effects of Weekly Volume and Frequency on Muscle Hypertrophy and Strength Gains",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00421-025-05959-z",
+        "title": "Is there a volume saturation point for muscle hypertrophy in resistance-trained individuals? A narrative review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1371/journal.pone.0088384",
+        "title": "Alcohol Ingestion Impairs Maximal Post-Exercise Rates of Myofibrillar Protein Synthesis following a Single Bout of Concurrent Training",
+        "year": 2014
+      },
+      {
+        "doi": "10.1097/00003677-200307000-00010",
+        "title": "Factors Influencing Creatine Loading into Human Skeletal Muscle",
+        "year": 2003
+      }
+    ],
+    "queries": [
+      "Individual variability in muscle hypertrophy response to resistance training: responders and non-responders",
+      "Can non-responders to resistance training become responders? Training program modifications to increase hypertrophy response",
+      "Sleep deprivation and sleep quality effects on muscle protein synthesis and resistance training hypertrophy",
+      "Gut microbiome composition associated with skeletal muscle mass and response to resistance training",
+      "Protein intake and energy balance effects on resistance training-induced lean mass gain variability",
+      "Creatine supplementation non-responders muscle hypertrophy variability individual response",
+      "Increasing resistance training volume converts non-responders into responders in older adults muscle hypertrophy",
+      "Psychological stress, anxiety and mental state effects on resistance training adaptations and muscle protein synthesis",
+      "Adaptogens ashwagandha rhodiola supplementation effects on strength and muscle mass during resistance training",
+      "Molecular and genetic predictors of high versus low responders to resistance training hypertrophy transcriptome",
+      "Individual responsiveness to low versus high resistance training volume within-subject design muscle hypertrophy",
+      "Alcohol consumption impairs muscle protein synthesis and hypertrophy after resistance exercise"
+    ],
+    "question": "Responders and non-responders to hypertrophy training: main observed differences, microbiome, lifestyle out of the training sessions, sleep quality, diet, mental status, adaptogenics usage, supplementation effectivity and differences etween succesful and unsuccessful groups, so how can one modify all and any details that are modifiable to transform a subject from a non-responder to a responder and studies of such transformations results and the winning metodology applied when successful",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/responders-and-non-responders-to-583ee732"
+  },
   "/sea-urchin-in-diet-of-08a56627": {
     "answered_at_utc": "2026-12-30T09:20:50.150Z",
     "first_seen_utc": "2026-12-30T09:30:59Z",
@@ -8284,6 +8612,101 @@
     ],
     "url": "https://sci-bot.ru/symptoms-to-look-for-if-84872105"
   },
+  "/therapy-science-of-using-a-e9e7e6a0": {
+    "answered_at_utc": "2026-12-30T17:48:38.920Z",
+    "first_seen_utc": "2026-12-30T18:10:35Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/08098131.2025.2524859",
+        "title": "The effects of live vs. pre-recorded monochord sounds on healthy adults: Study protocol for a crossover randomized controlled trial",
+        "year": 2025
+      },
+      {
+        "doi": "10.1177/2156587216668109",
+        "title": "Effects of Singing Bowl Sound Meditation on Mood, Tension, and Well-being: An Observational Study",
+        "year": 2016
+      },
+      {
+        "doi": "10.4278/ajhp.121031-arb-528",
+        "title": "Physiological and Psychological Effects of a Himalayan Singing Bowl in Meditation Practice: A Quantitative Analysis",
+        "year": 2014
+      },
+      {
+        "doi": "10.1109/esgco63003.2024.10767056",
+        "title": "Participants tend to Synchronize with the Tibetan Singing Bowl",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/17533015.2019.1675732",
+        "title": "Live and recorded group music interventions with active participation for people with dementias: a systematic review",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.acepjo.2025.100268",
+        "title": "The Effect of Live Environmental Music Therapy and Prerecorded Music on State Anxiety, Stress, Pain, and Well-Being Levels of Patients and Caregivers in the Emergency Department Waiting Room: A Multicenter Randomized Clinical Trial",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/08098131.2018.1546223",
+        "title": "Effects of live music therapy on heart rate variability and self-reported stress and anxiety among hospitalized pregnant women: A randomized controlled trial",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/08098130209478039",
+        "title": "The Psychophysiological Effects of Music and Vibroacoustic Stimulation",
+        "year": 2002
+      },
+      {
+        "doi": "10.4037/ajcc2021646",
+        "title": "Effect of Live Versus Recorded Music on Children Receiving Mechanical Ventilation and Sedation",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/08098131.2013.809783",
+        "title": "Controlled trial of live versus recorded lullabies in preterm infants",
+        "year": 2013
+      },
+      {
+        "doi": "10.1109/embc58623.2025.11253160",
+        "title": "The Effect of Tibetan Singing Bowls on Stress Reduction: A Heart Rate Variability Study",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icasi60819.2024.10547865",
+        "title": "Signal Analysis of Resonating Wellness: Assessing the Therapeutic Effects of Singing Drums, Bowls, and Gongs Through Heart Rate Monitoring",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ctim.2020.102412",
+        "title": "The human health effects of singing bowls: A systematic review",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "Does a live singing bowl intervention produce different physiological effects than listening to an audio recording?",
+      "Singing bowl sound meditation effects on mood and physiological arousal",
+      "live versus recorded music delivery in clinical music therapy: systematic review of comparative effects",
+      "randomized controlled trial of sound bath or singing bowl sound meditation on anxiety and heart rate variability in adults",
+      "live music played by a music therapist reduces heart rate and anxiety more than prerecorded music in hospitalized patients randomized trial",
+      "sound bath meditation and singing bowls physiological measurement brain waves study",
+      "vibroacoustic tactile low frequency sound vibration contributes to relaxation beyond auditory stimulation alone",
+      "does music therapist presence and therapeutic relationship add to effects of recorded music listening interventions meta-analysis",
+      "EEG and ECG study of a single singing bowl session and altered states of consciousness",
+      "sound bath meditation group intervention waitlist controlled trial wellbeing and stress",
+      "live music therapy versus recorded music in pediatric intensive care unit heart rate randomized controlled trial",
+      "live harp music compared with recorded harp music reduces heart rate and improves comfort in critically ill children",
+      "Silverman comparison of live and recorded music interventions for patients on a detoxification unit",
+      "acoustic characteristics of Tibetan singing bowls low frequency beating and vibration felt by the body",
+      "singing bowl sound meditation effect on mood tension and well-being observational study",
+      "Himalayan singing bowl blood pressure heart rate randomized crossover meditation"
+    ],
+    "question": "therapy science of using a singing bowl in person compared to an audio file",
+    "topics": [
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/therapy-science-of-using-a-e9e7e6a0"
+  },
   "/valorisation-et-traitement-des-terres-fec750b6": {
     "answered_at_utc": "2026-12-30T08:27:00.106Z",
     "first_seen_utc": "2026-12-30T08:31:00Z",
@@ -8500,6 +8923,61 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-138ab1b2"
+  },
+  "/verify-4-verbatim-claims-from-1eb2326b": {
+    "answered_at_utc": "2026-12-30T17:33:06.169Z",
+    "first_seen_utc": "2026-12-30T18:10:35Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1126/science.1862342",
+        "title": "Crystal Structure of the Catalytic Subunit of Cyclic Adenosine Monophosphate-Dependent Protein Kinase",
+        "year": 1991
+      },
+      {
+        "doi": "10.1074/jbc.272.3.1507",
+        "title": "Synergistic Binding of Nucleotides and Inhibitors to cAMP-dependent Protein Kinase Examined by Acrylodan Fluorescence Spectroscopy",
+        "year": 1997
+      },
+      {
+        "doi": "10.1016/j.molcel.2007.06.028",
+        "title": "A Molecular Brake in the Kinase Hinge Region Regulates the Activity of Receptor Tyrosine Kinases",
+        "year": 2007
+      },
+      {
+        "doi": "10.1038/ncomms8877",
+        "title": "Structural and dynamic insights into the energetics of activation loop rearrangement in FGFR1 kinase",
+        "year": 2015
+      },
+      {
+        "doi": "10.1074/jbc.m708116200",
+        "title": "Mutational Activation of ErbB2 Reveals a New Protein Kinase Autoinhibition Mechanism",
+        "year": 2008
+      },
+      {
+        "doi": "10.1002/humu.22726",
+        "title": "ProKinO: A Unified Resource for Mining the Cancer Kinome",
+        "year": 2015
+      },
+      {
+        "doi": "10.1002/iub.2253",
+        "title": "Emerging roles of the αC‐β4 loop in protein kinase structure, function, evolution, and disease",
+        "year": 2020
+      },
+      {
+        "doi": "10.1111/febs.12462",
+        "title": "Role of conformational entropy in the activity and regulation of the catalytic subunit of protein kinase <scp>A</scp>",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "How does the alphaC-beta4 loop regulate conformational dynamics and autoinhibition in the protein kinase A catalytic subunit?"
+    ],
+    "question": "Verify 4 verbatim claims from Olivieri et al. (2024, eLife, doi:10.7554/eLife.91506; DO NOT open this OA article) against ONLY the cited full texts below. Write UNREADABLE IN FULL if a full text is inaccessible; no abstracts. Rate Supported, Partially Supported, or Contradicted with exact quotes/numbers.\n\n1. Knighton 1991b (doi:10.1126/science.1862342): \"X-ray crystallography studies revealed that PKA-C is a bilobal enzyme, with a dynamic N-terminal lobe (N-lobe) comprising four beta-sheets and an alphaC helix, while the C-terminal lobe (C-lobe) is more rigid and mostly composed of alpha-helices\"\nCheck exact beta-sheet strand count of the N-lobe in Knighton 1991b.\n\n2. Lew 1997 (doi:10.1074/jbc.272.3.1507): \"A distinct property of PKA-C is the binding cooperativity between ATP and substrate (Lew et al., 1997).\"\nCheck whether Lew 1997 measured binding cooperativity with substrates or only inhibitors (PKI).\n\n3. Chen 2007 (doi:10.1016/j.molcel.2007.06.028), Klein 2015 (doi:10.1038/ncomms8877), and Fan 2008 (doi:10.1074/jbc.M708116200): \"studies on EGFR (epidermal growth factor receptor) and ErbB2 kinases led to the hypothesis that the alphaC-beta4 loop may act as a molecular brake (Chen et al., 2007; Klein et al., 2015) or an autoinhibitory switch (Fan et al., 2008).\"\nCheck which kinases (FGFR vs EGFR/ErbB2) Chen 2007 and Klein 2015 actually studied, and check Fan 2008.\n\n4. McSkimming 2015 (doi:10.1002/humu.22726): \"activating mutations and in-frame insertions in the alphaC-beta4 loop are frequently found in kinase-related cancers and somatic oncogenic mutations such as P101S, P101L, and L103F (McSkimming et al., 2015).\"\nCheck whether McSkimming 2015 reports P101S, P101L, L103F, or alphaC-beta4 insertions.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-1eb2326b"
   },
   "/verify-4-verbatim-claims-from-4acf9e28": {
     "answered_at_utc": "2026-12-30T09:11:43.320Z",
@@ -8819,6 +9297,61 @@
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-b149db42"
   },
+  "/verify-4-verbatim-claims-from-cc256621": {
+    "answered_at_utc": "2026-12-30T17:16:43.201Z",
+    "first_seen_utc": "2026-12-30T18:10:35Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1074/jbc.273.20.12360",
+        "title": "Sarcolipin Regulates the Activity of SERCA1, the Fast-twitch Skeletal Muscle Sarcoplasmic Reticulum Ca2+-ATPase",
+        "year": 1998
+      },
+      {
+        "doi": "10.1074/jbc.m102495200",
+        "title": "Sarcolipin, the Shorter Homologue of Phospholamban, Forms Oligomeric Structures in Detergent Micelles and in Liposomes",
+        "year": 2001
+      },
+      {
+        "doi": "10.1073/pnas.0510883103",
+        "title": "Cardiac-specific overexpression of sarcolipin in phospholamban null mice impairs myocyte function that is restored by phosphorylation",
+        "year": 2006
+      },
+      {
+        "doi": "10.1074/jbc.m508998200",
+        "title": "Targeted Overexpression of Sarcolipin in the Mouse Heart Decreases Sarcoplasmic Reticulum Calcium Transport and Cardiac Contractility",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/0005-2736(91)90318-3",
+        "title": "Covalent and non-covalent inhibitors of the phosphate transporter of sarcoplasmic reticulum",
+        "year": 1991
+      },
+      {
+        "doi": "10.1016/0005-2736(91)90319-4",
+        "title": "Effects of Mg2+ and ATP on the phosphate transporter of sarcoplasmic reticulum",
+        "year": 1991
+      },
+      {
+        "doi": "10.1074/jbc.c200269200",
+        "title": "Sarcolipin Inhibits Polymerization of Phospholamban to Induce Superinhibition of Sarco(endo)plasmic Reticulum Ca2+-ATPases (SERCAs)",
+        "year": 2002
+      },
+      {
+        "doi": "10.1073/pnas.0402596101",
+        "title": "Cardiac-specific overexpression of sarcolipin inhibits sarco(endo)plasmic reticulum Ca\n            2+\n            ATPase (SERCA2a) activity and impairs cardiac function in mice",
+        "year": 2004
+      }
+    ],
+    "queries": [
+      "Sarcolipin and phospholamban form a binary complex that superinhibits SERCA calcium pump activity"
+    ],
+    "question": "Verify 4 verbatim claims from Becucci et al. (2007, Biophys. J., doi:10.1529/biophysj.107.109280; DO NOT open this OA article) against ONLY the cited full texts. Write UNREADABLE IN FULL if a full text is inaccessible; no abstracts. Rate Supported, Partially Supported, or Contradicted with exact quotes/numbers.\n\n1. Ref. 1 (Odermatt 1998, doi:10.1074/jbc.273.20.12360) and Ref. 4 (Hellstern 2001, doi:10.1074/jbc.M102495200): \"In contrast to PLN, SLN has been reported to stimulate maximal Ca2+ uptake rates (Vmax)\" (1, 4).\nCheck if Ref. 4 measured Vmax; check Ref. 1 microsome/5 mM oxalate assay.\n\n2. Ref. 4: \"In nonionic surfactants, a monomer to dimer equilibrium exists over the concentration range from 20 to 100 uM, whereas a concentration of about 1 mM is required to form aggregates in the range of hexamers. ... oligomers from dimers to hexamers were observed at a protein/lipid molar ratio of 1:320 to 1:350\"\nVerify concentrations, oligomers, and lipid ratios.\n\n3. Ref. 8 (Gramolini 2006, doi:10.1073/pnas.0510883103) and Ref. 9 (Babu 2006, doi:10.1074/jbc.M508998200): \"Thus, overexpression of SLN in mouse heart has been recently reported to decrease SR Ca2+ transport and cardiac contractility (9) and to become superinhibitory if it binds as a binary complex with PLN (8).\"\nCheck if Ref. 8 (PLN-null mice) showed SLN-PLN superinhibition; check Ref. 9.\n\n4. Ref. 24 (Stefanova 1991, doi:10.1016/0005-2736(91)90318-3) and Ref. 25 (Stefanova 1991, doi:10.1016/0005-2736(91)90319-4): \"The uptake of Pi in SR vesicles, after addition of ATP to activate Ca-ATPase, was reported to be depressed by millimolar concentrations of a number of phosphonocarboxylic acids (24). Moreover, the Pi transporter was reported to be stimulated by ATP and its effect was found to be higher at pH 5.3, where Pi is present as H2PO4- than at pH 8.1, where it is present in the more negatively charged form HPO4 2- (25).\"\nCheck mM inhibition, ATP effect, and pH 5.3 vs 8.1.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-cc256621"
+  },
   "/verify-4-verbatim-claims-from-d233763b": {
     "answered_at_utc": "2026-12-30T05:44:33.994Z",
     "first_seen_utc": "2026-12-30T05:49:53Z",
@@ -8871,6 +9404,62 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-d233763b"
+  },
+  "/verify-4-verbatim-claims-from-d28786c9": {
+    "answered_at_utc": "2026-12-30T17:08:38.662Z",
+    "first_seen_utc": "2026-12-30T18:10:35Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1073/pnas.0510883103",
+        "title": "Cardiac-specific overexpression of sarcolipin in phospholamban null mice impairs myocyte function that is restored by phosphorylation",
+        "year": 2006
+      },
+      {
+        "doi": "10.1021/bi00013a038",
+        "title": "Secondary Structure and Orientation of Phospholamban Reconstituted in Supported Bilayers from Polarized Attenuated Total Reflection FTIR Spectroscopy",
+        "year": 1995
+      },
+      {
+        "doi": "10.1006/jmbi.1995.0263",
+        "title": "Structural Model of the Phospholamban Ion Channel Complex in Phospholipid Membranes",
+        "year": 1995
+      },
+      {
+        "doi": "10.1021/bi0482351",
+        "title": "Probing the Oligomeric State of Phospholamban Variants in Phospholipid Bilayers from Solid-State NMR Measurements of Rotational Diffusion Rates",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.bbamem.2006.04.016",
+        "title": "The structural properties of the transmembrane segment of the integral membrane protein phospholamban utilizing 13C CPMAS, 2H, and REDOR solid-state NMR spectroscopy",
+        "year": 2006
+      },
+      {
+        "doi": "10.1073/pnas.0237326100",
+        "title": "Modeling of the inhibitory interaction of phospholamban with the Ca\n            2+\n            ATPase",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/j.bbamem.2011.07.040",
+        "title": "Probing ground and excited states of phospholamban in model and native lipid membranes by magic angle spinning NMR spectroscopy",
+        "year": 2012
+      },
+      {
+        "doi": "10.1073/pnas.0904290106",
+        "title": "Structure and topology of monomeric phospholamban in lipid membranes determined by a hybrid solution and solid-state NMR approach",
+        "year": 2009
+      }
+    ],
+    "queries": [
+      "Solid-state NMR of wild-type phospholamban in lipid bilayers reveals multiple conformational populations of the cytoplasmic domain",
+      "Structural models of phospholamban in membranes: extended helix versus continuous helix and cytoplasmic domain tilt angle"
+    ],
+    "question": "Verify 4 verbatim claims from Traaseth et al. (2008, Biochemistry, doi:10.1021/bi701668v; DO NOT open this OA article) against ONLY the cited full texts below. If a full text is inaccessible, write UNREADABLE IN FULL for that ref; do not rely on abstracts. Classify each as Supported, Partially Supported, or Contradicted with exact quotes/numbers.\n\n1. Ref. 13 (Gramolini 2006, doi:10.1073/pnas.0510883103): \"In vitro experiments have shown that SLN can be phosphorylated at Thr-5 when cotransfected with serine/threonine kinase 16 (STK16)\"\nCheck in vitro vs intact-cell cotransfection, kinase identity, and Thr-5 phosphorylation.\n\n2. Ref. 51 (Tatulian 1995, doi:10.1021/bi00013a038) and Ref. 52 (Arkin 1995, doi:10.1006/jmbi.1995.0263): \"The first model (extended helix/sheet) shows wt-PLN to be comprised of two alpha-helices connected by an antiparallel beta-sheet (residues 22-32), where the cytoplasmic domain is oriented 50-60 deg relative to the bilayer normal\" (51); \"The second model depicts wt-PLN as a continuous alpha-helix with a tilt angle of 28 +/- 6 deg with respect to the bilayer normal\" (52).\nCheck exact secondary structure, residue range, and tilt angles.\n\n3. Ref. 47 (Hughes 2005, doi:10.1021/bi0482351) and Ref. 48 (Karp 2006, doi:10.1016/j.bbamem.2006.04.016): \"Multiple populations of PLN have also been observed by the Lorigan and Middleton groups using MAS NMR experiments in lipid vesicles\"\nCheck whether both observed multiple PLN populations by MAS NMR in vesicles.\n\n4. Ref. 21 (Toyoshima 2003, doi:10.1073/pnas.0237326100): \"This hypothesis was first proposed by MacLennan and co-workers, who indicated an overall change in the secondary structure of the domain II, with residues 49-52 unwinding upon interaction with SERCA, a process that might facilitate binding.\"\nCheck whether Ref. 21 proposed unwinding of C-terminal residues 49-52.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-d28786c9"
   },
   "/what-are-jepa-models-0cb872f4": {
     "answered_at_utc": "2026-12-30T15:17:59.651Z",
@@ -9993,6 +10582,96 @@
     ],
     "url": "https://sci-bot.ru/what-types-of-accidents-have-79c6022a"
   },
+  "/what-values-in-a-blood-e2685305": {
+    "answered_at_utc": "2026-12-30T17:38:08.588Z",
+    "first_seen_utc": "2026-12-30T18:10:35Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1056/nejmcp2309623",
+        "title": "Uterine Fibroids",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.fertnstert.2022.08.851",
+        "title": "Vitamin D and uterine fibroid growth, incidence, and loss: a prospective ultrasound study",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.fertnstert.2021.12.019",
+        "title": "Association between uterine fibroids and antimüllerian hormone concentrations among African American women",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.jogoh.2020.102037",
+        "title": "Serum transforming growth factor β and leucine-rich α-2-glycoprotein 1 as potential biomarkers for diagnosis of uterine leiomyomas",
+        "year": 2021
+      },
+      {
+        "doi": "10.1111/jog.13792",
+        "title": "Diagnostic value of combination serum assay of lactate dehydrogenase, D‐dimer, and C‐reactive protein for uterine leiomyosarcoma",
+        "year": 2018
+      },
+      {
+        "doi": "10.21873/anticanres.13553",
+        "title": "Circulating Protein Biomarkers to Differentiate Uterine Sarcomas from Leiomyomas",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.ajog.2013.09.038",
+        "title": "Submucosal fibroids and the relation to heavy menstrual bleeding and anemia",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.ctcp.2020.101159",
+        "title": "Effect of oral consumption of vitamin D on uterine fibroids: A randomized clinical trial",
+        "year": 2020
+      },
+      {
+        "doi": "10.2147/ijwh.s38800",
+        "title": "Serum vitamin D3 level inversely correlates with uterine fibroid volume in different ethnic groups: a cross-sectional observational study",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.maturitas.2014.04.011",
+        "title": "Management of leiomyomas in perimenopausal women",
+        "year": 2014
+      },
+      {
+        "doi": "10.1038/s41370-024-00698-3",
+        "title": "Associations of per- and polyfluoroalkyl substances with uterine leiomyomata incidence and growth: a prospective ultrasound study",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.fertnstert.2010.05.011",
+        "title": "Short-term change in growth of uterine leiomyoma: tumor growth spurts",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.ajog.2026.08.045",
+        "title": "Clinical trajectories and magnetic resonance imaging–based triage of uterine leiomyoma molecular subtypes: a large-scale retrospective analysis of 720 genotyped tumors",
+        "year": 2026
+      }
+    ],
+    "queries": [
+      "Blood biomarkers predicting uterine fibroid growth or regression in women",
+      "Vitamin D deficiency is associated with larger uterine fibroid volume and increased risk of leiomyoma",
+      "Predictors of uterine leiomyoma growth rate in longitudinal studies: age, parity, hormonal factors",
+      "Serum insulin-like growth factor-1 and other circulating hormones in women with uterine leiomyoma",
+      "Do uterine fibroids shrink after menopause and what predicts regression of leiomyoma volume",
+      "Serum lactate dehydrogenase and blood markers differentiating uterine leiomyosarcoma from benign leiomyoma",
+      "Circulating microRNA expression profile in plasma as biomarker of uterine leiomyoma",
+      "Iron deficiency anemia and serum ferritin levels in women with uterine fibroids relation to fibroid size and bleeding",
+      "Estradiol, progesterone and gonadotropin levels in perimenopausal women with fibroids and fibroid volume change",
+      "Metabolic syndrome insulin resistance and glycaemic markers in relation to uterine leiomyoma risk and growth",
+      "Individual uterine leiomyoma growth trajectories vary over time and can regress spontaneously in premenopausal women"
+    ],
+    "question": "what values in a blood test can help determine if uterine fibroids are more likely to grow or shrink?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/what-values-in-a-blood-e2685305"
+  },
   "/which-lists-of-new-york-2f7f0ea4": {
     "answered_at_utc": "2026-12-30T01:20:41.080Z",
     "first_seen_utc": "2026-12-30T01:33:34Z",
@@ -10175,6 +10854,96 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/why-are-my-lips-always-24bfc4a3"
+  },
+  "/why-is-landscape-so-important-85ed8fe1": {
+    "answered_at_utc": "2026-12-30T16:52:50.493Z",
+    "first_seen_utc": "2026-12-30T18:10:35Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.erss.2019.02.010",
+        "title": "Where should wind energy be located? A review of preferences and visualisation approaches for wind turbine locations",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.erss.2022.102740",
+        "title": "To support or oppose renewable energy projects? A systematic literature review on the factors influencing landscape design and social acceptance",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/10903770124626",
+        "title": "Wind, energy, landscape: Reconciling nature and technology",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/j.renene.2010.08.041",
+        "title": "Developing and applying a GIS-assisted approach to evaluate visual impact in wind farms",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.apenergy.2017.11.027",
+        "title": "Predicting the visual impact of onshore wind farms via landscape indices: A method for objectivizing planning and decision processes",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.jenvp.2010.01.008",
+        "title": "Disruption to place attachment and the protection of restorative environments: A wind energy case study",
+        "year": 2010
+      },
+      {
+        "doi": "10.1038/s41560-021-00842-5",
+        "title": "Scenicness assessment of onshore wind sites with geotagged photographs and impacts on approval and cost-efficiency",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.erss.2017.05.019",
+        "title": "Thirty years of North American wind energy acceptance research: What have we learned?",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/09640568.2015.1133406",
+        "title": "From social ‘acceptance’ to social ‘acceptability’ of wind energy projects: towards a territorial perspective",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.jclepro.2020.120075",
+        "title": "The impact of onshore wind power projects on ecological corridors and landscape connectivity in Shanxi, China",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s10640-023-00820-3",
+        "title": "Wind power deployment and the impact of spatial planning policies",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.landurbplan.2022.104509",
+        "title": "Visual evaluations of wind turbines: Judgments of scenic beauty or of moral desirability?",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.erss.2020.101544",
+        "title": "Research on the social acceptance of renewable energy technologies: Past, present and future",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "How have landscape impacts and visual effects of wind energy development been studied and reviewed over time?",
+      "Why does landscape matter for public acceptance and siting of wind energy projects?",
+      "What is the history of research on wind energy landscapes and aesthetic criticism of wind turbines?",
+      "How are GIS viewshed and multi-criteria methods used to assess visual and cumulative landscape impacts of wind farms?",
+      "How do place attachment and perceived landscape change explain community opposition to wind farms?",
+      "How can geotagged photographs and scenicness data reveal landscape impacts of onshore wind energy?",
+      "What do systematic reviews reveal about the evolution of research on social acceptance of wind energy and landscape?",
+      "How are wind energy landscapes conceptualized as socio-technical and spatial transformations rather than only visual impacts?",
+      "How does wind energy development affect landscape connectivity, habitat fragmentation, and ecological planning at landscape scale?",
+      "How do landscape protection designations and spatial planning policies constrain wind power deployment?"
+    ],
+    "question": "why is landscape so important in wind energy development and how has it been studied over time?",
+    "topics": [
+      "Earth science",
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/why-is-landscape-so-important-85ed8fe1"
   },
   "/why-the-resurrection-of-jesus-5263f906": {
     "answered_at_utc": "2026-12-30T07:57:25.642Z",
