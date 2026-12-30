@@ -8320,6 +8320,75 @@
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-d233763b"
   },
+  "/what-are-jepa-models-0cb872f4": {
+    "answered_at_utc": "2026-12-30T15:17:59.651Z",
+    "first_seen_utc": "2026-12-30T15:22:17Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s11263-023-01852-4",
+        "title": "Context Autoencoder for Self-supervised Representation Learning",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.displa.2023.102439",
+        "title": "SemDM: Task-oriented masking strategy for self-supervised visual learning",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10489-024-06214-2",
+        "title": "A masked autoencoder network for spatiotemporal predictive learning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/978-3-031-25072-9_38",
+        "title": "Cycle-Consistent World Models for Domain Independent Latent Imagination",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10994-024-06708-7",
+        "title": "A survey on self-supervised methods for visual representation learning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11831-023-09884-2",
+        "title": "Self-supervised Learning: A Succinct Review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11760-024-03644-w",
+        "title": "Mitigating background bias in self-supervised video representation learning",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10044-025-01472-3",
+        "title": "Masked cosine similarity prediction for self-supervised skeleton-based action representation learning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.gmod.2023.101188",
+        "title": "Joint data and feature augmentation for self-supervised representation learning on point clouds",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Joint Embedding Predictive Architecture self-supervised learning without generative reconstruction",
+      "predicting masked representations in feature space instead of pixels for self-supervised vision learning",
+      "V-JEPA video joint embedding predictive architecture learning from predicting masked spatiotemporal features",
+      "world models that predict future states in a learned latent representation space rather than reconstructing pixels",
+      "why predicting abstract representations is better than predicting raw pixels for self-supervised learning of images",
+      "I-JEPA image joint embedding predictive architecture LeCun non-generative self-supervised learning",
+      "information-theoretic perspective on self-supervised learning and joint embedding architectures avoiding collapse",
+      "predicting contextualized latent representations of masked input in feature space like data2vec",
+      "energy-based joint embedding predictive architecture for autonomous machine intelligence and planning",
+      "variance and covariance regularization to prevent representation collapse in joint embedding self-supervised learning"
+    ],
+    "question": "what are jepa models",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/what-are-jepa-models-0cb872f4"
+  },
   "/what-are-some-articles-dealing-3b54b96b": {
     "answered_at_utc": "2026-12-30T00:20:02.761Z",
     "first_seen_utc": "2026-12-30T00:28:26Z",
