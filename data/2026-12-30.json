@@ -6339,6 +6339,70 @@
     ],
     "url": "https://sci-bot.ru/in-under-1200-words-compare-7523cd25"
   },
+  "/in-under-1200-words-in-01db2e1f": {
+    "answered_at_utc": "2026-12-30T19:48:26.679Z",
+    "first_seen_utc": "2026-12-30T19:50:34Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s12104-009-9154-8",
+        "title": "Backbone NMR resonance assignment of the catalytic subunit of cAMP-dependent protein kinase A in complex with AMP-PNP",
+        "year": 2009
+      },
+      {
+        "doi": "10.1002/cbic.200400129",
+        "title": "NMR Backbone Assignment of a Protein Kinase Catalytic Domain by a Combination of Several Approaches: Application to the Catalytic Subunit of cAMP‐Dependent Protein Kinase",
+        "year": 2004
+      },
+      {
+        "doi": "10.1073/pnas.0709214104",
+        "title": "Allosteric cooperativity in protein kinase A",
+        "year": 2008
+      },
+      {
+        "doi": "10.1073/pnas.1102701108",
+        "title": "Dynamically committed, uncommitted, and quenched states encoded in protein kinase A revealed by NMR spectroscopy",
+        "year": 2011
+      },
+      {
+        "doi": "10.1021/acs.biochem.5b00387",
+        "title": "Mapping the Hydrogen Bond Networks in the Catalytic Subunit of Protein Kinase A Using H/D Fractionation Factors",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.str.2014.09.010",
+        "title": "Synchronous Opening and Closing Motions Are Essential for cAMP-Dependent Protein Kinase A Signaling",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s12104-023-10131-9",
+        "title": "Complete non-proline backbone resonance assignments of the S. aureus neutrophil serine protease inhibitor, EapH1",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s12104-008-9079-7",
+        "title": "Backbone NMR resonance assignment of the Abelson kinase domain in complex with imatinib",
+        "year": 2008
+      },
+      {
+        "doi": "10.1002/1873-3468.14610",
+        "title": "An <scp>NMR</scp> portrait of functional and dysfunctional allosteric cooperativity in <scp>cAMP</scp>‐dependent protein kinase A",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Backbone NMR resonance assignment of the catalytic subunit of cAMP-dependent protein kinase A partial assignment apo enzyme",
+      "positive allosteric cooperativity in protein kinase A NMR dynamics conformational states Masterson",
+      "NMR chemical shift assignment of the catalytic subunit of protein kinase A large 41 kDa protein backbone resonances deposited BioMagResBank",
+      "how to report backbone resonance assignment completeness percentage of assignable non-proline residues BioMagResBank deposition",
+      "NMR assignment of Abl kinase catalytic domain selective labeling large kinase assignment completeness"
+    ],
+    "question": "In under 1200 words, in 10.1007/s12104-009-9154-8, extract how many residues/backbone assignments the paper claims, total residues, completeness percentages, deposition accession codes and locations. Check arithmetic of completeness. Quote exact numbers.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/in-under-1200-words-in-01db2e1f"
+  },
   "/in-under-1200-words-in-11dbef88": {
     "answered_at_utc": "2026-12-30T03:26:20.265Z",
     "first_seen_utc": "2026-12-30T03:29:16Z",
