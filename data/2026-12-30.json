@@ -3539,6 +3539,154 @@
     ],
     "url": "https://sci-bot.ru/since-childhood-martha-was-a-58acf983"
   },
+  "/verify-4-verbatim-claims-from-01a44840": {
+    "answered_at_utc": "2026-12-30T06:54:35.431Z",
+    "first_seen_utc": "2026-12-30T07:00:05Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.bbamem.2007.10.011",
+        "title": "Structural constraints on the transmembrane and juxtamembrane regions of the phospholamban pentamer in membrane bilayers: Gln29 and Leu52",
+        "year": 2007
+      },
+      {
+        "doi": "10.1074/jbc.271.10.5941",
+        "title": "A Leucine Zipper Stabilizes the Pentameric Membrane Domain of Phospholamban and Forms a Coiled-coil Pore Structure",
+        "year": 1996
+      },
+      {
+        "doi": "10.1016/s0021-9258(19)81368-6",
+        "title": "Phospholamban forms Ca2+-selective channels in lipid bilayers.",
+        "year": 1988
+      },
+      {
+        "doi": "10.1016/j.bpc.2006.04.015",
+        "title": "Molecular dynamics — potential of mean force calculations as a tool for understanding ion permeation and selectivity in narrow channels",
+        "year": 2006
+      },
+      {
+        "doi": "10.1088/1478-3967/1/1/005",
+        "title": "The influence of geometry, surface character, and flexibility on the permeation of ions and water through biological pores",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/j.ijbiomac.2022.10.164",
+        "title": "Effects of membrane lipids on phospholamban pentameric channel structure and ion transportation mechanisms",
+        "year": 2023
+      },
+      {
+        "doi": "10.1146/annurev.biophys.26.1.157",
+        "title": "STRUCTURAL PERSPECTIVES OF PHOSPHOLAMBAN, A HELICAL TRANSMEMBRANE PENTAMER",
+        "year": 1997
+      },
+      {
+        "doi": "10.1006/jmbi.1995.0263",
+        "title": "Structural Model of the Phospholamban Ion Channel Complex in Phospholipid Membranes",
+        "year": 1995
+      },
+      {
+        "doi": "10.1002/j.1460-2075.1994.tb06801.x",
+        "title": "Structural organization of the pentameric transmembrane alpha-helices of phospholamban, a cardiac ion channel.",
+        "year": 1994
+      }
+    ],
+    "queries": [
+      "How is the transmembrane domain of phospholamban subdivided into distinct domains, a hydrophilic juxtamembrane stretch and a hydrophobic leucine zipper region?",
+      "Is the phospholamban pentamer able to conduct ions through its hydrophobic pore? Molecular dynamics free energy barriers versus proposed channel activity"
+    ],
+    "question": "Verify 4 verbatim claims from Becucci et al. (2009) (Biophys. J., DOI 10.1016/j.bpj.2009.03.013) against their cited primary papers. Do not open the citing article; read each cited paper in full. For each claim, give verdict (Supported, Partially Supported, Unsupported, or Contradicted) with exact page/section/figure quotes. If any cited paper cannot be read in full, mark it UNREADABLE IN FULL rather than guessing.\n\n1) \"The TM helix of PLN can be divided into two domains: a more hydrophilic stretch (domain Ib, residues 22–32), stabilized by inter-protomer hydrogen bonds (15) and a second more hydrophobic one (domain II, residues 33–52), stabilized by a leucine-isoleucine zipper (16).\"\nCheck Ref 15: Liu et al. (2007) DOI 10.1016/j.bbamem.2007.10.011 and Ref 16: Simmerman et al. (1996) DOI 10.1074/jbc.271.10.5941.\n\n2) \"In 1988, Kovacs et al. reported that both full-length and the 26–52 fragment of PLN selectively transport Ca2+ through membranes, suggesting a possible role of PLN in Ca2+ homeostasis (17).\"\nCheck Ref 17: Kovacs et al. (1988) DOI 10.1016/s0021-9258(19)81368-6.\n\n3) \"Corrections for finite size and membrane-induced polarization lower the barrier by 4 and 15 kcal/mol for mono and divalent ions, respectively (22).\"\nCheck Ref 22: Allen, Andersen, and Roux (2006) DOI 10.1016/j.bpc.2006.04.015.\n\n4) \"The high free energy barrier is due to the hydrophobicity and the geometry of the PLN pore, in agreement with the recent computational studies, showing that hydrophobic pores with a diameters <4.5 and 6.5 Å are impermeable to water and ions, respectively (23).\"\nCheck Ref 23: Beckstein and Sansom (2004) DOI 10.1088/1478-3967/1/1/005.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-01a44840"
+  },
+  "/verify-4-verbatim-claims-from-4d798ed0": {
+    "answered_at_utc": "2026-12-30T06:58:42.524Z",
+    "first_seen_utc": "2026-12-30T07:00:05Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1146/annurev.biochem.73.011303.074004",
+        "title": "Nuclear Magnetic Resonance Spectroscopy of High-Molecular-Weight Proteins",
+        "year": 2004
+      },
+      {
+        "doi": "10.1021/bi034536j",
+        "title": "NMR Analysis of Methyl Groups at 100−500 kDa:  Model Systems and Arp2/3 Complex",
+        "year": 2003
+      },
+      {
+        "doi": "10.1038/nature00860",
+        "title": "NMR analysis of a 900K GroEL–GroES complex",
+        "year": 2002
+      },
+      {
+        "doi": "10.1002/mrc.2162",
+        "title": "Asymmetric doublets in MAS NMR: coherent and incoherent mechanisms",
+        "year": 2007
+      },
+      {
+        "doi": "10.1021/ja072024c",
+        "title": "Differential Line Broadening in MAS Solid-State NMR due to Dynamic Interference",
+        "year": 2007
+      },
+      {
+        "doi": "10.1021/ja8000612",
+        "title": "Resolution Enhancement in Solid-State NMR of Oriented Membrane Proteins by Anisotropic Differential Linebroadening",
+        "year": 2008
+      },
+      {
+        "doi": "10.1002/cphc.200301208",
+        "title": "Sensitivity Enhancement in Two‐Dimensional Solid‐State NMR Spectroscopy by Transverse Mixing",
+        "year": 2004
+      },
+      {
+        "doi": "10.1006/jmre.1999.1844",
+        "title": "Isotropic Mixing, Sign Discrimination, and Sensitivity in Solid-State Wideline Heteronuclear Correlation Experiments",
+        "year": 1999
+      },
+      {
+        "doi": "10.1073/pnas.0701016104",
+        "title": "Spectroscopic validation of the pentameric structure of phospholamban",
+        "year": 2007
+      },
+      {
+        "doi": "10.1006/jmra.1994.1169",
+        "title": "High-Resolution Heteronuclear Dipolar Solid-State NMR Spectroscopy",
+        "year": 1994
+      },
+      {
+        "doi": "10.1006/jmra.1994.1169",
+        "title": "High-Resolution Heteronuclear Dipolar Solid-State NMR Spectroscopy",
+        "year": 1994
+      },
+      {
+        "doi": "10.1021/cr0304121",
+        "title": "Structure Determination of Membrane Proteins by NMR Spectroscopy",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/j.cplett.2010.05.078",
+        "title": "Improved resolution in dipolar NMR spectra using constant time evolution PISEMA experiment",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.pnmrs.2013.07.004",
+        "title": "Sensitivity and resolution enhancement of oriented solid-state NMR: Application to membrane proteins",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "Transverse relaxation optimized spectroscopy TROSY applications to large macromolecular systems greater than 80 kDa",
+      "TROSY-like effects observed in solid-state NMR spectra of proteins",
+      "PISEMA experiment scaling factor of the heteronuclear dipolar coupling dimension and spectral width in oriented membrane protein solid-state NMR"
+    ],
+    "question": "Verify 4 verbatim claims from Gopinath and Veglia (2009) (J. Am. Chem. Soc., DOI 10.1021/ja900096d) against their cited primary papers. Do not open the citing article; read each cited paper in full. For each claim, give verdict (Supported, Partially Supported, Unsupported, or Contradicted) with exact page/section/figure quotes. If any cited paper cannot be read in full, mark it UNREADABLE IN FULL rather than guessing.\n\n1) \"When combined with transverse relaxation optimized spectroscopy (TROSY), 4 SE methods have dramatically improved both sensitivity and resolution of NMR spectra, enabling the analysis of macromolecular systems greater than 80 kDa. 5–7\"\nCheck Ref 5: Tugarinov et al. (2004) DOI 10.1146/annurev.biochem.73.011303.074004, Ref 6: Kreishman-Deitrick et al. (2003) DOI 10.1021/bi034536j, and Ref 7: Fiaux et al. (2002) DOI 10.1038/nature00860.\n\n2) \"For instance, TROSY-like effects have been recently observed in solid-state NMR spectra of proteins 8–10 and some SE schemes have also been introduced for solids. 11, 12\"\nCheck Ref 8: Skrynnikov (2007) DOI 10.1002/mrc.2162, Ref 9: Chevelkov et al. (2007) DOI 10.1021/ja072024c, Ref 10: Vosegaard et al. (2008) DOI 10.1021/ja8000612, Ref 11: Tycko (2004) DOI 10.1002/cphc.200301208, and Ref 12: Oliver and Titman (1999) DOI 10.1006/jmre.1999.1844.\n\n3) \"It is noteworthy that the largest enhancements will occur for values of DIS greater than 5 kHz, which usually correspond to the DC values measured for the transmembrane domain resonances in oriented membrane protein samples. 15, 19\"\nCheck Ref 15: Opella and Marassi (2004) DOI 10.1021/cr0304121 and Ref 19: Traaseth et al. (2007) DOI 10.1073/pnas.0701016104.\n\n4) \"The dwell time in the indirect dimension was 40 μs, which correspond to a spectral width of 30.4 kHz after adjusting the theoretical scaling factor 0.82. 14\"\nCheck Ref 14: Wu, Ramamoorthy, and Opella (1994) DOI 10.1006/jmra.1994.1169.",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-4d798ed0"
+  },
   "/verify-4-verbatim-claims-from-a16f8257": {
     "answered_at_utc": "2026-12-30T05:48:48.151Z",
     "first_seen_utc": "2026-12-30T05:49:53Z",
