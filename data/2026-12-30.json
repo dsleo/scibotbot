@@ -1793,6 +1793,71 @@
     ],
     "url": "https://sci-bot.ru/in-under-1200-words-in-24f89d98"
   },
+  "/in-under-1200-words-in-43eb8d77": {
+    "answered_at_utc": "2026-12-30T05:28:14.081Z",
+    "first_seen_utc": "2026-12-30T05:30:13Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1126/sciadv.abg3815",
+        "title": "Activation mechanism of\n                    Drosophila\n                    cryptochrome through an allosteric switch",
+        "year": 2021
+      },
+      {
+        "doi": "10.1126/sciadv.aaw1531",
+        "title": "Photoactivation of\n            Drosophila melanogaster\n            cryptochrome through sequential conformational transitions",
+        "year": 2019
+      },
+      {
+        "doi": "10.1073/pnas.1606610113",
+        "title": "Changes in active site histidine hydrogen bonding trigger cryptochrome activation",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.str.2025.08.003",
+        "title": "Light-induced conformational switching and magnetic sensitivity of Drosophila cryptochrome",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/nature11995",
+        "title": "Updated structure of Drosophila cryptochrome",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.cell.2013.05.011",
+        "title": "Structures of Drosophila Cryptochrome and Mouse Cryptochrome1 Provide Insight into Circadian Function",
+        "year": 2013
+      },
+      {
+        "doi": "10.1021/acs.biochem.3c00630",
+        "title": "Dissecting the Interaction between Cryptochrome and Timeless Reveals Underpinnings of Light-Dependent Recognition",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s42003-021-01766-2",
+        "title": "Tuning flavin environment to detect and control light-induced conformational switching in Drosophila cryptochrome",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "Photoactivation of Drosophila melanogaster cryptochrome through sequential conformational transitions small-angle X-ray scattering radius of gyration",
+      "time-resolved X-ray solution scattering reveals light-induced conformational transition of Drosophila cryptochrome C-terminal tail release",
+      "supplementary figures radius of gyration expansion of Drosophila cryptochrome after sudden charge transfer in oxidized semiquinone FAD models molecular dynamics",
+      "Activation mechanism of Drosophila cryptochrome through an allosteric switch supplementary material",
+      "Gln222 phosphate binding loop Drosophila cryptochrome hydrogen bond Asp410 allosteric network",
+      "Reaction mechanism of Drosophila cryptochrome Ozturk Sancar small-angle X-ray scattering conformational change light",
+      "Drosophila cryptochrome sequence alignment residue numbering asparagine 222 turn between helices 196-222 light-stabilized loop",
+      "Reaction mechanism of Drosophila cryptochrome Proceedings of the National Academy of Sciences 2011 Ozturk Selby Sancar conformational change C-terminal tail",
+      "molecular dynamics simulations of dCRY show increase of radius of gyration upon flavin photoreduction semiquinone activation allosteric switch review",
+      "small angle X-ray scattering of Drosophila cryptochrome in dark and light shows increased radius of gyration and C-terminal tail undocking"
+    ],
+    "question": "In under 1200 words, in 10.1126/sciadv.abg3815, extract radius of gyration values in text, figures and supplement with errors and sample counts, and every mention of residue 222 identity, with locations. Check consistency between text and supplement. Quote exact numbers and residue names.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/in-under-1200-words-in-43eb8d77"
+  },
   "/jurassic-stratigraphy-in-the-canadian-30017a46": {
     "answered_at_utc": "2026-12-30T03:51:03.493Z",
     "first_seen_utc": "2026-12-30T03:59:18Z",
@@ -2198,6 +2263,101 @@
       "Psychology"
     ],
     "url": "https://sci-bot.ru/make-a-literature-review-of-3abe629d"
+  },
+  "/particulate-matter-pm-remains-a-430036bf": {
+    "answered_at_utc": "2026-12-30T05:20:48.285Z",
+    "first_seen_utc": "2026-12-30T05:30:13Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jenvman.2025.126263",
+        "title": "Filtration systems for particulate matter reduction in outdoor air: a review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41591-025-03929-8",
+        "title": "Air pollution interventions for health",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11270-023-06591-3",
+        "title": "Numerical Simulation and Optimisation of a New Air Purification System Based on CFD",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.atmosenv.2017.11.060",
+        "title": "Field evaluation of vegetation and noise barriers for mitigation of near-freeway air pollution under variable wind conditions",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/14733315.2024.2426399",
+        "title": "Airflow characteristics and pollution containment effectiveness of decentralized air purifiers under longitudinal ventilation in urban tunnels",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.scitotenv.2023.168671",
+        "title": "Application of roadside air purifiers in urban street canyons: A pilot-scale study in Hong Kong",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.atmosenv.2021.118189",
+        "title": "An evaluation of the performance of a green panel in improving air quality, the case study in a street canyon in Modena, Italy",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jaerosci.2025.106645",
+        "title": "Fundamental study of horizontal wind velocity effect on PM2.5 and PM10 sampling accuracy of low-Cost sensors",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11869-023-01382-5",
+        "title": "Characterizing and interpreting the spatial variation of traffic pollution in urban non-motorized lanes using mobile measurements",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.scs.2025.106633",
+        "title": "Passive barriers for improved air quality in pedestrian zones at adult and child breathing height",
+        "year": 2025
+      },
+      {
+        "doi": "10.1021/envhealth.5c00836",
+        "title": "Health Benefits of Air Purification: A Systematic Review",
+        "year": 2026
+      },
+      {
+        "doi": "10.1021/acs.estlett.2c00203",
+        "title": "Updated World Health Organization Air Quality Guidelines Highlight the Importance of Non-anthropogenic PM2.5",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/02786826.2014.883063",
+        "title": "A New Clean Air Delivery Rate Test Applied to Five Portable Indoor Air Cleaners",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "Effectiveness of outdoor ambient air filtration devices in reducing local particulate matter concentrations in urban environments",
+      "Field measurements of active outdoor air filtration filter cubes reducing PM10 concentrations near a highway",
+      "Computational fluid dynamics study of how a local outdoor air purifier reduces particulate matter concentration in a street canyon depending on wind",
+      "Evaluation of anti-smog towers and outdoor air purifiers shows only small local reductions in particulate matter",
+      "Air pollution interventions for health evidence review of cleaner air technologies and their measured health effects",
+      "Performance assessment of an urban outdoor air purification device using low-cost PM sensors and tracer gas under varying wind conditions",
+      "Evaluating the effectiveness of a large outdoor air purifier tower in Xi'an on ambient PM2.5 concentrations",
+      "Numerical modelling of the clean air zone created downstream of a local air filtration unit in an urban street",
+      "Roadside hedges and vegetation barriers reduce near-road particulate matter concentrations in the local microenvironment wind tunnel and field evidence",
+      "Clean air delivery rate concept and effective treated air volume for assessing localized air cleaning devices",
+      "CityTree moss biofilter urban air purification performance measurements in a street canyon",
+      "High resolution dispersion modelling of pollutant reduction by a CityTree green infrastructure in an urban street canyon",
+      "WHO 2021 global air quality guidelines for particulate matter how the new annual guideline values were derived and their health basis",
+      "Spatial decay of traffic-related particulate matter concentrations with distance from the road and implications for near-source exposure",
+      "Air curtain or air jet barrier used to protect pedestrians from traffic pollution: effectiveness depends on jet momentum and ambient wind"
+    ],
+    "question": "Particulate matter (PM) remains a major component of ambient air pollution and an important determinant of population exposure. The World Health Organization (WHO) identifies PM2.5 and PM10 as priority pollutants and recommends 2021 guideline levels of 5 and 15 µg m−3 for annual mean PM2.5 and PM10, respectively, and 15 and 45 µg m−3 for their 24-h means [1]. These guideline values provide a health-based context for air-quality management; they should not, however, be interpreted as performance thresholds for short-duration, near-field device tests.\nEmission prevention and source control remain fundamental to long-term air-quality improvement. Nevertheless, localised interventions have been investigated for settings in which people experience exposure near identifiable sources or within spatially constrained environments. Outdoor ambient air filtration is one such approach: fans draw ambient air through particle-removal elements and discharge treated air, potentially creating a local region in which particle concentrations are lower than the surrounding background. The effectiveness of such systems is not determined by filter efficiency alone. It also depends on the treated airflow, outlet momentum, ambient wind, turbulence, background concentration variability, device placement and the geometry of nearby obstacles.",
+    "topics": [
+      "Earth science",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/particulate-matter-pm-remains-a-430036bf"
   },
   "/please-do-research-and-find-f3848be0": {
     "answered_at_utc": "2026-12-30T02:46:58.062Z",
@@ -2872,6 +3032,97 @@
       "Language"
     ],
     "url": "https://sci-bot.ru/what-are-the-epistemic-differences-95d9b322"
+  },
+  "/what-factors-influence-an-adolescent-52f43208": {
+    "answered_at_utc": "2026-12-30T05:24:09.450Z",
+    "first_seen_utc": "2026-12-30T05:30:13Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.2188/jea.je20170163",
+        "title": "Determinants of High-School Dropout: A Longitudinal Study in a Deprived Area of Japan",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.childyouth.2021.106347",
+        "title": "Sociodemographic risk, school engagement, and community characteristics: A mediated approach to understanding high school dropout",
+        "year": 2022
+      },
+      {
+        "doi": "10.1002/j.2164-4683.1994.tb00088.x",
+        "title": "An Investigation of At‐Risk Students' Reasons for Staying in School",
+        "year": 1994
+      },
+      {
+        "doi": "10.1016/j.appdev.2024.101694",
+        "title": "From opportunity gap to opportunity yield: The benefits of out-of-school authentic mentored research for youth from historically marginalized communities in STEM",
+        "year": 2024
+      },
+      {
+        "doi": "10.1002/j.1556-6676.2013.00097.x",
+        "title": "Overcoming Adversity: High‐Achieving African American Youth's Perspectives on Educational Resilience",
+        "year": 2013
+      },
+      {
+        "doi": "10.1080/02783193.2010.485302",
+        "title": "Linking Strengths: Identifying and Exploring Protective Factor Clusters in Academically Resilient Low-Socioeconomic Urban Students of Color",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.childyouth.2024.107765",
+        "title": "Characteristics of identified natural mentors in the experiences and perceptions of early-and-middle-aged adolescent youth: Implications for formal youth mentoring practice",
+        "year": 2024
+      },
+      {
+        "doi": "10.1002/jmcd.12073",
+        "title": "Protective Factors and Processes Contributing to the Academic Success of Students Living in Poverty: Implications for Counselors",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/01443410.2024.2423673",
+        "title": "Empowering high-school students from low-income families in career decision self-efficacy: a quasi-experimental study",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jvb.2013.02.007",
+        "title": "Protégé career aspirations: The influence of formal e-mentor networks and family-based role models",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.jdeveco.2025.103662",
+        "title": "Unlocking young women’s potential? The impact of a low-cost career guidance program",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s41996-025-00173-7",
+        "title": "How Do Disadvantaged Children and Parents Form Expectations of Their Adult Education and Occupations? Evidence from Baltimore",
+        "year": 2025
+      },
+      {
+        "doi": "10.1177/0741932508315052",
+        "title": "Poor, Black, Learning Disabled, and Graduating",
+        "year": 2008
+      },
+      {
+        "doi": "10.1080/02660830.2024.2423413",
+        "title": "Life trajectories and expected changes as factors for young adults’ participation in second chance education",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Factors influencing adolescents from marginalized communities to complete high school education and stay in school",
+      "Role models and mentors outside the family supporting educational aspirations of disadvantaged youth",
+      "Resilience and protective factors that help low-income students from disadvantaged neighborhoods graduate high school despite adversity",
+      "Mentoring programs for youth without family role models: how non-parental adults shape educational aspirations and possible selves",
+      "Adolescent career aspirations and possible selves shaped by mentoring when parents have low education",
+      "School belonging and teacher expectations interventions that raise motivation of disadvantaged adolescents"
+    ],
+    "question": "What factors influence an adolescent from a marginalized area to want to complete their high school education? And how can one spark their interest if there are no role models within their family?",
+    "topics": [
+      "Education",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/what-factors-influence-an-adolescent-52f43208"
   },
   "/what-is-the-current-state-649263bd": {
     "answered_at_utc": "2026-12-30T03:06:09.418Z",
