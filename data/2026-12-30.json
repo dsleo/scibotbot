@@ -9138,6 +9138,94 @@
     ],
     "url": "https://sci-bot.ru/podoplanin-in-zebrafish-b48a19e9"
   },
+  "/provide-key-references-on-the-5617bcfc": {
+    "answered_at_utc": "2026-12-30T20:21:39.670Z",
+    "first_seen_utc": "2026-12-30T20:30:47Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/acs.jnatprod.6b00799",
+        "title": "Synergistic Combination of CASE Algorithms and DFT Chemical Shift Predictions: A Powerful Approach for Structure Elucidation, Verification, and Revision",
+        "year": 2016
+      },
+      {
+        "doi": "10.1002/anie.201612454",
+        "title": "Computer‐Assisted 3D Structure Elucidation of Natural Products using Residual Dipolar Couplings",
+        "year": 2017
+      },
+      {
+        "doi": "10.1039/d1np00030f",
+        "title": "A critical review on the use of DP4+ in the structural elucidation of natural products: the good, the bad and the ugly. A practical guide",
+        "year": 2022
+      },
+      {
+        "doi": "10.1021/acs.jnatprod.2c00427",
+        "title": "NMR-Based Configurational Assignments of Natural Products: How Floating Chirality Distance Geometry Calculations Simplify Gambling with 2N–1 Diastereomers",
+        "year": 2022
+      },
+      {
+        "doi": "10.1039/d0np00035c",
+        "title": "MicroED in natural product and small molecule research",
+        "year": 2021
+      },
+      {
+        "doi": "10.1002/anie.201813215",
+        "title": "Microcrystal Electron Diffraction (MicroED) for Small‐Molecule Structure Determination",
+        "year": 2018
+      },
+      {
+        "doi": "10.1073/pnas.1509788112",
+        "title": "Searching molecular structure databases with tandem mass spectra using CSI:FingerID",
+        "year": 2015
+      },
+      {
+        "doi": "10.1039/d2np00023g",
+        "title": "Pitfalls in the structural elucidation of small molecules. A critical analysis of a decade of structural misassignments of marine natural products",
+        "year": 2022
+      },
+      {
+        "doi": "10.1039/c8np00053k",
+        "title": "Challenges in the configuration assignment of natural products. A case-selective perspective",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s41467-023-37289-z",
+        "title": "Unequivocal identification of two-bond heteronuclear correlations in natural products at nanomole scale by i-HMBC",
+        "year": 2023
+      },
+      {
+        "doi": "10.1002/mrc.4989",
+        "title": "NMR signal processing, prediction, and structure verification with machine learning techniques",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.copbio.2013.08.005",
+        "title": "Recent advances and new strategies in the NMR-based identification of natural products",
+        "year": 2014
+      },
+      {
+        "doi": "10.1038/s43588-025-00783-z",
+        "title": "Toward a unified benchmark and framework for deep learning-based prediction of nuclear magnetic resonance chemical shifts",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "computer-assisted structure elucidation using NMR and quantum chemical shift predictions for natural product structure determination",
+      "DP4 Bayesian probability analysis of computed NMR chemical shifts for assigning stereochemistry of natural products",
+      "microcrystal electron diffraction MicroED for small molecule structure determination at atomic resolution",
+      "machine learning and deep learning to predict NMR chemical shifts and derive molecular structures from spectra",
+      "machine learning annotation of molecular structures from tandem mass spectra with SIRIUS CSI:FingerID and MSNovelist",
+      "ultra-modern structure elucidation instrumentation integrated workflows strategies for confident structural assignment",
+      "misassignment of natural product structures and strategies for structure revision",
+      "modern NMR experiments such as LR-HSQMBC ADEQUATE and pure shift techniques for proton-deficient natural product structure elucidation",
+      "moving natural product structure elucidation to the nanomole scale with cryoprobes and microcoil NMR"
+    ],
+    "question": "Provide key references on the topic:\"Ultra-Modern Structure Elucidation: Instrumentation, Integrated Workflows, and Strategies for Confident Structural Assignment\"",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/provide-key-references-on-the-5617bcfc"
+  },
   "/qu-cambia-con-respecto-a-cbcf5ac3": {
     "answered_at_utc": "2026-12-30T15:34:36.737Z",
     "first_seen_utc": "2026-12-30T19:32:33Z",
