@@ -3934,6 +3934,87 @@
     ],
     "url": "https://sci-bot.ru/make-a-report-on-synthesis-60f4c84a"
   },
+  "/neural-network-trained-using-a-380cabd2": {
+    "answered_at_utc": "2026-12-31T10:23:20.758Z",
+    "first_seen_utc": "2026-12-31T10:23:37Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/iecon55916.2024.10905367",
+        "title": "Battery State of Charge Estimation using Neural Network Aided Kalman Filter",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/cdc.1995.480611",
+        "title": "An adaptive extended Kalman filter using artificial neural networks",
+        "year": null
+      },
+      {
+        "doi": "10.23919/fusion59988.2024.10706253",
+        "title": "Ensemble of KalmanNets for Maneuvering Target Tracking",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/s0045-7906(00)00013-6",
+        "title": "Neural network aided Kalman filtering for multitarget tracking applications",
+        "year": 2001
+      },
+      {
+        "doi": "10.1117/12.140113",
+        "title": "<title>Recurrent network training with the decoupled-extended-Kalman-filter algorithm</title>",
+        "year": 1992
+      },
+      {
+        "doi": "10.1109/icnn.1993.298726",
+        "title": "Practical considerations for Kalman filter training of recurrent neural networks",
+        "year": null
+      },
+      {
+        "doi": "10.1080/21642583.2023.2173682",
+        "title": "A review: state estimation based on hybrid models of Kalman filter and neural network",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/icassp39728.2021.9413750",
+        "title": "Kalmannet: Data-Driven Kalman Filtering",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.cnsns.2003.10.002",
+        "title": "Neural network-based state fusion and adaptive tracking for maneuvering targets",
+        "year": 2005
+      },
+      {
+        "doi": "10.1109/tvt.2023.3270353",
+        "title": "Split-KalmanNet: A Robust Model-Based Deep Learning Approach for State Estimation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/ihmsc.2015.241",
+        "title": "Maneuvering Target Tracking Using IMM Kalman Filter Aided by Elman Neural Network",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/ssp64130.2025.11073428",
+        "title": "Deep Q-Network-Based Adaptive Noise Covariance Estimation for Kalman Filter Tuning",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Neural network trained using a bank of Kalman filters as training target for state estimation",
+      "Multiple model adaptive estimation with a bank of Kalman filters combined with neural network for maneuvering target tracking",
+      "neural network imitating an interacting multiple model filter as teacher for learning-based state estimator distillation",
+      "bank of Kalman filters residuals used to train neural network for sensor fault detection and isolation",
+      "training recurrent neural networks using multiple decoupled extended Kalman filters as the learning algorithm for network weights",
+      "KalmanNet neural network aided Kalman filtering with learned Kalman gain for nonlinear state estimation under model mismatch",
+      "wavelet neural network trained by hybrid Kalman filters extended and unscented Kalman filter for time series prediction"
+    ],
+    "question": "Neural network trained using a bank of Kalman filters",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/neural-network-trained-using-a-380cabd2"
+  },
   "/observation-of-natural-multiple-lightning-dba4c572": {
     "answered_at_utc": "2026-12-31T01:51:25.081Z",
     "first_seen_utc": "2026-12-31T01:52:34Z",
@@ -7177,5 +7258,118 @@
       "Education"
     ],
     "url": "https://sci-bot.ru/write-a-chapter-with-verified-2346b5ea"
+  },
+  "/write-a-high-level-literature-8e57de9e": {
+    "answered_at_utc": "2026-12-31T10:18:43.516Z",
+    "first_seen_utc": "2026-12-31T10:23:37Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/0966369x.2022.2150606",
+        "title": "From women’s sections: place affordances and women’s sense of place in American mosques",
+        "year": 2022
+      },
+      {
+        "doi": "10.1108/f-04-2019-0052",
+        "title": "Design guidelines for female Muslim prayer facilities in public buildings",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.asej.2023.102128",
+        "title": "The state-of-the-art knowledge, techniques, and simulation programs for quantifying human visual comfort in mosque buildings: A systematic review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.aej.2016.08.006",
+        "title": "The role of fenestration in promoting daylight performance. The mosques of Alexandria since the 19th century",
+        "year": 2016
+      },
+      {
+        "doi": "10.1088/1757-899x/401/1/012032",
+        "title": "An analysis of women’s access and participation in the mosques in the contemporary world",
+        "year": 2018
+      },
+      {
+        "doi": "10.1088/1757-899x/291/1/012019",
+        "title": "Woman Friendly Mosque, Features and Facilities: A Case Study on Masjid Sultan Ibrahim, Universiti Tun Hussein Onn Malaysia",
+        "year": 2017
+      },
+      {
+        "doi": "10.1386/ijia.5.1.29_1",
+        "title": "Invisible Geographies in the Study of Islamic Architecture",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s00004-015-0279-z",
+        "title": "Geometric Patterns, Light and Shade: Quantifying Aperture Ratio and Pattern Resolution in the Performance of Shading Screens",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s11562-023-00546-5",
+        "title": "“The Masjid is for Men”: ‘Aisyiyah women’s mushollas in Yogyakarta",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/hypa.12255",
+        "title": "Striving for God's Attention: Gendered Spaces and Piety",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.foar.2021.06.001",
+        "title": "Explaining and evaluating the quality of “light” in religious environments and its effect on spirituality",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.solener.2023.112180",
+        "title": "Parametric control of multiple blinds to enhance daylighting performance in the dome building: Case study of a mosque building in Saudi Arabia",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/17452007.2025.2517120",
+        "title": "Evaluating the impact of gender segregation and egress design on mosque evacuation performance: an ABM study",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/15583058.2015.1020458",
+        "title": "Daylight as a Design Strategy in the Ottoman Mosques of Tunisia and Algeria",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/23311983.2020.1741984",
+        "title": "Women in Islamic architecture: towards acknowledging their role in the development of Islamic civilization",
+        "year": 2020
+      },
+      {
+        "doi": "10.3130/aija.73.859",
+        "title": "VARIOUS ISSUES CONCERNING MOSQUE DESIGN IN THE REPUBLIC OF TURKEY",
+        "year": 2008
+      },
+      {
+        "doi": "10.1088/1755-1315/780/1/012051",
+        "title": "The intensity of prayer room’s natural lighting",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.sbspro.2013.08.350",
+        "title": "Sensory Effect of Daylight on Contemplative Perception of Space",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "Women's prayer space design in contemporary mosques: spatial segregation and architectural typology",
+      "Daylighting performance and visual comfort in mosque prayer halls: window design and illumination",
+      "Typologies of women's prayer areas in mosques: balcony, mezzanine, separate hall, partition and visual access to imam",
+      "Gender-inclusive contemporary mosque design reinterpreting women's prayer space and the mihrab",
+      "Visual privacy and screened openings in Islamic architecture: mashrabiya, perforated screens and daylight quality",
+      "Light as a spiritual element in mosque architecture: symbolic and psychological effects of daylight on worshippers",
+      "Mahfil women's gallery in the mosque: historical evolution and contemporary mosque design in Turkey",
+      "daylight and lighting conditions in women's prayer areas of mosques assessment of user satisfaction"
+    ],
+    "question": "write a high-level literature review on the women's prayer space in contemporary mosques: its Architectural design, typologies, and daylighting features.",
+    "topics": [
+      "Arts",
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/write-a-high-level-literature-8e57de9e"
   }
 }
