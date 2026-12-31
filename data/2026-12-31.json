@@ -1625,6 +1625,120 @@
     ],
     "url": "https://sci-bot.ru/in-under-1200-words-in-e72485c2"
   },
+  "/isolation-of-vitamin-b2-from-daaf4df6": {
+    "answered_at_utc": "2026-12-31T05:14:55.915Z",
+    "first_seen_utc": "2026-12-31T05:22:59Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.trac.2021.116412",
+        "title": "Recent analytical methodologies and analytical trends for riboflavin (vitamin B2) analysis in food, biological and pharmaceutical samples",
+        "year": 2021
+      },
+      {
+        "doi": "10.1039/an9699400904",
+        "title": "The spectrophotometric determination of riboflavine in urine",
+        "year": 1969
+      },
+      {
+        "doi": "10.1155/2015/256087",
+        "title": "Stability‐Indicating Photochemical Method for the Assay of Riboflavin: Lumichrome Method",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/0731-7085(90)80029-o",
+        "title": "Multicomponent spectrophotometric assay of riboflavine and photoproducts",
+        "year": 1990
+      },
+      {
+        "doi": "10.1039/an9861100391",
+        "title": "Determination of B2 vitamers in the body fluid of plankton using high-performance liquid chromatography with fluorescence detection",
+        "year": 1986
+      },
+      {
+        "doi": "10.1007/s10811-024-03273-3",
+        "title": "Determination of cobalamin (Vitamin B12) in selected microalgae and cyanobacteria products by HPLC-DAD",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/j.1751-1097.2010.00836.x",
+        "title": "Absorption and Emission Spectroscopic Characterization of Lumichrome in Aqueous Solutions†",
+        "year": 2010
+      },
+      {
+        "doi": "10.4172/2153-2435.1000403",
+        "title": "Commentary on the Phototoxicity and Absorption of Vitamin B2 and Its Degradation Product, Lumichrome",
+        "year": 2015
+      },
+      {
+        "doi": "10.1002/jps.2600600432",
+        "title": "pH Dependence of Fluorescence of Riboflavin and Related Isoalloxazine Derivatives",
+        "year": 1971
+      },
+      {
+        "doi": "10.1016/j.jphotochem.2019.112164",
+        "title": "Impact of the redox state of flavin chromophores on the UV–vis spectra, redox and acidity constants and electron affinities",
+        "year": 2020
+      },
+      {
+        "doi": "10.4319/lo.1975.20.5.0887",
+        "title": "A method for the spectrophotometric measurement of chlorophyll a and pheophytin a in benthic microalgae1",
+        "year": 1975
+      },
+      {
+        "doi": "10.1093/jaoac/53.3.542",
+        "title": "Collaborative Study of Extraction Methods for Fluorometric Assay of Riboflavin",
+        "year": 1970
+      },
+      {
+        "doi": "10.1038/s43017-024-00620-3",
+        "title": "Solid phase extraction to measure B-vitamins in aquatic systems",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.aca.2016.05.058",
+        "title": "A new sample preparation and separation combination for precise, accurate, rapid, and simultaneous determination of vitamins B1, B2, B3, B5, B6, B7, and B9 in infant formula and related nutritionals by LC-MS/MS",
+        "year": 2016
+      },
+      {
+        "doi": "10.4319/lo.1978.23.5.1059",
+        "title": "Carotenoid interference in the spectrophotometry determination of chlorophyll degradation products from natural populations of phytoplankton1",
+        "year": 1978
+      },
+      {
+        "doi": "10.3389/fbioe.2020.570828",
+        "title": "Production of Vitamin B2 (Riboflavin) by Microorganisms: An Overview",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.ymben.2020.09.010",
+        "title": "Engineering of Synechococcus sp. strain PCC 7002 for the photoautotrophic production of light-sensitive riboflavin (vitamin B2)",
+        "year": 2020
+      },
+      {
+        "doi": "10.1021/jp507618f",
+        "title": "One Protein, Two Chromophores: Comparative Spectroscopic Characterization of 6,7-Dimethyl-8-ribityllumazine and Riboflavin Bound to Lumazine Protein",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "Riboflavin UV-visible absorption maxima in acidic solution and spectrophotometric determination of vitamin B2",
+      "Photodegradation of riboflavin in acidic solution produces lumichrome with absorption maxima near 390 nm and 420 nm",
+      "quantification of riboflavin vitamin B2 content in microalgae and cyanobacteria extraction method HPLC fluorescence pigments interference",
+      "lumichrome absorption spectrum maxima in acidic and neutral aqueous solution compared with riboflavin spectrum",
+      "protonation of the flavin isoalloxazine ring in strongly acidic solution produces flavinium cation with shifted absorption maxima",
+      "simultaneous determination of B vitamins including riboflavin in microalgae biomass by liquid chromatography mass spectrometry",
+      "acid degradation of chlorophyll to pheophytin shifts the Soret absorption band from 430 nm to about 410 nm in algal pigment extracts",
+      "riboflavin content and extracellular release of vitamin B2 by green microalgae and cyanobacteria",
+      "6,7-dimethyl-8-ribityllumazine absorption spectrum maxima and fluorescence of the riboflavin precursor"
+    ],
+    "question": "Isolation of vitamin B2 from microalgae in 20 % TCA extraction giving peaks at 390nm and 420nm. why??Is this B2 or something else",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/isolation-of-vitamin-b2-from-daaf4df6"
+  },
   "/isopods-parasitic-of-synodus-synodus-62e76e0e": {
     "answered_at_utc": "2026-12-31T03:13:24.985Z",
     "first_seen_utc": "2026-12-31T03:22:31Z",
@@ -1753,6 +1867,100 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/isopods-parasitic-of-synodus-synodus-62e76e0e"
+  },
+  "/latest-research-on-hybrid-mrio-a9348571": {
+    "answered_at_utc": "2026-12-31T05:22:09.157Z",
+    "first_seen_utc": "2026-12-31T05:22:59Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.resconrec.2021.105981",
+        "title": "A hybrid multi-regional input-output model of China: Integrating the physical agricultural biomass and food system into the monetary supply chain",
+        "year": 2022
+      },
+      {
+        "doi": "10.1111/jiec.13085",
+        "title": "Toward the development of subnational hybrid input–output tables in a multiregional framework",
+        "year": 2020
+      },
+      {
+        "doi": "10.1111/jiec.12713",
+        "title": "Methodology for the Construction of Global Multi‐Regional Hybrid Supply and Use Tables for the EXIOBASE v3 Database",
+        "year": 2017
+      },
+      {
+        "doi": "10.1021/acs.est.9b03554",
+        "title": "FABIO—The Construction of the Food and Agriculture Biomass Input–Output Model",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s11356-024-32873-2",
+        "title": "Estimating the carbon footprint of Mexican food consumption based on a high-resolution environmentally extended input-output model",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.spc.2021.02.012",
+        "title": "Circular economy scenario modelling using a multiregional hybrid input-output model: The case of Belgium and its regions",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/09535314.2025.2463954",
+        "title": "An overview of accounting approaches for national greenhouse gas emissions; comparing consumption and production footprints in the European Union",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11367-023-02137-1",
+        "title": "At the intersection of life cycle assessment and indirect greenhouse gas emissions accounting",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/09535314.2023.2280888",
+        "title": "The construction of an environmentally extended multi-scale MRSUT: the case of Indonesia",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41467-025-66083-2",
+        "title": "Construction of an enterprise-level global supply chain database",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jclepro.2017.03.006",
+        "title": "Hybrid life cycle assessment (LCA) does not necessarily yield more accurate results than process-based LCA",
+        "year": 2017
+      },
+      {
+        "doi": "10.1021/acs.est.9b00084",
+        "title": "Uncertainty Implications of Hybrid Approach in LCA: Precision versus Accuracy",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/09535314.2025.2577470",
+        "title": "Generalized Cross Entropy estimators and the estimation of interregional trade flows",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Hybrid multi-regional input-output analysis combining monetary and physical data for environmental footprinting",
+      "recent advances in hybrid multi-regional input-output databases EXIOBASE updating and applications for consumption-based accounting",
+      "hybrid life cycle assessment coupling process-based inventory with multi-regional input-output for emerging technologies 2024",
+      "tiered hybrid analysis combining process-based and input-output data to estimate national carbon footprints",
+      "multi-regional input-output analysis of embodied carbon and material flows in buildings and construction using hybrid physical monetary tables",
+      "physical multi-regional input-output model of the global food system FABIO linking to monetary MRIO for land use and biodiversity footprints",
+      "how can physical and monetary data be combined in multi-regional input-output tables to reduce uncertainty of footprint estimates",
+      "hybrid multi-regional input-output model for circular economy waste and material flows at city or regional level",
+      "prospective multi-regional input-output scenario analysis coupling energy system models with input-output tables for net-zero pathways",
+      "combining global multi-regional input-output with national physical supply and use tables to measure material footprint and raw material consumption",
+      "integrating environmental extended multi-regional input-output databases with life cycle assessment for corporate scope 3 greenhouse gas accounting",
+      "towards a global physical supply and use table in mass units covering all products and sectors hybrid multi-regional input-output database",
+      "aggregation error and truncation error trade-off in hybrid input-output based life cycle assessment",
+      "machine learning methods for nowcasting and estimating multi-regional input-output tables and trade flows"
+    ],
+    "question": "latest research on hybrid mrio",
+    "topics": [
+      "Economics",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/latest-research-on-hybrid-mrio-a9348571"
   },
   "/observation-of-natural-multiple-lightning-dba4c572": {
     "answered_at_utc": "2026-12-31T01:51:25.081Z",
