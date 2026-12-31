@@ -1979,6 +1979,62 @@
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-c9e59fab"
   },
+  "/verify-4-verbatim-claims-from-cecf1dc2": {
+    "answered_at_utc": "2026-12-31T02:43:59.688Z",
+    "first_seen_utc": "2026-12-31T02:52:25Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1073/pnas.0709214104",
+        "title": "Allosteric cooperativity in protein kinase A",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.jmb.2008.03.012",
+        "title": "NMR Spectroscopy of the Ligand-Binding Core of Ionotropic Glutamate Receptor 2 Bound to 5-Substituted Willardiine Partial Agonists",
+        "year": 2008
+      },
+      {
+        "doi": "10.1021/ja035139z",
+        "title": "Mapping Chemical Exchange in Proteins with MW > 50 kD",
+        "year": 2003
+      },
+      {
+        "doi": "10.1073/pnas.0811223106",
+        "title": "A conserved protonation-dependent switch controls drug binding in the Abl kinase",
+        "year": 2009
+      },
+      {
+        "doi": "10.1021/bi060764c",
+        "title": "Solution NMR and Computer Simulation Studies of Active Site Loop Motion in Triosephosphate Isomerase",
+        "year": 2006
+      },
+      {
+        "doi": "10.1006/jmbi.2001.5256",
+        "title": "Evidence for an internal entropy contribution to phosphoryl transfer: a study of domain closure, backbone flexibility, and the catalytic cycle of cAMP-dependent protein kinase",
+        "year": 2002
+      },
+      {
+        "doi": "10.1016/j.str.2014.09.010",
+        "title": "Synchronous Opening and Closing Motions Are Essential for cAMP-Dependent Protein Kinase A Signaling",
+        "year": 2014
+      },
+      {
+        "doi": "10.1002/1873-3468.14610",
+        "title": "An <scp>NMR</scp> portrait of functional and dysfunctional allosteric cooperativity in <scp>cAMP</scp>‐dependent protein kinase A",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Cooperative binding of phospholamban peptide and nucleotide to the catalytic subunit of protein kinase A studied by NMR"
+    ],
+    "question": "Verify 4 verbatim claims from Masterson et al. (2010, Nat. Chem. Biol., doi:10.1038/nchembio.452; DO NOT open this OA article) against ONLY the cited full texts. Write UNREADABLE IN FULL if a full text is inaccessible; no abstracts. Rate Supported, Partially Supported, or Contradicted with quotes/numbers.\n\n1. Ref. 22 (Masterson 2008, doi:10.1073/pnas.0709214104): \"The binding to PLN1-19 was cooperative with the nucleotide, which caused a five-fold increase in binding affinity. The cooperative effect was slightly larger than the one measured for Kemptide, a minimal recognition sequence for PKA-C (22).\"\nCheck exact Kemptide Kd values (apo vs nucleotide-bound) and cooperativity factor in Ref. 22.\n\n2. Ref. 24 (Fenwick 2008, doi:10.1016/j.jmb.2008.03.012) and Ref. 25 (Wang 2003, doi:10.1021/ja035139z): \"The lack of these slow dynamics is also supported by analysis of the NMR inverse peak heights measured at various temperatures (24). Relatively small Rex values were measured throughout the entire backbone (25).\"\nCheck whether Ref. 24 uses inverse peak heights vs temperature as a slow-dynamics metric and what Rex method Ref. 25 introduces.\n\n3. Ref. 26 (Shan 2009, doi:10.1073/pnas.0811223106): \"The conformational exchange rates detected for these residues likely reflect recruitment of the C-helix to the active site, which is a critical part of activation (26).\"\nCheck whether Ref. 26 is about C-helix recruitment or DFG-flip / Asp protonation in Abl kinase.\n\n4. Ref. 28 (Massi 2006, doi:10.1021/bi060764c) and Ref. 29 (Li 2001, doi:10.1006/jmbi.2001.5256): \"we plotted Rex vs. the squared difference of chemical shifts (dw2) between the apo and ternary complex (28)\" and \"the slow step of catalysis is dominated by the opening and closing of the enzyme (29).\"\nCheck whether Ref. 28 plotted Rex vs dw2 in TIM and whether Ref. 29 concludes catalysis is rate-limited by opening/closing.",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-cecf1dc2"
+  },
   "/verify-4-verbatim-claims-from-e3b896e9": {
     "answered_at_utc": "2026-12-31T01:46:57.182Z",
     "first_seen_utc": "2026-12-31T01:52:34Z",
