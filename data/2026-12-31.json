@@ -139,6 +139,138 @@
     ],
     "url": "https://sci-bot.ru/as-specialist-in-histology-and-f0fd7303"
   },
+  "/find-peer-reviewed-research-and-2c341a2f": {
+    "answered_at_utc": "2026-12-31T01:27:49.701Z",
+    "first_seen_utc": "2026-12-31T01:32:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/tsmc.2015.2504350",
+        "title": "A Survey of Self-Organization Mechanisms in Multiagent Systems",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/s42256-026-01345-2",
+        "title": "Multi-large language model systems exhibit robust semantic collapse",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/s42256-024-00881-z",
+        "title": "Factuality challenges in the era of large language models and opportunities for fact-checking",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10462-021-09996-w",
+        "title": "Multi-agent deep reinforcement learning: a survey",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.asoc.2007.05.007",
+        "title": "On the performance of artificial bee colony (ABC) algorithm",
+        "year": 2008
+      },
+      {
+        "doi": "10.1038/s41467-025-65814-9",
+        "title": "Collective intelligence in animals and robots",
+        "year": 2025
+      },
+      {
+        "doi": "10.1287/mnsc.2018.3047",
+        "title": "Extracting the Wisdom of Crowds When Information Is Shared",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s41562-024-01959-9",
+        "title": "How large language models can reshape collective intelligence",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s43588-025-00848-z",
+        "title": "Using LLMs to advance the cognitive science of collectives",
+        "year": 2025
+      },
+      {
+        "doi": "10.1287/moor.27.4.819.297",
+        "title": "The Complexity of Decentralized Control of Markov Decision Processes",
+        "year": 2002
+      },
+      {
+        "doi": "10.1109/escience65000.2025.00093",
+        "title": "PROV-AGENT: Unified Provenance for Tracking AI Agent Interactions in Agentic Workflows",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/lra.2025.3562371",
+        "title": "LLM-Based Multi-Agent Decision-Making: Challenges and Future Directions",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s44336-024-00009-2",
+        "title": "A survey on LLM-based multi-agent systems: workflow, infrastructure, and challenges",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.cogsys.2015.12.002",
+        "title": "Stigmergy as a universal coordination mechanism I: Definition and components",
+        "year": 2016
+      },
+      {
+        "doi": "10.1126/sciadv.adu9368",
+        "title": "Emergent social conventions and collective bias in LLM populations",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11721-012-0075-2",
+        "title": "Swarm robotics: a review from the swarm engineering perspective",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/s40747-024-01599-6",
+        "title": "A general supply-inspect cost framework to regulate the reliability-usability trade-offs for few-shot inference",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11229-024-04907-2",
+        "title": "A logic for bounded multi-agent reasoning: deductive inference, introspection, and attribution",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11432-023-3853-y",
+        "title": "Robust cooperative multi-agent reinforcement learning via multi-view message certification",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "s3: Simple Scaling of Swarms via Cooperative Multi-agent Reinforcement Learning",
+      "stigmergic coordination in self-organizing multi-agent systems",
+      "large language model agent swarms scaling cooperative reasoning",
+      "ant colony optimization stigmergy foundational theory of swarm intelligence",
+      "why do multi-agent LLM systems fail failure taxonomy",
+      "multi-agent debate improves factuality and reasoning of large language models",
+      "Byzantine fault tolerance and robust consensus in decentralized multi-agent systems under adversarial agents",
+      "ant colony optimization pheromone stigmergy metaheuristic survey",
+      "particle swarm optimization and artificial bee colony algorithm foundational overview",
+      "centralized training decentralized execution cooperative multi-agent reinforcement learning survey",
+      "diversity prediction theorem correlated errors wisdom of crowds aggregation",
+      "swarm robotics stigmergy review decentralized collective behaviour robots",
+      "multi-agent LLM hallucination detection reliability ensemble voting correlated errors",
+      "large language models collective intelligence multi-agent collaboration opportunities risks",
+      "complexity of decentralized control of Markov decision processes NEXP-complete decentralized POMDP",
+      "provenance traceability accountability trust in multi-agent LLM pipelines",
+      "scaling the number of agents in LLM multi-agent systems degrades performance coordination cost",
+      "benchmark evaluating LLM multi-agent collaboration and competition MultiAgentBench",
+      "conformity and social influence among LLM agents collective decision making diversity collapse",
+      "stigmergy indirect coordination through the environment agents pheromone digital",
+      "cost-aware selective verification stopping rule when to verify large language model outputs budget",
+      "Self-consistency and multi-agent sampling cost accuracy trade-off inference time compute scaling LLM reasoning",
+      "robust communication under noise and bandwidth limits in cooperative multi-agent reinforcement learning"
+    ],
+    "question": "Find peer-reviewed research and authoritative surveys on self-organizing multi-agent systems and swarm intelligence, from artificial bee colony / ant colony / particle swarm and stigmergic coordination to decentralized cooperative multi-agent reinforcement learning and language-model agent swarms. Anchor: Jha et al., “s³: Simple Scaling of Swarms via Cooperative Multi-agent RL”, arXiv:2611.08615v2, DOI 10.48550/arXiv.2611.08615. Focus: reliability under incomplete or contradictory evidence, imperfect communication, correlated errors, trust and provenance, resource-constrained verification, and coordination without central control. Search backward and forward citations and closely related work, prioritize foundational peer-reviewed articles and recent 2024–2026 research alongside relevant older theory. For each include exact bibliographic citation, DOI, journal/conference, publication status, abstract-level claims, methods, tasks/metrics, limitations, and legal full-text link if available. Distinguish classical optimization swarms from LLM reasoning swarms; no invented citations. Group into theoretical foundations, decentralized coordination, evidence/reliability, and evaluation. Identify the closest studies that already solve parts of the proposed problem, open questions, and search strings used. Provide full relevant coverage, not an arbitrary top-five list.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/find-peer-reviewed-research-and-2c341a2f"
+  },
   "/how-is-place-based-community-e5132a86": {
     "answered_at_utc": "2026-12-31T00:21:23.490Z",
     "first_seen_utc": "2026-12-31T00:21:44Z",
@@ -639,6 +771,96 @@
       "Computer science"
     ],
     "url": "https://sci-bot.ru/the-best-two-programming-languages-c7818da0"
+  },
+  "/the-impact-of-big-data-4140f651": {
+    "answered_at_utc": "2026-12-31T01:30:37.934Z",
+    "first_seen_utc": "2026-12-31T01:32:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1109/icsgea51094.2020.00081",
+        "title": "Analysis on The Demand Evolution of Cloud Accounting Information System in The Era of Big Data",
+        "year": 2020
+      },
+      {
+        "doi": "10.1108/ijaim-02-2017-0019",
+        "title": "Big Data, digital demand and decision-making",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/icitbs.2015.58",
+        "title": "Cloud Accounting: The Transition of Accounting Information Model in the Big Data Background",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/10438599.2025.2610338",
+        "title": "Timing of cloud computing and big data adoption: cohort characteristics and firm performance",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.accinf.2021.100513",
+        "title": "Cloud-based client accounting and small and medium accounting practices: Adoption and impact",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.joitmc.2024.100314",
+        "title": "Investigating the factors affecting the adoption of cloud accounting in Saudi Arabia's small and medium-sized enterprises (SMEs)",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/17517575.2019.1576228",
+        "title": "Are firms ready to use big data analytics to create value? The role of structural and psychological readiness",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s10115-024-02306-0",
+        "title": "The antecedents and outcomes of accounting information systems usage: the indirect effect of IT knowledge",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.techfore.2023.122630",
+        "title": "Testing accountants' perceptions of the digitization of the profession and profiling the future professional",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.joitmc.2024.100308",
+        "title": "Empowering generation z accountants in the era of data complexity and open innovation: Nurturing big data analytics, diagnostic, and forensic accounting skills",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/23311975.2025.2494712",
+        "title": "The value of cloud accounting for MSMEs: a Technology-Organization-Environment (TOE) framework perspective",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/23311975.2025.2603023",
+        "title": "The adoption of cloud accounting in Indonesian Small and Medium Enterprises (SMEs): exploring drivers, challenges and implications for performance",
+        "year": 2025
+      },
+      {
+        "doi": "10.1145/3436286.3436294",
+        "title": "Research on the application of cloud accounting in small and medium-sized enterprises under the background of big data",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.accinf.2025.100728",
+        "title": "Unveiling the rivalry of cloud ERP dialectics, underpinning logics and roles of accounting and information system professionals",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "How does big data analytics adoption influence demand for cloud-based accounting information systems among accountants?",
+      "Accountants' digital readiness and skills as determinants of cloud accounting adoption",
+      "Digital readiness and technology readiness of accountants as mediators between big data analytics and accounting information system adoption",
+      "Big data analytics capability and cloud accounting adoption: the mediating role of accountants' digital skills and readiness",
+      "Integration of big data analytics with cloud-based accounting information systems: implications for the accounting profession"
+    ],
+    "question": "The Impact of Big Data on Enhancing Demand for Cloud-Based Accounting Information Systems Throuh The Role of Accountants' Digital Readiness",
+    "topics": [
+      "Economics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/the-impact-of-big-data-4140f651"
   },
   "/the-patients-occlusion-has-been-1ed17061": {
     "answered_at_utc": "2026-12-31T00:50:02.744Z",
