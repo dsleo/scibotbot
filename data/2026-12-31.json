@@ -73,6 +73,83 @@
     ],
     "url": "https://sci-bot.ru/accountability-in-sharia-governance-is-b48e6d06"
   },
+  "/active-nanomaterial-4f971fd5": {
+    "answered_at_utc": "2026-12-31T06:47:57.873Z",
+    "first_seen_utc": "2026-12-31T07:33:15Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.nantod.2018.01.001",
+        "title": "Nanoscale active matter matters: Challenges and opportunities for self-propelled nanomotors",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41565-025-01962-9",
+        "title": "A roadmap for next-generation nanomotors",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ijpharm.2025.125471",
+        "title": "Micro/nanomotors in targeted drug delivery: Advances, challenges, and future directions",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41578-022-00529-7",
+        "title": "Passive, active and endogenous organ-targeted lipid and polymer nanoparticles for delivery of genetic drugs",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/23746149.2019.1602480",
+        "title": "Thermodynamics and statistical mechanics of chemically powered synthetic nanomotors",
+        "year": 2019
+      },
+      {
+        "doi": "10.1021/acs.chemrev.9b00401",
+        "title": "Nanoscale Inorganic Motors Driven by Light: Principles, Realizations, and Opportunities",
+        "year": 2019
+      },
+      {
+        "doi": "10.1039/c7cs00087a",
+        "title": "‘Fuelled’ motion: phoretic motility and collective behaviour of active colloids",
+        "year": 2017
+      },
+      {
+        "doi": "10.1103/physrevresearch.5.l032038",
+        "title": "Collective behavior of active molecules: Dynamic clusters, holes, and active fractalytes",
+        "year": 2023
+      },
+      {
+        "doi": "10.1146/annurev-conmatphys-061020-053036",
+        "title": "Enzymes as Active Matter",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.bpj.2019.04.005",
+        "title": "A Thermodynamic Limit on the Role of Self-Propulsion in Enhanced Enzyme Diffusion",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.bioactmat.2024.12.022",
+        "title": "Progress in enzyme-powered micro/nanomotors in diagnostics and therapeutics",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Active nanomaterials that convert energy into motion: self-propelled nanomotors and active matter at the nanoscale",
+      "Enzyme-powered nanomotors and catalytic nanoparticles for active drug delivery in living organisms",
+      "Theory and simulation of chemically powered nanomotors: enhanced diffusion, phoretic propulsion and non-equilibrium statistical mechanics at the nanoscale",
+      "Collective behavior and swarming of active nanoparticles: motility-induced phase separation, chemotaxis and emergent dynamic assembly",
+      "Are enzymes active matter? Enhanced diffusion and chemotaxis of catalytically active enzymes debated with single-molecule experiments",
+      "How small can a self-propelled nanoparticle be? Rotational diffusion, Brownian noise and the physical limits of active motion below 100 nm",
+      "Recent advances in light-driven micro and nanomotors for biomedical and environmental applications"
+    ],
+    "question": "active nanomaterial",
+    "topics": [
+      "Chemistry",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/active-nanomaterial-4f971fd5"
+  },
   "/arward-appeal-time-limits-under-45a074b6": {
     "answered_at_utc": "2026-12-31T03:33:37.552Z",
     "first_seen_utc": "2026-12-31T03:42:45Z",
@@ -302,6 +379,88 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/as-specialist-in-histology-and-f0fd7303"
+  },
+  "/chip-wiring-problem-10a2d1f3": {
+    "answered_at_utc": "2026-12-31T07:04:31.493Z",
+    "first_seen_utc": "2026-12-31T07:33:15Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1145/800141.804664",
+        "title": "An optimal solution to a wire-routing problem (preliminary version)",
+        "year": 1980
+      },
+      {
+        "doi": "10.1007/s10470-025-02400-5",
+        "title": "Hybrid-SWO-QIRSA: a novel optimization approach for VLSI circuit design with improved wirelength reduction and floor planning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1147/rd.254.0261",
+        "title": "Number of Vias: A Control Parameter for Global Wiring of High-Density Chips",
+        "year": 1981
+      },
+      {
+        "doi": "10.1007/s11432-022-3772-8",
+        "title": "Chip design with machine learning: a survey from algorithm perspective",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/s0167-9260(01)00020-7",
+        "title": "A survey on multi-net global routing for integrated circuits",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/s0166-218x(97)00020-6",
+        "title": "Two-segmented channel routing is strong NP-complete",
+        "year": 1997
+      },
+      {
+        "doi": "10.1109/tcad.1984.1270074",
+        "title": "An Unconstrained Topological Via Minimization Problem for Two-Layer Routing",
+        "year": 1984
+      },
+      {
+        "doi": "10.1109/mlcad48534.2019.9142109",
+        "title": "A Reinforcement Learning-Based Framework for Solving Physical Design Routing Problem in the Absence of Large Test Sets",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/arvlsi.1999.756042",
+        "title": "Interconnect-dominated VLSI design",
+        "year": 1999
+      },
+      {
+        "doi": "10.1109/csae.2011.5952634",
+        "title": "A graph based algorithm to minimize total wire length in VLSI channel routing",
+        "year": 2011
+      },
+      {
+        "doi": "10.1109/vlsi-sata.2015.7050475",
+        "title": "A quadratic approach for routability driven placement design: Initial insight",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/978-3-031-43009-1_11",
+        "title": "Optimization of Area and Wirelength Using Hybrid BPSO Algorithm in VLSI Floorplan and Placement for IC Design",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.vlsi.2025.102460",
+        "title": "Reinforcement learning in integrated circuits: Design, synthesis, layout, and hardware security",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "The chip wiring problem in VLSI layout: wirelength minimization and routing congestion",
+      "Machine learning and reinforcement learning for global and detailed routing in VLSI physical design",
+      "NP-completeness of the VLSI channel routing and global routing problem and heuristic algorithms for congestion"
+    ],
+    "question": "chip wiring problem",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/chip-wiring-problem-10a2d1f3"
   },
   "/consider-agent-a-rupert-agent-22e53c6f": {
     "answered_at_utc": "2026-12-31T06:10:59.929Z",
@@ -1889,6 +2048,75 @@
     ],
     "url": "https://sci-bot.ru/in-under-1200-words-in-a750ff8c"
   },
+  "/in-under-1200-words-in-ceed573d": {
+    "answered_at_utc": "2026-12-31T06:43:51.234Z",
+    "first_seen_utc": "2026-12-31T07:33:15Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1126/sciadv.abg3815",
+        "title": "Activation mechanism of\n                    Drosophila\n                    cryptochrome through an allosteric switch",
+        "year": 2021
+      },
+      {
+        "doi": "10.1126/sciadv.aaw1531",
+        "title": "Photoactivation of\n            Drosophila melanogaster\n            cryptochrome through sequential conformational transitions",
+        "year": 2019
+      },
+      {
+        "doi": "10.1073/pnas.1606610113",
+        "title": "Changes in active site histidine hydrogen bonding trigger cryptochrome activation",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.str.2025.08.003",
+        "title": "Light-induced conformational switching and magnetic sensitivity of Drosophila cryptochrome",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jmb.2011.08.031",
+        "title": "Light-Induced Conformational Changes in Full-Length Arabidopsis thaliana Cryptochrome",
+        "year": 2011
+      },
+      {
+        "doi": "10.1038/s42003-021-01766-2",
+        "title": "Tuning flavin environment to detect and control light-induced conformational switching in Drosophila cryptochrome",
+        "year": 2021
+      },
+      {
+        "doi": "10.1039/c8cp04671a",
+        "title": "The sacrificial inactivation of the blue-light photosensor cryptochrome from Drosophila melanogaster",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s42004-025-01647-3",
+        "title": "The ionic and protonation states of flavin control the activation and recovery of Drosophila cryptochrome",
+        "year": 2025
+      },
+      {
+        "doi": "10.1074/jbc.m608872200",
+        "title": "A Novel Photoreaction Mechanism for the Circadian Blue Light Photoreceptor Drosophila Cryptochrome",
+        "year": 2007
+      }
+    ],
+    "queries": [
+      "Small-angle X-ray scattering measures light-induced increase in radius of gyration of Drosophila cryptochrome",
+      "Drosophila cryptochrome C-terminal tail conformational change upon light activation studied by small-angle X-ray scattering and proteolysis",
+      "Reaction mechanism of Drosophila cryptochrome light-induced conformational change small-angle X-ray scattering Ozturk Sancar",
+      "Changes in active site histidine hydrogen bonding trigger cryptochrome activation molecular dynamics simulations",
+      "Drosophila cryptochrome light-induced conformational change tryptic proteolysis sites and small-angle X-ray scattering flavin photoreduction",
+      "Activation mechanism of Drosophila cryptochrome through an allosteric switch Arg381 Asp410 salt bridge semiquinone",
+      "small-angle X-ray scattering radius of gyration light-induced conformational change Arabidopsis cryptochrome C-terminal domain",
+      "Structure of full-length Drosophila cryptochrome crystal structure C-terminal tail autoinhibition Zoltowski",
+      "molecular dynamics simulations cryptochrome activation global protein expansion radius of gyration phosphate binding loop allosteric network",
+      "Drosophila cryptochrome photoreduced anionic semiquinone state light-dependent proteolytic sensitivity and small-angle X-ray scattering of dark and illuminated protein"
+    ],
+    "question": "In under 1200 words, in 10.1126/sciadv.abg3815, extract only radius-of-gyration numeric values from main text, figures and supplement with errors, n, conditions and locations. Compute differences between states in each source and check text-vs-supplement agreement. Quote exact numbers.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/in-under-1200-words-in-ceed573d"
+  },
   "/in-under-1200-words-in-e72485c2": {
     "answered_at_utc": "2026-12-30T23:53:12.228Z",
     "first_seen_utc": "2026-12-31T00:01:40Z",
@@ -1962,6 +2190,93 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/in-under-1200-words-in-e72485c2"
+  },
+  "/innovation-enhancing-hrm-employee-promotive-466476c6": {
+    "answered_at_utc": "2026-12-31T06:35:09.241Z",
+    "first_seen_utc": "2026-12-31T07:33:15Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1007/s12144-024-05838-4",
+        "title": "Perceived hybrid human resource management and employee voice behaviour in China: examining a dual mediation model",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/09585192.2025.2510543",
+        "title": "How innovation-oriented HRM improves employees’ creativity during COVID-19: the moderating effects of servant leadership and helping behaviors",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/09585192.2013.781524",
+        "title": "High-performance work systems and organizational performance: testing the mediation role of employee outcomes using evidence from PR China",
+        "year": 2013
+      },
+      {
+        "doi": "10.1108/er-08-2018-0218",
+        "title": "High-commitment work systems and employee voice",
+        "year": 2019
+      },
+      {
+        "doi": "10.1108/pr-12-2019-0687",
+        "title": "Building organizational innovation through HRM, employee voice and engagement",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/09585192.2012.690567",
+        "title": "Does HRM facilitate employee creativity and organizational innovation? A study of Chinese firms",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.ijhm.2023.103521",
+        "title": "Transformational leadership and innovative work behavior: The role of identification, voice and innovation climate",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/23311908.2025.2498245",
+        "title": "How human resource management practices promote job performance through innovative work behavior: does innovative climate matter?",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.emj.2025.04.006",
+        "title": "Fostering organizational innovation in SMEs through employee-driven innovation: The role of IB-HRM practices and empowering leadership",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/10438599.2016.1158533",
+        "title": "The relative importance of human resource management practices for innovation",
+        "year": 2016
+      },
+      {
+        "doi": "10.1108/pr-07-2019-0399",
+        "title": "The voicer's reactions to voice: an examination of employee voice on perceived organizational status and subsequent innovative behavior in the workplace",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.ssaho.2024.101096",
+        "title": "Investigating the influence of employee voice on public sector performance: The mediating dynamics of organizational trust and culture",
+        "year": 2024
+      },
+      {
+        "doi": "10.1037/a0020141",
+        "title": "A general multilevel SEM framework for assessing multilevel mediation.",
+        "year": 2010
+      }
+    ],
+    "queries": [
+      "How does innovation-enhancing HRM affect employee promotive voice and organizational performance through multilevel mediation?",
+      "Does employee voice mediate the relationship between high-performance work systems and organizational performance across levels?",
+      "How does a climate for innovation at the team level moderate the effect of HRM practices on employee voice and organizational outcomes?",
+      "Does a team-level climate for innovation strengthen the cross-level relationship between employee promotive voice and organizational performance?",
+      "What is innovation-enhancing human resource management and how does it develop employee innovative behaviour and firm innovativeness?",
+      "Does employee promotive voice behaviour improve organizational innovation and firm performance?",
+      "How should researchers estimate multilevel moderated mediation in nested organizational data using multilevel structural equation modelling?"
+    ],
+    "question": "Innovation-Enhancing HRM, Employee Promotive Voice and Perceived Organizational Performance: A Multilevel Moderated Serial Mediation Analysis",
+    "topics": [
+      "Humanities",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/innovation-enhancing-hrm-employee-promotive-466476c6"
   },
   "/isolation-of-vitamin-b2-from-daaf4df6": {
     "answered_at_utc": "2026-12-31T05:14:55.915Z",
@@ -2393,6 +2708,119 @@
       "History"
     ],
     "url": "https://sci-bot.ru/list-milestone-papers-in-culturla-7d20a258"
+  },
+  "/make-a-report-on-synthesis-60f4c84a": {
+    "answered_at_utc": "2026-12-31T07:20:13.073Z",
+    "first_seen_utc": "2026-12-31T07:33:15Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.matlet.2014.05.105",
+        "title": "Control of hydroxyapatite nanoparticle morphology using wet synthesis techniques: Reactant addition rate effects",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.matchemphys.2004.02.009",
+        "title": "A simple wet chemical synthesis and characterization of hydroxyapatite nanorods",
+        "year": 2004
+      },
+      {
+        "doi": "10.1007/s43207-023-00324-2",
+        "title": "The effect of pH on the morphological transformation of nanocrystalline hydroxyapatite during wet chemical synthesis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.powtec.2010.05.023",
+        "title": "Effects of synthesis conditions on the morphology of hydroxyapatite nanoparticles produced by wet chemical process",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.msec.2006.10.001",
+        "title": "Size-controlled synthesis of hydroxyapatite nanorods by chemical precipitation in the presence of organic modifiers",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.matlet.2006.08.019",
+        "title": "Size-controlled synthesis of hydroxyapatite nanorods in the presence of organic modifiers",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.jcis.2007.10.008",
+        "title": "Hydroxyapatite micro- and nanoparticles: Nucleation and growth mechanisms in the presence of citrate species",
+        "year": 2008
+      },
+      {
+        "doi": "10.3390/ma8052297",
+        "title": "Process Optimisation to Control the Physico-Chemical Characteristics of Biomimetic Nanoscale Hydroxyapatites Prepared Using Wet Chemical Precipitation",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.matlet.2005.02.007",
+        "title": "Influence of temperature, [Ca2+], Ca/P ratio and ultrasonic power on the crystallinity and morphology of hydroxyapatite nanoparticles prepared with a novel ultrasonic precipitation method",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.cej.2012.11.014",
+        "title": "Continuous-flow precipitation of hydroxyapatite in ultrasonic microsystems",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.ceramint.2021.08.174",
+        "title": "Synthesis and characterization of bioinspired nano-hydroxyapatite by wet chemical precipitation",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.msec.2013.11.049",
+        "title": "The facile and low temperature synthesis of nanophase hydroxyapatite crystals using wet chemistry",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.matlet.2013.09.059",
+        "title": "A scalable synthesis of non-agglomerated and low-aspect ratio hydroxyapatite nanocrystals using gelatinized starch matrix",
+        "year": 2013
+      },
+      {
+        "doi": "10.1177/0885328212437065",
+        "title": "Hydroxyapatite nanorods: Soft-template synthesis, characterization and preliminary in vitro tests",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.powtec.2011.11.049",
+        "title": "Effect of processing conditions on the formation of hydroxyapatite nanoparticles",
+        "year": 2012
+      },
+      {
+        "doi": "10.1007/s41779-023-00927-2",
+        "title": "Effects of temperature and pH on the synthesis of nanohydroxyapatite powders by chemical precipitation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1039/d3sc05344j",
+        "title": "High-aspect-ratio nanostructured hydroxyapatite: towards new functionalities for a classical material",
+        "year": 2024
+      },
+      {
+        "doi": "10.1049/mnl.2010.0041",
+        "title": "Economical and simple fabrication of rod-like hydroxyapatite nanocrystal with good dispersity and crystallinity",
+        "year": 2010
+      }
+    ],
+    "queries": [
+      "wet chemical precipitation synthesis of rod-shaped hydroxyapatite nanoparticles with controlled dimensions",
+      "effect of pH and temperature on hydroxyapatite nanoparticle size and aspect ratio in precipitation synthesis",
+      "organic modifiers and surfactants controlling the aspect ratio of hydroxyapatite nanorods during precipitation",
+      "citrate and amino acid additives controlling nucleation and crystal growth of hydroxyapatite nanocrystals in aqueous solution",
+      "ultrasound assisted precipitation of small hydroxyapatite nanorods with narrow size distribution",
+      "bone-like hydroxyapatite nanocrystals with dimensions similar to bone mineral 30 nm length synthesized in aqueous solution at low temperature",
+      "gelatin or polymer templated precipitation yielding bone-like hydroxyapatite nanorods with low aspect ratio",
+      "suppression of preferential growth along the c-axis to obtain low aspect ratio hydroxyapatite nanoparticles"
+    ],
+    "question": "make a report on synthesis of Hydroxyapatite with rods shaped particles withlength 30 nm and diameter 15 nm by wet chemical synthesis",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/make-a-report-on-synthesis-60f4c84a"
   },
   "/observation-of-natural-multiple-lightning-dba4c572": {
     "answered_at_utc": "2026-12-31T01:51:25.081Z",
