@@ -2597,6 +2597,99 @@
     ],
     "url": "https://sci-bot.ru/find-peer-reviewed-research-and-2c341a2f"
   },
+  "/give-me-some-examples-of-93e1e038": {
+    "answered_at_utc": "2026-12-31T12:01:51.345Z",
+    "first_seen_utc": "2026-12-31T12:04:08Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.1016/j.fusengdes.2021.112882",
+        "title": "Laser-aided diagnostic of hydrogen isotope retention on the walls of the Globus-M2 tokamak",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.fusengdes.2025.115298",
+        "title": "A laser-based diagnostic for in situ monitoring of fuel retention in ITER",
+        "year": 2025
+      },
+      {
+        "doi": "10.1088/0031-8949/2011/t145/014027",
+        "title": "In situmeasurements of fuel retention by laser induced desorption spectroscopy in TEXTOR",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.fusengdes.2011.02.030",
+        "title": "Laser induced desorption as tritium retention diagnostic method in ITER",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.nme.2026.102066",
+        "title": "Innovative laser-based methods for monitoring fuel retention in ITER",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.jnucmat.2013.01.255",
+        "title": "Hydrogen retention in tungsten materials studied by Laser Induced Desorption",
+        "year": 2013
+      },
+      {
+        "doi": "10.1088/0029-5515/56/3/036017",
+        "title": "In situ monitoring hydrogen isotope retention in ITER first wall",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.fusengdes.2011.01.090",
+        "title": "Development of laser-based diagnostics for surface characterisation of wall components in fusion devices",
+        "year": 2011
+      },
+      {
+        "doi": "10.1063/1.1144201",
+        "title": "Instantaneous measurement of hydrogen isotope retention in collector probes in the scrape-off layer of a tokamak by pulsed laser desorption",
+        "year": 1993
+      },
+      {
+        "doi": "10.1063/1.4983384",
+        "title": "Direct depth distribution measurement of deuterium in bulk tungsten exposed to high-flux plasma",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.fusengdes.2014.06.021",
+        "title": "Comparison of tritium measurement techniques for a laser cleaned JET tile",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.jnucmat.2004.10.156",
+        "title": "Laser desorption of deuterium retained in re-deposited carbon layers at TEXTOR and JET",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/s0022-3115(02)01382-x",
+        "title": "Tritium removal from JET and TFTR tiles by a scanning laser",
+        "year": 2003
+      }
+    ],
+    "queries": [
+      "Laser-induced desorption quadrupole mass spectrometry measurements of deuterium retention in tokamak plasma-facing components",
+      "LID-QMS laser induced desorption quadrupole mass spectrometry diagnostic installed on JET tokamak for tritium retention measurements in the divertor",
+      "laser-induced desorption measurements of fuel retention on JET divertor tiles with quadrupole mass spectrometry after tritium campaign",
+      "laser induced desorption applied to JET tungsten divertor tiles deuterium retention depth profile laboratory study",
+      "first in situ laser induced desorption measurements in the JET tokamak divertor for tritium retention assessment of ITER-like wall",
+      "Huber laser-induced desorption diagnostic for fuel retention measurements at JET tungsten divertor remote handling compatible",
+      "spatially resolved deuterium retention map of JET divertor tiles measured with laser desorption and quadrupole mass spectrometry in laboratory",
+      "laser-induced desorption mass spectrometry measurements of deuterium retention in plasma-facing tungsten tiles from ASDEX Upgrade divertor",
+      "installation and first results of a laser-induced desorption system inside the JET vacuum vessel during the DTE2 tritium experimental campaign",
+      "prototype of the ITER tritium monitor diagnostic tested in a tokamak with laser desorption and residual gas analysis on tungsten divertor tiles of JET",
+      "laser induced desorption with quadrupole mass spectrometer measurement of deuterium retention in co-deposited layers on EAST tokamak divertor tiles",
+      "laser-induced thermal desorption of tritium from TFTR plasma-facing tiles measured with quadrupole mass spectrometry detritiation efficiency",
+      "in situ fuel retention monitoring with laser-induced desorption in the WEST tokamak commissioning of the diagnostic"
+    ],
+    "question": "give me some examples of application of LID-QMS diagnostic in fussion experenets (PMI research) and cite articles",
+    "topics": [
+      "Physics",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/give-me-some-examples-of-93e1e038"
+  },
   "/how-can-potential-adverse-effects-7e2d6ce5": {
     "answered_at_utc": "2026-12-31T10:44:14.097Z",
     "first_seen_utc": "2026-12-31T10:54:14Z",
@@ -8194,6 +8287,78 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/what-is-the-most-effective-d811c623"
+  },
+  "/what-mechanism-do-archerfish-utilize-0539668c": {
+    "answered_at_utc": "2026-12-31T11:56:24.618Z",
+    "first_seen_utc": "2026-12-31T12:04:08Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1242/jeb.146936",
+        "title": "Archerfish use their shooting technique to produce adaptive underwater jets",
+        "year": 2017
+      },
+      {
+        "doi": "10.1371/journal.pone.0047867",
+        "title": "How Archer Fish Achieve a Powerful Impact: Hydrodynamic Instability of a Pulsed Jet in Toxotes jaculatrix",
+        "year": 2012
+      },
+      {
+        "doi": "10.1242/jeb.159723",
+        "title": "Hunting in archerfish – an ecological perspective on a remarkable combination of skills",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.zool.2015.04.001",
+        "title": "One shot, one kill: the forces delivered by archer fish shots to distant targets",
+        "year": 2015
+      },
+      {
+        "doi": "10.1098/rspb.2010.0345",
+        "title": "A spitting image: specializations in archerfish eyes for vision at the interface between air and water",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.cub.2004.08.050",
+        "title": "Archer Fish Learn to Compensate for Complex Optical Distortions to Determine the Absolute Size of Their Aerial Prey",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/s0376-6357(01)00172-3",
+        "title": "Prey catching in the archer fish: angles and probability of hitting an aerial target",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/j.physbeh.2004.01.010",
+        "title": "Prey catching in archer fish: the role of posture and morphology in aiming behavior",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/j.cub.2014.07.059",
+        "title": "Archerfish Actively Control the Hydrodynamics of Their Jets",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.cub.2006.08.082",
+        "title": "Archerfish shots are evolutionarily matched to prey adhesion",
+        "year": 2006
+      },
+      {
+        "doi": "10.1242/jeb.145623",
+        "title": "Archer fish jumping prey capture: kinematics and hydrodynamics",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "What mechanism do archerfish use to shoot down aerial prey with water jets and how do they aim?",
+      "How do archerfish compensate for refraction and aim accurately at aerial targets?"
+    ],
+    "question": "What mechanism do archerfish utilize for hunting?",
+    "topics": [
+      "Biomedicine",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/what-mechanism-do-archerfish-utilize-0539668c"
   },
   "/what-should-parents-do-if-2e279f35": {
     "answered_at_utc": "2026-12-31T01:14:26.663Z",
