@@ -1528,6 +1528,85 @@
     ],
     "url": "https://sci-bot.ru/consider-agent-a-rupert-agent-edc5ddf9"
   },
+  "/current-use-of-radiomics-information-d27c3f24": {
+    "answered_at_utc": "2026-12-31T17:28:11.307Z",
+    "first_seen_utc": "2026-12-31T17:35:28Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s40336-024-00676-7",
+        "title": "The landscape of radiomics in clinical oncology research",
+        "year": 2024
+      },
+      {
+        "doi": "10.1093/annonc/mdx034",
+        "title": "Promises and challenges for the implementation of computational medical imaging (radiomics) in oncology",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s40336-021-00474-5",
+        "title": "Thoracic imaging radiomics for staging lung cancer: a systematic review and radiomic quality assessment",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s00330-023-10108-1",
+        "title": "Radiomics using CT images for preoperative prediction of lymph node metastasis in perihilar cholangiocarcinoma: a multi-centric study",
+        "year": 2023
+      },
+      {
+        "doi": "10.1136/jitc-2022-004848",
+        "title": "Imaging approaches and radiomics: toward a new era of ultraprecision radioimmunotherapy?",
+        "year": 2022
+      },
+      {
+        "doi": "10.1002/pro6.1087",
+        "title": "Radiomics in radiotherapy: Applications and future challenges",
+        "year": 2020
+      },
+      {
+        "doi": "10.1093/bjro/tzad004",
+        "title": "State of the art: radiomics and radiomics-related artificial intelligence on the road to clinical translation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.trecan.2024.12.001",
+        "title": "Artificial intelligence-based biomarkers for treatment decisions in oncology",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s12029-022-00909-w",
+        "title": "The Role of Radiomics in Rectal Cancer",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.tranon.2025.102435",
+        "title": "Advances in the use of Radiomics and Pathomics for predicting the efficacy of neoadjuvant therapy in tumors",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00330-024-11260-y",
+        "title": "Methodological issues in radiomics: impact on accuracy of MRI for predicting response to neoadjuvant chemotherapy in breast cancer",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11547-024-01770-6",
+        "title": "Computer-aided diagnosis of distal metastasis in non-small cell lung cancer by low-dose CT based radiomics and deep learning signatures",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "How is radiomics currently used in cancer staging and treatment planning in clinical practice?",
+      "Radiomics for prediction of lymph node metastasis and TNM staging in lung cancer",
+      "Radiomics for predicting response to immunotherapy and radiotherapy in cancer patients",
+      "Barriers to clinical implementation and regulatory approval of radiomics and imaging AI biomarkers in oncology"
+    ],
+    "question": "current use of radiomics information in cancer staging and treatment",
+    "topics": [
+      "Biomedicine",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/current-use-of-radiomics-information-d27c3f24"
+  },
   "/delineation-of-the-optimal-groundwater-b22009a9": {
     "answered_at_utc": "2026-12-31T09:16:59.791Z",
     "first_seen_utc": "2026-12-31T09:23:25Z",
