@@ -1,4 +1,234 @@
 {
+  "/as-specialist-in-histology-and-f0fd7303": {
+    "answered_at_utc": "2026-12-31T00:15:25.049Z",
+    "first_seen_utc": "2026-12-31T00:21:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jim.2008.11.007",
+        "title": "State of the art in antigen retrieval for immunohistochemistry",
+        "year": 2009
+      },
+      {
+        "doi": "10.1080/01478885.2023.2278384",
+        "title": "Immunohistochemistry as an assay",
+        "year": 2023
+      },
+      {
+        "doi": "10.1177/002215549704500301",
+        "title": "Antigen Retrieval Immunohistochemistry: Past, Present, and Future",
+        "year": 1997
+      },
+      {
+        "doi": "10.1177/39.6.1709656",
+        "title": "Antigen retrieval in formalin-fixed, paraffin-embedded tissues: an enhancement method for immunohistochemical staining based on microwave oven heating of tissue sections.",
+        "year": 1991
+      },
+      {
+        "doi": "10.1111/j.1423-0410.1976.tb02806.x",
+        "title": "A Simple Technique for the Inactivation of IgM Antibodies Using Dithiothreitol1",
+        "year": 1976
+      },
+      {
+        "doi": "10.1177/002215540505300103",
+        "title": "Mechanisms of Heat-induced Antigen Retrieval: Analyses In Vitro Employing SDS-PAGE and Immunohistochemistry",
+        "year": 2005
+      },
+      {
+        "doi": "10.3109/10520290903039086",
+        "title": "Protein fixation and antigen retrieval: chemical studies",
+        "year": 2009
+      },
+      {
+        "doi": "10.1007/s00428-020-02848-y",
+        "title": "Influence of preanalytical variables on performance of delta-like protein 3 (DLL3) predictive immunohistochemistry",
+        "year": 2020
+      },
+      {
+        "doi": "10.1369/jhc.5c6703.2005",
+        "title": "An Alternative Pretreatment Procedure in Animal Transmissible Spongiform Encephalopathies Diagnosis Using PrPsc Immunohistochemistry",
+        "year": 2005
+      },
+      {
+        "doi": "10.1038/labinvest.3700407",
+        "title": "Thiol-reactive compounds prevent nonspecific antibody binding in immunohistochemistry",
+        "year": 2006
+      },
+      {
+        "doi": "10.1097/00129039-200209000-00013",
+        "title": "Immunohistochemical Detection of Immunoglobulin Light Chain Expression in B-Cell Non-Hodgkin Lymphomas Using Formalin-Fixed, Paraffin-Embedded Tissues and a Heat-Induced Epitope Retrieval Technique",
+        "year": 2002
+      },
+      {
+        "doi": "10.1007/bf01920206",
+        "title": "The unmasking of antigens in paraffin sections of tissue by trypsin",
+        "year": 1977
+      },
+      {
+        "doi": "10.1006/abio.2000.4557",
+        "title": "Effects of Dithiothreitol on Protein Activity Unrelated to Thiol–Disulfide Exchange: For Consideration in the Analysis of Protein Function with Cleland's Reagent",
+        "year": 2000
+      },
+      {
+        "doi": "10.1097/pai.0000000000000203",
+        "title": "A 2-Step Laemmli and Antigen Retrieval Method Improves Immunodetection",
+        "year": 2016
+      },
+      {
+        "doi": "10.1369/0022155414536732",
+        "title": "Elution of High-affinity (>10-9 KD) Antibodies from Tissue Sections",
+        "year": 2014
+      },
+      {
+        "doi": "10.1097/pai.0000000000000778",
+        "title": "New Dimensions of Antigen Retrieval Technique: 28 Years of Development, Practice, and Expansion",
+        "year": 2019
+      },
+      {
+        "doi": "10.1093/molehr/1.6.309",
+        "title": "In-vitro decondensation of human spermatozoa for fluorescence in-situ hybridization",
+        "year": 1995
+      },
+      {
+        "doi": "10.1016/j.mex.2016.04.001",
+        "title": "A simple and effective heat induced antigen retrieval method",
+        "year": 2016
+      },
+      {
+        "doi": "10.2144/000114414",
+        "title": "Analysis of Formalin-Fixed, Paraffin-Embedded (FFPE) Tissue Via Proteomic Techniques and Misconceptions of Antigen Retrieval",
+        "year": 2016
+      },
+      {
+        "doi": "10.1053/j.semdp.2024.05.001",
+        "title": "Review of immunohistochemistry techniques: Applications, current status, and future perspectives",
+        "year": 2024
+      },
+      {
+        "doi": "10.1369/0022155417719419",
+        "title": "Multiplex Staining by Sequential Immunostaining and Antibody Removal on Routine Tissue Sections",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "dithiothreitol chemical reduction pretreatment before heat-induced epitope retrieval in immunohistochemistry",
+      "reducing agent dithiothreitol pretreatment improves immunostaining of disulfide-bond-dependent epitopes in paraffin sections",
+      "dithiothreitol pretreatment of tissue sections before heat-induced antigen retrieval enhances immunohistochemical staining sensitivity",
+      "pretreatment of paraffin sections with dithiothreitol breaks disulfide bonds and improves antibody binding in immunohistochemistry",
+      "heat in SDS and dithiothreitol buffer reverses formaldehyde crosslinks and extracts proteins from formalin-fixed paraffin-embedded tissue",
+      "comparison of dithiothreitol and beta-mercaptoethanol chemical reduction pretreatments combined with microwave antigen retrieval for immunohistochemistry",
+      "dithiothreitol pretreatment improves immunohistochemical staining of formalin-fixed tissue sections",
+      "pretreatment with dithiothreitol and heat-induced epitope retrieval for immunohistochemical detection of prion protein in formalin-fixed tissue",
+      "disulfide bonds mask epitopes and reduction with thiol reagent before heating is needed for antibody recognition in tissue sections",
+      "reduction of disulfide bonds with dithiothreitol decondenses sperm chromatin for immunohistochemical detection of protamines and histones",
+      "dithiothreitol pretreatment unmasks immunoglobulin light chain epitopes masked by IgM in paraffin immunohistochemistry of lymphoplasmacytic lymphoma",
+      "review of antigen retrieval techniques discussing reducing agents and detergents as chemical retrieval additives",
+      "dithiothreitol reduces disulfide-linked protein complexes in tissue sections and enhances immunoreactivity of antigens after heat treatment",
+      "mucin immunohistochemistry requires reduction of disulfide bonds with dithiothreitol to expose epitopes in tissue sections",
+      "chemical reduction pretreatment with dithiothreitol before heat-induced epitope retrieval in an immunohistochemistry laboratory protocol",
+      "SDS and DTT based antigen retrieval buffer for immunofluorescence staining of archival paraffin tissue",
+      "antigen relaxing preconditioning with Laemmli reducing buffer improves immunohistochemical detection of difficult antigens",
+      "elution of antibodies from tissue sections with SDS and 2-mercaptoethanol buffer for sequential multiplex immunostaining",
+      "current concepts and optimization of heat-induced epitope retrieval in diagnostic immunohistochemistry",
+      "heating FFPE tissue in buffer with SDS and DTT releases formaldehyde crosslinks and improves protein recovery for western blotting"
+    ],
+    "question": "as specialist in Histology and immunochemistry,find references about chemical reduction pretreatment using dithiothreitol (DTT) prior to heat-induced epitope retrieval (HIER) using validated data and sources.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/as-specialist-in-histology-and-f0fd7303"
+  },
+  "/how-is-place-based-community-e5132a86": {
+    "answered_at_utc": "2026-12-31T00:21:23.490Z",
+    "first_seen_utc": "2026-12-31T00:21:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/juaf.12161",
+        "title": "Putting People Back into Place-Based Public Policies",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/12265934.2018.1455529",
+        "title": "Searching for ‘community’ and ‘community involvement’ in urban policy",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.gcrs.2025.100006",
+        "title": "Two definitions of place-based policies: American and European approaches to fiscal equalization and regional development",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/00343404.2025.2485126",
+        "title": "The case for place-based policy: economic divergence, governance integrity and climate change mitigation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/03003930.2025.2591611",
+        "title": "The ‘community’ concept in local government community plans: defining community in regional Australia",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/00343404.2021.1891215",
+        "title": "Rescaling urban development policy in the EU: the impact of integrated place-based approaches in Cohesion Policy",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/00420980120087117",
+        "title": "'It's Not Community Round Here, It's Neighbourhood' : Neighbourhood Change and Cohesion in Urban Regeneration Policies",
+        "year": 2001
+      },
+      {
+        "doi": "10.1111/j.1467-9663.2005.00470.x",
+        "title": "AREA-BASED POLICIES: A CRITICAL APPRAISAL",
+        "year": 2005
+      },
+      {
+        "doi": "10.1093/cjres/rsab034",
+        "title": "Reframing urban and regional ‘development’ for ‘left behind’ places",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/04353684.2025.2501006",
+        "title": "Reconsidering development in left-behind places and a critical discussion of place-based strategies",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/08941920590959640",
+        "title": "Community and Community Development in Resource-Based Areas: Operational Definitions Rooted in an Interactional Perspective",
+        "year": 2005
+      },
+      {
+        "doi": "10.1080/08111146.2023.2188659",
+        "title": "Every Place Matters: Towards Effective Place-Based Policy",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/1467-954x.12431",
+        "title": "(Re)Locating Community in Relationships: Questions for Public Policy",
+        "year": 2016
+      },
+      {
+        "doi": "10.1111/1467-8500.00258",
+        "title": "Beyond Participation, Hierarchies, Management and Markets: ‘New’ Governance and Place Policies",
+        "year": 2002
+      }
+    ],
+    "queries": [
+      "How is place-based community conceptualized in public policy literature?",
+      "Distinction between place-based and people-based policies in urban and regional economics",
+      "Community-led local development and territorial approach in EU cohesion policy: how local communities are defined",
+      "Area-based initiatives and neighbourhood renewal: how policymakers define disadvantaged communities as bounded territories",
+      "Left-behind places, sense of place and community in place-based policy responses to territorial inequality",
+      "Is community relational and network-based rather than territorially bounded? Implications for local policy and governance"
+    ],
+    "question": "how is place-based community often conceptualized in public policy literature",
+    "topics": [
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/how-is-place-based-community-e5132a86"
+  },
   "/how-to-find-what-job-e3bffa72": {
     "answered_at_utc": "2026-12-30T23:40:26.161Z",
     "first_seen_utc": "2026-12-31T00:01:40Z",
