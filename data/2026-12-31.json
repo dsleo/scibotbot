@@ -1133,6 +1133,79 @@
     ],
     "url": "https://sci-bot.ru/in-under-1200-words-in-02508df8"
   },
+  "/in-under-1200-words-in-a750ff8c": {
+    "answered_at_utc": "2026-12-31T03:57:19.604Z",
+    "first_seen_utc": "2026-12-31T04:02:58Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1073/pnas.1016535108",
+        "title": "Structural topology of phospholamban pentamer in lipid bilayers by a hybrid solution and solid-state NMR method",
+        "year": 2011
+      },
+      {
+        "doi": "10.1021/ja711499r",
+        "title": "Asymmetric Methyl Group Labeling as a Probe of Membrane Protein Homo-oligomers by NMR Spectroscopy",
+        "year": 2008
+      },
+      {
+        "doi": "10.1021/bi0607610",
+        "title": "Structural Dynamics and Topology of Phospholamban in Oriented Lipid Bilayers Using Multidimensional Solid-State NMR",
+        "year": 2006
+      },
+      {
+        "doi": "10.1073/pnas.0904290106",
+        "title": "Structure and topology of monomeric phospholamban in lipid membranes determined by a hybrid solution and solid-state NMR approach",
+        "year": 2009
+      },
+      {
+        "doi": "10.1007/s10858-009-9328-9",
+        "title": "A refinement protocol to determine structure, topology, and depth of insertion of membrane proteins using hybrid solution and solid-state NMR restraints",
+        "year": 2009
+      },
+      {
+        "doi": "10.1073/pnas.0604460103",
+        "title": "Migration of tumor cells in 3D matrices is governed by matrix stiffness along with cell-matrix adhesion and proteolysis",
+        "year": 2006
+      },
+      {
+        "doi": "10.1073/pnas.0504920102",
+        "title": "The structure of phospholamban pentamer reveals a channel-like architecture in membranes",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.str.2013.09.008",
+        "title": "Structural Dynamics and Topology of Phosphorylated Phospholamban Homopentamer Reveal Its Role in the Regulation of Calcium Transport",
+        "year": 2013
+      },
+      {
+        "doi": "10.1073/pnas.0701016104",
+        "title": "Spectroscopic validation of the pentameric structure of phospholamban",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.bbamem.2007.10.011",
+        "title": "Structural constraints on the transmembrane and juxtamembrane regions of the phospholamban pentamer in membrane bilayers: Gln29 and Leu52",
+        "year": 2007
+      }
+    ],
+    "queries": [
+      "Phospholamban pentamer PISEMA solid-state NMR dipolar couplings and chemical shift anisotropy restraints assignment residues in lipid bilayers",
+      "BMRB chemical shift assignments deposited for phospholamban pentamer structure 2KYV restraints deposition",
+      "Structure and topology of monomeric phospholamban in lipid membranes determined by a hybrid solution and solid-state NMR method",
+      "oriented solid-state NMR of pentameric phospholamban selectively 15N labeled residues PISA wheel assignments dipolar coupling values in DOPC bilayers",
+      "refinement protocol to determine structure topology and depth of insertion of membrane proteins using hybrid solution and solid-state NMR restraints",
+      "structure of phospholamban pentamer reveals a channel-like architecture in membranes Oxenoid Chou",
+      "phospholamban pentamer chemical shifts deposited BioMagResBank accession code chemical shift table residues assigned",
+      "spectroscopic validation of the pentameric structure of phospholamban solid-state NMR oriented bilayers"
+    ],
+    "question": "In under 1200 words, in 10.1073/pnas.1016535108, extract restraint counts by type from text and tables, labeling scheme residues, PISEMA assignment residues, deposition codes (PDB/BMRB) with locations. Check counts/labels for internal consistency. Quote exact numbers and residue lists.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/in-under-1200-words-in-a750ff8c"
+  },
   "/in-under-1200-words-in-e72485c2": {
     "answered_at_utc": "2026-12-30T23:53:12.228Z",
     "first_seen_utc": "2026-12-31T00:01:40Z",
