@@ -1,4 +1,91 @@
 {
+  "/21-study-locations-and-deployment-ac9a342e": {
+    "answered_at_utc": "2026-12-31T19:25:12.998Z",
+    "first_seen_utc": "2026-12-31T19:26:40Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s11356-023-26293-x",
+        "title": "Effects of hole shape and bottom gap on the flow characteristics behind butterfly porous fence and its application in dust diffusion control in large open-air piles",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jweia.2013.04.004",
+        "title": "Field measurements of shelter efficacy for installed wind fences in the open coal yard",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.atmosenv.2023.120164",
+        "title": "Mobile measurements for distribution and attribution of particulate matter in urban environments",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/s1364-8152(03)00118-x",
+        "title": "Computational fluid dynamic modeling of drifting particles at porous fences",
+        "year": 2004
+      },
+      {
+        "doi": "10.1007/s13762-024-06057-x",
+        "title": "Spatial distribution of air pollutants in different urban functional zones based on mobile monitoring and CFD simulation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.envpol.2022.119872",
+        "title": "Exposure of construction workers to hazardous emissions in highway rehabilitation projects measured with low-cost sensors",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s13762-023-05335-4",
+        "title": "Exposure assessment of particulate matter during various construction activities in Kanpur City, India",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.atmosenv.2013.07.028",
+        "title": "CFD simulation of near-field pollutant dispersion in the urban environment: A review of current modeling techniques",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.jweia.2021.104527",
+        "title": "Large-eddy simulation of pollutant dispersion in generic urban street canyons: Guidelines for domain size",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/10473289.1994.10467315",
+        "title": "An Inversion Algorithm for Determining Area-Source Emissions from Downwind Concentration Measurements",
+        "year": 1994
+      },
+      {
+        "doi": "10.1016/j.scitotenv.2020.136791",
+        "title": "The evaluation and optimization of calibration methods for low-cost particulate matter sensors: Inter-comparison between fixed and mobile methods",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jweia.2010.04.002",
+        "title": "An investigation into the sheltering performance of porous windbreaks under various wind directions",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.scs.2025.106633",
+        "title": "Passive barriers for improved air quality in pedestrian zones at adult and child breathing height",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "How do porous fences and windbreak barriers affect dust dispersion and pollutant concentrations in and around a construction site enclosure",
+      "Mobile monitoring of air quality with low-cost sensors near construction sites: spatial gradients of PM2.5 and black carbon",
+      "Upwind-downwind concentration difference method for estimating fugitive particulate emission flux from an area source",
+      "CFD modelling of porous wind fence using porous jump boundary condition for dispersion of emissions",
+      "Best practice guidelines for CFD simulation of pedestrian wind and pollutant dispersion in urban areas: domain size, boundary conditions, grid resolution",
+      "Fugitive dust emission from construction activities in Indian cities and its contribution to ambient particulate matter",
+      "Inverse dispersion modelling to estimate fugitive dust emission rate from a construction site using downwind concentration transect measurements",
+      "Co-location calibration and inter-sensor variability of low-cost particulate matter sensors for mobile and portable air quality monitoring"
+    ],
+    "question": "2.1. Study locations and deployment configurations\nField deployment was undertaken in two institutional microenvironments at the Indian Institute of Technology Bombay, Mumbai, India. Site A represented an open institutional campus with a predominantly flat, low-density grass/paved surface and no substantial building obstruction in the immediate measurement area. Site B represented a semi-enclosed construction microenvironment bounded by temporary construction fencing. The supplied site description specifies a nominal 45 m × 45 m square enclosure, with the maAC positioned at its centre. The fence was assembled from nominally 1 m wide and 8 m high sheets, with approximately 0.15 m gaps between adjacent sheets. These geometric details are to be confirmed against field drawings and photographs before publication.\nThe uploaded methodology slides show the device deployment and site arrangements, including the upwind weather/air-quality station and downwind sampling locations (PDF pp. 1–3). The photographs on page 3 identify the KV School deployment context and a separate construction-site assessment. The final manuscript must distinguish the exact field location and the exact CFD geometry for each experiment; the current material does not fully establish whether the KV School and the open campus site are the same experimental location.",
+    "topics": [
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/21-study-locations-and-deployment-ac9a342e"
+  },
   "/accountability-in-sharia-governance-is-b48e6d06": {
     "answered_at_utc": "2026-12-31T04:36:40.550Z",
     "first_seen_utc": "2026-12-31T04:42:44Z",
@@ -4550,6 +4637,91 @@
     ],
     "url": "https://sci-bot.ru/how-is-rate-of-filtration-f5f2687b"
   },
+  "/how-many-people-in-the-7bc7024d": {
+    "answered_at_utc": "2026-12-31T19:16:49.682Z",
+    "first_seen_utc": "2026-12-31T19:26:40Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1002/soej.12680",
+        "title": "Economic freedom and growth, income, investment, and inequality: A quantitative summary of the literature",
+        "year": 2024
+      },
+      {
+        "doi": "10.2139/ssrn.2598877",
+        "title": "Causes and Barriers to Increases in Economic Freedom",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.euroecorev.2025.105022",
+        "title": "Freedom counts: Cross-country empirical evidence",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11135-025-02229-0",
+        "title": "Global dimensions of human freedom: a two-decade analysis using fuzzy set theory and TOPSIS analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1353/jod.2004.0010",
+        "title": "National Income and Liberty",
+        "year": 2004
+      },
+      {
+        "doi": "10.5840/jpr_2011_11",
+        "title": "World Poverty and Not Respecting Individual Freedom Enough",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/s0176-2680(03)00007-7",
+        "title": "The concept and measurement of economic freedom",
+        "year": 2003
+      },
+      {
+        "doi": "10.1080/00036846.2019.1676874",
+        "title": "Measuring economic freedom: an alternative functional specification and subsequent ranking",
+        "year": 2019
+      },
+      {
+        "doi": "10.1017/s1744137423000280",
+        "title": "Global economic freedom during the second year of the pandemic",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/coep.12010",
+        "title": "ECONOMIC FREEDOM OF THE WORLD: AN ACCOUNTING OF THE LITERATURE",
+        "year": 2013
+      },
+      {
+        "doi": "10.1353/jod.2021.0018",
+        "title": "Democracy in a Year of Crisis",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/13504851.2014.894620",
+        "title": "Measuring economic freedom: a comparison of two major sources",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "How many people in the world live in countries with high levels of economic freedom?",
+      "What share of the world's population lives in countries in the top quartile of the Economic Freedom of the World index?",
+      "Population living in countries with low economic freedom and poverty: global counts of people affected by restrictive economic policies",
+      "Human Freedom Index distribution of world population across freedom quartiles number of people living in least free and most free jurisdictions",
+      "Index of Economic Freedom classification free mostly free mostly unfree repressed share of global population and GDP by economic freedom category",
+      "How many people live in countries where economic freedom has declined, population-weighted trends in economic freedom around the world",
+      "What percentage of world population lives in countries rated free or mostly free on economic freedom indices versus mostly unfree and repressed",
+      "population-weighted average economic freedom score of the world's inhabitants and how the typical person's economic freedom differs from the country average",
+      "Freedom House reports share of world population living in Free, Partly Free and Not Free countries global freedom decline",
+      "Estimates of the number of people living in the freest countries according to the Human Freedom Index and Economic Freedom of the World rankings",
+      "Economic Freedom of the World Annual Report findings global average economic freedom score number of countries covered"
+    ],
+    "question": "how many people in the world live with economic freedom",
+    "topics": [
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/how-many-people-in-the-7bc7024d"
+  },
   "/how-to-discriminate-mobula-mobular-040c1263": {
     "answered_at_utc": "2026-12-31T02:04:27.379Z",
     "first_seen_utc": "2026-12-31T02:12:22Z",
@@ -7374,6 +7546,84 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/microgel-and-water-holding-capacity-78b16f3c"
+  },
+  "/most-simplistic-powerful-definitive-innovative-39838783": {
+    "answered_at_utc": "2026-12-31T19:21:16.780Z",
+    "first_seen_utc": "2026-12-31T19:26:40Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1145/2788401",
+        "title": "Crash consistency",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/allerton.2013.6736664",
+        "title": "A practical framework for efficient file synchronization",
+        "year": 2013
+      },
+      {
+        "doi": "10.1109/icidca66325.2025.11280361",
+        "title": "Bridging the Gap Between Traditional and Contemporary Compression Algorithms: Analytical Insights from LZ77 to Zstandard",
+        "year": 2025
+      },
+      {
+        "doi": "10.1145/2611778",
+        "title": "A Survey and Classification of Storage Deduplication Systems",
+        "year": 2014
+      },
+      {
+        "doi": "10.1145/3183558",
+        "title": "Building the universal archive of source code",
+        "year": 2018
+      },
+      {
+        "doi": "10.1108/07378831011047613",
+        "title": "Format obsolescence: assessing the threat and the defenses",
+        "year": 2010
+      },
+      {
+        "doi": "10.1109/access.2024.3416690",
+        "title": "Integrity Check Value, Are You a Spy? Information Leakage Attack on Archive Formats",
+        "year": 2024
+      },
+      {
+        "doi": "10.1177/1354856512456790",
+        "title": "Illegal deposit",
+        "year": 2012
+      },
+      {
+        "doi": "10.1145/2180868.2180876",
+        "title": "A Measurement Framework for Evaluating Emulators for Digital Preservation",
+        "year": 2012
+      },
+      {
+        "doi": "10.1038/s43588-021-00167-z",
+        "title": "Advancing data compression via noise detection",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "CHD compressed hunks disc image compression format for CD-ROM emulation preservation",
+      "video game ROM preservation emulation legality checksum verification software",
+      "crash consistency and atomic file replacement in file systems journaling rename",
+      "file synchronization conflict resolution detecting concurrent modifications keep both versions",
+      "content-defined chunking deduplication storage systems tradeoffs",
+      "digital preservation emulation format migration obsolete file formats strategy",
+      "lossless data compression speed ratio trade-off comparison of compression algorithms zstd brotli gzip",
+      "cryptographic hash integrity verification of stored data Merkle tree corruption detection",
+      "Software Heritage universal archive of source code content-addressed persistent identifiers integrity",
+      "detecting incompressible data using entropy estimation to avoid expansion before compressing",
+      "path traversal vulnerability in archive extraction zip slip arbitrary file overwrite",
+      "idempotent re-execution and recovery without persistent state exactly-once semantics in file operations",
+      "Keeping Emulation Environments Portable project emulation framework for access to digital objects and video games",
+      "selective per-block compression storing incompressible blocks uncompressed to avoid expansion adaptive decision"
+    ],
+    "question": "Most simplistic, powerful, definitive, innovative solutions for all below items without risk of introducing edge cases. It's simply elegant without custom proprietary systems needing to be created (edge cases). Downright genius in how simple the solution is (like pizza, its universal). plays on all os's, all emulators, ideally stays a single file and reduced file size or not much bigger or other better tradeoff without the above more important negatives\n\n\n\nzip/archive tool and game rom conversion tool open issues below:\n1. You save a file while the tool is unpacking over it. What happens?\n-It's built as “keep both” now. Before, yours was replaced without a word, as in 7-Zip.\n\n2. You say “yes to all”, and a file in the folder is newer than the archive. Replace it?\n-Today the tool replaces it, like 7-Zip. In the test, 5 of 13 edits were lost that way.\n\n3. Tool is stopped halfway, you edit a file, then you run the same “replace all” command again.\n\n\n4. A PSP game arrives as a CD image. What should it become?\n-It's built as the ISO now. 26 of 26 in the test were right, byte for byte.\n*Note: we decided on no including keys in the tool and convering psp iso to chd has known issues. currently if it arrives as a chd in a zip it just gets unpacked. and if it arrives as an iso in a zip, it stays simply an iso when unpacked. Given the avoidance of keys, the reality the many gamers will be just finding deceypted compressed chds and isos, and the risk of corruption on psp conversions to chd, and not wanting to risk edge cases. whats the smartest move that just shrewd/clever without all the risks\n\n\n5. A Switch game's own checksums don't hold, for example because somebody changed it on purpose.\n-One command refuses such a game today. Healing takes it without a word.\n\n6. A PS Vita game in a 7z would get larger as a zip. But Vita3K only installs from a zip.\n-Current rule says never larger, so it stays a 7z today.\n\n7. A disc with MP3 or OGG music would get up to 4 times larger as a CHD.\n-The rule says never larger, so it stays as",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/most-simplistic-powerful-definitive-innovative-39838783"
   },
   "/neural-network-trained-using-a-380cabd2": {
     "answered_at_utc": "2026-12-31T10:23:20.758Z",
