@@ -5024,6 +5024,133 @@
     ],
     "url": "https://sci-bot.ru/identify-the-20-most-important-7802c30a"
   },
+  "/if-we-want-to-target-3ea62a4a": {
+    "answered_at_utc": "2026-12-31T17:57:32.070Z",
+    "first_seen_utc": "2026-12-31T18:05:45Z",
+    "lang": "pt",
+    "papers": [
+      {
+        "doi": "10.1016/j.colsurfb.2022.112786",
+        "title": "Chondroitin sulfate modified chitosan nanoparticles as an efficient and targeted gene delivery vehicle to chondrocytes",
+        "year": 2022
+      },
+      {
+        "doi": "10.1038/s41565-025-02082-0",
+        "title": "Viral glycoprotein-mimicking peptide-functionalized micelles promote drug delivery to diseased chondrocytes for osteoarthritis alleviation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.tips.2021.12.004",
+        "title": "Overcoming barriers for intra-articular delivery of disease-modifying osteoarthritis drugs",
+        "year": 2022
+      },
+      {
+        "doi": "10.1038/s41565-025-02067-z",
+        "title": "Lesion-targeted, severity-responsive nanoparticle delivery for RNA therapy in osteoarthritis",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/s41584-025-01336-4",
+        "title": "Endosome traffic in rheumatic diseases: mechanistic insights and therapeutic opportunities",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.medp.2026.100123",
+        "title": "The nexus of mechanical stress, integrin signaling, and endocytosis in osteoarthritis",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.jconrel.2017.03.004",
+        "title": "A hyaluronic acid-based hydrogel enabling CD44-mediated chondrocyte binding and gapmer oligonucleotide release for modulation of gene expression in osteoarthritis",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.isci.2026.115163",
+        "title": "Progress in siRNA therapy and delivery platforms for osteoarthritis",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/s44286-024-00152-z",
+        "title": "Engineering considerations for next-generation oligonucleotide therapeutics",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.trechm.2025.10.002",
+        "title": "Functional bioconjugates for precision delivery of nucleic acid therapeutics",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/jcmm.16581",
+        "title": "The detrimental effect of iron on OA chondrocytes: Importance of pro‐inflammatory cytokines induced iron influx and oxidative stress",
+        "year": 2021
+      },
+      {
+        "doi": "10.1006/excr.1999.4641",
+        "title": "Internalization of the Hyaluronan Receptor CD44 by Chondrocytes",
+        "year": 1999
+      },
+      {
+        "doi": "10.1016/s0945-053x(01)00186-x",
+        "title": "CD44-mediated uptake and degradation of hyaluronan",
+        "year": 2002
+      },
+      {
+        "doi": "10.1038/s41584-025-01339-1",
+        "title": "Advances in RNA-based nanotherapies for arthritis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41584-023-01067-4",
+        "title": "Engineering approaches for RNA-based and cell-based osteoarthritis therapies",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/os.70035",
+        "title": "<scp>LRP1</scp> Mediates Endocytosis Activity and Is a Potential Therapeutic Target in Osteoarthritis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1002/art.40080",
+        "title": "Inhibition of Shedding of Low‐Density Lipoprotein Receptor–Related Protein 1 Reverses Cartilage Matrix Degradation in Osteoarthritis",
+        "year": 2017
+      },
+      {
+        "doi": "10.1002/art.21199",
+        "title": "Articular chondrocytes express the receptor for advanced glycation end products: Potential role in osteoarthritis",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.bioactmat.2024.04.010",
+        "title": "MMP13-targeted siRNA-loaded micelles for diagnosis and treatment of posttraumatic osteoarthritis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jconrel.2025.01.060",
+        "title": "Receptor-ligand interactions for optimized endocytosis in targeted therapies",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Ligand-conjugated oligonucleotides targeted to receptors on articular chondrocytes for cartilage delivery",
+      "Which receptors are overexpressed on osteoarthritic chondrocytes and exploited for targeted drug delivery?",
+      "Endocytosis trafficking and recycling of receptors in articular chondrocytes and implications for targeted delivery",
+      "CD44 hyaluronan receptor targeted delivery of siRNA or antisense oligonucleotides to chondrocytes",
+      "How do receptor abundance, internalization rate and recycling determine the potency of ligand-conjugated oligonucleotide therapeutics?",
+      "Cell surface receptor profiling of human articular chondrocytes identifies candidate targets for ligand-directed drug delivery",
+      "Transferrin receptor CD71 expression and iron uptake in articular chondrocytes in osteoarthritis",
+      "CD44 internalization and recycling after hyaluronan binding in chondrocytes and its consequences for intracellular delivery",
+      "Folate receptor expression on chondrocytes and folate-conjugated nanoparticles targeting arthritic joints",
+      "LRP1 and RAGE scavenger receptor expression and ligand endocytosis in articular chondrocytes",
+      "cRGD-functionalized MMP13-responsive micelles delivering siRNA to chondrocytes via integrin targeting",
+      "Receptor fate after endocytosis recycling versus lysosomal degradation determines efficiency of receptor-mediated drug conjugate delivery"
+    ],
+    "question": "If we want to target chondrocytes with ligand conjugated oligonucleotides, what receptors would hold more promise? To answer that, take into account receptor (over)expression in chondrocytes, and also receptor-ligando endocytosis, endossomal escape and receptor recycling.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/if-we-want-to-target-3ea62a4a"
+  },
   "/in-the-last-4-years-b00260f8": {
     "answered_at_utc": "2026-12-31T00:09:01.467Z",
     "first_seen_utc": "2026-12-31T00:11:41Z",
