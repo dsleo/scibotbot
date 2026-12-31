@@ -11909,6 +11909,96 @@
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-e3b896e9"
   },
+  "/verify-4-verbatim-claims-from-f45b7d2d": {
+    "answered_at_utc": "2026-12-31T20:24:56.806Z",
+    "first_seen_utc": "2026-12-31T20:26:25Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/nature10618",
+        "title": "Structure of full-length Drosophila cryptochrome",
+        "year": 2011
+      },
+      {
+        "doi": "10.1038/nature08719",
+        "title": "Animal cryptochromes mediate magnetoreception by an unconventional photochemical mechanism",
+        "year": 2010
+      },
+      {
+        "doi": "10.1073/pnas.1313336110",
+        "title": "Flavin reduction activates\n            Drosophila\n            cryptochrome",
+        "year": 2013
+      },
+      {
+        "doi": "10.1126/sciadv.aaw1531",
+        "title": "Photoactivation of\n            Drosophila melanogaster\n            cryptochrome through sequential conformational transitions",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/nature11995",
+        "title": "Updated structure of Drosophila cryptochrome",
+        "year": 2013
+      },
+      {
+        "doi": "10.1039/c8cp04671a",
+        "title": "The sacrificial inactivation of the blue-light photosensor cryptochrome from Drosophila melanogaster",
+        "year": 2018
+      },
+      {
+        "doi": "10.1039/c5cc06276d",
+        "title": "Discovery and functional analysis of a 4th electron-transferring tryptophan conserved exclusively in animal cryptochromes and (6-4) photolyases",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.bbrc.2014.07.038",
+        "title": "Evaluation of the steric impact of flavin adenine dinucleotide in Drosophila melanogaster cryptochrome function",
+        "year": 2014
+      },
+      {
+        "doi": "10.1074/jbc.m112.417725",
+        "title": "Variable Electron Transfer Pathways in an Amphibian Cryptochrome",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.jphotochem.2023.114946",
+        "title": "Mechanism of photoinduced electron transfer from tryptophanes to the excited isoalloxazine in animal-like cryptochrome from Chlamydomonas reinhardtii: Molecular dynamics simulation and molecular orbital studies",
+        "year": 2023
+      },
+      {
+        "doi": "10.3390/molecules25204810",
+        "title": "Regulatory Impact of the C-Terminal Tail on Charge Transfer Pathways in Drosophila Cryptochrome",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.str.2025.08.003",
+        "title": "Light-induced conformational switching and magnetic sensitivity of Drosophila cryptochrome",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.sbi.2023.102661",
+        "title": "Tracking the structural dynamics of proteins with time-resolved X-ray solution scattering",
+        "year": 2023
+      },
+      {
+        "doi": "10.1073/pnas.1606610113",
+        "title": "Changes in active site histidine hydrogen bonding trigger cryptochrome activation",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "Zoltowski 2011 structure of the Drosophila cryptochrome photolyase homology region crystal structure",
+      "Gegear 2010 cryptochrome mediates light-dependent magnetosensitivity in Drosophila",
+      "time-resolved x-ray solution scattering kinetics rate constants cryptochrome C-terminal tail release millisecond Berntsson",
+      "electron transfer to the adenine moiety of FAD from tryptophan Trp536 in Drosophila cryptochrome photoactivation",
+      "alternative electron transfer pathways in cryptochrome from tryptophan to the flavin adenine moiety besides the tryptophan triad",
+      "review of cryptochrome photoactivation from photon absorption to conformational change of the C-terminal tail in Drosophila"
+    ],
+    "question": "Verify 4 verbatim claims from Wang, Veglia, Zhong and Gao (2021, Sci. Adv., doi:10.1126/sciadv.abg3815; DO NOT open this OA article) against ONLY the cited full texts. Write UNREADABLE IN FULL if a full text is inaccessible; no abstracts. Rate Supported, Partially Supported, or Contradicted with quotes/numbers.\n\n1. Ref. 14 (Zoltowski 2011, doi:10.1038/nature10618): \"The initial structures of all three models were constructed using the crystal structure 4GU5 (14), which corresponds to the resting state of purified dCRY in vitro\"\nCheck which PDB ID Ref. 14 actually deposited (3TVS vs 4GU5) and whether 4GU5 appears in Ref. 14.\n\n2. Ref. 19 (Gegear 2010, doi:10.1038/nature08719): \"The ET reaction can also take place competitively from other sites, including the adenine (Ade) moiety of FAD and Trp536 in the CTT helix (19).\"\nCheck whether Ref. 19 discusses electron transfer from the adenine moiety of FAD or Trp536, or is an in vivo Drosophila/human CRY2 magnetosensitivity study.\n\n3. Ref. 11 (Vaidya 2013, doi:10.1073/pnas.1313336110): \"Upon illumination in the activated state, additional trypsin cleaving sites, including Arg354, Arg368, and Arg430, are observed experimentally (11)\"\nCheck exact light-dependent tryptic cleavage sites reported in Ref. 11.\n\n4. Ref. 13 (Berntsson 2019, doi:10.1126/sciadv.aaw1531): \"Applying transition state theory, we estimate that the half-life time (t1/2) of the CTT transition is about 0.3 to 11 ms, in accord with the recent observation of about 2.5 ms from time-resolved x-ray scattering experiments in solution (13).\"\nCheck exact kinetic time constant(s) reported for the conformational transition in Ref. 13.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-f45b7d2d"
+  },
   "/water-mite-diversity-in-norway-21d36d63": {
     "answered_at_utc": "2026-12-31T15:26:41.221Z",
     "first_seen_utc": "2026-12-31T15:35:13Z",
