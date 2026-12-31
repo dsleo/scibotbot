@@ -1324,6 +1324,74 @@
     ],
     "url": "https://sci-bot.ru/in-under-1200-words-in-02508df8"
   },
+  "/in-under-1200-words-in-371ac89b": {
+    "answered_at_utc": "2026-12-31T05:01:07.451Z",
+    "first_seen_utc": "2026-12-31T05:03:32Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/nchembio.452",
+        "title": "Dynamics connect substrate recognition to catalysis in protein kinase A",
+        "year": 2010
+      },
+      {
+        "doi": "10.1007/s12104-009-9154-8",
+        "title": "Backbone NMR resonance assignment of the catalytic subunit of cAMP-dependent protein kinase A in complex with AMP-PNP",
+        "year": 2009
+      },
+      {
+        "doi": "10.1073/pnas.1102701108",
+        "title": "Dynamically committed, uncommitted, and quenched states encoded in protein kinase A revealed by NMR spectroscopy",
+        "year": 2011
+      },
+      {
+        "doi": "10.1111/febs.12462",
+        "title": "Role of conformational entropy in the activity and regulation of the catalytic subunit of protein kinase <scp>A</scp>",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.str.2014.09.010",
+        "title": "Synchronous Opening and Closing Motions Are Essential for cAMP-Dependent Protein Kinase A Signaling",
+        "year": 2014
+      },
+      {
+        "doi": "10.1002/cbic.200400129",
+        "title": "NMR Backbone Assignment of a Protein Kinase Catalytic Domain by a Combination of Several Approaches: Application to the Catalytic Subunit of cAMP‐Dependent Protein Kinase",
+        "year": 2004
+      },
+      {
+        "doi": "10.1021/acs.biochem.5b00387",
+        "title": "Mapping the Hydrogen Bond Networks in the Catalytic Subunit of Protein Kinase A Using H/D Fractionation Factors",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.jmb.2012.05.021",
+        "title": "Role of N-Terminal Myristylation in the Structure and Regulation of cAMP-Dependent Protein Kinase",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.sbi.2024.102890",
+        "title": "Exploring the conformational landscape of protein kinases",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "NMR relaxation dynamics side chain methyl order parameters of a protein reported with assignment completeness and deposition codes",
+      "Backbone NMR resonance assignment of the catalytic subunit of cAMP-dependent protein kinase A",
+      "Masterson Veglia protein kinase A catalytic subunit conformational dynamics NMR relaxation C-helix activation",
+      "Crystal structure of the catalytic subunit of PKA bound to AMP-PNP and phospholamban substrate peptide deposited in the Protein Data Bank",
+      "protein kinase A catalytic subunit substrate complex crystal structure atomic coordinates deposited with accession code in the Protein Data Bank and NMR relaxation data deposition",
+      "Ternary complex crystal structure of PKA-C with AMP-PNP and phospholamban peptide deposited as PDB 3O7L contains two molecules in the asymmetric unit",
+      "methyl side-chain order parameters of protein kinase A catalytic subunit measured by NMR to quantify conformational entropy",
+      "PKA catalytic subunit crystal structure with AMP-PNP and phospholamban peptide has PDB accession code 3O7L"
+    ],
+    "question": "In under 1200 words, in 10.1038/nchembio.452, list residues for which dynamics/order parameters are reported, assignment completeness stated, deposition codes, with locations. State whether every residue with reported dynamics is within the stated assigned set. Quote exact residue numbers.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/in-under-1200-words-in-371ac89b"
+  },
   "/in-under-1200-words-in-a750ff8c": {
     "answered_at_utc": "2026-12-31T03:57:19.604Z",
     "first_seen_utc": "2026-12-31T04:02:58Z",
