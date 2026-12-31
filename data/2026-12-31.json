@@ -554,6 +554,72 @@
     ],
     "url": "https://sci-bot.ru/in-the-last-4-years-b00260f8"
   },
+  "/in-under-1200-words-in-02508df8": {
+    "answered_at_utc": "2026-12-31T01:35:24.579Z",
+    "first_seen_utc": "2026-12-31T01:42:11Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s10858-018-0165-6",
+        "title": "Simultaneous detection of intra- and inter-molecular paramagnetic relaxation enhancements in protein complexes",
+        "year": 2018
+      },
+      {
+        "doi": "10.1002/anie.201106190",
+        "title": "Noncovalent Dimerization of Ubiquitin",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.jmr.2008.07.022",
+        "title": "Spectroscopic labeling of A, S/T in the 1H–15N HSQC spectrum of uniformly (15N–13C) labeled proteins",
+        "year": 2008
+      },
+      {
+        "doi": "10.1002/cbic.201900146",
+        "title": "Artificially Linked Ubiquitin Dimers Characterised Structurally and Dynamically by NMR Spectroscopy",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s41598-019-56458-z",
+        "title": "Conformational and functional characterization of artificially conjugated non-canonical ubiquitin dimers",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.bpj.2014.11.2848",
+        "title": "The Association Landscape of Ubiquitin Dimerization",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.jmr.2006.10.003",
+        "title": "Practical aspects of 1H transverse paramagnetic relaxation enhancement measurements on macromolecules",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.dib.2016.02.003",
+        "title": "Ensemble structure description of Lys63-linked diubiquitin",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s10858-007-9185-3",
+        "title": "Carbonyl carbon label selective (CCLS) 1H–15N HSQC experiment for improved detection of backbone 13C–15N cross peaks in larger proteins",
+        "year": 2007
+      }
+    ],
+    "queries": [
+      "Protein concentration dimer population Kd determined by NMR for the article with DOI 10.1007/s10858-018-0165-6",
+      "Noncovalent dimerization of ubiquitin Liu 2012 NMR dimer population dissociation constant",
+      "Simultaneous detection of intra- and inter-molecular paramagnetic relaxation enhancements in protein complexes supplementary material Figure S3 ubiquitin concentration",
+      "Carbonyl carbon label selective CCLS 1H-15N HSQC experiment protein complexes Tonelli Markley Veglia",
+      "Practical aspects of 1H transverse paramagnetic relaxation enhancement measurements on macromolecules Iwahara Tang Clore 2007",
+      "Lys63-linked ubiquitin chain adopts multiple conformational states for specific target recognition Liu 2015 eLife"
+    ],
+    "question": "In under 1200 words, in 10.1007/s10858-018-0165-6, extract every protein concentration stated in Methods, Results, figures and supplement, plus dimer population percentages and Kd if given, with locations. Recompute dimer fraction at each stated concentration and check consistency. Quote exact numbers.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/in-under-1200-words-in-02508df8"
+  },
   "/in-under-1200-words-in-e72485c2": {
     "answered_at_utc": "2026-12-30T23:53:12.228Z",
     "first_seen_utc": "2026-12-31T00:01:40Z",
