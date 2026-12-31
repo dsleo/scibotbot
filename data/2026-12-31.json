@@ -3160,6 +3160,98 @@
     ],
     "url": "https://sci-bot.ru/give-me-some-examples-of-93e1e038"
   },
+  "/has-any-published-work-presented-053a1579": {
+    "answered_at_utc": "2026-12-31T13:50:07.481Z",
+    "first_seen_utc": "2026-12-31T13:54:35Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1109/iscas.2018.8351516",
+        "title": "A Low-Power Hardware Architecture for On-Line Supervised Learning in Multi-Layer Spiking Neural Networks",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/biocas.2017.8325230",
+        "title": "Algorithm and hardware design of discrete-time spiking neural networks based on back propagation with binary activations",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/isscc.2019.8662398",
+        "title": "7.6 A 65nm 236.5nJ/Classification Neuromorphic Processor with 7.5% Energy Overhead On-Chip Learning Using Direct Spike-Only Feedback",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/tvlsi.2023.3327417",
+        "title": "A 40-nm 1.89-pJ/SOP Scalable Convolutional Spiking Neural Network Learning Core With On-Chip Spatiotemporal Back-Propagation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/aicas48895.2020.9073856",
+        "title": "An error-propagation spiking neural network compatible with neuromorphic processors",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/jssc.2019.2942367",
+        "title": "A 65-nm Neuromorphic Image Classification Processor With Energy-Efficient Training Through Direct Spike-Only Feedback",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/tcsii.2023.3252501",
+        "title": "A 65 nm 12.92-nJ/Inference Mixed-Signal Neuromorphic Processor for Image Classification",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41467-024-53827-9",
+        "title": "The backpropagation algorithm implemented on spiking neuromorphic hardware",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/jetcas.2020.3040248",
+        "title": "On-Chip Error-Triggered Learning of Multi-Layer Memristive Spiking Neural Networks",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41928-023-01020-z",
+        "title": "A retrainable neuromorphic biosensor for on-chip learning and classification",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41467-025-61576-6",
+        "title": "A neuromorphic processor with on-chip learning for beyond-CMOS device integration",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/aicas57966.2023.10168620",
+        "title": "Neuromorphic analog circuits for robust on-chip always-on learning in spiking neural networks",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/jssc.2024.3451332",
+        "title": "A 4.69-TOPS/W Training, 2.34-μJ/Image Inference On-Chip Training Accelerator With Inference-Compatible Backpropagation and Design Space Exploration in 28-nm CMOS",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "multilayer spiking neural network chip with supervised on-chip learning in standard CMOS without memristors",
+      "digital synaptic weight storage few bits CMOS spiking neural network backpropagation error feedback hidden layer",
+      "spiking neural network processor with on-chip backpropagation training where error is propagated backward through the same synaptic array used for inference",
+      "SRAM-based digital weights on-chip supervised learning two-layer spiking neural network chip measured silicon 40nm",
+      "spiking neural network chip that reuses the forward synaptic array to propagate error backward to hidden layer with 4-bit digital weights measured chip",
+      "segregated dendrites spiking neural network on-chip learning direct feedback without backward weight matrix",
+      "three-layer spiking neural network processor on-chip supervised learning quantized 4-bit weights 28nm CMOS measurement MNIST backpropagation",
+      "spiking neural network training accelerator backward pass reuses forward weight memory transposed read low-bit quantized weights RTL simulation on-chip learning",
+      "digital spiking neural network on-chip learning chip with quantized weights and error backpropagation reusing inference synapses for the backward path 2024",
+      "standard CMOS digital neuromorphic chip with on-chip supervised backpropagation learning spiking neurons no emerging memory devices 2025 silicon measurement",
+      "neuromorphic chip on-chip learning where synaptic array is bidirectional error backpropagated through identical synapses with 2-bit or 3-bit weights fully digital",
+      "spiking neural network training chip with transposable weight SRAM read in reverse for error propagation on-chip learning 2024 2025 measurement MNIST accuracy",
+      "spiking neural network chip on-chip learning without separate error-path synapse array: error gradients computed by reading the feedforward weight memory backwards, low-bit weights, fabricated chip results"
+    ],
+    "question": "Has any published work presented a multilayer spiking neural network with supervised on-chip learning, implemented entirely in standard CMOS transistors (no memristors, RRAM, flash or floating-gate devices), in which the output error is sent back to the hidden layer through the same synapses used for inference and the weights are stored digitally with few bits? For each paper, give the title, year, DOI, number of trained layers, how the weight is stored, how the error reaches the hidden layer, and whether the result is measured silicon or simulation.",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/has-any-published-work-presented-053a1579"
+  },
   "/how-can-potential-adverse-effects-7e2d6ce5": {
     "answered_at_utc": "2026-12-31T10:44:14.097Z",
     "first_seen_utc": "2026-12-31T10:54:14Z",
