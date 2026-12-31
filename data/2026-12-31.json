@@ -11649,6 +11649,124 @@
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-3f635d9c"
   },
+  "/verify-4-verbatim-claims-from-8bed9b44": {
+    "answered_at_utc": "2026-12-31T20:28:13.169Z",
+    "first_seen_utc": "2026-12-31T20:36:24Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1002/prot.340080202",
+        "title": "Amphipathic helix motif: Classes and properties",
+        "year": 1990
+      },
+      {
+        "doi": "10.1021/bi026407t",
+        "title": "Comparable Levels of Ca-ATPase Inhibition by Phospholamban in Slow-Twitch Skeletal and Cardiac Sarcoplasmic Reticulum",
+        "year": 2002
+      },
+      {
+        "doi": "10.1021/bi7024194",
+        "title": "Structural Characterization of Ca2+-ATPase-Bound Phospholamban in Lipid Bilayers by Solid-State Nuclear Magnetic Resonance (NMR) Spectroscopy,",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/s0006-3495(90)82501-7",
+        "title": "Three-dimensional crystals of CaATPase from sarcoplasmic reticulum. Symmetry and molecular packing",
+        "year": 1990
+      },
+      {
+        "doi": "10.1073/pnas.0701016104",
+        "title": "Spectroscopic validation of the pentameric structure of phospholamban",
+        "year": 2007
+      },
+      {
+        "doi": "10.1073/pnas.1303006110",
+        "title": "Allosteric regulation of SERCA by phosphorylation-mediated conformational shift of phospholamban",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/s0006-3495(01)75748-7",
+        "title": "Locating Phospholamban in Co-Crystals with Ca2+-ATPase by Cryoelectron Microscopy",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/j.str.2013.09.008",
+        "title": "Structural Dynamics and Topology of Phosphorylated Phospholamban Homopentamer Reveal Its Role in the Regulation of Calcium Transport",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "Structures of the phospholamban pentamer and of the phospholamban-SERCA complex determined by solid-state NMR and cryo-EM",
+      "Allosteric regulation of SERCA by phosphorylation-mediated conformational shift of phospholamban domain Ia between A and B states",
+      "Cryo-electron microscopy of tubular crystals of sarcoplasmic reticulum Ca-ATPase bound to phospholamban reveals density for the inhibitory peptide",
+      "Cryo-EM structure of the human SERCA2a phospholamban complex in nanodiscs reveals how PLN inhibits the calcium pump"
+    ],
+    "question": "Verify 4 verbatim claims from Weber et al. (2021, eLife, doi:10.7554/eLife.66226; DO NOT open this OA article) against ONLY the cited full texts. Write UNREADABLE IN FULL if a full text is inaccessible; no abstracts. Rate Supported, Partially Supported, or Contradicted with quotes/numbers.\n\n1. Ref. 88 (Segrest 1990, doi:10.1002/prot.340080202): \"several structural studies of PLN free and bound to SERCA (88; 47; 53)\"\nCheck whether Ref. 88 is a structural study of PLN free or bound to SERCA, or instead a classification of amphipathic helices in apolipoproteins.\n\n2. Ref. 30 (Ferrington 2002, doi:10.1021/bi026407t): \"In cardiomyocytes, PLN is expressed in fourfold molar excess of SERCA, suggesting that this endogenous regulator is permanently bound to the enzyme in a 1:1 stoichiometric ratio (30).\"\nCheck exact PLN-to-SERCA molar ratio and tissue/species reported in Ref. 30.\n\n3. Ref. 89 (Seidel 2008, doi:10.1021/bi7024194): \"Upon binding SERCA, domain Ia transitions to a more rigid and non-inhibitory bound (B) state, becoming more populated upon phosphorylation (89; 41).\"\nCheck whether Ref. 89 includes SERCA or defines a non-inhibitory bound (B) state of domain Ia.\n\n4. Ref. 94 (Stokes 1990, doi:10.1016/S0006-3495(90)82501-7): \"Both unphosphorylated and phosphorylated (pPLN) variants of PLN were expressed recombinantly, while SERCA was purified from mammalian tissues (94).\"\nCheck whether Ref. 94 describes a SERCA purification protocol from mammalian tissue or cryo-EM of tubular Ca-ATPase crystals.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-8bed9b44"
+  },
+  "/verify-4-verbatim-claims-from-a49580b6": {
+    "answered_at_utc": "2026-12-31T20:32:26.775Z",
+    "first_seen_utc": "2026-12-31T20:36:24Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1073/pnas.0502066102",
+        "title": "Amyloid ion channels: A common structural link for protein-misfolding disease",
+        "year": 2005
+      },
+      {
+        "doi": "10.1021/ja710484d",
+        "title": "Amyloid Fiber Formation and Membrane Disruption are Separate Processes Localized in Two Distinct Regions of IAPP, the Type-2-Diabetes-Related Peptide",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/0006-291x(80)90695-6",
+        "title": "A two-dimensional nuclear Overhauser enhancement (2D NOE) experiment for the elucidation of complete proton-proton cross-relaxation networks in biological macromolecules",
+        "year": 1980
+      },
+      {
+        "doi": "10.1002/bip.10305",
+        "title": "Conformational preferences of the amylin nucleation site in SDS micelles: An NMR study",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/0022-2364(83)90226-3",
+        "title": "Coherence transfer by isotropic mixing: Application to proton correlation spectroscopy",
+        "year": 1983
+      },
+      {
+        "doi": "10.1016/s1090-7807(02)00014-9",
+        "title": "The Xplor-NIH NMR molecular structure determination package",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/j.jmb.2004.06.086",
+        "title": "Phospholipid Catalysis of Diabetic Amyloid Assembly",
+        "year": 2004
+      },
+      {
+        "doi": "10.1073/pnas.0708354105",
+        "title": "Membrane damage by human islet amyloid polypeptide through fibril growth at the membrane",
+        "year": 2008
+      }
+    ],
+    "queries": [
+      "Homonuclear Hartmann-Hahn spectroscopy TOCSY total correlation spectroscopy original development for protein resonance assignment",
+      "The XPLOR-NIH NMR molecular structure determination package with simulated annealing and NOE distance restraints",
+      "high-resolution structure of human islet amyloid polypeptide bound to lipid membranes determined by solid-state NMR",
+      "lipid membranes accelerate amyloid fibril formation of islet amyloid polypeptide by catalyzing nucleation",
+      "atomic force microscopy imaging of amyloid beta protein ion channels in planar lipid bilayers single channel conductance"
+    ],
+    "question": "Verify 4 verbatim claims from Nanga et al. (2008, Biochemistry, doi:10.1021/bi8014357; DO NOT open this OA article) against ONLY the cited full texts. Write UNREADABLE IN FULL if a full text is inaccessible; no abstracts. Rate Supported, Partially Supported, or Contradicted with quotes/numbers.\n\n1. Ref. 6 (Quist 2005, doi:10.1073/pnas.0502066102): \"All assigned NOEs were then converted into distances and modeled using the classical simulated annealing protocol built in XPLOR-NIH (6).\"\nCheck whether Ref. 6 describes XPLOR-NIH simulated annealing or instead describes AFM imaging of amyloid ion channels.\n\n2. Ref. 12 (Brender 2008, doi:10.1021/ja710484d): \"While binding to membranes accelerates amyloid formation for full-length hIAPP, human IAPP1-19 is conformationally stable when bound to POPG membranes, maintaining the same alpha-helical conformation for at least 13 days (12).\"\nCheck whether Ref. 12 reports alpha-helical stability of hIAPP1-19 on POPG membranes for at least 13 days.\n\n3. Ref. 32 (Kumar 1980, doi:10.1016/0006-291x(80)90695-6): \"Complete assignments of the side chain and backbone resonances were obtained using 2D 1H-1H TOCSY (with a 70 ms mixing time) and 2D 1H-1H NOESY (with 100 and 300 ms mixing times) experiments (32).\"\nCheck whether Ref. 32 (1980) describes 2D TOCSY or only 2D NOESY.\n\n4. Ref. 46 (Mascioni 2003, doi:10.1002/bip.10305): \"the only available high-resolution structure of membrane IAPP is for the 20-29 fragment in sodium dodecyl sulfate (SDS) micelles (46).\"\nCheck whether Ref. 46 solves an NMR structure of the IAPP 20-29 fragment in SDS micelles.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-a49580b6"
+  },
   "/verify-4-verbatim-claims-from-c21f948f": {
     "answered_at_utc": "2026-12-31T03:24:32.014Z",
     "first_seen_utc": "2026-12-31T03:32:40Z",
