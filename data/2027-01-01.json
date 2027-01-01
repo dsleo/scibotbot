@@ -3861,6 +3861,101 @@
     ],
     "url": "https://sci-bot.ru/typology-of-educational-asdministration-theories-d83b9791"
   },
+  "/umbral-segn-costo-de-decidir-0f78725f": {
+    "answered_at_utc": "2027-01-01T06:31:19.854Z",
+    "first_seen_utc": "2027-01-01T06:38:54Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/j.econlet.2012.12.030",
+        "title": "On policymakers’ loss functions and the evaluation of early warning systems",
+        "year": 2013
+      },
+      {
+        "doi": "10.1111/j.1539-6924.1986.tb00210.x",
+        "title": "Warning Systems in Risk Management",
+        "year": 1986
+      },
+      {
+        "doi": "10.1016/j.ijforecast.2023.01.001",
+        "title": "A review and comparison of conflict early warning systems",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/01436597.2010.542967",
+        "title": "Humanitarian Early Warning Systems: myth and reality",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.ijdrr.2020.101534",
+        "title": "Cost-benefit analysis of flood early warning system in the Karnali River Basin of Nepal",
+        "year": 2020
+      },
+      {
+        "doi": "10.1175/1520-0493(1977)105<0803:tvocca>2.0.co;2",
+        "title": "The Value of Climatological, Categorical and Probabilistic Forecasts in the Cost-Loss Ratio Situation",
+        "year": 1977
+      },
+      {
+        "doi": "10.1016/j.ejor.2011.10.050",
+        "title": "A model evaluating effect of disaster warning issuance conditions on “cry wolf syndrome” in the case of a landslide",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.wace.2018.03.006",
+        "title": "Bridging forecast verification and humanitarian decisions: A valuation approach for setting up action-oriented early warnings",
+        "year": 2020
+      },
+      {
+        "doi": "10.5194/hess-20-3549-2016",
+        "title": "Action-based flood forecasting for triggering humanitarian action",
+        "year": 2016
+      },
+      {
+        "doi": "10.1111/disa.12654",
+        "title": "Possibilities and limitations of anticipatory action in complex crises: acting in advance of flooding in South Sudan",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/13698249.2023.2185377",
+        "title": "Early Warning and Predictive Analytic Systems in Conflict Contexts: Insights from the Field",
+        "year": 2023
+      },
+      {
+        "doi": "10.5194/nhess-15-895-2015",
+        "title": "Forecast-based financing: an approach for catalyzing humanitarian action based on extreme weather and climate forecasts",
+        "year": 2015
+      },
+      {
+        "doi": "10.1175/1520-0493(1976)104<1058:dmmitc>2.0.co;2",
+        "title": "Decision-Making Models in the Cost-Loss Ratio Situation and Measures of the Value of Probability Forecasts",
+        "year": 1976
+      },
+      {
+        "doi": "10.1111/j.1468-2486.2010.00960.x",
+        "title": "Recasting the Warning-Response Problem: Persuasion and Preventive Policy1",
+        "year": 2010
+      }
+    ],
+    "queries": [
+      "How does the cost-loss decision model determine the optimal probability threshold for acting on early warnings?",
+      "Cost-loss ratio decision threshold for early warning of violent conflict and humanitarian emergencies",
+      "The relative operating characteristic and the value of forecasts in cost-loss decision problems with multiple cost ratios",
+      "How do users choose probability thresholds when acting on probabilistic hazard warnings given their cost-loss ratio?",
+      "Economic value of ensemble weather forecasts measured with the cost-loss ratio and the relative operating characteristic",
+      "Cost-benefit analysis of flood early warning systems using cost-loss ratios to set warning thresholds",
+      "The cry wolf problem: false alarms erode credibility and response to early warnings in disaster and conflict settings",
+      "How should anticipatory humanitarian action set trigger thresholds for forecast-based financing given false alarm and missed event costs?",
+      "The optimal decision rule says to act when the forecast probability exceeds the cost of action divided by the potential loss",
+      "Why do policymakers fail to act on conflict early warnings and what determines the threshold for preventive action"
+    ],
+    "question": "Umbral según costo de decidir (\"cost-loss\" OR \"decision threshold\") AND \"early warning\" AND (policy OR conflict OR humanitarian)",
+    "topics": [
+      "Economics",
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/umbral-segn-costo-de-decidir-0f78725f"
+  },
   "/valor-econmico-de-anticipar-corporate-fd6ed7e8": {
     "answered_at_utc": "2027-01-01T00:40:03.223Z",
     "first_seen_utc": "2027-01-01T00:47:23Z",
