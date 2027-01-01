@@ -8660,6 +8660,75 @@
     ],
     "url": "https://sci-bot.ru/valor-econmico-de-anticipar-corporate-fd6ed7e8"
   },
+  "/verify-4-verbatim-claims-from-22735b1c": {
+    "answered_at_utc": "2027-01-01T14:55:21.049Z",
+    "first_seen_utc": "2027-01-01T15:03:01Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.4049/jimmunol.166.10.6341",
+        "title": "Identification of a Selective Nonpeptide Antagonist of the Anaphylatoxin C3a Receptor That Demonstrates Antiinflammatory Activity in Animal Models",
+        "year": 2001
+      },
+      {
+        "doi": "10.1074/jbc.m509122200",
+        "title": "A Prohormone Convertase Cleavage Site within a Predicted α-Helix Mediates Sorting of the Neuronal and Endocrine Polypeptide VGF into the Regulated Secretory Pathway",
+        "year": 2005
+      },
+      {
+        "doi": "10.1038/nmeth.2324",
+        "title": "A pharmacological organization of G protein–coupled receptors",
+        "year": 2013
+      },
+      {
+        "doi": "10.1042/bj20111165",
+        "title": "Characterization of a novel peripheral pro-lipolytic mechanism in mice: role of VGF-derived peptide TLQP-21",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.imlet.2005.03.003",
+        "title": "The C3a receptor antagonist SB 290157 has agonist activity",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.jbc.2023.105549",
+        "title": "Functional profiling of the G protein-coupled receptor C3aR1 reveals ligand-mediated biased agonism",
+        "year": 2024
+      },
+      {
+        "doi": "10.3390/ijms21010130",
+        "title": "TLQP-21, A VGF-Derived Peptide Endowed of Endocrine and Extraendocrine Properties: Focus on In Vitro Calcium Signaling",
+        "year": 2019
+      },
+      {
+        "doi": "10.1074/jbc.m113.497214",
+        "title": "Identification of the C3a Receptor (C3AR1) as the Target of the VGF-derived Peptide TLQP-21 in Rodent Cells",
+        "year": 2013
+      },
+      {
+        "doi": "10.3389/fphar.2017.00167",
+        "title": "Pharmacological and Biochemical Characterization of TLQP-21 Activation of a Binding Site on CHO Cells",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/nsmb.3014",
+        "title": "PRESTO-Tango as an open-source resource for interrogation of the druggable human GPCRome",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "SB290157 is a partial agonist of the C3a receptor and its antagonist activity is limited",
+      "PRESTO-Tango a resource for rapid and comprehensive GPCR drug discovery using HTLA cells beta-arrestin recruitment",
+      "TLQP-21 is an agonist of the complement C3a receptor 1 identified by beta-arrestin recruitment screening",
+      "What is the molecular identity of the TLQP-21 peptide receptor and does TLQP-21 act through C3aR1",
+      "PRESTO-Tango open-source resource interrogation druggable human GPCRome Tango beta-arrestin HTLA cell line"
+    ],
+    "question": "Verify 4 verbatim claims from Cero et al. (2014, Structure, doi:10.1016/j.str.2014.10.001; DO NOT open this OA article) against ONLY the cited full texts. Write UNREADABLE IN FULL if a full text is inaccessible; no abstracts. Rate Supported, Partially Supported, or Contradicted with quotes/numbers.\n1. Ref. 3 (Ames 2001, doi:10.4049/jimmunol.166.10.6341): \"To test the binding specificity of the TLQP-21 for the C3aR1 receptor, we carried out the same reaction in the presence of SB290157, a well-documented C3aR1 antagonist (Ames et al., 2001).\" Check whether Ref. 3 characterizes SB290157 as a selective C3aR antagonist (and whether any partial agonist activity is noted).\n2. Ref. 18 (Garcia 2005, doi:10.1074/jbc.M509122200): \"Secondary structure predictions showed that the TLQP-21 sequence has a low propensity to form a well-order alpha-helix (Garcia et al., 2005) (Figure S2).\" Check whether Ref. 18 predicts secondary structure of TLQP-21 specifically, or studies a different VGF/prohormone convertase cleavage site.\n3. Ref. 30 (Lin 2013, doi:10.1038/nmeth.2324): \"To provide additional evidence that TLQP-21 targets the C3aR1, we used a beta-arrestin recruitment assay in HTLA cells transfected with the C3aR1 receptor (Lin et al., 2013).\" Check whether Ref. 30 describes a beta-arrestin recruitment assay in HTLA cells, or instead describes a computational/pharmacological GPCR classification.\n4. Ref. 40 (Possenti 2012, doi:10.1042/BJ20111165): \"In contrast, we found that the R21A mutant does not potentiate isoproterenol-induced lipolysis (Figure 5B) or AMPK phosphorylation (Possenti et al., 2012) (Figure S6).\" Check whether Ref. 40 links TLQP-21 lipolytic signaling to AMPK phosphorylation.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-22735b1c"
+  },
   "/verify-4-verbatim-claims-from-4e4130b8": {
     "answered_at_utc": "2027-01-01T11:31:53.721Z",
     "first_seen_utc": "2027-01-01T11:39:50Z",
