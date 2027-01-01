@@ -1,4 +1,96 @@
 {
+  "/22-maac-configuration-and-operating-c541a997": {
+    "answered_at_utc": "2027-01-01T08:20:57.713Z",
+    "first_seen_utc": "2027-01-01T08:29:23Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.scitotenv.2023.168671",
+        "title": "Application of roadside air purifiers in urban street canyons: A pilot-scale study in Hong Kong",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11270-023-06591-3",
+        "title": "Numerical Simulation and Optimisation of a New Air Purification System Based on CFD",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.atmosenv.2008.02.011",
+        "title": "Ultrafine particle removal and generation by portable air cleaners",
+        "year": 2008
+      },
+      {
+        "doi": "10.1007/s41810-023-00182-9",
+        "title": "A Comparative Assessment of the Some Commercially Available Portable Bipolar Air Ionizers Particulate Pollutants (PM2.5, PM10) Removal Efficacies and Potential Byproduct Ozone Emission",
+        "year": 2023
+      },
+      {
+        "doi": "10.1021/acs.est.5b00974",
+        "title": "Ionizer Assisted Air Filtration for Collection of Submicron and Ultrafine Particles—Evaluation of Long-Term Performance and Influencing Factors",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.powtec.2016.06.044",
+        "title": "Relationship between particle charge and electrostatic enhancement of filter performance",
+        "year": 2016
+      },
+      {
+        "doi": "10.1111/ina.12194",
+        "title": "Primary and secondary consequences of indoor air cleaners",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.scs.2017.04.011",
+        "title": "A review of air filtration technologies for sustainable and healthy building ventilation",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.scitotenv.2023.168786",
+        "title": "A systematic review and meta-analysis of field studies of portable air cleaners: Performance, user behavior, and by-product emissions",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.buildenv.2016.11.001",
+        "title": "Impact of dust loading on long term portable air cleaner performance",
+        "year": 2017
+      },
+      {
+        "doi": "10.1039/d2va00206j",
+        "title": "Factors affecting real-world applications of HEPA purifiers in improving indoor air quality",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/23744731.2018.1493310",
+        "title": "Numerical evaluation of the effect of air distribution system and location on performance of a portable air cleaner",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/ieecon60677.2024.10537840",
+        "title": "Development and Evaluation of the Efficiency of a Stainless Steel Electrostatic Outdoor Air Purifier",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "mobile air cleaning devices for outdoor ambient air purification in urban street environments",
+      "hybrid ionization and filtration air purifier particle removal efficiency clean air delivery rate",
+      "computational fluid dynamics simulation of air purifier discharge jet and pollutant dispersion in the breathing zone of urban street canyon",
+      "ozone generation and secondary byproducts from negative ion generators and bipolar ionization air cleaners",
+      "field measurement of a mobile air cleaner in a pedestrian street reducing PM10 and PM2.5 concentrations near breathing height",
+      "large-scale outdoor air purification tower performance evaluation for removing particulate matter in urban air",
+      "particle pre-charging by ionizer improves fibrous filter capture efficiency and reduces pressure drop",
+      "theoretical upper limit of outdoor air cleaning device effectiveness governed by atmospheric dilution and pollutant inflow rate",
+      "review of air cleaning technologies in buildings performance energy use and byproduct formation ozone secondary pollutants",
+      "CFD simulation of a jet discharged into crosswind with multiple outlets trajectory dilution and momentum decay",
+      "outdoor air purifier effectiveness depends on wind speed device airflow rate and distance from the source in field studies",
+      "filter dust loading increases pressure drop and reduces airflow of an air purifier causing CADR degradation over time",
+      "numerical and experimental evaluation of effective purification zone of an outdoor air purifier in a pedestrian area with multiple discharge outlets"
+    ],
+    "question": "2.2. maAC configuration and operating principle\nThe maAC is a custom-built mobile hybrid ambient air purification device comprising an ionization unit (IU), a filtration unit (FU), electric axial-flow fans and a fan-control unit. Ambient air is drawn through the device, treated by the hybrid purification train and discharged through eight radially arranged fan outlets. The overall device height was approximately 3 m. A vertical chimney formed the intake section, while the eight outlets were arranged around the device at approximately 1.5 m above ground level, corresponding to a nominal breathing-height plane. The outlets provided nominally 360° horizontal discharge through an octagonal arrangement.\nThe nominal total discharge flow rate was 9600 m³ h−1. The presentation reports a fan outlet velocity of 10 m s−1 for the CFD configuration (PDF pp. 4–5), whereas the accompanying study description gives 8.75 m s−1 per outlet. This discrepancy must be reconciled using the actual fan curve, measured flow rate and CFD boundary-condition file. The device-level standalone contributions reported in the presentation were greater than 65% for the filtration unit and 20–30% for the ionization unit (PDF p. 3). These values describe component-level performance and must not be conflated with the environmental PM reduction measured outside the device.",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/22-maac-configuration-and-operating-c541a997"
+  },
   "/a-defense-of-israel-65d5fb98": {
     "answered_at_utc": "2027-01-01T01:36:59.787Z",
     "first_seen_utc": "2027-01-01T01:37:43Z",
@@ -5105,6 +5197,71 @@
       "Economics"
     ],
     "url": "https://sci-bot.ru/valor-econmico-de-anticipar-corporate-fd6ed7e8"
+  },
+  "/verify-4-verbatim-claims-from-cbd95955": {
+    "answered_at_utc": "2027-01-01T08:28:36.271Z",
+    "first_seen_utc": "2027-01-01T08:29:23Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s10858-006-9070-5",
+        "title": "Magic-angle spinning solid-state NMR of a 144 kDa membrane protein complex: E. coli cytochrome bo3 oxidase",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.bbamem.2011.07.040",
+        "title": "Probing ground and excited states of phospholamban in model and native lipid membranes by magic angle spinning NMR spectroscopy",
+        "year": 2012
+      },
+      {
+        "doi": "10.1111/j.1399-3011.1986.tb01034.x",
+        "title": "Rapid and efficient method for the preparation of Fmoc‐amino acids starting from 9‐fluorenylmethanol",
+        "year": 1986
+      },
+      {
+        "doi": "10.1006/jmra.1996.0123",
+        "title": "High-Resolution1H Multiple-Quantum Spectra in Solids with Strong Dipolar Interactions",
+        "year": 1996
+      },
+      {
+        "doi": "10.1039/b920844e",
+        "title": "Improving the quality of 2D solid-state NMR spectra of microcrystalline proteins by covariance analysis",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.jmr.2013.11.018",
+        "title": "Covariance spectroscopy in high-resolution multi-dimensional solid-state NMR",
+        "year": 2014
+      },
+      {
+        "doi": "10.1021/bi060728d",
+        "title": "Two-Dimensional Solid-State NMR Reveals Two Topologies of Sarcolipin in Oriented Lipid Bilayers",
+        "year": 2006
+      },
+      {
+        "doi": "10.1063/1.476288",
+        "title": "Multiple quantum filtering and spin exchange in solid state nuclear magnetic resonance",
+        "year": 1998
+      },
+      {
+        "doi": "10.3762/bjoc.4.35",
+        "title": "A practical synthesis of the 13C/15N-labelled tripeptide N-formyl-Met-Leu-Phe, useful as a reference in solid-state NMR spectroscopy",
+        "year": 2008
+      }
+    ],
+    "queries": [
+      "Statistical covariance processing improves resolution of solid-state NMR spectra of microcrystalline proteins",
+      "Sarcolipin solid-state NMR resonance assignment challenge due to spectral overlap using selectively labeled samples",
+      "Sarcolipin structure and dynamics in lipid membranes studied by solid-state NMR spectroscopy",
+      "Transverse relaxation T2 filtering of proton multiple-quantum coherences in solid-state NMR of strongly dipolar coupled spins",
+      "Solid-state NMR of a crystallized short model tetrapeptide NAVL synthesized by Fmoc chemistry for sensitivity enhancement"
+    ],
+    "question": "Verify 4 verbatim claims from Manu, Olivieri and Veglia (2019, Sci. Rep., doi:10.1038/s41598-019-44461-3; DO NOT open this OA article) against ONLY the cited full texts. Write UNREADABLE IN FULL if a full text is inaccessible; no abstracts. Rate Supported, Partially Supported, or Contradicted with quotes/numbers.\n1. Ref. 37 (Frericks 2006, doi:10.1007/s10858-006-9070-5): \"Nonetheless, covariance processing improved dramatically the quality of the spectra of microcrystalline protein preparations [12] and large membrane proteins [37].\" Check whether Ref. 37 uses covariance processing at all, or only standard Fourier transform MAS ssNMR of cytochrome bo3 oxidase.\n2. Ref. 22 (Gustavsson 2011, doi:10.1016/j.bbamem.2011.07.040): \"Due to the severe overlap or missing peaks, the resonance assignment of SLN has been challenging in spite of its small size and required several selectively labeled samples [22].\" Check whether Ref. 22 studies sarcolipin (SLN) resonance assignment, or instead studies phospholamban (PLN).\n3. Ref. 40 (Ten Kortenaar 1986, doi:10.1111/j.1399-3011.1986.tb01034.x): \"The NAVL sample was synthesized and crystallized according to the preparations reported by Tenkortenaar et al. [40].\" Check whether Ref. 40 describes synthesis and crystallization of the NAVL dipeptide, or only preparation of Fmoc-amino acids.\n4. Ref. 34 (Ding 1996, doi:10.1006/jmra.1996.0123): \"Ding et al. [34] performed T2 based filtering of multiple-quantum spectra in solids with strong dipolar interactions.\" Check whether Ref. 34 performs T2-based filtering of multiple-quantum spectra in solids.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-cbd95955"
   },
   "/voici-une-liste-dee-champignons-9d277978": {
     "answered_at_utc": "2027-01-01T07:36:37.294Z",
