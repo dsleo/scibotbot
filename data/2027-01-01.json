@@ -1949,6 +1949,264 @@
     ],
     "url": "https://sci-bot.ru/in-under-1200-words-in-d8d23b84"
   },
+  "/in-under-1200-words-using-af0d91b8": {
+    "answered_at_utc": "2027-01-01T04:59:08.986Z",
+    "first_seen_utc": "2027-01-01T04:59:51Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1073/pnas.1016535108",
+        "title": "Structural topology of phospholamban pentamer in lipid bilayers by a hybrid solution and solid-state NMR method",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.str.2013.09.008",
+        "title": "Structural Dynamics and Topology of Phosphorylated Phospholamban Homopentamer Reveal Its Role in the Regulation of Calcium Transport",
+        "year": 2013
+      },
+      {
+        "doi": "10.1110/ps.072977707",
+        "title": "The structural topology of wild‐type phospholamban in oriented lipid bilayers using 15N solid‐state NMR spectroscopy",
+        "year": 2007
+      },
+      {
+        "doi": "10.1021/bi0607610",
+        "title": "Structural Dynamics and Topology of Phospholamban in Oriented Lipid Bilayers Using Multidimensional Solid-State NMR",
+        "year": 2006
+      },
+      {
+        "doi": "10.1038/srep23063",
+        "title": "Accurate Determination of Conformational Transitions in Oligomeric Membrane Proteins",
+        "year": 2016
+      },
+      {
+        "doi": "10.1073/pnas.0904290106",
+        "title": "Structure and topology of monomeric phospholamban in lipid membranes determined by a hybrid solution and solid-state NMR approach",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.bpj.2010.12.3667",
+        "title": "On the Treatment of Dynamics During Combined 2H GALA and 15N/1H PISEMA Analysis of Transmembrane Peptide Tilt using Solid-State NMR Data",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.bpj.2008.12.3950",
+        "title": "Influence of Whole-Body Dynamics on 15N PISEMA NMR Spectra of Membrane Proteins: A Theoretical Analysis",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.str.2008.02.018",
+        "title": "Transmembrane Helix Uniformity Examined by Spectral Mapping of Torsion Angles",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.ijbiomac.2022.10.164",
+        "title": "Effects of membrane lipids on phospholamban pentameric channel structure and ion transportation mechanisms",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jmb.2005.05.004",
+        "title": "Tilt Angle of a Trans-membrane Helix is Determined by Hydrophobic Mismatch",
+        "year": 2005
+      }
+    ],
+    "queries": [
+      "helix tilt and azimuthal rotation angle of phospholamban pentamer transmembrane domain determined by PISEMA solid-state NMR in lipid bilayers",
+      "refinement of phospholamban pentamer structure in lipid bilayers with orientational restraints and tilt angle error estimation",
+      "spectroscopic validation of the pentameric structure of phospholamban orientation of transmembrane helices in lipid bilayers",
+      "how accurately can helix tilt and rotation angles be determined from 15N chemical shift anisotropy and 1H-15N dipolar coupling restraints in oriented solid-state NMR",
+      "phospholamban pentamer structural restraints summary number of dipolar couplings and chemical shift restraints used in structure calculation tilt angle 13 degrees",
+      "review of phospholamban structural models pinwheel topology pentamer transmembrane helix tilt angle comparison of NMR structures",
+      "phosphorylated phospholamban pentamer PDB 2M3B transmembrane tilt angle rotation angle values compared with nonphosphorylated 2KYV"
+    ],
+    "question": "In under 1200 words, using 10.1073/pnas.1016535108 and 10.1016/j.str.2013.09.008, extract pentamer tilt/rotation angles with errors or absence of errors, restraint types/counts and locations from each. Assess what tilt uncertainty the reported restraints support. Quote exact numbers.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/in-under-1200-words-using-af0d91b8"
+  },
+  "/list-all-randomized-controlled-trials-5892b2bf": {
+    "answered_at_utc": "2027-01-01T04:48:28.028Z",
+    "first_seen_utc": "2027-01-01T04:59:51Z",
+    "lang": "zh",
+    "papers": [
+      {
+        "doi": "10.1002/bjs.4801",
+        "title": "Randomized clinical trial comparing radioisotope occult lesion localization and wire-guided excision for biopsy of occult breast lesions",
+        "year": 2004
+      },
+      {
+        "doi": "10.1590/s1807-59322011000600014",
+        "title": "Radioguided occult lesion localization versus wire-guided localization for non-palpable breast lesions: randomized controlled trial",
+        "year": 2011
+      },
+      {
+        "doi": "10.1001/jamasurg.2023.6520",
+        "title": "Magnetic Seed vs Guidewire Breast Cancer Localization With Magnetic Lymph Node Detection",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ejso.2013.07.211",
+        "title": "Systematic review and meta-analysis of radio-guided versus wire-guided localization in the treatment of non-palpable breast cancers",
+        "year": 2013
+      },
+      {
+        "doi": "10.1002/jso.23785",
+        "title": "Heading toward radioactive seed localization in non-palpable breast cancer surgery? A meta-analysis",
+        "year": 2014
+      },
+      {
+        "doi": "10.1093/jbi/wbab061",
+        "title": "Image-guided Localization Techniques for Nonpalpable Breast Lesions: An Opportunity for Multidisciplinary Patient-centered Care",
+        "year": 2021
+      },
+      {
+        "doi": "10.1245/s10434-011-2018-3",
+        "title": "Salvage Treatment for Isolated Regional Failure of Nasopharyngeal Carcinoma after Primary Radiotherapy",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.breast.2025.104430",
+        "title": "Innovations in the localization techniques for non-palpable breast lesions: Make invisible visible",
+        "year": 2025
+      },
+      {
+        "doi": "10.1002/jso.23016",
+        "title": "Comparison of radioguided occult lesion localization (ROLL) and wire localization for non‐palpable breast cancers: A meta‐analysis",
+        "year": 2011
+      },
+      {
+        "doi": "10.2214/ajr.08.2005",
+        "title": "Radioguided Localization of Nonpalpable Breast Cancer Lesions: Randomized Comparison With Wire Localization in Patients Undergoing Conservative Surgery and Sentinel Node Biopsy",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.ijsu.2008.12.010",
+        "title": "Radio-guided occult lesion localization versus wire-guided localization in non-palpable breast lesions",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.jamcollsurg.2007.06.013",
+        "title": "Have Surgical Outcomes of Pathologic T4 Esophageal Squamous Cell Carcinoma Really Improved? Analysis of 268 Cases During 45 Years of Experience",
+        "year": 2008
+      },
+      {
+        "doi": "10.1046/j.1365-2168.1999.01078.x",
+        "title": "Comparison of radioguided excision with wire localization of occult breast lesions",
+        "year": 1999
+      },
+      {
+        "doi": "10.1002/jso.20880",
+        "title": "Radioguided occult lesion localization (ROLL) versus wire‐guided lumpectomy for non‐palpable breast lesions: A randomized prospective evaluation",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.amjsurg.2014.05.030",
+        "title": "A cosmesis outcome substudy in a prospective, randomized trial comparing radioguided seed localization with standard wire localization for nonpalpable, invasive, and in situ breast carcinomas",
+        "year": 2014
+      },
+      {
+        "doi": "10.1245/s10434-011-1697-0",
+        "title": "Selective Organ Preservation in Operable Locally Advanced Head and Neck Squamous Cell Carcinomas Guided by Primary Site Restaging Biopsy: Long-Term Results of Two Sequential Brown University Oncology Group Chemoradiotherapy Studies",
+        "year": 2011
+      },
+      {
+        "doi": "10.1097/sla.0000000000002101",
+        "title": "Radioactive Seed Localization or Wire-guided Localization of Nonpalpable Invasive and In Situ Breast Cancer",
+        "year": 2017
+      },
+      {
+        "doi": "10.1177/0300060519896707",
+        "title": "Intraoperative ultrasound-guided lumpectomy versus wire-guided excision for nonpalpable breast cancer",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.clbc.2015.09.001",
+        "title": "Ultrasound-Guided Versus Wire-Guided Breast-Conserving Surgery for Nonpalpable Breast Cancer",
+        "year": 2016
+      },
+      {
+        "doi": "10.1111/tbj.13207",
+        "title": "Indocyanine green fluorescence-guided lumpectomy of nonpalpable breast cancer versus wire-guided excision: A randomized clinical trial",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.amjsurg.2006.06.012",
+        "title": "Prospective randomized study comparing cryo-assisted and needle-wire localization of ultrasound-visible breast tumors",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/s0959-8049(20)30852-2",
+        "title": "Nonradioactive surgical guidance with radiofrequency identification technology for locating nonpalpable breast lesions; Initial experiences of the RFID Localizer I Trial",
+        "year": 2020
+      },
+      {
+        "doi": "10.1093/bjs/znae007",
+        "title": "Wire- and radiofrequency identification tag-guided localization of impalpable breast lesions: iBRA-NET localization study",
+        "year": 2024
+      },
+      {
+        "doi": "10.1002/jmrs.687",
+        "title": "Localisation accuracy with iodine‐125 seed versus wire guidance for breast cancer surgery",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/tbj.12854",
+        "title": "Bracketed radioactive seed localization vs bracketed wire-localization in breast surgery",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s10549-012-2229-8",
+        "title": "GSK3β and cyclin D1 expression predicts outcome in early breast cancer patients",
+        "year": 2012
+      },
+      {
+        "doi": "10.1097/md.0000000000009340",
+        "title": "Comparison of outcomes of surgeon-performed intraoperative ultrasonography-guided wire localization and preoperative wire localization in nonpalpable breast cancer patients undergoing breast-conserving surgery",
+        "year": 2017
+      },
+      {
+        "doi": "10.1111/tbj.12564",
+        "title": "A Randomized Prospective Comparison of Patient‐Assessed Satisfaction and Clinical Outcomes with Radioactive Seed Localization versus Wire Localization",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "randomized controlled trial comparing wire localization with radio-guided occult lesion localization for non-palpable breast lesions",
+      "randomized trial magnetic seed versus wire localization for breast conserving surgery",
+      "randomized controlled trial radioactive iodine seed localization versus wire localization breast",
+      "multicentered randomized controlled trial comparing radioguided seed localization to standard wire localization for nonpalpable breast carcinoma",
+      "radioactive seed localization or wire-guided localization of nonpalpable invasive and in situ breast cancer randomized multicenter open-label trial Langhans",
+      "randomized controlled trial comparing SAVI SCOUT radar reflector localization with wire localization in breast conserving surgery",
+      "systematic review and meta-analysis of randomized controlled trials of wire-free localization techniques versus wire localization for non-palpable breast cancer",
+      "Sarlos randomized controlled multicenter trial radioguided occult lesion localization versus wire-guided localization breast conserving surgery",
+      "Medina-Franco randomized radioguided occult lesion localization versus wire-guided excision nonpalpable breast lesions prospective",
+      "radioguided occult lesion localization versus wire-guided lumpectomy for nonpalpable breast lesions randomized prospective evaluation cosmetic results",
+      "randomized multicenter open-label trial radioactive seed localization or wire-guided localization of nonpalpable invasive and in situ breast cancer reoperation rates",
+      "multicentered randomized controlled trial comparing radioguided seed localization to standard wire localization for nonpalpable invasive and in situ breast carcinomas Lovrics Annals of Surgical Oncology",
+      "intraoperative ultrasound-guided excision versus wire-guided localization randomized controlled trial nonpalpable breast cancer margins",
+      "Rahusen ultrasound-guided lumpectomy of nonpalpable breast cancer versus wire-guided resection randomized clinical trial",
+      "cryo-assisted localization cryoprobe randomized trial nonpalpable breast lesions versus wire localization Tafra",
+      "randomized prospective evaluation radioactive seed versus wire localization biopsy or lumpectomy nonpalpable breast lesions Gray 2001 Breast Journal",
+      "Cochrane systematic review radioguided surgery versus wire-guided localization of non-palpable breast lesions randomised trials Chan",
+      "LOCALIZER radiofrequency identification tag versus wire localization randomized controlled trial breast lesions results",
+      "randomized trial comparing radioactive seed localization with radioguided occult lesion localization in breast conserving surgery",
+      "ROLLIS randomized controlled trial radioactive seed localization versus hookwire localization impalpable breast lesions Australia re-excision",
+      "ROLLIS trial primary results randomized 659 participants hookwire versus iodine-125 seed re-excision rate impalpable breast cancer",
+      "randomized trial bracketed localization multiple seeds versus bracketed wires for large breast lesions excision",
+      "Savi Scout radar localization randomized trial versus hookwire breast conserving surgery patient reported outcomes",
+      "randomized study radioguided occult lesion localization for non-palpable invasive breast cancer sentinel node biopsy cosmetic outcome cost-effectiveness van Esser",
+      "recent randomized controlled trial of a novel non-wire localization device compared with wire localization for impalpable breast cancer 2023 2024 2025",
+      "randomized comparison of intraoperative ultrasound-guided versus radio-guided localization of nonpalpable breast lesions Iran India trial",
+      "smaller randomized comparison of radioactive seed localisation and wire localisation including 125 patients with invasive or in situ breast cancer"
+    ],
+    "question": "List ALL randomized controlled trials comparing two or more localization techniques for surgical excision of breast lesions (malignant or suspicious), any year, any language. Be exhaustive: also check the trials cited in systematic reviews and meta-analyses, small or single-center trials, trials before 2010, trials from 2023 onward, and trials not published in English.\n\nTechniques: wire, ROLL, radioactive seed, magnetic seed or tracer, radar reflector, RFID tag, intraoperative ultrasound, hematoma-guided ultrasound, clip, carbon or dye marking, cryoprobe, supine MRI or 3D guidance, bracketed wires.\n\nExclude: retrospective or non-randomized studies, historical or sequential controls, palpation-guided surgery as the only comparison, axillary node localization only, benign lesions only.\n\nAnswer as one table, one row per trial: first author, year, journal, DOI or PMID, techniques compared, total patients, how patients were randomized according to the Methods. Completeness matters more than detail: if space is short, keep only author, year, DOI and techniques. Mark trials where only the abstract says \"randomized\". Do not list any trial you cannot confirm exists.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/list-all-randomized-controlled-trials-5892b2bf"
+  },
   "/list-existing-scientific-studies-and-d44e1132": {
     "answered_at_utc": "2027-01-01T01:05:37.160Z",
     "first_seen_utc": "2027-01-01T01:07:52Z",
@@ -2327,6 +2585,83 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/plantain-agricultural-waste-valorization-2802b4a0"
+  },
+  "/some-algebraic-problems-arising-from-63f711b5": {
+    "answered_at_utc": "2027-01-01T04:54:49.200Z",
+    "first_seen_utc": "2027-01-01T04:59:51Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s40993-023-00478-2",
+        "title": "Structure of 2-class groups in the $${\\mathbb {Z}}_{2}$$-extensions of certain real quadratic fields",
+        "year": 2023
+      },
+      {
+        "doi": "10.3836/tjm/1459367260",
+        "title": "Isomorphism Classes of Modules over Iwasawa Algebra with $\\lambda =4$",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s10474-024-01459-2",
+        "title": "On the structure of the Iwasawa module for $$\\mathbb{Z}_{2}$$-extensions of certain real biquadratic fields",
+        "year": 2024
+      },
+      {
+        "doi": "10.3836/tjm/1475723094",
+        "title": "Fitting Ideals of Iwasawa Modules and of the Dual of Class Groups",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.jnt.2013.08.002",
+        "title": "On the higher Fitting ideals of Iwasawa modules of ideal class groups over real abelian fields",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s00013-021-01619-8",
+        "title": "On p-class groups of relative cyclic p-extensions",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jnt.2024.01.005",
+        "title": "The finitude of tamely ramified pro-p extensions of number fields with cyclic p-class groups",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11139-025-01171-x",
+        "title": "On the unramified Abelian Iwasawa module of some number fields",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s100970100038",
+        "title": "On the structure theory of the Iwasawa algebra of a p-adic Lie group",
+        "year": 2002
+      },
+      {
+        "doi": "10.1017/s1474748003000045",
+        "title": "MODULES OVER IWASAWA ALGEBRAS",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/j.jnt.2020.11.011",
+        "title": "On local and global bounds for Iwasawa λ-invariants",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s00013-010-0193-2",
+        "title": "Grün’s theorems and class groups",
+        "year": 2010
+      }
+    ],
+    "queries": [
+      "Some algebraic problems arising from the study of class groups in Z_p-extensions",
+      "Iwasawa theory class groups in Z_p-extensions pseudo-isomorphism Iwasawa module structure",
+      "algebraic problems concerning the structure of class groups of Z_l-extensions and Iwasawa invariants"
+    ],
+    "question": "Some Algebraic Problems Arising from the Study of Class Groups in Z(d̓, P)-extensions",
+    "topics": [
+      "Mathematics"
+    ],
+    "url": "https://sci-bot.ru/some-algebraic-problems-arising-from-63f711b5"
   },
   "/tell-me-the-most-uo-8192f6e1": {
     "answered_at_utc": "2027-01-01T00:37:06.782Z",
