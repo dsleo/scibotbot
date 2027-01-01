@@ -91,6 +91,98 @@
     ],
     "url": "https://sci-bot.ru/22-maac-configuration-and-operating-c541a997"
   },
+  "/23-field-monitoring-and-sampling-06068a2f": {
+    "answered_at_utc": "2027-01-01T09:21:59.886Z",
+    "first_seen_utc": "2027-01-01T09:29:34Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/02786826.2025.2484244",
+        "title": "Field evaluation of low-cost particulate matter (PM) sensor instruments in indoor and outdoor environments: A university lecture hall and urban southeastern United States",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11356-023-26716-9",
+        "title": "Study on the dust migration law and a spray dust suppression scheme in transportation roadway",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jaerosci.2025.106645",
+        "title": "Fundamental study of horizontal wind velocity effect on PM2.5 and PM10 sampling accuracy of low-Cost sensors",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s42461-022-00570-8",
+        "title": "Field Test of a Canopy Air Curtain on a Ramcar for Dust Control in an Underground Coal Mine",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/09603123.2014.989491",
+        "title": "A methodology for the determination of fugitive dust emissions from landfill sites",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.biosystemseng.2023.04.005",
+        "title": "Field evaluation of electrostatic precipitators for particulate matter mitigation in a manure-belt layer facility",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/10962247.2020.1834010",
+        "title": "Plume analysis from field evaluations of a portable air quality monitoring system",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.xphs.2016.07.019",
+        "title": "Quantifying Uncertainty in the Ratio of Two Measured Variables: A Recap and Example",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.scitotenv.2023.168671",
+        "title": "Application of roadside air purifiers in urban street canyons: A pilot-scale study in Hong Kong",
+        "year": 2024
+      },
+      {
+        "doi": "10.1175/2010jamc2560.1",
+        "title": "Surface Wind Direction Variability",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.buildenv.2025.112659",
+        "title": "An in-situ test method for portable air cleaners",
+        "year": 2025
+      },
+      {
+        "doi": "10.1175/1520-0450(1987)026<1522:pwtcdo>2.0.co;2",
+        "title": "Problems with the Current Definitions of the Standard Deviation of Wind Direction",
+        "year": 1987
+      },
+      {
+        "doi": "10.1017/s1350482705001982",
+        "title": "Comparative analysis of estimators for wind direction standard deviation",
+        "year": 2006
+      }
+    ],
+    "queries": [
+      "Field evaluation of a fan-driven outdoor air purification device reducing particulate matter downwind at multiple sampling distances",
+      "Field measurement of PM10 reduction downwind of a mist cannon dust suppression system in an open storage yard",
+      "Outdoor air purifier field test PM2.5 reduction efficiency with background correction and wind direction influence",
+      "Fog cannon water mist dust suppression efficiency field test at an open-pit mine transfer point measured by dust concentration before and after",
+      "Upwind and downwind PM10 measurement method for quantifying fugitive dust emission reduction from an open storage yard",
+      "Effect of crosswind velocity on performance of a clean air jet dust control device tested in a wind tunnel and field",
+      "Field evaluation of a misting fan cannon reducing particulate matter at construction site boundary measured at multiple receptors",
+      "Effective throw distance and dust suppression efficiency of a fog cannon spray jet limited by droplet evaporation and wind",
+      "Centerline velocity decay of a turbulent jet from an axial fan and dilution of particles with distance downwind",
+      "Accounting for background variability when evaluating the effect of a local air quality intervention in a before-after field study using control site",
+      "Uncertainty propagation for removal efficiency calculated from ratios of measured concentrations in air pollution control devices",
+      "Field measurements of pollutant concentration reduction downwind of an outdoor air purification device in an urban street canyon at several distances",
+      "Correct use of circular statistics for averaging wind direction and reporting its variability"
+    ],
+    "question": "2.3. Field monitoring and sampling arrangement\nA weather and air-quality monitoring station was positioned upwind to characterise the ambient conditions, while downwind sampling points S1–S4 were arranged along the nominal centreline of the discharged clean-air jet at 1, 3, 5 and 10 m from the fan outlet. The methodology slide reports a low-wind condition of approximately 0.3 ± 0.1 m s−1, relative humidity of 70 ± 7% and air temperature of 18 ± 0.1 °C (PDF p. 2). The same slide gives wind direction as 175 ± 60°. A separate value of 209 ± 13.6° appears in the study notes supplied for this manuscript. The direction convention, averaging period and site-specific value must be checked before the final paper is prepared.\nExternal performance was assessed by comparing particulate concentrations with the device switched off (baseline) and switched on (intervention). For a paired comparison at a given receptor, percentage reduction should be calculated as:\nR (%) = [(Coff − Con) / Coff] × 100\nwhere Coff and Con are the corresponding device-off and device-on PM concentrations, respectively. The manuscript should state whether the reported values are calculated from paired time-matched observations, means of separate operating periods, or a background-corrected comparison. It should also report the instrument model, calibration/zero-check procedure, sampling duration, time resolution, number of independent runs, inlet height and distance measured from the fan outlet or device centre.",
+    "topics": [
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/23-field-monitoring-and-sampling-06068a2f"
+  },
   "/a-defense-of-israel-65d5fb98": {
     "answered_at_utc": "2027-01-01T01:36:59.787Z",
     "first_seen_utc": "2027-01-01T01:37:43Z",
@@ -5776,6 +5868,82 @@
       "Economics"
     ],
     "url": "https://sci-bot.ru/valor-econmico-de-anticipar-corporate-fd6ed7e8"
+  },
+  "/verify-4-verbatim-claims-from-92aa1ba9": {
+    "answered_at_utc": "2027-01-01T09:25:37.408Z",
+    "first_seen_utc": "2027-01-01T09:29:34Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/j.1528-1167.2007.01093.x",
+        "title": "The Pharmacokinetics of Antiepileptic Drugs in Rats: Consequences for Maintaining Effective Drug Levels during Prolonged Drug Administration in Rat Models of Epilepsy",
+        "year": 2007
+      },
+      {
+        "doi": "10.1152/ajpendo.1997.272.6.e1130",
+        "title": "Lipolytic responsiveness to epinephrine in nondiabetic and diabetic humans",
+        "year": 1997
+      },
+      {
+        "doi": "10.1023/a:1018943613122",
+        "title": "Physiological Parameters in Laboratory Animals and Humans",
+        "year": 1993
+      },
+      {
+        "doi": "10.1096/fj.13-239509",
+        "title": "The granin VGF promotes genesis of secretory vesicles, and regulates circulating catecholamine levels and blood pressure",
+        "year": 2014
+      },
+      {
+        "doi": "10.1023/a:1018943613122",
+        "title": "Physiological Parameters in Laboratory Animals and Humans",
+        "year": 1993
+      },
+      {
+        "doi": "10.1016/j.molmet.2016.10.005",
+        "title": "The neuropeptide TLQP-21 opposes obesity via C3aR1-mediated enhancement of adrenergic-induced lipolysis",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s40262-025-01615-z",
+        "title": "Systemic Pharmacokinetic Principles of Therapeutic Peptides",
+        "year": 2026
+      },
+      {
+        "doi": "10.1042/bj20111165",
+        "title": "Characterization of a novel peripheral pro-lipolytic mechanism in mice: role of VGF-derived peptide TLQP-21",
+        "year": 2011
+      },
+      {
+        "doi": "10.1007/bf01959874",
+        "title": "The plasma volume of the Wistar rat in relation to the body weight",
+        "year": 1981
+      },
+      {
+        "doi": "10.1073/pnas.0606102103",
+        "title": "TLQP-21, a VGF-derived peptide, increases energy expenditure and prevents the early phase of diet-induced obesity",
+        "year": 2006
+      },
+      {
+        "doi": "10.1124/dmd.105.004804",
+        "title": "APPLICATION OF A GENERIC PHYSIOLOGICALLY BASED PHARMACOKINETIC MODEL TO THE ESTIMATION OF XENOBIOTIC LEVELS IN RAT PLASMA",
+        "year": 2006
+      }
+    ],
+    "queries": [
+      "Divertie isoproterenol epinephrine free fatty acid kinetics in humans and rats",
+      "Loscher anticonvulsant drug half-life in rats compared to humans pharmacokinetics",
+      "Davies and Morris 1993 physiological parameters rat blood volume plasma volume 250 g used for pharmacokinetic scaling",
+      "TLQP-21 VGF-derived peptide increases lipolysis and energy expenditure in mice via sympathetic activation",
+      "peptide drugs pharmacokinetics elimination half-life shorter in rodents than in humans species differences review",
+      "rat plasma volume 12.5 ml for 250 g rat physiological parameters Davies Morris used in pharmacokinetic calculation",
+      "physiologically based pharmacokinetic model rat physiological parameters table plasma volume 12.5 mL blood volume 250 g body weight cited from Davies and Morris"
+    ],
+    "question": "Verify 4 verbatim claims from Guo et al. (2018, Neuropeptides, doi:10.1016/j.npep.2018.06.003; DO NOT open this OA article) against ONLY the cited full texts. Write UNREADABLE IN FULL if a full text is inaccessible; no abstracts. Rate Supported, Partially Supported, or Contradicted with quotes/numbers.\n1. Ref. Divertie 1997 (cited as 2003, doi:10.1152/ajpendo.1997.272.6.E1130): \"In contrast, in the control rats treated with isoproterenol alone, plasma FFA concentration progressively decreased soon after an initial spike [Divertie et al., 2003].\" Check species, catecholamine agonist (epinephrine vs isoproterenol), and publication year of Divertie et al.\n2. Ref. Loscher 2007 (doi:10.1111/j.1528-1167.2007.01093.x): \"Typically, the half-lives for peptides are significantly shorter in rodents compared to humans [Loscher, 2007].\" Check whether Loscher (2007) studies peptide pharmacokinetics or only small-molecule antiepileptic drugs in rats.\n3. Ref. Davies and Morris 1993 (doi:10.1023/a:1018943613122): \"the calculated plasma volume of distribution (17.6 ml) is much greater than the plasma volume reported for the rats of this size, i.e. about 12.5 ml [Davies and Morris 1993]\" Check the exact rat body weight and plasma volume reported in Davies and Morris (1993).\n4. Ref. Fargali 2014 (doi:10.1096/fj.13-239509): \"TLQP-21 has emerged as a novel therapeutic target with the potential for treating obesity primarily by modulating lipolysis without apparent adverse cardiovascular effects as assessed by studies in mice and rats [Possenti 2012; Cero 2017; Fargali 2014].\" Check whether Fargali (2014) tests TLQP-21 lipolysis or cardiovascular effects in mice/rats, or studies Vgf knockout mice.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-92aa1ba9"
   },
   "/verify-4-verbatim-claims-from-cbd95955": {
     "answered_at_utc": "2027-01-01T08:28:36.271Z",
