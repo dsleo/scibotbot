@@ -1002,6 +1002,91 @@
     ],
     "url": "https://sci-bot.ru/america-isnt-responsible-for-cubas-5a155507"
   },
+  "/an-important-modelling-assumption-is-466a874d": {
+    "answered_at_utc": "2027-01-01T13:09:56.092Z",
+    "first_seen_utc": "2027-01-01T13:10:56Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jaerosci.2010.07.002",
+        "title": "Refinement and testing of the drift-flux model for indoor aerosol dispersion and deposition modelling",
+        "year": 2010
+      },
+      {
+        "doi": "10.1007/s11356-023-30832-x",
+        "title": "Optimizing indoor air quality: CFD simulation and novel air cleaning methods for effective aerosol particle inhibition in public spaces",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.scitotenv.2023.168671",
+        "title": "Application of roadside air purifiers in urban street canyons: A pilot-scale study in Hong Kong",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.buildenv.2010.02.004",
+        "title": "Numerical analysis for evaluating the “Exposure Reduction Effectiveness” of room air cleaners",
+        "year": 2010
+      },
+      {
+        "doi": "10.1111/ina.12388",
+        "title": "A comparison between tracer gas and aerosol particles distribution indoors: The impact of ventilation rate, interaction of airflows, and presence of objects",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/02786826.2014.883063",
+        "title": "A New Clean Air Delivery Rate Test Applied to Five Portable Indoor Air Cleaners",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.atmosenv.2006.05.086",
+        "title": "Comparison of the Eulerian and Lagrangian methods for predicting particle transport in enclosed spaces",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.buildenv.2007.01.005",
+        "title": "Particle dispersion and deposition in ventilated rooms: Testing and evaluation of different Eulerian and Lagrangian models",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.jweia.2011.01.005",
+        "title": "Issues with validation of urban flow and dispersion CFD models",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.atmosenv.2013.07.028",
+        "title": "CFD simulation of near-field pollutant dispersion in the urban environment: A review of current modeling techniques",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.buildenv.2025.112659",
+        "title": "An in-situ test method for portable air cleaners",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.apr.2018.07.008",
+        "title": "Verification of air cleaner on-site modeling for PM2.5 and TVOC purification in a full-scale indoor air quality laboratory",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "CFD simulation of air purifier clean air delivery and particle dispersion in an indoor space",
+      "effect of particle deposition and gravitational settling on CFD predicted indoor particle concentration decay",
+      "outdoor air purification tower field measurement PM2.5 reduction and CFD modelling of clean air zone in urban street canyon",
+      "definition of effective clean air zone radius or area for air cleaners based on concentration reduction threshold",
+      "tracer gas as proxy for particle transport in ventilated rooms differs from particle concentration due to deposition and settling",
+      "size-resolved particle filtration efficiency and clean air delivery rate of air cleaners for ultrafine and coarse particles",
+      "comparison of Eulerian drift-flux and Lagrangian discrete phase model predictions of particle dispersion in CFD ventilation",
+      "spatial interpolation error of air quality sensor networks for mapping pollutant concentration maps",
+      "validation of CFD model predictions of pollutant dispersion in urban street canyon against field measurements uncertainties",
+      "electrostatic charging of particles by ionizer air cleaner alters deposition and concentration measurement",
+      "large-scale outdoor air cleaning tower in Xi'an field observation of PM2.5 reduction and effective zone radius"
+    ],
+    "question": "An important modelling assumption is that the discharged clean-air tracer represents dilution of the device outlet air, not the transport and removal of ambient particles through a fully resolved aerosol model. The supplied modelling description treats PM as a passive, non-depositing scalar and idealises complete device capture. Thus, CFD predictions represent an idealised upper-bound clean-air dilution field and do not explicitly account for particle-size-dependent deposition, settling, electrostatic charging, coagulation or size-dependent filtration.\n\n2.5. Field–CFD comparison and ERZ definition\nField-derived PM2.5 reductions were compared with the CFD tracer fractions at the nominal receptor distances. This comparison is physically meaningful only if the two quantities are defined consistently. In this draft, the CFD values are referred to as clean-air tracer fractions (or modelled clean-air fractions), while field values are referred to as measured PM2.5 reductions. They are not assumed to be identical quantities. A direct comparison is presented as a practical correspondence between the local clean-air fraction and the observed concentration reduction, subject to the idealised CFD assumptions.\nThe ERZ should be defined operationally as the spatial region in which a specified reduction threshold is met or exceeded. The threshold, measurement plane, averaging method and spatial interpolation procedure must accompany every reported ERZ. A local-radius metric and an area-weighted metric are not interchangeable. The supplied notes refer to a 10% threshold and to local and area-weighted field-derived radii, but do not provide complete numerical values or the underlying spatial integration data. The CFD presentation reports areas of 900, 325 and 100 m² for 10%, 20% and 30% thresholds, respectively (PDF p. 4). These values should be reported as areas unless a radius is independently calculated from a stated geometric assumption.",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/an-important-modelling-assumption-is-466a874d"
+  },
   "/any-research-on-the-use-a00773b2": {
     "answered_at_utc": "2027-01-01T10:39:38.429Z",
     "first_seen_utc": "2027-01-01T10:49:35Z",
@@ -5881,6 +5966,100 @@
       "Economics"
     ],
     "url": "https://sci-bot.ru/produce-a-well-researched-account-88fd3efc"
+  },
+  "/quest-ce-quil-menace-les-5315331c": {
+    "answered_at_utc": "2027-01-01T13:05:44.482Z",
+    "first_seen_utc": "2027-01-01T13:10:56Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1111/sena.12262",
+        "title": "Christian Political Activism in Lebanon: A Revival of Religious Nationalism in Times of Arab Upheavals",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/21520844.2019.1645524",
+        "title": "Emigration of Christians from the Arab Middle East: A New Reading",
+        "year": 2019
+      },
+      {
+        "doi": "10.1111/ajps.12500",
+        "title": "When Do Displaced Persons Return? Postwar Migration among Christians in Mount Lebanon",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/13629395.2024.2439685",
+        "title": "Militant Islamism in Lebanon and the War on Gaza",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/13617672.2017.1317523",
+        "title": "‘Lebanon is more than a nation, more than a country. It is a message.’ Lebanon as a model of Christian–Muslim relations",
+        "year": 2017
+      },
+      {
+        "doi": "10.1515/npf-2019-0040",
+        "title": "Religious Welfare Organizations, Citizenship, and the State in Lebanon",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/13537113.2019.1565184",
+        "title": "The Rise of the “Resistance Axis”: Hezbollah and the Legacy of the Taif Agreement",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/00263206.2019.1679629",
+        "title": "The lebanese forces: Emergence and transformation of the christian resistance",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/00263200701568279",
+        "title": "Religion, demography, and politics in Lebanon",
+        "year": 2007
+      },
+      {
+        "doi": "10.1080/19436149.2019.1633748",
+        "title": "War Memory, Confessional Imaginaries, and Political Contestation in Postwar Lebanon",
+        "year": 2019
+      },
+      {
+        "doi": "10.1111/imig.12347",
+        "title": "Decision to Emigrate amongst the Youth in Lebanon",
+        "year": 2017
+      },
+      {
+        "doi": "10.1111/mepo.12538",
+        "title": "Can Lebanon's Economy Be Saved? A Plan for Revival",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/13629395.2025.2528332",
+        "title": "How Lebanon’s security sector works amidst state collapse",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/13537113.2025.2576359",
+        "title": "Clerics, militias and civil wars: the Lebanese case",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Quelles sont les menaces qui pèsent sur les communautés chrétiennes au Liban aujourd'hui ?",
+      "L'émigration massive des chrétiens du Liban et le déclin démographique des communautés chrétiennes",
+      "La crainte des chrétiens libanais face à la montée en puissance du Hezbollah et de la communauté chiite",
+      "Les effets de la guerre entre Israël et le Hezbollah en 2024 sur le Liban et les déplacements de populations",
+      "Le rôle des Églises et des institutions chrétiennes face à la crise économique et à l'effondrement de l'État au Liban",
+      "Le désarmement du Hezbollah et les exigences des partis chrétiens concernant la stratégie de défense nationale du Liban",
+      "Les tensions confessionnelles au Liban et l'avenir de la coexistence entre chrétiens et musulmans après la guerre de 2024",
+      "L'effondrement économique du Liban depuis 2019 et l'émigration de la jeunesse libanaise",
+      "L'avenir de la présence chrétienne au Liban et au Moyen-Orient après les guerres récentes"
+    ],
+    "question": "qu'est ce qu'il menace les chrétiens au Liban",
+    "topics": [
+      "Humanities",
+      "History"
+    ],
+    "url": "https://sci-bot.ru/quest-ce-quil-menace-les-5315331c"
   },
   "/review-all-the-literature-on-7da76821": {
     "answered_at_utc": "2027-01-01T12:03:47.099Z",
