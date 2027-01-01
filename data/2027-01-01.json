@@ -4540,6 +4540,102 @@
     ],
     "url": "https://sci-bot.ru/i-am-looking-for-academic-330cf99a"
   },
+  "/i-am-planning-to-do-5fda5641": {
+    "answered_at_utc": "2027-01-01T15:04:55.776Z",
+    "first_seen_utc": "2027-01-01T15:13:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.knosys.2026.116400",
+        "title": "Flow-RAG: Retrieval-augmented generation for knowledge graph question answering via gated flow propagation",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.cor.2025.106995",
+        "title": "Knowledge graph based question-answering model with subgraph retrieval optimization",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10791-023-09420-7",
+        "title": "Investigating better context representations for generative question answering",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.knosys.2025.113648",
+        "title": "Prompting large language models with knowledge graphs for question answering involving long-tail facts",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.engappai.2026.115383",
+        "title": "Direction-aware graph traversal for efficient multi-hop retrieval-augmented generation",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s10115-025-02624-x",
+        "title": "Mutual information-based retrieval-augmented generation for domain question answering",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.cosrev.2026.100925",
+        "title": "From vectors to knowledge graphs: A comprehensive analysis of modern retrieval-augmented generation architectures",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s10844-025-00945-5",
+        "title": "Enhancing graph multi-hop reasoning for question answering with LLMs: An approach based on adaptive path generation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/acit62805.2024.10877117",
+        "title": "TKG-RAG: A Retrieval-Augmented Generation Framework with Text-chunk Knowledge Graph",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/gaclm67198.2025.11231968",
+        "title": "Semantic Document Graphs for Knowledge Retrieval",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/aiea66061.2025.11160531",
+        "title": "Robustness of Fine-Tuned Llms Under Noisy Retrieval Inputs",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.artmed.2025.103311",
+        "title": "MedSumGraph: enhancing GraphRAG for medical QA with summarization and optimized prompts",
+        "year": 2026
+      },
+      {
+        "doi": "10.1109/jstsp.2025.3579203",
+        "title": "A Review of Faithfulness Metrics for Hallucination Assessment in Large Language Models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/iccike67021.2025.11318213",
+        "title": "Assessing RAG: A Comprehensive Review of Evaluation Frameworks",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "GraphRAG: retrieval augmented generation over knowledge graphs for question answering survey",
+      "how the amount of retrieved context and distractors affects large language model question answering accuracy",
+      "hybrid graph retrieval augmented generation combining semantic similarity graph and entity knowledge graph",
+      "lost in the middle large language models struggle with long contexts and position of relevant information",
+      "adaptive retrieval deciding how many documents to retrieve for retrieval augmented generation efficiency trade-off",
+      "empirical comparison of graph-based retrieval augmented generation against dense vector retrieval on multi-hop question answering benchmarks",
+      "semantic similarity graph over text chunks as retrieval index for retrieval augmented generation",
+      "robustness of retrieval augmented generation to irrelevant noisy retrieved documents and distraction effects on faithfulness",
+      "temporal knowledge graph question answering with time-sensitive facts and temporal reasoning over knowledge graphs",
+      "benchmarks and evaluation metrics for retrieval augmented generation question answering including multi-hop and comparison questions",
+      "GraphRAG with community detection and hierarchical summaries for global and local query-focused summarization",
+      "faithfulness and groundedness metrics for detecting hallucination in retrieval-augmented generation evaluation"
+    ],
+    "question": "i am planning to do a final year project (fyp) in my computer science degree and the fyp needs to be something regarding RAGs\n\noriginally we were planning to do something with reduction of hallucination through knowledge graphs (structural and semantic graphs were our ideas, can be expanded/imprived upon though). But this seems to a be an extensively researched field so we sort of switched our are of focus to the following idea\n\nToken Budget Sensitivity in GraphRAG: A Comparative Study of Structural, Semantic and Hybrid Knowledge Graphs for Multi-Hop Question Answering\n\nResearch objectives\n\nRQ1 — Which knowledge graph architecture performs best at different token budgets?\n\nInvestigate whether the ranking of graph architectures changes as more tokens become available.\n\nRQ2 — How much additional accuracy is obtained by increasing token budgets?\n\nCalculate the marginal benefit of additional tokens.\n\nRQ3 — At what token budget does each architecture reach saturation?\n\nDetermine whether increasing the context beyond a certain point provides negligible improvements.\n\nRQ4 — Can increasing the token budget cause hallucinations or accuracy degradation?\n\nInvestigate the effects of redundant information, irrelevant graph neighbors and conflicting evidence.\n\nRQ5 — Does the optimal graph architecture depend on the query type?\n\nStudy whether different architectures are suitable for:\n\nSingle-hop queries\nMulti-hop queries\nComparison queries\nCross-document queries\nTemporal queries\nQuestions requiring detailed contextual information\nRQ6 — Which graph architecture retrieves the most complete evidence per token?\n\nThis is particularly interesting from a research perspective because it measures the efficiency of the graph's knowledge representation.\n\nelaborate more on this idea on the basis of your knowledge and give an analysis of it with some base papers from journals that i can refer to better grasp and work on this (or another somewhat similar idea)",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/i-am-planning-to-do-5fda5641"
+  },
   "/i-had-a-surgically-fixed-34d1b77a": {
     "answered_at_utc": "2027-01-01T08:57:46.819Z",
     "first_seen_utc": "2027-01-01T08:59:33Z",
@@ -5769,6 +5865,116 @@
       "Psychology"
     ],
     "url": "https://sci-bot.ru/literature-including-the-risk-of-450bb5d0"
+  },
+  "/literature-on-microscale-mechanical-testing-b72f6d2d": {
+    "answered_at_utc": "2027-01-01T15:09:54.641Z",
+    "first_seen_utc": "2027-01-01T15:13:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s10544-022-00633-z",
+        "title": "A multi-material platform for imaging of single cell-cell junctions under tensile load fabricated with two-photon polymerization",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.matdes.2023.112329",
+        "title": "Nanoscale printed tunable specimen geometry enables high-throughput miniaturized fracture testing",
+        "year": 2023
+      },
+      {
+        "doi": "10.1002/adma.201200584",
+        "title": "Tailored 3D Mechanical Metamaterials Made by Dip‐in Direct‐Laser‐Writing Optical Lithography",
+        "year": 2012
+      },
+      {
+        "doi": "10.1007/s00161-019-00851-6",
+        "title": "Design and testing of 3D-printed micro-architectured polymer materials exhibiting a negative Poisson’s ratio",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.matdes.2020.108977",
+        "title": "Effect of high strain rates and temperature on the micromechanical properties of 3D-printed polymer structures made by two-photon lithography",
+        "year": 2020
+      },
+      {
+        "doi": "10.1073/pnas.1315147111",
+        "title": "High-strength cellular ceramic composites with 3D microarchitecture",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s13206-022-00073-0",
+        "title": "Microfabricated Stretching Devices for Studying the Effects of Tensile Stress on Cells and Tissues",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.mbm.2023.100010",
+        "title": "Fabrication of 3D matrix microenvironment by two-photon lithography for mechanobiology study",
+        "year": 2023
+      },
+      {
+        "doi": "10.1126/science.aao4640",
+        "title": "Three-dimensional mechanical metamaterials with a twist",
+        "year": 2017
+      },
+      {
+        "doi": "10.1002/admt.201900146",
+        "title": "Programmable Mechanical Properties of Two‐Photon Polymerized Materials: From Nanowires to Bulk",
+        "year": 2019
+      },
+      {
+        "doi": "10.1557/mrs.2019.127",
+        "title": "Advances in in situ nanomechanical testing",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.isci.2022.105518",
+        "title": "Microdevice-based mechanical compression on living cells",
+        "year": 2022
+      },
+      {
+        "doi": "10.1039/c9ra02350j",
+        "title": "Tensile properties of polymer nanowires fabricated via two-photon lithography",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/cleoe-eqec.2019.8872806",
+        "title": "3D Auxetic Metamaterials Made using Multiphoton Polymerisation",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s10544-023-00665-z",
+        "title": "High-aspect-ratio three-dimensional polymer and metallic microstructure microfabrication using two-photon polymerization",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "microscale mechanical testing of two-photon polymerization direct laser written microstructures push-to-pull device",
+      "in situ SEM push-to-pull microtensile testing of Nanoscribe fabricated polymer metamaterials",
+      "auxetic metamaterial microstructures fabricated by two-photon lithography mechanical characterization negative Poisson ratio",
+      "Bauer push-to-pull microdevice in situ mechanical testing of nanoscale materials",
+      "Bauer two-photon lithography push-to-pull tensile testing of IP-DIP photoresist micro specimens",
+      "tailored 3D mechanical metamaterials made by dip-in direct laser writing optical lithography auxetic",
+      "in situ microtensile testing of 3D printed polymer micro-lattices fabricated by two-photon polymerization Poisson's ratio measurement",
+      "mechanical properties of IP-DIP and IP-S photoresists measured on micro-scale specimens fabricated with Nanoscribe two-photon lithography",
+      "push-to-pull micro-tensile testing device actuated by flat punch nanoindentation for 3D printed polymer metamaterial struts",
+      "high-strength cellular ceramic composites with 3D microarchitecture fabricated by two-photon lithography and tested in situ",
+      "push-to-pull device converting compression to tension for in situ electron microscopy tensile testing of nanowires and thin films",
+      "MEMS microdevice for mechanical stretching of single cells in culture with force measurement",
+      "two-photon polymerization printed compliant microdevice for measuring forces exerted by cells or tissues",
+      "influence of laser power and writing speed on the mechanical properties of two-photon polymerized IP-DIP micro specimens",
+      "three-dimensional mechanical metamaterials with a twist fabricated by two-photon lithography and measured micromanipulation",
+      "recent advances in microscale mechanical testing of architected materials and metamaterials review",
+      "nanolattices an emerging class of mechanical metamaterials review fabrication and in situ mechanical testing",
+      "approaching theoretical strength in glassy carbon nanolattices fabricated by direct laser writing",
+      "microscale compression testing of auxetic metamaterial printed with two-photon lithography using flat punch nanoindentation",
+      "experimental realization of microscale 3D auxetic mechanical metamaterial by two-photon polymerization with measured negative Poisson ratio"
+    ],
+    "question": "Literature on microscale mechanical testing platforms for cell culture platforms, cells and especially mechanical metamaterials like auxetic sheets, of special interest are techniques measured on samples from microfabication production esp. 2PP-DLW. bauer et al with push-to-pull is one of the of interest ones. but more current literature would be interesting. esp also from nanoscribe fabricated materials.",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/literature-on-microscale-mechanical-testing-b72f6d2d"
   },
   "/many-people-simultaneously-maintain-these-e53f786d": {
     "answered_at_utc": "2027-01-01T01:11:13.404Z",
