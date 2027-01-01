@@ -12288,5 +12288,97 @@
       "Economics"
     ],
     "url": "https://sci-bot.ru/with-only-a-few-weeks-f7af636d"
+  },
+  "/you-are-an-analyst-of-78d3e1e4": {
+    "answered_at_utc": "2027-01-01T18:08:08.743Z",
+    "first_seen_utc": "2027-01-01T18:18:08Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s11192-023-04792-5",
+        "title": "On the culture of open access: the Sci-hub paradox",
+        "year": 2023
+      },
+      {
+        "doi": "10.1371/journal.pone.0242509",
+        "title": "Can scholarly pirate libraries bridge the knowledge access gap? An empirical study on the structural conditions of book piracy in global and European academia",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.patter.2025.101473",
+        "title": "Recalibrating academic expertise in the age of generative AI",
+        "year": 2026
+      },
+      {
+        "doi": "10.1080/10447318.2025.2526580",
+        "title": "Task–Technology Fit Leads to Conflict: The Double-Edged-Sword Effect of Generative Artificial Intelligence on Scientific Creative Performance in Humanities and Social Sciences Research",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.futures.2024.103537",
+        "title": "The Bot Delusion. Large language models and anticipated consequences for academics’ publication and citation behavior",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/0158037x.2025.2535565",
+        "title": "Exploring the impact of AI on research practices: a postdigital ethnographic study of doctoral students’ engagement with ChatGPT",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/jiplp/jpaf072",
+        "title": "Out from the shadows: developing effective copyright laws for AI training datasets and shadow libraries",
+        "year": 2025
+      },
+      {
+        "doi": "10.1177/13548565251358020",
+        "title": "The value of books in the age of generative AI training data",
+        "year": 2025
+      },
+      {
+        "doi": "10.17159/sajs.2025/23053",
+        "title": "The hidden cost of open access: Artificial intelligence, paywalls and the risk of knowledge inequity",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41550-025-02738-w",
+        "title": "The indiscriminate adoption of AI threatens the foundations of academia",
+        "year": 2025
+      },
+      {
+        "doi": "10.1126/sciadv.adn5290",
+        "title": "Generative AI enhances individual creativity but reduces the collective diversity of novel content",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41562-025-02173-x",
+        "title": "ChatGPT decreases idea diversity in brainstorming",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/07294360.2025.2486185",
+        "title": "The missing story of GenAI summarisers: a critical research agenda",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/02702711.2026.2644973",
+        "title": "When AI Becomes a Reader and an Authority: A Systematic Review of Epistemic, Affective, and Moral Dimensions of AI-Mediated Reading",
+        "year": 2026
+      }
+    ],
+    "queries": [
+      "Shadow libraries such as Sci-Hub and the political economy of open access to paywalled scientific literature",
+      "Generative AI chatbots and the deskilling of researchers' critical reading and evaluation of scientific literature",
+      "Chatbots as opaque intermediaries between researchers and the scientific record: epistemic dependence on corporate AI systems",
+      "Legal precarity, mirror sites and resilience of Sci-Hub as decentralized shadow infrastructure",
+      "Pirated books and shadow library corpora used to train large language models and copyright litigation",
+      "How artificial intelligence tools and paywalls create new forms of knowledge inequity between well-resourced and under-resourced researchers",
+      "Generative AI reduces collective diversity and homogenizes creative output across many users",
+      "AI-generated summaries versus reading full texts: effects on deep reading comprehension and critical evaluation"
+    ],
+    "question": "You are an analyst of knowledge infrastructures. Context: the website sci-bot.ru, a Russian-language mirror/proxy of Sci-Hub that retrieves scientific papers by DOI or URL, bypassing publisher paywalls. Its legal status is contested; treat it as a case study, not an endorsement of piracy. Analyze it through the thesis of the Italian video essay \"L'AI sta per distruggere la società (ma non come immagini)\", which draws on Neil Postman's \"Amusing Ourselves to Death\" (1985): every medium reshapes how we think, and the danger lies not in what technology does for us but in what it does to us. The essay argues that delegating analysis, judgment and opinion-formation to chatbots creates a dependency loop: people unlearn their craft, markets reorganize around AI speed, competence gets privatized inside a few corporate infrastructures, chatbots become opaque filters between us and reality, independent blogs and forums die of traffic starvation, ideas homogenize into \"slop\", and attention collapses. Write a structured analysis in English (~800 words) covering: 1) What sci-bot.ru represents in the political economy of knowledge: shadow libraries as grassroots responses to paywalled science, and why they exist. 2) The paradox of democratized access versus centralized control: compare Sci-Hub's fragile, legally precarious decentralization with the stable but corporate-controlled access offered by LLMs trained on the same corpora. 3) Apply Postman's lens: if chatbots become the primary interface to scientific knowledge, what happens to researchers' capacity to read, evaluate and synthesize primary sources? 4) The stagnation risk: if AI summaries replace visits to original papers and independent publishing, who produces new knowledge, and on what data will future models train? 5) A balanced conclusion: benefits of AI in research versus the existential cost of losing autonomous judgment, echoing the essay's advice: keep using the tools, but keep doing things yourself. Be concrete, avoid hype, flag uncertainty",
+    "topics": [
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/you-are-an-analyst-of-78d3e1e4"
   }
 }
