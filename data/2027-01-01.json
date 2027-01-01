@@ -3417,6 +3417,90 @@
     ],
     "url": "https://sci-bot.ru/many-people-simultaneously-maintain-these-e53f786d"
   },
+  "/materials-for-quantum-technologies-0ef8168d": {
+    "answered_at_utc": "2027-01-01T07:40:41.247Z",
+    "first_seen_utc": "2027-01-01T07:49:37Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1126/science.abb2823",
+        "title": "Materials challenges and opportunities for quantum computing hardware",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41565-023-01354-x",
+        "title": "Layered materials as a platform for quantum technologies",
+        "year": 2023
+      },
+      {
+        "doi": "10.1063/5.0006075",
+        "title": "Material platforms for defect qubits and single-photon emitters",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41467-021-22030-5",
+        "title": "New material platform for superconducting transmon qubits with coherence times exceeding 0.3 milliseconds",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41928-021-00681-y",
+        "title": "Scaling silicon-based quantum computing using CMOS technology",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41565-021-01037-5",
+        "title": "The path to scalable quantum computing with silicon spin qubits",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41578-024-00668-z",
+        "title": "Nonlinear and quantum photonics using integrated optical materials",
+        "year": 2024
+      },
+      {
+        "doi": "10.1002/lpor.202300257",
+        "title": "Photonic Integrated Quantum Memory in Rare‐Earth Doped Solids",
+        "year": 2023
+      },
+      {
+        "doi": "10.1021/acs.chemmater.3c00713",
+        "title": "Topological Superconductors from a Materials Perspective",
+        "year": 2023
+      },
+      {
+        "doi": "10.1088/2515-7647/ab77a2",
+        "title": "Silicon carbide color centers for quantum applications",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41586-024-07371-7",
+        "title": "Heterogeneous integration of spin–photon interfaces with a CMOS platform",
+        "year": 2024
+      },
+      {
+        "doi": "10.1103/physrevx.13.041005",
+        "title": "Disentangling Losses in Tantalum Superconducting Circuits",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Materials for quantum technologies: a roadmap of solid-state platforms for qubits and quantum devices",
+      "Material platforms for defect qubits and single-photon emitters in wide bandgap semiconductors",
+      "Tantalum superconducting qubits coherence improvement materials dielectric loss two-level systems",
+      "Silicon spin qubits scaling isotopically purified silicon-28 heterostructures CMOS manufacturing",
+      "Integrated photonic quantum technologies material platforms lithium niobate silicon nitride quantum photonic circuits",
+      "Rare-earth ion doped crystals quantum memories quantum networks materials coherence spectral hole burning",
+      "Topological superconductors and Majorana zero modes materials for topological quantum computing",
+      "High-throughput computational screening and machine learning discovery of new defect qubits and quantum emitters in semiconductors",
+      "Silicon colour centres T centre telecom quantum emitters in silicon photonics platform for quantum networking"
+    ],
+    "question": "materials for quantum technologies",
+    "topics": [
+      "Chemistry",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/materials-for-quantum-technologies-0ef8168d"
+  },
   "/narrating-the-pain-exploring-humor-e7fa271b": {
     "answered_at_utc": "2027-01-01T06:04:23.293Z",
     "first_seen_utc": "2027-01-01T06:09:16Z",
