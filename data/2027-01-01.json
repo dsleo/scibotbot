@@ -4604,6 +4604,99 @@
     ],
     "url": "https://sci-bot.ru/is-there-any-topic-of-059048ef"
   },
+  "/les-accidents-vasculaires-crbraux-du-05002493": {
+    "answered_at_utc": "2027-01-01T12:57:34.176Z",
+    "first_seen_utc": "2027-01-01T13:00:22Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1016/j.lpm.2019.05.005",
+        "title": "Prise en charge endovasculaire de l’accident vasculaire cérébral ischémique aigu",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s00063-024-01233-w",
+        "title": "Akuttherapie des ischämischen Schlaganfalls",
+        "year": 2025
+      },
+      {
+        "doi": "10.1097/rct.0000000000000865",
+        "title": "Imaging of Brain Infarctions: Beyond the Usual Territories",
+        "year": 2019
+      },
+      {
+        "doi": "10.1056/nejmcp1503946",
+        "title": "Cryptogenic Stroke",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/s0140-6736(18)31878-6",
+        "title": "Intracerebral haemorrhage: current approaches to acute management",
+        "year": 2018
+      },
+      {
+        "doi": "10.1161/strokeaha.125.053500",
+        "title": "Guidelines in Action: Blood Pressure Management in the Setting of an Acute Intracerebral Hemorrhage",
+        "year": 2026
+      },
+      {
+        "doi": "10.1056/nejmcp2415601",
+        "title": "Secondary Prevention after Ischemic Stroke",
+        "year": 2026
+      },
+      {
+        "doi": "10.18773/austprescr.2021.018",
+        "title": "Drugs in secondary stroke prevention",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.banm.2022.02.016",
+        "title": "Récupération de la motricité après accident vasculaire cérébral. Facteurs pronostiques et rééducation",
+        "year": 2022
+      },
+      {
+        "doi": "10.1586/14737175.2015.1018892",
+        "title": "Aneurysmal subarachnoid hemorrhage: pathobiology, current treatment and future directions",
+        "year": 2015
+      },
+      {
+        "doi": "10.1056/nejmcp1917030",
+        "title": "Acute Ischemic Stroke",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s12028-023-01713-5",
+        "title": "Guidelines for the Neurocritical Care Management of Aneurysmal Subarachnoid Hemorrhage",
+        "year": 2023
+      },
+      {
+        "doi": "10.1186/s13054-019-2490-x",
+        "title": "Decompressive craniectomy for acute ischemic stroke",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "recommandations récentes pour la prise en charge de l'accident vasculaire cérébral ischémique aigu",
+      "syndromes cliniques des accidents vasculaires cérébraux selon le territoire artériel atteint : sylvien, vertébrobasilaire, cérébral antérieur",
+      "étiologies des infarctus cérébraux : athérosclérose des grosses artères, cardioembolie, maladie des petites artères, dissection, causes rares",
+      "prise en charge de l'hémorragie intracérébrale spontanée : contrôle de la pression artérielle, anticoagulation, pronostic",
+      "prévention secondaire après un accident vasculaire cérébral ischémique : antiagrégants plaquettaires, anticoagulants oraux directs, statines, endartériectomie carotidienne",
+      "rééducation et complications après un accident vasculaire cérébral : dysphagie, mobilisation précoce, dépistage de la dépression, spasticité",
+      "hémorragie sous-arachnoïdienne par rupture d'anévrisme : diagnostic, score de Fisher, nimodipine, traitement endovasculaire",
+      "infarctus sylvien déficitaire : hémiplégie, aphasie, héminégligence, déviation de la tête et des yeux, syndromes lacunaires",
+      "céphalée en coup de tonnerre révélant une hémorragie méningée anévrismale : prise en charge précoce et prévention du vasospasme",
+      "thrombectomie mécanique au-delà de six heures et dans les infarctus cérébraux étendus : sélection par imagerie de perfusion et mismatch",
+      "accident ischémique transitoire : définition, évaluation du risque de récidive précoce et prise en charge en urgence",
+      "lignes directrices de l'European Stroke Organisation pour la prise en charge de l'accident vasculaire cérébral ischémique aigu",
+      "tableau clinique de l'infarctus cérébral selon l'artère occluse : artère cérébrale moyenne, artère cérébrale antérieure, artère cérébrale postérieure, artère basilaire",
+      "infarctus cérébral sylvien malin : œdème cérébral menaçant, surveillance neurologique et craniectomie décompressive"
+    ],
+    "question": "Les accidents vasculaires cérébraux : du diagnostic aux traitements, les formes cliniques(surtout les manifestations cliniques en fonctions des territoires et les formes ischémiques/hémorragique/etc...),les étiologies, traitements détaillé en phase aigue et après, les dernières recommandations.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/les-accidents-vasculaires-crbraux-du-05002493"
+  },
   "/list-all-randomized-controlled-trials-5892b2bf": {
     "answered_at_utc": "2027-01-01T04:48:28.028Z",
     "first_seen_utc": "2027-01-01T04:59:51Z",
@@ -7953,6 +8046,62 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-cbd95955"
+  },
+  "/verify-4-verbatim-claims-from-ff5e942b": {
+    "answered_at_utc": "2027-01-01T12:52:07.094Z",
+    "first_seen_utc": "2027-01-01T13:00:22Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1242/dev.166892",
+        "title": "Biochemical mechanisms of vertebrate hedgehog signaling",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.npep.2005.10.002",
+        "title": "Protein kinase inhibitor peptide (PKI): A family of endogenous neuropeptides that modulate neuronal cAMP-dependent protein kinase function",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/0968-0004(90)90073-k",
+        "title": "Protein kinase recognition sequence motifs",
+        "year": 1990
+      },
+      {
+        "doi": "10.1126/scisignal.aaa5622",
+        "title": "The role of ciliary trafficking in Hedgehog receptor signaling",
+        "year": 2015
+      },
+      {
+        "doi": "10.1371/journal.pbio.3001191",
+        "title": "Smoothened transduces Hedgehog signals via activity-dependent sequestration of PKA catalytic subunits",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41580-023-00591-1",
+        "title": "Cellular and molecular mechanisms of Hedgehog signalling",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/ncomms6034",
+        "title": "Switch of PKA substrates from Cubitus interruptus to Smoothened in the Hedgehog signalosome complex",
+        "year": 2014
+      },
+      {
+        "doi": "10.1126/scisignal.2005414",
+        "title": "Hedgehog induces formation of PKA-Smoothened complexes to promote Smoothened phosphorylation and pathway activation",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "Hedgehog signaling pathway Patched Smoothened regulation development review",
+      "Smoothened C-terminal cytoplasmic tail phosphorylation PKA and GLI activation in Hedgehog signaling"
+    ],
+    "question": "Verify 4 verbatim claims from Happ et al. (2022, Nat. Struct. Mol. Biol., doi:10.1038/s41594-022-00838-z; DO NOT open this OA article) against ONLY the cited full texts. Write UNREADABLE IN FULL if a full text is inaccessible; no abstracts. Rate Supported, Partially Supported, or Contradicted with quotes/numbers.\n1. Ref. 4 (Kong 2019, doi:10.1242/dev.166892): \"In the pathway \"on\" state, Hh ligands bind to and inactivate the 12-transmembrane sterol transporter PATCHED1 (PTCH1), which releases SMO from PTCH1-mediated inhibition (4).\" Check whether Ref. 4 establishes PTCH1 as a 12-transmembrane sterol transporter inactivated by Hh ligands to release SMO.\n2. Ref. 31 (Dalton 2006, doi:10.1016/j.npep.2005.10.002): \"In contrast, PKI proteins interact with PKA-C independently of cAMP levels (31).\" Check whether Ref. 31 states that PKI proteins interact with PKA-C independently of cAMP levels.\n3. Ref. 34 (Kemp 1990, doi:10.1016/0968-0004(90)90073-k): \"First, in contrast to canonical PKA-C substrates, which contain a serine or threonine at a canonical phosphorylation site (P-site) (34), SMO possesses a non-phosphorylatable residue, alanine, at this position.\" Check whether Ref. 34 defines the canonical PKA-C substrate consensus motif with Ser/Thr at the P-site.\n4. Ref. 44 (Kim 2015, doi:10.1126/scisignal.aaa5622): \"Consistent with this hypothesis, residues 615-637 of mouse SMO are essential for communication with GLI (44), although the structure, function, and interacting partner(s) of this SMO region are all undefined.\" Check whether Ref. 44 shows mouse SMO residues 615-637 are essential for GLI communication.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-ff5e942b"
   },
   "/vernacular-graphic-design-1656efa7": {
     "answered_at_utc": "2027-01-01T10:18:16.757Z",
