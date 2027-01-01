@@ -10618,6 +10618,77 @@
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-7b8f1394"
   },
+  "/verify-4-verbatim-claims-from-8942ef24": {
+    "answered_at_utc": "2027-01-01T17:59:42.284Z",
+    "first_seen_utc": "2027-01-01T18:07:53Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1529/biophysj.104.044750",
+        "title": "Application of Sparse NMR Restraints to Large-Scale Protein Structure Prediction",
+        "year": 2004
+      },
+      {
+        "doi": "10.1073/pnas.92.18.8239",
+        "title": "Determination of the distance between two spin labels attached to a macromolecule.",
+        "year": 1995
+      },
+      {
+        "doi": "10.1038/nsb0997-732",
+        "title": "Use of dipolar 1H–15N and 1H–13C couplings in the structure determination of magnetically oriented macromolecules in solution",
+        "year": 1997
+      },
+      {
+        "doi": "10.1073/pnas.97.16.9021",
+        "title": "Accurate and rapid docking of protein–protein complexes on the basis of intermolecular nuclear Overhauser enhancement data and dipolar couplings by rigid body minimization",
+        "year": 2000
+      },
+      {
+        "doi": "10.1038/nsb0997-732",
+        "title": "Use of dipolar 1H–15N and 1H–13C couplings in the structure determination of magnetically oriented macromolecules in solution",
+        "year": 1997
+      },
+      {
+        "doi": "10.1002/prot.10499",
+        "title": "TOUCHSTONEX: Protein structure prediction with sparse NMR data",
+        "year": 2003
+      },
+      {
+        "doi": "10.1039/b614920k",
+        "title": "Distance measurements on spin-labelled biomacromolecules by pulsed electron paramagnetic resonance",
+        "year": 2007
+      },
+      {
+        "doi": "10.1021/ja028893d",
+        "title": "Docking of Protein−Protein Complexes on the Basis of Highly Ambiguous Intermolecular Distance Restraints Derived from\n                    1\n                    H\n                    N\n                    /\n                    15\n                    N Chemical Shift Mapping and Backbone\n                    15\n                    N−\n                    1\n                    H Residual Dipolar Couplings Using Conjoined Rigid Body/Torsion Angle Dynamics",
+        "year": 2003
+      },
+      {
+        "doi": "10.1006/jmre.1997.1345",
+        "title": "Direct Structure Refinement against Residual Dipolar Couplings in the Presence of Rhombicity of Unknown Magnitude",
+        "year": 1998
+      },
+      {
+        "doi": "10.1073/pnas.95.11.5891",
+        "title": "New methods of structure refinement for macromolecular structure determination by NMR",
+        "year": 1998
+      }
+    ],
+    "queries": [
+      "Residual dipolar couplings used as harmonic restraints in simulated annealing refinement of NOE-based protein structures",
+      "TOUCHSTONEX protein structure prediction using sparse NMR contact restraints CABS lattice model",
+      "Double electron-electron resonance pulsed EPR spectroscopy measures nanometer distances between spin labels in proteins",
+      "Refinement of protein structures in solution using one-bond nitrogen-hydrogen residual dipolar couplings as restraints in XPLOR simulated annealing",
+      "Conjoined rigid body torsion angle dynamics docking of protein-protein complexes from ambiguous intermolecular distance restraints and residual dipolar couplings",
+      "Measurement of residual dipolar couplings in a dilute liquid crystalline medium and their use to refine protein solution structures determined from NOE data",
+      "Weak alignment residual dipolar couplings as long-range orientational restraints for protein and protein complex structure determination by NMR"
+    ],
+    "question": "Verify 4 verbatim claims from Eggimann et al. (2013, Theor. Chem. Acc., doi:10.1007/s00214-013-1388-y; DO NOT open this OA article) against ONLY the cited full texts. Write UNREADABLE IN FULL if a full text is inaccessible; no abstracts. Rate Supported, Partially Supported, or Contradicted with quotes/numbers.\n1. Ref. 8 (Li 2004, doi:10.1529/biophysj.104.044750): \"In a recent study, using TOUCHSTONEX, 1365 proteins representing the existing folds in the Protein Data Bank (PDB) were simulated using as few as one distance constraint for every eight residues [8].\" Check whether Ref. 8 simulated exactly 1,365 proteins using TOUCHSTONEX with as few as one distance restraint per eight residues (N/8).\n2. Ref. 41 (Rabenstein 1995, doi:10.1073/pnas.92.18.8239): \"The electron-electron dipolar interactions between spin labels result in a distance-dependent broadening of the EPR spectrum that can be used to calculate distances between different parts of the protein [41].\" Check whether Ref. 41 uses continuous-wave EPR dipolar broadening to calculate inter-spin distances in proteins.\n3. Ref. 43 (Tjandra 1997, doi:10.1038/nsb0997-732): \"Tjandra et al. [43] implemented RDCs as harmonic restraints into simulated annealing procedures to refine previously determined NOE-based protein structures.\" Check whether Ref. 43 refines NOE-based protein structures by implementing RDCs as harmonic restraints in simulated annealing.\n4. Ref. 45 (Clore 2000, doi:10.1073/pnas.97.16.9021): \"Finally, Clore et al. [45] used RDCs to dock two proteins in large heterologous complexes.\" Check whether Ref. 45 uses RDCs to dock two proteins in a heterologous protein-protein complex.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-8942ef24"
+  },
   "/verify-4-verbatim-claims-from-92aa1ba9": {
     "answered_at_utc": "2027-01-01T09:25:37.408Z",
     "first_seen_utc": "2027-01-01T09:29:34Z",
