@@ -1175,6 +1175,78 @@
     ],
     "url": "https://sci-bot.ru/i-would-like-to-thermally-e5351f33"
   },
+  "/in-under-1200-words-in-28398843": {
+    "answered_at_utc": "2027-01-01T03:32:21.722Z",
+    "first_seen_utc": "2027-01-01T03:38:08Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1126/sciadv.1600663",
+        "title": "A dynamic hydrophobic core orchestrates allostery in protein kinases",
+        "year": 2017
+      },
+      {
+        "doi": "10.1074/jbc.m805862200",
+        "title": "Contribution of Non-catalytic Core Residues to Activity and Regulation in Protein Kinase A",
+        "year": 2009
+      },
+      {
+        "doi": "10.1074/jbc.m109.061820",
+        "title": "Global Consequences of Activation Loop Phosphorylation on Protein Kinase A",
+        "year": 2010
+      },
+      {
+        "doi": "10.1073/pnas.1102701108",
+        "title": "Dynamically committed, uncommitted, and quenched states encoded in protein kinase A revealed by NMR spectroscopy",
+        "year": 2011
+      },
+      {
+        "doi": "10.1371/journal.pbio.1001680",
+        "title": "Deciphering the Structural Basis of Eukaryotic Protein Kinase Regulation",
+        "year": 2013
+      },
+      {
+        "doi": "10.1074/jbc.m111.335091",
+        "title": "Structural Basis for the Regulation of Protein Kinase A by Activation Loop Phosphorylation",
+        "year": 2012
+      },
+      {
+        "doi": "10.1038/nchembio.452",
+        "title": "Dynamics connect substrate recognition to catalysis in protein kinase A",
+        "year": 2010
+      },
+      {
+        "doi": "10.1021/bi500684c",
+        "title": "Molecular Features of Product Release for the PKA Catalytic Cycle",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.str.2014.09.010",
+        "title": "Synchronous Opening and Closing Motions Are Essential for cAMP-Dependent Protein Kinase A Signaling",
+        "year": 2014
+      },
+      {
+        "doi": "10.1021/bi00284a025",
+        "title": "Amino acid sequence of the catalytic subunit of bovine type II adenosine cyclic 3',5'-phosphate-dependent protein kinase",
+        "year": 1983
+      }
+    ],
+    "queries": [
+      "Which residues form the regulatory R-spine and catalytic C-spine in the protein kinase A catalytic subunit and what are their sequence positions?",
+      "What is the amino acid sequence of the activation segment of the PKA catalytic subunit from the DFG motif through Thr197 to the APE motif?",
+      "Methyl-TROSY CPMG relaxation dispersion reveals microsecond-to-millisecond dynamics of hydrophobic core residues in the PKA catalytic subunit upon nucleotide and substrate binding",
+      "Leucine 172, leucine 173 and isoleucine 174 in beta strand 7 form the catalytic spine C-spine of PKA and pack against the adenine ring of ATP",
+      "How do the beta7 and beta8 strands of the C-lobe of the PKA catalytic subunit connect the catalytic loop and the magnesium positioning loop?",
+      "The catalytic spine of PKA consists of Val57, Ala70, Met118, Leu172, Leu173 and Ile174 and is completed by the adenine ring of ATP",
+      "The PKA catalytic subunit contains the sequence IQVTDFGFAKRVKGRTWTLCGTPEYLAPEII spanning the DFG motif and the activation loop phosphosite"
+    ],
+    "question": "In under 1200 words, in 10.1126/sciadv.1600663, extract the amino-acid sequence/numbering for residues 170-190 as stated, and every residue label used for CPMG/dynamics discussion in that range with locations. Check labels against sequence. Quote exact labels.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/in-under-1200-words-in-28398843"
+  },
   "/list-existing-scientific-studies-and-d44e1132": {
     "answered_at_utc": "2027-01-01T01:05:37.160Z",
     "first_seen_utc": "2027-01-01T01:07:52Z",
