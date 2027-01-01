@@ -86,6 +86,90 @@
     ],
     "url": "https://sci-bot.ru/a-defense-of-israel-65d5fb98"
   },
+  "/after-a-press-release-or-e133001e": {
+    "answered_at_utc": "2027-01-01T01:50:12.369Z",
+    "first_seen_utc": "2027-01-01T01:57:57Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1017/s002210901300046x",
+        "title": "Market Reaction to Corporate Press Releases",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.jfineco.2016.06.006",
+        "title": "Information Shocks and Short-Term Market Underreaction",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.frl.2016.12.016",
+        "title": "Limit order books and liquidity around scheduled and non-scheduled announcements: Empirical evidence from NASDAQ Nordic",
+        "year": 2017
+      },
+      {
+        "doi": "10.2139/ssrn.262452",
+        "title": "Stock Price Reaction to News and No-news: Drift and Reversal After Headlines",
+        "year": 2001
+      },
+      {
+        "doi": "10.1111/j.1475-679x.2008.00290.x",
+        "title": "Implications of Transaction Costs for the Post–Earnings Announcement Drift",
+        "year": 2008
+      },
+      {
+        "doi": "10.1108/17439130810837366",
+        "title": "The information content of earnings announcements in Denmark",
+        "year": 2008
+      },
+      {
+        "doi": "10.1080/09638180.2023.2242424",
+        "title": "Grabbing Investor Attention with Limited Resources: A Study of Small Cap Firms’ Communication Channels",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/0022-1082.00349",
+        "title": "The High‐Volume Return Premium",
+        "year": 2001
+      },
+      {
+        "doi": "10.1111/j.0306-686x.2004.00558.x",
+        "title": "Individual Investors’ Sentiment and Temporary Stock Price Pressure",
+        "year": 2004
+      },
+      {
+        "doi": "10.1080/09638189600000013",
+        "title": "Stock returns and earnings announcements in Finland",
+        "year": 1996
+      },
+      {
+        "doi": "10.1111/j.1540-6261.2012.01726.x",
+        "title": "Selective Publicity and Stock Prices",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.jfineco.2021.04.003",
+        "title": "Pervasive underreaction: Evidence from high-frequency data",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "post-announcement price drift and reversal after company press releases in small-cap stocks",
+      "market reaction to company announcements in Nordic small-cap stocks short-term price reversal",
+      "attention-driven buying after news announcements leads to short-run overreaction and subsequent reversal in small stocks",
+      "event study of company news announcements on the Oslo Stock Exchange and Swedish small-cap market liquidity",
+      "stock price reaction to news and no-news drift and reversal after headlines",
+      "transaction costs and trading frictions limit the profitability of post-announcement drift strategies in small illiquid stocks",
+      "post-earnings announcement drift in European small and mid-cap stocks evidence from Sweden Finland Denmark",
+      "high volume return premium and investor attention after extreme volume shocks predict future returns",
+      "retail investor buying after positive news announcements creates temporary price pressure that reverses within weeks",
+      "paid stock promotion and frequent press releases by microcap firms inflate volume and returns then reverse"
+    ],
+    "question": "After a press release or order announcement by a very small listed company, do prices keep rising or fall back over the next one to twenty days? Which announcements, trading volumes and spreads matter, and can the effect be traded after costs? Include Nordic or European small-cap evidence if there is any, and give authors, year, title and journal for each.",
+    "topics": [
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/after-a-press-release-or-e133001e"
+  },
   "/approximately-how-many-years-do-7bbc31f3": {
     "answered_at_utc": "2027-01-01T00:17:27.061Z",
     "first_seen_utc": "2027-01-01T00:17:40Z",
@@ -324,6 +408,83 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/best-dental-bonding-agent-19314319"
+  },
+  "/compare-and-contrast-using-set-632117a3": {
+    "answered_at_utc": "2027-01-01T01:54:09.748Z",
+    "first_seen_utc": "2027-01-01T01:57:57Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1146/annurev-psych-010213-115043",
+        "title": "Emotion and Decision Making",
+        "year": 2015
+      },
+      {
+        "doi": "10.1111/cogs.70084",
+        "title": "Reconceptualizing Metacognitive Experience in Dual‐Process Reasoning: The Role of Emotion in Triggering Deliberation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1017/s0140525x15001636",
+        "title": "Beyond disjoint brain networks: Overlapping networks for cognition and emotion",
+        "year": 2016
+      },
+      {
+        "doi": "10.1017/s0140525x14001083",
+        "title": "The cognitive-emotional amalgam",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/10848770.2025.2506826",
+        "title": "A Case for Integrating Philosophy, Psychology, and Neuroscience for Understanding the Relationship between Reason and Emotion",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s12124-021-09637-5",
+        "title": "The Relation between Emotion and Intellect: Which Governs Which?",
+        "year": 2021
+      },
+      {
+        "doi": "10.1093/scan/nsw154",
+        "title": "The theory of constructed emotion: an active inference account of interoception and categorization",
+        "year": 2016
+      },
+      {
+        "doi": "10.1038/s44159-023-00199-4",
+        "title": "The contextual basis of constructed emotions reimagined",
+        "year": 2023
+      },
+      {
+        "doi": "10.3389/fpsyg.2015.00573",
+        "title": "Follow the heart or the head? The interactive influence model of emotion and cognition",
+        "year": 2015
+      },
+      {
+        "doi": "10.1037/dec0000029",
+        "title": "Modeling the interplay between affect and deliberation.",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/09515089.2018.1476680",
+        "title": "The sound-board account of reasoning: A one-system alternative to dual-process theory",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.tics.2003.08.012",
+        "title": "In two minds: dual-process accounts of reasoning",
+        "year": 2003
+      }
+    ],
+    "queries": [
+      "How do emotion and reason interact in human decision making according to dual-process theory?",
+      "Do emotion and cognition rely on overlapping neural systems rather than separate brain regions?",
+      "Is the dichotomy between reason and emotion a false dichotomy in philosophy of mind and psychology?",
+      "Does the theory of constructed emotion imply that emotion concepts and cognition share the same predictive machinery?",
+      "Can reasoning be explained by a single memory-based system rather than two separate systems?"
+    ],
+    "question": "\"compare and contrast\" using set theory reason vs emotion duality",
+    "topics": [],
+    "url": "https://sci-bot.ru/compare-and-contrast-using-set-632117a3"
   },
   "/do-stop-loss-and-profit-9a6424cf": {
     "answered_at_utc": "2027-01-01T00:49:21.382Z",
