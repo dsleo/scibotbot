@@ -1523,6 +1523,86 @@
     ],
     "url": "https://sci-bot.ru/in-under-1200-words-in-28398843"
   },
+  "/in-under-1200-words-in-d8d23b84": {
+    "answered_at_utc": "2027-01-01T03:58:59.488Z",
+    "first_seen_utc": "2027-01-01T04:00:46Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1126/sciadv.1600663",
+        "title": "A dynamic hydrophobic core orchestrates allostery in protein kinases",
+        "year": 2017
+      },
+      {
+        "doi": "10.1073/pnas.0607656103",
+        "title": "Surface comparison of active and inactive protein kinases identifies a conserved activation mechanism",
+        "year": 2006
+      },
+      {
+        "doi": "10.1093/nar/16.16.8189",
+        "title": "A cDNA clone encoding human cAMP-dependent protein kinase catalytic subunit Cα",
+        "year": 1988
+      },
+      {
+        "doi": "10.1126/science.1862342",
+        "title": "Crystal Structure of the Catalytic Subunit of Cyclic Adenosine Monophosphate-Dependent Protein Kinase",
+        "year": 1991
+      },
+      {
+        "doi": "10.1371/journal.pbio.1001680",
+        "title": "Deciphering the Structural Basis of Eukaryotic Protein Kinase Regulation",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.str.2014.09.010",
+        "title": "Synchronous Opening and Closing Motions Are Essential for cAMP-Dependent Protein Kinase A Signaling",
+        "year": 2014
+      },
+      {
+        "doi": "10.1074/jbc.m109.061820",
+        "title": "Global Consequences of Activation Loop Phosphorylation on Protein Kinase A",
+        "year": 2010
+      },
+      {
+        "doi": "10.1038/nchembio.452",
+        "title": "Dynamics connect substrate recognition to catalysis in protein kinase A",
+        "year": 2010
+      },
+      {
+        "doi": "10.1073/pnas.1102701108",
+        "title": "Dynamically committed, uncommitted, and quenched states encoded in protein kinase A revealed by NMR spectroscopy",
+        "year": 2011
+      },
+      {
+        "doi": "10.1007/s13361-019-02341-0",
+        "title": "Comprehensive Characterization of the Recombinant Catalytic Subunit of cAMP-Dependent Protein Kinase by Top-Down Mass Spectrometry",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.bbapap.2013.03.007",
+        "title": "PKA: Lessons learned after twenty years",
+        "year": 2013
+      },
+      {
+        "doi": "10.1073/pnas.78.2.848",
+        "title": "Complete amino acid sequence of the catalytic subunit of bovine cardiac muscle cyclic AMP-dependent protein kinase.",
+        "year": 1981
+      }
+    ],
+    "queries": [
+      "Identification of the hydrophobic spines, regulatory R-spine and catalytic C-spine, and shell residues in protein kinase A with residue numbers",
+      "Amino acid sequence of the mouse cAMP-dependent protein kinase catalytic subunit C alpha with numbering and sites of phosphorylation and myristoylation",
+      "Secondary structure assignment of protein kinase A catalytic subunit: residue ranges of beta strands beta7 and beta8 and the catalytic loop",
+      "Methyl CPMG relaxation dispersion NMR reveals microsecond-millisecond conformational exchange of hydrophobic core residues in the protein kinase A catalytic subunit",
+      "Composition of the catalytic C-spine of protein kinase A including V57, A70, L106 and L173 with the adenine ring of ATP",
+      "The helix scaffold and the catalytic spine residues in protein kinase A: which residues make up the C-spine and shell"
+    ],
+    "question": "In under 1200 words, in 10.1126/sciadv.1600663, extract the amino-acid sequence/numbering for residues 170-190 as stated, and every residue label used for CPMG/dynamics discussion in that range with locations. Check labels against sequence. Quote exact labels.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/in-under-1200-words-in-d8d23b84"
+  },
   "/list-existing-scientific-studies-and-d44e1132": {
     "answered_at_utc": "2027-01-01T01:05:37.160Z",
     "first_seen_utc": "2027-01-01T01:07:52Z",
