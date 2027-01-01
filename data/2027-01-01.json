@@ -3389,6 +3389,84 @@
     ],
     "url": "https://sci-bot.ru/hasidism-b3337400"
   },
+  "/hbim-workflows-for-the-refurbishment-e129e7fd": {
+    "answered_at_utc": "2027-01-01T13:22:55.211Z",
+    "first_seen_utc": "2027-01-01T13:55:25Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.daach.2024.e00366",
+        "title": "Heritage building information modeling (HBIM) for heritage conservation: Framework of challenges, gaps, and existing limitations of HBIM",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/17452007.2019.1674126",
+        "title": "Digitisation of existing buildings to support building assessment schemes: viability of automated sustainability-led design scan-to-BIM process",
+        "year": 2019
+      },
+      {
+        "doi": "10.1108/jfm-11-2017-0064",
+        "title": "Integration of point cloud data and hyperspectral imaging as a data gathering methodology for refurbishment projects using building information modelling (BIM)",
+        "year": 2019
+      },
+      {
+        "doi": "10.3390/rs12071094",
+        "title": "From Point Cloud Data to Building Information Modelling: An Automatic Parametric Workflow for Heritage",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/09613218.2023.2204417",
+        "title": "Energy and environmental improvement of built heritage: HBIM simulation-based approach applied to nine Mediterranean case-studies",
+        "year": 2023
+      },
+      {
+        "doi": "10.3390/su10040908",
+        "title": "Protocol to Manage Heritage-Building Interventions Using Heritage Building Information Modelling (HBIM)",
+        "year": 2018
+      },
+      {
+        "doi": "10.3390/app7101030",
+        "title": "From Point Clouds to Building Information Models: 3D Semi-Automatic Reconstruction of Indoors of Existing Buildings",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.autcon.2024.105366",
+        "title": "3D object recognition using deep learning for automatically generating semantic BIM data",
+        "year": 2024
+      },
+      {
+        "doi": "10.3390/ijgi9040228",
+        "title": "Digital Twin: Research Framework to Support Preventive Conservation Policies",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s41024-023-00292-4",
+        "title": "BIM interoperability in the maintenance planning process for existing buildings",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.culher.2023.10.015",
+        "title": "HBIM-based workflow for the integration of advanced photovoltaic systems in historical buildings",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/15583058.2021.1900951",
+        "title": "Operability of Point Cloud Data in an Architectural Heritage Information Model",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "HBIM workflow for the refurbishment and retrofit of existing buildings using laser scanning and point clouds",
+      "HBIM for energy retrofit and hygrothermal simulation of historic buildings to support renovation decisions",
+      "semi-automatic scan-to-BIM reconstruction of existing buildings with deep learning semantic segmentation of point clouds",
+      "digital twin and HBIM for facility management and planned conservation of existing buildings lifecycle data management"
+    ],
+    "question": "HBIM Workflows for the  Refurbishment of Existing Buildings",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/hbim-workflows-for-the-refurbishment-e129e7fd"
+  },
   "/how-do-large-technology-and-88d65dd7": {
     "answered_at_utc": "2027-01-01T02:26:43.435Z",
     "first_seen_utc": "2027-01-01T02:27:53Z",
@@ -8225,6 +8303,63 @@
       "Chemistry"
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-cbd95955"
+  },
+  "/verify-4-verbatim-claims-from-e0655e00": {
+    "answered_at_utc": "2027-01-01T13:53:41.142Z",
+    "first_seen_utc": "2027-01-01T13:55:25Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1021/ar4000407",
+        "title": "Reversible, Long-Range Radical Transfer in E. coli Class Ia Ribonucleotide Reductase",
+        "year": 2013
+      },
+      {
+        "doi": "10.1073/pnas.0536684100",
+        "title": "Displacement of the tyrosyl radical cofactor in ribonucleotide reductase obtained by single-crystal high-field EPR and 1.4-Å x-ray data",
+        "year": 2003
+      },
+      {
+        "doi": "10.1006/jmbi.1996.0546",
+        "title": "The Three-dimensional Structure of Mammalian Ribonucleotide Reductase Protein R2 Reveals a More-accessible Iron-radical Site than R2",
+        "year": 1996
+      },
+      {
+        "doi": "10.1021/ja068805f",
+        "title": "Proton-Coupled Electron Transfer in a Biomimetic Peptide as a Model of Enzyme Regulatory Mechanisms",
+        "year": 2007
+      },
+      {
+        "doi": "10.1074/jbc.273.33.21003",
+        "title": "Preserved Catalytic Activity in an Engineered Ribonucleotide Reductase R2 Protein with a Nonphysiological Radical Transfer Pathway",
+        "year": 1998
+      },
+      {
+        "doi": "10.1021/bi060325d",
+        "title": "Cation Mediation of Radical Transfer between Trp48 and Tyr356 during O2 Activation by Protein R2 of Escherichia coli Ribonucleotide Reductase:  Relevance to R1−R2 Radical Transfer in Nucleotide Reduction?",
+        "year": 2006
+      },
+      {
+        "doi": "10.1021/ja209016j",
+        "title": "Deciphering Radical Transport in the Large Subunit of Class I Ribonucleotide Reductase",
+        "year": 2012
+      },
+      {
+        "doi": "10.1021/jp404757r",
+        "title": "Redox-Linked Conformational Control of Proton-Coupled Electron Transfer: Y122 in the Ribonucleotide Reductase β2 Subunit",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "What is the conserved radical transfer pathway between tyrosine 122 in beta2 and cysteine 439 in R2 of class Ia ribonucleotide reductase?",
+      "Is tryptophan 48 conserved among class Ia ribonucleotide reductase R2 sequences and does it participate in radical transfer?"
+    ],
+    "question": "Verify 4 verbatim claims from Pagba et al. (2015, Nat. Commun., doi:10.1038/ncomms10010; DO NOT open this OA article) against ONLY the cited full texts. Write UNREADABLE IN FULL if a full text is inaccessible; no abstracts. Rate Supported, Partially Supported, or Contradicted with quotes/numbers.\n1. Ref. 3 (Minnihan 2013, doi:10.1021/ar4000407): \"The charge transfer between Y122 and C439 occurs over 35 A and is mediated by a conserved pathway of tyrosine side chains (3).\" Check whether Ref. 3 reports a 35 A distance between Y122 and C439 mediated by conserved tyrosine side chains (and whether W48 is also part of the pathway).\n2. Ref. 7 (Hogbom 2003, doi:10.1073/pnas.0536684100): \"Although there is no high-resolution structure of Y122O-diferric beta2, in structures of the met state (Y122OH-diferric state) (7), Y122OH is buried in a hydrophobic environment and is about 10 A from a surface-exposed tryptophan, beta2 W48.\" Check whether Ref. 7 reports only the met state or actually reports a crystal structure of the active Y122 radical state.\n3. Ref. 8 (Kauppi 1996, doi:10.1006/jmbi.1996.0546): \"This tryptophan is highly conserved in class 1a beta2 sequences (8).\" Check whether Ref. 8 examines conservation of W48 across class 1a RNR beta2 sequences.\n4. Ref. 17 (Sibert 2007, doi:10.1021/ja068805f): \"For Peptide A, the NMR structure has shown that the peptide is beta hairpin, that H14 has a pi-pi cross-strand interaction with Y5, and that Y5 is hydrogen bonded to R16 (ref. 17).\" Check whether Ref. 17 reports an NMR structure of Peptide A with H14-Y5 pi-pi stacking and a Y5-R16 hydrogen bond.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-e0655e00"
   },
   "/verify-4-verbatim-claims-from-ff5e942b": {
     "answered_at_utc": "2027-01-01T12:52:07.094Z",
