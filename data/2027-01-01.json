@@ -1803,6 +1803,63 @@
     ],
     "url": "https://sci-bot.ru/do-stop-loss-and-profit-9a6424cf"
   },
+  "/do-you-have-books-5f5f17bc": {
+    "answered_at_utc": "2027-01-01T09:08:19.533Z",
+    "first_seen_utc": "2027-01-01T09:09:31Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1515/9783486723366",
+        "title": "Mechanik des menschlichen Körpers",
+        "year": null
+      },
+      {
+        "doi": "10.1080/00219266.2014.973435",
+        "title": "Human Physiology (Fourth edition)",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/978-3-031-72581-4",
+        "title": "Handbook of Cardiac Anatomy, Physiology, and Devices",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/c2014-0-00513-8",
+        "title": "The Scientist's Guide to Cardiac Metabolism",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/978-3-031-20987-1",
+        "title": "Textbook of Musculoskeletal Disorders",
+        "year": 2023
+      },
+      {
+        "doi": "10.1002/9780470695012",
+        "title": "Handbook of Sports Medicine and Science: Road Cycling",
+        "year": 2000
+      },
+      {
+        "doi": "10.1016/s0031-9406(05)65482-x",
+        "title": "Handbook of Sports Medicine A symptom-oriented approach",
+        "year": 1999
+      },
+      {
+        "doi": "10.1007/978-3-031-33867-0",
+        "title": "Sideline Management in Sports",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "textbook chapter overview of human physiology and disease mechanisms for students",
+      "medical textbook monograph on cardiovascular physiology and pathophysiology published as a book",
+      "handbook or reference book on exercise physiology and sports medicine for practitioners"
+    ],
+    "question": "do you have books?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/do-you-have-books-5f5f17bc"
+  },
   "/does-the-return-of-silver-ef11a222": {
     "answered_at_utc": "2027-01-01T05:29:35.741Z",
     "first_seen_utc": "2027-01-01T05:38:38Z",
