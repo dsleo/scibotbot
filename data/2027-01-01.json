@@ -1087,6 +1087,95 @@
     ],
     "url": "https://sci-bot.ru/after-an-equity-index-fund-dbc23923"
   },
+  "/algorithm-to-predict-the-lottery-93725d27": {
+    "answered_at_utc": "2027-01-01T18:27:05.219Z",
+    "first_seen_utc": "2027-01-01T18:28:07Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/01621459.1993.10476320",
+        "title": "Estimating Hot Numbers and Testing Uniformity for the Lottery",
+        "year": 1993
+      },
+      {
+        "doi": "10.1111/1467-985x.00056",
+        "title": "The Statistics of the National Lottery",
+        "year": 1997
+      },
+      {
+        "doi": "10.1145/3026724.3026730",
+        "title": "Analyzing efficiency of Pseudo-Random Number Generators using Machine Learning",
+        "year": 2016
+      },
+      {
+        "doi": "10.2139/ssrn.1797584",
+        "title": "Predicting Lotto Numbers",
+        "year": 2011
+      },
+      {
+        "doi": "10.1080/0003684042000295629",
+        "title": "The British gambler's fallacy",
+        "year": 2004
+      },
+      {
+        "doi": "10.1080/01621459.1989.10478862",
+        "title": "Maximum Entropy and the Lottery",
+        "year": 1989
+      },
+      {
+        "doi": "10.1111/1467-9884.00160",
+        "title": "Using Maximum Entropy to Double One's Expected Winnings in the UK National Lottery",
+        "year": 1998
+      },
+      {
+        "doi": "10.1016/j.physa.2008.07.017",
+        "title": "Statistical auditing and randomness test of lotto -type games",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.eswa.2011.04.124",
+        "title": "Detecting fraud in online games of chance and lotteries",
+        "year": 2011
+      },
+      {
+        "doi": "10.1111/j.1467-985x.2009.00599.x",
+        "title": "Modelling the Probability Distribution of Prize Winnings in the UK National Lottery: Consequences of Conscious Selection",
+        "year": 2009
+      },
+      {
+        "doi": "10.1111/j.1467-985x.2011.00693.x",
+        "title": "Investigating the Behavioural Characteristics of Lottery Players by Using a Combination Preference Model for Conscious Selection",
+        "year": 2011
+      },
+      {
+        "doi": "10.1109/icassp.2019.8682428",
+        "title": "Predicting the Secret Parameters of a Chaotic Random Number Generator from Time Series",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/09332480.2020.1726116",
+        "title": "Maximizing the Expected Value of a Lottery Ticket: How to Sell and When to Buy",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "Can statistical analysis of past lottery draws predict future winning numbers?",
+      "predicting pseudorandom number generator output lottery machine learning predictability",
+      "Do hot and cold numbers in lottery draws have any predictive value for future draws",
+      "neural network time series forecasting of lottery draw sequences compared with random choice",
+      "choosing unpopular lottery combinations to maximize expected prize winnings pari-mutuel",
+      "randomness testing and fraud detection in lottery random number generators game integrity",
+      "lottery players' number preferences birthdates ticket layout predictable biases in number choice",
+      "reconstructing the internal state of a pseudorandom number generator from observed outputs to predict future values",
+      "spurious patterns and overfitting in machine learning on random data why random sequences cannot be predicted"
+    ],
+    "question": "algorithm to predict the lottery",
+    "topics": [
+      "Mathematics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/algorithm-to-predict-the-lottery-93725d27"
+  },
   "/america-isnt-responsible-for-cubas-5a155507": {
     "answered_at_utc": "2027-01-01T07:24:08.319Z",
     "first_seen_utc": "2027-01-01T07:29:15Z",
@@ -6180,6 +6269,81 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/is-there-any-topic-of-059048ef"
+  },
+  "/lacide-hyaluronique-dans-larthrose-du-f2bd7c75": {
+    "answered_at_utc": "2027-01-01T18:22:29.176Z",
+    "first_seen_utc": "2027-01-01T18:28:07Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1016/j.joca.2025.01.008",
+        "title": "Quantitative analysis of the efficacy and associated factors of intra-articular hyaluronic acid with respect to osteoarthritis symptoms: A systematic review of randomized trials and model-based meta-analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1136/bmj.o2190",
+        "title": "Viscosupplementation for knee osteoarthritis: systematic review and meta-analysis",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.arth.2025.04.071",
+        "title": "Increased Incidence of Spin and Reporting Bias on the Use of Hyaluronic Acid for the Treatment of Knee Osteoarthritis: An Evaluation of Systematic Reviews and Meta-Analyses",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.semarthrit.2018.06.002",
+        "title": "Why we should definitely include intra-articular hyaluronic acid as a therapeutic option in the management of knee osteoarthritis: Results of an extensive critical literature review",
+        "year": 2019
+      },
+      {
+        "doi": "10.1177/1947603520905113",
+        "title": "Severe Acute Localized Reactions Following Intra-Articular Hyaluronic Acid Injections in Knee Osteoarthritis",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.knee.2024.12.003",
+        "title": "Hyaluronic acid injections administered within two months prior to total knee arthroplasty increase the risk for periprosthetic joint infection",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.rhum.2020.07.013",
+        "title": "Recommandations de la Société française de rhumatologie sur la prise en charge pharmacologique de la gonarthrose",
+        "year": 2020
+      },
+      {
+        "doi": "10.3233/bmr-230097",
+        "title": "Different doses of hyaluronic acid injections in patients with knee osteoarthritis: A multicenter, randomized, prospective, single-blind, clinical study",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.arth.2023.03.079",
+        "title": "Patient-Reported Outcomes Following Intra-articular Hyaluronic Acid for Knee Osteoarthritis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/s1169-8330(16)30400-8",
+        "title": "Recommandations du groupe EUROVISCO pour le retraitement par acide hyaluronique des patients préalablement traités par viscosupplémentation pour une gonarthrose",
+        "year": 2016
+      },
+      {
+        "doi": "10.1371/journal.pone.0145776",
+        "title": "Hyaluronic Acid Injections Are Associated with Delay of Total Knee Replacement Surgery in Patients with Knee Osteoarthritis: Evidence from a Large U.S. Health Claims Database",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "Efficacité de l'injection intra-articulaire d'acide hyaluronique dans la gonarthrose",
+      "Viscosupplémentation par acide hyaluronique : controverse sur l'efficacité et effets indésirables selon les méta-analyses récentes",
+      "Poids moléculaire et schéma d'administration de l'acide hyaluronique injectable dans le genou : comparaison des hauts et bas poids moléculaires",
+      "Tolérance et effets indésirables des injections intra-articulaires d'acide hyaluronique du genou : réactions pseudo-septiques et infections",
+      "Recommandations des sociétés savantes sur la prise en charge de la gonarthrose et place de l'acide hyaluronique dans les guidelines",
+      "Les injections d'acide hyaluronique retardent-elles la recours à la prothèse totale du genou et sont-elles coût-efficaces ?"
+    ],
+    "question": "l'acide hyaluronique dans l'arthrose du genou",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/lacide-hyaluronique-dans-larthrose-du-f2bd7c75"
   },
   "/le-bronchopneumopathie-chronique-physiopathologiesignes-clin-68616ae6": {
     "answered_at_utc": "2027-01-01T17:52:57.179Z",
