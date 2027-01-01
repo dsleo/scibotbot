@@ -3205,6 +3205,71 @@
     ],
     "url": "https://sci-bot.ru/i-had-a-surgically-fixed-34d1b77a"
   },
+  "/i-had-a-surgically-fixed-de7f06ad": {
+    "answered_at_utc": "2027-01-01T10:00:17.418Z",
+    "first_seen_utc": "2027-01-01T10:10:11Z",
+    "lang": "de",
+    "papers": [
+      {
+        "doi": "10.1186/1757-1146-6-46",
+        "title": "Interventions for increasing ankle joint dorsiflexion: a systematic review and meta‐analysis",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.foot.2017.09.006",
+        "title": "Chronic effect of different types of stretching on ankle dorsiflexion range of motion: Systematic review and meta-analysis",
+        "year": 2018
+      },
+      {
+        "doi": "10.4085/1062-6050-49.3.71",
+        "title": "Strength-Training Protocols to Improve Deficits in Participants With Chronic Ankle Instability: A Randomized Controlled Trial",
+        "year": 2015
+      },
+      {
+        "doi": "10.1371/journal.pone.0262023",
+        "title": "Exercise-based rehabilitation reduces reinjury following acute lateral ankle sprain: A systematic review update with meta-analysis",
+        "year": 2022
+      },
+      {
+        "doi": "10.1136/bjsm.2006.029645",
+        "title": "Do voluntary strength, proprioception, range of motion, or postural sway predict occurrence of lateral ankle sprain?",
+        "year": 2006
+      },
+      {
+        "doi": "10.1186/s40945-019-0054-7",
+        "title": "Do alterations in muscle strength, flexibility, range of motion, and alignment predict lower extremity injury in runners: a systematic review",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.msksp.2024.103169",
+        "title": "A combined program of education plus exercise versus general advice for ankle osteoarthritis: A feasibility randomised controlled trial",
+        "year": 2024
+      },
+      {
+        "doi": "10.1136/jisakos-2016-000062",
+        "title": "Neuromuscular training is effective to prevent ankle sprains in a sporting population: a meta-analysis translating evidence into optimal prevention strategies",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "Do stretching and mobilisation exercises increase ankle dorsiflexion range of motion in adults, and do the gains persist after stopping?",
+      "How long do ankle dorsiflexion range of motion gains last after stopping a stretching programme, and how large is the effect of weight-bearing versus non-weight-bearing stretching?",
+      "Does progressive resistance training increase ankle dorsiflexor and tibialis anterior muscle strength in healthy adults and people with chronic ankle instability?",
+      "Do exercise-based prevention programmes reduce the risk of ankle sprain recurrence and running-related injury in adults?",
+      "Are limited ankle dorsiflexion range of motion and weak ankle dorsiflexor strength prospective risk factors for running-related injuries?",
+      "Which modifiable intrinsic risk factors, including ankle range of motion and muscle strength, predict running-related injuries in recreational runners?",
+      "Does exercise therapy improve pain, stiffness and function in people with ankle osteoarthritis or post-traumatic ankle joint changes?",
+      "What are the effects of exercise and manual therapy on pain, stiffness and physical function in ankle osteoarthritis? A systematic review",
+      "Does physiotherapy exercise improve ankle range of motion, strength and function after surgical fixation of an ankle fracture?",
+      "Randomised controlled trials of exercise therapy for ankle osteoarthritis and post-traumatic ankle arthritis",
+      "Does neuromuscular training or balance training prevent ankle sprains in military recruits and physically active adults?"
+    ],
+    "question": "I had a surgically fixed (ORIF) bimalleolar ankle fracture several years ago and now run regularly, including trail running. I am considering adding three types of exercises to my strength routine: (a) exercises to improve ankle dorsiflexion range of motion (e.g. weight-bearing knee-to-wall lunge stretches, calf stretching, self-mobilisation with a band), (b) tibialis anterior raises (loaded dorsiflexion against a wall or with a weight), and (c) resistance-band exercises for the ankle (inversion, eversion, dorsiflexion, plantarflexion).\n\nFor each of the three, please review whether it actually works, separately for these outcomes:\n1. Dorsiflexion range of motion: how many degrees are gained, and do the gains persist after stopping?\n2. Strength of the targeted muscles.\n3. Running-related injury or ankle sprain prevention, in particular after a previous ankle injury or fracture.\n4. Function, pain or stiffness in people with post-traumatic ankle changes or early ankle osteoarthritis.\n\nAlso state whether limited dorsiflexion or weak dorsiflexors are established prospective risk factors for running injuries, and how the evidence for these exercises compares with balance/neuromuscular training and calf (plantarflexor) strengthening.\n\nPrefer randomised trials and systematic reviews in adults; report separately whether participants were healthy, had chronic ankle instability, or were post-fracture, and say explicitly if no study exists for long-term post-fracture patients. Report military data separately. Give effect sizes with 95% CIs, absolute differences (degrees, % injuries) and NNT where possible. Name contradicting studies and potential conflicts of interest (e.g. influencer or equipment-manufacturer involvement). Mark findings from full texts vs abstracts only, and give a DOI for every study.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/i-had-a-surgically-fixed-de7f06ad"
+  },
   "/i-would-like-to-thermally-e5351f33": {
     "answered_at_utc": "2027-01-01T02:13:41.017Z",
     "first_seen_utc": "2027-01-01T02:17:54Z",
