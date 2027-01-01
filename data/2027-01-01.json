@@ -271,6 +271,79 @@
     ],
     "url": "https://sci-bot.ru/24-cfd-model-and-numerical-e08c107a"
   },
+  "/31-field-measured-pm25-reduction-730ee5c9": {
+    "answered_at_utc": "2027-01-01T14:46:21.938Z",
+    "first_seen_utc": "2027-01-01T14:53:01Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.buildenv.2025.112659",
+        "title": "An in-situ test method for portable air cleaners",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/23744731.2018.1493310",
+        "title": "Numerical evaluation of the effect of air distribution system and location on performance of a portable air cleaner",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.scitotenv.2023.168671",
+        "title": "Application of roadside air purifiers in urban street canyons: A pilot-scale study in Hong Kong",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.scs.2025.106633",
+        "title": "Passive barriers for improved air quality in pedestrian zones at adult and child breathing height",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jenvman.2025.126263",
+        "title": "Filtration systems for particulate matter reduction in outdoor air: a review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.scitotenv.2023.168786",
+        "title": "A systematic review and meta-analysis of field studies of portable air cleaners: Performance, user behavior, and by-product emissions",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/14733315.2024.2426399",
+        "title": "Airflow characteristics and pollution containment effectiveness of decentralized air purifiers under longitudinal ventilation in urban tunnels",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/02786826.2025.2484244",
+        "title": "Field evaluation of low-cost particulate matter (PM) sensor instruments in indoor and outdoor environments: A university lecture hall and urban southeastern United States",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jweia.2011.01.005",
+        "title": "Issues with validation of urban flow and dispersion CFD models",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.buildenv.2016.06.027",
+        "title": "Ten questions concerning modeling of near-field pollutant dispersion in the built environment",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "Mobile air cleaner PM2.5 reduction efficiency as a function of distance from the outlet in outdoor and semi-enclosed environments",
+      "CFD simulation validation of air cleaner clean air delivery rate with tracer gas decay measurements",
+      "Roadside air purifier reduction of particulate matter concentration at pedestrian breathing height measured at different distances downwind",
+      "Dust suppression and particulate removal by water mist or air cleaning equipment at construction sites semi-enclosed spaces",
+      "Review of active air cleaning systems for outdoor particulate matter reduction in urban environments and their limited spatial coverage",
+      "Statistical significance testing of paired field measurements uncertainty standard deviation versus standard error reporting in air quality studies",
+      "Effectiveness of decentralized air purifiers in semi-enclosed urban tunnels under longitudinal ventilation airflow containment",
+      "Dilution of a turbulent jet of clean air from an air purifier outlet in ambient wind measuring concentration decay with downwind distance",
+      "Best practice guidelines for CFD validation of outdoor pollutant dispersion against field measurements uncertainty"
+    ],
+    "question": "3.1. Field-measured PM2.5 reduction with distance\nThe reported field measurements show a consistent decrease in PM2.5 reduction with increasing distance from the maAC outlets at both deployment sites (Table 1). At the open campus site, the reduction decreased from 69 ± 8% at 1 m to 61 ± 5% at 3 m, 28 ± 3% at 5 m and 13 ± 8% at 10 m. At the semi-enclosed construction site, the corresponding reductions were 78 ± 8%, 68 ± 6%, 42 ± 6% and 25 ± 5%. The semi-enclosed site therefore exhibited numerically higher reductions at all four reported distances. Whether these between-site differences are statistically significant cannot be determined from the summary values alone; replicate-level data and the statistical test are required.\nTable 1. Reported field PM2.5 reductions and CFD clean-air tracer fractions at the four nominal downwind distances. Field uncertainties are reproduced as supplied; their statistical meaning (SD, SE or confidence interval) must be specified.\nDistance (m)\tOpen-site field PM2.5 reduction (%)\tSemi-enclosed field PM2.5 reduction (%)\tOpen-site CFD tracer (%)\tSemi-enclosed CFD tracer (%)\n1\t69 ± 8\t78 ± 8\t76\t80\n3\t61 ± 5\t68 ± 6\t44\t56\n5\t28 ± 3\t42 ± 6\t38\t41\n10\t13 ± 8\t25 ± 5\t22\t28",
+    "topics": [
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/31-field-measured-pm25-reduction-730ee5c9"
+  },
   "/a-defense-of-israel-65d5fb98": {
     "answered_at_utc": "2027-01-01T01:36:59.787Z",
     "first_seen_utc": "2027-01-01T01:37:43Z",
@@ -5211,6 +5284,111 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/les-accidents-vasculaires-crbraux-du-05002493"
+  },
+  "/les-formes-volutives-de-linsuffisance-38882a52": {
+    "answered_at_utc": "2027-01-01T14:52:45.598Z",
+    "first_seen_utc": "2027-01-01T14:53:01Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1007/s10741-025-10497-z",
+        "title": "Worsening heart failure: progress, pitfalls, and perspectives",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/eurheartj/ehad022",
+        "title": "Epidemiology and treatment of acute and chronic heart failure",
+        "year": 2023
+      },
+      {
+        "doi": "10.1093/eurheartj/ehaf229",
+        "title": "Heart failure: the need for cardiologist-guided follow-up to improve outcomes",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10741-023-10340-3",
+        "title": "Patient phenotype profiling using echocardiography and natriuretic peptides to personalise heart failure therapy",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jchf.2023.06.025",
+        "title": "Comorbidities in Heart Failure",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/s1261-694x(14)70647-9",
+        "title": "Insuffisance rénale et insuffisance cardiaque avancée : les liaisons dangereuses",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.acvd.2024.10.041",
+        "title": "Optimization of the treatment of Heart Failure with Reduced Ejection Fraction following the updated European Society of Cardiology guidelines",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jacc.2025.05.040",
+        "title": "Guideline-Directed Medical Therapy and Outcomes Among Patients With Heart Failure With Improved Ejection Fraction",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jointm.2023.03.001",
+        "title": "From Acute heart failure to cardiogenic shock patients requiring admission in ICU",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.hfc.2019.12.005",
+        "title": "Contemporary Management of Acute Decompensated Heart Failure and Cardiogenic Shock",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jchf.2024.04.029",
+        "title": "Therapeutic Options in Ambulatory Advanced Heart Failure",
+        "year": 2024
+      },
+      {
+        "doi": "10.1002/ejhf.1236",
+        "title": "Advanced Heart Failure: A Position Statement of the Heart Failure Association of the European Society of Cardiology",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41569-024-00988-1",
+        "title": "Iron deficiency and supplementation in heart failure",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ccl.2021.12.012",
+        "title": "Atrial Fibrillation in Heart Failure",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.amcp.2024.02.013",
+        "title": "La télésurveillance dans l’insuffisance cardiaque",
+        "year": 2024
+      },
+      {
+        "doi": "10.1002/ejhf.2115",
+        "title": "Universal definition and classification of heart failure: a report of the Heart Failure Society of America, Heart Failure Association of the European Society of Cardiology, Japanese Heart Failure Society and Writing Committee of the Universal Definition of Heart Failure",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "Formes évolutives de l'insuffisance cardiaque chronique et aiguë : classification et progression de la maladie",
+      "Modalités de suivi des patients insuffisants cardiaques : consultation spécialisée, dosage du peptide natriurétique, échocardiographie de contrôle",
+      "Complications de l'insuffisance cardiaque : insuffisance rénale, hyperkaliémie, troubles du rythme, cachexie et mortalité",
+      "Optimisation du traitement médical de l'insuffisance cardiaque à fraction d'éjection réduite : titration rapide des quatre classes thérapeutiques après hospitalisation",
+      "Insuffisance cardiaque aiguë : œdème aigu pulmonaire, choc cardiogénique et prise en charge en urgence",
+      "Insuffisance cardiaque à fraction d'éjection préservée et légèrement réduite : diagnostic, phénotypes et traitement par inhibiteurs SGLT2",
+      "Insuffisance cardiaque avancée réfractaire : définition, critères d'identification et options thérapeutiques d'assistance circulatoire",
+      "Carence en fer et anémie au cours de l'insuffisance cardiaque : prévalence, impact pronostique et supplémentation martiale",
+      "Fibrillation atriale et troubles du rythme ventriculaire chez le patient insuffisant cardiaque : pronostic et prise en charge",
+      "Programme multidisciplinaire de prise en charge de l'insuffisance cardiaque : éducation thérapeutique, infirmière de pratique avancée et télésurveillance pour réduire les réhospitalisations",
+      "Classification de l'insuffisance cardiaque selon la fraction d'éjection : réduite, modérément réduite, préservée et améliorée, et stades évolutifs de la maladie"
+    ],
+    "question": "Les formes évolutives de l'insuffisance cardiaque, son modalités de suivi sur le plan clinique/paraclinique et thérapeutique, les complications de l'insuffisance cardiaque",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/les-formes-volutives-de-linsuffisance-38882a52"
   },
   "/list-all-randomized-controlled-trials-5892b2bf": {
     "answered_at_utc": "2027-01-01T04:48:28.028Z",
