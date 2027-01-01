@@ -5214,6 +5214,92 @@
     ],
     "url": "https://sci-bot.ru/the-truth-of-immigration-and-49fca4b5"
   },
+  "/theoretical-and-computational-methods-for-645cb6e9": {
+    "answered_at_utc": "2027-01-01T09:16:23.905Z",
+    "first_seen_utc": "2027-01-01T09:19:28Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s11433-022-2057-y",
+        "title": "Near-term quantum computing techniques: Variational quantum algorithms, error mitigation, circuit compilation, benchmarking and classical simulation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s43588-022-00374-2",
+        "title": "Quantum algorithms for quantum dynamics",
+        "year": 2022
+      },
+      {
+        "doi": "10.1103/prxquantum.2.040101",
+        "title": "Quantum Low-Density Parity-Check Codes",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41534-025-01090-1",
+        "title": "Quantum error correction near the coding theoretical bound",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s42254-025-00853-1",
+        "title": "Tensor networks for quantum computing",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.scib.2025.10.016",
+        "title": "A Herculean task: classical simulation of quantum computers",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s43588-025-00914-6",
+        "title": "Pitfalls and prospects of quantum machine learning",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s42256-023-00710-9",
+        "title": "Seeking a quantum advantage for machine learning",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.physleta.2020.126311",
+        "title": "A perspective on multiparameter quantum metrology: From theoretical tools to applications in quantum imaging",
+        "year": 2020
+      },
+      {
+        "doi": "10.1103/physrevx.13.041030",
+        "title": "Demonstrating Scalable Randomized Benchmarking of Universal Gate Sets",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s43588-022-00279-0",
+        "title": "Quantum embedding theories to simulate condensed systems on quantum computers",
+        "year": 2022
+      },
+      {
+        "doi": "10.1038/s41567-024-02764-x",
+        "title": "Quantum thermodynamics for quantum computing",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s42256-024-00927-2",
+        "title": "Machine learning for practical quantum error mitigation",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "theoretical and computational methods for quantum technologies: quantum simulation and quantum computing algorithms",
+      "quantum error correction theory and fault-tolerant quantum computing with low-density parity-check codes",
+      "tensor network methods for classical simulation and variational description of quantum many-body systems",
+      "quantum machine learning theory: trainability, quantum kernel methods and provable quantum advantage in learning",
+      "quantum metrology and quantum sensing: theory of optimal estimation, entanglement-enhanced precision limits",
+      "scalable benchmarking and characterization of quantum processors: randomized benchmarking, gate set tomography and quantum volume"
+    ],
+    "question": "theoretical and computational methods for quantum technologies",
+    "topics": [
+      "Physics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/theoretical-and-computational-methods-for-645cb6e9"
+  },
   "/theoretical-and-computational-methods-of-8842daad": {
     "answered_at_utc": "2027-01-01T08:16:21.607Z",
     "first_seen_utc": "2027-01-01T08:19:10Z",
