@@ -1093,6 +1093,111 @@
     ],
     "url": "https://sci-bot.ru/list-existing-scientific-studies-and-d44e1132"
   },
+  "/literature-including-the-risk-of-450bb5d0": {
+    "answered_at_utc": "2027-01-01T02:30:51.609Z",
+    "first_seen_utc": "2027-01-01T02:43:07Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1097/wnf.0000000000000375",
+        "title": "Adolescent Polypharmacy and Serotonin Syndrome",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.cppeds.2017.12.001",
+        "title": "Antidepressant-Induced Activation in Children and Adolescents: Risk, Recognition and Management",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s40501-015-0034-9",
+        "title": "SSRI-Induced Activation Syndrome in Children and Adolescents—What Is Next?",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.neubiorev.2025.106275",
+        "title": "Role of serotonin in psychiatric and somatic comorbidities of attention-deficit/hyperactivity disorder: a systematic literature review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1177/00099228221111246",
+        "title": "Treating ADHD and Comorbid Anxiety in Children: A Guide for Clinical Practice",
+        "year": 2022
+      },
+      {
+        "doi": "10.2165/11599630-000000000-00000",
+        "title": "The Pharmacology and Clinical Outcomes of Amphetamines to Treat ADHD",
+        "year": 2012
+      },
+      {
+        "doi": "10.1177/1087054718784668",
+        "title": "Concomitant Use of Psychotropic Medication With Stimulants for the Treatment of ADHD in Children and Adolescents: A Retrospective Insurance Claims Study in the United States",
+        "year": 2018
+      },
+      {
+        "doi": "10.1089/cap.1996.6.165",
+        "title": "Open-Label Treatment of Comorbid Depression and Attentional Disorders with Co-administration of Serotonin Reuptake Inhibitors and Psychostimulants in Children, Adolescents, and Adults: A Case Series",
+        "year": 1996
+      },
+      {
+        "doi": "10.1097/00131746-200701000-00002",
+        "title": "The Potential for Clinically Significant Drug-Drug Interactions Involving the CYP 2D6 System: Effects with Fluoxetine and Paroxetine versus Sertraline",
+        "year": 2007
+      },
+      {
+        "doi": "10.2217/14796708.4.1.87",
+        "title": "Antidepressant-Coincident Mania in Children and Adolescents Treated with Selective Serotonin Reuptake Inhibitors",
+        "year": 2008
+      },
+      {
+        "doi": "10.1111/j.1399-5618.2007.00496.x",
+        "title": "Initiation of stimulant and antidepressant medication and clinical presentation in juvenile bipolar I disorder",
+        "year": 2008
+      },
+      {
+        "doi": "10.1007/s00228-023-03596-z",
+        "title": "Serotonin syndrome: A pharmacovigilance comparative study of drugs affecting serotonin levels",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/17425255.2025.2610424",
+        "title": "The evolving serotonin syndrome spectrum: from acute syndrome to smoldering presentations and personalized risk management",
+        "year": 2025
+      },
+      {
+        "doi": "10.1192/bjp.bp.107.048371",
+        "title": "Antidepressant-induced jitteriness/anxiety syndrome: systematic\n                        review",
+        "year": 2009
+      },
+      {
+        "doi": "10.2147/ndt.s70637",
+        "title": "A prospective naturalistic study of antidepressant-induced jitteriness/anxiety syndrome",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.euroneuro.2021.10.595",
+        "title": "P.0630 Treatment complications with antidepressant pharmacotherapy in patients with attention-deficit/hyperactivity disorder and/or cyclothymia: a retrospective study",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "Risk of serotonin syndrome when SSRIs are co-prescribed with amphetamine stimulants",
+      "SSRI activation syndrome in children and adolescents: agitation, disinhibition and suicidality after starting an antidepressant",
+      "Combined treatment of ADHD with stimulants and SSRIs in youth with comorbid depression or anxiety: efficacy and safety",
+      "Amphetamine and its metabolites release serotonin and inhibit monoamine oxidase: contribution to serotonin toxicity",
+      "Concomitant use of SSRIs and stimulants in children and adolescents with ADHD and depression: prevalence and adverse outcomes",
+      "CYP2D6 inhibition by fluoxetine and paroxetine increases amphetamine exposure drug interaction",
+      "Treatment-emergent mania or hypomania in youth treated with antidepressants and the role of comorbid ADHD and stimulant use",
+      "Serotonin syndrome precipitated by therapeutic-dose amphetamine stimulants together with serotonergic antidepressants: case reports and review",
+      "Jitteriness and anxiety syndrome early in SSRI treatment: activation, akathisia and suicidality in adults",
+      "population-based cohort study of adverse events including serotonin syndrome and mania among patients concurrently using stimulants and antidepressants"
+    ],
+    "question": "literature including the risk of SSRI and amphetamine prescribed together SSRI activation",
+    "topics": [
+      "Biomedicine",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/literature-including-the-risk-of-450bb5d0"
+  },
   "/many-people-simultaneously-maintain-these-e53f786d": {
     "answered_at_utc": "2027-01-01T01:11:13.404Z",
     "first_seen_utc": "2027-01-01T01:17:36Z",
