@@ -6940,6 +6940,70 @@
     ],
     "url": "https://sci-bot.ru/valor-econmico-de-anticipar-corporate-fd6ed7e8"
   },
+  "/verify-4-verbatim-claims-from-4e4130b8": {
+    "answered_at_utc": "2027-01-01T11:31:53.721Z",
+    "first_seen_utc": "2027-01-01T11:39:50Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/j.1749-6632.2012.06520.x",
+        "title": "Molecular targets in heart failure gene therapy: current controversies and translational perspectives",
+        "year": 2012
+      },
+      {
+        "doi": "10.1038/nm739",
+        "title": "Chronic suppression of heart-failure progression by a pseudophosphorylated mutant of phospholamban via in vivo cardiac rAAV gene delivery",
+        "year": 2002
+      },
+      {
+        "doi": "10.1038/nrd3141",
+        "title": "Aptamers as therapeutics",
+        "year": 2010
+      },
+      {
+        "doi": "10.1152/physrev.1998.78.4.921",
+        "title": "Phospholamban: Protein Structure, Mechanism of Action, and Role in Cardiac Function",
+        "year": 1998
+      },
+      {
+        "doi": "10.1074/jbc.m004079200",
+        "title": "A Single Site (Ser16) Phosphorylation in Phospholamban Is Sufficient in Mediating Its Maximal Cardiac Responses to β-Agonists",
+        "year": 2000
+      },
+      {
+        "doi": "10.1093/nar/gkx056",
+        "title": "Managing the sequence-specificity of antisense oligonucleotides in drug discovery",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/s0140-6736(16)00082-9",
+        "title": "Calcium upregulation by percutaneous administration of gene therapy in patients with cardiac disease (CUPID 2): a randomised, multinational, double-blind, placebo-controlled, phase 2b trial",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.yjmcc.2010.11.011",
+        "title": "Cardiac gene therapy with SERCA2a: From bench to bedside",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.jacc.2007.03.047",
+        "title": "Percutaneous Cardiac Recirculation-Mediated Gene Transfer of an Inhibitory Phospholamban Peptide Reverses Advanced Heart Failure in Large Animals",
+        "year": 2007
+      }
+    ],
+    "queries": [
+      "Pseudophosphorylated phospholamban mutant S16E gene transfer impairs beta-adrenergic responsiveness in large animal heart failure model",
+      "Phospholamban S16E mutant cannot be phosphorylated by PKA and blunts beta-adrenergic stimulation of contractility and relaxation",
+      "Nonspecific off-target effects of single-stranded oligonucleotides on gene expression and innate immune activation via TLR9 complicate interpretation of sequence-based therapies",
+      "SERCA2a gene therapy for heart failure clinical trials CUPID2 failed to improve outcomes and controversies in cardiac gene therapy translation",
+      "AAV-mediated phospholamban mutant gene transfer in swine or sheep large animal model of heart failure improving cardiac function"
+    ],
+    "question": "Verify 4 verbatim claims from Soller et al. (2015, Sci. Rep., doi:10.1038/srep13000; DO NOT open this OA article) against ONLY the cited full texts. Write UNREADABLE IN FULL if a full text is inaccessible; no abstracts. Rate Supported, Partially Supported, or Contradicted with quotes/numbers.\n1. Ref. 10 (Kairouz 2012, doi:10.1111/j.1749-6632.2012.06520.x): \"In particular, SERCA-directed gene therapy is the most effective strategy to augment Ca2+ transport and muscle contractility, either using an adeno-associated virus to overexpress the ATPase in cardiomyocytes or targeting PLN to reverse SERCA inhibition (10).\" Check whether Ref. 10 calls SERCA-directed gene therapy the most effective strategy or highlights controversies and limitations.\n2. Ref. 17 (Hoshijima 2002, doi:10.1038/nm739): \"Although encouraging for large animal models (17), gene transfer of PLNS16E, a pseudo-phosphorylated mutant, hampers beta-adrenergic control of heart contractility as the mutant can no longer be phosphorylated.\" Check whether Ref. 17 tests PLNS16E in large animal models or only in hamsters (rodents).\n3. Ref. 21 (Keefe 2010, doi:10.1038/nrd3141): \"Since aptamers have been selected to target specific proteins without off-target effects on gene expression (21), we tested the effects of a 50mer ssDNA random sequence.\" Check whether Ref. 21 claims aptamers act without off-target effects on gene expression, or discusses non-specific/off-target effects.\n4. Ref. 22 (Simmerman 1998, doi:10.1152/physrev.1998.78.4.921): \"Remarkably, longer oligonucleotides result in complete inhibition relief, an effect that mimics phosphorylation of PLN at Ser16 by protein kinase A (22).\" Check whether Ref. 22 reports complete inhibition relief of SERCA by PKA Ser16 phosphorylation of PLN.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-4e4130b8"
+  },
   "/verify-4-verbatim-claims-from-7b8f1394": {
     "answered_at_utc": "2027-01-01T10:27:02.661Z",
     "first_seen_utc": "2027-01-01T10:29:41Z",
