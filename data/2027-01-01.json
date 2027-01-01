@@ -4005,6 +4005,86 @@
     ],
     "url": "https://sci-bot.ru/explain-to-me-why-do-ab269cd6"
   },
+  "/find-peer-reviewed-academic-papers-1a8dae58": {
+    "answered_at_utc": "2027-01-01T16:40:27.846Z",
+    "first_seen_utc": "2027-01-01T16:43:29Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/puar.13327",
+        "title": "Red Tape, Organizational Performance, and Employee Outcomes: Meta‐analysis, Meta‐regression, and Research Agenda",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/15309576.2018.1474770",
+        "title": "Administrative Delay, Red Tape, and Organizational Performance",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.techfore.2024.123722",
+        "title": "Government in the digital age: Exploring the impact of digital transformation on governmental efficiency",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.giq.2026.102108",
+        "title": "Generative AI in public administration: A quasi-experimental analysis of bureaucratic productivity",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.emj.2020.02.004",
+        "title": "A geographic picture of Lean adoption in the public sector: Cases, approaches, and a refreshed agenda",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/09540962.2018.1389501",
+        "title": "Lean in a cold fiscal climate: the public sector in an age of reduced resources",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/10967494.2016.1276494",
+        "title": "On the Dynamics of Reform Resistance: Why and How Bureaucratic Organizations Resist Shared Service Center Reforms",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.giq.2025.102057",
+        "title": "An agile bureaucracy? Lessons from an ethnographic study of agile teams in the Norwegian public sector",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/23276665.2025.2478554",
+        "title": "En route to “zero bureaucracy and invisible government”: a conjoint analysis of the effects of transforming the state-citizen interface on the favourability of public administration in the digital era",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/17448689.2025.2586108",
+        "title": "The role of non-state actors in administrative burden reduction (ABR): a randomized experiment",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/14719037.2025.2577384",
+        "title": "Serving a greater purpose: public servants’ views on meaningful digitalization and automation in street-level bureaucracies",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/23276665.2025.2472611",
+        "title": "Government efficiency or administrative backsliding?: warning signs from global experience with administrative decline",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Reducing administrative burden and red tape in public administration: empirical evidence on bureaucratic procedures and delays",
+      "Digital transformation and e-government interoperability improving public service delivery efficiency in government agencies",
+      "Lean management and business process reengineering applied to public sector organizations: evidence on efficiency gains",
+      "Overcoming institutional inertia and resistance to change in civil service reform: decentralization and capacity building",
+      "One-stop government digital platforms reducing administrative burden for citizens and businesses: evidence from national reforms",
+      "Building administrative capacity and digital skills in the civil service workforce: evidence on training and upskilling for public sector reform"
+    ],
+    "question": "Find peer-reviewed academic papers, policy briefs, and institutional case studies on reforming bureaucracy and improving operational efficiency across the public sector, government ministries, and national institutions.\nSpecifically, look for research covering:\n• Workflow & Bottleneck Optimization: Eliminating red tape, administrative burden, and procedural delays in public administration.\n• Productivity & Performance: Enhancing institutional productivity, service delivery speed, and resource allocation in government agencies.\n• Adjacent & Relevant Themes:\n\t• Digital Transformation & E-Government: Digitizing public services, interoperability between ministries, and automating repetitive administrative tasks.\n\t• Lean Government & Business Process Reengineering (BPR): Applying private-sector operational frameworks to public institutions.\n\t• Governance & Change Management: Overcoming institutional inertia, decentralizing decision-making, and upskilling the civil service workforce.\nPrioritize empirical studies, systematic reviews, and successful national-level reform case studies published within the last 10 years. For each source, provide the title, authors, year, key findings, and practical frameworks proposed.",
+    "topics": [
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/find-peer-reviewed-academic-papers-1a8dae58"
+  },
   "/hasidism-b3337400": {
     "answered_at_utc": "2027-01-01T06:17:50.207Z",
     "first_seen_utc": "2027-01-01T06:18:44Z",
