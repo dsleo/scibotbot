@@ -283,6 +283,87 @@
     ],
     "url": "https://sci-bot.ru/after-a-press-release-or-e133001e"
   },
+  "/after-an-analyst-raises-a-e70b0756": {
+    "answered_at_utc": "2027-01-01T02:53:23.537Z",
+    "first_seen_utc": "2027-01-01T02:57:55Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.iref.2025.104830",
+        "title": "Post recommendation price drift: Evidence from Chinese stock market",
+        "year": 2026
+      },
+      {
+        "doi": "10.1002/ijfe.1666",
+        "title": "Effect of investor inattention on price drifts following analyst recommendation revisions",
+        "year": 2018
+      },
+      {
+        "doi": "10.1111/fire.12357",
+        "title": "The price impact of analyst revisions and the state of the economy: Evidence around the world",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.frl.2018.11.008",
+        "title": "Can investors profit from security analyst recommendations?: New evidence on the value of consensus recommendations",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.jfineco.2015.09.004",
+        "title": "Can analysts pick stocks for the long-run?",
+        "year": 2016
+      },
+      {
+        "doi": "10.1111/jofi.12611",
+        "title": "Is Sell‐Side Research More Valuable in Bad Times?",
+        "year": 2018
+      },
+      {
+        "doi": "10.1287/mnsc.2015.2385",
+        "title": "Do Earnings Estimates Add Value to Sell-Side Analysts’ Investment Recommendations?",
+        "year": 2017
+      },
+      {
+        "doi": "10.1002/jcaf.22744",
+        "title": "Analyst forecast revision consistency and reversal: Evidence of stock market efficiency",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/14697688.2013.869699",
+        "title": "Slow price reactions to analysts’ recommendation revisions",
+        "year": 2014
+      },
+      {
+        "doi": "10.1080/1351847x.2014.960979",
+        "title": "Evaluating analysts' value: evidence from recommendation revisions around stock price jumps",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.jbankfin.2024.107296",
+        "title": "Analyst recommendations and mispricing across the globe",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Post-recommendation drift after analyst upgrades and target price revisions: how much of the initial price reaction persists over subsequent weeks and months",
+      "Are analyst target price revisions profitable after transaction costs? Abnormal returns following target price changes",
+      "Target price revisions and implied returns predict future stock returns drift after announcement",
+      "Which analyst recommendations have the strongest post-revision return persistence: star analysts, leader analysts, reputed brokers",
+      "Has the profitability of trading strategies based on analyst recommendation revisions declined over time? Evidence of vanishing post-revision drift after 2003",
+      "Is sell-side research more valuable in bad times? Analyst revisions price impact in good and bad times",
+      "Information content of analyst target price revisions: announcement returns and subsequent drift or reversal",
+      "Cross-sectional variation in post-revision return drift depending on analyst skill, firm size, information asymmetry and institutional ownership",
+      "Trading strategies based on analyst target price changes and implied returns: profitability and post-announcement drift",
+      "Speed of price discovery after analyst recommendation revisions: how much of the post-revision drift occurs within the first days and weeks",
+      "Leader analysts versus follower analysts: whose recommendation revisions generate sustained post-announcement returns",
+      "Analyst target price increases signal undervaluation and predict positive abnormal returns in the following months"
+    ],
+    "question": "After an analyst raises a price target or upgrades a stock, how much of the move remains after the first day, over one week to three months? Which analysts, stocks and market states show continued rises, and which fade? Prefer studies from 2015 to 2026, after costs, and give authors, year, title and journal for each.",
+    "topics": [
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/after-an-analyst-raises-a-e70b0756"
+  },
   "/approximately-how-many-years-do-7bbc31f3": {
     "answered_at_utc": "2027-01-01T00:17:27.061Z",
     "first_seen_utc": "2027-01-01T00:17:40Z",
