@@ -183,6 +183,94 @@
     ],
     "url": "https://sci-bot.ru/23-field-monitoring-and-sampling-06068a2f"
   },
+  "/24-cfd-model-and-numerical-e08c107a": {
+    "answered_at_utc": "2027-01-01T11:24:00.663Z",
+    "first_seen_utc": "2027-01-01T11:29:48Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jweia.2008.02.058",
+        "title": "AIJ guidelines for practical applications of CFD to pedestrian wind environment around buildings",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.atmosenv.2007.06.054",
+        "title": "Turbulent Schmidt numbers for CFD analysis with various types of flowfield",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.atmosenv.2006.08.019",
+        "title": "CFD simulation of the atmospheric boundary layer: wall function problems",
+        "year": 2007
+      },
+      {
+        "doi": "10.1080/09613218.2015.1004844",
+        "title": "Evaluation of cooling effects: outdoor water mist fan",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.buildenv.2018.04.005",
+        "title": "Evaluation of computational and physical parameters influencing CFD simulations of pollutant dispersion in building arrays",
+        "year": 2018
+      },
+      {
+        "doi": "10.1115/1.2910291",
+        "title": "Perspective: A Method for Uniform Reporting of Grid Refinement Studies",
+        "year": 1994
+      },
+      {
+        "doi": "10.1016/j.buildenv.2023.110723",
+        "title": "Accuracy of CFD simulations in urban aerodynamics and microclimate: Progress and challenges",
+        "year": 2023
+      },
+      {
+        "doi": "10.2514/6.2012-1199",
+        "title": "Evaluation of Two-Equations RANS Models for Simulation of Jet-in-Crossflow Problems",
+        "year": 2012
+      },
+      {
+        "doi": "10.1007/s10652-023-09927-z",
+        "title": "Uncertainty quantification of inflow on passive scalar dispersion in an urban environment",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.buildenv.2019.02.041",
+        "title": "CFD dispersion study based on a variable Schmidt formulation for flows around different configurations of ground-mounted buildings",
+        "year": 2019
+      },
+      {
+        "doi": "10.3130/aije.73.1313",
+        "title": "VALIDATION OF COOLING EFFECTIVENESS AND CFD SIMULATION",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.envsoft.2011.11.009",
+        "title": "CFD simulation for pedestrian wind comfort and wind safety in urban areas: General decision framework and case study for the Eindhoven University campus",
+        "year": 2012
+      }
+    ],
+    "queries": [
+      "Best practice guidelines for CFD simulation of pedestrian wind environment and atmospheric boundary layer inflow profiles in urban areas",
+      "Sensitivity of RANS pollutant dispersion predictions to the turbulent Schmidt number value",
+      "CFD simulation of the atmospheric boundary layer wall function problems roughness Blocken",
+      "Grid convergence index and mesh independence study for CFD simulation of urban wind flow around buildings",
+      "Best practice guidelines and quality assessment of published CFD studies in urban physics and outdoor thermal comfort",
+      "CFD simulation and field measurement of misting fans providing local outdoor cooling for workers at construction site",
+      "Influence of atmospheric stability and very low wind speed conditions on CFD prediction of dispersion near buildings",
+      "Verification of CFD simulations using Richardson extrapolation grid convergence index and effect of refinement ratio on observed order of accuracy",
+      "A review on the CFD analysis of urban microclimate and recommendations for best practice in reporting simulation settings",
+      "Limitations of steady RANS in low wind speed regions of building wakes compared with unsteady LES and time-resolved measurements",
+      "Prediction of jet in crossflow mixing and dilution with realizable k-epsilon RANS compared with wind tunnel concentration measurements",
+      "CFD simulation of windbreak fence shelter effect on dust and air pollutant dispersion at construction site",
+      "Measurement uncertainty of sonic anemometers at very low wind speeds and buoyancy driven urban flows"
+    ],
+    "question": "2.4. CFD model and numerical configuration\nCFD simulations were conducted using ANSYS Fluent 19.1 with a pressure-based, steady-state solver and the SIMPLE pressure–velocity coupling scheme. The flow was treated as incompressible and modelled using the Reynolds-averaged Navier–Stokes equations with the realizable k–ε turbulence model and standard wall functions. Transport of a passive clean-air tracer was solved as a species-transport problem. The tracer mass fraction was defined as Y = 1 at the device outlets and Y = 0 in the ambient inflow. The resulting scalar field was used to visualise the dilution and spatial distribution of the discharged clean air.\n\n𝑇\nℎ\n𝑒\n𝑡\n𝑢\n𝑟\n𝑏\n𝑢\n𝑙\n𝑒\n𝑛\n𝑡\n𝑆\n𝑐\nℎ\n𝑚\n𝑖\n𝑑\n𝑡\n𝑛\n𝑢\n𝑚\n𝑏\n𝑒\n𝑟\n𝑤\n𝑎\n𝑠\n𝑠\n𝑒\n𝑡\n𝑡\n𝑜\n𝑆\n𝑐\n𝑡\n=\n0.7\n𝑎\n𝑛\n𝑑\n𝑤\n𝑎\n𝑠\n𝑛\n𝑜\n𝑡\n𝑡\n𝑢\n𝑛\n𝑒\n𝑑\n𝑡\n𝑜\n𝑡\nℎ\n𝑒\n𝑓\n𝑖\n𝑒\n𝑙\n𝑑\n𝑜\n𝑏\n𝑠\n𝑒\n𝑟\n𝑣\n𝑎\n𝑡\n𝑖\n𝑜\n𝑛\n𝑠\n.\n𝐴\n𝑙\n𝑜\n𝑔\n𝑎\n𝑟\n𝑖\n𝑡\nℎ\n𝑚\n𝑖\n𝑐\n𝐴\n𝐵\n𝐿\n𝑣\n𝑒\n𝑙\n𝑜\n𝑐\n𝑖\n𝑡\n𝑦\n𝑖\n𝑛\n𝑙\n𝑒\n𝑡\n𝑤\n𝑎\n𝑠\n𝑎\n𝑝\n𝑝\n𝑙\n𝑖\n𝑒\n𝑑\n,\n𝑤\n𝑖\n𝑡\nℎ\n𝑡\n𝑢\n𝑟\n𝑏\n𝑢\n𝑙\n𝑒\n𝑛\n𝑐\n𝑒\n𝑞\n𝑢\n𝑎\n𝑛\n𝑡\n𝑖\n𝑡\n𝑖\n𝑒\n𝑠\n𝑝\n𝑟\n𝑒\n𝑠\n𝑐\n𝑟\n𝑖\n𝑏\n𝑒\n𝑑\n𝑢\n𝑠\n𝑖\n𝑛\n𝑔\n𝑒\n𝑞\n𝑢\n𝑖\n𝑙\n𝑖\n𝑏\n𝑟\n𝑖\n𝑢\n𝑚\n𝑟\n𝑒\n𝑙\n𝑎\n𝑡\n𝑖\n𝑜\n𝑛\n𝑠\nTheturbulentSchmidtnumberwassettoSc\nt\n\t​\n\n=0.7andwasnottunedtothefieldobservations.AlogarithmicABLvelocityinletwasapplied,withturbulencequantitiesprescribedusingequilibriumrelations; the outlet was specified as a pressure outlet. The ground was represented by a rough no-slip boundary, and the device surfaces were treated as no-slip walls. The eight fan outlets were represented as velocity inlets. The baseline wind speed was 0.3 m s−1 at 10 m above ground, corresponding to the low-wind field condition described in the study material. A 1.0 m s−1 case was used in the presentation to visualise jet structure, rather than as the primary field-comparison condition.\nThree meshes containing 406,512, 476,684 and 509,334 elements were reported. The corresponding Grid Convergence Index values were 0.23%, 0.18% and 0.12%, and the reported wall y+ range was 56–68. The computational domain was intended to represent the open-site configuration and the semi-enclosed construction-fence geometry. The presentation includes scalar contours on the horizontal plane at z = 0 (PDF p. 4) and at z = 1.5 m (PDF p. 5). Because the field sampling height is approximately 1.5 m, the latter plane is the more direct comparison plane for breathing-height measurements. The domain dimensions, inlet fetch, outlet clearance, top boundary, lateral boundary conditions, rough",
+    "topics": [
+      "Physics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/24-cfd-model-and-numerical-e08c107a"
+  },
   "/a-defense-of-israel-65d5fb98": {
     "answered_at_utc": "2027-01-01T01:36:59.787Z",
     "first_seen_utc": "2027-01-01T01:37:43Z",
