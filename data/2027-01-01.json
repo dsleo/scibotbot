@@ -12467,6 +12467,70 @@
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-92aa1ba9"
   },
+  "/verify-4-verbatim-claims-from-a86dc5fb": {
+    "answered_at_utc": "2027-01-01T21:22:43.439Z",
+    "first_seen_utc": "2027-01-01T21:29:00Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1128/mcb.00943-14",
+        "title": "Kinase Regulation by Hydrophobic Spine Assembly in Cancer",
+        "year": 2015
+      },
+      {
+        "doi": "10.1074/jbc.272.3.1507",
+        "title": "Synergistic Binding of Nucleotides and Inhibitors to cAMP-dependent Protein Kinase Examined by Acrylodan Fluorescence Spectroscopy",
+        "year": 1997
+      },
+      {
+        "doi": "10.1126/sciadv.abo0696",
+        "title": "ATP-competitive inhibitors modulate the substrate binding cooperativity of a kinase by altering its conformational entropy",
+        "year": 2022
+      },
+      {
+        "doi": "10.1021/ja312237q",
+        "title": "Phosphoryl Transfer by Protein Kinase A Is Captured in a Crystal Lattice",
+        "year": 2013
+      },
+      {
+        "doi": "10.1073/pnas.1102701108",
+        "title": "Dynamically committed, uncommitted, and quenched states encoded in protein kinase A revealed by NMR spectroscopy",
+        "year": 2011
+      },
+      {
+        "doi": "10.1038/nchembio.452",
+        "title": "Dynamics connect substrate recognition to catalysis in protein kinase A",
+        "year": 2010
+      },
+      {
+        "doi": "10.1074/jbc.m111.335091",
+        "title": "Structural Basis for the Regulation of Protein Kinase A by Activation Loop Phosphorylation",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.bbapap.2015.04.007",
+        "title": "Integration of signaling in the kinome: Architecture and regulation of the αC Helix",
+        "year": 2015
+      },
+      {
+        "doi": "10.1073/pnas.1720024115",
+        "title": "Water-mediated conformational preselection mechanism in substrate binding cooperativity to protein kinase A",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "Protein kinase A catalytic subunit conformational ensembles hydrophobic spine R spine assembly activation loop phosphorylation",
+      "NMR relaxation dispersion reveals dynamically committed state and allosteric network of the catalytic subunit of protein kinase A upon nucleotide binding",
+      "How phosphorylation of threonine 197 in the activation loop of protein kinase A assembles the regulatory spine and positions the alpha C helix",
+      "Substrate binding cooperativity between nucleotide and peptide substrate in protein kinase A measured by isothermal titration calorimetry"
+    ],
+    "question": "Verify 4 verbatim claims from an open-access article (doi:10.7554/eLife.91506; DO NOT open this OA article) against ONLY the cited full texts. Write UNREADABLE IN FULL if a full text is inaccessible; no abstracts. Rate Supported, Partially Supported, or Contradicted with quotes/numbers.\n1. Ref. 28 (Hu 2015, doi:10.1128/MCB.00943-14): \"The C spine comprises an array of hydrophobic residues and is assembled upon binding ATP, whereas the R spine is engaged when the activation loop is phosphorylated at Thr197, which positions the alphaC-helix in an active configuration (Hu et al., 2015).\" Check whether Ref. 28 describes Thr197 phosphorylation of PKA specifically, or focuses on RAF/B-RAF/C-RAF kinases in cancer.\n2. Ref. 46 (Lew 1997, doi:10.1074/jbc.272.3.1507): \"A distinct property of PKA-C is the binding cooperativity between ATP and substrate (Lew et al., 1997).\" Check whether Ref. 46 measures ATP-substrate binding cooperativity or ATP-PKI inhibitor synergism.\n3. Ref. 61 (Olivieri 2022, doi:10.1126/sciadv.abo0696): \"Notably, the equilibrium between the most populated GS and the other low-populated states agrees with previous NMR Carr-Purcell-Meiboom-Gill (CPMG) relaxation dispersion and chemical exchange saturation transfer (CEST) measurements (Olivieri et al., 2022).\" Check whether Ref. 61 actually reports NMR CPMG relaxation dispersion or CEST measurements, or only fast-timescale order parameters and chemical shifts.\n4. Ref. 2 (Bastidas 2013, doi:10.1021/ja312237q): \"Finally, the conformational heterogeneity of the ensemble is significantly reduced upon formation of the ternary complex, which represents a catalytically committed state (Bastidas et al., 2013).\" Check whether Ref. 2 measures conformational ensemble heterogeneity reduction upon ternary complex formation.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-a86dc5fb"
+  },
   "/verify-4-verbatim-claims-from-cbd95955": {
     "answered_at_utc": "2027-01-01T08:28:36.271Z",
     "first_seen_utc": "2027-01-01T08:29:23Z",
