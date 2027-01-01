@@ -1368,6 +1368,87 @@
     ],
     "url": "https://sci-bot.ru/do-stop-loss-and-profit-9a6424cf"
   },
+  "/does-the-return-of-silver-ef11a222": {
+    "answered_at_utc": "2027-01-01T05:29:35.741Z",
+    "first_seen_utc": "2027-01-01T05:38:38Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.econmod.2020.03.004",
+        "title": "Intraday momentum and return predictability: Evidence from the crude oil market",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.najef.2022.101733",
+        "title": "Intraday return predictability in the cryptocurrency markets: Momentum, reversal, or both",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.jbankfin.2026.107834",
+        "title": "Intraday predictability in commodity futures: New evidence from China’s retail-dominated market",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.gfj.2025.101084",
+        "title": "The “night effect” of intraday trading: Evidence from Chinese gold and silver futures markets",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.resourpol.2020.101830",
+        "title": "Intraday return predictability: Evidence from commodity ETFs and their related volatility indices",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.econmod.2021.01.005",
+        "title": "Intraday return predictability in China’s crude oil futures market: New evidence from a unique trading mechanism",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jfineco.2018.05.009",
+        "title": "Market intraday momentum",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.ribaf.2020.101278",
+        "title": "Intraday momentum in Chinese commodity futures markets",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.irfa.2021.101784",
+        "title": "On the intraday return curves of Bitcoin: Predictability and trading opportunities",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jbankfin.2022.106746",
+        "title": "Intraday momentum in the VIX futures market",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jfineco.2021.04.029",
+        "title": "Hedging demand and market intraday momentum",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "intraday momentum in commodity futures: does the first half-hour return predict the last half-hour return?",
+      "intraday momentum in cryptocurrency market: first half-hour return predicts last half-hour return of Bitcoin",
+      "intraday momentum in precious metals gold and silver futures half-hour return predictability trading strategy",
+      "intraday reversal in Chinese commodity futures market first half-hour return liquidity provision 2024",
+      "intraday momentum trading strategy profitability net of transaction costs Bitcoin 24-hour market",
+      "intraday momentum conditional on market trend and volatility regime: does the first half-hour predict the last half-hour on high volume days",
+      "half-hour return predictability in Bitcoin futures market intraday momentum with transaction costs",
+      "EIA petroleum inventory announcement intraday return predictability crude oil futures trading around news releases",
+      "hour-of-day seasonality and intraday predictability of Bitcoin returns and volume: early hours predicting later returns",
+      "Zheng Luo intraday reversal commodity futures trading costs 2024 half-hour returns",
+      "does intraday momentum depend on the prior day's trend? reversal after negative first half-hour returns in commodity futures",
+      "Hedging demand and market intraday momentum Baltussen Da Lammers Martens"
+    ],
+    "question": "Does the return of silver, crude oil or bitcoin in the morning or first hours of the day predict its return for the rest of the day? On which days (volatility, news releases, volume, trend) does intraday momentum hold and on which does it reverse? Prefer studies from 2020 to 2026, results after trading costs, and give authors, year, title and journal for each.",
+    "topics": [
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/does-the-return-of-silver-ef11a222"
+  },
   "/epistemic-approaches-to-learning-chemistry-b95d550a": {
     "answered_at_utc": "2027-01-01T03:45:03.392Z",
     "first_seen_utc": "2027-01-01T03:48:04Z",
