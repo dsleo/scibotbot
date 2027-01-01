@@ -6358,6 +6358,90 @@
     ],
     "url": "https://sci-bot.ru/theoretical-and-computational-methods-for-645cb6e9"
   },
+  "/theoretical-and-computational-methods-for-bb6440db": {
+    "answered_at_utc": "2027-01-01T11:57:22.300Z",
+    "first_seen_utc": "2027-01-01T12:00:00Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.physrep.2023.07.004",
+        "title": "Geometric and holonomic quantum computation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41567-024-02622-w",
+        "title": "A general theory of quantum codes connecting quantum computation, complexity and physics",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s43588-022-00374-2",
+        "title": "Quantum algorithms for quantum dynamics",
+        "year": 2022
+      },
+      {
+        "doi": "10.1038/s41586-025-09543-5",
+        "title": "Low-overhead transversal fault tolerance for universal quantum computation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41567-024-02479-z",
+        "title": "Constant-overhead fault-tolerant quantum computation with reconfigurable atom arrays",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s42254-024-00799-w",
+        "title": "Quantum computing for nonlinear differential equations and turbulence",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s43588-024-00628-1",
+        "title": "Harnessing quantum information to advance computing",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s43588-022-00279-0",
+        "title": "Quantum embedding theories to simulate condensed systems on quantum computers",
+        "year": 2022
+      },
+      {
+        "doi": "10.1038/s41567-024-02758-9",
+        "title": "Gauge theories on a quantum computer",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41586-025-09848-5",
+        "title": "A fault-tolerant neutral-atom architecture for universal quantum computation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11433-022-2057-y",
+        "title": "Near-term quantum computing techniques: Variational quantum algorithms, error mitigation, circuit compilation, benchmarking and classical simulation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s42254-021-00348-9",
+        "title": "Variational quantum algorithms",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/s0304-3975(01)00377-2",
+        "title": "One complexity theorist's view of quantum computing",
+        "year": 2003
+      }
+    ],
+    "queries": [
+      "theoretical and computational methods for quantum computation",
+      "quantum error correction and fault-tolerant quantum computing architectures",
+      "variational quantum algorithms and their trainability and expressivity on noisy quantum computers",
+      "quantum computational complexity theory and the power of quantum algorithms over classical computation"
+    ],
+    "question": "theoretical and computational methods for quantum computation",
+    "topics": [
+      "Physics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/theoretical-and-computational-methods-for-bb6440db"
+  },
   "/theoretical-and-computational-methods-of-8842daad": {
     "answered_at_utc": "2027-01-01T08:16:21.607Z",
     "first_seen_utc": "2027-01-01T08:19:10Z",
