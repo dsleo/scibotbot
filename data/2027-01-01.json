@@ -1174,6 +1174,83 @@
     ],
     "url": "https://sci-bot.ru/approximately-how-many-years-do-7bbc31f3"
   },
+  "/besoin-dun-revue-sur-la-a5e0ca55": {
+    "answered_at_utc": "2027-01-01T10:52:10.025Z",
+    "first_seen_utc": "2027-01-01T10:59:39Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1109/3dv.2018.00050",
+        "title": "Spatiotemporal Modeling for Efficient Registration of Dynamic 3D Faces",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/cvprw.2008.4563125",
+        "title": "3D Spatio-Temporal face recognition using dynamic range model sequences",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.imavis.2012.06.005",
+        "title": "Static and dynamic 3D facial expression recognition: A comprehensive survey",
+        "year": 2012
+      },
+      {
+        "doi": "10.1186/s13673-018-0157-2",
+        "title": "3D face recognition: a survey",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/iciea.2012.6360717",
+        "title": "4D unconstrained real-time face recognition using a commodity depth camera",
+        "year": 2012
+      },
+      {
+        "doi": "10.1109/iccvw.2011.6130440",
+        "title": "4D facial expression recognition",
+        "year": 2011
+      },
+      {
+        "doi": "10.1109/wacv.2011.5711503",
+        "title": "4D Photogeometric face recognition with time-of-flight sensors",
+        "year": 2011
+      },
+      {
+        "doi": "10.1109/afgr.2008.4813324",
+        "title": "A high-resolution 3D dynamic facial expression database",
+        "year": 2008
+      },
+      {
+        "doi": "10.1109/cvpr.2016.544",
+        "title": "Functional Faces: Groupwise Dense Correspondence Using Functional Maps",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/fg.2011.5771434",
+        "title": "A dynamic approach to the recognition of 3D facial expressions and their temporal models",
+        "year": 2011
+      },
+      {
+        "doi": "10.1109/btas.2008.4699351",
+        "title": "3D Facial Gestures in Biometrics: from Feasibility Study to Application",
+        "year": 2008
+      }
+    ],
+    "queries": [
+      "reconnaissance faciale 4D dynamique séquences de scans temporels visage",
+      "apprentissage profond pour la reconnaissance faciale sur des séquences dynamiques de maillages 3D du visage",
+      "enquête sur la reconnaissance faciale 3D dynamique et les défis des expressions faciales",
+      "reconnaissance faciale 4D à partir de séquences de profondeur avec réseaux de neurones récurrents",
+      "correspondance dense spatio-temporelle entre maillages de visages dynamiques sans repères",
+      "reconnaissance faciale dynamique à partir de vidéos de profondeur par réseaux de neurones convolutifs et récurrents",
+      "identification de la personne à partir de la dynamique du visage en 3D invariance à l'expression"
+    ],
+    "question": "besoin d'un revue sur la reconnaissance faciale 4D et explication de correspondance spatio-temporelle",
+    "topics": [
+      "Computer science",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/besoin-dun-revue-sur-la-a5e0ca55"
+  },
   "/best-dental-bonding-agent-19314319": {
     "answered_at_utc": "2027-01-01T00:52:40.766Z",
     "first_seen_utc": "2027-01-01T00:57:56Z",
