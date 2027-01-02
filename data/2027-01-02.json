@@ -1,0 +1,1700 @@
+{
+  "/architecture-in-ireland-56167117": {
+    "answered_at_utc": "2027-01-01T22:29:17.549Z",
+    "first_seen_utc": "2027-01-02T01:40:11Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1179/vea.1976.7.1.29",
+        "title": "Ireland's Vernacular Architecture",
+        "year": 1976
+      },
+      {
+        "doi": "10.1080/09670882.2018.1555400",
+        "title": "The building site in eighteenth-century Ireland",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/01426397.2018.1493442",
+        "title": "Interpreting vernacular space in Ireland: a new sensibility",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/20507828.2016.1239919",
+        "title": "Art and Architecture in Ireland: Overlapping Fields and the Synthesis of Architectural Knowledge",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/00750770409555843",
+        "title": "What is worth conserving in the urban environment? Temporal shifts in cultural attitudes towards the built heritage in Ireland",
+        "year": 2004
+      },
+      {
+        "doi": "10.1080/02697459.2018.1430292",
+        "title": "Placing Heritage in Entrepreneurial Urbanism: Planning, Conservation and Crisis in Ireland",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.cities.2025.106368",
+        "title": "Trade-offs between sustainability and viability: Analysing the implementation of compact housing policies in Ireland's apartment development process",
+        "year": 2026
+      },
+      {
+        "doi": "10.1080/02673030903223138",
+        "title": "Housing Rural Communities: Connecting Rural Dwellings to Rural Development in Ireland",
+        "year": 2009
+      },
+      {
+        "doi": "10.1093/jdh/epab053",
+        "title": "‘A Striking Air of Modernity Tempered with Tradition’: Vernacular Modernism and the Design of the Public House in Cork and Dublin, 1934–1969",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/13602365.2010.519953",
+        "title": "‘The Forgotten Revolution’: Northern Ireland's heritage of modern reconstruction",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.enpol.2012.11.039",
+        "title": "State of the Irish housing stock—Modelling the heat losses of Ireland's existing detached rural housing stock & estimating the benefit of thermal retrofit measures on this stock",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.cesys.2025.100317",
+        "title": "Evaluating, benchmarking, and reducing embodied carbon of deep retrofit homes with significant extension: Irish case studies",
+        "year": 2025
+      },
+      {
+        "doi": "10.1017/s1359135500001585",
+        "title": "The emergence of modern Dublin: reality and representation",
+        "year": 1997
+      },
+      {
+        "doi": "10.1080/02665433.2011.575560",
+        "title": "Civic design and national identity: the example of Edwardian Ireland",
+        "year": 2011
+      }
+    ],
+    "queries": [
+      "The history and development of architecture in Ireland",
+      "Contemporary architecture and urban design practice in Ireland since the twentieth century",
+      "Conservation and adaptive reuse of historic and Georgian buildings in Ireland",
+      "Housing policy, apartment standards and compact urban development in Ireland",
+      "Modernist architecture and architectural education in twentieth-century Ireland",
+      "Energy efficiency retrofit and embodied carbon of the Irish dwelling stock"
+    ],
+    "question": "architecture in ireland",
+    "topics": [
+      "Arts",
+      "History"
+    ],
+    "url": "https://sci-bot.ru/architecture-in-ireland-56167117"
+  },
+  "/audio-generation-models-improving-naturalness-b512bd89": {
+    "answered_at_utc": "2027-01-02T00:59:54.649Z",
+    "first_seen_utc": "2027-01-02T01:40:11Z",
+    "lang": "pt",
+    "papers": [
+      {
+        "doi": "10.1109/icassp49660.2025.10887745",
+        "title": "Benchmarking Music Generation Models and Metrics via Human Preference Studies",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/bigdata62323.2024.10825221",
+        "title": "Diffusion Models for Automatic Music Mixing",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/icce-taiwan62264.2024.10674555",
+        "title": "Discriminator-enhanced Music Generation Based on Multitrack Music Transformer",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/icassp49660.2025.10890252",
+        "title": "High-Fidelity Music Vocoder using Neural Audio Codecs",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icassp49660.2025.10890655",
+        "title": "AI-Generated Music Detection and its Challenges",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icme59968.2025.11209133",
+        "title": "An Investigation on Audio-Prompt and Structure Guided Long-Duration Music Generation Based on Diffusion Models",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/iscslp63861.2024.10800064",
+        "title": "Convincing Audio Generation Based on LLM and Speech Tokenization",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s00521-018-3758-9",
+        "title": "This time with feeling: learning expressive musical performance",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/icassp49660.2025.10889233",
+        "title": "Generating Vocals from Lyrics and Musical Accompaniment",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icassp48485.2024.10446663",
+        "title": "Adapting Frechet Audio Distance for Generative Music Evaluation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/icassp39728.2021.9414913",
+        "title": "Upsampling Artifacts in Neural Audio Synthesis",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s44163-025-00672-4",
+        "title": "Emotional music generation and multidimensional evaluation based on artificial intelligence",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icdici66477.2025.11134965",
+        "title": "Monitoring the Perceived Quality of Artificial Intelligence Composed Music Through Blind Listener Evaluation",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Improving naturalness and realism in AI-generated music with generative audio models",
+      "latent diffusion models for high-fidelity audio generation improve audio quality",
+      "text-to-music generation with autoregressive transformer and neural audio codec tokens",
+      "neural vocoder with adversarial multi-scale discriminator improves perceptual audio quality of synthesized sound",
+      "can listeners distinguish AI-generated music from human-composed music in listening tests",
+      "generating long-form coherent and structurally consistent music with language models semantic tokens",
+      "contrastive language-audio pretraining text-to-audio generation latent diffusion improve audio-text alignment",
+      "expressive performance modeling microtiming dynamics and groove humanization in music generation",
+      "generating full songs with vocals and lyrics from text descriptions with language models",
+      "reliability and limitations of Fréchet Audio Distance and perceptual metrics for evaluating generated music quality",
+      "diffusion-based upsampling to remove neural audio codec artifacts and improve fidelity of generated audio",
+      "reinforcement learning from human feedback and preference optimization to align music generation models with listeners"
+    ],
+    "question": "Audio Generation Models, Improving Naturalness and Realism in AI-Generated Music",
+    "topics": [
+      "Computer science",
+      "Arts"
+    ],
+    "url": "https://sci-bot.ru/audio-generation-models-improving-naturalness-b512bd89"
+  },
+  "/british-plant-galls-200a8d1e": {
+    "answered_at_utc": "2027-01-01T23:22:40.246Z",
+    "first_seen_utc": "2027-01-02T01:40:11Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1017/s0269727000007478",
+        "title": "The insect galls on willow",
+        "year": 1992
+      },
+      {
+        "doi": "10.1146/annurev.ento.47.091201.145247",
+        "title": "The Population Biology of Oak Gall Wasps (Hymenoptera: Cynipidae)",
+        "year": 2002
+      },
+      {
+        "doi": "10.11646/zootaxa.3578.1.3",
+        "title": "New eriophyoid mites (Acari: Prostigmata: Eriophyoidea) in Britain: one new genus, four new species, 19 new records and two incursions",
+        "year": 2012
+      },
+      {
+        "doi": "10.1017/s0269727000007478",
+        "title": "The insect galls on willow",
+        "year": 1992
+      },
+      {
+        "doi": "10.1046/j.1472-4642.2002.00159.x",
+        "title": "Differential rates of invasion in three related alien oak gall wasps (Cynipidae: Hymenoptera)",
+        "year": 2002
+      },
+      {
+        "doi": "10.1111/j.1752-4598.2011.00161.x",
+        "title": "Range expansion and enemy recruitment by eight alien gall wasp species in Britain",
+        "year": 2011
+      },
+      {
+        "doi": "10.2307/2045",
+        "title": "The Distribution of Galls of Neuroterus (Hym: Cynipidae) on oak",
+        "year": 1962
+      },
+      {
+        "doi": "10.1111/j.1461-9563.2007.00349.x",
+        "title": "Recent non‐native invertebrate plant pest establishments in Great Britain: origins, pathways, and trends",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.flora.2010.08.004",
+        "title": "Morphogenesis of insect-induced plant galls: facts and questions",
+        "year": 2011
+      },
+      {
+        "doi": "10.2903/j.efsa.2014.3853",
+        "title": "Scientific Opinion on the pest categorisation ofAculops fuchsiae",
+        "year": 2014
+      },
+      {
+        "doi": "10.1371/journal.pone.0053959",
+        "title": "Native Birds and Alien Insects: Spatial Density Dependence in Songbird Predation of Invading Oak Gallwasps",
+        "year": 2013
+      },
+      {
+        "doi": "10.1371/journal.pbio.1000179",
+        "title": "Host Niches and Defensive Extended Phenotypes Structure Parasitoid Wasp Communities",
+        "year": 2009
+      },
+      {
+        "doi": "10.1046/j.1472-4642.2003.00037.x",
+        "title": "Patterns of interspecific associations of stem gallers on willows",
+        "year": 2003
+      },
+      {
+        "doi": "10.11646/zootaxa.3643.1.1",
+        "title": "Catalogue of parasitoids and inquilines in cynipid oak galls in the West Palaearctic",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "Plant galls of Britain identification and diversity of gall-inducing insects",
+      "Oak gallwasp Cynipidae diversity Britain host alternation sexual and asexual generations",
+      "gall midges Cecidomyiidae of Britain species richness galls on British plants",
+      "eriophyoid gall mites on British trees Aceria galls identification",
+      "alien oak gall wasps invading Britain Andricus species host alternation Quercus cerris range expansion",
+      "gall wasp community structure parasitoid food web British oak Neuroterus",
+      "New Naturalist plant galls Redfern gall-inducing insects review book",
+      "new records of gall-inducing insects in Britain including alien species arriving on ornamental trees",
+      "galling aphids and psyllids on British trees life cycle galls",
+      "molecular mechanisms of gall induction by insects manipulating plant development",
+      "fuchsia gall mite Aculops fuchsiae spread in Britain new gall mite pest",
+      "bird predation titmice woodpeckers removing oak gall wasp larvae in Britain spatial density dependence",
+      "gall-inducing wasps and midges host plant niches defensive extended phenotype structure parasitoid communities oak",
+      "gall midges Rabdophaga and sawflies Pontania inducing galls on willows Salix host specificity distribution",
+      "oak gall wasps associated with evergreen holm oak Quercus ilex in Britain and northern Europe"
+    ],
+    "question": "british plant galls",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/british-plant-galls-200a8d1e"
+  },
+  "/can-fricatives-in-latin-be-0806bda2": {
+    "answered_at_utc": "2027-01-02T00:22:06.576Z",
+    "first_seen_utc": "2027-01-02T01:40:11Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/03740463.1960.10415407",
+        "title": "On the loss of latin -b- in Rumanian and related phenomena",
+        "year": 1960
+      },
+      {
+        "doi": "10.1515/joll.2005.9.1.127",
+        "title": "Latin syllable structure in typological perspective",
+        "year": 2005
+      },
+      {
+        "doi": "10.1086/365561",
+        "title": "A Note on Latin Syllable Structure",
+        "year": 1970
+      },
+      {
+        "doi": "10.1017/s002222670000222x",
+        "title": "The Latin accent: a restatement",
+        "year": 1969
+      },
+      {
+        "doi": "10.1086/366468",
+        "title": "A Structural Ambiguity in Latin",
+        "year": 1979
+      },
+      {
+        "doi": "10.1075/avt.30.04bot",
+        "title": "A fraction too much friction",
+        "year": 2013
+      },
+      {
+        "doi": "10.1556/aling.60.2013.3.1",
+        "title": "Segmental identity and the issue of complex segments",
+        "year": 2013
+      },
+      {
+        "doi": "10.1353/lan.2014.0029",
+        "title": "Onsets Contribute to Syllable Weight: Statistical Evidence from Stress\n                        and Meter",
+        "year": 2014
+      },
+      {
+        "doi": "10.1163/22125892-00301007",
+        "title": "Sonority Sequencing Violations and Prosodic Structure in Latin and Other Indo-European Languages",
+        "year": 2015
+      },
+      {
+        "doi": "10.1515/joll-2023-2005",
+        "title": "Roman tablets as linguistic corpora: evidence for phonological variation in 2nd c. Latin",
+        "year": 2023
+      },
+      {
+        "doi": "10.1515/zrp-2016-0002",
+        "title": "Caracterización fonológica del protorromance",
+        "year": 2016
+      },
+      {
+        "doi": "10.1515/prbs.2004.004",
+        "title": "Rhythmic vowel deletion in OT: Syncope in Latin",
+        "year": 2004
+      },
+      {
+        "doi": "10.1515/joll.2005.9.1.81",
+        "title": "La diptongación de /e/ y /o/ breves latinas en territorio hispano",
+        "year": 2005
+      },
+      {
+        "doi": "10.1111/lnc3.12229",
+        "title": "Phonological weight",
+        "year": 2016
+      },
+      {
+        "doi": "10.1017/s0952675712000231",
+        "title": "Reconstructing phonological change: duration and syllable structure in Latin vowel reduction",
+        "year": 2012
+      },
+      {
+        "doi": "10.1515/labphon.2011.011",
+        "title": "Consonant lenition and phonological recategorization",
+        "year": 2011
+      }
+    ],
+    "queries": [
+      "muta cum liquida and Latin stress placement syllabification of obstruent plus liquid clusters",
+      "stress shift in Latin words with muta cum liquida such as integrum and tenebrae in Vulgar Latin and Romance",
+      "lenition of Latin voiced stops b d g to fricatives in intervocalic position and its dating in Vulgar Latin",
+      "onsets contribute to syllable weight in Latin stress and meter gradient weight of stop plus liquid clusters",
+      "evidence for intervocalic spirantization of Latin b d g in inscriptions and grammarians, Appendix Probi",
+      "short vowel before stop plus liquid cluster in Latin verse scanning short or long by position Plautus Vergil",
+      "Romance forms like Spanish entero and tinieblas as evidence for Latin syllabification of stop plus liquid clusters",
+      "why did the Latin accent shift in integrum and tenebrae: competing explanations from syncope avoidance and syllabification of muta cum liquida",
+      "Italian gemination of the stop in muta cum liquida clusters such as febbre from febris and fabbrica from fabrica",
+      "the Latin fricative /f/ in clusters with liquids fr fl: syllabification, prosodic weight and behaviour in verse",
+      "spirantization of intervocalic voiced stops in Latin and the chronology of lenition before the loss of vowel quantity"
+    ],
+    "question": "Can fricatives in latin be a part of the known sequence \"muta cum liquida\" intervocalically? If not, could the voiced consonants /b/, /d/, /g/ (which, based on this paper: DOI: 10.1080/03740463.1960.10415407; could have been realized as the fricatives [β], [ð], [γ] in non-onset position) be the cause of words such as \"integrum\" to have changed their stress in Vulgar/Late Latin from /'in.te.grum/ to /in'teg.rum/?",
+    "topics": [
+      "Language"
+    ],
+    "url": "https://sci-bot.ru/can-fricatives-in-latin-be-0806bda2"
+  },
+  "/collect-some-good-paper-for-6abafbcd": {
+    "answered_at_utc": "2027-01-01T23:48:19.094Z",
+    "first_seen_utc": "2027-01-02T01:40:11Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.aanat.2022.152043",
+        "title": "In the eye of the beholder – how course delivery affects anatomy education",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s40670-025-02424-6",
+        "title": "The Impact of Learning Approach and Study Habits on Student Performance in an Undergraduate Human Anatomy Course",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s40670-022-01701-y",
+        "title": "Determinants of Learning Anatomy in an Immersive Virtual Reality Environment — A Scoping Review",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s40670-023-01774-3",
+        "title": "Virtual Reality as a Complementary Learning Tool in Anatomy Education for Medical Students",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s40670-023-01841-9",
+        "title": "Harnessing the Near-Peer Effect in Anatomy Education",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.nepr.2024.104226",
+        "title": "Bioscience teaching and learning in undergraduate nursing education: A systematic review with narrative synthesis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00276-022-02998-5",
+        "title": "Are extended reality technologies (ERTs) more effective than traditional anatomy education methods?",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/17453054.2025.2488871",
+        "title": "Anatomy and arts: student perspectives on clay modelling in anatomy education",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10459-023-10208-z",
+        "title": "Relationship between learning approach, Bloom’s taxonomy, and student performance in an undergraduate Human Anatomy course",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00276-025-03704-x",
+        "title": "An evaluation of the use of 3D-printed anatomical models in anatomy education",
+        "year": 2025
+      },
+      {
+        "doi": "10.1152/advan.00102.2018",
+        "title": "How do students deal with difficult physiological knowledge?",
+        "year": 2018
+      },
+      {
+        "doi": "10.1152/advan.00057.2016",
+        "title": "Changing undergraduate human anatomy and physiology laboratories: perspectives from a large-enrollment course",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s11845-026-04284-4",
+        "title": "An evaluation of flipped classroom-based anatomy teaching in medical students",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.nepr.2023.103551",
+        "title": "Difficulties and innovations in teaching anatomy and physiology in nursing",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "Anatomy education in undergraduate bioscience degree programmes: teaching approaches and student learning outcomes",
+      "Virtual reality and 3D digital models versus cadaveric dissection in anatomy teaching: effect on student learning and spatial ability",
+      "Teaching human anatomy to non-medical bioscience and biology undergraduates: challenges, curriculum design and anatomical literacy",
+      "Systematic review of evidence on effectiveness of teaching methods in anatomy education for health sciences students",
+      "Does drawing, body painting or clay modelling improve anatomy learning? creative pedagogies in anatomy education",
+      "Why do undergraduate bioscience students find anatomy and physiology difficult? Perceptions, terminology and self-efficacy"
+    ],
+    "question": "collect some good paper for my literature revue on anatomy education in biosciences courses",
+    "topics": [
+      "Education",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/collect-some-good-paper-for-6abafbcd"
+  },
+  "/conduct-a-systematic-multidisciplinary-synthesis-26cf2b1b": {
+    "answered_at_utc": "2027-01-02T00:24:52.344Z",
+    "first_seen_utc": "2027-01-02T01:40:11Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/puar.13327",
+        "title": "Red Tape, Organizational Performance, and Employee Outcomes: Meta‐analysis, Meta‐regression, and Research Agenda",
+        "year": 2021
+      },
+      {
+        "doi": "10.1093/jopart/muu009",
+        "title": "Administrative Burden: Learning, Psychological, and Compliance Costs in Citizen-State Interactions",
+        "year": 2015
+      },
+      {
+        "doi": "10.1093/jopart/muab028",
+        "title": "Exit, Voice, and Sabotage: Public Service Motivation and Guerrilla Bureaucracy in Times of Unprincipled Political Principals",
+        "year": 2022
+      },
+      {
+        "doi": "10.1088/1742-5468/2009/03/p03008",
+        "title": "Parkinson’s Law quantified: three investigations on bureaucratic inefficiency",
+        "year": 2009
+      },
+      {
+        "doi": "10.1080/10967494.2016.1143420",
+        "title": "Do Rules Breed Rules? Vertical Rule-Making Cascades at the Supranational, National, and Organizational Level",
+        "year": 2018
+      },
+      {
+        "doi": "10.1086/690614",
+        "title": "Slow-Rolling, Fast-Tracking, and the Pace of Bureaucratic Decisions in Rulemaking",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/15309576.2023.2204847",
+        "title": "Beyond Red Tape: An Organizational Echelon Analysis of Necessary Bureaucracy",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/padm.12305",
+        "title": "WHEN BUREAUCRACY MATTERS FOR ORGANIZATIONAL PERFORMANCE: EXPLORING THE BENEFITS OF ADMINISTRATIVE INTENSITY IN BIG AND COMPLEX ORGANIZATIONS",
+        "year": 2017
+      },
+      {
+        "doi": "10.1111/padm.70036",
+        "title": "Measuring Administrative Burden: Bringing the State “Back in” as a Reflexive Actor in Burden Reduction",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/puar.13118",
+        "title": "Why Public Employees Rebel: Guerrilla Government in the Public Sector",
+        "year": 2020
+      },
+      {
+        "doi": "10.1177/00953997211004606",
+        "title": "Conflictual Accountability: Behavioral Responses to Conflictual Accountability of Agencies",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s10961-023-10014-0",
+        "title": "Patenting uncertainty and its impact on innovation: evidence from the United States",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/13662716.2016.1264066",
+        "title": "Implications of uncertain patent rights for German start-ups’ commercialisation activities and access to external capital",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/20421338.2020.1824608",
+        "title": "The effect of intellectual property protection on innovation: Empirical analysis of developing countries panel",
+        "year": 2021
+      },
+      {
+        "doi": "10.1086/701212",
+        "title": "Intellectual Property Rights and Foreign Technology Licensing in Developing Countries: An Empirical Investigation",
+        "year": 2020
+      },
+      {
+        "doi": "10.1111/joie.12168",
+        "title": "Patents and the Success of Venture‐Capital Backed Startups: UsingExaminer Assignment to Estimate Causal Effects",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.techsoc.2026.103214",
+        "title": "Innovating against the odds? The impact of regulatory challenges on technology commercialization and product innovation performance",
+        "year": 2026
+      }
+    ],
+    "queries": [
+      "How does patent office pendency and bureaucratic delay in intellectual property examination affect innovation and entrepreneurship?",
+      "How do intellectual property regimes and registration procedures affect entrepreneurship and technology transfer in developing countries?",
+      "How do low-quality patents, patent assertion entities and litigation risk impose costs on startups and hamper innovation?"
+    ],
+    "question": "Conduct a systematic multidisciplinary synthesis & critical compatative analysis -- covering, but not limited to, association, correlation, consensus & conflicts including mathematical validation -- on the complex bureacracies in developed and developing world involved in assigning intellectual properties that not only discourages, but poses obstacle to innovation and entrepreneurship to rightful parties. Include limitations, critiques, antitheses, skepticism, counter-arguments, counter-counter-arguments, & relevant case laws/studies with explanations, and mitigation strategies each backed by scientific and mathematical validation, logical rationales and legal frameworks . Include references from reliable sources to corroborate your findings. Sequentially apply (even to the novel protocol): (a) A simulated Blind Peer-Review stress test, (b) a 'Red Team' adversarial analysis to find gaps in the logic, and (c) Principles of Falsifiability to test the hypotheses. • Documentation for cumulative correlation mapping of your findings: ◦ Academic tables for metric mapping ◦ Graphviz flowcharts (unique png filenames) illustrating the information pipeline for Orgmode. Refer to more articles besides the following DOIs:\n1. 10.1111/puar.13327\n2. 10.1093/jopart/muu009\n3. 10.1093/jopart/muab028\n4. 10.1088/1742-5468/2009/03/p03008\n5. 10.1080/10967494.2016.1143420\n6. 10.1086/690614\n7. 10.1080/15309576.2023.2204847\n8. 10.1111/padm.12305\n9. 10.1111/padm.70036 \n10. 10.1177/00953997211004606 \n11. 10.1111/puar.13118",
+    "topics": [
+      "Law",
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/conduct-a-systematic-multidisciplinary-synthesis-26cf2b1b"
+  },
+  "/do-refractive-index-distributions-and-64640bd5": {
+    "answered_at_utc": "2027-01-01T21:40:47.512Z",
+    "first_seen_utc": "2027-01-02T01:40:11Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1117/1.2804926",
+        "title": "Noninvasive time-dependent cytometry monitoring by digital holography",
+        "year": 2007
+      },
+      {
+        "doi": "10.1167/iovs.63.5.16",
+        "title": "Comprehensive Analysis Identified the Circadian Clock and Global Circadian Gene Expression in Human Corneal Endothelial Cells",
+        "year": 2022
+      },
+      {
+        "doi": "10.1002/smtd.202201492",
+        "title": "Non‐Invasive and Minute‐Frequency 3D Tomographic Imaging Enabling Long‐Term Spatiotemporal Observation of Single Cell Fate",
+        "year": 2023
+      },
+      {
+        "doi": "10.1021/acsphotonics.3c01236",
+        "title": "Improving Specificity and Axial Spatial Resolution of Refractive Index Imaging by Exploiting Uncorrelated Subcellular Dynamics",
+        "year": 2023
+      },
+      {
+        "doi": "10.1091/mbc.e15-06-0403",
+        "title": "Single-cell analysis of circadian dynamics in tissue explants",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.pdpdt.2020.102096",
+        "title": "Cell refractive index: Models, insights, applications and future perspectives",
+        "year": 2021
+      },
+      {
+        "doi": "10.1364/oe.22.010398",
+        "title": "Common-path diffraction optical tomography for investigation of three-dimensional structures and dynamics of biological cells",
+        "year": 2014
+      },
+      {
+        "doi": "10.1002/jbio.202000117",
+        "title": "Cell and nucleus refractive‐index mapping by interferometric phase microscopy and rapid confocal fluorescence microscopy",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "How is holotomography used to measure refractive index distributions and volume changes in living cells over time during development and homeostasis?",
+      "How do refractive index distributions from holotomography track circadian rhythms and homeostatic changes across independent cell populations?",
+      "How can three-dimensional refractive index tomograms reveal cell volume and organelle changes in organoids and developing tissues over long times?",
+      "Can label-free holotomography measure cell volume and refractive index distributions across many individual cells to assess population heterogeneity and homeostasis?",
+      "Have studies used holotomography or optical diffraction tomography to follow circadian rhythms in single cells by tracking refractive index and volume over time?",
+      "How does refractive index tomography characterize cell population heterogeneity and identify cell states from distributions of volume and refractive index?",
+      "Can optical diffraction tomography monitor cell volume regulation and homeostasis over hours to days in living cells?",
+      "How can comparisons of refractive index distributions across independent cell populations complement long-term tracking of individual cells?"
+    ],
+    "question": "Do refractive index distributions and volume changes in holotomography support monitoring development and homeostasis over time, and in circadian rhythm analyses, do comparisons of distributions across independent populations serve as a complementary reference to single-structure tracking?",
+    "topics": [
+      "Biomedicine",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/do-refractive-index-distributions-and-64640bd5"
+  },
+  "/explain-ion-chromatography-on-a-a4d61009": {
+    "answered_at_utc": "2027-01-01T23:09:04.235Z",
+    "first_seen_utc": "2027-01-02T01:40:11Z",
+    "lang": "de",
+    "papers": [
+      {
+        "doi": "10.1007/s10337-023-04253-4",
+        "title": "Recent Trends in Suppressor Techniques for Ion Chromatography",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/s0021-9673(02)01999-4",
+        "title": "Developments in suppressor technology for inorganic ion analysis by ion chromatography using conductivity detection",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/s0021-9673(97)00696-1",
+        "title": "Retention models in ion chromatography: the role of side equilibria in ion-exchange chromatography of inorganic cations and anions",
+        "year": 1997
+      },
+      {
+        "doi": "10.1016/j.chroma.2005.11.064",
+        "title": "Retention profiles and mechanism of anion separation on latex-based pellicular ion exchanger in ion chromatography",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.chroma.2007.10.022",
+        "title": "Recent developments and emerging directions in ion chromatography",
+        "year": 2008
+      },
+      {
+        "doi": "10.1039/b406355b",
+        "title": "Novel ion chromatographic stationary phases for the analysis of complex matrices",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/s0165-9936(01)00068-1",
+        "title": "Detection techniques in ion chromatography of inorganic ions",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/s0021-9673(01)93010-9",
+        "title": "Principles and applications of ion-exclusion chromatography",
+        "year": 1991
+      },
+      {
+        "doi": "10.1016/j.talanta.2026.129580",
+        "title": "Electrodialytic eluent generators for ion chromatography: A comprehensive review",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/s0021-9673(02)00315-1",
+        "title": "New conductivity detection response equation for anions eluted with fully and partially ionised eluents in non-suppressed ion chromatography",
+        "year": 2002
+      },
+      {
+        "doi": "10.1093/chromsci/48.7.525",
+        "title": "Discovery and Early Development of Non-Suppressed Ion Chromatography",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/s0021-9673(00)01226-7",
+        "title": "Effect of temperature on retention and selectivity in ion chromatography of anions",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/s0021-9673(99)00300-3",
+        "title": "Critical comparison of retention models for the optimisation of the separation of anions in ion chromatography",
+        "year": 1999
+      }
+    ],
+    "queries": [
+      "Basic principles and separation mechanisms of ion chromatography with suppressed conductivity detection",
+      "Ion-exchange selectivity coefficients and retention models of anions on anion exchangers in ion chromatography",
+      "Recent developments and applications of ion chromatography: stationary phases, eluent generation and detection methods review",
+      "Conductivity detection principles and response in ion chromatography including indirect photometric and amperometric detection"
+    ],
+    "question": "explain ion chromatography on a master level for basic principle explanation",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/explain-ion-chromatography-on-a-a4d61009"
+  },
+  "/give-me-the-most-seminal-c3e441f1": {
+    "answered_at_utc": "2027-01-01T22:33:16.235Z",
+    "first_seen_utc": "2027-01-02T01:40:11Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.3764/aja.120.1.0099",
+        "title": "Crisis in Context: The End of the Late Bronze Age in the Eastern Mediterranean",
+        "year": 2016
+      },
+      {
+        "doi": "10.15184/aqy.2023.187",
+        "title": "Getting closer to the Late Bronze Age collapse in the Aegean and eastern Mediterranean, c. 1200 BC",
+        "year": 2023
+      },
+      {
+        "doi": "10.1371/journal.pone.0071004",
+        "title": "Environmental Roots of the Late Bronze Age Crisis",
+        "year": 2013
+      },
+      {
+        "doi": "10.1002/wcc.345",
+        "title": "Drought and societal collapse 3200 years ago in the Eastern Mediterranean: a review",
+        "year": 2015
+      },
+      {
+        "doi": "10.1371/journal.pone.0020232",
+        "title": "The Sea Peoples, from Cuneiform Tablets to Carbon Dating",
+        "year": 2011
+      },
+      {
+        "doi": "10.1080/00934690.2018.1558906",
+        "title": "When the Giant Falls: Endurance and Adaptation at Çadır Höyük in the Context of the Hittite Empire and Its Collapse",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s41586-022-05693-y",
+        "title": "Severe multi-year drought coincident with Hittite collapse around 1198–1196 bc",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.gloenvcha.2023.102792",
+        "title": "Are civilizations destined to collapse? Lessons from the Mediterranean Bronze Age",
+        "year": 2024
+      },
+      {
+        "doi": "10.21237/c7clio5125316",
+        "title": "A ‘Perfect Storm’ in the Collapse of Bronze Age Civilization? Useful Insights and Roads not Taken",
+        "year": 2014
+      },
+      {
+        "doi": "10.1179/033443513x13753505864205",
+        "title": "Climate and the Late Bronze Collapse: New Evidence from the Southern Levant",
+        "year": 2013
+      },
+      {
+        "doi": "10.1111/ojoa.12115",
+        "title": "Ramesses III and the ‘Sea‐peoples’: Towards a New Philistine Paradigm",
+        "year": 2017
+      },
+      {
+        "doi": "10.1111/ojoa.12048",
+        "title": "Telling Stories: The<scp>M</scp>ycenaean<scp>O</scp>rigins of the<scp>P</scp>hilistines",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "Late Bronze Age collapse Eastern Mediterranean systems collapse 1200 BC",
+      "collapse of the Hittite Empire internal political fragmentation and the Sea Peoples",
+      "severely multi-year drought coincident with Hittite collapse 1198 BC juniper tree rings",
+      "review of 1177 BC The Year Civilization Collapsed Eric Cline perfect storm Sea Peoples",
+      "Who were the Sea Peoples evidence for migration and origins Philistines Aegean material culture"
+    ],
+    "question": "Give me the most \"seminal\" overview of the Late Bronze Age collapse",
+    "topics": [
+      "History"
+    ],
+    "url": "https://sci-bot.ru/give-me-the-most-seminal-c3e441f1"
+  },
+  "/how-far-do-real-house-c08c88b2": {
+    "answered_at_utc": "2027-01-01T22:12:22.278Z",
+    "first_seen_utc": "2027-01-02T01:40:11Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/13504851.2017.1361001",
+        "title": "Systemic financial crises and the housing market cycle",
+        "year": 2017
+      },
+      {
+        "doi": "10.1111/j.1467-8586.2011.00408.x",
+        "title": "COSTS OF HOUSING CRISES: INTERNATIONAL EVIDENCE",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.jhe.2013.06.001",
+        "title": "How long do housing cycles last? A duration analysis for 19 OECD countries",
+        "year": 2013
+      },
+      {
+        "doi": "10.1017/s1365100515000164",
+        "title": "A NOTE ON BANKING AND HOUSING CRISES AND THE STRENGTH OF RECOVERIES",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.jebo.2019.05.012",
+        "title": "Large price movements in housing markets",
+        "year": 2019
+      },
+      {
+        "doi": "10.2139/ssrn.2882661",
+        "title": "The Aftermath of Financial Crises",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.jhe.2011.04.001",
+        "title": "Booms and busts in housing markets: Determinants and implications",
+        "year": 2011
+      },
+      {
+        "doi": "10.1007/s11146-023-09960-1",
+        "title": "Assessing Housing Market Crashes over the Past 150 years",
+        "year": 2023
+      },
+      {
+        "doi": "10.2139/ssrn.2500610",
+        "title": "The Great Mortgaging: Housing Finance, Crises, and Business Cycles",
+        "year": 2014
+      },
+      {
+        "doi": "10.1080/13504850903427161",
+        "title": "Recurring patterns in the run-up to house price busts",
+        "year": 2011
+      },
+      {
+        "doi": "10.1007/s10479-024-05974-x",
+        "title": "Five themes of U.S. home price cycles: a dynamic modelling approach",
+        "year": 2024
+      },
+      {
+        "doi": "10.2139/ssrn.2056313",
+        "title": "Housing, Monetary Policy, and the Recovery",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.jhe.2017.02.001",
+        "title": "Housing finance and real-estate booms: A cross-country perspective",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/2833115x.2025.2558846",
+        "title": "The geography of housing boom and bust cycles",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.frl.2022.103203",
+        "title": "Role of credit and expectations in house price dynamics",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "How large are real house price declines after systemic banking crises and how long does recovery take?",
+      "Real house price declines and recovery duration following systemic banking crises empirical evidence",
+      "House price busts and banking crises: how deep and how long until recovery?",
+      "Real house price recovery after financial crises: evidence from 19 countries and 140 years",
+      "The aftermath of financial crises Reinhart Rogoff real housing prices decline duration",
+      "Jordà Schularick Taylor housing finance and house prices around financial crises",
+      "Financial crises are followed by deep and protracted declines in real housing prices lasting about six years",
+      "How many years does it take real house prices to regain previous peak after a financial crisis?",
+      "Housing price recoveries after banking crises take five to seven years to return to peak",
+      "The recovery of house prices following a boom-bust and banking crisis: cross-country evidence",
+      "Housing busts associated with systemic banking crises are deeper and longer than other housing downturns",
+      "Real house prices return to their pre-crisis peak after systemic banking crises average years",
+      "After the housing bust: how long before real house prices recover? IMF World Economic Outlook",
+      "Housing price downturns are long and recoveries to previous peaks are slow after banking crises",
+      "What is different about housing price busts associated with banking crises?",
+      "Duration and severity of housing price busts: evidence from banking crises and recoveries",
+      "Time to regain previous real house price peak after financial crises average"
+    ],
+    "question": "How far do real house prices fall after systemic banking crises, and how long do they take to recover?",
+    "topics": [
+      "Economics",
+      "History"
+    ],
+    "url": "https://sci-bot.ru/how-far-do-real-house-c08c88b2"
+  },
+  "/how-would-you-explain-from-307a3af4": {
+    "answered_at_utc": "2027-01-02T00:42:19.696Z",
+    "first_seen_utc": "2027-01-02T01:40:11Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1177/0265407509106721",
+        "title": "The association between rejection and depression in the context of women's relationships with their parents",
+        "year": 2009
+      },
+      {
+        "doi": "10.1177/070674377902400614",
+        "title": "The Psychoanalytic Theory of Depression: Part II — the Major Themes",
+        "year": 1979
+      },
+      {
+        "doi": "10.1080/14753630410001699885",
+        "title": "The importance of fathers in relation to their daughters' psychosexual development",
+        "year": 2004
+      },
+      {
+        "doi": "10.1300/j497v75n01_02",
+        "title": "The Role of Father in Psychoanalytic Theory",
+        "year": 2005
+      },
+      {
+        "doi": "10.1521/pdps.2016.44.1.91",
+        "title": "Psychodynamic Factors Behind Online Social Networking and Its Excessive Use",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.paid.2017.04.052",
+        "title": "Self-presentation mediates the relationship between Self-criticism and emotional response to Instagram feedback",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/15228878.2018.1437757",
+        "title": "Selfobject Experience in Long-Term Friendships of Midlife Women",
+        "year": 2018
+      },
+      {
+        "doi": "10.1177/0003065120949972",
+        "title": "The Phenomenology and Dynamics of Wealth Shame: Between Moral Responsibility and Moral Masochism",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/10673220127874",
+        "title": "Survival and Recovery: Psychoanalytic Reflections",
+        "year": 2001
+      },
+      {
+        "doi": "10.1177/000306518903700303",
+        "title": "Changing Psychic Structure Through Treatment: Criteria for Change",
+        "year": 1989
+      },
+      {
+        "doi": "10.1080/10481881509348833",
+        "title": "Manic Society: Toward the Depressive Position",
+        "year": 2005
+      }
+    ],
+    "queries": [
+      "What does psychoanalytic theory say about paternal rejection and depression in women?",
+      "Psychoanalytic theory of melancholia and the lost object: how does rejected love turn into depression and self-reproach?",
+      "How does a daughter internalize paternal rejection and what role does the father play in feminine psychosexual development?",
+      "What is the psychoanalytic meaning of paternal rejection, father hunger, and a daughter's narcissistic injury or shame?",
+      "What does psychoanalytic or psychodynamic theory say about extensive social media self-presentation of family life and narcissistic defenses?",
+      "Is constant positive self-presentation on social media a manic defence or a false self that conceals depression and shame?",
+      "What is the psychodynamic significance of losing or cutting off a close friendship in adulthood, and how can it relate to unresolved aggression, guilt, or mourning?",
+      "What does psychoanalytic research say about shame, self-criticism, and depression in women who move from poverty to relative financial security?",
+      "In psychoanalysis, what distinguishes healing from defensive pseudo-recovery after paternal rejection and loss?",
+      "How is paternal rejection or emotional fathering linked to shame and low self-esteem in adult daughters?",
+      "What constitutes structural psychic change or healing in psychoanalysis beyond symptom relief?",
+      "Does extensive sharing of family moments on social media compensate for insecure attachment or relationship anxiety?"
+    ],
+    "question": "How would you explain, from a psychoanalytic perspective, a woman’s tendency toward depression, given that she was rejected by her father? She grew up in poor conditions, which later improved. She stopped speaking to a close friend. She has started a family and showcases every moment of it extensively on social media. Has she healed?",
+    "topics": [
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/how-would-you-explain-from-307a3af4"
+  },
+  "/i-am-a-phd-student-2012f284": {
+    "answered_at_utc": "2027-01-02T01:19:03.825Z",
+    "first_seen_utc": "2027-01-02T01:40:11Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.foodres.2017.10.044",
+        "title": "Microbial proteases: Production and application in obtaining protein hydrolysates",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.biteb.2025.102333",
+        "title": "From waste to wonder: The potential of protein hydrolysates as plant biostimulants in agriculture",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.foodchem.2018.07.054",
+        "title": "A systematic evaluation of various methods for quantifying food protein hydrolysate peptides",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s11694-025-04015-w",
+        "title": "Emerging food peptidomics: integrating in silico discovery with high-throughput screening for the next generation of functional ingredients",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.cogsc.2024.100910",
+        "title": "Meat by-products as a source of bioactive peptides and functional ingredients: Regulatory and safety barriers to valorization",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.procbio.2024.12.024",
+        "title": "Valorization of fisheries by-products via enzymatic protein hydrolysis: A review of operating conditions, process design, and future trends",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10098-024-02943-7",
+        "title": "Production of bacterial protease via solid-state cultivation with agro-industrial by-products and eco-friendly perspectives of enzyme application",
+        "year": 2024
+      },
+      {
+        "doi": "10.1039/d3fb00077j",
+        "title": "Simultaneous production of proteases and antioxidant biopeptides by solid-state fermentation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.fbio.2021.101063",
+        "title": "Utilization of fish protein hydrolysates as peptones for microbiological culture medias",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s00203-025-04431-y",
+        "title": "Enzymatic valorization of fishery by-products: harnessing cold-adapted marine proteases for sustainable production of bioactive peptides",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/ijfs.14037",
+        "title": "Valorisation of protein hydrolysates from animal by‐products: perspectives on bitter taste and debittering methods: a review",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.foodchem.2025.146224",
+        "title": "Protein hydrolysis for amino acid analysis revisited",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.tifs.2025.105178",
+        "title": "Towards affordable cultivated meat: The potential of plant protein hydrolysates",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.ijbiomac.2025.145163",
+        "title": "Sequential enzymatic hydrolysis of egg yolk proteins: Kinetics, functionality, and bioactivity of hydrolysates",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "review of microbial protease production from agro-industrial by-products for food protein hydrolysis",
+      "enzymatic hydrolysis of food proteins in membrane bioreactors for continuous production of bioactive peptides: review of process engineering",
+      "protein hydrolysates from agro-industrial by-products as cheap nitrogen sources replacing peptone and yeast extract in microbial growth media",
+      "critique of methods for determining degree of hydrolysis of protein hydrolysates and their comparability between studies",
+      "protease specificity and peptidomics-guided prediction of bioactive peptide release from food proteins",
+      "food safety concerns of protein hydrolysates derived from animal and agro-industrial by-products: biogenic amines, allergens, microbial contamination and regulatory acceptance",
+      "enzymatic hydrolysis of protein-rich by-products at high substrate concentration: viscosity, mass transfer limitations and reactor design challenges",
+      "protein hydrolysates and peptides used as flavour and texture modulators in plant-based meat analogues",
+      "techno-economic analysis and life cycle assessment of enzymatic protein hydrolysate production from food processing by-products",
+      "solid-state fermentation for production of microbial proteases using agro-industrial residues as substrates",
+      "fish and meat processing by-product protein hydrolysates used as peptone substitutes in microbiological culture media for bacterial growth",
+      "autolysis using endogenous proteases of fish viscera and animal by-products for protein hydrolysate production",
+      "bitterness in enzymatic protein hydrolysates and debittering strategies using exopeptidases",
+      "plastein reaction and protease-catalysed peptide synthesis for restructuring protein hydrolysates and reducing bitterness",
+      "endogenous protease inhibitors and antinutritional factors limiting enzymatic hydrolysis of plant and animal by-product proteins",
+      "enzymatic hydrolysis of plant proteins to improve techno-functional properties such as solubility emulsification and foaming: a review",
+      "how degree of hydrolysis and peptide molecular weight distribution are measured and reported in food protein hydrolysate studies: methodological standardisation and reporting gaps",
+      "agro-industrial side streams and protein hydrolysates as low-cost nitrogen and growth factor substitutes in cultivated meat cell culture media"
+    ],
+    "question": "I am a PhD student looking for a genuinely defensible and publishable topic for a scientific review article.\n\nMy research interests include:\n\nMicrobial biotechnology and microbial enzymes.\n\nFood protein modification and functional properties.\n\nProtein hydrolysates and bioactive peptides.\n\nSustainable valorisation of food and agro-industrial by-products.\n\nEnzyme production, application and industrial biotechnology.\n\nSearch publications from January 2018 to January 2027.\n\nI do NOT want a list of generic review topics.\n\nFor each potential topic:\n\nIdentify every relevant review article published during this period, including systematic, narrative, critical and mini-reviews.\n\nIdentify primary experimental studies published during the same period.\n\nCompare the scope of existing reviews with the primary literature.\n\nIdentify what has already been synthesized and what remains insufficiently reviewed.\n\nDetermine whether there are enough primary studies to support a substantial review.\n\nProvide the exact title, authors, journal, year and DOI of every relevant review.\n\nDistinguish a genuinely unexplored research question from a topic that has simply been given a different title.\n\nReject topics with substantial existing review coverage.\n\nDo not claim that a topic is novel simply because you cannot find an exact matching title. Do not invent references, DOIs or publication details.\n\nPresent the strongest candidates with evidence supporting their novelty and a list of reasons each candidate might be rejected.",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/i-am-a-phd-student-2012f284"
+  },
+  "/if-someone-carries-a-gene-d26b13c0": {
+    "answered_at_utc": "2027-01-01T22:42:00.534Z",
+    "first_seen_utc": "2027-01-02T01:40:11Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/ddg.15531",
+        "title": "Lack of oral involvement in a large cohort of women with vulvar lichen sclerosus – a multicenter prospective study",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/j.1468-3083.2009.03338.x",
+        "title": "The period prevalence of oral lichen planus in a cohort of patients with vulvar lichen sclerosus",
+        "year": 2009
+      },
+      {
+        "doi": "10.1111/j.1468-3083.2010.03572.x",
+        "title": "The high rate of familial lichen sclerosus suggests a genetic contribution: an observational cohort study",
+        "year": 2010
+      },
+      {
+        "doi": "10.1097/lgt.0000000000000482",
+        "title": "Genomic Profiling of Vulvar Lichen Sclerosus Patients Shows Possible Pathogenetic Disease Mechanisms",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.oooo.2017.07.005",
+        "title": "Oral lichen sclerosus—a review of clinical presentation, treatment, and clinical outcomes",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.ijom.2018.04.006",
+        "title": "Oral lichen sclerosus: an overview and report of three cases",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s00403-022-02397-1",
+        "title": "Extragenital lichen sclerosus: a comprehensive review of clinical features and treatment",
+        "year": 2022
+      },
+      {
+        "doi": "10.1111/j.1365-2230.1994.tb01183.x",
+        "title": "Lichen sclerosus and the Kobner phenomenon",
+        "year": 1994
+      },
+      {
+        "doi": "10.1007/s11033-024-09318-7",
+        "title": "Advances in the pathogenesis of vulvar lichen sclerosus",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/j.1365-2133.1994.tb08468.x",
+        "title": "Mucosal lichen sclerosus/lichen planus overlap syndromes",
+        "year": 1994
+      },
+      {
+        "doi": "10.1177/0956462416688159",
+        "title": "Genital lichen sclerosus developing around ‘ectopic’ urethral orifices supports the role of occlusion and urine in its pathogenesis",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.tripleo.2006.06.038",
+        "title": "Oral lichen sclerosus: A case report and review",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.abd.2023.04.007",
+        "title": "Prevalence of the association of vulvar lichen sclerosis with Hashimoto’s thyroiditis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1159/000356775",
+        "title": "Genital Vulvar Lichen Sclerosus in Monozygotic Twin Women: A Case Report and Review of the Literature",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "Genetic susceptibility to lichen sclerosus and risk of extragenital or oral mucosal involvement",
+      "Oral lichen sclerosus prevalence in patients with vulvar lichen sclerosus",
+      "Extragenital lichen sclerosus clinical characteristics and prevalence among patients with anogenital disease",
+      "Koebner phenomenon and local triggering factors determine the anatomical site of lichen sclerosus lesions",
+      "Whether lichen sclerosus is a systemic multifocal disease with shared genetic background across genital and extragenital sites"
+    ],
+    "question": "If someone carries a gene that makes them susceptible to lichen sclerosus, are they likely to also develop it in the oral cavity if they already have it on the vulva?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/if-someone-carries-a-gene-d26b13c0"
+  },
+  "/long-term-time-series-of-8bfbc994": {
+    "answered_at_utc": "2027-01-02T01:13:24.474Z",
+    "first_seen_utc": "2027-01-02T01:40:11Z",
+    "lang": "es",
+    "papers": [
+      {
+        "doi": "10.1016/j.ecss.2019.106265",
+        "title": "Multi-year changes of a benthic community in the mid-intertidal rocky shore of a eutrophic tropical bay (Guanabara Bay, RJ – Brazil)",
+        "year": 2019
+      },
+      {
+        "doi": "10.1002/eap.2008",
+        "title": "Long‐term dynamics and drivers of coral and macroalgal cover on inshore reefs of the Great Barrier Reef Marine Park",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.seares.2016.09.001",
+        "title": "Macroalgal communities on multi-stressed coral reefs in the Caribbean: Long-term changes, spatial variations, and relationships with environmental variables",
+        "year": 2016
+      },
+      {
+        "doi": "10.1038/s41598-019-51114-y",
+        "title": "Marine heat wave and multiple stressors tip bull kelp forest to sea urchin barrens",
+        "year": 2019
+      },
+      {
+        "doi": "10.1073/pnas.1716826115",
+        "title": "Ocean currents and herbivory drive macroalgae-to-coral community shift under climate warming",
+        "year": 2018
+      },
+      {
+        "doi": "10.1126/science.267.5198.672",
+        "title": "Climate-Related, Long-Term Faunal Changes in a California Rocky Intertidal Community",
+        "year": 1995
+      },
+      {
+        "doi": "10.1111/j.1461-0248.2007.01135.x",
+        "title": "Response of a rocky intertidal ecosystem engineer and community dominant to climate change",
+        "year": 2007
+      },
+      {
+        "doi": "10.1007/s00338-024-02498-5",
+        "title": "Changing dynamics of Great Barrier Reef hard coral cover in the Anthropocene",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/1440-1703.12013",
+        "title": "Transitions in coral communities over 17 years in the Sekisei Lagoon and adjacent reef areas in Okinawa, Japan",
+        "year": 2019
+      },
+      {
+        "doi": "10.1093/biosci/bix147",
+        "title": "Rise of Turfs: A New Battlefront for Globally Declining Kelp Forests",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41559-025-02757-w",
+        "title": "Short time series obscure compensatory dynamics in ecological communities",
+        "year": 2025
+      },
+      {
+        "doi": "10.1073/pnas.1606102113",
+        "title": "Global patterns of kelp forest change over the past half-century",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.marpolbul.2018.06.049",
+        "title": "A 30-year monitoring of changes in coral community structure following anthropogenic disturbances in Tolo Harbour and Channel, Hong Kong",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/17451000.2022.2153869",
+        "title": "Phase shift from a stony-coral to a soft-coral community on a coral reef: a case study of an alternative state",
+        "year": 2022
+      },
+      {
+        "doi": "10.1111/gcb.13962",
+        "title": "Bleaching events regulate shifts from corals to excavating sponges in algae‐dominated reefs",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/s41558-024-02064-5",
+        "title": "Ecological replacement for reef-building corals",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "long-term time series of percent cover showing replacement of one dominant sessile benthic group by another with measured environmental driver",
+      "long-term decline in coral cover and rise of macroalgae percent cover on a reef with sea surface temperature and nutrient time series",
+      "kelp forest replaced by turf algae or urchin barrens long-term percent cover monitoring warming ocean temperature",
+      "tropicalization shift from temperate macroalgal forest to coral dominance percent cover monitoring warming sea temperature",
+      "long-term monitoring percent cover rocky intertidal shift from mussels to barnacles or algae correlated with water temperature",
+      "decades-long percent cover time series transition from stony coral dominance to octocoral or sponge dominance with measured water temperature and turbidity",
+      "long-term percent cover data seagrass or hardbottom macrophyte replaced by ascidians driven by sedimentation and light attenuation monitoring",
+      "long-term photoquadrat monitoring shows replacement of hard corals by octocorals or sponges with rising seawater temperature and turbidity time series"
+    ],
+    "question": "long-term time series of percent cover showing replacement of one dominant sessile benthic group by another along with a measured environmental driver (temperature, turbidity, sedimentation, light)",
+    "topics": [
+      "Earth science",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/long-term-time-series-of-8bfbc994"
+  },
+  "/the-truth-about-deir-yassin-9ea1b5d9": {
+    "answered_at_utc": "2027-01-02T01:26:31.113Z",
+    "first_seen_utc": "2027-01-02T01:40:11Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/13531040500040305",
+        "title": "The Historiography of Deir Yassin",
+        "year": 2005
+      },
+      {
+        "doi": "10.1111/j.1540-6563.2001.tb01468.x",
+        "title": "The 1948 Massacre at Deir Yassin Revisited",
+        "year": 2000
+      },
+      {
+        "doi": "10.1525/jps.2006.36.1.6",
+        "title": "The 1948 Ethnic Cleansing of Palestine",
+        "year": 2006
+      },
+      {
+        "doi": "10.1080/13531042.2014.886833",
+        "title": "Oral testimonies, archival sources, and the 1948 Arab-Israeli War: A close look at the occupation of a Galilean village",
+        "year": 2014
+      },
+      {
+        "doi": "10.1177/0957926510366195",
+        "title": "Legitimation of massacres in Israeli school history books",
+        "year": 2010
+      },
+      {
+        "doi": "10.1080/00933104.2024.2396319",
+        "title": "The Nakba in Israeli history education: Ethical judgments in an ongoing conflict",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/00263206.2023.2243230",
+        "title": "The Massacre That Never Was: The Myth of Deir Yassin and the Creation of the Palestine Refugee Problem\n            The Massacre That Never Was: The Myth of Deir Yassin and the Creation of the Palestine Refugee Problem\n            , by Eliezer Tauber(New Milford: The Toby Press/ASMEA, 2021), 322 pp., notes, bibliography, index. £30.99 (hardback), ISBN 978-1-59264-543-5",
+        "year": 2023
+      },
+      {
+        "doi": "10.2979/israelstudies.17.2.25",
+        "title": "Miracles and Snow in Palestine and Israel: Tantura, a History of 1948",
+        "year": 2012
+      },
+      {
+        "doi": "10.1177/0022343310396112",
+        "title": "Origins of the Palestinian refugee problem: Changes in the historical memory of Israelis/Jews 1949-2004",
+        "year": 2011
+      },
+      {
+        "doi": "10.2979/israelstudies.21.1.1",
+        "title": "Israeli and Palestinian Memories and Historical Narratives of the 1948 War—An Overview",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "What happened at Deir Yassin in April 1948 during the battle for Jerusalem and how is it described in historiography?",
+      "The Deir Yassin massacre in Israeli and Palestinian collective memory and national narratives",
+      "Did Jewish forces commit massacres and atrocities in other Palestinian villages during the 1948 war, and how does Plan Dalet relate to expulsion?",
+      "How is Deir Yassin commemorated in Palestinian Nakba memory and in Israeli public discourse and school textbooks?",
+      "What did the International Committee of the Red Cross delegate and foreign observers report about the killing of civilians at Deir Yassin in April 1948?",
+      "How is the Nakba and the Deir Yassin massacre treated in Israeli history textbooks and in Israeli public memory?",
+      "How has Israeli-Jewish collective memory of the 1948 Palestinian exodus and the atrocities of the war changed over time according to research?",
+      "The Tantura affair and the archival and oral-history controversy over 1948 war massacres in Israeli memory"
+    ],
+    "question": "The truth about Deir Yassin, not a massacre but a battle.",
+    "topics": [
+      "History",
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/the-truth-about-deir-yassin-9ea1b5d9"
+  },
+  "/verify-4-verbatim-claims-from-75d79bca": {
+    "answered_at_utc": "2027-01-01T22:38:05.047Z",
+    "first_seen_utc": "2027-01-02T01:40:11Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jbc.2021.100412",
+        "title": "The transmembrane peptide DWORF activates SERCA2a via dual mechanisms",
+        "year": 2021
+      },
+      {
+        "doi": "10.7554/elife.38319",
+        "title": "The DWORF micropeptide enhances contractility and prevents heart failure in a mouse model of dilated cardiomyopathy",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/s0006-3495(98)77659-3",
+        "title": "Novel Chelate-Induced Magnetic Alignment of Biological Membranes",
+        "year": 1998
+      },
+      {
+        "doi": "10.1016/j.jmb.2006.09.020",
+        "title": "Ez, a Depth-dependent Potential for Assessing the Energies of Insertion of Amino Acid Side-chains into Membranes: Derivation and Applications to Determining the Orientation of Transmembrane and Interfacial Helices",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.yjmcc.2017.07.091",
+        "title": "DWORF overexpression prevents heart failure in an experimental mouse model of dilated cardiomyopathy",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s10858-009-9328-9",
+        "title": "A refinement protocol to determine structure, topology, and depth of insertion of membrane proteins using hybrid solution and solid-state NMR restraints",
+        "year": 2009
+      },
+      {
+        "doi": "10.1021/ja045631y",
+        "title": "High-Resolution NMR Spectroscopy of Membrane Proteins in Aligned Bicelles",
+        "year": 2004
+      },
+      {
+        "doi": "10.1139/o98-058",
+        "title": "Solid-state NMR studies of magnetically aligned phospholipid membranes: taming lanthanides for membrane protein studies",
+        "year": 1998
+      },
+      {
+        "doi": "10.1016/j.jmb.2019.07.037",
+        "title": "Newly Discovered Micropeptide Regulators of SERCA Form Oligomers but Bind to the Pump as Monomers",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.yjmcc.2005.05.006",
+        "title": "Young MLP deficient mice show diastolic dysfunction before the onset of dilated cardiomyopathy",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.bpj.2019.11.1485",
+        "title": "DWORF Directly Regulates Cardiac SERCA Function",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "DWORF gene therapy reverses established heart failure and improves cardiac function in mouse models",
+      "AAV delivery of DWORF micropeptide improves cardiac function in a mouse model of phospholamban R14del dilated cardiomyopathy",
+      "using the Ez depth-dependent membrane insertion potential during simulated annealing refinement of membrane peptide structures in bicelles",
+      "positively aligned bicelles doped with paramagnetic lanthanide ions for oriented solid-state NMR of membrane proteins",
+      "how the micropeptide DWORF activates SERCA by competing with phospholamban for the same binding site",
+      "muscle LIM protein knockout mouse dilated cardiomyopathy progression from diastolic dysfunction to heart failure",
+      "DWORF micropeptide as a therapeutic target for heart failure gene therapy review",
+      "DWORF activates SERCA2a directly by increasing calcium affinity independently of phospholamban"
+    ],
+    "question": "Verify 4 verbatim claims from Reddy et al. (2022, Structure, doi:10.1016/j.str.2021.11.003; DO NOT open this OA article) against ONLY the cited full texts. Write UNREADABLE IN FULL if a full text is inaccessible; no abstracts. Rate Supported, Partially Supported, or Contradicted with quotes/numbers.\n1. Ref. Li 2021 (doi:10.1016/j.jbc.2021.100412): \"Evidence of direct activation of SERCA by DWORF (i.e., in the absence of PLN) has also been recently observed (Li et al., 2021).\" Check whether Li 2021 reports direct activation of SERCA2a by DWORF in the absence of PLN (and whether it changes Vmax or pKCa).\n2. Ref. Makarewich 2018 (doi:10.7554/eLife.38319): \"Indeed, DWORF overexpression in a mouse model for dilated cardiomyopathy ameliorates diastolic dysfunction and reverses the progression of heart failure (Makarewich et al., 2018).\" Check whether Makarewich 2018 shows DWORF reverses established heart failure or prevents development of dilated cardiomyopathy in MLP-KO mice.\n3. Ref. Prosser 1998 (doi:10.1016/S0006-3495(98)77659-3): \"Higher-resolution spectra were obtained using the bicelle-protein complex flipped, with the normal of the membrane parallel to the direction of the static magnetic field, by chelating Yb3+ ions with PE-DTPA lipids (Prosser et al., 1998).\" Check whether Prosser 1998 uses PE-DTPA lipids chelating Yb3+ to flip bicelles parallel to the magnetic field.\n4. Ref. Senes 2007 (doi:10.1016/j.jmb.2006.09.020): \"An empirical membrane potential with a hydrophobic thickness equivalent to the bicelle lipid composition was applied after simulated annealing stages to obtain the correct depth of insertion (Senes et al., 2007).\" Check whether Senes 2007 defines a depth-dependent empirical Ez membrane potential.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-75d79bca"
+  },
+  "/what-are-the-most-current-14ef7ff0": {
+    "answered_at_utc": "2027-01-02T00:10:34.413Z",
+    "first_seen_utc": "2027-01-02T01:40:11Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/14656566.2025.2604681",
+        "title": "Current pharmacological management, treatment challenges, and potential future treatment options for fibromyalgia syndrome",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41584-025-01344-4",
+        "title": "Progress in mechanisms and therapy for fibromyalgia",
+        "year": 2025
+      },
+      {
+        "doi": "10.1136/annrheumdis-2016-209724",
+        "title": "EULAR revised recommendations for the management of fibromyalgia",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.disamonth.2025.101965",
+        "title": "Fibromyalgia: Advances in pathophysiology, diagnostic biomarkers, genetic insights, multisystemic involvement, and treatment updates and multidisciplinary interventions",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/pm/pnaf089",
+        "title": "Pain relief by targeting nonrestorative sleep in fibromyalgia: a phase 3 randomized trial of bedtime sublingual cyclobenzaprine",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10067-025-07903-0",
+        "title": "Current evidence on TNX-102 SL (cyclobenzaprine HCl sublingual) for fibromyalgia: strengths, limitations, and emerging hypotheses",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/s2665-9913(23)00278-3",
+        "title": "Naltrexone 6 mg once daily versus placebo in women with fibromyalgia: a randomised, double-blind, placebo-controlled trial",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/15360288.2025.2496526",
+        "title": "Efficacy of Low-Dose Naltrexone in Treating Patients with Fibromyalgia: systematic Review and Meta-Analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10067-022-06129-8",
+        "title": "Comparative efficacy of amitriptyline, duloxetine and pregabalin for treating fibromyalgia in adults: an overview with network meta-analysis",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.lana.2025.101314",
+        "title": "A randomised, double-blind, sham-controlled, 2×2 factorial trial of aerobic vs. non-aerobic exercise and motor cortex transcranial direct current stimulation in fibromyalgia: effects on clinical outcomes and descending pain modulation",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s10865-023-00429-3",
+        "title": "Self-guided digital acceptance and commitment therapy for fibromyalgia management: results of a randomized, active-controlled, phase II pilot clinical trial",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11682-024-00925-3",
+        "title": "Telehealth-delivered cognitive behavioral therapy - a potential solution to improve sleep quality and normalize the salience network in fibromyalgia: a pilot randomized trial",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Current pharmacological and non-pharmacological treatment options for fibromyalgia",
+      "EULAR revised recommendations for the management of fibromyalgia syndrome update",
+      "sublingual cyclobenzaprine TNX-102 SL phase 3 trial fibromyalgia efficacy",
+      "low-dose naltrexone randomized controlled trial fibromyalgia efficacy pain",
+      "network meta-analysis comparative efficacy pharmacological treatments fibromyalgia duloxetine pregabalin amitriptyline",
+      "exercise training and cognitive behavioural therapy for fibromyalgia systematic review meta-analysis 2023 2024",
+      "international multidisciplinary Delphi consensus recommendations on non-pharmacological interventions for fibromyalgia",
+      "home-based transcranial direct current stimulation combined with exercise fibromyalgia randomized clinical trial",
+      "digital cognitive behavioral therapy smartphone app fibromyalgia randomized controlled trial patient global impression of change",
+      "self-guided digital acceptance and commitment therapy fibromyalgia phase 3 randomized trial efficacy"
+    ],
+    "question": "What are the most current fibromyalgia symptomatic threatment options?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/what-are-the-most-current-14ef7ff0"
+  },
+  "/what-is-known-about-fibromyalgia-cc1947a5": {
+    "answered_at_utc": "2027-01-01T22:15:44.440Z",
+    "first_seen_utc": "2027-01-02T01:40:11Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41584-025-01344-4",
+        "title": "Progress in mechanisms and therapy for fibromyalgia",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41584-020-00506-w",
+        "title": "Fibromyalgia: an update on clinical characteristics, aetiopathogenesis and treatment",
+        "year": 2020
+      },
+      {
+        "doi": "10.1056/nejmcp2411656",
+        "title": "Fibromyalgia",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.jbmt.2023.04.081",
+        "title": "The widespread myofascial pain of fibromyalgia is sympathetically maintained and immune mediated",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.rdc.2004.10.002",
+        "title": "Hypothalamic–Pituitary–Adrenal and Autonomic Nervous System Functioning in Fibromyalgia",
+        "year": 2005
+      },
+      {
+        "doi": "10.1080/10253890.2019.1678024",
+        "title": "Hypothalamic-pituitary axis response to a 0.25-MG dexamethasone test in women with fibromyalgia",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s10072-023-07207-8",
+        "title": "The diagnostic assessment of fibromyalgia and the role of small fiber pathology",
+        "year": 2023
+      },
+      {
+        "doi": "10.1093/brain/awt053",
+        "title": "Small fibre pathology in patients with fibromyalgia syndrome",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.bbi.2018.09.018",
+        "title": "Brain glial activation in fibromyalgia – A multi-site positron emission tomography investigation",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s10067-023-06778-3",
+        "title": "The crosstalk of the pathophysiologic models in fibromyalgia",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.neuron.2025.03.032",
+        "title": "The gut microbiota promotes pain in fibromyalgia",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.semarthrit.2006.09.006",
+        "title": "Growth Hormone Perturbations in Fibromyalgia: A Review",
+        "year": 2007
+      }
+    ],
+    "queries": [
+      "What is known about the pathophysiology and etiology of fibromyalgia?",
+      "Do IgG antibodies from fibromyalgia patients transfer pain hypersensitivity to mice?",
+      "Hypothalamic-pituitary-adrenal axis dysfunction and cortisol in fibromyalgia patients",
+      "Passive transfer of fibromyalgia pain to mice by patient IgG antibodies",
+      "Small fiber neuropathy and intraepidermal nerve fiber density in fibromyalgia skin biopsy",
+      "Neuroinflammation and glial activation in fibromyalgia brain imaging evidence",
+      "Faecal microbiota transplantation from fibromyalgia patients induces pain in germ-free mice",
+      "Growth hormone and insulin-like growth factor 1 deficiency in fibromyalgia patients"
+    ],
+    "question": "what is known about fibromyalgia? what is the cause? what are neuronal, endocrine, autoimmune findings?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/what-is-known-about-fibromyalgia-cc1947a5"
+  },
+  "/where-to-request-papers-from-54e561ca": {
+    "answered_at_utc": "2027-01-01T23:35:31.757Z",
+    "first_seen_utc": "2027-01-02T01:40:11Z",
+    "lang": "ar",
+    "papers": [
+      {
+        "doi": "10.1080/08989621.2012.678688",
+        "title": "(Un)Available upon Request: Field Experiment on Researchers' Willingness to Share Supplementary Materials",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.acalib.2019.102059",
+        "title": "Beg, borrow, and steal: Formal and informal access to the scholarly literature at U.S. master's universities",
+        "year": 2019
+      },
+      {
+        "doi": "10.1177/0961000620962840",
+        "title": "Researchers’ article sharing through institutional repositories and ResearchGate: A comparison study",
+        "year": 2020
+      },
+      {
+        "doi": "10.1177/02666669221144429",
+        "title": "Jumping over the paywall: Strategies and motivations for scholarly piracy and other alternatives",
+        "year": 2022
+      },
+      {
+        "doi": "10.5860/crl.78.2.131",
+        "title": "Fast and Furious (at Publishers): The Motivations behind Crowdsourced Research Sharing",
+        "year": 2017
+      },
+      {
+        "doi": "10.1177/1075547097019001004",
+        "title": "Postcard, Letter, or E-Mail? What's the Best Way to Obtain a Reprint?",
+        "year": 1997
+      },
+      {
+        "doi": "10.1080/10875301.2025.2550600",
+        "title": "Unsolicited Emails Following Preprint Publications as an Emerging Academic Issue",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s11999-014-3868-3",
+        "title": "Do Corresponding Authors Take Responsibility for Their Work? A Covert Survey",
+        "year": 2015
+      },
+      {
+        "doi": "10.6017/ital.v38i3.11009",
+        "title": "Assessing the Effectiveness of Open Access Finding Tools",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.atg.2014.07.003",
+        "title": "HINARI: Opening access in biomedicine and health",
+        "year": 2014
+      },
+      {
+        "doi": "10.1002/leap.1254",
+        "title": "On the limitations of recent lawsuits against Sci‐Hub, OMICS, ResearchGate, and Georgia State University",
+        "year": 2019
+      },
+      {
+        "doi": "10.1108/ajim-05-2018-0126",
+        "title": "An empirical study of biological scientists’ article sharing through ResearchGate",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.serrev.2009.08.006",
+        "title": "Acquiring Articles through Unmediated, User-Initiated Pay-Per-View Transactions: An Assessment of Current Practices",
+        "year": 2009
+      }
+    ],
+    "queries": [
+      "Researchers requesting full-text articles directly from authors via email and ResearchGate request button",
+      "How scholars obtain paywalled articles: requesting copies from authors, ResearchGate, interlibrary loan and Sci-Hub",
+      "ResearchGate full-text request feature and author sharing behavior on academic social network sites",
+      "Authors' willingness to share published articles upon email request: response rates and speed",
+      "Jumping over the paywall strategies and motivations for scholarly piracy and other alternatives",
+      "#icanhazPDF Twitter requests for paywalled articles as informal sharing among researchers",
+      "Field experiment emailing authors to request reprints of their articles response rate and sharing",
+      "How often do authors respond to full-text requests on ResearchGate and Academia.edu: analysis of request fulfillment",
+      "Unpaywall and open access discovery tools helping readers find free legal versions of paywalled articles",
+      "How much scholarly literature is freely available on ResearchGate and Academia.edu",
+      "Research4Life HINARI and other initiatives providing free access to scientific literature in low-income countries",
+      "Publishers removing articles from ResearchGate copyright takedown notices and legality of academic social networks",
+      "Survey of authors' attitudes toward sharing their published articles with readers who request copies",
+      "Practical recommendations for libraries to help users access paywalled articles through document delivery and author requests"
+    ],
+    "question": "where to request papers from ppl",
+    "topics": [
+      "Education"
+    ],
+    "url": "https://sci-bot.ru/where-to-request-papers-from-54e561ca"
+  }
+}
