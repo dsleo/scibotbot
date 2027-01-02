@@ -2299,6 +2299,85 @@
     ],
     "url": "https://sci-bot.ru/give-me-the-most-seminal-c3e441f1"
   },
+  "/how-accurately-do-early-warning-26e91fab": {
+    "answered_at_utc": "2027-01-02T10:40:15.459Z",
+    "first_seen_utc": "2027-01-02T10:44:13Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jfs.2019.100693",
+        "title": "Does machine learning help us predict banking crises?",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.jfs.2007.12.004",
+        "title": "Comparing early warning systems for banking crises",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.ijforecast.2013.10.002",
+        "title": "Evaluating early warning indicators of banking crises: Satisfying policy requirements",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.jebo.2019.12.023",
+        "title": "An early warning system for predicting systemic banking crises in the Eurozone: A logit regression approach",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.ejpoleco.2011.01.003",
+        "title": "Quasi real time early warning indicators for costly asset price boom/bust cycles: A role for global liquidity",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/j.inteco.2018.01.002",
+        "title": "Reducing model risk in early warning systems for banking crises in the euro area",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/14697688.2017.1357972",
+        "title": "Toward robust early-warning models: a horse race, ensembles and model uncertainty",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s43253-024-00114-4",
+        "title": "Predicting financial crises: an evaluation of machine learning algorithms and model explainability for early warning systems",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jempfin.2016.01.005",
+        "title": "Comparing logit-based early warning systems: Does the duration of systemic banking crises matter?",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.ejpoleco.2023.102484",
+        "title": "Early warning models for systemic banking crises: Can political indicators improve prediction?",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/1351847x.2025.2609871",
+        "title": "What do banks tell us about financial stability? Predicting systemic crises using text-based machine learning",
+        "year": 2026
+      },
+      {
+        "doi": "10.1080/00036846.2020.1870657",
+        "title": "A machine learning-based early warning system for systemic banking crises",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "How accurately do early warning models predict systemic banking crises out of sample and how often do they raise false alarms?",
+      "Evaluating early warning indicators of banking crises: satisfying policy requirements using the area under the ROC curve and noise-to-signal ratio",
+      "Quasi real-time early warning indicators for costly asset price boom/bust cycles and the role of global liquidity",
+      "Toward a macroprudential early warning system comparing machine learning methods out-of-sample in a horse race of early warning models",
+      "How large are type I and type II error rates of early warning models for systemic banking crises in recent out-of-sample evaluations?"
+    ],
+    "question": "How accurately do early warning models predict systemic banking crises out of sample, and how often do they raise false alarms?",
+    "topics": [
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/how-accurately-do-early-warning-26e91fab"
+  },
   "/how-does-making-dunes-protect-af5b4372": {
     "answered_at_utc": "2027-01-02T07:10:03.487Z",
     "first_seen_utc": "2027-01-02T08:32:28Z",
