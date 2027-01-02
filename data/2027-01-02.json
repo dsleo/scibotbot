@@ -1949,6 +1949,89 @@
     ],
     "url": "https://sci-bot.ru/diagrams-on-ancient-water-saving-06d520bf"
   },
+  "/did-private-label-mortgage-securitization-3b072f6a": {
+    "answered_at_utc": "2027-01-02T11:45:01.651Z",
+    "first_seen_utc": "2027-01-02T11:54:24Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jfineco.2020.06.014",
+        "title": "What drove the 2003–2006 house price boom and subsequent collapse? Disentangling competing explanations",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jhe.2008.09.001",
+        "title": "Subprime lending and the housing bubble: Tail wags dog?",
+        "year": 2008
+      },
+      {
+        "doi": "10.1093/rfs/hhab034",
+        "title": "Credit Supply and Housing Speculation",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jfi.2021.100906",
+        "title": "Villains or scapegoats? The role of subprime borrowers in driving the U.S. housing boom",
+        "year": 2022
+      },
+      {
+        "doi": "10.1111/sjoe.12320",
+        "title": "Low Mortgage Rates and Securitization: A Distinct Perspective on the US Housing Boom*",
+        "year": 2019
+      },
+      {
+        "doi": "10.2753/pke0160-3477350306",
+        "title": "Securitization and the subprime mortgage crisis",
+        "year": 2013
+      },
+      {
+        "doi": "10.1257/aer.20121416",
+        "title": "Credit Supply and the Price of Housing",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.jeconbus.2020.105954",
+        "title": "Home price appreciation and residential lending standards",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.frl.2022.103203",
+        "title": "Role of credit and expectations in house price dynamics",
+        "year": 2022
+      },
+      {
+        "doi": "10.1111/j.1540-6261.2009.01451.x",
+        "title": "Securitization and the Declining Impact of Bank Finance on Loan Supply: Evidence from Mortgage Originations",
+        "year": 2009
+      },
+      {
+        "doi": "10.1111/1540-6229.12328",
+        "title": "House price history, biased expectations, and credit cycles: The role of housing investors",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jfineco.2012.09.002",
+        "title": "The impact of securitization on the expansion of subprime credit",
+        "year": 2013
+      },
+      {
+        "doi": "10.1177/002795011423000104",
+        "title": "The Market Structure of Securitisation and the US Housing Bubble",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "Did private-label mortgage securitization cause the US house price boom and bust of the 2000s?",
+      "Did the rise in private mortgage securitization cause house prices to rise, or did rising house prices cause more securitization?",
+      "Does securitization respond to expected house price appreciation or does it exogenously increase mortgage credit supply?",
+      "The role of securitization in the expansion of subprime mortgage credit supply and the housing boom"
+    ],
+    "question": "Did private-label mortgage securitization drive the US house price boom and bust of the 2000s, or did rising house prices attract it?",
+    "topics": [
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/did-private-label-mortgage-securitization-3b072f6a"
+  },
   "/do-refractive-index-distributions-and-64640bd5": {
     "answered_at_utc": "2027-01-01T21:40:47.512Z",
     "first_seen_utc": "2027-01-02T01:40:11Z",
@@ -8010,5 +8093,94 @@
       "Physics"
     ],
     "url": "https://sci-bot.ru/which-stellarator-geometry-suits-a-d402e522"
+  },
+  "/which-user-signals-are-employed-6475a419": {
+    "answered_at_utc": "2027-01-02T11:52:39.629Z",
+    "first_seen_utc": "2027-01-02T11:54:24Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41586-024-07382-4",
+        "title": "Experiment-free exoskeleton assistance via learning in simulation",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/tro.2024.3468768",
+        "title": "Learning to Assist Different Wearers in Multitasks: Efficient and Individualized Human-in-the-Loop Adaptation Framework for Lower-Limb Exoskeleton",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s43154-022-00076-7",
+        "title": "Towards Bidirectional and Coadaptive Robotic Exoskeletons for Neuromotor Rehabilitation and Assisted Daily Living: a Review",
+        "year": 2022
+      },
+      {
+        "doi": "10.1126/scirobotics.abf1078",
+        "title": "How adaptation, training, and customization contribute to benefits from exoskeleton assistance",
+        "year": 2021
+      },
+      {
+        "doi": "10.1038/s41586-024-07697-2",
+        "title": "On human-in-the-loop optimization of human–robot interaction",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/icra.2019.8794082",
+        "title": "Exploiting Human and Robot Muscle Synergies for Human-in-the-loop Optimization of EMG-based Assistive Strategies",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.bspc.2022.104096",
+        "title": "Electromyography-controlled lower extremity exoskeleton to provide wearers flexibility in walking",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s44172-025-00574-4",
+        "title": "Interaction-based rapid heuristic optimization of exoskeleton assistance during walking",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icra.2016.7487509",
+        "title": "Learning assistive strategies from a few user-robot interactions: Model-based reinforcement learning approach",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.eswa.2025.126862",
+        "title": "A multi-modal sensing based terrain identification approach for active lower limb exoskeletons",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/access.2018.2853628",
+        "title": "Implementation of a Brain-Computer Interface on a Lower-Limb Exoskeleton",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/lra.2025.3578260",
+        "title": "A Study on Enhancing Wearer Adaptation Through Accurate Gait Phase Prediction and Gradual Increase in Assistive Force Magnitude in Exosuits",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/iros45743.2020.9341416",
+        "title": "Human Preference-Based Learning for High-dimensional Optimization of Exoskeleton Walking Gaits",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/icra40945.2020.9196661",
+        "title": "Preference-Based Learning for Exoskeleton Gait Optimization",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "Which user signals are used to enable exoskeletons to learn how to adapt their assistance?",
+      "Human-in-the-loop optimization of exoskeleton assistance using physiological or preference signals",
+      "EEG brain-computer interface for lower-limb exoskeleton intention recognition and control",
+      "Preference-based learning of exoskeleton assistance from user pairwise comparisons and subjective comfort"
+    ],
+    "question": "Which user signals are employed to enable exoskeletons to learn how to adapt their assistance, and how are they acquired?\n\nData to be extracted: signal type (physiological, such as EMG, metabolic cost, or heart rate; biomechanical, such as motion, force, or torque; or subjective, such as preference or comfort), sensor or instrument used, sensor placement, and whether multiple signals are combined.",
+    "topics": [
+      "Biomedicine",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/which-user-signals-are-employed-6475a419"
   }
 }
