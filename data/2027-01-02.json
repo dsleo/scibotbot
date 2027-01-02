@@ -1,4 +1,188 @@
 {
+  "/33-comparison-between-field-measurements-ee8b6a41": {
+    "answered_at_utc": "2027-01-02T05:55:18.922Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.13031/2013.34381",
+        "title": "Simulation of Effect of Wind Barriers on Airflow",
+        "year": 1981
+      },
+      {
+        "doi": "10.1039/d3va00220a",
+        "title": "Resolving the effect of roadside vegetation barriers as a near-road air pollution mitigation strategy",
+        "year": 2024
+      },
+      {
+        "doi": "10.1504/ijep.2001.000611",
+        "title": "A review of evaluation procedures for atmospheric dispersion models",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/j.atmosenv.2011.02.030",
+        "title": "Model evaluation of roadside barrier impact on near-road air pollution",
+        "year": 2011
+      },
+      {
+        "doi": "10.1175/jam2147.1",
+        "title": "Oblique, Stratified Winds about a Shelter Fence. Part II: Comparison of Measurements with Numerical Models",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/j.agrformet.2007.04.013",
+        "title": "Measured winds about a thick hedge",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.jenvman.2016.07.077",
+        "title": "Evaluating the role of green infrastructures on near-road pollutant dispersion and removal: Modelling and measurement",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.atmosenv.2013.07.028",
+        "title": "CFD simulation of near-field pollutant dispersion in the urban environment: A review of current modeling techniques",
+        "year": 2013
+      },
+      {
+        "doi": "10.3390/fluids3010020",
+        "title": "A Review of Methodology for Evaluating the Performance of Atmospheric Transport and Dispersion Models and Suggested Protocol for Providing More Informative Results",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.atmosenv.2014.08.026",
+        "title": "Effects of solid barriers on dispersion of roadway emissions",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.scitotenv.2004.04.075",
+        "title": "A comparison of measurements and CFD model predictions for pollutant dispersion in cities",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/j.biosystemseng.2019.11.020",
+        "title": "Experimental and computational aerodynamic characterisation of urban trees",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.ufug.2018.03.003",
+        "title": "Review on urban tree modelling in CFD simulations: Aerodynamic, deposition and thermal effects",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.atmosenv.2007.01.014",
+        "title": "Experimental and numerical study of wind flow behind windbreaks",
+        "year": 2007
+      }
+    ],
+    "queries": [
+      "How well do CFD simulations reproduce field measurements of wind speed reduction behind vegetation barriers at different downwind distances?",
+      "CFD simulation of air pollutant dispersion behind hedges and vegetation barriers validated against field measurements using FAC2 and fractional bias metrics",
+      "What acceptance criteria are recommended for statistical evaluation of atmospheric dispersion models using FAC2, fractional bias and normalized mean square error?",
+      "Distance-dependent bias in CFD predictions of near-road pollutant concentrations compared with field measurements behind a barrier",
+      "Why do RANS CFD models mispredict shelter and concentration reduction in the immediate lee of porous vegetation barriers due to turbulence model and porosity representation",
+      "Field measurements of wind speed reduction at distances of one to ten metres behind hedges and their simulation with large-eddy simulation",
+      "How does a semi-enclosed urban setting with surrounding obstacles alter the shelter and dispersion performance of vegetation barriers compared with an open site?",
+      "Validation of CFD against field measurements of ultrafine particle concentrations behind a roadside conifer vegetation barrier",
+      "Air quality model performance evaluation statistical metrics acceptance criteria for dispersion models and their limitations",
+      "Comparison of CFD simulations with a field tracer experiment of traffic emissions behind a roadside barrier at several downwind distances",
+      "Sensitivity of CFD predictions of wind reduction behind trees and hedges to leaf area density and drag coefficient parameterization",
+      "Pooling residuals across distances can hide compensating errors and distance-dependent bias in environmental model evaluation",
+      "Review of aerodynamic and deposition effects of vegetation on urban air quality and recommendations for CFD modelling and validation",
+      "Field measurement and simulation of the shelter effect of a hedge on pedestrian-level wind at several distances downwind of the barrier"
+    ],
+    "question": "3.3. Comparison between field measurements and CFD\nThe field and CFD datasets agree qualitatively in showing that the strongest effect is confined to the near field and that the local reduction diminishes with distance. Quantitatively, however, the difference changes sign with distance. At 3 m, CFD underpredicts the reported field reduction by 17 percentage points at the open site and 12 percentage points at the semi-enclosed site. At 5 m, CFD overpredicts the field reduction by 10 and 1 percentage points, respectively; at 10 m, it overpredicts by 9 and 3 percentage points. At 1 m, the CFD values exceed the open-site field result by 7 percentage points and the semi-enclosed field result by 2 percentage points. These residuals should be retained in the interpretation rather than obscured by pooled statistics.\nThe supplied study notes state that pooled agreement statistics (including MAE, fractional bias and FAC2) may appear acceptable because the residual at 3 m offsets residuals at 5 and 10 m. This is an important caution: aggregate metrics can conceal systematic distance-dependent bias. The final manuscript should provide separate site-wise metrics and distance-resolved residuals, and should report the exact sample size and formula used for each statistic. No numerical MAE, FB, NMSE, RMSE, chi-square or FAC2 values are inserted here because they were not supplied in the source material.",
+    "topics": [
+      "Earth science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/33-comparison-between-field-measurements-ee8b6a41"
+  },
+  "/34-effective-reduction-zone-the-0bac92a0": {
+    "answered_at_utc": "2027-01-02T06:57:46.093Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jenvman.2025.126263",
+        "title": "Filtration systems for particulate matter reduction in outdoor air: a review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.scs.2018.12.004",
+        "title": "CFD assessment on particulate matter filters performance in urban areas",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s11270-023-06591-3",
+        "title": "Numerical Simulation and Optimisation of a New Air Purification System Based on CFD",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.scitotenv.2023.168671",
+        "title": "Application of roadside air purifiers in urban street canyons: A pilot-scale study in Hong Kong",
+        "year": 2024
+      },
+      {
+        "doi": "10.1017/jfm.2012.332",
+        "title": "Dynamic interaction of multiple buoyant jets",
+        "year": 2012
+      },
+      {
+        "doi": "10.1007/s10652-023-09952-y",
+        "title": "The coalescence of adjacent turbulent plumes in a stratified and unstratified environment",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s10661-024-12917-3",
+        "title": "Characterizing the distribution pattern of traffic-related air pollutants in near-road neighborhoods",
+        "year": 2024
+      },
+      {
+        "doi": "10.1039/b907130j",
+        "title": "Characterization of traffic-related PM concentration distribution and fluctuation patterns in near-highway urban residential street canyons",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/0004-6981(85)90280-x",
+        "title": "Entrainment models and their application to jets in a turbulent cross flow",
+        "year": 1985
+      },
+      {
+        "doi": "10.1016/j.jaerosci.2025.106645",
+        "title": "Fundamental study of horizontal wind velocity effect on PM2.5 and PM10 sampling accuracy of low-Cost sensors",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.scs.2025.106633",
+        "title": "Passive barriers for improved air quality in pedestrian zones at adult and child breathing height",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Effective reduction zone of outdoor air purifiers: PM2.5 concentration reduction as a function of distance from the device",
+      "CFD simulation of outdoor air purification tower jet flow and PM2.5 concentration reduction footprint in urban street canyon",
+      "field measurement of outdoor air purifier reducing PM2.5 at different distances from the outlet under real ambient wind conditions",
+      "field test of a large outdoor air purification tower and its measured effect on PM2.5 concentrations in the surrounding area",
+      "water mist cannon dust suppression efficiency decreases with distance from nozzle CFD study of jet entrainment",
+      "effect of ambient crosswind on performance of outdoor air filtration modules near a busy road measured reduction of PM10",
+      "evaluating localized air quality improvement by urban air purifiers and their limited zone of influence in the built environment",
+      "turbulent jet entrainment and merging of multiple interacting jets concentration decay with axial distance",
+      "clean air curtain or air jet supplied at a bus stop to reduce pedestrian exposure to traffic particulate matter CFD analysis",
+      "comparison of CFD predictions with field measurements of PM2.5 reduction around an installed outdoor air purification device",
+      "Xi'an 60-m outdoor air purification tower field observation of PM2.5 reduction in the surrounding district",
+      "rapid decay of traffic-related PM2.5 concentration with increasing distance from the road edge in urban street canyons",
+      "parametric CFD study of discharge velocity, nozzle height and wind speed effects on clean air zone extent of an outdoor air purifier",
+      "negative air ion or electrostatic outdoor air purifier measured PM2.5 removal near the device and limited spatial reach",
+      "centreline scalar concentration decay of a turbulent jet discharged into a crossflow and its dilution with downstream distance",
+      "sensitivity of delineated zones to the choice of percentage reduction threshold contours in air quality mapping"
+    ],
+    "question": "3.4. Effective reduction zone\nThe CFD presentation reports a 10% threshold area of approximately 900 m², with smaller areas at the 20% and 30% thresholds (325 and 100 m², respectively). These contours demonstrate that the estimated footprint depends strongly on the selected reduction threshold. The field-derived ERZ is described in the supplied notes using local and area-weighted radii, with ranges of 7–14 m and 15–28 m, respectively. These values require verification against the underlying spatial data and the precise definition of radius. A single radius should not be quoted without identifying whether it represents a maximum local reach, an equivalent-area radius, a centreline distance or an area-weighted statistic.\n4. Discussion\n4.1. Distance dependence of outdoor PM reduction\nThe principal field observation is the rapid attenuation of the PM2.5 reduction with distance. At both sites, the highest reported reduction occurred at 1 m, and the reduction was markedly smaller at 5 and 10 m. This behaviour is consistent with the physical expectation that the discharged clean-air stream entrains surrounding ambient air as it propagates away from the outlets. The resulting dilution reduces the contrast between the treated-air plume and the surrounding atmosphere. The eight-outlet geometry creates multiple interacting jets close to the device; their merging, entrainment and subsequent advection are affected by the weak ambient wind and the local site geometry.",
+    "topics": [
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/34-effective-reduction-zone-the-0bac92a0"
+  },
   "/architecture-in-ireland-56167117": {
     "answered_at_utc": "2027-01-01T22:29:17.549Z",
     "first_seen_utc": "2027-01-02T01:40:11Z",
@@ -386,6 +570,87 @@
     ],
     "url": "https://sci-bot.ru/can-fricatives-in-latin-be-0806bda2"
   },
+  "/can-we-look-at-hitlers-2fb668f5": {
+    "answered_at_utc": "2027-01-02T08:28:25.904Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/10417947109372135",
+        "title": "Rhetoric in the Nazi mind: Hitler's theory of persuasion",
+        "year": 1971
+      },
+      {
+        "doi": "10.1080/13507480600586775",
+        "title": "Nazi Propaganda and ‘Coordination’: The Haphazard Path to Totalitarianism",
+        "year": 2006
+      },
+      {
+        "doi": "10.1086/266211",
+        "title": "Goebbels' Principles of Propaganda",
+        "year": 1950
+      },
+      {
+        "doi": "10.1080/00182370.2024.2464405",
+        "title": "The Significance of\n            Mein Kampf",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/00182370.2024.2464397",
+        "title": "Hitler’s\n            Mein Kampf\n            : Some Key Themes",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/15295036.2025.2464184",
+        "title": "A century of propaganda studies: from pen and sword to surveillant smartphone",
+        "year": 2025
+      },
+      {
+        "doi": "10.1177/0022009404042129",
+        "title": "Nazi Propaganda and the Volksgemeinschaft: Constructing a People’s Community",
+        "year": 2004
+      },
+      {
+        "doi": "10.1215/0094033x-2824201",
+        "title": "Ideology in Execution: On Hitler's Mein Kampf",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/00182370.2024.2464406",
+        "title": "“It isn’t a book to be read through”: The Germans and\n            Mein Kampf\n            , 1925-1945",
+        "year": 2024
+      },
+      {
+        "doi": "10.1017/s0043887118000345",
+        "title": "Propaganda and Combat Motivation: Radio Broadcasts and German Soldiers’ Performance in World War II",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/00182370.2024.2464398",
+        "title": "Mein Kampf\n            : Impact and Dissemination in Germany and Beyond",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/j.1478-0542.2011.00798.x",
+        "title": "Allied Propaganda and World War I: Interwar Legacies, Media Studies, and the Politics of War Guilt",
+        "year": 2011
+      }
+    ],
+    "queries": [
+      "Hitler's theory of propaganda in Mein Kampf and its analysis by historians",
+      "intellectual sources of Hitler's propaganda theory in Mein Kampf, Gustave Le Bon and mass psychology influence",
+      "Was Nazi propaganda effective? Historians assess the implementation of Hitler's propaganda principles in the Third Reich",
+      "Hitler's assessment of First World War propaganda in Mein Kampf and the lessons he drew from Allied propaganda",
+      "Kenneth Burke's rhetorical analysis of Hitler's Mein Kampf and its continuing relevance for propaganda studies",
+      "The limits of Nazi propaganda effectiveness and the Hitler myth among the German population"
+    ],
+    "question": "can we look at Hitler's analysis on propaganda in Mein Kampft and where does it land?",
+    "topics": [
+      "History",
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/can-we-look-at-hitlers-2fb668f5"
+  },
   "/collect-some-good-paper-for-6abafbcd": {
     "answered_at_utc": "2027-01-01T23:48:19.094Z",
     "first_seen_utc": "2027-01-02T01:40:11Z",
@@ -476,6 +741,104 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/collect-some-good-paper-for-6abafbcd"
+  },
+  "/comment-dvelopper-sa-rflexion-son-cee18221": {
+    "answered_at_utc": "2027-01-02T08:16:14.469Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1177/0963721419898818",
+        "title": "How Does Education Hone Reasoning Ability?",
+        "year": 2020
+      },
+      {
+        "doi": "10.4074/s0013754516001075",
+        "title": "Accompagner le développement de l’intelligence : les pratiques d’éducation et de remédiation cognitive",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/03075079.2019.1586322",
+        "title": "Promoting critical thinking in higher education",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.tine.2021.100153",
+        "title": "Does reasoning training improve fluid reasoning and academic achievement for children and adolescents? A systematic review",
+        "year": 2021
+      },
+      {
+        "doi": "10.1177/0963721420951599",
+        "title": "Toward a Science of Effective Cognitive Training",
+        "year": 2020
+      },
+      {
+        "doi": "10.1098/rstb.2011.0413",
+        "title": "Metacognition and reasoning",
+        "year": 2012
+      },
+      {
+        "doi": "10.1080/20445911.2023.2181734",
+        "title": "No easy fix for belief bias during syllogistic reasoning?",
+        "year": 2023
+      },
+      {
+        "doi": "10.1073/pnas.1617102114",
+        "title": "How to play 20 questions with nature and lose: Reflections on 100 years of brain-training research",
+        "year": 2018
+      },
+      {
+        "doi": "10.3758/s13423-012-0345-4",
+        "title": "Benefits of regular aerobic exercise for executive functioning in healthy populations",
+        "year": 2012
+      },
+      {
+        "doi": "10.1177/0956797617739704",
+        "title": "To What Extent and Under Which Circumstances Are Growth Mind-Sets Important to Academic Achievement? Two Meta-Analyses",
+        "year": 2018
+      },
+      {
+        "doi": "10.3389/fpsyg.2020.01134",
+        "title": "Is the Deliberate Practice View Defensible? A Review of Evidence and Discussion of Issues",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/00461520.2016.1207537",
+        "title": "Natural-Born Arguers: Teaching How to Make the Best of Our Reasoning Abilities",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.neuropsychologia.2025.109320",
+        "title": "Memory consolidation during sleep: a facilitator of new learning?",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/npjscilearn.2016.13",
+        "title": "Learning strategies: a synthesis and conceptual model",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "Comment développer son intelligence et ses capacités de raisonnement par l'entraînement cognitif",
+      "Les effets de l'enseignement de la pensée critique sur les capacités de raisonnement des étudiants",
+      "Effet des état d'esprit de développement et des interventions sur la capacité de raisonnement et la réussite",
+      "Les méta-analyses montrent-elles que l'entraînement cognitif améliore l'intelligence fluide et le transfert loin",
+      "Comment la métacognition et la connaissance de ses propres stratégies améliorent le raisonnement",
+      "Peut-on entraîner les gens à raisonner mieux en leur apprenant à corriger leurs biais cognitifs ?",
+      "Les interventions de débiaisage améliorent-elles durablement le jugement et la prise de décision ?",
+      "L'activité physique aérobie améliore-t-elle les fonctions exécutives et les performances cognitives ?",
+      "Les interventions sur l'état d'esprit de croissance améliorent-elles les résultats scolaires et la persévérance ?",
+      "La pratique délibérée est-elle nécessaire et suffisante pour développer l'expertise et la performance supérieure ?",
+      "Le débat et l'argumentation avec autrui améliorent-ils le raisonnement logique individuel ?",
+      "Quel est le rôle du sommeil dans la consolidation des apprentissages et la mémoire ?",
+      "Quelles stratégies d'apprentissage sont les plus efficaces pour la compréhension en profondeur : auto-explication, pratique de récupération, étalement ?"
+    ],
+    "question": "comment développer sa réflexion, son intelligence, ses capacités de raisonnements",
+    "topics": [
+      "Psychology",
+      "Education"
+    ],
+    "url": "https://sci-bot.ru/comment-dvelopper-sa-rflexion-son-cee18221"
   },
   "/conduct-a-systematic-multidisciplinary-synthesis-26cf2b1b": {
     "answered_at_utc": "2027-01-02T00:24:52.344Z",
@@ -579,6 +942,307 @@
       "Economics"
     ],
     "url": "https://sci-bot.ru/conduct-a-systematic-multidisciplinary-synthesis-26cf2b1b"
+  },
+  "/cours-complet-et-dtaill-sur-6b353d9f": {
+    "answered_at_utc": "2027-01-02T06:50:28.670Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1101/cshperspect.a018499",
+        "title": "Immunity and Immunopathology in the Tuberculous Granuloma",
+        "year": 2014
+      },
+      {
+        "doi": "10.1056/nejmoa2212537",
+        "title": "Treatment Strategy for Rifampin-Susceptible Tuberculosis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.rmr.2014.10.356",
+        "title": "Tuberculose et insuffisance rénale",
+        "year": 2015
+      },
+      {
+        "doi": "10.4103/aian.aian_729_21",
+        "title": "Dose of Isoniazid in Renal Disease for Treatment of Tuberculosis",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.rmr.2018.10.604",
+        "title": "Évaluation de la prise en charge de la tuberculose dans un CDT (centre de diagnostic et de traitement) d’Antananarivo Madagascar",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.ijtb.2025.02.008",
+        "title": "Diagnostic evaluation and management of abdominal tuberculosis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/14787210.2020.1810565",
+        "title": "Use of Xpert MTB/RIF and Xpert Ultra in extrapulmonary tuberculosis",
+        "year": 2020
+      },
+      {
+        "doi": "10.1056/nejmoa2117166",
+        "title": "A 24-Week, All-Oral Regimen for Rifampin-Resistant Tuberculosis",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/14787210.2020.1704255",
+        "title": "Prevention and treatment of tuberculosis in solid organ transplant recipients",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s12098-023-04969-z",
+        "title": "Tuberculosis Preventive Treatment",
+        "year": 2023
+      },
+      {
+        "doi": "10.1056/nejmoa040573",
+        "title": "Dexamethasone for the Treatment of Tuberculous Meningitis in Adolescents and Adults",
+        "year": 2004
+      },
+      {
+        "doi": "10.1007/s00508-022-02009-y",
+        "title": "Update of the mechanism and characteristics of tuberculosis in chronic kidney disease",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/24745332.2023.2226003",
+        "title": "Chapitre 5: Le traitement de la tuberculose active",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/24745332.2023.2226009",
+        "title": "Chapitre 10: Le traitement de la tuberculose active chez les populations particulières",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/24745332.2023.2226005",
+        "title": "Chapitre 7: La tuberculose extrapulmonaire",
+        "year": 2023
+      },
+      {
+        "doi": "10.1186/s12916-020-01626-6",
+        "title": "Multidrug-resistant tuberculosis surveillance and cascade of care in Madagascar: a five-year (2012–2017) retrospective study",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41467-024-53273-7",
+        "title": "Risk-stratified treatment for drug-susceptible pulmonary tuberculosis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/14787210.2020.1714436",
+        "title": "Risk of hepatitis with various reintroduction regimens of anti-tubercular therapy: a systematic review and network meta-analysis",
+        "year": 2020
+      },
+      {
+        "doi": "10.1093/trstmh/traa054",
+        "title": "Latent tuberculosis infection prevalence in rural Madagascar",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "physiopathologie de la tuberculose pulmonaire et formation du granulome tuberculeux",
+      "recommandations OMS traitement de la tuberculose pharmacosensible schéma thérapeutique 6 mois rifampicine isoniazide",
+      "adaptation posologique des antituberculeux chez les patients insuffisants rénaux chroniques dialysés",
+      "tuberculose chez le patient hémodialysé et transplanté rénal isoniazide rifampicine pyrazinamide toxicité",
+      "programme national de lutte contre la tuberculose à Madagascar protocole de traitement des patients tuberculeux",
+      "tuberculose extra-pulmonaire diagnostic et prise en charge ganglionnaire pleurale méningée",
+      "performance diagnostique de Xpert MTB/RIF Ultra et des tests moléculaires rapides pour la tuberculose",
+      "schéma court bedaquiline prétomanide linézolide moxifloxacine BPaLM tuberculose multirésistante résultats",
+      "tuberculose chez les patients transplantés d'organe solide immunosuppression rifampicine interactions inhibiteurs de la calcineurine",
+      "traitement préventif de la tuberculose infection latente rifapentine isoniazide 3HP 1HP recommandations",
+      "tuberculose méningée traitement dexaméthasone corticoïdes durée de traitement pronostic",
+      "revue de la prise en charge de la tuberculose chez les patients atteints de maladie rénale chronique et transplantés rénaux",
+      "posologie des antituberculeux de première ligne rifampicine isoniazide pyrazinamide éthambutol mg/kg poids",
+      "chapitre tuberculose extrapulmonaire diagnostic et traitement ganglionnaire pleurale osseuse méningée durée",
+      "tuberculose multirésistante à Madagascar prise en charge et résistance à la rifampicine Antananarivo",
+      "schéma de quatre mois rifapentine moxifloxacine tuberculose pulmonaire pharmacosensible essai de phase 3",
+      "conduite à tenir devant une hépatite médicamenteuse liée aux antituberculeux réintroduction schéma thérapeutique"
+    ],
+    "question": "cours complet et détaillé sur la tuberculose pulmonaire et extra-pulmonaire : physiopathologie, signes, diagnostic, traitements détaillé avec posologie et mesures associées, traitements si insuffisant rénal dialysé/non dialysé/transplanté, dernières recommandations, protocole à Madagascar, etc",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/cours-complet-et-dtaill-sur-6b353d9f"
+  },
+  "/diagrams-on-ancient-water-saving-0045a61a": {
+    "answered_at_utc": "2027-01-02T04:33:07.162Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.2166/ws.2017.027",
+        "title": "Survey of ancient water technologies in semi-arid and arid regions: traditional knowledge for the future",
+        "year": 2017
+      },
+      {
+        "doi": "10.1006/jare.1996.0170",
+        "title": "Evidence of high efficiency water-harvesting by ancient farmers in the Negev Desert, Israel",
+        "year": 1997
+      },
+      {
+        "doi": "10.1623/hysj.49.2.261.34838",
+        "title": "Hydrological processes in macrocatchment water harvesting in the arid region of Tunisia: the traditional system of tabias/Processus hydrologiques au sein d’un aménagement de collecte des eaux dans la région aride tunisienne: le système traditionnel des tabias",
+        "year": 2004
+      },
+      {
+        "doi": "10.3390/w12010295",
+        "title": "Benefits of Water-Harvesting Systems (Jessour) on Soil Water Retention in Southeast Tunisia",
+        "year": 2020
+      },
+      {
+        "doi": "10.4491/eer.2013.18.2.057",
+        "title": "Review of Ancient Wisdom of Qanat, and Suggestions for Future Water Management",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/s40996-025-01813-6",
+        "title": "Engineering Thoughts Embedded in Ancient Groundwater Techniques: The Case of Falaj in Oman",
+        "year": 2025
+      },
+      {
+        "doi": "10.1006/jare.1997.0301",
+        "title": "Water harvesting and infiltration in arid areas affected by surface crust: examples from Jordan",
+        "year": 1997
+      },
+      {
+        "doi": "10.1016/j.agwat.2024.109087",
+        "title": "Rainfall water collection and irrigation via stone bud and karren on karst rocky desertification slopes: Application and benefit analysis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/gec3.12135",
+        "title": "Potential of Rainwater Harvesting in a Thirsty World: A Survey of Ancient and Traditional Rainwater Harvesting Applications",
+        "year": 2014
+      },
+      {
+        "doi": "10.1080/02626667.2016.1165349",
+        "title": "Traditional irrigation techniques in MENA with focus on Tunisia",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/19442890.2024.2343634",
+        "title": "The Mouth of the Jebel Bani Mountains: Traditional Water Management at the Edge of the Sahara",
+        "year": 2024
+      },
+      {
+        "doi": "10.2307/621820",
+        "title": "Development and Management of Irrigation Systems in Mountain Regions of the Holy Land",
+        "year": 1985
+      },
+      {
+        "doi": "10.1038/s41893-019-0307-1",
+        "title": "Potential contributions of pre-Inca infiltration infrastructure to Andean water security",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "ancient water harvesting techniques in semi-arid mountainous regions on sloped terrains",
+      "jessour and meskat water harvesting systems and tabia terraces in Tunisian drylands runoff farming",
+      "qanat karez construction on alluvial fans groundwater conveyance sloping tunnel mother well hydraulics ancient Persia",
+      "stone-walled hillslope terraces and semi-circular bunds for rainwater harvesting and soil conservation on sloping drylands",
+      "ancient agricultural terraces and water distribution systems on mountain slopes Yemen Andes prehispanic irrigation"
+    ],
+    "question": "diagrams on ancient water saving techniques in semi-arid and mountainous regions, specifically sloped terrains",
+    "topics": [
+      "Earth science",
+      "History"
+    ],
+    "url": "https://sci-bot.ru/diagrams-on-ancient-water-saving-0045a61a"
+  },
+  "/diagrams-on-ancient-water-saving-06d520bf": {
+    "answered_at_utc": "2027-01-02T07:43:27.014Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s41893-019-0307-1",
+        "title": "Potential contributions of pre-Inca infiltration infrastructure to Andean water security",
+        "year": 2019
+      },
+      {
+        "doi": "10.1061/(asce)0733-9429(1997)123:10(838)",
+        "title": "Machu Picchu: Ancient Hydraulic Engineering",
+        "year": 1997
+      },
+      {
+        "doi": "10.2307/3557595",
+        "title": "Geologic Water Storage in Precolumbian Peru",
+        "year": 2003
+      },
+      {
+        "doi": "10.1080/00934690.2019.1702830",
+        "title": "Earthen Terrace Technologies and Environmental Adaptation in the Montane Forests of Pre-Columbian Northeastern Peru",
+        "year": 2020
+      },
+      {
+        "doi": "10.2307/278415",
+        "title": "The Sunken Gardens of the Peruvian Coast",
+        "year": 1969
+      },
+      {
+        "doi": "10.1016/j.jas.2011.05.005",
+        "title": "Geologic constraints on rain-fed Qocha reservoir agricultural infrastructure, northern lake Titicaca Basin, Peru",
+        "year": 2011
+      },
+      {
+        "doi": "10.2307/971674",
+        "title": "The Puquios of Nasca",
+        "year": 1995
+      },
+      {
+        "doi": "10.1080/00438240802655245",
+        "title": "Engineered highlands: the social organization of water in the ancient north-central Andes (<scp>AD</scp>1000–1480)",
+        "year": 2009
+      },
+      {
+        "doi": "10.1080/00934690.2017.1338117",
+        "title": "An Ancient Irrigation Canal in the Pampa Tamarugal (Chile)",
+        "year": 2017
+      },
+      {
+        "doi": "10.1017/laq.2019.70",
+        "title": "Tipon: Insight into Inka Hydraulic Engineering Practice",
+        "year": 2019
+      },
+      {
+        "doi": "10.2307/281885",
+        "title": "Prehistoric Reservoirs and Water Basins in the Mesa Verde Region: Intensification of Water Collection Strategies during the Great Pueblo Period",
+        "year": 1997
+      },
+      {
+        "doi": "10.1002/wat2.1332",
+        "title": "Diversity in ancient Maya water management strategies and landscapes at Caracol, Belize, and Tikal, Guatemala",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/00438243.1980.9979768",
+        "title": "The archaeology of irrigation canals, with special reference to Peru",
+        "year": 1980
+      },
+      {
+        "doi": "10.2307/280060",
+        "title": "Prehistoric Flood Management on the Peruvian Coast: Reinterpreting the “Sunken Fields” of Chilca",
+        "year": 1982
+      }
+    ],
+    "queries": [
+      "Ancient Andean water harvesting and irrigation techniques on steep slopes: terraces, qochas and canals",
+      "qochas and pre-Hispanic water reservoirs and infiltration canals on Andean slopes and puna",
+      "Inka terrace irrigation and drainage engineering on steep mountain slopes: Tipón, Pisaq and Moray hydraulic design",
+      "Maya water management reservoirs canals and terraces in steep karst landscapes of Mesoamerica",
+      "Prehispanic check dams and cross-channel terraces controlling runoff and gully erosion on Andean hillslopes"
+    ],
+    "question": "diagrams on ancient water saving techniques in the americas and the various andean peoples, specifically techniques used on steep slopes and terrains",
+    "topics": [
+      "Earth science",
+      "History"
+    ],
+    "url": "https://sci-bot.ru/diagrams-on-ancient-water-saving-06d520bf"
   },
   "/do-refractive-index-distributions-and-64640bd5": {
     "answered_at_utc": "2027-01-01T21:40:47.512Z",
@@ -726,6 +1390,81 @@
     ],
     "url": "https://sci-bot.ru/explain-ion-chromatography-on-a-a4d61009"
   },
+  "/fanzine-as-vernacular-design-7a07478c": {
+    "answered_at_utc": "2027-01-02T04:45:06.344Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/10331867.2024.2386812",
+        "title": "Design and the Vernacular: Interpretations for Contemporary Practice and Theory",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/03007761003694316",
+        "title": "Popular Music Fanzines: Genre, Aesthetics, and the “Democratic Conversation”",
+        "year": 2010
+      },
+      {
+        "doi": "10.1386/punk.3.3.203_1",
+        "title": "Spreading the message! Fanzines and the punk scene in Portugal1",
+        "year": 2014
+      },
+      {
+        "doi": "10.1093/hwj/dbu043",
+        "title": "Punk, Politics and British (fan)zines, 1976-84: 'While the world was dying, did you wonder why?'",
+        "year": 2015
+      },
+      {
+        "doi": "10.1177/13675494211007492",
+        "title": "The political economy of fanzines on the threshold of state socialism and post-socialism: The story of Czech(o)slovak fanzines",
+        "year": 2021
+      },
+      {
+        "doi": "10.1093/jdh/epk006",
+        "title": "Scissors and Glue:: Punk Fanzines and the Creation of a DIY Aesthetic",
+        "year": 2006
+      },
+      {
+        "doi": "10.1386/punk_00028_1",
+        "title": "‘If I had more time it could be better, but the new wave’s about spontaneity, right?’: Finding meaning in Britain’s early punk fanzines (1976–77)",
+        "year": 2020
+      },
+      {
+        "doi": "10.1386/punk.2.3.231_1",
+        "title": "Art attacks and killing jokes: The graphic language of punk humour",
+        "year": 2014
+      },
+      {
+        "doi": "10.1080/10714413.2020.1830663",
+        "title": "The aesthetic pedagogies of DIY music",
+        "year": 2020
+      },
+      {
+        "doi": "10.1177/0038038514565834",
+        "title": "‘I Sometimes Wonder Whether I’m an Outsider’: Negotiating Belonging in Zine Subculture",
+        "year": 2015
+      },
+      {
+        "doi": "10.1177/1359183510394943",
+        "title": "When a book is not a book: objects as ‘players’ in identity and community formation",
+        "year": 2011
+      }
+    ],
+    "queries": [
+      "How are fanzines understood as vernacular design and DIY graphic practice?",
+      "How do punk fanzines function as graphic design and visual resistance through cut-and-paste DIY aesthetics?",
+      "What does vernacular design mean in design studies and how does it relate to amateur everyday graphic production?",
+      "How have zines been studied as alternative graphic design, self-publishing and visual culture?",
+      "How is the fanzine understood as a material object and medium of subcultural communication and community building?"
+    ],
+    "question": "fanzine as vernacular design",
+    "topics": [
+      "Arts",
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/fanzine-as-vernacular-design-7a07478c"
+  },
   "/give-me-the-most-seminal-c3e441f1": {
     "answered_at_utc": "2027-01-01T22:33:16.235Z",
     "first_seen_utc": "2027-01-02T01:40:11Z",
@@ -804,6 +1543,89 @@
       "History"
     ],
     "url": "https://sci-bot.ru/give-me-the-most-seminal-c3e441f1"
+  },
+  "/how-does-making-dunes-protect-af5b4372": {
+    "answered_at_utc": "2027-01-02T07:10:03.487Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s11027-014-9579-y",
+        "title": "Adaptation strategies to maintain dunes as flexible coastal flood defense in The Netherlands",
+        "year": 2014
+      },
+      {
+        "doi": "10.1002/2017jf004308",
+        "title": "Can beaches survive climate change?",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.ocecoaman.2023.106487",
+        "title": "Nature as a solution for shoreline protection against coastal risks associated with ongoing sea-level rise",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/gcb.14063",
+        "title": "From grey to green: Efficacy of eco‐engineering solutions for nature‐based coastal defence",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s11852-017-0527-3",
+        "title": "Usability of the climate-resilient nature-based sand motor pilot, The Netherlands",
+        "year": 2017
+      },
+      {
+        "doi": "10.1002/2015jf003815",
+        "title": "Modeling the biogeomorphic evolution of coastal dunes in response to climate change",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.gloplacha.2019.103026",
+        "title": "A global ‘greening’ of coastal dunes: An integrated consequence of climate change?",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.geomorph.2019.04.003",
+        "title": "Impact of sediment supply on decadal-scale dune evolution — Analysis and modelling of the Kennemer dunes in the Netherlands",
+        "year": 2019
+      },
+      {
+        "doi": "10.2112/1551-5036(2004)20[317:biinaa]2.0.co;2",
+        "title": "Beach-Dune Interactions in Nourishment Areas along the Dutch Coast",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/j.geomorph.2012.10.034",
+        "title": "Dynamic dune management, integrating objectives of nature development and coastal safety: Examples from the Netherlands",
+        "year": 2013
+      },
+      {
+        "doi": "10.1080/02723646.2021.1936790",
+        "title": "Evolution and management of Atlantic Canadian coastal dunes over the next century",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/s10584-017-1922-3",
+        "title": "Sensitivity analysis of climate change impacts on dune erosion: case study for the Dutch Holland coast",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "How do sand dunes protect coasts against climate change impacts such as sea level rise and storm surges?",
+      "Sand dune restoration and artificial dune building as nature-based solutions for coastal protection and climate adaptation",
+      "Mega-nourishment Sand Motor building with nature sand engine coastal protection evaluation",
+      "Carbon sequestration and ecosystem services of coastal sand dunes as climate mitigation and adaptation",
+      "Building foredunes with sand fences and dune vegetation planting to trap sand for coastal defence",
+      "Quantifying flood risk reduction and wave attenuation provided by coastal dunes during storm surges",
+      "Dune height and volume determine coastal safety against flooding and are maintained by sand nourishment",
+      "Coastal dunes as freshwater reservoirs recharging aquifers and providing drinking water",
+      "Dynamic dune management restoring dune dynamics and biodiversity versus coastal defence trade-offs"
+    ],
+    "question": "how does making dunes protect against climate change",
+    "topics": [
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/how-does-making-dunes-protect-af5b4372"
   },
   "/how-far-do-real-house-c08c88b2": {
     "answered_at_utc": "2027-01-01T22:12:22.278Z",
@@ -912,6 +1734,305 @@
     ],
     "url": "https://sci-bot.ru/how-far-do-real-house-c08c88b2"
   },
+  "/how-ordinary-people-adapt-mass-c189b26a": {
+    "answered_at_utc": "2027-01-02T07:55:08.066Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1017/dsi.2019.405",
+        "title": "Reviving Everyday Products by Understanding the User Behaviour of Everyday Designing",
+        "year": 2019
+      },
+      {
+        "doi": "10.14236/ewic/hci2007.53",
+        "title": "Designing for Appropriation",
+        "year": 2007
+      },
+      {
+        "doi": "10.1504/jdr.2016.074782",
+        "title": "The satisfactory and (possibly) sustainable practice of do-it-yourself: the catalyst role of design",
+        "year": 2016
+      },
+      {
+        "doi": "10.1504/ijpd.2009.027473",
+        "title": "Not always a victim! On seeing users as active consumers",
+        "year": 2009
+      },
+      {
+        "doi": "10.1111/jade.12597",
+        "title": "Discovering the Familiar: Exploring Everyday Practice in the Design of Tools and Artefacts",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.destud.2019.11.008",
+        "title": "A taxonomy of users’ active design engagement in the 21st century",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.destud.2015.08.002",
+        "title": "Making use: Attitudes to human-artifact engagements",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/s0142-694x(98)00044-1",
+        "title": "Design as bricolage: anthropology meets design thinking",
+        "year": 1999
+      },
+      {
+        "doi": "10.1145/1518701.1518768",
+        "title": "Learning from IKEA hacking",
+        "year": 2009
+      },
+      {
+        "doi": "10.1080/14606925.2018.1469331",
+        "title": "Design for Product Care: Enhancing Consumers’ Repair and Maintenance Activities",
+        "year": 2018
+      },
+      {
+        "doi": "10.1145/1254960.1254984",
+        "title": "The resourcefulness of everyday design",
+        "year": 2007
+      },
+      {
+        "doi": "10.1080/17547075.2020.1796373",
+        "title": "Making and Unmaking the Ephemeral Object: Design, Consumption, and the Importance of Everyday Life in Understanding Design beyond the Studio",
+        "year": 2020
+      },
+      {
+        "doi": "10.1386/jwcp.3.2.149_1",
+        "title": "Everyday Practice as Design",
+        "year": 2010
+      },
+      {
+        "doi": "10.1080/10447310802142276",
+        "title": "Aspects of Everyday Design: Resourcefulness, Adaptation, and Emergence",
+        "year": 2008
+      }
+    ],
+    "queries": [
+      "non-intentional design how users adapt mass-produced objects in everyday life",
+      "everyday design and DIY practices appropriation of designed objects by ordinary people",
+      "design by use: how users reshape artefacts through use-giving and objectification",
+      "IKEA hacking and modification of mass-produced furniture by consumers",
+      "repair and maintenance practices as design: users prolonging product lifetimes",
+      "non-intentional design and everyday design as forms of lay creativity with mass-produced goods",
+      "Design by Use: The Everyday Metamorphosis of Things non-intentional design",
+      "jugaad and makeshift improvisation as everyday design practice of ordinary people"
+    ],
+    "question": "how ordinary people adapt mass-produced objects and materials (e.g., everyday design, non-intentional design, design by use, DIY) on Arts and Design Studies",
+    "topics": [
+      "Arts",
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/how-ordinary-people-adapt-mass-c189b26a"
+  },
+  "/how-to-prevent-bending-due-fdf83b6b": {
+    "answered_at_utc": "2027-01-02T05:11:55.356Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s10338-026-00726-9",
+        "title": "Residual Stress Evolution in Dual-Diaphragm MEMS Microphones During Fabrication and Packaging Processes",
+        "year": 2026
+      },
+      {
+        "doi": "10.1143/jjap.42.1386",
+        "title": "Residual Stress Study of SiO2/Pt/Pb(Zr,Ti)O3/Pt Multilayer Structure for Micro Electro Mechanical System Applications",
+        "year": 2003
+      },
+      {
+        "doi": "10.1149/1.2980292",
+        "title": "A Theoretical and Experimental Study of Stresses Responsible for the SOI Wafer Warpage",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.tsf.2025.140729",
+        "title": "Stress modulation in silicon nitride layers grown by plasma-enhanced chemical vapor deposition",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/00150190902987848",
+        "title": "Bending Analysis in AlN-Based Multilayered Piezoelectric Cantilevers",
+        "year": 2009
+      },
+      {
+        "doi": "10.1109/icsens.2016.7808653",
+        "title": "Fabrication of stress-free MEMS structures with a modified SOI-on-glass",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.sse.2007.01.007",
+        "title": "MEMS on cavity-SOI wafers",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.sna.2004.03.053",
+        "title": "Piezoelectric properties and residual stress of sputtered AlN thin films for MEMS applications",
+        "year": 2004
+      },
+      {
+        "doi": "10.1063/1.4934756",
+        "title": "Stress controlled pulsed direct current co-sputtered Al1−xScxN as piezoelectric phase for micromechanical sensor applications",
+        "year": 2015
+      },
+      {
+        "doi": "10.1063/5.0146681",
+        "title": "Piezoelectric thin films for MEMS",
+        "year": 2023
+      },
+      {
+        "doi": "10.1063/5.0056302",
+        "title": "Residual stress analysis of aluminum nitride piezoelectric micromachined ultrasonic transducers using Raman spectroscopy",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.sna.2010.04.007",
+        "title": "Buckling control of silicon dioxide diaphragms by lateral stress enhancement for sensitivity improvement of piezoelectric ultrasonic microsensors",
+        "year": 2011
+      },
+      {
+        "doi": "10.1016/s0955-2219(03)00408-4",
+        "title": "Residual stresses in Pt bottom electrodes for sol-gel derived lead zirconate titanate thin films",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/j.mssp.2026.110675",
+        "title": "Progress in piezoelectric thin films and MEMS devices",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.sna.2022.114003",
+        "title": "Stress analysis of circular membrane-type MEMS microphones with piezoelectric read-out",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s11837-025-07698-0",
+        "title": "Understanding the Origins of Residual Stress in Thin Films Through Measurements and Modeling",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.sna.2009.07.020",
+        "title": "Measurement of mean and gradient residual stresses in thin films using spiral microstructures",
+        "year": 2009
+      }
+    ],
+    "queries": [
+      "How to prevent bending due to residual stress in SOI piezoelectric MEMS processes",
+      "Stress compensation layer to reduce bending of released piezoelectric MEMS cantilevers on SOI wafers",
+      "Residual stress gradient induced out-of-plane curling of AlN piezoelectric cantilevers on silicon and how thickness ratio of passive layer compensates",
+      "Piezoelectric MEMS fabrication on cavity SOI wafers with backside release for stress-free membranes and process integration",
+      "Backside compensation layer to counteract wafer bow caused by residual stress of sputtered piezoelectric thin films",
+      "Controlling residual stress in sputtered aluminum nitride and ScAlN piezoelectric films to avoid membrane buckling in MEMS",
+      "Stress engineering of molybdenum electrode and AlN stack to minimize residual stress gradient for piezoelectric micromachined ultrasonic transducers",
+      "Thickness ratio design of elastic silicon layer and piezoelectric film to control residual stress induced deflection of micro-diaphragms",
+      "Annealing treatment to relax residual stress and flatten buckled piezoelectric MEMS membranes after release",
+      "Residual stress in thin films for MEMS devices origins measurement and mitigation strategies"
+    ],
+    "question": "How to prevent bending due to residual stress in SOI piezoelectric MEMS processes?",
+    "topics": [
+      "Physics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/how-to-prevent-bending-due-fdf83b6b"
+  },
+  "/how-vernacular-design-is-defined-b31310b7": {
+    "answered_at_utc": "2027-01-02T06:52:59.032Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1080/10331867.2024.2386812",
+        "title": "Design and the Vernacular: Interpretations for Contemporary Practice and Theory",
+        "year": 2024
+      },
+      {
+        "doi": "10.1093/jdh/epn037",
+        "title": "Professionalism, Amateurism and the Boundaries of Design",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/s0142-694x(98)00044-1",
+        "title": "Design as bricolage: anthropology meets design thinking",
+        "year": 1999
+      },
+      {
+        "doi": "10.1080/15710882.2024.2404569",
+        "title": "Design redistribution: the role and involvement of craftsmen in the embodiment of design in the Indonesian rattan furniture industry",
+        "year": 2024
+      },
+      {
+        "doi": "10.1145/1254960.1254984",
+        "title": "The resourcefulness of everyday design",
+        "year": 2007
+      },
+      {
+        "doi": "10.1017/s1359135512000279",
+        "title": "‘Vernacular’ accommodations: wordplay in contemporary-traditional architecture theory",
+        "year": 2012
+      },
+      {
+        "doi": "10.1179/174962910x12838716153682",
+        "title": "Crossing Boundaries: Revisiting the Thresholds of Vernacular Architecture",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/s0142-694x(98)00040-4",
+        "title": "Design through making: crafts knowledge as facilitator to collaborative new product development",
+        "year": 1999
+      },
+      {
+        "doi": "10.1162/desi_a_00143",
+        "title": "The Epistemology of the Unspoken: On the Concept of Tacit Knowledge in Contemporary Design Research",
+        "year": 2012
+      },
+      {
+        "doi": "10.1093/jdh/epn036",
+        "title": "Ghosts and Barbarians: The Vernacular in Italian Modern Architecture and Design",
+        "year": 2008
+      },
+      {
+        "doi": "10.1080/15710882.2024.2386835",
+        "title": "On diversity, pluriversality and decolonisation in design research",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/17547075.2020.1796373",
+        "title": "Making and Unmaking the Ephemeral Object: Design, Consumption, and the Importance of Everyday Life in Understanding Design beyond the Studio",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/20507828.2017.1406261",
+        "title": "Anonymous Process and Absent Architect: Behind the Scenes of Chinese Rural Regeneration",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/14606925.2025.2573713",
+        "title": "The role of participatory design in traditional craftsmanship: Methodological approaches",
+        "year": 2025
+      },
+      {
+        "doi": "10.1093/jdh/17.3.267",
+        "title": "Here's One I Made Earlier: Making and Living with Home Craft in Contemporary Britain",
+        "year": 2004
+      }
+    ],
+    "queries": [
+      "How is vernacular design defined and how does it differ from professional or industrial design?",
+      "Vernacular design as everyday, non-professional making and its relationship with modern design",
+      "Diffuse design and everyone is a designer: non-expert design capacity in everyday life versus expert design",
+      "Defining vernacular architecture: tradition, local materials, anonymous builders and architecture without architects",
+      "Tacit knowledge and skill in craft versus professional design: anthropology of making and the division between designer and maker",
+      "Vernacular design in graphic and product design: ordinary people's visual creativity versus professional design practice"
+    ],
+    "question": "how \"vernacular design\" is defined and how it differs from industrial or professional design",
+    "topics": [
+      "Arts",
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/how-vernacular-design-is-defined-b31310b7"
+  },
   "/how-would-you-explain-from-307a3af4": {
     "answered_at_utc": "2027-01-02T00:42:19.696Z",
     "first_seen_utc": "2027-01-02T01:40:11Z",
@@ -992,6 +2113,83 @@
       "Psychology"
     ],
     "url": "https://sci-bot.ru/how-would-you-explain-from-307a3af4"
+  },
+  "/hpv-health-communicatio-systematic-review-131c2aab": {
+    "answered_at_utc": "2027-01-02T05:45:24.446Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "vi",
+    "papers": [
+      {
+        "doi": "10.1016/j.pec.2017.02.004",
+        "title": "Communication technologies to improve HPV vaccination initiation and completion: A systematic review",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/21645515.2015.1129090",
+        "title": "Provider communication about HPV vaccination: A systematic review",
+        "year": 2016
+      },
+      {
+        "doi": "10.1038/s41562-024-01940-6",
+        "title": "A systematic review and meta-analysis of strategies to promote vaccination uptake",
+        "year": 2024
+      },
+      {
+        "doi": "10.3390/ijerph17217997",
+        "title": "Increasing HPV Vaccination Uptake among Adolescents: A Systematic Review",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41591-025-03618-6",
+        "title": "A vaccine chatbot intervention for parents to improve HPV vaccination uptake among middle school girls: a cluster randomized trial",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.amepre.2021.02.009",
+        "title": "Easing Human Papillomavirus Vaccine Hesitancy: A Communication Experiment With U.S. Parents",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.acap.2017.09.001",
+        "title": "Human Papillomavirus Vaccination: Narrative Review of Studies on How Providers' Vaccine Communication Affects Attitudes and Uptake",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/21645515.2015.1125055",
+        "title": "Interventions to increase HPV vaccination coverage: A systematic review",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.jped.2024.07.012",
+        "title": "Cultural barriers and facilitators of the parents for human papillomavirus (HPV) vaccination uptake by their daughters: A systematic review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/21645515.2020.1747923",
+        "title": "Effect of a multi-component intervention on providers’ HPV vaccine communication",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.pec.2023.107707",
+        "title": "The use of technology in vaccine safety communication: A systematic review of randomised controlled trials",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.pedhc.2022.02.001",
+        "title": "Increasing HPV Vaccination Rates Using Text Reminders: An Integrative Review of the Literature",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "Systematic review of health communication interventions to improve HPV vaccination uptake",
+      "Message framing and narrative communication to reduce HPV vaccine hesitancy among parents: randomized experiments"
+    ],
+    "question": "HPV, health communicatio, systematic review",
+    "topics": [
+      "Biomedicine",
+      "Humanities"
+    ],
+    "url": "https://sci-bot.ru/hpv-health-communicatio-systematic-review-131c2aab"
   },
   "/i-am-a-phd-student-2012f284": {
     "answered_at_utc": "2027-01-02T01:19:03.825Z",
@@ -1185,6 +2383,189 @@
     ],
     "url": "https://sci-bot.ru/if-someone-carries-a-gene-d26b13c0"
   },
+  "/is-there-a-difference-in-6cefefeb": {
+    "answered_at_utc": "2027-01-02T03:50:43.233Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "ru",
+    "papers": [
+      {
+        "doi": "10.3109/02841851.2010.509740",
+        "title": "Image quality and attenuation values of multidetector CT coronary angiography using high iodine-concentration contrast material: a comparison of the use of iopromide 370 and iomeprol 400",
+        "year": 2010
+      },
+      {
+        "doi": "10.2214/ajr.12.8984",
+        "title": "Identification of the Iodine Concentration That Yields the Highest Intravascular Enhancement in MDCT Angiography",
+        "year": 2013
+      },
+      {
+        "doi": "10.1038/s41598-018-35918-y",
+        "title": "Improved enhancement in CT angiography with reduced contrast media iodine concentrations at constant iodine dose",
+        "year": 2018
+      },
+      {
+        "doi": "10.3348/kjr.2016.17.3.330",
+        "title": "Comparison of Iohexol-380 and Iohexol-350 for Coronary CT Angiography: A Multicenter, Randomized, Double-Blind Phase 3 Trial",
+        "year": 2016
+      },
+      {
+        "doi": "10.1007/s00330-016-4437-9",
+        "title": "Comparative assessment of image quality for coronary CT angiography with iobitridol and two contrast agents with higher iodine concentrations: iopromide and iomeprol. A multicentre randomized double-blind trial",
+        "year": 2016
+      },
+      {
+        "doi": "10.1111/jcmm.15196",
+        "title": "Personalized application of three different concentrations of iodinated contrast media in coronary computed tomography angiography",
+        "year": 2020
+      },
+      {
+        "doi": "10.1093/qjmed/hcaa041.018",
+        "title": "Image quality and attenuation values of multidetector CT coronary angiography using high iodine-concentration contrast material: A comparison of the use of iopromide 300 and iopromide 370",
+        "year": 2020
+      },
+      {
+        "doi": "10.1097/01.rli.0000191369.76521.09",
+        "title": "High Iodine Concentration Contrast Material for Noninvasive Multislice Computed Tomography Coronary Angiography",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.jcct.2014.12.002",
+        "title": "Low contrast and radiation dose coronary CT angiography using a 320-row system and a refined contrast injection and timing method",
+        "year": 2015
+      },
+      {
+        "doi": "10.1148/radiol.2362040468",
+        "title": "Intravenous Contrast Material Administration at Helical 16–Detector Row CT Coronary Angiography: Effect of Iodine Concentration on Vascular Attenuation",
+        "year": 2005
+      },
+      {
+        "doi": "10.1016/j.acra.2020.05.012",
+        "title": "Higher Iodine Concentration Enables Radiation Dose Reduction in Coronary CT Angiography",
+        "year": 2021
+      },
+      {
+        "doi": "10.1097/rli.0b013e31829979e8",
+        "title": "Intravascular Enhancement With Identical Iodine Delivery Rate Using Different Iodine Contrast Media in a Circulation Phantom",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.ejrad.2015.06.031",
+        "title": "Coronary CT angiography using low concentrated contrast media injected with high flow rates: Feasible in clinical practice",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.jcct.2013.12.003",
+        "title": "Coronary stent evaluation with coronary computed tomographic angiography: Comparison between low-osmolar, high-iodine concentration iomeprol-400 and iso-osmolar, lower-iodine concentration iodixanol-320",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.acra.2014.07.025",
+        "title": "Low-Concentration Contrast Medium for 128-Slice Dual-Source CT Coronary Angiography at a Very Low Radiation Dose Using Prospectively ECG-Triggered High-Pitch Spiral Acquisition",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.ejrad.2013.11.006",
+        "title": "Low concentration contrast medium for dual-source computed tomography coronary angiography by a combination of iterative reconstruction and low-tube-voltage technique: Feasibility study",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "Does iodine concentration of contrast medium affect coronary CT angiography image quality and attenuation?",
+      "Iohexol 350 versus 300 mg I/ml coronary CT angiography randomized comparison of vessel attenuation and image quality",
+      "Intraindividual comparison of contrast media with different iodine concentrations 300 320 350 400 mg iodine per ml for coronary CT angiography",
+      "Cademartiri intraindividual comparison of five contrast media with different iodine concentrations in coronary CT angiography 300 350 400",
+      "Effect of iodine concentration on vascular attenuation in 16-detector row CT coronary angiography iohexol 300 iodixanol 320 iohexol 350",
+      "Rist iomeprol 300 versus iomeprol 400 identical iodine delivery rate coronary CT angiography equivalent enhancement",
+      "Which contrast medium concentration should be used for coronary CT angiography at low tube voltage, iohexol 300 or 350 mg iodine per mL"
+    ],
+    "question": "Is there a difference in coronary CT angiography when using iohexol-300 and iohexol-350?",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/is-there-a-difference-in-6cefefeb"
+  },
+  "/learning-and-developmental-benefits-for-3c124d38": {
+    "answered_at_utc": "2027-01-02T02:58:44.384Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "zh",
+    "papers": [
+      {
+        "doi": "10.5130/ijcre.v9i1.4788",
+        "title": "Impact of international humanitarian service-learning on emerging adult social competence: A mixed-methods evaluation",
+        "year": 2016
+      },
+      {
+        "doi": "10.1177/0899764011421530",
+        "title": "International Service and the Perceived Impacts on Volunteers",
+        "year": 2011
+      },
+      {
+        "doi": "10.1007/s11266-008-9072-x",
+        "title": "Effects of International Volunteering and Service: Individual and Institutional Predictors",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/j.ssresearch.2014.02.002",
+        "title": "The impact of international service on the development of volunteers’ intercultural relations",
+        "year": 2014
+      },
+      {
+        "doi": "10.1007/s10804-023-09464-5",
+        "title": "Developmental Themes in the Narrative of Adults with Early International Experiences",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/09585192.2011.543631",
+        "title": "Fast-tracking expatriate development: the unique learning environments of international volunteer placements",
+        "year": 2011
+      },
+      {
+        "doi": "10.1007/s11266-017-9902-9",
+        "title": "How do International Volunteering Characteristics Influence Outcomes? Perspectives from Partner Organizations",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.ijintrel.2024.102132",
+        "title": "How do students develop intercultural competence during international mobility?",
+        "year": 2025
+      },
+      {
+        "doi": "10.1002/ace.291",
+        "title": "Does service learning promote adult development? Theoretical perspectives and directions for research",
+        "year": 2008
+      },
+      {
+        "doi": "10.1080/08832323.2026.2630169",
+        "title": "The role of service-learning abroad in cultivating professional skills for the global workplace",
+        "year": 2026
+      },
+      {
+        "doi": "10.1080/13639080.2017.1407493",
+        "title": "The timing of a time out: the gap year in life course context",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s10734-022-00980-z",
+        "title": "The contributions of study abroad to home countries: an agential perspective",
+        "year": 2022
+      },
+      {
+        "doi": "10.1080/09614524.2025.2457588",
+        "title": "International volunteering for capacity development of the host community: a relational approach",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "How does international volunteer service contribute to learning and developmental outcomes for emerging adults?",
+      "Gap year volunteering and identity development in emerging adulthood: longitudinal evidence on personal growth and career clarification"
+    ],
+    "question": "Learning and Developmental Benefits for Emerging Adults in International Volunteer Service",
+    "topics": [
+      "Psychology",
+      "Education"
+    ],
+    "url": "https://sci-bot.ru/learning-and-developmental-benefits-for-3c124d38"
+  },
   "/long-term-time-series-of-8bfbc994": {
     "answered_at_utc": "2027-01-02T01:13:24.474Z",
     "first_seen_utc": "2027-01-02T01:40:11Z",
@@ -1288,6 +2669,465 @@
     ],
     "url": "https://sci-bot.ru/long-term-time-series-of-8bfbc994"
   },
+  "/multimodal-critical-discourse-analysis-or-52ed5105": {
+    "answered_at_utc": "2027-01-02T04:19:36.607Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "vi",
+    "papers": [
+      {
+        "doi": "10.1080/17475759.2024.2431805",
+        "title": "Critical Discourse Studies of Popular Culture and National Identity Construction: The Case of Germanness in the Context of the Greek Debt Crisis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1515/lass-2022-2001",
+        "title": "Multimodal positive discourse analysis of national image publicity video",
+        "year": 2022
+      },
+      {
+        "doi": "10.1177/17504813211002039",
+        "title": "Boosting nationalism through COVID-19 images: Multimodal construction of the failure of the ‘dear enemy’ with COVID-19 in the national press",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.dcm.2019.01.001",
+        "title": "Multimodal storytelling in the news: Sequenced images as ideological scripts of othering",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/13629395.2025.2545670",
+        "title": "The digital ethnonation: Multimodal extreme-right propaganda and national identity on YouTube",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/1472586x.2016.1209987",
+        "title": "Looking inwards, designing outwards: national identity and print advertisements of the Cyprus Tourism Organisation",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/10350330.2011.548640",
+        "title": "The changing spaces of war commemoration: a multimodal analysis of the discourses of British monuments",
+        "year": 2011
+      },
+      {
+        "doi": "10.1177/0163443715574671",
+        "title": "Competing constructions of British national identity: British newspaper comment on the 2012 Olympics opening ceremony",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/10350330.2026.2615631",
+        "title": "Myth, space, and the politics of heritage: analysing the mythology of national identity construction in a Chinese museum",
+        "year": 2026
+      },
+      {
+        "doi": "10.1080/14608944.2025.2567592",
+        "title": "Children’s drawings and the meaning of nation: a study of visual images",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "How is national identity represented multimodally in political discourse and media through critical discourse analysis?",
+      "Multimodal critical discourse analysis of visual representation of national identity in news photographs and commemorative imagery",
+      "Multimodal critical discourse analysis of nation branding and tourism promotional videos representing national identity",
+      "Multimodal critical discourse analysis of monuments and commemorative ceremonies constructing national identity and collective memory",
+      "Multimodal critical discourse analysis methodology combining social semiotics and corpus analysis to study identity representation in social media images"
+    ],
+    "question": "multimodal critical discourse analysis\" OR \"MCDA\") AND \"national identity\" AND \"representation\"",
+    "topics": [
+      "Humanities",
+      "Language"
+    ],
+    "url": "https://sci-bot.ru/multimodal-critical-discourse-analysis-or-52ed5105"
+  },
+  "/nitrogen-diffusion-and-interaction-with-83446bbe": {
+    "answered_at_utc": "2027-01-02T06:15:53.824Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "zh",
+    "papers": [
+      {
+        "doi": "10.1088/0953-8984/14/48/331",
+        "title": "Generation and motion of dislocations in nitrogen-doped silicon single crystals",
+        "year": 2002
+      },
+      {
+        "doi": "10.1063/1.1990259",
+        "title": "Nitrogen effects on generation and velocity of dislocations in Czochralski-grown silicon",
+        "year": 2005
+      },
+      {
+        "doi": "10.1103/physrevlett.95.025901",
+        "title": "Ab InitioIdentification of the Nitrogen Diffusion Mechanism in Silicon",
+        "year": 2005
+      },
+      {
+        "doi": "10.1063/1.1991996",
+        "title": "Diffusion of nitrogen in silicon",
+        "year": 2005
+      },
+      {
+        "doi": "10.1149/1.3151813",
+        "title": "Measurements of Dislocation Locking by Near-Surface Ion-Implanted Nitrogen in Czochralski Silicon",
+        "year": 2009
+      },
+      {
+        "doi": "10.1088/0953-8984/14/48/375",
+        "title": "Dislocation luminescence in nitrogen-doped Czochralski and float zone silicon",
+        "year": 2002
+      },
+      {
+        "doi": "10.1016/j.mseb.2008.09.004",
+        "title": "Nitrogen in silicon: Diffusion at 500–750°C and interaction with dislocations",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.nimb.2006.10.023",
+        "title": "Nitrogen in silicon: Transport and mechanical properties",
+        "year": 2006
+      },
+      {
+        "doi": "10.1103/physrevb.65.075201",
+        "title": "Atomistic model of nitrogen-pair diffusion in silicon",
+        "year": 2002
+      },
+      {
+        "doi": "10.1002/pssa.200675457",
+        "title": "Out‐diffusion of nitrogen from float‐zone silicon measured by dislocation locking",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.physb.2003.09.191",
+        "title": "Dislocation locking by nitrogen impurities in FZ-silicon",
+        "year": 2003
+      },
+      {
+        "doi": "10.1002/pssa.2210060230",
+        "title": "The effects of dislocations on diffusion in silicon",
+        "year": 1971
+      },
+      {
+        "doi": "10.1063/1.1345828",
+        "title": "Fast through-bond diffusion of nitrogen in silicon",
+        "year": 2001
+      },
+      {
+        "doi": "10.1063/1.100116",
+        "title": "Diffusion coefficient of a pair of nitrogen atoms in float-zone silicon",
+        "year": 1988
+      },
+      {
+        "doi": "10.1039/d4ce01104j",
+        "title": "First-principles study on the structure and stability of defect complexes and clusters in nitrogen-doped Czochralski silicon",
+        "year": 2025
+      },
+      {
+        "doi": "10.1063/1.3387912",
+        "title": "A density functional theory study of the atomic structure, formation energy, and vibrational properties of nitrogen-vacancy-oxygen defects in silicon",
+        "year": 2010
+      },
+      {
+        "doi": "10.1002/pssa.202100210",
+        "title": "Simulation of Nitrogen Indiffusion and Its Impact on Silicon Wafer Strength",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "Nitrogen diffusion in single-crystal silicon and its interaction with dislocations",
+      "Nitrogen pair diffusion mechanism and activation energy in silicon",
+      "Dislocation unlocking measurements of nitrogen diffusion in silicon activation energy 1.45 eV",
+      "First-principles calculation of nitrogen binding energy to dislocations in silicon and dislocation locking strength",
+      "Nitrogen-vacancy complexes and nitrogen dimer stability in silicon studied by density functional theory",
+      "Nitrogen segregation to the 60 degree dislocation core in silicon and its effect on dislocation velocity",
+      "Nitrogen doping to suppress slip and warpage of silicon wafers during device processing"
+    ],
+    "question": "Nitrogen diffusion and interaction with dislocations in single-crystal silicon",
+    "topics": [
+      "Chemistry",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/nitrogen-diffusion-and-interaction-with-83446bbe"
+  },
+  "/please-tell-me-about-research-0a740544": {
+    "answered_at_utc": "2027-01-02T02:50:20.176Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1039/c7qm00175d",
+        "title": "Recent progress in conversion reaction metal oxide anodes for Li-ion batteries",
+        "year": 2017
+      },
+      {
+        "doi": "10.1557/jmr.2016.330",
+        "title": "How to improve the stability and rate performance of lithium-ion batteries with transition metal oxide anodes",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.mattod.2025.07.001",
+        "title": "High-Entropy Oxides: A strategy for Next-Generation lithium and Sodium-Ion battery electrodes",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jechem.2023.06.041",
+        "title": "Molten salt synthesis, morphology modulation, and lithiation mechanism of high entropy oxide for robust lithium storage",
+        "year": 2023
+      },
+      {
+        "doi": "10.1039/c8cs00441b",
+        "title": "Silicon oxides: a promising family of anode materials for lithium-ion batteries",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.matre.2024.100270",
+        "title": "Recent advances of high performance SiO (0<x<2) anodes",
+        "year": 2024
+      },
+      {
+        "doi": "10.1039/d2se00919f",
+        "title": "Sustainable composite of SnFe2O4 conversion alloying anode for lithium-ion storage",
+        "year": 2022
+      },
+      {
+        "doi": "10.1002/advs.202004855",
+        "title": "Wadsley–Roth Crystallographic Shear Structure Niobium‐Based Oxides: Promising Anode Materials for High‐Safety Lithium‐Ion Batteries",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.materresbull.2025.113325",
+        "title": "Enabling fast-charging via layered ternary transition metal oxide as anode materials for lithium-ion batteries",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jcis.2023.05.143",
+        "title": "Electron-rich hybrid matrix to enhance molybdenum oxide-based anode performance for Lithium-Ion batteries",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jpowsour.2022.232041",
+        "title": "Tuning the electrochemical performance of high-entropy oxide nanopowder for anode Li-ion storage via structural tailoring",
+        "year": 2022
+      },
+      {
+        "doi": "10.1021/jacs.6b00061",
+        "title": "Origins of Large Voltage Hysteresis in High-Energy-Density Metal Fluoride Lithium-Ion Battery Conversion Electrodes",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.mtchem.2025.102949",
+        "title": "Unraveling phase transition pathway of spinel (FeCoCrNiMn)3O4 high-entropy oxide anodes for long-life Li-ion batteries",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "High-capacity transition metal oxide anode materials for lithium-ion batteries via conversion reaction",
+      "High-entropy oxide anode materials with high reversible capacity for lithium-ion batteries",
+      "Silicon suboxide SiOx anode with high specific capacity and improved initial Coulombic efficiency for lithium-ion batteries",
+      "Tin dioxide SnO2 based anode combining conversion and alloying reactions for high capacity lithium storage",
+      "Wadsley-Roth niobium tungsten oxide anode for fast charging lithium-ion batteries",
+      "Origin of voltage hysteresis in conversion-type metal oxide anodes for lithium batteries"
+    ],
+    "question": "Please tell me about research on high-capacity oxide anode active materials.",
+    "topics": [
+      "Chemistry",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/please-tell-me-about-research-0a740544"
+  },
+  "/quest-ce-quune-enzyme-quel-c8b546e7": {
+    "answered_at_utc": "2027-01-02T04:50:05.482Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1007/s11274-023-03695-0",
+        "title": "Trichoderma as a biological control agent: mechanisms of action, benefits for crops and development of formulations",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.micres.2022.127011",
+        "title": "Promoter regulation and genetic engineering strategies for enhanced cellulase expression in Trichoderma reesei",
+        "year": 2022
+      },
+      {
+        "doi": "10.1111/j.1472-765x.2007.02151.x",
+        "title": "Novel insights in the use of hydrolytic enzymes secreted by fungi with biotechnological potential",
+        "year": 2007
+      },
+      {
+        "doi": "10.1556/amicr.52.2005.2.3",
+        "title": "Extracellular Proteases ofTrichodermaSpecies",
+        "year": 2005
+      },
+      {
+        "doi": "10.1080/09168451.2016.1171701",
+        "title": "Deciphering the molecular mechanisms behind cellulase production in Trichoderma reesei, the hyper-cellulolytic filamentous fungus",
+        "year": 2016
+      },
+      {
+        "doi": "10.1002/elsc.201800039",
+        "title": "Lignocellulose degradation: An overview of fungi and fungal enzymes involved in lignocellulose degradation",
+        "year": 2018
+      },
+      {
+        "doi": "10.1099/mic.0.052613-0",
+        "title": "Self versus non-self: fungal cell wall degradation in Trichoderma",
+        "year": 2012
+      },
+      {
+        "doi": "10.1155/2010/123126",
+        "title": "How a Mycoparasite Employs G-Protein Signaling: Using the Example ofTrichoderma",
+        "year": 2010
+      },
+      {
+        "doi": "10.1042/bse0590001",
+        "title": "Enzymes: principles and biotechnological applications",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.fbr.2017.12.001",
+        "title": "Molecular dialogues between Trichoderma and roots: Role of the fungal secretome",
+        "year": 2018
+      },
+      {
+        "doi": "10.3390/plants9060762",
+        "title": "Trichoderma: The “Secrets” of a Multitalented Biocontrol Agent",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "Les enzymes extracellulaires sécrétées par Trichoderma et leur rôle dans la dégradation de la biomasse végétale",
+      "Pourquoi les champignons saprotrophes sécrètent-ils des enzymes hydrolytiques extracellulaires pour acquérir des nutriments carbonés",
+      "Comment Trichoderma reesei perçoit la cellulose et induit la synthèse de cellulases",
+      "Les polysaccharide monooxygénases lytiques et leur rôle dans la dégradation oxydative de la cellulose par Trichoderma",
+      "Le mycoparasitisme de Trichoderma implique la sécrétion de chitinases et de glucanases qui détruisent la paroi cellulaire des champignons pathogènes",
+      "Les enzymes sont des biocatalyseurs protéiques qui accélèrent les réactions chimiques avec une grande spécificité de substrat",
+      "Trichoderma est un symbiote opportuniste des racines : rôle de son sécrétome et de ses enzymes dans la colonisation racinaire et la compétition dans la rhizosphère"
+    ],
+    "question": "Qu’est-ce qu’une enzyme ? quel est le rôle des enzymes extracellulaires synthétisées par les Trichoderma ?/ Pourquoi les Trichoderma produisent ils des enzymes extracellulaire ?  Les enzymes extracellulaires leur permettent quoi ? leur fournit quelle propriété ? Qu'est-ce qu’ils deviendraient sans ?",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/quest-ce-quune-enzyme-quel-c8b546e7"
+  },
+  "/review-the-literature-on-how-26db7eab": {
+    "answered_at_utc": "2027-01-02T07:19:15.589Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "pt",
+    "papers": [
+      {
+        "doi": "10.1123/jtpe.16.4.500",
+        "title": "Performance Assessment in Team Sports",
+        "year": 1997
+      },
+      {
+        "doi": "10.1186/s40064-015-1462-0",
+        "title": "Review of the tactical evaluation tools for youth players, assessing the tactics in team sports: football",
+        "year": 2015
+      },
+      {
+        "doi": "10.1007/s40279-019-01166-x",
+        "title": "Bio-Banding in Youth Sports: Background, Concept, and Application",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/23265507.2016.1266694",
+        "title": "Allocation of playing time within team sports – a problem for discussion",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/24748668.2017.1366760",
+        "title": "Analysis of the physical and technical differences between 7-a-side and 8-a-side game modalities in official under 12 soccer matches",
+        "year": 2017
+      },
+      {
+        "doi": "10.1590/s1980-6574201700030023",
+        "title": "The game variants in Europe. Trends and perspectives during youth competitive stages",
+        "year": 2017
+      },
+      {
+        "doi": "10.3390/ijerph19084598",
+        "title": "Activity Level and Nature of Practice and Play in Children’s Football",
+        "year": 2022
+      },
+      {
+        "doi": "10.1177/1747954120966886",
+        "title": "Are relative age and biological ages associated with coaches’ evaluations of match performance in male academy soccer players?",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s12662-021-00748-0",
+        "title": "Insights into the application of soccer-specific actions in established and new game forms of youth soccer",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/14660970.2025.2510489",
+        "title": "Are three halves better than two? A comparison of participatory and conventional football in short-term events",
+        "year": 2025
+      },
+      {
+        "doi": "10.1590/1807-55092016000200437",
+        "title": "A eficiência do comportamento tático e a data de nascimento influenciam a performance tática de jogadores de futebol da categoria sub-11?",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/24733938.2017.1395062",
+        "title": "Factors affecting physical match activity and skill involvement in youth soccer",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/14660970.2025.2509537",
+        "title": "An exploration of participant behaviour within English grassroots matchday football",
+        "year": 2025
+      },
+      {
+        "doi": "10.1177/17479541211031170",
+        "title": "Can discreet performance banding, as compared to bio-banding, discriminate technical skills in male adolescent soccer players? A preliminary investigation",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/02640414.2025.2456408",
+        "title": "Does team size affect Scottish male academy soccer player technical, locomotor and psychosocial outcomes during age and maturity bio-banded small-sided games?",
+        "year": 2025
+      },
+      {
+        "doi": "10.3390/sports7080193",
+        "title": "Effects of Bio-Banding upon Physical and Technical Performance during Soccer Competition: A Preliminary Analysis",
+        "year": 2019
+      },
+      {
+        "doi": "10.1177/1356336x14539214",
+        "title": "Using instruments for tactical assessment in physical education and extra-curricular sports",
+        "year": 2014
+      },
+      {
+        "doi": "10.1080/02640411003663276",
+        "title": "Relative age and dropout in French male soccer",
+        "year": 2010
+      }
+    ],
+    "queries": [
+      "How do competition formats and small-sided games affect participation and technical-tactical performance in youth football players?",
+      "Team Sport Assessment Procedure TSAP game performance assessment in youth soccer",
+      "Competition engineering in youth sport festivals and modified competition formats for children",
+      "Bio-banding and maturity-based grouping in youth soccer competition",
+      "Inequality in playing time and ball possession involvement of youth football players during matches",
+      "Efectos del formato de competición y juegos reducidos en la participación y el rendimiento técnico-táctico de jóvenes futbolistas",
+      "How does game format 3v3 5v5 7v7 affect ball touches and participation of children in youth soccer competitions and festivals?",
+      "twin games simultaneous small-sided games festival format youth football",
+      "Formato de competição jovem futebol participação efetiva jogos reduzidos festivais Portugal",
+      "Effective playing time and number of ball contacts of children during official youth football matches relative to training games",
+      "Team Sport Assessment Procedure aplicado ao futebol jovem volume de jogo índice de eficiência participação dos jogadores",
+      "Does playing time and ball involvement in youth soccer matches depend on relative age, biological maturation and coach assessment of ability?",
+      "Using the Team Sport Assessment Procedure to measure individual participation and efficiency of low-skilled players during small-sided football competitions",
+      "Substitution patterns and equal playing time rules in children's grassroots football matches: do all players play the same amount?",
+      "Unequal participation and drop-out in youth football: how much do substitutes play and who gets left out?"
+    ],
+    "question": "Review the literature on how competition formats affect effective participation and technical-tactical performance in youth football players, especially children aged 8 to 12 (U9 to U13). Cover: (1) competition engineering, small-sided games, twin games, skill-banding and bio-banding, compared with traditional formats such as 7v7; (2) inequality in playing time and on-ball involvement, and its links with coaches' perception of player ability, biological maturation and relative age; (3) assessment of game performance, especially the Team Sport Assessment Procedure (TSAP). Distinguish findings from official or festival competitions from those from training sessions, and findings in children from those in adolescents. Compare results, study designs and limitations, and identify research gaps. Examine whether effects differ for less skilled, later-maturing or relatively younger players. Include relevant studies published in Portuguese and Spanish, as well as English.",
+    "topics": [
+      "Education"
+    ],
+    "url": "https://sci-bot.ru/review-the-literature-on-how-26db7eab"
+  },
   "/the-truth-about-deir-yassin-9ea1b5d9": {
     "answered_at_utc": "2027-01-02T01:26:31.113Z",
     "first_seen_utc": "2027-01-02T01:40:11Z",
@@ -1360,6 +3200,667 @@
       "Humanities"
     ],
     "url": "https://sci-bot.ru/the-truth-about-deir-yassin-9ea1b5d9"
+  },
+  "/theoretical-and-computational-methods-of-ee438682": {
+    "answered_at_utc": "2027-01-02T06:19:27.377Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1007/s11433-022-2057-y",
+        "title": "Near-term quantum computing techniques: Variational quantum algorithms, error mitigation, circuit compilation, benchmarking and classical simulation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41586-024-08449-y",
+        "title": "Quantum error correction below the surface code threshold",
+        "year": 2024
+      },
+      {
+        "doi": "10.1103/revmodphys.82.1",
+        "title": "Quantum algorithms for algebraic problems",
+        "year": 2010
+      },
+      {
+        "doi": "10.1103/physrevlett.118.010501",
+        "title": "Optimal Hamiltonian Simulation by Quantum Signal Processing",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.scib.2025.10.016",
+        "title": "A Herculean task: classical simulation of quantum computers",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.bulsci.2024.103454",
+        "title": "TQFTs and quantum computing",
+        "year": 2024
+      },
+      {
+        "doi": "10.1103/physreva.68.022312",
+        "title": "Measurement-based quantum computation on cluster states",
+        "year": 2003
+      },
+      {
+        "doi": "10.1016/j.molstruc.2024.137917",
+        "title": "Quantum computing basics, applications and future perspectives",
+        "year": 2024
+      },
+      {
+        "doi": "10.1038/s41586-025-09543-5",
+        "title": "Low-overhead transversal fault tolerance for universal quantum computation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s42967-023-00336-z",
+        "title": "A Partially Random Trotter Algorithm for Quantum Hamiltonian Simulations",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00220-017-3002-y",
+        "title": "Quantum Algorithm for Linear Differential Equations with Exponentially Improved Dependence on Precision",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "Theoretical foundations and computational methods of quantum computing: qubits, quantum gates, and quantum algorithms",
+      "Fault-tolerant quantum computing with surface codes and quantum error correction thresholds",
+      "Quantum algorithms for factoring, search, and linear systems: Shor, Grover, HHL complexity and speedup",
+      "Hamiltonian simulation algorithms for quantum computers: Trotterization, quantum signal processing and qubitization",
+      "Measurement-based quantum computation with cluster states and its equivalence to the circuit model",
+      "Quantum algorithm for solving linear systems of equations and its caveats about input and readout costs"
+    ],
+    "question": "theoretical and computational methods of quantum computing",
+    "topics": [
+      "Physics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/theoretical-and-computational-methods-of-ee438682"
+  },
+  "/tu-es-spcialiste-en-kinsithrapie-d6bcdc99": {
+    "answered_at_utc": "2027-01-02T07:07:29.395Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1007/s40279-024-02143-9",
+        "title": "Optimising the Dose of Static Stretching to Improve Flexibility: A Systematic Review, Meta-analysis and Multivariate Meta-regression",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s40279-025-02204-7",
+        "title": "Mechanisms Underlying Range of Motion Improvements Following Acute and Chronic Static Stretching: A Systematic Review, Meta-analysis and Multivariate Meta-regression",
+        "year": 2025
+      },
+      {
+        "doi": "10.1055/a-1001-1993",
+        "title": "Changes in Flexibility and Force are not Different after Static\n                    Versus Dynamic Stretching",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s40279-022-01804-x",
+        "title": "Resistance Training Induces Improvements in Range of Motion: A Systematic Review and Meta-Analysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/sms.14006",
+        "title": "Effects of range of motion on resistance training adaptations: A systematic review and meta‐analysis",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.ctim.2025.103263",
+        "title": "A systematic review of the chronic effects of self-myofascial release on athletic performance",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.heliyon.2023.e18795",
+        "title": "Dynamic and static stretching on hamstring flexibility and stiffness: A systematic review and meta-analysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1007/s00421-023-05325-x",
+        "title": "Acute effects of static and proprioceptive neuromuscular facilitation stretching on hamstrings muscle stiffness and range of motion: a randomized cross-over study",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jshs.2024.05.002",
+        "title": "Revisiting the stretch-induced force deficit: A systematic review with multilevel meta-analysis of acute effects",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s11332-025-01324-x",
+        "title": "Comment on “Stretching intervention can prevent muscle injuries: a systematic review and meta-analysis”",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.apmr.2024.12.004",
+        "title": "Constant-Torque Stretching in Ankle Contractures Results in Greater Changes in Range of Motion Than Constant-Angle or Dynamic Stretching: A Systematic Review and Meta-analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.4085/1062-6050-48.4.11",
+        "title": "Therapeutic Interventions for Increasing Ankle Dorsiflexion After Ankle Sprain: A Systematic Review",
+        "year": 2013
+      },
+      {
+        "doi": "10.1007/s12178-019-09563-5",
+        "title": "Review of Shoulder Range of Motion in the Throwing Athlete: Distinguishing Normal Adaptations from Pathologic Deficits",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s11332-024-01279-5",
+        "title": "The effects of intermittent and continuous dynamic stretching with a duration-matched protocol on range of motion and single-leg jump performance",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.arthro.2025.02.021",
+        "title": "Posterior Pelvic Tilt Allows for Increased Hip Motion, While Anterior Pelvic Tilt Decreases Joint Stress: A Systematic Review of Biomechanical and Motion Analyses",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s40279-022-01806-9",
+        "title": "Chronic Effects of Static Stretching Exercises on Muscle Strength and Power in Healthy Individuals Across the Lifespan: A Systematic Review with Multi-level Meta-analysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/sms.14402",
+        "title": "Long‐term static stretching can decrease muscle stiffness: A systematic review and meta‐analysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.4085/1062-6050-194-19",
+        "title": "The Effects of Eccentric Training on Biceps Femoris Architecture and Strength: A Systematic Review With Meta-Analysis",
+        "year": 2020
+      },
+      {
+        "doi": "10.1136/bjsports-2011-090835",
+        "title": "The effects of eccentric training on lower limb flexibility: a systematic review",
+        "year": 2012
+      },
+      {
+        "doi": "10.1080/21679169.2017.1347708",
+        "title": "Comparison between static stretching and proprioceptive neuromuscular facilitation on hamstring flexibility: systematic review and meta-analysis",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.scispo.2020.04.009",
+        "title": "Effects of different stretching exercises on hamstring flexibility and performance in long term",
+        "year": 2020
+      },
+      {
+        "doi": "10.1111/sms.12047",
+        "title": "Effect of training cessation on muscular performance: A meta‐analysis",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "Effets comparés des méthodes d'étirement statique, dynamique et facilitation neuromusculaire proprioceptive sur l'amplitude articulaire : méta-analyse",
+      "L'entraînement en musculation en amplitude complète comparé aux étirements statiques améliore-t-il davantage l'amplitude articulaire et la souplesse chez l'adulte ?",
+      "L'entraînement en résistance avec amplitude complète et l'entraînement excentrique augmentent l'amplitude articulaire autant que les étirements : méta-analyse",
+      "Effet du rouleau de massage et de l'auto-massage myofascial sur l'amplitude articulaire et la récupération : méta-analyse",
+      "La facilitation neuromusculaire proprioceptive comparée aux étirements statiques pour améliorer la souplesse des ischio-jambiers : revue systématique et méta-analyse",
+      "Les programmes d'étirements préviennent-ils les blessures musculaires et tendineuses chez le sportif et altèrent-ils la force et la performance ? revue systématique et méta-analyse",
+      "Les étirements permettent-ils de prévenir les lésions musculaires chez le sportif : revue systématique et méta-analyse des essais contrôlés",
+      "Combien de temps les gains d'amplitude articulaire obtenus par étirements sont-ils maintenus après l'arrêt de l'entraînement en souplesse ?",
+      "Effet de la durée quotidienne d'étirement des fléchisseurs plantaires sur l'amplitude de dorsiflexion de la cheville et la longueur des fascicules",
+      "Étirements de la capsule postérieure de l'épaule et perte de rotation interne gléno-humérale chez le sportif de lancer : quels effets sur l'amplitude, la force et le risque de blessure ?",
+      "Mobilisations articulaires passives versus étirements pour améliorer l'amplitude de la hanche et du rachis lombaire : essais contrôlés et méta-analyse",
+      "Effets chroniques de l'entraînement en étirements sur la force musculaire maximale et l'hypertrophie : méta-analyse",
+      "L'entraînement excentrique allonge-t-il les fascicules musculaires et améliore-t-il l'amplitude articulaire chez le sportif ? revue systématique",
+      "Les étirements balistiques sont-ils efficaces et sûrs pour améliorer la souplesse et la performance par rapport aux étirements statiques ?",
+      "Effets du désentraînement sur la souplesse et la perte des gains d'amplitude articulaire après arrêt des étirements chez le sportif entraîné"
+    ],
+    "question": "Tu es spécialiste en kinésithérapie du sport depuis 20 ans, recherche des articles scientifiques de moins de 10 ans, de préférence des métaanalyses sur le sujet suivant : l'amélioration maximale et durable de la souplesse et de l'amplitude articulaire chez l'adulte sportif, pour supprimer raideurs et restrictions de mouvement : comparaison des méthodes (étirements statiques, dynamiques, PNF, balistiques, musculation en amplitude complète, travail excentrique, mobilité articulaire, rouleau de massage), durée par étirement, volume hebdomadaire, fréquence et intensité optimales, mécanismes (tolérance à l'étirement ou changements structurels), délai des résultats et maintien des gains, effets sur la force, l'hypertrophie et le risque de blessure, avec des recommandations par articulation (hanche, cheville, épaule, rachis)",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/tu-es-spcialiste-en-kinsithrapie-d6bcdc99"
+  },
+  "/tu-es-spcialiste-en-orthophonie-5a8ea12e": {
+    "answered_at_utc": "2027-01-02T04:59:49.836Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1044/1058-0360(2009/09-0006)",
+        "title": "Evidence-Based Systematic Review: Effects of Nonspeech Oral Motor Exercises on Speech",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.jobcr.2024.05.017",
+        "title": "“The impact of orthognathic surgery on articulation proficiency and speech intelligibility in skeletal Class III malocclusion: 18 months follow up”",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/08869634.2024.2350922",
+        "title": "Voice quality in patients with temporomandibular disorders",
+        "year": 2024
+      },
+      {
+        "doi": "10.1123/jmld.2015-0044",
+        "title": "The Effectiveness of Constant, Variable, Random, and Blocked Practice in Speech-Motor Learning",
+        "year": 2017
+      },
+      {
+        "doi": "10.1044/2017_jslhr-s-16-0165",
+        "title": "Intelligibility of Noise-Adapted and Clear Speech in Child, Young Adult, and Older Adult Talkers",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/08869634.2019.1668996",
+        "title": "Oral myofunctional therapy for the treatment of temporomandibular disorders: A systematic review",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.jfludis.2018.06.002",
+        "title": "Speech rate adjustment of adults during conversation",
+        "year": 2018
+      },
+      {
+        "doi": "10.1159/000505153",
+        "title": "Tongue-Strengthening Exercises in Healthy Older Adults: Effect of Exercise Frequency – A Randomized Trial",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s10006-025-01485-6",
+        "title": "Effect of bimaxillary orthognathic surgery on acoustic analysis of vowels",
+        "year": 2025
+      },
+      {
+        "doi": "10.1044/2018_jslhr-s-17-0251",
+        "title": "Measuring Articulation Rate: A Comparison of Two Methods",
+        "year": 2018
+      },
+      {
+        "doi": "10.1123/mc.2013-0102",
+        "title": "The Effect of Blocked, Random and Mixed Practice Schedules on Speech Motor Learning of Tongue Twisters in Unimpaired Speakers",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.jvoice.2017.08.031",
+        "title": "Effects of Vocal Function Exercises: A Systematic Review",
+        "year": 2019
+      },
+      {
+        "doi": "10.1093/ejo/cjab067",
+        "title": "Orthognathic speech pathology: impacts of Class III malocclusion on speech",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "Efficacité des exercices d'articulation et d'élocution pour améliorer l'intelligibilité et le débit de parole chez l'adulte sans trouble neurologique",
+      "Effet de la chirurgie orthognathique sur l'articulation de la parole et l'intelligibilité chez les patients présentant une dysmorphose maxillo-mandibulaire",
+      "Troubles de l'articulation temporo-mandibulaire et impact sur la production de la parole et l'articulation",
+      "Effet de la fréquence et de la durée de l'entraînement sur l'apprentissage moteur de la parole chez l'adulte sain",
+      "Effets de la lecture à voix haute répétée sur le débit de parole et la fluence chez l'adulte",
+      "Effet de la parole claire et du contrôle du débit sur l'intelligibilité de la parole chez le locuteur adulte",
+      "Efficacité de l'entraînement vocal et de la prise de parole en public chez les professionnels de la voix en bonne santé",
+      "Efficacité de la thérapie myofonctionnelle orofaciale chez l'adulte revue systématique et méta-analyse",
+      "Effet d'un ralentissement volontaire du débit de parole sur la précision articulatoire et l'intelligibilité chez l'adulte sain",
+      "Effet d'un programme d'entraînement à la prise de parole en public sur la clarté d'articulation et l'anxiété chez l'étudiant adulte",
+      "Effets d'un programme d'exercices de renforcement lingual sur la force de la langue et la performance de parole chez l'adulte âgé sain",
+      "Revue systématique des effets de la chirurgie orthognathique sur la voix et la parole",
+      "Prise en charge orthophonique de la parole avant et après chirurgie orthognathique pour dysmorphose maxillo-mandibulaire",
+      "Différences entre lecture à voix haute et parole spontanée pour évaluer le débit articulatoire et l'intelligibilité chez l'adulte",
+      "Effet de l'entraînement avec des virelangues sur la vitesse et la précision articulatoire chez le locuteur adulte",
+      "Effets des échauffements vocaux et exercices vocaux sur la qualité de la voix chez l'adulte sain revue systématique",
+      "Prévalence des erreurs d'articulation chez les adultes présentant une malocclusion squelettique de classe III",
+      "Relation entre malocclusion dentaire et troubles de l'articulation de la parole chez l'adulte",
+      "Entraînement à l'art oratoire et à la communication orale chez l'adulte : effets sur la voix, le débit et la fluence verbale"
+    ],
+    "question": "Tu es spécialiste en orthophonie et phoniatrie depuis 20 ans, recherche des articles scientifiques de moins de 10 ans, de préférence des métaanalyses sur le sujet suivant : l'amélioration de l'articulation, du débit et de l'intelligibilité de la parole chez l'adulte sans trouble neurologique : exercices efficaces, fréquence et durée d'entraînement, lecture à voix haute, entraînement à la prise de parole, et influence des dysmorphoses maxillo-mandibulaires et des troubles de l'articulation temporo-mandibulaire avant et après traitement",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/tu-es-spcialiste-en-orthophonie-5a8ea12e"
+  },
+  "/tu-es-spcialiste-en-physiologie-48c16f3e": {
+    "answered_at_utc": "2027-01-02T08:09:02.937Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1007/s40279-024-02149-3",
+        "title": "Which Training Intensity Distribution Intervention will Produce the Greatest Improvements in Maximal Oxygen Uptake and Time-Trial Performance in Endurance Athletes? A Systematic Review and Network Meta-analysis of Individual Participant Data",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s00421-024-05532-0",
+        "title": "The effects of high-intensity interval training versus moderate-intensity continuous training on athletes’ aerobic endurance performance parameters",
+        "year": 2024
+      },
+      {
+        "doi": "10.1113/jp284205",
+        "title": "The fourth dimension: physiological resilience as an independent determinant of endurance exercise performance",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jsams.2019.08.210",
+        "title": "The effect of concurrent strength and endurance training on running performance and mechanics: a randomised controlled trial",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s40279-024-02018-z",
+        "title": "The Effect of Strength Training Methods on Middle-Distance and Long-Distance Runners’ Athletic Performance: A Systematic Review with Meta-analysis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s40279-023-01924-y",
+        "title": "The Additional Effect of Training Above the Maximal Metabolic Steady State on VO2peak, Wpeak and Time-Trial Performance in Endurance-Trained Athletes: A Systematic Review, Meta-analysis, and Reality Check",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jshs.2024.04.011",
+        "title": "Risk factors for running-related injuries: An umbrella systematic review",
+        "year": 2024
+      },
+      {
+        "doi": "10.23736/s0022-4707.26.17926-2",
+        "title": "Where am I struggling? Detailed benchmarks for every workout and category in Hyrox© competition",
+        "year": 2026
+      },
+      {
+        "doi": "10.1016/j.jsams.2024.12.005",
+        "title": "The effect of training distribution, duration, and volume on VO2max and performance in trained cyclists: A systematic review, multilevel meta-analysis, and multivariate meta-regression",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/10408398.2023.2233633",
+        "title": "The ergogenic effects of acute carbohydrate feeding on endurance performance: a systematic review, meta-analysis and meta-regression",
+        "year": 2023
+      },
+      {
+        "doi": "10.3390/sports8030035",
+        "title": "Factors Affecting Training and Physical Performance in Recreational Endurance Runners",
+        "year": 2020
+      },
+      {
+        "doi": "10.1097/jsm.0000000000000622",
+        "title": "The Impact of Sleep Duration on Performance Among Competitive Athletes: A Systematic Literature Review",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s40279-023-01959-1",
+        "title": "The Effects of Repeated-Sprint Training on Physical Fitness and Physiological Adaptation in Athletes: A Systematic Review and Meta-Analysis",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/sms.14474",
+        "title": "Training characteristics and performance of two male elite short‐distance triathletes: From junior to “world‐class”",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/sms.13725",
+        "title": "Training for a (half‐)marathon: Training volume and longest endurance run related to performance and running injuries",
+        "year": 2020
+      },
+      {
+        "doi": "10.1055/a-1559-3623",
+        "title": "Training-intensity Distribution on Middle- and Long-distance Runners:\n                    A Systematic Review",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "Effet de la répartition des intensités d'entraînement polarisée, pyramidale ou au seuil sur l'amélioration de la consommation maximale d'oxygène chez les athlètes d'endurance",
+      "Effet de l'entraînement par intervalles de haute intensité versus entraînement continu modéré sur la VO2max et la performance d'endurance : méta-analyse",
+      "La durabilité, c'est-à-dire la résistance à la fatigue lors d'exercices prolongés, comme déterminant de la performance en endurance et effet de l'entraînement",
+      "Effet de l'entraînement en musculation associé à l'entraînement en endurance sur l'économie de course et la performance chez les coureurs : méta-analyse",
+      "Entraînement de force lourde et pliométrique : effets sur l'économie de course et la performance chez les coureurs de fond bien entraînés, revue systématique avec méta-analyse",
+      "Effet de l'affûtage (taper) avant compétition sur la performance des athlètes d'endurance : durée optimale et réduction du volume",
+      "Prévention des blessures de surcharge chez les coureurs à pied : facteurs de risque liés au volume d'entraînement et stratégies préventives",
+      "Determinants de la performance en HYROX : profils physiologiques des athlètes, course à pied et stations fonctionnelles",
+      "Entraînement croisé en cyclisme et natation : transfert des adaptations aérobies vers la course à pied et effets sur la VO2max",
+      "Apport en glucides pendant l'exercice d'endurance : recommandations nutritionnelles et effets sur la performance et la fatigue",
+      "La périodisation de l'entraînement et la réduction progressive de la charge avant une compétition permettent-elles d'améliorer la performance en endurance",
+      "Effet du manque de sommeil et des stratégies de récupération sur la performance d'endurance et la perceived recovery chez les athlètes",
+      "Les effets de l'entraînement en sprints répétés sur la condition physique et les adaptations physiologiques des athlètes",
+      "Déterminants physiologiques de la performance en triathlon et caractéristiques d'entraînement des triathlètes de haut niveau",
+      "Relation entre le volume hebdomadaire de course à pied et la performance sur marathon chez les coureurs amateurs et élites",
+      "Répartition des intensités d'entraînement chez les coureurs de demi-fond et de fond : revue systématique des études observationnelles et interventionnelles"
+    ],
+    "question": "Tu es spécialiste en physiologie de l'exercice et entraînement en endurance depuis 20 ans, recherche des articles scientifiques de moins de 10 ans, de préférence des métaanalyses sur le sujet suivant : le développement maximal de l'endurance cardiorespiratoire (VO2max, seuils lactiques, économie de course, durabilité) pour progresser par étapes vers l'HYROX, puis la course sur route (5 km, 10 km, marathon), puis le triathlon : répartition des intensités (polarisée, pyramidale, seuil), travail en zone 2, formats d'intervalles (HIIT, sprint), volume hebdomadaire et progression, musculation associée, entraînement croisé course, vélo, natation, périodisation et affûtage, nutrition et récupération, prévention des blessures, avec des recommandations chiffrées pour chaque étape",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/tu-es-spcialiste-en-physiologie-48c16f3e"
+  },
+  "/tu-es-spcialiste-en-sciences-47bff134": {
+    "answered_at_utc": "2027-01-02T06:03:15.897Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1007/s40279-025-02344-w",
+        "title": "The Resistance Training Dose Response: Meta-Regressions Exploring the Effects of Weekly Volume and Frequency on Muscle Hypertrophy and Strength Gains",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/02640414.2018.1555906",
+        "title": "How many times per week should a muscle be trained to maximize muscle hypertrophy? A systematic review and meta-analysis of studies examining the effects of resistance training frequency",
+        "year": 2018
+      },
+      {
+        "doi": "10.1007/s40279-024-02069-2",
+        "title": "Exploring the Dose–Response Relationship Between Estimated Resistance Training Proximity to Failure, Strength Gain, and Muscle Hypertrophy: A Series of Meta-Regressions",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s42978-024-00301-z",
+        "title": "Does Performing Resistance Exercise with a Partial Range of Motion at Long Muscle Lengths Maximize Muscle Hypertrophic Adaptations to Training?",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/02640414.2025.2567805",
+        "title": "The effects of lengthened-partial range of motion resistance training of the limbs on arm and thigh muscle area: A multi-site randomised trial",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/17461391.2017.1340524",
+        "title": "The effects of short versus long inter‐set rest intervals in resistance training on measures of muscle hypertrophy: A systematic review",
+        "year": 2017
+      },
+      {
+        "doi": "10.1136/bjsports-2017-097608",
+        "title": "A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults",
+        "year": 2017
+      },
+      {
+        "doi": "10.3389/fnut.2019.00131",
+        "title": "Is an Energy Surplus Required to Maximize Skeletal Muscle Hypertrophy Associated With Resistance Training",
+        "year": 2019
+      },
+      {
+        "doi": "10.1007/s00421-025-05959-z",
+        "title": "Is there a volume saturation point for muscle hypertrophy in resistance-trained individuals? A narrative review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/15502783.2025.2586523",
+        "title": "Creatine supplementation and resistance training: a comparison between novice and experienced lifters - a systematic review and dose-response meta-analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jsams.2018.01.012",
+        "title": "Inadequate sleep and muscle strength: Implications for resistance training",
+        "year": 2018
+      },
+      {
+        "doi": "10.1113/jp278828",
+        "title": "The effect of sleep restriction, with or without high‐intensity interval exercise, on myofibrillar protein synthesis in healthy young men",
+        "year": 2020
+      },
+      {
+        "doi": "10.7717/peerj.3695",
+        "title": "Effects of linear and daily undulating periodized resistance training programs on measures of muscle hypertrophy: a systematic review and meta-analysis",
+        "year": 2017
+      },
+      {
+        "doi": "10.1519/ssc.0000000000000584",
+        "title": "Body Recomposition: Can Trained Individuals Build Muscle and Lose Fat at the Same Time?",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s42978-024-00299-4",
+        "title": "Exercise Selection Differentially Influences Lower Body Regional Muscle Development",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s40279-023-01932-y",
+        "title": "The Plateau in Muscle Growth with Resistance Training: An Exploration of Possible Mechanisms",
+        "year": 2023
+      },
+      {
+        "doi": "10.3390/nu12051441",
+        "title": "Protein Distribution and Muscle-Related Outcomes: Does the Evidence Support the Concept?",
+        "year": 2020
+      }
+    ],
+    "queries": [
+      "Quel est le volume hebdomadaire optimal de séries par groupe musculaire pour maximiser l'hypertrophie musculaire ?",
+      "Quel est l'effet de s'entraîner proche de l'échec musculaire versus s'arrêter à quelques répétitions en réserve sur l'hypertrophie ?",
+      "Effet de l'amplitude de mouvement et du travail en position étirée sur l'hypertrophie musculaire régionale",
+      "Quel temps de repos entre les séries permet de maximiser l'hypertrophie et la performance en musculation ?",
+      "Effet de la durée de l'intervalle de repos entre séries sur l'hypertrophie musculaire : revue systématique et méta-analyse",
+      "Quel apport et quelle répartition des protéines par repas optimisent l'hypertrophie musculaire lors d'un entraînement en résistance ?",
+      "Méta-analyse de l'effet de la supplémentation en protéines sur les gains de masse maigre et de force induits par l'entraînement en résistance",
+      "Surplus calorique optimal pour maximiser l'hypertrophie musculaire en limitant la prise de masse grasse chez le pratiquant entraîné",
+      "Effet de la supplémentation en créatine monohydrate sur la masse maigre et la force lors d'un entraînement en résistance : méta-analyse",
+      "Effet du manque de sommeil sur la perte de masse musculaire et la synthèse protéique musculaire lors d'un entraînement en résistance",
+      "Est-ce que la périodisation de l'entraînement en résistance apporte un avantage supplémentaire pour l'hypertrophie par rapport à une progression linéaire ?",
+      "Recomposition corporelle : perdre de la masse grasse et gagner du muscle simultanément chez le pratiquant de musculation entraîné",
+      "Rôle du choix des exercices dans l'hypertrophie régionale des muscles : développé couché, squat, soulevé de terre",
+      "La répartition des protéines au cours de la journée et le nombre de repas influencent-ils la masse maigre et la force ?"
+    ],
+    "question": "Tu es spécialiste en sciences du sport et physiologie de l'hypertrophie musculaire depuis 20 ans, recherche des articles scientifiques de moins de 10 ans, de préférence des métaanalyses sur le sujet suivant : l'hypertrophie musculaire maximale avec une prise de gras minimale chez le pratiquant de musculation intermédiaire et avancé : volume hebdomadaire par muscle, fréquence, intensité et proximité de l'échec, choix des exercices et amplitude (travail en position étirée), temps de repos, périodisation, surplus calorique optimal et recomposition corporelle, apports et répartition des protéines, glucides et lipides, compléments efficaces (créatine, autres), sommeil et récupération, avec les différences entre intermédiaires et avancés et des recommandations chiffrées",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/tu-es-spcialiste-en-sciences-47bff134"
+  },
+  "/verify-4-verbatim-claims-from-519d0984": {
+    "answered_at_utc": "2027-01-02T06:40:54.049Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/j.1365-2958.2011.07603.x",
+        "title": "Mechanism of adhesion maintenance by methionine sulphoxide reductase in Streptococcus gordonii",
+        "year": 2011
+      },
+      {
+        "doi": "10.1099/mic.0.027854-0",
+        "title": "Identification of novel LPXTG-linked surface proteins from Streptococcus gordonii",
+        "year": 2009
+      },
+      {
+        "doi": "10.1099/mic.0.2007/007252-0",
+        "title": "Consequences of a sortase A mutation in Streptococcus gordonii",
+        "year": 2007
+      },
+      {
+        "doi": "10.1128/jb.01242-09",
+        "title": "Differential Target Gene Activation by the\n            Staphylococcus aureus\n            Two-Component System\n            saeRS",
+        "year": 2010
+      },
+      {
+        "doi": "10.1371/journal.ppat.1004799",
+        "title": "The Extracytoplasmic Linker Peptide of the Sensor Protein SaeS Tunes the Kinase Activity Required for Staphylococcal Virulence in Response to Host Signals",
+        "year": 2015
+      },
+      {
+        "doi": "10.1128/jb.00630-09",
+        "title": "A Point Mutation in the Sensor Histidine Kinase SaeS of\n            Staphylococcus aureus\n            Strain Newman Alters the Response to Biocide Exposure",
+        "year": 2009
+      },
+      {
+        "doi": "10.1128/jb.01927-07",
+        "title": "The Virulence Regulator Sae ofStaphylococcus aureus:Promoter Activities and Response to Phagocytosis-Related Signals",
+        "year": 2008
+      },
+      {
+        "doi": "10.1128/mmbr.00014-09",
+        "title": "StreptococcusAdherence and Colonization",
+        "year": 2009
+      },
+      {
+        "doi": "10.1128/msphere.00814-19",
+        "title": "Streptococcus gordonii Type I Lipoteichoic Acid Contributes to Surface Protein Biogenesis",
+        "year": 2019
+      },
+      {
+        "doi": "10.1038/s41598-017-08774-5",
+        "title": "Rewiring of the FtsH regulatory network by a single nucleotide change in saeS of Staphylococcus aureus",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "Does the L18P substitution in the transmembrane helix of the SaeS histidine kinase of Staphylococcus aureus Newman alter helix structure and constitutively activate kinase activity?",
+      "How many LPXTG cell wall-anchored proteins are predicted in the Streptococcus gordonii genome and which of them function as adhesins?",
+      "Which study predicted that the L18P substitution in SaeS disrupts the alpha-helical configuration of the first transmembrane helix converting it to a beta sheet?"
+    ],
+    "question": "Verify 4 verbatim claims from Hall et al. (2019, Sci. Signal., doi:10.1126/scisignal.aas9941; DO NOT open this OA article) against ONLY the cited full texts. Write UNREADABLE IN FULL if a full text is inaccessible; no abstracts. Rate Supported, Partially Supported, or Contradicted with quotes/numbers.\n1. Ref. 11 (Lei 2011, doi:10.1111/j.1365-2958.2011.07603.x): \"Biofilm formation in the oral environment appears to require that LPXTG adhesins are correctly processed, presented, and covalently linked to the cell wall (11).\" Check whether Ref. 11 studies covalent LPXTG cell-wall linkage, or instead studies methionine sulfoxide reductase (MsrA) repair of oxidized adhesins.\n2. Ref. 15 (Davies 2009, doi:10.1099/mic.0.027854-0): \"In S. gordonii, many of the 26 LPXTG family proteins are adhesins (15).\" Check whether Ref. 15 reports 26 LPXTG family proteins in S. gordonii and identifies many as adhesins.\n3. Ref. 16 (Nobbs 2007, doi:10.1099/mic.0.2007/007252-0): \"Cell adhesion and biofilm formation are disrupted, although the expression of most genes encoding putative adhesins increases in the mutants (16).\" Check whether Ref. 16 finds increased expression of most putative adhesin genes in sortase A mutants despite disrupted adhesion/biofilm.\n4. Ref. 45 (Mainiero 2010, doi:10.1128/JB.01242-09): \"In the intramembrane HK SaeS of Staphylococcus aureus strain Newman, for example, the substitution mutation L18P converts the transmembrane domain alpha helix to a beta sheet and constitutively activates the kinase (45).\" Check whether Ref. 45 shows or claims L18P converts the SaeS transmembrane alpha helix to a beta sheet.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-519d0984"
+  },
+  "/verify-4-verbatim-claims-from-63a2eaa9": {
+    "answered_at_utc": "2027-01-02T02:28:17.004Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1523/jneurosci.0692-05.2005",
+        "title": "Intravesicular Localization and Exocytosis of α-Synuclein and its Aggregates",
+        "year": 2005
+      },
+      {
+        "doi": "10.1038/nsmb.2971",
+        "title": "A molecular chaperone breaks the catalytic cycle that generates toxic Aβ oligomers",
+        "year": 2015
+      },
+      {
+        "doi": "10.1073/pnas.1421204112",
+        "title": "Structural characterization of toxic oligomers that are kinetically trapped during α-synuclein fibril formation",
+        "year": 2015
+      },
+      {
+        "doi": "10.1146/annurev.cellbio.042308.113313",
+        "title": "α-Synuclein: Membrane Interactions and Toxicity in Parkinson's Disease",
+        "year": 2010
+      },
+      {
+        "doi": "10.1021/acs.jpcb.9b02381",
+        "title": "Dissecting the Interactions between Human Serum Albumin and α-Synuclein: New Insights on the Factors Influencing α-Synuclein Aggregation in Biological Fluids",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.bbamem.2018.01.015",
+        "title": "Serum albumin impedes the amyloid aggregation and hemolysis of human islet amyloid polypeptide and alpha synuclein",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41467-024-54212-2",
+        "title": "The inhibitory action of the chaperone BRICHOS against the α-Synuclein secondary nucleation pathway",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/j.1471-4159.2010.06695.x",
+        "title": "Non‐classical exocytosis of α‐synuclein is sensitive to folding states and promoted under stress conditions",
+        "year": 2010
+      }
+    ],
+    "queries": [
+      "alpha-synuclein secretion from cells via unconventional exocytosis independent of endoplasmic reticulum and Golgi apparatus",
+      "Brichos domain chaperone inhibits amyloid-beta secondary nucleation pathway",
+      "human serum albumin inhibits alpha-synuclein aggregation and oligomer formation by binding to fibril surfaces"
+    ],
+    "question": "Verify 4 verbatim claims from Ahmed et al. (2020, J. Am. Chem. Soc., doi:10.1021/jacs.0c01894; DO NOT open this OA article) against ONLY the cited full texts. Write UNREADABLE IN FULL if a full text is inaccessible; no abstracts. Rate Supported, Partially Supported, or Contradicted with quotes/numbers.\n1. Ref. 12 (Lee 2005, doi:10.1523/JNEUROSCI.0692-05.2005): \"alphaS is secreted from cells via an unconventional exocytosis pathway independent of the endoplasmic reticulum and Golgi apparatus [12].\" Check whether Ref. 12 demonstrates ER/Golgi-independent unconventional exocytosis of alpha-synuclein.\n2. Ref. 27 (Chen 2015, doi:10.1073/pnas.1421204112): \"Our working definition of \"oligomer\" refers to any prefibrillar species with diameters less than 1000 nm and aggregated MW < 1 MDa [27].\" Check whether Ref. 27 defines oligomers as any prefibrillar species with diameter < 1000 nm and MW < 1 MDa, or reports much smaller sizes/MWs.\n3. Ref. 43 (Cohen 2015, doi:10.1038/nsmb.2971): \"These findings are also in agreement with HSA perturbing the catalytic cycle that generates toxic oligomers, which has been shown previously for another molecular chaperone, Brichos [43].\" Check whether Ref. 43 studies Brichos on alpha-synuclein or specifically on amyloid-beta (Abeta42) secondary nucleation.\n4. Ref. 44 (Auluck 2010, doi:10.1146/annurev.cellbio.042308.113313): \"Third, HSA suppresses the association of alphaS oligomers with membranes, which has been implicated in the pathogenesis of PD [44].\" Check whether Ref. 44 implicates alpha-synuclein membrane interactions in Parkinson's disease pathogenesis.",
+    "topics": [
+      "Chemistry",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-63a2eaa9"
   },
   "/verify-4-verbatim-claims-from-75d79bca": {
     "answered_at_utc": "2027-01-01T22:38:05.047Z",
@@ -1437,6 +3938,274 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-75d79bca"
+  },
+  "/verify-4-verbatim-claims-from-83fa19a9": {
+    "answered_at_utc": "2027-01-02T05:37:00.486Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.jmb.2018.01.019",
+        "title": "A Catalytically Disabled Double Mutant of Src Tyrosine Kinase Can Be Stabilized into an Active-Like Conformation",
+        "year": 2018
+      },
+      {
+        "doi": "10.1073/pnas.0607656103",
+        "title": "Surface comparison of active and inactive protein kinases identifies a conserved activation mechanism",
+        "year": 2006
+      },
+      {
+        "doi": "10.1038/nrc2559",
+        "title": "Targeting cancer with small molecule kinase inhibitors",
+        "year": 2009
+      },
+      {
+        "doi": "10.1074/jbc.m109.061820",
+        "title": "Global Consequences of Activation Loop Phosphorylation on Protein Kinase A",
+        "year": 2010
+      },
+      {
+        "doi": "10.1074/jbc.m109.061820",
+        "title": "Global Consequences of Activation Loop Phosphorylation on Protein Kinase A",
+        "year": 2010
+      },
+      {
+        "doi": "10.1073/pnas.0807988105",
+        "title": "A helix scaffold for the assembly of active protein kinases",
+        "year": 2008
+      },
+      {
+        "doi": "10.1073/pnas.1814279116",
+        "title": "Defining a new nomenclature for the structures of active and inactive kinases",
+        "year": 2019
+      },
+      {
+        "doi": "10.1074/jbc.m111.335091",
+        "title": "Structural Basis for the Regulation of Protein Kinase A by Activation Loop Phosphorylation",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.phrs.2015.10.021",
+        "title": "Classification of small molecule protein kinase inhibitors based upon the structures of their drug-enzyme complexes",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.bbapap.2015.03.009",
+        "title": "The ABC of protein kinase conformations",
+        "year": 2015
+      }
+    ],
+    "queries": [
+      "Global consequences of activation loop phosphorylation on protein kinase A Steichen Taylor hydrogen deuterium exchange",
+      "assembly of the regulatory spine of hydrophobic residues is a signature of the active conformation of protein kinases",
+      "classification of protein kinase inhibitors type I versus type II based on DFG-in and DFG-out conformations",
+      "how phosphorylation of threonine 197 in the activation loop stabilizes the catalytic subunit of PKA"
+    ],
+    "question": "Verify 4 verbatim claims from Ahuja et al. (2019, PNAS, doi:10.1073/pnas.1900163116; DO NOT open this OA article) against ONLY the cited full texts. Write UNREADABLE IN FULL if a full text is inaccessible; no abstracts. Rate Supported, Partially Supported, or Contradicted with quotes/numbers.\n1. Ref. 7 (Meng 2018, doi:10.1016/j.jmb.2018.01.019): \"Movement of the alphaC-helix and formation of the Lys72-Glu91 salt bridge is a unique feature used to characterize many kinases and their active sites (7).\" Check whether Ref. 7 reports PKA Lys72-Glu91 specifically or Src kinase (Lys295-Glu310) active-like conformations.\n2. Ref. 8 (Kornev 2006, doi:10.1073/pnas.0607656103): \"R-spine assembly is the structural signature of an active kinase conformation (8).\" Check whether Ref. 8 identifies hydrophobic spine assembly across active vs. inactive protein kinases.\n3. Ref. 9 (Zhang 2009, doi:10.1038/nrc2559): \"Rotational conformations of this phenylalanine are implicated in maintaining the optimal orientation of the catalytic aspartate and also form the basis of design of distinctive kinase inhibitors (9).\" Check whether Ref. 9 discusses DFG-in/DFG-out phenylalanine conformations as the basis for Type I vs. Type II kinase inhibitors.\n4. Ref. 10 (Steichen 2010, doi:10.1074/jbc.M109.061820): \"The activation loop is the most diverse segment in the kinome and contains the primary sites required for activation-based phosphorylation (10).\" Check whether Ref. 10 surveys sequence diversity across the kinome, or exclusively studies Thr197 phosphorylation of PKA C-subunit.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-83fa19a9"
+  },
+  "/what-are-the-different-forms-b2f30e4f": {
+    "answered_at_utc": "2027-01-02T06:23:20.092Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1177/20563051231157297",
+        "title": "Online Harassment: Assessing Harms and Remedies",
+        "year": 2023
+      },
+      {
+        "doi": "10.1177/1077801219880959",
+        "title": "Cyber Sexual Harassment: A Summary of Current Measures and Implications for Future Research",
+        "year": 2019
+      },
+      {
+        "doi": "10.1177/0004865814524218",
+        "title": "Beyond the ‘sext’: Technology-facilitated sexual violence and harassment against adult women",
+        "year": 2014
+      },
+      {
+        "doi": "10.1177/1077801219875821",
+        "title": "Technology-Facilitated Domestic and Sexual Violence: A Review",
+        "year": 2020
+      },
+      {
+        "doi": "10.1145/2957276.2957297",
+        "title": "Characterizations of Online Harassment",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.chb.2024.108321",
+        "title": "The WWW of digital hate perpetration: What, who, and why? A scoping review",
+        "year": 2024
+      },
+      {
+        "doi": "10.1093/bjc/azab111",
+        "title": "Deepfakes and Digitally Altered Imagery Abuse: A Cross-Country Exploration of an Emerging form of Image-Based Sexual Abuse",
+        "year": 2021
+      },
+      {
+        "doi": "10.1177/1524838016650189",
+        "title": "Technology-Facilitated Sexual Violence: A Literature Review of Empirical Research",
+        "year": 2016
+      },
+      {
+        "doi": "10.1093/cybsec/tyae026",
+        "title": "Cyberbullying on Social Media: Definitions, Prevalence, and Impact Challenges",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.chb.2018.05.013",
+        "title": "Cyberbullying: A concept analysis of defining attributes and additional influencing factors",
+        "year": 2018
+      },
+      {
+        "doi": "10.1093/bjc/azw073",
+        "title": "Online Abuse of Feminists as An Emerging form of Violence Against Women and Girls",
+        "year": 2016
+      },
+      {
+        "doi": "10.1080/14680777.2018.1447344",
+        "title": "Gendered cyberhate as workplace harassment and economic vandalism",
+        "year": 2018
+      },
+      {
+        "doi": "10.1177/2056305120928512",
+        "title": "Trolling as a Collective Form of Harassment: An Inductive Study of How Online Users Understand Trolling",
+        "year": 2020
+      },
+      {
+        "doi": "10.1177/1468796817709846",
+        "title": "What is so special about online (as compared to offline) hate speech?",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "What are the different forms and types of cyber harassment?",
+      "Doxxing and cyberstalking as forms of technology-facilitated violence against women",
+      "Typology of online hate and harassment behaviors including flaming, trolling, impersonation and doxxing",
+      "Sextortion and deepfake pornography as emerging forms of online sexual harassment and abuse",
+      "How is cyberbullying defined and which behaviors does it include among adolescents and young people?",
+      "Gendered cyberhate and online abuse of feminists as violence against women and as workplace harassment",
+      "Online hate speech and cyberhate: definitions, forms, and distinction from harassment and trolling"
+    ],
+    "question": "What are the different forms of cyber harassment?",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/what-are-the-different-forms-b2f30e4f"
+  },
+  "/what-are-the-main-challenges-2bf13045": {
+    "answered_at_utc": "2027-01-02T08:20:46.477Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.3390/en13246578",
+        "title": "A Case Study on Power Quality in a Virtual Power Plant: Long Term Assessment and Global Index Application",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/upec55022.2022.9917850",
+        "title": "A Survey of VPP Influence on Power Quality",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/appeec.2018.8566392",
+        "title": "Evaluation of Flicker Measurement in Grid-connected Wind Turbine",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/tec.2013.2256425",
+        "title": "Impact of Distributed Wind Generators Reactive Power Behavior on Flicker Severity",
+        "year": 2013
+      },
+      {
+        "doi": "10.1109/aupec.2018.8758049",
+        "title": "Consideration of the Cumulative Flicker Effects of Multiple Pieces of Energy Producing Equipment",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/pes.2009.5275892",
+        "title": "Flicker emission assessments and a new method based on RMS measurements",
+        "year": 2009
+      },
+      {
+        "doi": "10.1109/ptc.2001.964612",
+        "title": "Voltage dips cause problems with digital flickermeters",
+        "year": null
+      },
+      {
+        "doi": "10.1016/j.epsr.2013.09.005",
+        "title": "Flicker characteristics of efficient lighting assessed by the IEC flickermeter",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.ijepes.2014.06.039",
+        "title": "Experimental study of the response of efficient lighting technologies to complex voltage fluctuations",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.epsr.2017.02.002",
+        "title": "Estimation of P st indicator value for a simultaneous influence of two disturbing loads",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/tim.2017.2687538",
+        "title": "Estimation of Pst indicator values on the basis of voltage fluctuation indices",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/ieecon.2017.8075791",
+        "title": "An evaluation of voltage variation and flicker severity in micro grid",
+        "year": 2017
+      },
+      {
+        "doi": "10.23919/cjee.2018.8606785",
+        "title": "Using inverter-based renewable generators to improve the grid power quality—A review",
+        "year": 2018
+      },
+      {
+        "doi": "10.1049/el.2014.3824",
+        "title": "Flicker transfer for three‐phase voltage source converter in distribution network",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/mper.2002.4312199",
+        "title": "Propagation of Flicker in Electric Power Networks Due to Wind Energy Conversions Systems",
+        "year": 2002
+      },
+      {
+        "doi": "10.1109/ichqp.2008.4668746",
+        "title": "Integration of distributed generation in the power system - a power quality approach",
+        "year": 2008
+      },
+      {
+        "doi": "10.1109/ccece.2008.4564497",
+        "title": "Effect of distributed generation on voltage flicker in distributed systems: A case study",
+        "year": 2008
+      }
+    ],
+    "queries": [
+      "Power quality challenges of virtual power plants voltage flicker measurement",
+      "Flickermeter IEC 61000-4-15 measurement limitations for non-stationary voltage fluctuations from wind turbines and PV inverters",
+      "Flicker summation law and aggregation of multiple flicker sources in distribution networks IEC 61000-3-7",
+      "Voltage dips and rapid voltage changes cause errors in digital flickermeter Pst measurement",
+      "flicker emission of battery energy storage systems and photovoltaic inverters in weak distribution networks",
+      "flicker response of LED lamps to voltage fluctuation compared to incandescent lamp IEC flickermeter weighting",
+      "assessment of non-stationary and intermittent voltage fluctuations flicker Pst aggregation method for fluctuating generation",
+      "flicker and voltage fluctuation caused by inverter control in microgrids and virtual power plants power quality impact assessment",
+      "review of voltage fluctuation and flicker assessment indices limitations of Pst and Plt in modern power systems with distributed generation"
+    ],
+    "question": "What are the main challenges of virtual power plants for power quality, especially voltage flicker Pst measurement?",
+    "topics": [
+      "Physics",
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/what-are-the-main-challenges-2bf13045"
   },
   "/what-are-the-most-current-14ef7ff0": {
     "answered_at_utc": "2027-01-02T00:10:34.413Z",
@@ -1522,6 +4291,295 @@
     ],
     "url": "https://sci-bot.ru/what-are-the-most-current-14ef7ff0"
   },
+  "/what-cyber-and-cyber-physical-23df8a6c": {
+    "answered_at_utc": "2027-01-02T04:29:41.618Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.4108/eai.15-10-2018.155856",
+        "title": "Threats, Countermeasures and Attribution of Cyber Attacks on Critical Infrastructures",
+        "year": 2018
+      },
+      {
+        "doi": "10.4236/jpee.2015.34012",
+        "title": "Analysis of Causes and Actual Events on Electric Power Infrastructure Impacted by Cyber Attack",
+        "year": 2015
+      },
+      {
+        "doi": "10.1061/(asce)ee.1943-7870.0001686",
+        "title": "A Review of Cybersecurity Incidents in the Water Sector",
+        "year": 2020
+      },
+      {
+        "doi": "10.23919/cycon.2018.8405008",
+        "title": "Rethinking the data wheel: Automating open-access, public data on cyber conflict",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/19393555.2025.2502560",
+        "title": "Cyber warfare in the digital ecosystem mobile networks and attack-defense strategies for critical infrastructure",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/sami63904.2025.10883298",
+        "title": "Cybersecurity Challenges in the Power Sector: Analysing Attacks on Electrical Grids and Substations",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/icmt58149.2023.10171308",
+        "title": "Industroyer cyber-attacks on Ukraine's critical infrastructure",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.ijcip.2021.100464",
+        "title": "Looking back to look forward: Lessons learnt from cyber-attacks on Industrial Control Systems",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/sieds61124.2024.10534706",
+        "title": "Cyber Threat Modeling for Water and Wastewater Systems: Contextualizing STRIDE and DREAD with the Current Cyber Threat Landscape",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/19445571.2024.2417541",
+        "title": "The cyber dimension of the Russia–Ukraine war",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/mc.2024.3404568",
+        "title": "Russian Cyber Onslaught Was Blunted by Ukrainian Cyber Resilience, Not Merely Security",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/mc.2017.201",
+        "title": "DDoS in the IoT: Mirai and Other Botnets",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/ecai46879.2019.9042079",
+        "title": "Threat classification in current Communication Infrastructures",
+        "year": 2019
+      },
+      {
+        "doi": "10.1080/15567249.2025.2516445",
+        "title": "Cyber-attack TTP analysis for EPES systems",
+        "year": 2025
+      },
+      {
+        "doi": "10.3390/w13010081",
+        "title": "A Systematic Review of the State of Cyber-Security in Water Systems",
+        "year": 2021
+      },
+      {
+        "doi": "10.1007/978-981-97-6976-6_3",
+        "title": "A Comprehensive Survey on Cyberattacks in Smart Grid Networks",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/s1353-4858(18)30106-5",
+        "title": "Triton blamed on Russia",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/s1353-4858(19)30079-0",
+        "title": "China attacks major tech firms",
+        "year": 2019
+      }
+    ],
+    "queries": [
+      "Documented cyber-physical attacks on electric power grids and attribution to threat actors",
+      "Cyberattacks on water utilities and wastewater treatment plants incident analysis",
+      "Cyberattacks on telecommunications networks and internet service providers documented incidents and threat actors",
+      "Ukraine power grid cyberattacks 2015 2016 BlackEnergy Industroyer attribution Sandworm",
+      "Salt Typhoon and Chinese state-sponsored cyber campaigns against telecommunications providers",
+      "AcidRain wiper attack on Viasat satellite communication network Ukraine 2022 attribution",
+      "Review of real-world cyber attacks on critical infrastructure sectors lessons learned empirical dataset",
+      "Oldsmar water treatment plant cyberattack attempt to increase sodium hydroxide 2021",
+      "Kyivstar cyberattack December 2023 destruction of Ukrainian telecommunications operator infrastructure Sandworm",
+      "threat landscape of telecommunication sector cyber incidents router outages Mirai Deutsche Telekom TalkTalk",
+      "Triton malware attack on safety instrumented systems petrochemical plant attribution",
+      "Volt Typhoon pre-positioning Chinese state-sponsored actors in US critical infrastructure living off the land",
+      "Iranian-affiliated CyberAv3ngers attacks on Unitronics PLCs at water utilities 2023 attribution IRGC",
+      "ransomware attacks on critical infrastructure water utilities municipalities empirical study of incidents",
+      "Cloud Hopper APT10 managed service provider supply chain cyber espionage telecommunications attribution China",
+      "Chinese hackers breach US telecom networks lawful interception systems 2024 national security implications",
+      "survey of real-world cyber incidents affecting power systems and outages worldwide since 2010",
+      "emerging cyber threats to critical infrastructure in 2024 and 2025 targeting water and energy utilities"
+    ],
+    "question": "What cyber and cyber-physical incidents affecting electricity, water, and telecommunications services were documented between 2010 and 2026, and to whom were they attributed?",
+    "topics": [
+      "Computer science",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/what-cyber-and-cyber-physical-23df8a6c"
+  },
+  "/what-entry-points-tactics-and-edf7d9e9": {
+    "answered_at_utc": "2027-01-02T06:36:28.253Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.ijcip.2021.100464",
+        "title": "Looking back to look forward: Lessons learnt from cyber-attacks on Industrial Control Systems",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.comcom.2020.03.007",
+        "title": "Industrial Control Systems: Cyberattack trends and countermeasures",
+        "year": 2020
+      },
+      {
+        "doi": "10.1109/ains.2017.8270432",
+        "title": "Two decades of SCADA exploitation: A brief history",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/csce60160.2023.00401",
+        "title": "Attack Vectors Against ICS: A Survey",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/bigdata59044.2023.10386468",
+        "title": "Analyzing Threat Vectors in ICS Cyberattacks",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/ccncps66785.2025.11135791",
+        "title": "Comprehensive Study of ICS Malware Attacks & Prioritizing Critical Defenses Using MITRE ATT&CK",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/eurospw59978.2023.00042",
+        "title": "From Tactics to Techniques: A Systematic Attack Modeling for Advanced Persistent Threats in Industrial Control Systems",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.ress.2021.107485",
+        "title": "Analysis of Cybersecurity-related Incidents in the Process Industry",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/eurospw61312.2024.00021",
+        "title": "Attacking Operational Technology Without Specialized Knowledge: The Unspecialized OT Threat Actor Profile",
+        "year": 2024
+      },
+      {
+        "doi": "10.1145/3558006",
+        "title": "The Evolving Menace of Ransomware: A Comparative Analysis of Pre-pandemic and Mid-pandemic Attacks",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/etfa46521.2020.9212128",
+        "title": "An Analysis of Black Energy 3, Crashoverride, and Trisis, Three Malware Approaches Targeting Operational Technology Systems",
+        "year": 2020
+      },
+      {
+        "doi": "10.1145/3457388.3458868",
+        "title": "A threat model method for ICS malware",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/access.2023.3344680",
+        "title": "Analysis and Characterization of Cyber Threats Leveraging the MITRE ATT&CK Database",
+        "year": 2024
+      },
+      {
+        "doi": "10.1145/3474718.3474722",
+        "title": "Probabilistic Attack Sequence Generation and Execution Based on MITRE ATT&CK for ICS Datasets",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "How have attacks on industrial control systems evolved in terms of initial access vectors according to MITRE ATT&CK for ICS?",
+      "Mapping real-world industrial cyberattacks to MITRE ATT&CK for ICS tactics and techniques",
+      "Triton malware safety instrumented system attack analysis initial access IT network to OT pivot",
+      "Systematic analysis of ICS cyber incidents: initial access, tactics and techniques, and shift towards cyber-physical process manipulation",
+      "Evolution of initial access in operational technology attacks from USB drives and spear-phishing to internet-facing device exploitation and ransomware",
+      "Comparative technical analysis of ICS malware Stuxnet BlackEnergy Industroyer Triton manipulation of physical process and PLC control logic",
+      "Statistical analysis of MITRE ATT&CK for ICS techniques used in real attack campaigns and datasets over time"
+    ],
+    "question": "What entry points, tactics, and techniques did attackers use, according to MITRE ATT&CK for ICS, and how have they changed over time?\n\n2.1 What was the initial access vector?\n2.2 Which tactics, techniques, and malware were reported?\n2.3 Which systems were compromised (IT, OT, SCADA, PLC, or communication networks)?\n2.4 Did the attack remain in the digital domain or manipulate physical processes?",
+    "topics": [
+      "Computer science"
+    ],
+    "url": "https://sci-bot.ru/what-entry-points-tactics-and-edf7d9e9"
+  },
+  "/what-is-cyber-harassment-1e27fca6": {
+    "answered_at_utc": "2027-01-02T07:29:55.823Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.3390/soc5020245",
+        "title": "Cyberbullying or Cyber Aggression?: A Review of Existing Definitions of Cyber-Based Peer-to-Peer Aggression",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/17440572.2025.2554863",
+        "title": "Exploring adult cyber-harassment: key predictors of victimisation",
+        "year": 2025
+      },
+      {
+        "doi": "10.1177/1524838016650189",
+        "title": "Technology-Facilitated Sexual Violence: A Literature Review of Empirical Research",
+        "year": 2016
+      },
+      {
+        "doi": "10.1177/1077801219880959",
+        "title": "Cyber Sexual Harassment: A Summary of Current Measures and Implications for Future Research",
+        "year": 2019
+      },
+      {
+        "doi": "10.1089/cyber.2020.0253",
+        "title": "Cyber Stalking, Cyber Harassment, and Adult Mental Health: A Systematic Review",
+        "year": 2021
+      },
+      {
+        "doi": "10.1080/21670811.2020.1811743",
+        "title": "Online Harassment and Its Implications for the Journalist–Audience Relationship",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/09649060600973772",
+        "title": "Cyber‐bullying and Harassment of Teenagers: The Legal Response",
+        "year": 2006
+      },
+      {
+        "doi": "10.1375/ajgc.20.2.143",
+        "title": "Cyber-Aggression: Definition and Concept of Cyberbullying",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.cobeha.2022.101152",
+        "title": "The current status of Cyberbullying research: a short review of the literature",
+        "year": 2022
+      },
+      {
+        "doi": "10.1007/s42380-022-00154-6",
+        "title": "Is Cyberbullying An Extension of Traditional Bullying or a Unique Phenomenon? A Longitudinal Investigation Among College Students",
+        "year": 2022
+      },
+      {
+        "doi": "10.1177/1461444818810026",
+        "title": "‘We always torment different people, so by definition, we are no bullies’: The problem of definitions in cyberbullying research",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "What is cyber harassment and how is it defined and conceptualized in research literature?",
+      "Technology-facilitated sexual violence and gendered online harassment: prevalence and harms",
+      "Prevalence and psychological consequences of online harassment among adults: depression anxiety and stress",
+      "Legal definitions and criminal law responses to cyber harassment and online abuse",
+      "Online disinhibition effect and anonymity as explanations for hostile online behaviour"
+    ],
+    "question": "what is cyber harassment",
+    "topics": [
+      "Law",
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/what-is-cyber-harassment-1e27fca6"
+  },
   "/what-is-known-about-fibromyalgia-cc1947a5": {
     "answered_at_utc": "2027-01-01T22:15:44.440Z",
     "first_seen_utc": "2027-01-02T01:40:11Z",
@@ -1603,6 +4661,336 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/what-is-known-about-fibromyalgia-cc1947a5"
+  },
+  "/what-is-the-doi-for-855af936": {
+    "answered_at_utc": "2027-01-02T03:29:10.849Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1353/jhi.2014.0015",
+        "title": "Definition, Division, and Difference in Machiavelli’s Political Philosophy",
+        "year": 2014
+      },
+      {
+        "doi": "10.1353/mln.2014.0006",
+        "title": "The Enemy at Home: Fratricide and Civil Strife in Machiavelli’s Thought",
+        "year": 2014
+      },
+      {
+        "doi": "10.1017/s0034670520000601",
+        "title": "Machiavelli's Principio: Political Renewal and Innovation in the Discourses on Livy",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/17440570903248155",
+        "title": "Machiavelli and the Gracchi: prudence, violence and redistribution",
+        "year": 2009
+      },
+      {
+        "doi": "10.1017/s002238161100051x",
+        "title": "Sin City: Augustine and Machiavelli’s Reordering of Rome",
+        "year": 2011
+      },
+      {
+        "doi": "10.1093/ehr/cem351",
+        "title": "Machiavelli's Hybrid Republicanism",
+        "year": 2007
+      },
+      {
+        "doi": "10.1086/689975",
+        "title": "Inequality andTumultiin Machiavelli’s Aristocratic Republics",
+        "year": 2017
+      },
+      {
+        "doi": "10.1017/s0034670512000757",
+        "title": "The Many and the Few: On Machiavelli's “Democratic Moment”",
+        "year": 2012
+      },
+      {
+        "doi": "10.1080/10848770.2025.2540652",
+        "title": "Machiavelli on Dictatorial Authority in Civil Conflicts",
+        "year": 2025
+      },
+      {
+        "doi": "10.1017/s0022381613000030",
+        "title": "The Virtues of Republican Citizenship in Machiavelli’sDiscourses on Livy",
+        "year": 2013
+      }
+    ],
+    "queries": [
+      "Reduction and the Praise of Disunion in Machiavelli's Discourses",
+      "Machiavelli Discourses praise of disunion reduction of Rome to its beginnings renewal",
+      "Machiavelli praises disunion and conflict between senate and plebs as cause of Roman liberty and greatness",
+      "Machiavelli's concept of reduction to beginnings ridurre renewal of republics through internal disunion and terror",
+      "the praise of disunion in Machiavelli's Discourses chapter",
+      "essays on Machiavelli's Discourses on Livy: reduction of cities and disunion as a source of Roman greatness",
+      "Machiavelli's praise of disunion",
+      "How does Machiavelli's praise of disunion serve the reduction and renewal of the Roman republic?",
+      "Machiavelli's theory of reduction and the praise of disunion as two sides of republican liberty in the Discourses on Livy"
+    ],
+    "question": "What is the DOI for the paper \"Reduction and the Praise of Disunion in Machiavelli's Discourses\"?",
+    "topics": [
+      "Literature",
+      "History"
+    ],
+    "url": "https://sci-bot.ru/what-is-the-doi-for-855af936"
+  },
+  "/what-physical-operational-economic-and-ba40002e": {
+    "answered_at_utc": "2027-01-02T07:39:02.486Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1186/s42400-021-00071-z",
+        "title": "Cascading effects of cyber-attacks on interconnected critical infrastructure",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/cpre.2017.8090056",
+        "title": "Ukraine cyber-induced power outage: Analysis and practical mitigation strategies",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/mc.2024.3404568",
+        "title": "Russian Cyber Onslaught Was Blunted by Ukrainian Cyber Resilience, Not Merely Security",
+        "year": 2024
+      },
+      {
+        "doi": "10.1111/risa.13291",
+        "title": "Stochastic Counterfactual Risk Analysis for the Vulnerability Assessment of Cyber‐Physical Attacks on Electricity Distribution Infrastructure Networks",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.jfineco.2022.12.002",
+        "title": "Pirates without borders: The propagation of cyberattacks through firms’ supply chains",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/icmt58149.2023.10171308",
+        "title": "Industroyer cyber-attacks on Ukraine's critical infrastructure",
+        "year": 2023
+      },
+      {
+        "doi": "10.1109/ccgridw59191.2023.00017",
+        "title": "A Review of Colonial Pipeline Ransomware Attack",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/jrh.12834",
+        "title": "What happens to rural hospitals during a ransomware attack? Evidence from Medicare data",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/access.2023.3317695",
+        "title": "Cyber Attacks on Power Grids: Causes and Propagation of Cascading Failures",
+        "year": 2023
+      },
+      {
+        "doi": "10.18278/jcip.3.1.3",
+        "title": "Preserving Ukraine's Electric Grid During the Russian Invasion",
+        "year": 2022
+      },
+      {
+        "doi": "10.1109/wsc.2018.8632318",
+        "title": "CYBER RISK OF COORDINATED ATTACKS IN CRITICAL INFRASTRUCTURES",
+        "year": 2018
+      }
+    ],
+    "queries": [
+      "Cascading impacts of cyberattacks on power grid and interdependent critical infrastructure services",
+      "How long did the power outage last and how many customers were affected during the 2015 and 2016 cyber attacks on the Ukrainian electricity grid",
+      "Kyivstar cyberattack December 2023 disruption of mobile telecommunications and cascading effects on banking and air raid alerts in Ukraine",
+      "Colonial Pipeline ransomware attack 2021 impact on fuel supply, panic buying, and economic costs",
+      "Viasat KA-SAT AcidRain wiper attack impact on satellite modems and remote monitoring of wind turbines in Germany",
+      "NotPetya wiper malware 2017 global economic losses and disruption of shipping ports and logistics supply chains",
+      "Industroyer Crash Override attack on Kyiv transmission substation December 2016 power outage duration and load lost",
+      "Ransomware attack on a fuel pipeline operator forced shutdown, causing gasoline shortages and a state of emergency",
+      "Ransomware attack on hospitals disrupted clinical services and threatened patient safety, cancellations of operations",
+      "Modelling interdependencies and cascading failures across electricity, telecommunications, water and transport networks during infrastructure disruptions",
+      "Russian strikes and cyberattacks on Ukraine's energy infrastructure in 2022 and 2023 disrupted electricity, heating and water supply to civilians",
+      "Cyberattack on a mobile network operator disrupted payment terminals, banking services and emergency alert systems for millions of subscribers"
+    ],
+    "question": "What physical, operational, economic, and social impacts did these attacks cause, and how did failures propagate from one service to another?\n\n3.1 What damage or service disruption was reported?\n3.2 How long did it last, and how many users were affected?\n3.3 Which other services were affected, and through what dependency?",
+    "topics": [
+      "Computer science",
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/what-physical-operational-economic-and-ba40002e"
+  },
+  "/what-sets-high-achievers-apart-dee5d58f": {
+    "answered_at_utc": "2027-01-02T05:20:01.980Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.lindif.2022.102212",
+        "title": "Identification and characterization of high-achieving student subgroups using two methodological approaches: The role of different achievement indicators and motivational-affective characteristics",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.intell.2013.04.001",
+        "title": "Deliberate practice: Is that all it takes to become an expert?",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.cedpsych.2018.02.004",
+        "title": "Does students’ grit predict their school achievement above and beyond their personality, motivation, and engagement?",
+        "year": 2018
+      },
+      {
+        "doi": "10.3389/fpsyg.2019.01927",
+        "title": "Understanding High Achievement: The Case for Eminence",
+        "year": 2019
+      },
+      {
+        "doi": "10.1146/annurev.soc.32.061604.123127",
+        "title": "Cumulative Advantage as a Mechanism for Inequality: A Review of Theoretical and Empirical Developments",
+        "year": 2006
+      },
+      {
+        "doi": "10.1126/science.adt7790",
+        "title": "Recent discoveries on the acquisition of the highest levels of human performance",
+        "year": 2025
+      },
+      {
+        "doi": "10.3389/fpsyg.2019.02804",
+        "title": "Environmental Factors and Personal Characteristics Interact to Yield High Performance in Domains",
+        "year": 2019
+      },
+      {
+        "doi": "10.1123/tsp.24.1.52",
+        "title": "The Role of Psychological Characteristics in Facilitating the Pathway to Elite Performance Part 1: Identifying Mental Skills and Behaviors",
+        "year": 2010
+      },
+      {
+        "doi": "10.1016/j.paid.2023.112108",
+        "title": "Personality and management level: Traits that get you to the top",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/j.1467-9280.2006.01685.x",
+        "title": "Tracking Exceptional Human Capital Over Two Decades",
+        "year": 2006
+      },
+      {
+        "doi": "10.1111/jopy.12810",
+        "title": "Personality, intelligence, and academic achievement: Charting their developmental interplay",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/apps.12038",
+        "title": "Cognitive versus Non‐Cognitive Individual Differences and the Dynamics of Career Success",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "What psychological traits and behaviors distinguish high achievers from average performers?",
+      "Does deliberate practice explain individual differences in expert performance and achievement?",
+      "How do grit and conscientiousness predict high achievement beyond intelligence?",
+      "What distinguishes exceptional achievers from high-ability individuals who do not reach eminence?",
+      "What role do opportunity, socioeconomic status, and accumulated advantage play in producing high achievers?",
+      "How do early advantages and cumulative advantage lead to disproportionate success and eminence in science and other domains?",
+      "What developmental pathways and early environments characterize elite performers across domains?",
+      "What psychological characteristics of developing excellence distinguish elite performers from less successful peers?",
+      "How does early cognitive ability predict later exceptional achievement in longitudinal talent searches?",
+      "How do Big Five personality traits and intelligence jointly predict academic achievement?",
+      "What cognitive and personality factors predict career success and attainment of top positions?"
+    ],
+    "question": "what sets high achievers apart",
+    "topics": [
+      "Psychology",
+      "Education"
+    ],
+    "url": "https://sci-bot.ru/what-sets-high-achievers-apart-dee5d58f"
+  },
+  "/what-task-related-meg-research-8dfa447d": {
+    "answered_at_utc": "2027-01-02T04:08:29.805Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.neuroimage.2016.08.061",
+        "title": "Measurement of dynamic task related functional networks using MEG",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.nicl.2013.05.003",
+        "title": "Cognition in MS correlates with resting-state oscillatory brain activity: An explorative MEG source-space study",
+        "year": 2013
+      },
+      {
+        "doi": "10.1002/hbm.23531",
+        "title": "Abnormal task driven neural oscillations in multiple sclerosis: A visuomotor MEG study",
+        "year": 2017
+      },
+      {
+        "doi": "10.1002/hbm.25299",
+        "title": "The role of hippocampal theta oscillations in working memory impairment in multiple sclerosis",
+        "year": 2020
+      },
+      {
+        "doi": "10.1038/s41598-020-66279-0",
+        "title": "Frontoparietal connectivity correlates with working memory performance in multiple sclerosis",
+        "year": 2020
+      },
+      {
+        "doi": "10.1097/wnp.0b013e3182121743",
+        "title": "Brain Activity Patterns in Stable and Progressive Mild Cognitive Impairment During Working Memory as Evidenced by Magnetoencephalography",
+        "year": 2011
+      },
+      {
+        "doi": "10.1097/01.wnr.0000230506.32726.be",
+        "title": "Language lateralization in magnetoencephalography: two tasks to investigate hemispheric dominance",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/j.neuroimage.2018.09.022",
+        "title": "Load modulates the alpha and beta oscillatory dynamics serving verbal working memory",
+        "year": 2019
+      },
+      {
+        "doi": "10.1002/hbm.24955",
+        "title": "Spatiotemporal and spectral dynamics of multi‐item working memory as revealed by the n‐back task using MEG",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.ijpsycho.2012.08.011",
+        "title": "Efficiency at rest: Magnetoencephalographic resting-state connectivity and individual differences in verbal working memory",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/j.brainres.2015.12.006",
+        "title": "Recurrence of task set-related MEG signal patterns during auditory working memory",
+        "year": 2016
+      }
+    ],
+    "queries": [
+      "magnetoencephalography study of working memory using the Paced Auditory Serial Addition Test in multiple sclerosis",
+      "magnetoencephalography (MEG) investigation of working memory and executive function network in multiple sclerosis patients performing cognitive tasks",
+      "MEG study of word association and verbal fluency task measuring executive function brain oscillations",
+      "task-related magnetoencephalography oscillatory activity during cognitive tasks in patients with multiple sclerosis",
+      "magnetoencephalography digit span verbal working memory load task activation in frontal and parietal cortex",
+      "Paced Auditory Serial Addition Test performance and magnetoencephalography induced gamma oscillatory response",
+      "magnetoencephalography of cognitive fatigue and working memory performance in multiple sclerosis during a demanding task",
+      "magnetoencephalography event-related fields during a battery of working memory and executive tasks including verbal fluency and serial addition in clinical populations",
+      "theta and alpha oscillations measured with MEG during a working memory task in multiple sclerosis patients compared with healthy controls",
+      "review of magnetoencephalography findings in multiple sclerosis cognitive dysfunction task-based paradigms",
+      "neuromagnetic brain responses recorded during a serial addition task requiring working memory and attention",
+      "magnetoencephalography during verbal fluency and word generation tasks: spatiotemporal brain dynamics of language and executive control",
+      "magnetoencephalography study of response inhibition and executive control during Go/No-go and Stroop tasks in frontal cortex",
+      "magnetoencephalography n-back task in healthy subjects theta power prefrontal hippocampus M300 working memory network",
+      "magnetoencephalography during a word association task probing semantic memory retrieval and executive search",
+      "magnetoencephalographic investigation of executive function using Stroop interference and set-shifting tasks frontal midline theta",
+      "magnetoencephalography of phonological working memory rehearsal and subvocal articulatory loop during digit span",
+      "magnetoencephalographic P300 oddball task latency and amplitude in multiple sclerosis relation to cognition"
+    ],
+    "question": "What task-related MEG  research was conducted assessing working memory and executive functions? Tasks like PASAT, Digit Rehearsal and Word Assossiation tasks.",
+    "topics": [
+      "Neuroscience",
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/what-task-related-meg-research-8dfa447d"
   },
   "/where-to-request-papers-from-54e561ca": {
     "answered_at_utc": "2027-01-01T23:35:31.757Z",
@@ -1696,5 +5084,188 @@
       "Education"
     ],
     "url": "https://sci-bot.ru/where-to-request-papers-from-54e561ca"
+  },
+  "/which-indicators-best-predict-systemic-ac2f479e": {
+    "answered_at_utc": "2027-01-02T07:22:02.020Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1111/infi.12367",
+        "title": "Predicting banking crises based on credit, housing and capital booms",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.jfs.2019.100693",
+        "title": "Does machine learning help us predict banking crises?",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.ijforecast.2013.10.002",
+        "title": "Evaluating early warning indicators of banking crises: Satisfying policy requirements",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.jinteco.2023.103773",
+        "title": "Credit growth, the yield curve and financial crisis prediction: Evidence from a machine learning approach",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.rfe.2014.12.002",
+        "title": "Leading indicators of systemic banking crises: Finland in a panel of EU countries",
+        "year": 2015
+      },
+      {
+        "doi": "10.1016/j.jbankfin.2021.106196",
+        "title": "Early warning or too late? A (pseudo-)real-time identification of leading indicators of financial stress",
+        "year": 2022
+      },
+      {
+        "doi": "10.1016/j.jfs.2014.07.001",
+        "title": "Banking, debt, and currency crises in developed countries: Stylized facts and early warning indicators",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.euroecorev.2015.04.004",
+        "title": "Did established Early Warning Signals predict the 2008 crises?",
+        "year": 2016
+      },
+      {
+        "doi": "10.1111/1475-4932.12721",
+        "title": "Towards Better Banking Crisis Prediction: Could an Automatic Variable Selection Process Improve the Performance?*",
+        "year": 2023
+      },
+      {
+        "doi": "10.1080/13504851.2014.946174",
+        "title": "Countercyclical capital buffers: credit-to-GDP ratio versus credit growth",
+        "year": 2014
+      },
+      {
+        "doi": "10.1002/ijfe.1489",
+        "title": "THE CREDIT‐TO‐GDP GAP AND COMPLEMENTARY INDICATORS FOR MACROPRUDENTIAL POLICY: EVIDENCE FROM THE UK",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "Which early warning indicators best predict systemic banking crises in advanced economies: credit growth, credit-to-GDP gap, house prices, or the yield curve slope?",
+      "Does the term spread or yield curve slope help predict banking crises and recessions compared with credit growth indicators?",
+      "Critique of the credit-to-GDP gap as an early warning indicator: real-time unreliability versus credit growth in advanced economies"
+    ],
+    "question": "Which indicators best predict systemic banking crises in advanced economies: credit growth, the credit-to-GDP gap, house prices or the yield curve?",
+    "topics": [
+      "Economics"
+    ],
+    "url": "https://sci-bot.ru/which-indicators-best-predict-systemic-ac2f479e"
+  },
+  "/which-stellarator-geometry-suits-a-d402e522": {
+    "answered_at_utc": "2027-01-02T08:00:54.816Z",
+    "first_seen_utc": "2027-01-02T08:32:28Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1103/physrevlett.133.185101",
+        "title": "Piecewise Omnigenous Stellarators",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.fusengdes.2025.114868",
+        "title": "Stellaris: A high-field quasi-isodynamic stellarator for a prototypical fusion power plant",
+        "year": 2025
+      },
+      {
+        "doi": "10.1103/physrevresearch.6.l042052",
+        "title": "Exploring novel compact quasi-axisymmetric stellarators",
+        "year": 2024
+      },
+      {
+        "doi": "10.1088/0029-5515/40/3y/317",
+        "title": "Design studies of low aspect ratio quasi-omnigenous stellarators",
+        "year": 2000
+      },
+      {
+        "doi": "10.1103/physrevresearch.5.l032030",
+        "title": "Critical gradient turbulence optimization toward a compact stellarator reactor concept",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.fusengdes.2025.114853",
+        "title": "Engineering design and manufacturing of the modular coil system for the quasi-axisymmetric stellarator CFQS-T",
+        "year": 2025
+      },
+      {
+        "doi": "10.1088/0741-3335/32/6/004",
+        "title": "Ultra-simple stellarators",
+        "year": 1990
+      },
+      {
+        "doi": "10.1016/j.fusengdes.2016.06.039",
+        "title": "Design, construction and validation of the UST_1 modular stellarator",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/fusion.2003.1426646",
+        "title": "A compact quasi-axisymmetric stellarator reactor",
+        "year": null
+      },
+      {
+        "doi": "10.1088/0029-5515/50/12/125005",
+        "title": "Modular coils and plasma configurations for quasi-axisymmetric stellarators",
+        "year": 2010
+      },
+      {
+        "doi": "10.1073/pnas.97.15.8211",
+        "title": "Compact stellarators with modular coils",
+        "year": 2000
+      },
+      {
+        "doi": "10.1088/0029-5515/51/1/013004",
+        "title": "New classes of quasi-helically symmetric stellarators",
+        "year": 2010
+      },
+      {
+        "doi": "10.13182/fst04-a558",
+        "title": "QPS Transport Physics Flexibility Using Variable Coil Currents",
+        "year": 2004
+      },
+      {
+        "doi": "10.1088/1741-4326/ab3a64",
+        "title": "A quasi-isodynamic magnetic field generated by helical coils",
+        "year": 2019
+      },
+      {
+        "doi": "10.1103/physrevlett.124.095001",
+        "title": "Stellarators with Permanent Magnets",
+        "year": 2020
+      },
+      {
+        "doi": "10.1088/1741-4326/ab9006",
+        "title": "Designing stellarators using perpendicular permanent magnets",
+        "year": 2020
+      },
+      {
+        "doi": "10.13182/fst95-a30371",
+        "title": "Size Optimization Studies for a Stellarator Reactor",
+        "year": 1995
+      },
+      {
+        "doi": "10.1016/j.fusengdes.2014.04.029",
+        "title": "A Systematic study of modular coil characteristics for 2-field periods quasi-axisymmetric stellarator QAS-LA",
+        "year": 2014
+      }
+    ],
+    "queries": [
+      "Which stellarator magnetic field geometry is best suited for a small-scale fusion device",
+      "compact quasi-axisymmetric stellarator design for fusion at small aspect ratio",
+      "design of a small stellarator fusion neutron source with simple modular coils",
+      "how stellarator aspect ratio and number of field periods affect minimum reactor size and coil complexity",
+      "quasi-isodynamic stellarator with low aspect ratio and few field periods for a compact device",
+      "how many modular coils and field periods are needed for a quasi-isodynamic stellarator and how complex are they",
+      "permanent magnet stellarator with quasi-axisymmetry for small low-cost fusion experiments"
+    ],
+    "question": "Which Stellarator geometry suits a small fusion operation",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/which-stellarator-geometry-suits-a-d402e522"
   }
 }
