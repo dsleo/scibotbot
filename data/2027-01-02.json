@@ -5673,6 +5673,110 @@
     ],
     "url": "https://sci-bot.ru/what-physical-operational-economic-and-ba40002e"
   },
+  "/what-prevention-detection-response-and-3074efa7": {
+    "answered_at_utc": "2027-01-02T09:21:02.476Z",
+    "first_seen_utc": "2027-01-02T09:23:44Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.3390/w13010081",
+        "title": "A Systematic Review of the State of Cyber-Security in Water Systems",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/access.2021.3095713",
+        "title": "A Survey of Cyber-Physical Attacks and Detection Methods in Smart Water Distribution Systems",
+        "year": 2021
+      },
+      {
+        "doi": "10.1109/icnc64010.2025.10993641",
+        "title": "PlantShield: An Automated Response Tool for Critical Infrastructures",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/hase.2016.14",
+        "title": "An Investigation into the Response of a Water Treatment System to Cyber Attacks",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/bigdata.2016.7840763",
+        "title": "Hidden Markov based anomaly detection for water supply systems",
+        "year": 2016
+      },
+      {
+        "doi": "10.1016/j.jwpe.2023.103568",
+        "title": "Deep H2O: Cyber attacks detection in water distribution systems using deep learning",
+        "year": 2023
+      },
+      {
+        "doi": "10.1061/(asce)wr.1943-5452.0001259",
+        "title": "Detecting Cyber-Physical Attacks in Water Distribution Systems: One-Class Classifier Approach",
+        "year": 2020
+      },
+      {
+        "doi": "10.1061/(asce)ee.1943-7870.0001665",
+        "title": "Evaluating Resilience of Water Distribution Networks to Operational Failures from Cyber-Physical Attacks",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.rcns.2025.02.001",
+        "title": "Digital twin-based resilience evaluation and intelligent strategies of smart urban water distribution networks for emergency management",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.robot.2017.12.005",
+        "title": "Design and assessment of an Orthogonal Defense Mechanism for a water treatment facility",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.jwpe.2025.108131",
+        "title": "Safeguarding water distribution systems: Cyber-physical attack detection using rectilinear hybrid belief classifier network",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/1573062x.2023.2174032",
+        "title": "A novel cyber-physical resilience-based strategy for water quality sensor placement in water distribution networks",
+        "year": 2023
+      },
+      {
+        "doi": "10.1061/(asce)ee.1943-7870.0001686",
+        "title": "A Review of Cybersecurity Incidents in the Water Sector",
+        "year": 2020
+      },
+      {
+        "doi": "10.1007/s43995-025-00171-8",
+        "title": "CPAC-Net: deep learning approach for cyber-physical attack classification in secure water treatment data",
+        "year": 2025
+      },
+      {
+        "doi": "10.1111/wej.12340",
+        "title": "Protecting water and wastewater utilities from cyber‐physical threats",
+        "year": 2018
+      },
+      {
+        "doi": "10.1016/j.watres.2025.123719",
+        "title": "Breaking the flow and the bank: Stealthy cyberattacks on water network hydraulics",
+        "year": 2025
+      }
+    ],
+    "queries": [
+      "Survey of cyberattack prevention, detection, response and recovery strategies for water treatment and distribution systems",
+      "attack-resilient control and automated remediation response to cyber attacks in water treatment systems",
+      "anomaly detection deployed at a real water utility SCADA data from operational water distribution network machine learning validation",
+      "software-defined networking moving target defense and encryption to prevent cyber attacks on water industrial control systems",
+      "cyber attack detection in wastewater treatment plants and pumping stations using machine learning intrusion detection",
+      "mitigation and recovery actions to restore water service after cyber-physical attack resilience of water distribution network",
+      "pilot deployment of AI-based intrusion detection at a real water treatment plant operational technology monitoring",
+      "multi-layer defense framework for water treatment plant cyber-physical security with prevention detection response and recovery stages validated on SWaT testbed",
+      "progress and challenges in securing water infrastructure against cyber threats: review of prevention detection response technologies and real-world deployment"
+    ],
+    "question": "What prevention, detection, response, and recovery strategies have been proposed, including those based on artificial intelligence, and which have been validated under real-world conditions?\n\n4.1 What type of defense was proposed, and for which service?\n4.2 Which AI model or algorithm was used, if any?\n4.3 Was it validated through simulation, a testbed, or a real facility?\n4.4 What performance metrics and limitations were reported?",
+    "topics": [
+      "Computer science",
+      "Earth science"
+    ],
+    "url": "https://sci-bot.ru/what-prevention-detection-response-and-3074efa7"
+  },
   "/what-sets-high-achievers-apart-dee5d58f": {
     "answered_at_utc": "2027-01-02T05:20:01.980Z",
     "first_seen_utc": "2027-01-02T08:32:28Z",
