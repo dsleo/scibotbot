@@ -2721,6 +2721,92 @@
     ],
     "url": "https://sci-bot.ru/i-am-a-phd-student-2012f284"
   },
+  "/i-want-to-develop-a-96d9640e": {
+    "answered_at_utc": "2027-01-02T09:08:48.101Z",
+    "first_seen_utc": "2027-01-02T09:14:14Z",
+    "lang": "de",
+    "papers": [
+      {
+        "doi": "10.1109/epe.2015.7309194",
+        "title": "Accurate and computationally efficient modeling of flyback transformer parasitics and their influence on converter losses",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/ecce.2013.6647148",
+        "title": "A primary-side-control quasi-resonant flyback converter with tight output voltage regulation and self-calibrated valley switching",
+        "year": 2013
+      },
+      {
+        "doi": "10.1109/incemic68930.2025.11385939",
+        "title": "Modeling of a Three-Winding Transformer for Resonance Prediction in Flyback Converters",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/tie.2014.2352600",
+        "title": "A Digitally Controlled Soft Valley Change Technique for a Flyback Converter",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/apec.2018.8341098",
+        "title": "Quasi-resonant flyback converter with new valley voltage detection mechanism",
+        "year": 2018
+      },
+      {
+        "doi": "10.1109/ecce58356.2025.11259889",
+        "title": "Investigating the Impact of Transformer Parasitic Capacitance at High Frequencies on ZVS Performance in Ultra-Compact Active Clamp Flyback Converters",
+        "year": 2025
+      },
+      {
+        "doi": "10.1109/apec48139.2024.10509322",
+        "title": "Derivation of an Optimal Winding Configuration for Minimizing the Effect of Winding Capacitances in a Two-winding High-frequency Transformer",
+        "year": 2024
+      },
+      {
+        "doi": "10.1109/tpel.2018.2884937",
+        "title": "A Single-Switched High-Switching-Frequency Quasi-Resonant Flyback Converter",
+        "year": 2019
+      },
+      {
+        "doi": "10.1109/apec.2016.7467897",
+        "title": "New control concept for soft-switching Flyback converters with very high switching frequency",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/ecce.2014.6953767",
+        "title": "Analysis on ringing effect of auxiliary winding in primary side regulated flyback converter",
+        "year": 2014
+      },
+      {
+        "doi": "10.1109/tie.2016.2523931",
+        "title": "Quasi-Resonant (QR) Controller With Adaptive Switching Frequency Reduction Scheme for Flyback Converter",
+        "year": 2016
+      },
+      {
+        "doi": "10.1109/tpel.2016.2597498",
+        "title": "Experimental Extraction of Parasitic Capacitances for High-Frequency Transformers",
+        "year": 2017
+      },
+      {
+        "doi": "10.1109/ecce55643.2024.10861396",
+        "title": "Minimizing Both Leakage Inductance and Winding Capacitance in a 1:1 High-frequency Transformer Using Fully Interleaved and Interposed Winding",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "valley switching quasi-resonant flyback converter design and control",
+      "transformer parasitic capacitance self-resonant frequency effect on flyback converter switching losses",
+      "high frequency parasitic ringing after demagnetization in flyback converter valley detection false triggering",
+      "ZVS flyback using magnetizing inductance resonance negative current valley switching wide input range",
+      "design of high frequency transformer winding arrangement minimizing interwinding capacitance to keep self-resonant frequency above switching frequency",
+      "critical conduction mode flyback converter MHz GaN high frequency switching valley switching efficiency",
+      "active clamp flyback ZVS negative magnetizing current design leakage inductance resonance transition"
+    ],
+    "question": "I want to develop a resonant Valley Switching Flyback That can deal with high self resonance",
+    "topics": [
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/i-want-to-develop-a-96d9640e"
+  },
   "/if-someone-carries-a-gene-d26b13c0": {
     "answered_at_utc": "2027-01-01T22:42:00.534Z",
     "first_seen_utc": "2027-01-02T01:40:11Z",
@@ -2809,6 +2895,106 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/if-someone-carries-a-gene-d26b13c0"
+  },
+  "/improving-loading-of-the-first-bcc62316": {
+    "answered_at_utc": "2027-01-02T09:04:44.262Z",
+    "first_seen_utc": "2027-01-02T09:14:14Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.tetlet.2006.11.071",
+        "title": "A new method for the preparation of 2-chlorotrityl resin and its application to solid-phase peptide synthesis",
+        "year": 2007
+      },
+      {
+        "doi": "10.1002/bip.22710",
+        "title": "Use of the 2‐chlorotrityl chloride resin for microwave‐assisted solid phase peptide synthesis",
+        "year": 2015
+      },
+      {
+        "doi": "10.1021/cc0340729",
+        "title": "Improved Loading and Cleavage Methods for Solid-Phase Synthesis Using Chlorotrityl Resins:  Synthesis and Testing of a Library of 144 Discrete Chemicals as Potential Farnesyltransferase Inhibitors",
+        "year": 2004
+      },
+      {
+        "doi": "10.1111/j.1399-3011.1991.tb00769.x",
+        "title": "2‐Chlorotrityl chloride resin",
+        "year": 1991
+      },
+      {
+        "doi": "10.1021/acs.oprd.8b00335",
+        "title": "Greening the Solid-Phase Peptide Synthesis Process. 2-MeTHF for the Incorporation of the First Amino Acid and Precipitation of Peptides after Global Deprotection",
+        "year": 2018
+      },
+      {
+        "doi": "10.2174/0929867013373192",
+        "title": "The 2-Chlorotrityl Resin a Worthy Addition to the Medicinal Chemists Toolbox",
+        "year": 2001
+      },
+      {
+        "doi": "10.1016/s0040-4039(98)00401-8",
+        "title": "Simple and efficient synthesis of 2-chlorotritylchloride resin",
+        "year": 1998
+      },
+      {
+        "doi": "10.1039/c8re00318a",
+        "title": "A continuous flow protocol to generate, regenerate, load, and recycle chlorotrityl functionalised resins",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.bioorg.2011.01.001",
+        "title": "Solid-phase peptide synthesis in highly loaded conditions",
+        "year": 2011
+      },
+      {
+        "doi": "10.1007/s10989-008-9123-6",
+        "title": "Microwave-assisted Solid Phase Peptide Synthesis on High Loaded Resins",
+        "year": 2008
+      },
+      {
+        "doi": "10.1007/s00726-023-03309-x",
+        "title": "Optimizing the synthesis of dimeric peptides: influence of the reaction medium and effects that modulate kinetics and reaction yield",
+        "year": 2023
+      },
+      {
+        "doi": "10.1038/s41893-025-01761-z",
+        "title": "Water-based coupling of amino acids for sustainable solid-phase peptide synthesis",
+        "year": 2026
+      },
+      {
+        "doi": "10.1039/d0gc00834f",
+        "title": "Cleaving protected peptides from 2-chlorotrityl chloride resin. Moving away from dichloromethane",
+        "year": 2020
+      },
+      {
+        "doi": "10.1021/acscombsci.9b00154",
+        "title": "Calculating Resin Functionalization in Solid-Phase Peptide Synthesis Using a Standardized Method based on Fmoc Determination",
+        "year": 2019
+      },
+      {
+        "doi": "10.1039/d4ra07484j",
+        "title": "Towards green, scalable peptide synthesis: leveraging DEG-crosslinked polystyrene resins to overcome hydrophobicity challenges",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "Optimizing loading of the first amino acid onto 2-chlorotrityl chloride resin for solid-phase peptide synthesis",
+      "Factors affecting the loading efficiency of Fmoc amino acid esterification onto 2-chlorotrityl chloride resin: solvent, base equivalents and resin moisture",
+      "How the degree of substitution of 2-chlorotrityl resin influences crude peptide purity and aggregation in SPPS",
+      "Recycling and reactivation of 2-chlorotrityl chloride resin and quantification of active chloride to improve loading capacity",
+      "Design of experiments optimization of the anchoring of the first Fmoc-amino acid on 2-chlorotrityl chloride resin to maximize substitution level",
+      "Minimizing racemization during anchoring of Fmoc-Cys and Fmoc-His onto chlorotrityl resin while keeping high loading",
+      "Role of trace water and DIPEA stoichiometry in the esterification of 2-chlorotrityl chloride resin with Fmoc amino acids",
+      "Microwave-assisted or sonication-assisted loading of the first amino acid onto chlorotrityl chloride resin to increase substitution level",
+      "Green solvents such as DMSO, sulfolane or Cyrene as replacement for dichloromethane in anchoring Fmoc amino acids to 2-chlorotrityl chloride resin",
+      "Why bulky Fmoc-amino acids such as Fmoc-Arg(Pbf) and Fmoc-Pro load poorly on trityl chloride resin and how to improve their anchoring yield",
+      "Increasing the functionalization degree of chlorotrityl polystyrene resins to obtain higher capacity supports for peptide manufacturing"
+    ],
+    "question": "Improving loading of the first amino acid on 2-Chlorotrityl Chloride (2-CTC) Resin, to get the higher loading percentage",
+    "topics": [
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/improving-loading-of-the-first-bcc62316"
   },
   "/is-there-a-difference-in-6cefefeb": {
     "answered_at_utc": "2027-01-02T03:50:43.233Z",
@@ -2910,6 +3096,80 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/is-there-a-difference-in-6cefefeb"
+  },
+  "/je-suis-recherche-un-article-e98cd24e": {
+    "answered_at_utc": "2027-01-02T09:12:56.293Z",
+    "first_seen_utc": "2027-01-02T09:14:14Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.1080/07391102.1988.10506466",
+        "title": "CCAAT Box Revisited: Bidirectionality, Location and Context",
+        "year": 1988
+      },
+      {
+        "doi": "10.1016/0167-4781(86)90107-7",
+        "title": "Sequence signals in eukaryotic upstream regions",
+        "year": 1986
+      },
+      {
+        "doi": "10.1093/nar/15.16.6643",
+        "title": "An inspection of the domain between putative TATA box and translation start site in 79 plant genes",
+        "year": 1987
+      },
+      {
+        "doi": "10.1186/1471-2105-7-s4-s2",
+        "title": "Frequency distribution of TATA Box and extension sequences on human promoters",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/s0092-8674(04)00205-3",
+        "title": "Identification and Distinct Regulation of Yeast TATA Box-Containing Genes",
+        "year": 2004
+      },
+      {
+        "doi": "10.1016/s0021-9258(17)38599-x",
+        "title": "The structure of two fast-white myosin heavy chain promoters. A comparative study.",
+        "year": 1985
+      },
+      {
+        "doi": "10.1016/0022-2836(90)90223-9",
+        "title": "Weight matrix descriptions of four eukaryotic RNA polymerase II promoter elements derived from 502 unrelated promoter sequences",
+        "year": 1990
+      },
+      {
+        "doi": "10.1101/gad.13.24.3217",
+        "title": "TATA element recognition by the TATA box-binding protein has been conserved throughout evolution",
+        "year": 1999
+      },
+      {
+        "doi": "10.1016/j.biosystems.2005.09.001",
+        "title": "Computational analysis of plant RNA Pol-II promoters",
+        "year": 2006
+      },
+      {
+        "doi": "10.1186/1471-2164-11-166",
+        "title": "TC-motifs at the TATA-box expected position in plant genes: a novel class of motifs involved in the transcription regulation",
+        "year": 2010
+      },
+      {
+        "doi": "10.1002/2211-5463.12166",
+        "title": "<scp>DNA</scp> structural features of eukaryotic <scp>TATA</scp>‐containing and <scp>TATA</scp>‐less promoters",
+        "year": 2017
+      }
+    ],
+    "queries": [
+      "séquences consensus des promoteurs eucaryotes boîte TATA boîte CAAT comparaison de séquences conservées",
+      "analyse comparative de nombreux promoteurs eucaryotes montrant la conservation de la boîte TATA et de la boîte CCAAT chez les vertébrés, les insectes et les plantes",
+      "matrices de poids positionnelles décrivant les éléments de promoteurs de l'ARN polymérase II déduites de plusieurs centaines de séquences de promoteurs non apparentées",
+      "éléments du promoteur central des eucaryotes boîte TATA élément initiateur organisation et conservation au cours de l'évolution"
+    ],
+    "question": "Je suis recherche un article montrant les séquences consensus au niveau des promoteur eucaryotes (Boite TATA, boite CAAT). Le document doit comparer des séquences différentes et montrer que ces séquences sont très concervée. C'est pour un cours, le document doit donc être visuel.",
+    "topics": [
+      "Biomedicine",
+      "Education"
+    ],
+    "url": "https://sci-bot.ru/je-suis-recherche-un-article-e98cd24e"
   },
   "/justification-for-using-a-qualitative-c392368a": {
     "answered_at_utc": "2027-01-02T08:32:29.897Z",
