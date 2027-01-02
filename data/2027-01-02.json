@@ -4129,6 +4129,97 @@
     ],
     "url": "https://sci-bot.ru/quest-ce-quune-enzyme-quel-c8b546e7"
   },
+  "/research-project-ideas-for-swe-7e200947": {
+    "answered_at_utc": "2027-01-02T10:01:30.335Z",
+    "first_seen_utc": "2027-01-02T10:03:49Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/s43586-025-00450-7",
+        "title": "Student-focused strategies for designing successful undergraduate research projects",
+        "year": 2026
+      },
+      {
+        "doi": "10.1109/clei.2017.8226395",
+        "title": "Introducing research practices in software projects for undergraduate students",
+        "year": 2017
+      },
+      {
+        "doi": "10.1007/s10664-024-10602-0",
+        "title": "Towards an understanding of large language models in software engineering tasks",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jss.2025.112441",
+        "title": "Software engineering team project courses with industrial customers: Students’ insights on challenges and lessons learned",
+        "year": 2025
+      },
+      {
+        "doi": "10.1007/s10664-023-10411-x",
+        "title": "What makes a code review useful to OpenDev developers? An empirical investigation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.jss.2020.110817",
+        "title": "A critical review on the evaluation of automated program repair systems",
+        "year": 2021
+      },
+      {
+        "doi": "10.1145/3449249",
+        "title": "The Labor of Maintaining and Scaling Free and Open-Source Software Projects",
+        "year": 2021
+      },
+      {
+        "doi": "10.1145/3430665.3456386",
+        "title": "Bringing Green Software to Computer Science Curriculum: Perspectives from Researchers and Educators",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.infsof.2022.106824",
+        "title": "Ambiguity in user stories: A systematic literature review",
+        "year": 2022
+      },
+      {
+        "doi": "10.1145/2700443",
+        "title": "The case for teaching computer science education research to undergraduates",
+        "year": 2015
+      },
+      {
+        "doi": "10.1109/cseet.2007.40",
+        "title": "Preparing Students for Software Engineering Research",
+        "year": 2007
+      },
+      {
+        "doi": "10.1109/tse.2024.3418191",
+        "title": "Optimization of Automated and Manual Software Tests in Industrial Practice: A Survey and Historical Analysis",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jss.2021.111031",
+        "title": "A software engineering perspective on engineering machine learning systems: State of the art and challenges",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "research project ideas for undergraduate software engineering students",
+      "large language models applied to software engineering tasks such as code generation and automated testing",
+      "capstone projects in software engineering education collaborating with real industry clients and their learning outcomes",
+      "mining software repositories to study code review practices in open source projects",
+      "automated program repair techniques and benchmarks for evaluating bug fixing tools",
+      "open source software sustainability, maintainer burnout and newcomer onboarding challenges",
+      "energy efficiency of software and green software engineering practices for reducing energy consumption",
+      "requirements engineering research on user stories quality ambiguity and automated requirements classification",
+      "course-embedded undergraduate research experiences in computing education and their impact on student learning",
+      "flaky tests and challenges of test automation in continuous integration pipelines",
+      "engineering challenges and technical debt in machine learning enabled software systems"
+    ],
+    "question": "research project ideas for SWE students",
+    "topics": [
+      "Computer science",
+      "Education"
+    ],
+    "url": "https://sci-bot.ru/research-project-ideas-for-swe-7e200947"
+  },
   "/review-the-literature-on-how-26db7eab": {
     "answered_at_utc": "2027-01-02T07:19:15.589Z",
     "first_seen_utc": "2027-01-02T08:32:28Z",
@@ -5279,6 +5370,94 @@
       "Biomedicine"
     ],
     "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-83fa19a9"
+  },
+  "/what-are-some-good-autoimmune-46df1c71": {
+    "answered_at_utc": "2027-01-02T09:56:35.785Z",
+    "first_seen_utc": "2027-01-02T10:03:49Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1038/d41573-025-00061-7",
+        "title": "Trends in the drug target landscape for autoimmune diseases",
+        "year": 2025
+      },
+      {
+        "doi": "10.1038/s41577-026-01318-x",
+        "title": "T cell engagers in autoimmune diseases",
+        "year": 2026
+      },
+      {
+        "doi": "10.1080/19420862.2025.2570748",
+        "title": "Improving dual targeting selectivity in T-cell engagers via synapse-gated and affinity-tuned trispecific antibody design",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/13543784.2025.2511180",
+        "title": "Clinical development of tri-specific antibodies for immune-oncology",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jaut.2022.102873",
+        "title": "B cell-targeted therapies in systemic lupus erythematosus",
+        "year": 2022
+      },
+      {
+        "doi": "10.1093/ecco-jcc/jjaf231.159",
+        "title": "DOP122 Preclinical evaluation of a TL1A × IL-23 bispecific antibody for immune-mediated inflammatory diseases",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/s41584-025-01335-5",
+        "title": "Positive phase II trial of IL-17A–IL-17F-targeting nanobody sonelokimab for PsA",
+        "year": 2025
+      },
+      {
+        "doi": "10.1136/annrheumdis-2017-212127",
+        "title": "Dual IL-17A and IL-17F neutralisation by bimekizumab in psoriatic arthritis: evidence from preclinical experiments and a randomised placebo-controlled clinical trial that IL-17F contributes to human chronic tissue inflammation",
+        "year": 2018
+      },
+      {
+        "doi": "10.1038/s41573-024-00959-8",
+        "title": "Sequential immunotherapy: towards cures for autoimmunity",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.chembiol.2024.07.004",
+        "title": "Therapeutic potential of cis-targeting bispecific antibodies",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.jaci.2025.12.054",
+        "title": "Engineering and Development of a Novel Bispecific Antibody Targeting IL13 and IL31",
+        "year": 2026
+      },
+      {
+        "doi": "10.1038/s41584-024-01201-w",
+        "title": "Antigen-specific immunotherapies for autoimmune disease",
+        "year": 2024
+      },
+      {
+        "doi": "10.1007/s10072-024-07460-5",
+        "title": "Efgartigimod as a novel FcRn inhibitor for autoimmune disease",
+        "year": 2024
+      }
+    ],
+    "queries": [
+      "trispecific antibody therapeutics for autoimmune disease target selection",
+      "multispecific antibody co-targeting IL-17 and TNF or TL1A for synergistic efficacy in rheumatoid arthritis and inflammatory bowel disease",
+      "dual inhibition of BAFF and APRIL in systemic lupus erythematosus with telitacicept and atacicept",
+      "combining TL1A blockade with IL-23 or IL-12 p40 inhibition for inflammatory bowel disease combination therapy",
+      "multispecific biologic simultaneously neutralizing TNF IL-17A and IL-17F or IL-1 for psoriasis and spondyloarthritis",
+      "CD40L CD40 blockade and costimulation pathway inhibition with bispecific antibodies in lupus and Sjogren disease",
+      "FcRn blockade to accelerate clearance of pathogenic autoantibodies in autoimmune disease efgartigimod nipocalimab",
+      "targeting plasmacytoid dendritic cells and type I interferon signalling with anti-BDCA2 and anti-IFNAR1 in systemic lupus erythematosus"
+    ],
+    "question": "What are some good autoimmune disease targets that would be good candidates for developing a trispecific biologic against for therapeutic use?",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/what-are-some-good-autoimmune-46df1c71"
   },
   "/what-are-the-different-forms-b2f30e4f": {
     "answered_at_utc": "2027-01-02T06:23:20.092Z",
