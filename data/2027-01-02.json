@@ -4068,6 +4068,69 @@
     ],
     "url": "https://sci-bot.ru/tu-es-spcialiste-en-sciences-47bff134"
   },
+  "/verify-4-verbatim-claims-from-0ed9cafd": {
+    "answered_at_utc": "2027-01-02T08:48:44.402Z",
+    "first_seen_utc": "2027-01-02T08:53:33Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1126/science.1249484",
+        "title": "Detection of a Recurrent\n                    DNAJB1-PRKACA\n                    Chimeric Transcript in Fibrolamellar Hepatocellular Carcinoma",
+        "year": 2014
+      },
+      {
+        "doi": "10.18632/oncotarget.2712",
+        "title": "The genomic landscape of fibrolamellar hepatocellular carcinoma: whole genome sequencing of ten patients",
+        "year": 2015
+      },
+      {
+        "doi": "10.1073/pnas.1424894112",
+        "title": "Transcriptomic characterization of fibrolamellar hepatocellular carcinoma",
+        "year": 2015
+      },
+      {
+        "doi": "10.1073/pnas.1716483114",
+        "title": "DNAJB1–PRKACA\n                    fusion kinase interacts with β-catenin and the liver regenerative response to drive fibrolamellar hepatocellular carcinoma",
+        "year": 2017
+      },
+      {
+        "doi": "10.1038/modpathol.2015.4",
+        "title": "DNAJB1-PRKACA is specific for fibrolamellar carcinoma",
+        "year": 2015
+      },
+      {
+        "doi": "10.1002/hep.28307",
+        "title": "The DNAJB1‐PRKACA chimera: Candidate biomarker and therapeutic target for fibrolamellar carcinomas",
+        "year": 2015
+      },
+      {
+        "doi": "10.1038/s41467-024-55238-2",
+        "title": "Liver cancer multiomics reveals diverse protein kinase A disruptions convergently produce fibrolamellar hepatocellular carcinoma",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.ymthe.2023.11.012",
+        "title": "GalNAc-conjugated siRNA targeting the DNAJB1-PRKACA fusion junction in fibrolamellar hepatocellular carcinoma",
+        "year": 2024
+      },
+      {
+        "doi": "10.1126/sciadv.adg7038",
+        "title": "Disruption of proteome by an oncogenic fusion kinase alters metabolism in fibrolamellar hepatocellular carcinoma",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "DNAJB1-PRKACA chimeric transcript fibrolamellar hepatocellular carcinoma genomic landscape",
+      "proteomic and transcriptomic profiling of fibrolamellar carcinoma tumors versus adjacent normal liver tissue",
+      "mass spectrometry proteomic analysis of fibrolamellar carcinoma tumor and normal liver tissue identifies differential protein expression",
+      "proteome of fibrolamellar carcinoma differs from adjacent liver measured by TMT and label-free mass spectrometry"
+    ],
+    "question": "Verify 4 verbatim claims from Tomasini et al. (2018, Sci. Rep., doi:10.1038/s41598-017-18956-w; DO NOT open this OA article) against ONLY the cited full texts. Write UNREADABLE IN FULL if a full text is inaccessible; no abstracts. Rate Supported, Partially Supported, or Contradicted with quotes/numbers.\n1. Ref. 4 (Honeyman 2014, doi:10.1126/science.1249484): \"This results in the formation of a chimeric gene, DNAJB1-PRKACA, which combines the first exon of DNAJB1, the heat-shock protein 40 with exons 2 through 10 of PRKACA, a catalytic subunit of protein kinase A [4].\" Check whether Ref. 4 reports fusion of DNAJB1 exon 1 with PRKACA exons 2 through 10 in fibrolamellar carcinoma.\n2. Ref. 5 (Darcy 2015, doi:10.18632/oncotarget.2712): \"However, this chimera is the only detected structural alteration of the genome [5].\" Check whether Ref. 5 reports DNAJB1-PRKACA as the ONLY structural alteration in the genome, or reports other non-recurrent structural variants/SNVs across the 10 patients.\n3. Ref. 6 (Simon 2015, doi:10.1073/pnas.1424894112): \"There are 3500 statistically significant changes in the transcriptome and proteome when comparing the FLC to the adjacent normal tissue [6].\" Check whether Ref. 6 reports 3,500 statistically significant changes in both transcriptome and proteome.\n4. Ref. 7 (Kastenhuber 2017, doi:10.1073/pnas.1716483114): \"Expression of the chimera in mouse liver either by recreating the deletion by CRISPR/Cas9, or expression, in trans, by a transposon is sufficient to produce FLC [7].\" Check whether Ref. 7 generates FLC in mouse liver via both CRISPR/Cas9 deletion and transposon expression in trans.",
+    "topics": [
+      "Biomedicine"
+    ],
+    "url": "https://sci-bot.ru/verify-4-verbatim-claims-from-0ed9cafd"
+  },
   "/verify-4-verbatim-claims-from-519d0984": {
     "answered_at_utc": "2027-01-02T06:40:54.049Z",
     "first_seen_utc": "2027-01-02T08:32:28Z",
