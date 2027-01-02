@@ -958,6 +958,78 @@
     ],
     "url": "https://sci-bot.ru/can-you-give-an-overview-12a5c15d"
   },
+  "/can-you-give-an-overview-ee4d29e5": {
+    "answered_at_utc": "2027-01-02T11:06:21.881Z",
+    "first_seen_utc": "2027-01-02T11:14:16Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1017/s0022481200028462",
+        "title": "Uniqueness, definability and interpolation",
+        "year": 1988
+      },
+      {
+        "doi": "10.1007/s11229-008-9357-z",
+        "title": "The Craig Interpolation Theorem in abstract model theory",
+        "year": 2008
+      },
+      {
+        "doi": "10.1016/0003-4843(70)90003-3",
+        "title": "Generalized interpolation and definability",
+        "year": 1970
+      },
+      {
+        "doi": "10.1007/s11225-007-9043-z",
+        "title": "An Institution-independent Proof of the Beth Definability Theorem",
+        "year": 2007
+      },
+      {
+        "doi": "10.1017/jsl.2021.7",
+        "title": "TWO-VARIABLE LOGIC HAS WEAK, BUT NOT STRONG, BETH DEFINABILITY",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.apal.2005.11.001",
+        "title": "Interpolation and Beth’s property in propositional many-valued logics: A semantic investigation",
+        "year": 2006
+      },
+      {
+        "doi": "10.1007/s11225-019-09867-0",
+        "title": "Interpolation in Extensions of First-Order Logic",
+        "year": 2019
+      },
+      {
+        "doi": "10.2307/2041394",
+        "title": "On the Failure of the Weak Beth Property",
+        "year": 1976
+      },
+      {
+        "doi": "10.1007/s11229-008-9351-5",
+        "title": "The many faces of interpolation",
+        "year": 2008
+      },
+      {
+        "doi": "10.2307/2269873",
+        "title": "On the Craig-Lyndon interpolation theorem",
+        "year": 1968
+      },
+      {
+        "doi": "10.2307/420966",
+        "title": "An Interpolation Theorem",
+        "year": 2000
+      }
+    ],
+    "queries": [
+      "Beth's definability theorem and Craig's interpolation theorem and their connection in first-order logic",
+      "Lyndon interpolation theorem and Robinson consistency theorem relationship to Craig interpolation",
+      "Lyndon's positivity interpolation theorem and its proof via Craig's interpolation for first-order logic"
+    ],
+    "question": "Can you give an overview of major results in the theory of definitions/definability that are connected to Beth's definability theorem and Craig's interpollation theorem, and explain how they are connected?",
+    "topics": [
+      "Mathematics"
+    ],
+    "url": "https://sci-bot.ru/can-you-give-an-overview-ee4d29e5"
+  },
   "/collect-some-good-paper-for-6abafbcd": {
     "answered_at_utc": "2027-01-01T23:48:19.094Z",
     "first_seen_utc": "2027-01-02T01:40:11Z",
@@ -1249,6 +1321,202 @@
       "Economics"
     ],
     "url": "https://sci-bot.ru/conduct-a-systematic-multidisciplinary-synthesis-26cf2b1b"
+  },
+  "/conduct-an-exhaustive-review-of-f0977d1d": {
+    "answered_at_utc": "2027-01-02T11:05:06.199Z",
+    "first_seen_utc": "2027-01-02T11:14:16Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.2307/1936780",
+        "title": "Nitrogen and Lignin Control of Hardwood Leaf Litter Decomposition Dynamics",
+        "year": 1982
+      },
+      {
+        "doi": "10.1016/j.indcrop.2020.112880",
+        "title": "Chemical characterization of tropical ramial and trunk woods and their lignins in view of applications in soil amendments",
+        "year": 2020
+      },
+      {
+        "doi": "10.1017/s0889189300007815",
+        "title": "Soil Improvement Following Addition of Chipped Wood from Twigs",
+        "year": 1998
+      },
+      {
+        "doi": "10.1186/s40490-018-0113-y",
+        "title": "Biomass and root attributes of eight of New Zealand’s most common indigenous evergreen conifer and broadleaved forest species during the first 5 years of establishment",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/0028825x.1995.10410618",
+        "title": "A taxonomic revision of\n                    Carmichaelia\n                    (Fabaceae — Galegeae) in New Zealand (part I)",
+        "year": 1995
+      },
+      {
+        "doi": "10.1080/0028825x.1996.10410680",
+        "title": "A taxonomic revision of\n                    Carmichaelia\n                    (Fabaceae — Galegeae) in New Zealand (part II)",
+        "year": 1996
+      },
+      {
+        "doi": "10.1600/036364411x569589",
+        "title": "Phylogeny and Character Evolution in the New Zealand Endemic Genus Plagianthus (Malveae, Malvaceae)",
+        "year": 2011
+      },
+      {
+        "doi": "10.1080/0028825x.2005.9512973",
+        "title": "Relationships of the New Zealand mountain ribbonwoods\n                    (Hoheria glabrata\n                    and\n                    H. lyallii:\n                    Malvaceae), based on molecular and morphological data",
+        "year": 2005
+      },
+      {
+        "doi": "10.1080/0028825x.1987.10413357",
+        "title": "Ecological studies on\n                    Hoheria glabrata\n                    (Malvaceae) at Arthur's Pass, South Island, New Zealand",
+        "year": 1987
+      },
+      {
+        "doi": "10.1080/0028825x.1986.10409721",
+        "title": "An ecological study of the subalpine tree\n                    Dracophyllum traversii\n                    (Epacridaceae) at arthur's pass, South Island, New Zealand",
+        "year": 1986
+      },
+      {
+        "doi": "10.1080/0028825x.1973.10430291",
+        "title": "Scanning Electron Micrographs of New Zealand Woods 3.\n                    Fuchsia excorticata\n                    (J.R. et G. Forst.) Linn.f.",
+        "year": 1973
+      },
+      {
+        "doi": "10.3390/f11030269",
+        "title": "Post-Fire Resprouting in New Zealand Woody Vegetation: Implications for Restoration",
+        "year": 2020
+      },
+      {
+        "doi": "10.1080/0028825x.1989.10414114",
+        "title": "Wood anatomy of the dicotyledons indigenous to New Zealand 18. Elaeocarpaceae",
+        "year": 1989
+      },
+      {
+        "doi": "10.1080/0028825x.1984.10425253",
+        "title": "A post‐fire succession in the northern Urewera forests North Island, New Zealand",
+        "year": 1984
+      },
+      {
+        "doi": "10.1080/0028825x.1995.10410625",
+        "title": "Wood anatomy of the dicotyledons indigenous to New Zealand. 25. Myrtaceae* — subfam. Myrtoideae (part I)",
+        "year": 1995
+      },
+      {
+        "doi": "10.1080/00480169.1961.33416",
+        "title": "Tutu poisoning in dogs",
+        "year": 1961
+      },
+      {
+        "doi": "10.1021/acs.jnatprod.8b00120",
+        "title": "Glycosides of the Neurotoxin Tutin in Toxic Honeys Are fromCoriaria arboreaPhloem Sap, Not Insect Metabolism",
+        "year": 2018
+      },
+      {
+        "doi": "10.1080/0028825x.1963.10428692",
+        "title": "Note on the occurrence of nodules in the New Zealand species of\n                    Coriaria",
+        "year": 1963
+      },
+      {
+        "doi": "10.1016/s0031-9422(00)84506-9",
+        "title": "Leaf flavonoids and other phenolic glycosides and the taxonomy and phylogeny of fuchsia sect. skinnera (onagraceae)",
+        "year": 1986
+      },
+      {
+        "doi": "10.1080/0028825x.1998.9512546",
+        "title": "An emended circumscription of\n                    Carmichaelia,\n                    with new combinations, a key, and notes on hybrids",
+        "year": 1998
+      },
+      {
+        "doi": "10.1080/0028825x.1996.10410696",
+        "title": "Identification and distribution of the marlborough pink brooms,\n                    Notospartium carmichaeliae\n                    and\n                    N. glabrescens\n                    (Fabaceae — Galegeae), in New Zealand",
+        "year": 1996
+      },
+      {
+        "doi": "10.2307/3235718",
+        "title": "A vegetation zonation from saltmarsh to riverbank in New Zealand",
+        "year": 1990
+      },
+      {
+        "doi": "10.1080/0028825x.1988.10410111",
+        "title": "The use of field transplants in determining environmental tolerance in salt marshes of Otago, New Zealand",
+        "year": 1988
+      },
+      {
+        "doi": "10.1016/j.foreco.2009.08.022",
+        "title": "Deadwood in New Zealand's indigenous forests",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.agee.2025.109740",
+        "title": "Increasing soil organic matter and short-term nitrogen availability by combining ramial chipped wood with a crop rotation starting with sweet potato",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/0028825x.1997.10410164",
+        "title": "Wood anatomy of the\n                    Carmichaelia\n                    (Fabaceae) complex in New Zealand",
+        "year": 1997
+      },
+      {
+        "doi": "10.1016/j.foreco.2023.121094",
+        "title": "Regional variation in deadwood decay of 13 tree species: Effects of climate, soil and forest structure",
+        "year": 2023
+      }
+    ],
+    "queries": [
+      "ramial chipped wood suitability criteria broadleaf hardwood branches diameter lignin nitrogen decomposition",
+      "What are the selection criteria for tree species used to produce ramial chipped wood and how do wood chemistry and branch diameter affect soil improvement?",
+      "original ramial chipped wood research by Lemieux and Chabot on forest species branches diameter less than 7 cm soil fertility",
+      "Wood properties, growth rates and coppicing ability of New Zealand native broadleaf trees and shrubs for biomass production",
+      "Taxonomic revision of Carmichaelia New Zealand broom species synonyms distribution",
+      "Taxonomic revision of Plagianthus and Hoheria New Zealand endemic Malvaceae species synonyms",
+      "Plagianthus regius taxonomic synonyms Urtica regia Hoheria chathamicus nomenclatural history",
+      "Hoheria glabrata and Hoheria lyallii taxonomy morphology distribution New Zealand mountain lacebark",
+      "Hoheria lyallii growth rate wood density coppice regeneration New Zealand mountain ribbonwood",
+      "Dracophyllum traversii taxonomy wood properties growth rate New Zealand mountain neinei",
+      "Fuchsia excorticata tree fuchsia New Zealand ecology growth wood properties regeneration",
+      "Fuchsia excorticata regeneration after disturbance vegetative resprouting growth rates forest understory New Zealand",
+      "Aristotelia serrata wineberry New Zealand wood density growth ecology chemical composition",
+      "Aristotelia serrata wineberry growth rate seedling establishment forest gap coloniser New Zealand",
+      "Aristotelia serrata wood density specific gravity stem branches New Zealand",
+      "Neomyrtus pedunculata rohutu New Zealand ecology wood anatomy growth taxonomy",
+      "Coriaria arborea var arborea tutu New Zealand toxicity taxonomy growth wood properties",
+      "Coriaria arborea tutu plant poison picrotoxin toxicity livestock New Zealand",
+      "Tutin concentration in Coriaria arborea leaves stems roots plant parts grazing toxicity",
+      "Taxonomic revision of Coriaria New Zealand species varieties arborea",
+      "Plagianthus regius wood density timber properties New Zealand ribbonwood",
+      "Fuchsia excorticata taxonomy synonyms Skinnera excorticata New Zealand flora",
+      "Neomyrtus pedunculata synonym Myrtus pedunculata taxonomic revision New Zealand Myrtaceae",
+      "Dracophyllum traversii taxonomic synonym Epacridaceae revision New Zealand",
+      "Notospartium glabrescens description growth habit distribution Marlborough New Zealand",
+      "Plagianthus divaricatus saltmarsh ribbonwood ecology growth salinity New Zealand estuary",
+      "wood density of New Zealand indigenous tree species list dry wood density kg per cubic metre",
+      "bark and branch nutrient concentrations of New Zealand native broadleaved trees nitrogen phosphorus calcium",
+      "bark proportion and nutrient content of small branches in temperate hardwood trees",
+      "Ramial chipped wood application soil carbon nitrogen availability field trial woody amendment 2024",
+      "Barthès 2010 effects of ramial chipped wood on soil fertility review",
+      "chemical composition lignin cellulose ash content of New Zealand native hardwood species",
+      "indigenous timber species of New Zealand growth rates wood properties Plagianthus Hoheria Fuchsia Aristotelia",
+      "Ngā Tipu o Aotearoa New Zealand Plant Names Database nomenclature taxonomy online",
+      "Flora of New Zealand electronic treatment Malvaceae Plagianthus Hoheria descriptions",
+      "Plagianthus regius previously known as Hoheria regia or Urtica regia nomenclature",
+      "Carmichaelia broom resprouting after fire vegetative regeneration New Zealand",
+      "Wood anatomy of Carmichaelia Chordospartium Corallospartium Notospartium New Zealand broom",
+      "Hoheria lyallii ecology regeneration seedling growth mountain ribbonwood Canterbury",
+      "Plagianthus regius ribbonwood growth rate lowland forest New Zealand regeneration",
+      "Fuchsia excorticata population dynamics growth rate forest gap New Zealand",
+      "comparison of ramial chipped wood from different tree species chemical composition and soil effects",
+      "Plagianthus betulinus synonym Plagianthus regius ribbonwood nomenclature",
+      "Aristotelia serrata synonym taxonomy New Zealand Elaeocarpaceae",
+      "\"Neomyrtus pedunculata\" Myrtus pedunculata synonym",
+      "Coriaria arborea var kermadecensis taxonomy varieties New Zealand"
+    ],
+    "question": "Conduct an exhaustive review of the following species to produce ramial chipped wood, w/out teaching RCW concepts. For *every single* species, conduct extensive reviews against the checklist, exhaust all taxonomical synonyms, carefully craft then present scoring method based on checklist w/ adequate weighing factors for RCW goals, assign a total score mapped to scale /10 w/ res. 0.5. Summarize detailed results in table (desc. score). Always reference every single statement you make (table included), quote from every reference verbatim, in-line, not in a dedicated quotes section. Strictly: *no extrapolation unless data paucity + disclosed + \"OG\" original RCW papers explicitly support alternate tree parts data for inferring RCW suitability + no primary reliance on foliage/leaf litter or general litter for the species*. Comment systematically on volume and consensus of data available and on extent to which each checklist point was addressed. Establish a \"Checklist acing score\" based on that /10. Same for \"RCW suitability score\". Where you fall short, do not wing anything, instead fully disclose any limitations encountered. Present the gathered information both quantitatively and provide qualitative interpretation. Summary table will have strictly the columns: Species name, Checklist Acing Score RCW Suitability Score Data Volume, Data Consensus, Key Limiting Factor(s). Species list: Plagianthus regius subsp. regius; Dracophyllum traversii; Fuchsia excorticata; Aristotelia serrata; Hoheria glabrata; Carmichaelia odorata; Hoheria lyallii; Neomyrtus pedunculata; Carmichaelia glabrescens; Coriaria arborea var. arborea; Aristotelia fruticosa; Carmichaelia arborea; Plagianthus divaricatus",
+    "topics": [
+      "Biomedicine",
+      "Chemistry"
+    ],
+    "url": "https://sci-bot.ru/conduct-an-exhaustive-review-of-f0977d1d"
   },
   "/cours-complet-et-dtaill-sur-6b353d9f": {
     "answered_at_utc": "2027-01-02T06:50:28.670Z",
