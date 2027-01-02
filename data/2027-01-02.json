@@ -4339,6 +4339,93 @@
     ],
     "url": "https://sci-bot.ru/review-the-literature-on-how-26db7eab"
   },
+  "/the-semi-enclosed-site-yielded-9541d983": {
+    "answered_at_utc": "2027-01-02T10:04:20.319Z",
+    "first_seen_utc": "2027-01-02T10:13:59Z",
+    "lang": "en",
+    "papers": [
+      {
+        "doi": "10.1016/j.scs.2018.12.004",
+        "title": "CFD assessment on particulate matter filters performance in urban areas",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/j.atmosenv.2013.01.015",
+        "title": "Validation of a Lagrangian particle model",
+        "year": 2013
+      },
+      {
+        "doi": "10.1016/j.atmosenv.2014.08.026",
+        "title": "Effects of solid barriers on dispersion of roadway emissions",
+        "year": 2014
+      },
+      {
+        "doi": "10.1016/j.jweia.2017.02.001",
+        "title": "Steady and unsteady RANS simulations of pollutant dispersion around isolated cubical buildings: Effect of large-scale fluctuations on the concentration field",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.atmosenv.2007.06.054",
+        "title": "Turbulent Schmidt numbers for CFD analysis with various types of flowfield",
+        "year": 2007
+      },
+      {
+        "doi": "10.1016/j.buildenv.2021.108047",
+        "title": "Eulerian RANS simulations of near-field pollutant dispersion around buildings using concentration diffusivity limiter with travel time",
+        "year": 2021
+      },
+      {
+        "doi": "10.1016/j.jenvman.2025.126263",
+        "title": "Filtration systems for particulate matter reduction in outdoor air: a review",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.jweia.2011.01.005",
+        "title": "Issues with validation of urban flow and dispersion CFD models",
+        "year": 2011
+      },
+      {
+        "doi": "10.3390/atmos11050454",
+        "title": "Dispersion Characteristics of PM10 Particles Identified by Numerical Simulation in the Vicinity of Roads Passing through Various Types of Urban Areas",
+        "year": 2020
+      },
+      {
+        "doi": "10.1016/j.scs.2026.107126",
+        "title": "CFD simulation of mixed convection and pollutant dispersion in street canyons: A comparative assessment of LES, RANS, and SAS",
+        "year": 2026
+      },
+      {
+        "doi": "10.1007/s10652-024-09977-x",
+        "title": "A wind tunnel study on flow instability and pollutant dispersion inside an isolated street canyon",
+        "year": 2024
+      },
+      {
+        "doi": "10.1016/j.buildenv.2022.109564",
+        "title": "An experimental Investigation of stagnant air pollution dispersion around a building in a turbulent flow",
+        "year": 2022
+      }
+    ],
+    "queries": [
+      "CFD modelling of clean air delivery from outdoor air purification devices and validation with field PM2.5 measurements",
+      "Lagrangian particle tracking versus passive scalar tracer in RANS dispersion modelling of particulate matter",
+      "turbulent Schmidt number sensitivity in RANS simulation of pollutant dispersion in urban environment",
+      "effect of solid barrier or windbreak fence on pollutant dispersion and ventilation in street canyon",
+      "field measurement of outdoor air purification tower effectiveness reducing PM2.5 concentration in urban area",
+      "effect of gravitational settling and particle inertia on dispersion of particles compared with passive gas tracer",
+      "appropriate value of turbulent Schmidt number for predicting gas concentration around buildings in CFD",
+      "wind tunnel experiment of a clean air jet discharged into a crossflow to dilute pollution in an enclosure",
+      "review of outdoor air cleaning technologies and their real-world effectiveness in reducing urban air pollution",
+      "validation metrics and uncertainty quantification for CFD microscale dispersion models against field measurements",
+      "comparison of Eulerian passive scalar and Eulerian-Lagrangian particle models for PM10 dispersion near a road compared with experiments",
+      "jet in crossflow momentum ratio transient plume behaviour in urban wind field"
+    ],
+    "question": "The semi-enclosed site yielded higher reported reductions than the open site at each sampled distance. One possible explanation is that the construction fence modifies the ambient flow and limits lateral ventilation, thereby changing the residence time and mixing of the discharged clean-air stream. However, this remains a hypothesis rather than a demonstrated mechanism. The fence may also induce recirculation, local acceleration through gaps and spatially heterogeneous turbulence. Without site-specific velocity measurements or additional sampling around the enclosure, the observed difference cannot be attributed uniquely to pollutant retention or reduced dilution.\n4.2. Interpretation of field–CFD differences\nThe CFD model captures the broad spatial pattern but does not reproduce the measured reduction at every distance. The underprediction at 3 m and overprediction at 5 and 10 m indicate that the modelled scalar plume decays differently from the measured PM2.5 reduction. Several factors may contribute. First, the CFD tracer is an idealised clean-air scalar, whereas field PM2.5 concentrations respond to the actual device capture efficiency, background fluctuations, particle properties and instrument response. Second, the use of a steady RANS framework smooths transient jet–\n𝑤\n𝑖\n𝑛\n𝑑\n𝑖\n𝑛\n𝑡\n𝑒\n𝑟\n𝑎\n𝑐\n𝑡\n𝑖\n𝑜\n𝑛\n𝑠\n𝑎\n𝑛\n𝑑\n𝑖\n𝑛\n𝑡\n𝑒\n𝑟\n𝑚\n𝑖\n𝑡\n𝑡\n𝑒\n𝑛\n𝑡\n𝑝\n𝑙\n𝑢\n𝑚\n𝑒\n𝑚\n𝑒\n𝑎\n𝑛\n𝑑\n𝑒\n𝑟\n𝑖\n𝑛\n𝑔\n.\n𝑇\nℎ\n𝑖\n𝑟\n𝑑\n,\n𝑡\nℎ\n𝑒\n𝑎\n𝑠\n𝑠\n𝑢\n𝑚\n𝑒\n𝑑\n𝑡\n𝑢\n𝑟\n𝑏\n𝑢\n𝑙\n𝑒\n𝑛\n𝑡\n𝑆\n𝑐\nℎ\n𝑚\n𝑖\n𝑑\n𝑡\n𝑛\n𝑢\n𝑚\n𝑏\n𝑒\n𝑟\n𝑎\n𝑛\n𝑑\n𝐴\n𝐵\n𝐿\n𝑏\n𝑜\n𝑢\n𝑛\n𝑑\n𝑎\n𝑟\n𝑦\n𝑐\n𝑜\n𝑛\n𝑑\n𝑖\n𝑡\n𝑖\n𝑜\n𝑛\n𝑠\n𝑖\n𝑛\n𝑓\n𝑙\n𝑢\n𝑒\n𝑛\n𝑐\n𝑒\n𝑡\nℎ\n𝑒\n𝑝\n𝑟\n𝑒\n𝑑\n𝑖\n𝑐\n𝑡\n𝑒\n𝑑\n𝑠\n𝑐\n𝑎\n𝑙\n𝑎\n𝑟\n𝑠\n𝑝\n𝑟\n𝑒\n𝑎\n𝑑\n.\n𝑇\nℎ\n𝑒\n𝑙\n𝑖\n𝑡\n𝑒\n𝑟\n𝑎\n𝑡\n𝑢\n𝑟\n𝑒\n𝑒\n𝑚\n𝑝\nℎ\n𝑎\n𝑠\n𝑖\n𝑠\n𝑒\n𝑠\n𝑡\nℎ\n𝑎\n𝑡\n𝑆\n𝑐\n𝑡\n𝑖\n𝑠\n𝑓\n𝑙\n𝑜\n𝑤\n−\n𝑎\n𝑛\n𝑑\n𝑔\n𝑒\n𝑜\n𝑚\n𝑒\n𝑡\n𝑟\n𝑦\n−\n𝑑\n𝑒\n𝑝\n𝑒\n𝑛\n𝑑\n𝑒\n𝑛\n𝑡\n𝑎\n𝑛\n𝑑\n𝑠\nℎ\n𝑜\n𝑢\n𝑙\n𝑑\n𝑛\n𝑜\n𝑡\n𝑏\n𝑒\n𝑡\n𝑟\n𝑒\n𝑎\n𝑡\n𝑒\n𝑑\n𝑎\n𝑠\n𝑢\n𝑛\n𝑖\n𝑣\n𝑒\n𝑟\n𝑠\n𝑎\n𝑙\n𝑙\n𝑦\n𝑡\n𝑟\n𝑎\n𝑛\n𝑠\n𝑓\n𝑒\n𝑟\n𝑎\n𝑏\n𝑙\n𝑒\n[\n5\n]\nwindinteractionsandintermittentplumemeandering.Third,theassumedturbulentSchmidtnumberandABLboundaryconditionsinfluencethepredictedscalarspread.TheliteratureemphasisesthatSc\nt\n\t​\n\nisflow−andgeometry−dependentandshouldnotbetreatedasuniversallytransferable[5].\nThe model also assumes idealised removal at the device and does not resolve size-dependent particle transport, deposition or settling. It is therefore more appropriate to interpret the CFD tracer as an upper-bound representation of clean-air dilution than as a direct prediction of PM removal efficiency. The comparison remains useful for evaluating the location and shape of the clean-air plume, but a stronger quantitative validation would require a particle-tra",
+    "topics": [
+      "Earth science",
+      "Physics"
+    ],
+    "url": "https://sci-bot.ru/the-semi-enclosed-site-yielded-9541d983"
+  },
   "/the-truth-about-deir-yassin-9ea1b5d9": {
     "answered_at_utc": "2027-01-02T01:26:31.113Z",
     "first_seen_utc": "2027-01-02T01:40:11Z",
@@ -4577,6 +4664,91 @@
       "Law"
     ],
     "url": "https://sci-bot.ru/traditional-forms-of-cyber-harassment-99edd314"
+  },
+  "/tu-es-spcialiste-dans-la-523ff90e": {
+    "answered_at_utc": "2027-01-02T10:12:34.721Z",
+    "first_seen_utc": "2027-01-02T10:13:59Z",
+    "lang": "fr",
+    "papers": [
+      {
+        "doi": "10.3917/ep.075.0187",
+        "title": "Les limites de la visite médiatisée dans la création des liens précoces",
+        "year": 2017
+      },
+      {
+        "doi": "10.1016/j.amp.2013.07.009",
+        "title": "La visite parentale chez l’enfant placé, une revue de la littérature",
+        "year": 2015
+      },
+      {
+        "doi": "10.1080/2156857x.2025.2492009",
+        "title": "Ensuring successful child-parent visitations for children in public care: perspectives from child welfare workers",
+        "year": 2025
+      },
+      {
+        "doi": "10.1080/15548732.2024.2399585",
+        "title": "Impact of visits on fostered children’s and families’ well-being: views of birth families, foster families and social workers",
+        "year": 2024
+      },
+      {
+        "doi": "10.1080/13691457.2023.2235090",
+        "title": "Children’s perspectives on contact with birth parents: a mixed-methods systematic review",
+        "year": 2023
+      },
+      {
+        "doi": "10.1111/cfs.12230",
+        "title": "Promoting quality parent–child visits: the power of the parent–foster parent relationship",
+        "year": 2015
+      },
+      {
+        "doi": "10.1111/fare.13204",
+        "title": "Parent–child contact during placement and mental health: A meta‐analysis",
+        "year": 2025
+      },
+      {
+        "doi": "10.1177/2516103220960154",
+        "title": "Virtual parent-child visitation in support of family reunification in the time of COVID-19",
+        "year": 2020
+      },
+      {
+        "doi": "10.1111/chso.12723",
+        "title": "Indicators of contact visit quality in non‐kinship foster care: An observational checklist",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/j.chiabu.2020.104713",
+        "title": "Promising observational instruments of parent-child (0–12 years) interaction within the child protection system: A systematic review",
+        "year": 2020
+      },
+      {
+        "doi": "10.1111/cfs.12385",
+        "title": "The relationship between foster care families and birth families in a child welfare context: The determining factors",
+        "year": 2017
+      },
+      {
+        "doi": "10.3917/ctf.059.0089",
+        "title": "Conflit de loyauté, quête d’appartenance ou désir d’être comme tout le monde ?",
+        "year": 2017
+      },
+      {
+        "doi": "10.1080/15548732.2021.1940416",
+        "title": "Child’s adjustment and parent-child contact after child placement into foster care: a systematic review",
+        "year": 2021
+      }
+    ],
+    "queries": [
+      "Quelles sont les difficultés et les enjeux des visites médiatisées entre parents et enfants placés en protection de l'enfance ?",
+      "Quel est le point de vue des enfants et des adolescents placés sur les rencontres avec leurs parents en famille d'accueil ?",
+      "Les contacts virtuels et les visites en visioconférence entre les enfants placés et leurs parents sont-ils bénéfiques ?",
+      "Comment évaluer la qualité des interactions parent-enfant lors des visites encadrées en protection de l'enfance et quels outils d'observation utiliser ?",
+      "Le conflit de loyauté chez l'enfant placé entre sa famille d'accueil et ses parents biologiques lors des visites",
+      "revue systématique des études sur l'association entre les contacts avec les parents biologiques et l'adaptation des enfants placés en famille d'accueil"
+    ],
+    "question": "Tu es spécialiste dans la recherche en psychologie. Quelles sont les lacunes, contradictions OU questionnements persistants autour des visites médiatisées en protection de l'enfance (lors d'un placement). Appuie toi sur des articles scientifiques récents (< 10 ans) anglophones et francophones. L'objectif étant de construire une problématique pour mon mémoire de Master en Psychologie.",
+    "topics": [
+      "Psychology"
+    ],
+    "url": "https://sci-bot.ru/tu-es-spcialiste-dans-la-523ff90e"
   },
   "/tu-es-spcialiste-en-kinsithrapie-d6bcdc99": {
     "answered_at_utc": "2027-01-02T07:07:29.395Z",
